@@ -1,0 +1,201 @@
+{
+ "id": "it-teroldego-rotaliano",
+ "name": {
+  "local": "Teroldego Rotaliano"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0749",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0749 — Teroldego Rotaliano",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4582"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-teroldego-rotaliano.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.10602,
+   46.21758
+  ],
+  "bbox": [
+   11.06288,
+   46.17469,
+   11.18032,
+   46.25881
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "teroldego"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0749",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0749_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "teroldego": "Teroldego"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "teroldego"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0749",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0749_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica Il vino “Teroldego Rotaliano” deve essere ottenuto dalle uve provenienti dal vitigno Teroldego. 1",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 17000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The Rosso or Rubino is fairly deep ruby, sometimes with a violet rim. The nose is characteristic, pleasantly fruity and especially intense. The taste is dry, savoury and lightly bitter, with a light almond note, some body and light tannin. Total acidity is at least 4.5 g/L.\n\nThe Rosato or Kretzer is pink, tending to garnet. The nose is characteristic and pleasantly fruity. The taste is dry, savoury and lightly bitter, with a light almond note.",
+   "original": "Teroldego Rotaliano (tipo rosso o rubino) Breve descrizione testuale Caratteristiche organolettiche: colore: rosso rubino piuttosto intenso, talora con orli violacei; odore: caratteristico, gradevolmente di fruttato, particolarmente intenso; sapore: asciutto, sapido, leggermente amarognolo, con lieve gusto di mandorla, un po’ di corpo e leggermente tannico. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Teroldego Rotaliano (tipo rosato o kretzer) Breve descrizione testuale Caratteristiche organolettiche: colore: rosato, tendente al granato; odore: caratteristico, gradevolmente di fruttato; sapore: asciutto, sapido, leggermente amarognolo, con lieve gusto di mandorla. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0749",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0749_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The oldest mention of Teroldego in the province of Trento is from 1480. M. Mariani named it several times in 1673, in the Chronicles of the Council of Trent. These records tie the wine to this area. So does the place name “Teroldeghe” in the commune of Mezzolombardo, known since the 15th century.\n\nTeroldego from here has unique traits that set it apart from Teroldego grown elsewhere. That comes from the close bond of grape, soil and climate on the Campo Rotaliano, once called “the finest vineyard garden in Europe”.",
+   "original": "Teroldego Rotaliano (tutte le tipologie) La più antica citazione sul Teroldego in provincia di Trento risale all’anno 1480 mentre successive e ripetute citazioni sono contenute nelle Cronache del Concilio di Trento scritte da M. Mariani nel 1673. Tali citazioni riconducono il vino Teroldego alla zona di produzione del “Teroldego Rotaliano”, elemento testimoniato anche dal toponimo “Teroldeghe” nel comune di Mezzolombardo documentato sin dal XV secolo.Il Teroldego prodotto in quest’area presenta caratteristiche uniche e riconoscibili rispetto ai vini Teroldego prodotti in altre aree viticole. Ciò per via dello stretto legame esistente fra vitigno, terreni e clima del Campo Rotaliano, definito “il più bel giardino vitato d’Europa”.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0749",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0749_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

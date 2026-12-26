@@ -1,0 +1,188 @@
+{
+ "id": "it-fontanarossa-di-cerda",
+ "name": {
+  "local": "Fontanarossa di Cerda"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0806",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0806 — Fontanarossa di Cerda",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5882"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "catarratto-bianco-lucido",
+   "catarratto-bianco-comune",
+   "nerello-mascalese",
+   "trebbiano-toscano",
+   "perricone",
+   "calabrese",
+   "chardonnay-blanc",
+   "cabernet-sauvignon",
+   "ansonica"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0806",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0806_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0806",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0806_sd0.txt."
+   }
+  ],
+  "principal": [
+   "catarratto-bianco-lucido",
+   "catarratto-bianco-comune",
+   "nerello-mascalese",
+   "trebbiano-toscano",
+   "perricone",
+   "calabrese",
+   "chardonnay-blanc",
+   "cabernet-sauvignon",
+   "ansonica"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0806",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0806_sd0.txt."
+  },
+  "spec_names": {
+   "catarratto-bianco-lucido": "Catarratto Bianco Lucido",
+   "catarratto-bianco-comune": "Catarratto Bianco Comune",
+   "nerello-mascalese": "Nerello Mascalese",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "perricone": "Perricone",
+   "calabrese": "Nero d'Avola",
+   "chardonnay-blanc": "Chardonnay",
+   "cabernet-sauvignon": "Cabernet sauvignon",
+   "ansonica": "Ansonica o Inzolia"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-fontanarossa-di-cerda.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   13.60623,
+   37.88221
+  ],
+  "bbox": [
+   12.93494,
+   37.54074,
+   14.2883,
+   38.72058
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITG12 Palermo). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0806",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0806_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Fontanarossa di Cerda Bianco, with or without a named grape and also lightly sparkling, is straw yellow. The nose is intense and fruity. The taste runs from dry to sweet, typical and savoury. Total alcohol is at least 9%, dry extract without sugar at least 13 g/L and total acidity at least 3.5 g/L.\n\nThe Rosso, with or without a named grape and also lightly sparkling or Novello, is ruby. The nose is complex and fruity. The taste runs from dry to sweet, harmonious and typical. Total alcohol is at least 9% and dry extract without sugar at least 17 g/L.",
+   "original": "“Fontanarossa di Cerda” bianco, con o senza la specificazione del vitigno, anche nella tipologia frizzante Breve descrizione testuale Colore: giallo paglierino; odore: intenso, fruttato; sapore: da secco a dolce, tipico, sapido. Titolo alcolometrico volumico totale minimo: 9,00% vol. Estratto non riduttore minimo:13,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Fontanarossa di Cerda” rosso, con o senza la specificazione del vitigno, anche nella tipologia frizzante e novello Breve descrizione testuale Colore: rosso rubino; odore: complesso, fruttato; sapore: da secco a dolce, armonico, tipico. Titolo alcolometrico volumico totale minimo: 9,00% vol. Estratto non riduttore minimo:17,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0806",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0806_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is hilly, with soils of medium fertility and a mild climate. The grapes, the training and spacing of the vines and the pruning are traditional.\n\nCellar methods are long settled here and aim to bring out the aromas of the grapes themselves. The text says that place, history and people together lead to the wines known today.",
+   "original": "Fontanarossa di Cerda Il legame con la zona geografica delimitata della IGT “Fontanarossa di Cerda” è comprovato dall'interazione tra le peculiarità ambientali (zona collinare, terreni di media fertilità, clima mite), la tradizione storica e fattori umani (vitigni, forme di allevamento, sesti d’impianto e sistemi di potatura tradizionali), le pratiche relative all’elaborazione dei vini consolidate in zona, e le tecniche di vinificazione adottate che mirano allo sfruttamento delle caratteristiche aromatiche intrinseche dei vignteti fino ad ottenere gli attuali rinomati vini della IGT in questione.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0806",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0806_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

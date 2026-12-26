@@ -1,0 +1,146 @@
+{
+ "id": "us-ozark-highlands",
+ "name": {
+  "local": "Ozark Highlands",
+  "en": "Ozark Highlands"
+ },
+ "country": "US",
+ "parent": "us-ozark-mountain",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.115",
+  "status": "registered",
+  "year_created": {
+   "value": 1987,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.115",
+     "title": "27 CFR § 9.115 Ozark Highlands",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 1987-01-30."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "MO"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.115",
+   "title": "27 CFR § 9.115 Ozark Highlands",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-ozark-highlands.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -91.61751,
+   37.7608
+  ],
+  "bbox": [
+   -92.08184,
+   37.03918,
+   -91.06323,
+   38.40787
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "General.  The Ozark Highlands viticultural area is located in south central Missouri. The area comprises portions of the following counties: Phelps, Maries, Osage, Gasconade, Franklin, Crawford, Texas, Shannon, Dent, Reynolds, and Pulaski. The beginning point of the following boundary description is the junction of Little Piney Creek and the Gasconade River, near Jerome, Missouri (in the northwest corner of the Rolla map). Boundary Description.  (i) From the beginning point, the boundary goes northward along the Gasconade River to the latitude line 38°00  (the dividing line between the Rolla and St. Louis maps); (ii) Then eastward along that latitude line to U.S. Highway 63; (iii) Then northward along U.S. 63 to Spring Creek; (iv) Then north-northwestward along Spring Creek to the Gasconade River; (v) Then northward along the Gasconade River to a power transmission line (less than 1 mile north of Buck Elk Creek); (vi) Then eastward and east-northeastward along that power transmission line to Missouri Route 19; (vii) Then southward along Route 19 to the Bourbeuse River; (viii) Then east-northeastward along the Bourbeuse River to the range line dividing R. 2 W. and R. 1 W.; (ix) Then southward along that range line to the Meramec River; (x) Then southwestward along the Meramec River to Huzzah Creek; (xi) Then southward along Huzzah Creek to Dry Creek (on the Rolla map, where Missouri Route 8 crosses Huzzah Creek); (xii) Then southward along Dry Creek to Cherry Valley Creek; (xiii) Then south-southwestward along Cherry Valley Creek to Missouri Route 19; (xiv) Then southward and southwestward along Route 19 to Crooked Creek; (xv) Then northwestward along Crooked Creek to the Meramec River; (xvi) Then southward along the Meramec River to Hutchins Creek; (xvii) The southeastward along Hutchins Creek to its source near Missouri Route 32, across from the Howes Mill Post Office; (xviii) Then in a straight line toward the Howes Mill Post Office to Route 32; (xix) Then eastward along Route 32 to the range line dividing R. 3 W. and R. 2 W.; (xx) Then southward along that range line to the township line dividing T. 33 N. and T. 32 N.; (xxi) Then westward along that township line (which coincides, in R. 3 W., with the Reynolds County/Dent County line) to the boundary of Clark National Forest; (xxii) Then generally southward along that national forest boundary to the Dent County/Shannon County line; (xxiii) Then westward along that county line to the Current River; (xxiv) Then southeastward along the Current River to Missouri Route 19; (xxv) Then southward along Route 19 to Jack's Fork; (xxvi) Then westward, southwestward and northwestward along Jack's Fork, taking the North Prong, to its northwesternmost source; (xxvii) Then in a straight line northwestward to the southeasternmost source of Hog Creek; (xxviii) Then northwestward along Hog Creek to the Big Piney River (on the Springfield map); (xxix) Then northward along the Big Piney River to the township line dividing T. 35 N. and T. 36 N.; (xxx) Then eastward along that township line to Little Piney Creek (on the Rolla map); (xxxi) Then northward and westward along Little Piney Creek to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.115",
+     "title": "27 CFR § 9.115 Ozark Highlands",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "id": "ca-vancouver-island",
+ "name": {
+  "local": "Vancouver Island"
+ },
+ "country": "CA",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "As protected in the UK GI register",
+  "level": "PGI",
+  "eu_type": null,
+  "register_id": "UK vancouver-island",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The national creation date is not in the sources loaded so far."
+  },
+  "governing_body": "BC Wine Authority",
+  "status_note": "UK registration 2021-04-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.gov.uk/protected-food-drink-names/vancouver-island",
+   "title": "UK GI register: Vancouver Island",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "soil units from an official soil map"
+  ]
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "The rules of British Columbia set no grape list for this area alone."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -126.48958,
+   49.75152
+  ],
+  "bbox": [
+   -126.54958,
+   49.69152,
+   -126.42958,
+   49.81152
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/8630140",
+    "title": "Vancouver Island (AREA)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Vancouver Island, AREA); position approximate, no defined boundary in the data.",
+  "photo_note": "The photo shows the land around one point in this area, not all of it."
+ },
+ "history": {
+  "text": "Settlers from Europe tried to grow grapes on the island in the 1800s. The modern story began with the Duncan Project, a trial paid for by the province. In 1983, 31 kinds of vine were planted on the farm of Dennis Zanatta, south of Duncan. Pinot Gris, Auxerrois and Ortega did well. In 1992 the Zanatta family opened the first new commercial winery on the island in 65 years.",
+  "key_dates": [
+   {
+    "year": 1983,
+    "event": "The Duncan Project plants 31 kinds of vine"
+   },
+   {
+    "year": 1992,
+    "event": "Vigneti Zanatta opens"
+   },
+   {
+    "year": 2020,
+    "event": "Cowichan Valley becomes a named part of the island"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://winebc.com/discover-bc-wine-country/vancouver-island/",
+    "title": "Vancouver Island",
+    "publisher": "Wine Growers British Columbia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://johnschreiner.blogspot.com/2025/05/cowichan-valley-wine-tasting.html",
+    "title": "Cowichan Valley wine tasting",
+    "publisher": "John Schreiner on wine",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://winebc.com/discover-bc-wine-country/fraser-valley/",
+    "title": "Fraser Valley",
+    "publisher": "Wine Growers British Columbia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://free.bcpublications.ca/civix/document/id/complete/statreg/168_2018",
+    "title": "Wines of Marked Quality Regulation, B.C. Reg. 168/2018 (current to 15 December 2026)",
+    "publisher": "Government of British Columbia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Most vineyards are in the south-east of the island. High mountains in the middle keep off the rain from the west.\n\nWinters are wet, and summers are warm and dry. The wine growers call it the only maritime Mediterranean climate in Canada.\n\nGlaciers, volcanoes and the sea left many kinds of soil, and most drain well. The best-known part is the Cowichan Valley, near Duncan. Its name means “the warm land”.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://winebc.com/discover-bc-wine-country/vancouver-island/",
+     "title": "Vancouver Island",
+     "publisher": "Wine Growers British Columbia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://wineanorak.com/?p=8591",
+     "title": "Canada’s exciting western edge: the Wine Islands",
+     "publisher": "wineanorak.com",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "Grapes",
+     "rule": "All from British Columbia, and at least 85% from the area named on the label"
+    },
+    {
+     "term": "One grape on the label",
+     "rule": "At least 85% of that grape"
+    },
+    {
+     "term": "Vintage year",
+     "rule": "At least 85% from the year on the label"
+    },
+    {
+     "term": "Check",
+     "rule": "Trained tasters try each wine blind"
+    }
+   ],
+   "note": "These are the BC VQA rules of the province. They are the same for every area. The share of local grapes was changed to 85% in 2025."
+  },
+  "sources": [
+   {
+    "url": "https://free.bcpublications.ca/civix/document/id/complete/statreg/168_2018",
+    "title": "Wines of Marked Quality Regulation, B.C. Reg. 168/2018 (current to 15 December 2026)",
+    "publisher": "Government of British Columbia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

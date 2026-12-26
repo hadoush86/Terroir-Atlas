@@ -1,0 +1,255 @@
+{
+ "id": "gr-santorini",
+ "name": {
+  "local": "Σαντορίνη",
+  "translit": "Santorini"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GR-A1065",
+  "status": "registered",
+  "year_created": {
+   "value": 1971,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10656",
+     "title": "Technical file PDO-GR-A1065 (Santorini)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Royal Decree 539 of 4 August 1971."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GR-A1065 — Σαντορίνη",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6544"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-santorini.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   25.45666,
+   36.40686
+  ],
+  "bbox": [
+   25.19568,
+   36.23192,
+   25.48743,
+   36.4816
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aidani-aspro",
+   "assyrtiko",
+   "athiri-lefko-kotinis",
+   "gaidouria",
+   "katsano",
+   "monemvassia",
+   "muscat-a-petits-grains-blancs",
+   "platania",
+   "potamissi-aspro",
+   "roditis"
+  ],
+  "unresolved": [],
+  "note": "Every variety the rule book permits. It names two of them, Assyrtiko and Roditis, as main grapes, but dry Santorini must be at least 75% Assyrtiko.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aidani-aspro": "Aidani Aspro",
+   "assyrtiko": "Assyrtiko",
+   "athiri-lefko-kotinis": "Athiri",
+   "gaidouria": "Gaidouria",
+   "katsano": "Katsano",
+   "monemvassia": "Monemvassia",
+   "muscat-a-petits-grains-blancs": "Moschato Aspro",
+   "platania": "Platani",
+   "potamissi-aspro": "Potamissi",
+   "roditis": "Roditis"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-GR-A1065",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-GR-A1065_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60,
+   "max_yield_kg_ha": 8000,
+   "ageing": [
+    {
+     "term": "Réserve (Epilegmenos)",
+     "rule": "Dry white: at least 1 year, with 6 months in oak barrels and 3 in bottle"
+    },
+    {
+     "term": "Grande Réserve (Eidika Epilegmenos)",
+     "rule": "Dry white: at least 2 years, with 12 months in oak barrels and 6 in bottle"
+    },
+    {
+     "term": "Vinsanto",
+     "rule": "At least 24 months in oak barrels, on Thira or Thirasia only; longer ageing is shown as 4, 8, 12 or 16 years and so on"
+    }
+   ],
+   "vineyard_practice": "Traditional low bush vines, woven into a wreath or basket, or rows on wires.",
+   "note": "Maximum yield is 60 hl/ha (8,000 kg/ha). The zone covers the islands of Thira and Thirasia."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10656",
+    "title": "Technical file PDO-GR-A1065 (Santorini)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The dry white has at least 12% vol of alcohol and at most 4 g/l of sugar, with at least 5.5 g/l of acidity. It is a bright greenish yellow. It smells of yellow fruit, orange and lemon peel, with a typical mineral note. The taste is rich, with acidity that gives it balance, backbone and a fresh finish.\n\nThe naturally sweet wine comes from grapes dried in the sun. They hold at least 15% natural alcohol before drying and 21% after it. The finished wine has at least 9% vol of actual alcohol. It is orange-yellow with golden glints that turn brown with age.",
+   "original": "Οίνος Λευκός Ξηρός: Ελάχιστος φυσικός αλκοολικός τίτλος: 12,0 % vol. […] Περιεκτικότητα σε ολικά σάκχαρα: 0-4 g/l. Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l): Ελάχιστη 5,5 […]. 1. Όψη: Λαμπερό πρασινοκίτρινο χρώμα. 2. Οσμή: Σύνθετη μύτη με αρώματα κίτρινων φρούτων νότες φλούδας πορτοκαλιού και λεμονιού και τη χαρακτηριστική μεταλλικότητα στο φόντο. 3. Γεύση: Πλούσια γεύση με οξύτητα που το ισορροπεί και του δίνει σκελετό, εξασφαλίζοντάς του δροσερή επίγευση. Οίνος Λευκός Φυσικώς Γλυκύς Λιαστός: Ελάχιστος φυσικός πριν το λιάσιμο αλκοολικός τίτλος: 15,0% vol. Ελάχιστος φυσικός μετά το λιάσιμο αλκοολικός τίτλος: 21,0% vol. […] Ελάχιστος αποκτημένος αλκοολικός τίτλος: 9,0 % vol […]. 1. Όψη: Πορτοκαλοκίτρινο με χρυσαφί ανταύγειες, που με τη διάρκεια της παλαίωσης οι ανταύγειες γίνονται καφέ.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10656",
+     "title": "Technical file PDO-GR-A1065 (Santorini)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Santorini has one of the oldest vineyards in the world: vines have been grown here for at least 3,500 years. The vineyard covers about 1,300 hectares, from the sea up to terraces at 300 metres.\n\nThe climate is typically Mediterranean, with much sun, hot, dry summers and mild winters. Only 300–370 mm of rain falls in a year. Almost the whole island is volcanic ash, pumice and lava. The soil is sandy, with very little clay and few nutrients; it is rich in potassium, but the vines can take up little of it, and this keeps the acidity of the wines high.\n\nIn summer, sea mist rises over the crater rim and eases the drought. Strong north winds, the meltemia, dry the grapes by day; at night the volcanic soil takes in moisture. Growers prune the vines low, in the shape of a wreath, so that the grapes grow inside it, safe from the wind. The vines stand on their own roots, because phylloxera never harmed them here.",
+   "original": "Η Σαντορίνη διαθέτει έναν από τους πιο παλιούς αμπελώνες σε όλο το κόσμο που έχει τις ρίζες του από τα προϊστορικά χρόνια. Η παράδοση στην αμπελουργία, υφίσταται εδώ και τουλάχιστον 3.500 χρόνια. […] Η έκταση του αμπελώνα είναι περίπου 13.000 στρέμματα. Ξεκινά ομαλά από τη θάλασσα και καταλήγει με αναβαθμίδες μέχρι ύψος 300 μέτρα. Το κλίμα της περιοχής είναι το τυπικό μεσογειακό με έντονη ηλιοφάνεια, με ζεστά και ξηρά καλοκαίρια και ήπιους χειμώνες. […] Το συνολικό ύψος ετήσιας βροχόπτωσης είναι 300 - 370 mm. Το σύνολο σχεδόν της Σαντορίνης αποτελείται από τριτογενείς αποθέσεις θηραϊκής γης, κίσηρη και λάβα. Το έδαφος της Σαντορίνης είναι αμμώδες […]. Είναι επίσης φτωχό σε οργανική ουσία […]. […] τις ανάγκες των φυτών σε νερό ανακουφίζουν οι ομίχλες που δημιουργούνται από την εξάτμιση της θάλασσας και σκεπάζουν το νησί, ανεβαίνοντας από την καλντέρα. Παράλληλα όμως το νησί μαστιγώνεται ανελέητα και από τους βόρειους ανέμους, τα μελτέμια, που εμποδίζουν τη συσσώρευση υγρασίας πάνω στα σταφύλια μέσα στην ημέρα. […] οι σαντορινιοί κλαδεύουν τα αμπέλια με έναν τέτοιο τρόπο, ώστε να παίρνουν το σχήμα στεφανιού και τα σταφύλια να μεγαλώνουν στο εσωτερικό του. […] Τα πρέμνα του αμπελώνα είναι αυτόριζα, δεν είναι εμβολιασμένα σε αμερικάνικα υποκείμενα αμπέλου.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10656",
+     "title": "Technical file PDO-GR-A1065 (Santorini)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Οίνος Λικέρ Από Λιασμένα Σταφύλια (Vinsanto)",
+     "Νυχτέρι"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Οίνος Λευκός Φυσικώς Γλυκύς Λιαστός (Vinsanto): Μοσχάτο λευκό",
+     "Οίνος Λευκός Φυσικώς Γλυκύς Λιαστός (Vinsanto): Ποταμίσι",
+     "Οίνος Λικέρ Από Λιασμένα Σταφύλια (Vinsanto): Μοσχάτο λευκό",
+     "Οίνος Λικέρ Από Λιασμένα Σταφύλια (Vinsanto): Ποταμίσι"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Wine on Santorini goes back to the third millennium BC. Digs at Akrotiri found charred vine wood, storage jars and grapes painted on pots. A huge eruption around 1650 BC wiped out life on the island for about three centuries. Much later its strong wines were shipped to Alexandria, Constantinople and Taganrog; exports to Russia are known from 1786 and ended with the Russian Revolution. Phylloxera, the pest that destroyed vineyards elsewhere, never got a hold in the sandy volcanic soil.",
+  "key_dates": [
+   {
+    "year": 1786,
+    "event": "Exports to Russia are on record"
+   },
+   {
+    "year": 1971,
+    "event": "Royal Decree 539 creates the protected name"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10656",
+    "title": "Technical file PDO-GR-A1065 (Santorini)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

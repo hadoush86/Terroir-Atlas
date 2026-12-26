@@ -1,0 +1,198 @@
+{
+ "id": "es-valles-de-benavente",
+ "name": {
+  "local": "Valles de Benavente"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A0646",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A0646 — Valles de Benavente",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6153"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The whites are pale yellow, with very marked fruit and some aniseed. The body is of medium to high intensity. The rosés are cherry red and very fruity, with raspberry and strawberry. They have medium intensity, a good body, much liveliness and a slight sparkle. Total acidity is at least 4 g/L and sulphur dioxide at most 160 mg/L.\n\nYoung reds have bluish tones, medium colour and ripe red fruit. The structure is high and complex. With age they grow more complex and show wood, but the fruit remains.",
+   "original": "VINO -Vinos Blancos y Rosados\n\nBreve descripción textual Los vinos blancos son de color amarillo pálido, con aromas afrutados muy marcados y ciertas notas anisadas. En boca presentan un cuerpo de intensidad media alta. Los rosados son de colores rojizo en tono picota y cereza, muy afrutados (fruta roja: frambuesas, fresas). En boca tienen una intensidad media, importante cuerpo y mucha viveza; también cierta aguja.\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\n4 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 0,6\n\nAcidez total mínima:\n\nFICHA TÉCNICA\n\nmiliequivalentes por litro): Contenido máximo total 160 de anhídrido sulfuroso (en miligramos por litro): VINO -Vinos Tintos jóvenes\n\nBreve descripción textual Los tintos jóvenes se caracterizan por sus tonos azulados, capa media, carácter frutal (frutas rojas, maduras). En boca tienen una estructura alta y compleja. Cuando se envejecen, las sensaciones se hacen más complejas, apareciendo la madera, pero permanece el carácter frutal. …",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0646",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0646_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The climate is Mediterranean and continental, extreme and arid, with little rain. The area lies slightly lower than the country around, by 80 to 100 metres. The text says this makes it 3 to 4° cooler, so that the grape Prieto Picudo completes its cycle and gains traits of its own.\n\nThe soils are poor, but they are deep, drain well and let air in, which suits vines. Prieto Picudo is perfectly adapted here. It gives very typical wines, with a slight sparkle, scents of red fruit, a honeyed feel, sweet tannins, balanced acidity and good structure.",
+   "original": "FICHA TÉCNICA\n\nEl clima es mediterráneo-continental, extremado y árido y baja pluviometría. No obstante, la altitud ligeramente inferior (80-100 m) a la zona circundante marca una diferencia de 3 a 4º menos, haciendo que la variedad Prieto P complete su ciclo y adquiera unas características diferenciales en la zona . Los suelos son pobres y poco fértiles, pero su profundidad, capacidad de drenaje y aireación, les hace muy aptos para el cultivo de la vid. En estas condiciones la variedad Prieto P, perfectamente adaptada al terreno, da caldos muy característicos, con una cierta aguja, aromas a frutos rojos, texturas melosas, taninos dulces, acidez equilibrada y buena estructura.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0646",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0646_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "garnacha-tinta",
+   "mencia",
+   "prieto-picudo-tinto",
+   "tempranillo-tinto",
+   "verdejo-blanco",
+   "siria"
+  ],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A0646",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29810; text saved as pipeline/raw/specs/PDO-ES-A0646_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "garnacha-tinta": "Garnacha Tinta",
+   "mencia": "Mencía",
+   "prieto-picudo-tinto": "Prieto Picudo",
+   "tempranillo-tinto": "Tempranillo",
+   "verdejo-blanco": "Verdejo",
+   "siria": "Doña Blanca"
+  },
+  "principal": [
+   "verdejo-blanco",
+   "tempranillo-tinto",
+   "prieto-picudo-tinto",
+   "mencia"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 64.8,
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 900.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -5.81446,
+   42.00338
+  ],
+  "bbox": [
+   -6.19306,
+   41.78028,
+   -5.38306,
+   42.15861
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 61 municipalities placed from the product specification's list. This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Minimum planting density",
+    "why": "900 vines per hectare is far below most European rules. Shown as the specification gives it."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

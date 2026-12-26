@@ -1,0 +1,226 @@
+{
+ "id": "fr-chorey-les-beaune",
+ "name": {
+  "local": "Chorey-lès-Beaune"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [
+  "fr-chorey-les-beaune-ou-chorey-les-beaune-cote-de-beaune"
+ ],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0659",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0659 — Chorey-lès-Beaune",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2930"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-chorey-les-beaune.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.8591,
+   47.04152
+  ],
+  "bbox": [
+   4.84787,
+   47.04061,
+   4.87209,
+   47.06287
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Pinot blanc",
+      "id": "pinot-blanc"
+     },
+     {
+      "name": "Pinot gris",
+      "id": "pinot-gris"
+     }
+    ]
+   }
+  ],
+  "roles_version": "7 décembre 2011",
+  "proportion_rules": {
+   "text": "In red-wine vineyards the accessory grapes may be planted only among the main grape, and together they are limited to 15% of the vines in each plot.",
+   "lang": "fr",
+   "original": "Pour les vins rouges, les cépages accessoires sont autorisés uniquement en mélange de plants dans les vignes. Leur proportion totale est limitée à 15 % au sein de chaque parcelle.",
+   "translated_by": "editorial"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5624",
+   "title": "Cahier des charges (PDO-FR-A0659, eAmbrosia attachment 5624)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0659",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0659_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 64.0,
+   "min_planting_density_vines_ha": 9000.0,
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5624",
+    "title": "Cahier des charges (PDO-FR-A0659, eAmbrosia attachment 5624)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Chorey-lès-Beaune covers dry still white and red wines. Natural alcohol is at least 11% for whites and 10.5% for reds, and total alcohol at most 13.5% if the must is enriched. Bottled reds hold at most 0.4 g/L of malic acid.\n\nSugar (glucose and fructose) is at most 2 g/L in reds and 3 g/L in whites, or 4 g/L in whites with at least 4.13 g/L of total acidity, as tartaric acid. Limits for total acidity, volatile acidity and sulphur dioxide are those of EU law.\n\nReds are very elegant and supple, often with small red fruit. In some vintages the tannins are stronger, and the wine is clearly one to keep.",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles blancs ou rouges. Les vins blancs ont un titre alcoométrique volumique naturel minimum de 11%. Les vins rouges ont un titre alcoométrique volumique naturel minimum de 10,5%. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5%. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins finis, prêts à être mis à la consommation présentent une teneur maximale en sucres fermentescibles (glucose + fructose) de : [table of figures left out] Les teneurs en acidité totale, acidité volatile et anhydride sulfureux sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges sont très élégants, caractérisés par une grande souplesse, et présentent souvent des arômes de petits fruits rouges. Certains millésimes sont marqués par une structure tannique plus forte, leur conférant, alors, un net caractère de vin de garde. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0659",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0659_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is the single commune of Chorey-lès-Beaune, a few kilometres north of Beaune, below the straight ridge of the Côte de Beaune.\n\nStreams cut valleys through the edge of the Hautes Côtes and left fans of blocks, gravel and fine earth at its foot. The village sits on two of them. The southern fan comes from the Rhoin, a small river, and is full of limestone gravel. The northern fan comes from a dry valley. It has more clay and many “chailles”, flint-like lumps freed when limestone dissolved.\n\nThe plots are on the upper part of both fans. Soils are clayey in the north and more gravelly and limey in the south. Deep, coarse ground below drains them well.\n\nThe climate is cool and oceanic, with continental and southern air coming along the Rhône and Saône. Rain is moderate and steady, about 750 mm a year, with no real summer drought. The yearly average is 10.5°C. The Morvan hills and the plateaus shelter the Côte, so it is warmer and drier than most of the region.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique se situe dans le vignoble de la « Côte de Beaune », relief rectiligne s'allongeant sur environ 25 kilomètres selon une direction générale nord-est/sud-ouest. Ce relief d'origine tectonique sépare les plateaux calcaires des « Hautes Côtes », à l'ouest, d’une altitude comprise entre 400 mètres et 500 mètres, et la plaine de Bresse, à l'est, fossé d'effondrement tertiaire dont l'altitude, au droit de la côte, avoisine 250 mètres. Elle est ainsi limitée au territoire de la commune de Chorey-lès-Beaune, à quelques kilomètres au nord de la ville de Beaune, dans le département de la Côte-d’Or, en Bourgogne. L'érosion a découpé, dans le rebord du plateau des « Hautes Côtes », une suite de vallées drainant l'arrière-pays calcaire et déposant au pied du relief autant de cônes de déjections, composés de blocs, graviers et éléments fins arrachés au plateau. « Chorey-lès-Beaune » est installé sur les cônes de déjection de deux vallées. Ils forment deux ensembles se différenciant par leur lithologie. Le cône le plus méridional, correspondant aux alluvions du Rhoin, petite rivière drainant le plateau des « Hautes Côtes de Beaune », est particulièrement chargé en graviers calcaires. Le cône septentrional, issu d’une vallée sèche drainant les « Hautes Côtes de Nuits », est plus argileux et riche en « chailles », rognons siliceux libérés lors de la dissolution de certains niveaux calcaires du plateau. Les parcelles délimitées pour la récolte des raisins occupent la partie amont des deux cônes. Les sols sont argileux, dans la partie nord, et plus graveleux et calcaires, sur le cône sud. La structure profonde et la richesse en éléments grossiers des sous-sols assurent un drainage efficace. Le climat est océanique frais, atténué par des influences continentales ou méridionales, conduites par l'axe Rhône-Saône. Le caractère océanique se manifeste, au niveau régional, par un régime pluviométrique modéré et régulier (environ 750 millimètres par an), sans sécheresse estivale affirmée. Les températures témoignent d'une certaine fraîcheur avec une moyenne annuelle de 10,5°C. La « Côte », à l'est du massif du Morvan et des plateaux de Bourgogne, bénéficie d'un abri climatique lui assurant un avantage thermique ainsi qu'un déficit pluviométrique notable pour la région, propice à la viticulture de qualité. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0659",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0659_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

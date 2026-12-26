@@ -1,0 +1,187 @@
+{
+ "id": "be-vlaamse-mousserende-kwaliteitswijn",
+ "name": {
+  "local": "Vlaamse mousserende kwaliteitswijn"
+ },
+ "country": "BE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BE-A1430",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BE-A1430 — Vlaamse mousserende kwaliteitswijn",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3781"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/be/be-vlaamse-mousserende-kwaliteitswijn.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   4.1999,
+   51.09687
+  ],
+  "bbox": [
+   2.54601,
+   50.68769,
+   5.91111,
+   51.50516
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "auxerrois",
+   "chardonnay-blanc",
+   "kerner",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-meunier",
+   "pinot-noir",
+   "riesling-weiss"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "auxerrois": "Auxerrois",
+   "chardonnay-blanc": "Chardonnay",
+   "kerner": "Kerner",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-meunier": "Pinot Meunier",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-BE-A1430",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BE-A1430_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Vlaamse Mousserende Kwaliteitswijn is the quality sparkling wine of Flanders. It is fresh and fruity with a good finish, made from white or rosé base wines.\n\nThe second fermentation takes place in the bottle, as in Champagne. The young wine then rests on its yeast, for between 9 and 18 months, and gains flavour, aroma and complexity while it keeps its freshness.\n\nThe base wines need at least 8% natural, 8.5% actual and 9% total alcohol. Total acidity must reach 3.5 g/l, counted as tartaric acid, and a tasting panel must give the wine at least 11 points out of 20.\n\nThe average yield of the base wines is limited to 80 hl/ha. Eight grapes are allowed: Chardonnay, Pinot Noir, Pinot Meunier, Pinot Blanc, Pinot Gris, Auxerrois, Riesling and Kerner.",
+   "original": "belangrijkste kenmerken Analytische kenmerken: •Het minimum natuurlijk alcohol-volumegehalte van de “basiswijnen” moet 8 % vol bereiken. •Het effectieve alcohol-volumegehalte van de “basiswijnen” moet minstens 8,5 % vol bedragen. •Het totale alcohol-volumegehalte van de “basiswijnen” mag niet lager zijn dan 9 % vol. •De totale zuurtegraad in g H2SO4/1 (totaalgehalte aan zuren) moet ten minste 3,5 gram per liter, uitgedrukt in wijnsteenzuur ofwel 46,6 milli-equivalent per liter bedragen. Organoleptische kenmerken: Elke wijn die voldoet aan de analytische kenmerken wordt onderworpen aan een organoleptische controle. Deze heeft betrekking op kleur, klaarheid, reuk en smaak. De onderzochte wijn moet ten minste 11 punten behalen op een maximum van 20. De beoordelingsfiche (degustatiefiche) is hieronder toegevoegd. Eigenschap Punten Punten KLEUR Abnormaal 0 Normaal 2 KLAARHEID Abnormaal 0 Normaal 2 REUK Abnormaal 0 Normaal 2 Onvoldoende 0 Licht 1 Intens 2 Zeer intens 4 SMAAK Abnormaal 0 Normaal 2 Onvoldoende 0 Nog onevenwichtig 2 Evenwichtig 4 Harmonieus 8 Normaliteit min 8 12 Kwaliteit max TOTAAL: min 11/20",
+   "lang": "nl",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BE-A1430",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BE-A1430_sd0.txt. Summed up in English for this atlas from the official Dutch text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The vineyards stretch from the south of West Flanders through East Flanders and the southern Kempen to Brabant and Limburg. In several places the ground is light and drains well, which suits vines.\n\nThe climate is mild, cool and shaped by the sea. The official text links it directly to the fresh, fruity style and the good finish, along with the growers' skill.\n\nToday's vineyards follow an older wine tradition in the region. Many grapes go into the wine, each with its own scent.",
+   "original": "Gegevens over het geografische gebied: Het Vlaamse wijnbouwareaal strekt zich uit van Zuid-West-Vlaanderen over Oost-Vlaanderen, de Zuiderkempen, Brabant en Limburg en geniet van een gematigd zeeklimaat. De ondergrond is in Vlaanderen op verschillende plaatsen geschikt voor de wijnbouw, namelijk lichte gronden die goed water doorlaatbaar zijn. De huidige wijnbouw sluit aan bij een historische wijntraditie. Gegevens van het product: De Vlaamse mousserende kwaliteitswijnen zijn fris en fruitig en hebben een goede afdronk. Causaal verband: Het verband tussen de kwaliteit en de kenmerkende eigenschappen van “Vlaamse Mousserende Kwaliteitswijn” enerzijds en het geografische gebied waar de wijn wordt verbouwd en gevinifieerd anderzijds, is het resultaat van het samenspel van talrijke omstandigheden en factoren die behoren tot drie grote categorieën: de natuur, het klimaat en de ondergrond. Bovendien draagt de vakkennis van de wijnbouwer en het specifiek vinificatieproces van de “Vlaamse Mousserende Kwaliteitswijn” bij tot de kwaliteit ervan. Het gematigde, koele zeeklimaat leidt tot fris fruitige mousserende wijnen met een goede afdronk. De huidige wijnbouw sluit aan bij een historische wijntraditie. “Vlaamse Mousserende Kwaliteitswijn” wordt bereid volgens de regels van de kunst zoals die onder meer ook in de Champagnestreek toegepast worden. In Vlaanderen wordt mousserende wijn gemaakt van een hele waaier aan druivenrassen, elk met zijn eigen boeket. Zeer belangrijk voor de “Vlaamse Mousserende Kwaliteitswijn” is de tweede gisting in de fles ( “méthode traditionelle”). De na de eerste en tweede gisting ontstane jonge schuimwijn blijft een bepaalde tijd op zijn gistrest liggen, waarbij autolyse (omzetting van suiker in alcohol) optreedt. De gistrest ontbindt zich langzaam en een serie smaken en aroma’s komen vrij. Hierdoor verhoogt de complexheid van het eindproduct aanzienlijk. De eerder korte lagering (tussen 9 en 18 maand) heeft een merkbare gunstige invloed op de frisse en fruitige afdronk. De frisse en fruitige smaak van de “Vlaamse mousserende Kwaliteitswijn” wordt gewaardeerd door de nieuwe generatie wijndrinkers en beantwoordt aan een trend.",
+   "lang": "nl",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BE-A1430",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BE-A1430_sd0.txt. Summed up in English for this atlas from the official Dutch text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vlaamse mousserende kwaliteitswijn"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-08; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

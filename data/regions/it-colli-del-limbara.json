@@ -1,0 +1,395 @@
+{
+ "id": "it-colli-del-limbara",
+ "name": {
+  "local": "Colli del Limbara"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0788",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0788 — Colli del Limbara",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4082"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "malvasia-bianca-di-candia",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pascale-di-cagliari",
+   "nuragus",
+   "nebbiolo",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "monica-nera",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "greco-nero",
+   "garganega",
+   "gaglioppo",
+   "fiano",
+   "dolcetto",
+   "croatina",
+   "cortese",
+   "chardonnay-blanc",
+   "carignan-noir",
+   "garnacha-tinta",
+   "canaiolo-nero",
+   "graciano",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bovale",
+   "barbera-nera",
+   "arneis",
+   "ancellotta",
+   "alicante-42205",
+   "aleatico",
+   "aglianico",
+   "vernaccia-di-oristano",
+   "vermentino",
+   "verduzzo-friulano",
+   "verdicchio-bianco",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "gewuerztraminer",
+   "teroldego",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "welschriesling",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "tourbat",
+   "giro-nero",
+   "nieddera",
+   "clairette-blanche",
+   "friulano",
+   "retagliado-bianco",
+   "forastera",
+   "nasco",
+   "arvesiniadu",
+   "biancolella",
+   "malvasia-22968",
+   "barbera-sarda",
+   "semidano",
+   "caddiu",
+   "bombino-nero",
+   "malvasia-dubrovacka",
+   "silvaner-gruen",
+   "cot",
+   "molinera",
+   "nieddu-mannu",
+   "albaranzeuli-bianco",
+   "alicante-henri-bouschet",
+   "calabrese",
+   "ansonica",
+   "vernaccia-di-san-gimignano"
+  ],
+  "unresolved": [
+   {
+    "name": "Greco Bianco",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Bovale Grande",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Caricagiola",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Greco Bianco, Vernaccia di San Gimignano.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0788",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0788_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0788",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0788_sd0.txt."
+   }
+  ],
+  "principal": [
+   "malvasia-bianca-di-candia",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pascale-di-cagliari",
+   "nuragus",
+   "nebbiolo",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "monica-nera",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "greco-nero",
+   "garganega",
+   "gaglioppo",
+   "fiano",
+   "falanghina-flegrea",
+   "dolcetto",
+   "croatina",
+   "cortese",
+   "chardonnay-blanc",
+   "carignan-noir",
+   "garnacha-tinta",
+   "canaiolo-nero",
+   "graciano",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bovale",
+   "barbera-nera",
+   "arneis",
+   "ancellotta",
+   "alicante-42205",
+   "aleatico",
+   "aglianico",
+   "vernaccia-di-oristano",
+   "vermentino",
+   "verduzzo-friulano",
+   "verdicchio-bianco",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "gewuerztraminer",
+   "teroldego",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "calabrese",
+   "ansonica",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0788",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0788_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Greco Bianco",
+   "Vernaccia di San Gimignano"
+  ],
+  "spec_names": {
+   "malvasia-bianca-di-candia": "Malvasia Bianca di Candia",
+   "primitivo": "Primitivo",
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "pascale-di-cagliari": "Pascale",
+   "nuragus": "Nuragus",
+   "nebbiolo": "Nebbiolo",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "montepulciano": "Montepulciano",
+   "monica-nera": "Monica",
+   "merlot-noir": "Merlot",
+   "marzemino": "Marzemino",
+   "manzoni-bianco": "Manzoni Bianco",
+   "malvasia-istriana": "Malvasia Istriana",
+   "greco-nero": "Greco Nero",
+   "garganega": "Garganega",
+   "gaglioppo": "Gaglioppo",
+   "fiano": "Fiano",
+   "falanghina-flegrea": "Falanghina",
+   "dolcetto": "Dolcetto",
+   "croatina": "Croatina",
+   "cortese": "Cortese",
+   "chardonnay-blanc": "Chardonnay",
+   "carignan-noir": "Carignano",
+   "garnacha-tinta": "Cannonau",
+   "canaiolo-nero": "Canaiolo nero",
+   "graciano": "Cagnulari",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "bovale": "Bovale",
+   "barbera-nera": "Barbera",
+   "arneis": "Arneis",
+   "ancellotta": "Ancellotta",
+   "alicante-42205": "Alicante",
+   "aleatico": "Aleatico",
+   "aglianico": "Aglianico",
+   "vernaccia-di-oristano": "Vernaccia di Oristano",
+   "vermentino": "Vermentino",
+   "verduzzo-friulano": "Verduzzo Friulano",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "gewuerztraminer": "Traminer Aromatico",
+   "teroldego": "Teroldego",
+   "syrah": "Syrah",
+   "sauvignon-blanc": "Sauvignon",
+   "sangiovese": "Sangiovese",
+   "riesling-weiss": "Riesling",
+   "refosco-dal-peduncolo-rosso": "Refosco dal Peduncolo Rosso",
+   "calabrese": "Calabrese o Nero d'Avola",
+   "ansonica": "Ansonica o Inzolia",
+   "vernaccia-di-san-gimignano": "Vernaccia di San Gimignano",
+   "welschriesling": "Riesling Italico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colli-del-limbara.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   9.1046,
+   40.9007
+  ],
+  "bbox": [
+   8.84,
+   40.7007,
+   9.3692,
+   41.1007
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITG29 Olbia-Tempio, ITG25 Sassari). The demarcated area lies within them and can be smaller. The pin stands on Tempio Pausania, the town at the foot of Mount Limbara.",
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3165828",
+    "title": "Tempio Pausania",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0788",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0788_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2016)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The Bianco goes from paper white to amber yellow. The nose is characteristic, and the taste runs from dry to sweet. Total alcohol is at least 10%, dry extract without sugar at least 13 g/L and total acidity at least 3.5 g/L.\n\nThe Rosso goes from pale to deep ruby, towards garnet as it matures. The nose is characteristic, and the taste runs from dry to sweet. Total alcohol is at least 11%, dry extract without sugar at least 17 g/L and total acidity at least 3.5 g/L.\n\nThe Rosato goes from pink to cherry pink. The nose is characteristic, and the taste runs from dry to sweet. Total alcohol is at least 10.5%, dry extract without sugar at least 14 g/L and total acidity at least 3.5 g/L.\n\nThe Novello goes from red with violet glints to ruby. The nose is characteristic, and the taste runs from dry to off-dry. Total alcohol is at least 11%, dry extract without sugar at least 16 g/L and total acidity at least 3.5 g/L.\n\nFor the lightly sparkling Bianco, the limits are these. Total alcohol is at least 10.5% and total acidity at least 3.5 g/L.",
+   "original": "Colli del Limbara bianco Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 10 % vol acidità totale minima: 3,5 g/l estratto non riduttore minimo: 13 g/l Caratteristiche organolettiche: colore: dal bianco carta al giallo ambrato odore:caratteristico sapore:dal secco al dolce Colli del Limbara rosso Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 11 % vol acidità totale minima: 3,5 g/l estratto non riduttore minimo: 17 g/l Caratteristiche organolettiche: colore: da rosso rubino tenue a rosso rubino carico tendente al granato con la maturazione odore: caratteristico sapore: dal secco al dolce Colli del Limbara rosato Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 10,5 % vol acidità totale minima: 3,5 g/l estratto non riduttore minimo: 14 g/l Caratteristiche organolettiche: colore: dal rosa al cerasuolo odore: caratteristico sapore: dal secco al dolce Colli del Limbara novello Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 11 % vol acidità totale minima: 3,5 g/l estratto non riduttore minimo: 16 g/l Caratteristiche organolettiche: colore: da rosso con riflessi violacei a rosso rubino odore: caratteristico sapore: dal secco all’abboccato Colli del Limbara bianco frizzante Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 10,5 % vol acidità totale minima: 3,5 g/l …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0788",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0788_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is the far north-east of Sardinia and largely matches the granite land of Gallura. The granite formed about 300 million years ago deep underground and came to light as the mountains above wore away. It now makes mostly gentle heights, dotted with rocks smoothed by wind and water. River deposits of gravel and sand, often terraced, follow the main faults, and the hollows hold finer soil with more organic matter.\n\nVines have long grown on the gentler slopes and valley sides, from sea level up to 500 m at the foot of the Limbara massif. They face many ways and feel the sea nearby. Around them are Mediterranean scrub, pasture and, inland, cork oak and oak woods.\n\nMost vineyard soils are shallow to medium in depth, stony, sandy loam, permeable and easily worn away. They lack lime, are slightly acid to acid, and hold little or moderate organic matter. Older, deeper soils have a layer rich in clay, which makes up for some of these lacks.",
+   "original": "Colli del Limbara Informazioni sulla zona geografica: Fattori naturali rilevanti per il legame La zona di produzione delle uve si trova all’estremità nord orientale della Sardegna e coincide in larga parte con la regione granitica della Gallura. Queste rocce granitoidi si sono formate nel paleozoico (circa 300 milioni di anni fa) in una profonda camera magmatica, poi sono venute alla luce in seguito allo smantellamento per erosione dei rilievi e testimoniano l’ossatura profonda della zolla sardo corsa. Il paesaggio attuale dei graniti galluresi è modellato in alture nel complesso dolci, ma a tratti alternate e punteggiate da rocciai levigati dai venti e dalle acque, detti thor e inselberg; soprattutto in prossimità delle coste questi sono arricchiti da caratteristiche e scultoree nicchie e tafoni, talvolta utilizzate dall’uomo come ripari, che accentuano l’aspetto aspro delle linee di cresta dei monti e delle scogliere. Lungo le fratture principali, che scompongono in un fitto reticolo il complesso granitico, si trovano gli accumuli di sedimenti alluvionali, generalmente ghiaioso sabbiosi, spesso terrazzati e potenti diverse decine di metri, mentre nelle conche tra i rilievi i sedimenti hanno una componente più fine e più ricca di sostanza organica. Sui fianchi delle valli si possono osservare, a tratti, depositi di detriti e lembi di alluvioni arrossate e ricche di argille che rievocano climi risalenti ai periodi interglaciali. Lungo alcune piane costiere si estendono importanti campi dunali (Badesi). La vegetazione è costituita principalmente da macchia mediterranea: cisto, ginepro, corbezzolo, lentischio, ginestra, mirto, a tratti degradata, alternata a pascoli e, nell’interno, a sugherete e querceti. Lungo i versanti più dolci e sui fianchi delle valli si trovano tradizionalmente le coltivazioni della vite, dal livello del mare fino alle pendici del massiccio del Limbara a 500 metri di quota. Le vigne godono di esposizioni diverse e dell’influenza del vicino mare. I suoli principalmente utilizzati per la viticoltura sono da poco a mediamente evoluti (entisuoli e inceptisuoli), da poco a mediamente profondi, ricchi in scheletro e per lo più con tessitura sabbioso franca, permeabili e facilmente erodibili. Carenti in carbonati, presentano una reazione da subacida ad acida, scarso o medio contenuto di sostanza organica, parzialmente desaturati e con bassa Capacità di Scambio Cationico. Laddove i suoli sono più evoluti e profondi possiedono un orizzonte arricchito di argille e alcune delle precedenti carenze sono mediate e riequilibrate. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0788",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0788_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco",
+     "Bovale Grande",
+     "Caricagiola"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco",
+     "Vernaccia di San Gimignano"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Colli del Limbara con la specificazione del nome del vitigno a bacca nera"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

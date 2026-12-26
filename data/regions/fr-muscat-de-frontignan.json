@@ -1,0 +1,192 @@
+{
+ "id": "fr-muscat-de-frontignan",
+ "name": {
+  "local": "Muscat de Frontignan",
+  "alt": [
+   "Frontignan",
+   "Vin de Frontignan"
+  ]
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0675",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin de liqueur, Vin doux naturel",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1761 of 2 décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5266",
+     "title": "Cahier des charges (PDO-FR-A0675, eAmbrosia attachment 5266)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0675 — Muscat de Frontignan / Frontignan / Vin de Frontignan",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 561"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-muscat-de-frontignan.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   3.73627,
+   43.44741
+  ],
+  "bbox": [
+   3.70294,
+   43.42277,
+   3.80767,
+   43.49043
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-blancs"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "muscat-a-petits-grains-blancs": "Muscat À Petits Grains Blancs"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0675",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0675_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 40.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5266",
+    "title": "Cahier des charges (PDO-FR-A0675, eAmbrosia attachment 5266)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Muscat de Frontignan: sweet white wines of two kinds, the fortified “vin doux naturel” and the “vin de liqueur”. Both have at least 15% actual alcohol and at least 21.5% total alcohol. Fermentable sugar (glucose and fructose) is at least 110 g/L in the vin doux naturel and 185 g/L in the vin de liqueur. Limits for acidity and sulphur dioxide are those of EU law.\n\nThe vins doux naturels are rich, and often smell of exotic fruit, mint and lemon. In the mouth they are both sweet and fresh. They are best drunk young. Kept in bottle, they turn amber and develop notes of honey and of candied fruit and citrus.\n\nThe vins de liqueur smell of fresh grapes and are smooth and rich in the mouth.",
+   "original": "Caractéristiques analytiques a) -Les vins sont des vins doux naturels blancs ou des vins de liqueur blancs. b) -Les vins doux naturels et les vins de liqueur destinés à une transaction en vrac ou au stade du conditionnement, répondent aux normes analytiques suivantes : [table of figures left out] c) -Les teneurs en acidité totale, en acidité volatile et anhydride sulfureux total, sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques -Les vins doux naturels sont des vins riches aux parfums rappelant souvent les fruits exotiques, la menthe et le citron. Leur équilibre de bouche allie sucrosité et fraîcheur. Ils doivent être consommés, de préférence, dans leur jeunesse. Conservés en bouteille, avec le temps, la robe prend des reflets ambrés et les arômes évoluent notamment vers des notes de miel, de fruits et d'agrumes confits. -Les vins de liqueur présentent des arômes qui rappellent celui du raisin frais et, en bouche, proposent une belle onctuosité.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0675",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0675_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The vineyard is on the coast of the Hérault, in two communes between Sète and Montpellier: Frontignan and Vic-la-Gardiole. The Gardiole hills, 234 metres high, stand to the north, and coastal lagoons lie to the south and west.\n\nThe vines grow close together on the gentle slopes of the Gardiole, facing south-east to the sea. They stop where the slope becomes steep or the ground too dry. A Montpellier court ruled in 1935 that this wine can come only from generally dry, stony land that suits no other crop.\n\nThe climate is Mediterranean, hot and dry in summer and mild in winter, with an average of about 14°C. Rain rarely passes 500 mm a year. The hills block the north wind, and the sea wind softens the summer sun and keeps the nights a little cool, which suits the Muscat à Petits Grains Blanc.\n\nLegend says that Hercules brought a skin of golden Frontignan wine to Zeus. Guy de Chauliac (1300 to 1368), doctor to the popes, prescribed it as a tonic.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique est limitée : -au nord, par le massif de la Gardiole (234 mètres), parallèle au littoral et dominant le paysage ; -au sud et à l’ouest, par les étangs bordant le littoral méditerranéen ; -à l’est, par une garrigue de chênes verts et par le territoire de la commune de Mireval. Le vignoble, bien regroupé et orienté au sud-est vers la Méditerranée, occupe les pentes douces du massif de la Gardiole et son implantation est limitée, dès que la pente devient forte et dès que les parcelles présentent des sols qui, dépourvus d’éléments fins, deviennent trop arides pour la vigne. Le Tribunal de Montpellier, dans son jugement du 4 juillet 1935, précise d’ailleurs : « le Muscat de Frontignan ne peut être produit que sur des terrains généralement secs, caillouteux, pierreux issus de couches jurassiques, mollassiques et d’alluvions anciennes, de telle sorte que ce sont des sols ingrats à tout autre culture… ». La zone géographique s’étend ainsi sur le territoire des communes de Frontignan et Vic-la-Gardiole, communes littorales du département de l’Hérault, situées entre Sète, à l’ouest, et Montpellier, à l’est. Le climat est méditerranéen, chaud et sec l’été, doux, l’hiver, avec une moyenne annuelle des températures voisine de 14°C. Les périodes pluvieuses sont marquées à l’automne et plus étalées au printemps, excédant rarement 500 millimètres par an. La présence, du massif de la Gardiole protège le vignoble du vent du Nord, tandis que le vent marin tempère les ardeurs solaires estivales et maintient une légère fraîcheur nocturne bénéfique à la culture du muscat à petits grains blanc B et à sa maturité. b) -Description des facteurs humains contribuant au lien S’il est acquis que les Grecs et les Romains appréciaient le « vin de muscat », aucun document authentique ne permet d’affirmer qu’il s’agit des vins de « Frontignan ». Seule la légende évoque qu’Hercule aurait apporté une outre de « vin doré de Frontignan » à Zeus, en son Olympe. Alain Laborieux, dans « Muscats, des vins, des terroirs, une histoire… », rapporte que Guy de Chauliac (1300-1368), médecin des Papes, le préconise comme fortifiant : « lorsque nous nous trouvons en présence d’une affectation lente, dépression à laquelle l’adulte n’offre qu’une résistance latente et le vieillard une réaction nulle, nous ordonnons le merveilleux Muscat de Frontignan comme fortifiant ». …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0675",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0675_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

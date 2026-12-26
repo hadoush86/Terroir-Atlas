@@ -1,0 +1,300 @@
+{
+ "id": "es-islas-canarias",
+ "name": {
+  "local": "Islas Canarias"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A1511",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-23"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A1511 — Islas Canarias",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6964"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The whites are yellow with greenish or amber tones. The rosés come in every shade of pink, with a moderate body. Both have a fruity nose of medium to high intensity, and are fresh and balanced, with a fruity finish. Total acidity is at least 4 g/L, volatile acidity at most 18 milliequivalents per litre and sulphur dioxide at most 200 mg/L.\n\nThe reds are dark cherry with violet tones, of medium to deep colour. The nose is of medium to high intensity, with clear red fruit. They are savoury and lasting, with medium tannin. With longer ageing they last even longer in the mouth, gain spice and balsam, and turn to brick.",
+   "original": "Vinos blancos y rosados\n\nBreve descripción textual Blancos: Amarillos con tonos verdosos o ambarinos. Intensidad aromática media-alta y aroma afrutado. Fresco y equilibrado. Postgusto afrutado. Rosados: De color rosa en toda su gama. Intensidad aromática media-alta. Perfil afrutado y aroma afrutado. Cuerpo moderado. Fresco y equilibrado. Postgusto afrutado.\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\nFICHA TÉCNICA\n\n4 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 18 miliequivalentes por litro):\n\nAcidez total mínima:\n\nContenido máximo total 200 de anhídrido sulfuroso (en miligramos por litro): Vinos Tintos\n\nBreve descripción textual Vinos Tintos: rojos picotas con tonos violáceos y de capa media-alta. Intensidad aromática media-alta. Neta fruta roja. Sabrosos, tanicidad media y persistentes. La prolongación del envejecimiento provoca una mayor persistencia y un incremento de los matices de especias y balsámicos y evolución del color a teja. …",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A1511",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A1511_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The Canaries have their own pattern of trade winds, a cold Atlantic current and little rain. The volcanic soils are loose, fertile and slightly acid, and let water through. Phylloxera never came, so the vines grow on their own roots. There is a wide heritage of grapes, with local ways of training and growing.\n\nAll this gives the wines a unique character. They have been known since the 16th century under the general name “Canary”, tied above all to wines from Malvasía.",
+   "original": "FICHA TÉCNICA\n\nLa localización de las Canarias, con un régimen característico de vientos alisios, la corriente fría atlántica, la baja pluviometría media anual; los terrenos, sueltos, permeables, fértiles y ligeramente ácidos, fruto de su naturaleza volcánica; las particularidades de un viñedo cultivado a pie franco por la ausencia de filoxera, el extenso patrimonio varietal; y, finalmente, los característicos sistemas de conducción y cultivo aplicados, hacen que estos vinos muestren unas características únicas que han sido reconocidos desde el siglo XVI con el nombre genérico de “Canary”, fundamentalmente asociados a los obtenidos de la variedad Malvasía",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A1511",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A1511_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "airen",
+   "bastardo-blanco",
+   "beba",
+   "bermejuela",
+   "cabernet-sauvignon",
+   "doradilla",
+   "listan-negro",
+   "listan-prieto",
+   "malvasia-dubrovacka",
+   "malvasia-fina",
+   "malvasia-volcanica",
+   "merlot-noir",
+   "muscat-of-alexandria",
+   "palomino-fino",
+   "pedro-ximenez",
+   "pinot-noir",
+   "ruby-cabernet",
+   "sabro",
+   "syrah",
+   "tempranillo-tinto",
+   "tinto-cao",
+   "vijariego-blanco",
+   "vijariego-negro",
+   "mollar-cano"
+  ],
+  "unresolved": [
+   {
+    "name": "Bastardo Negro",
+    "why": "ambiguous: [277, 12668]"
+   },
+   {
+    "name": "Forastera Blanca",
+    "why": "ambiguous: [2520, 3494, 3654, 4189, 24859]"
+   },
+   {
+    "name": "Malvasía Rosada",
+    "why": "colour mismatch"
+   },
+   {
+    "name": "Moscatel Negro",
+    "why": "ambiguous: [6860, 8226, 8238, 23166, 27435, 40043]"
+   },
+   {
+    "name": "Tintilla",
+    "why": "ambiguous: [1927, 4461, 4935, 7915, 13100]"
+   },
+   {
+    "name": "Torrontés",
+    "why": "ambiguous: [213, 715, 1568, 4100, 5335]"
+   },
+   {
+    "name": "Verdello",
+    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A1511",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27631; text saved as pipeline/raw/specs/PDO-ES-A1511_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "bastardo-blanco": "Bastardo Blanco",
+   "bermejuela": "Bermejuela",
+   "beba": "Breval",
+   "airen": "Burrablanca",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "tinto-cao": "Castellana Negra",
+   "doradilla": "Doradilla",
+   "malvasia-fina": "Gual",
+   "palomino-fino": "Listán Blanco de Canarias",
+   "listan-negro": "Listán Negro",
+   "listan-prieto": "Listán Prieto",
+   "malvasia-dubrovacka": "Malvasía Aromatica",
+   "malvasia-volcanica": "Malvasía Volcánica",
+   "merlot-noir": "Merlot",
+   "muscat-of-alexandria": "Moscatel de Alejandria",
+   "pedro-ximenez": "Pedro Ximénez",
+   "pinot-noir": "Pinot Noir",
+   "ruby-cabernet": "Ruby Cabernet",
+   "sabro": "Sabro",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "vijariego-blanco": "Vijariego Blanco",
+   "vijariego-negro": "Vijariego Negro",
+   "mollar-cano": "Negramoll"
+  },
+  "principal": [
+   "bermejuela",
+   "vijariego-blanco",
+   "beba",
+   "sabro",
+   "muscat-of-alexandria",
+   "malvasia-volcanica",
+   "malvasia-dubrovacka",
+   "listan-negro",
+   "malvasia-fina",
+   "doradilla",
+   "tinto-cao"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Aerated Semi-Sparkling Wine",
+   "Liqueur Wine",
+   "Quality Sparkling Wine",
+   "Wine",
+   "Wine Of Overripe Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 74.0,
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 400.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -16.68072,
+   28.29243
+  ],
+  "bbox": [
+   -18.01818,
+   27.77969,
+   -13.52056,
+   29.09516
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 84 municipalities placed from the product specification's list (3 names could not be placed). This is a marker, not the boundary.",
+  "photo_note": "The photo shows the land around one point in this area, not all of it."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Bastardo Negro",
+     "Forastera Blanca",
+     "Moscatel Negro",
+     "Tintilla",
+     "Torrontés",
+     "Verdello"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Malvasía Rosada"
+    ],
+    "why": "The name fits a variety in VIVC, but its berry colour differs from the colour the rules give."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vino de aguja gasificado"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-23; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Minimum planting density",
+    "why": "400 vines per hectare is far below most European rules. Shown as the specification gives it."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

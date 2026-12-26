@@ -1,0 +1,82 @@
+{
+ "id": "de-grossraschener-see",
+ "name": {
+  "local": "Großräschener See"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-DE-02660",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2023-10-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-DE-02660 — Großräschener See",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 19251"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   14.0,
+   51.58306
+  ],
+  "bbox": [
+   13.94,
+   51.52306,
+   14.06,
+   51.64306
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Gro%C3%9Fr%C3%A4schen",
+    "title": "Großräschen",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at Großräschen. Position approximate, no defined boundary in the data."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "The EU register (eAmbrosia) holds no single document or product specification file for this name, and the national copy of the rules could not be reached from here."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2023-10-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

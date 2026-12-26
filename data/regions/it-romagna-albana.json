@@ -1,0 +1,204 @@
+{
+ "id": "it-romagna-albana",
+ "name": {
+  "local": "Romagna Albana"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0285",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0285 — Romagna Albana",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3641"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-romagna-albana.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.79331,
+   44.289
+  ],
+  "bbox": [
+   11.40222,
+   44.00933,
+   12.4451,
+   44.56854
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "albana-bianca"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Emilia-Romagna in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0285",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0285_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "albana-bianca"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0285",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0285_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica 1. I vini di cui all’art. 1 devono essere ottenuti dalle uve di vigneti aventi in ambito aziendale la seguente composizione ampelografica: - Albana: minimo 95%; - possono concorrere, fino ad un massimo del 5%, altri vitigni a bacca bianca idonei alla coltivazione per la regione Emilia Romagna.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 70.0,
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 1500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Dry Romagna Albana is straw yellow, turning golden in aged wines. The nose is composed and delicate and comes from the grape. The taste is dry, a little tannic, warm and harmonious, with floral notes that may be more or less marked. Total alcohol is at least 12%, dry extract without sugar at least 16 g/L and total acidity at least 4.5 g/L.\n\nMedium-sweet Romagna Albana (amabile) has much the same character, except for the taste. Some sugar is left in the wine, which makes it pleasantly medium-sweet.",
+   "original": "Romagna Albana secco (asciutto) Breve descrizione testuale Il vino Romagna Albana tipo secco ha un colore giallo paglierino che tende al dorato nei prodotti invecchiati, un composto e delicato odore derivato dal vitigno ed un sapore secco, un po’ tannico, caldo, armonico che si accompagna a note floreali, più o meno marcate. titolo alcolometrico volumico totale minimo: 12,00% vol estratto non riduttore minimo: 16 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Romagna Albana amabile Breve descrizione testuale Il vino Romagna Albana tipo amabile presenta di massima le stesse caratteristiche organolettiche della tipologia secco, ad eccezione del sapore che, per una certa presenza di zuccheri residui, è gradevolmente amabile. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0285",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0285_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "It is not certain that the Romans brought Albana to Romagna, but this is its best home in Italy and almost its only one. In 1300 Pier Crescenzi named the places in Romagna where Albana did best. In the early 1900s the Royal Laboratory of Agricultural Chemistry in Forlì marked the hills of Bologna, Forlì-Cesena and Ravenna as its ideal area.\n\nLater studies confirmed that Albana shows its best scents and flavours on the soils of the “vena dello Spungone”. This rock formation runs from around Faenza to around Cesena and is the first rise that can be seen from the Via Emilia.",
+   "original": "Romagna Albana Non è accertato se l'Albana sia stata effettivamente introdotta in Romagna dai Romani, però ha trovato in questa area la massima, e quasi unica, zona di elezione in Italia. Nel 1300 Pier Crescenzi individuò nella Romagna le località in cui l’Albana dava i prodotti migliori, nel primo 1900 il Regio Laboratorio di Chimica Agraria di Forlì delineò nelle colline di Bologna, Forlì-Cesena e Ravenna l’areale ideale per l’Albana. Studi successivi hanno confermato che l’Albana esprime al meglio le potenzialità organolettiche se coltivata sui suoli della “vena dello Spungone”, una formazione geologica che si estende dal Faentino al Cesenate ed è il primo rilievo visibile dalla Via Emilia.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0285",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0285_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

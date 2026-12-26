@@ -1,0 +1,97 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "San Joaquin",
+   "Stanislaus"
+  ],
+  "label": "San Joaquin and Stanislaus counties"
+ },
+ "year": 2025,
+ "total_ha": 26839,
+ "grapes": [
+  {
+   "name": "Zinfandel",
+   "colour": "red",
+   "pct": 20.1,
+   "ha": 5389,
+   "id": "primitivo"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 18.0,
+   "ha": 4825,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 17.9,
+   "ha": 4803,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 9.9,
+   "ha": 2659,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Pinot Gris",
+   "colour": "white",
+   "pct": 7.2,
+   "ha": 1937,
+   "id": "pinot-gris"
+  },
+  {
+   "name": "Pinot Noir",
+   "colour": "red",
+   "pct": 4.5,
+   "ha": 1205,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Petite Sirah",
+   "colour": "red",
+   "pct": 3.7,
+   "ha": 998,
+   "id": "durif"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 3.4,
+   "ha": 907,
+   "id": "sauvignon-blanc"
+  }
+ ],
+ "other_pct": 15.3,
+ "colours": {
+  "red": 66.0,
+  "white": 34.0
+ },
+ "note": "Share of wine-grape area planted in San Joaquin and Stanislaus counties in 2025. Published per county, so this describes these counties as a whole, not only Tracy Hills. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-tracy-hills"
+}

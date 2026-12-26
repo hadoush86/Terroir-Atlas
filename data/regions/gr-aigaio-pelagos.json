@@ -1,0 +1,284 @@
+{
+ "id": "gr-aigaio-pelagos",
+ "name": {
+  "local": "Αιγαίο Πέλαγος",
+  "translit": "Aigaio Pelagos"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1602",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1602 — Αιγαίο Πέλαγος",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7522"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-blancs",
+   "mavrothiriko",
+   "mavrotragano",
+   "gaidouria",
+   "aidani-mavro",
+   "sauvignon-blanc",
+   "merlot-noir",
+   "monastrell",
+   "aidani-aspro",
+   "chardonnay-blanc",
+   "limnio",
+   "syrah",
+   "carignan-noir",
+   "tempranillo-tinto",
+   "kotsifali",
+   "athiri-lefko-kotinis",
+   "katsano",
+   "cinsaut",
+   "platania",
+   "trebbiano-toscano",
+   "mandilaria",
+   "malagouzia",
+   "monemvassia",
+   "garnacha-tinta"
+  ],
+  "unresolved": [
+   {
+    "name": "Αναλυτικά χαρακτηριστικά",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Οργανοληπτικά χαρακτηριστικά",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Voidomatis",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Begleri",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Fokiano",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Agianiotiko",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Mandilaria Aspri",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Asprouda Santorinis",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Kritiko",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Avgoustiatis",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Potamisi",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Chidiriotiko",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Chiotiko Krassero",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1602",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1602_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1602",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1602_sd0.txt."
+  },
+  "spec_names": {
+   "monemvassia": "Monemvasia",
+   "garnacha-tinta": "Grenache Rouge",
+   "mandilaria": "Vaftra"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-aigaio-pelagos.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   26.81873,
+   37.71939
+  ],
+  "bbox": [
+   24.10216,
+   35.34181,
+   29.6502,
+   40.03423
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR42 Notio Aigaio, GR41 Voreio Aigaio). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1602",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1602_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry, medium sweet and sweet white, red and rosé wines. There are also sparkling white and rosé, semi-sparkling white and rosé, sun-dried white and red and liqueur white and red wines.\n\nThe white wines must hold at least 11% alcohol. Sugar by style: dry up to 9 g/L; medium dry 4.5 to 17.5 g/L; medium sweet 12.5 to 45 g/L.\n\nThe grapes must give a natural alcohol of at least 10%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος:10.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος:10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g /l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L *** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/ l ): Ελάχιστη 12,5 -Μέγιστη 45 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1602",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1602_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The text walks through the historic vineyards of the Aegean islands, from north to south.\n\nLemnos has grown the Lemnian vine, today's Limnio, since antiquity. Under Ottoman rule the island became known for Muscat of Alexandria and dessert wines. Lesbos had a fragrant dark sweet wine that rivalled that of Chios for centuries. Little wine is made there now.\n\nChios made Ariousian wine, for most tasters of the time the best Greek wine of antiquity. Growing died out after the Ottomans burned the island and its people left, but new vineyards have been planted recently.\n\nSamos has been known for wine since antiquity, and above all since Byzantine times. Its sweet wine from white Muscat is among the most famous in Greece, and its terraces still show how the ancient Aegean vineyards worked. Neighbouring Ikaria made Pramnian wine, a dry red that Homer names as a favourite of the Greeks.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Ξεκινώντας από το βορρά, αφετηρία για τους ιστορικούς αμπελώνες νησιών Αιγαίου αποτελεί ο αμπελώνας στη Λήμνο. Με ομηρικές αναφορές για το εμπόριο του κρασιού, στη Λήμνο καλλιεργείτο από την αρχαιότητα η λημνία άμπελος, όπως και σήμερα, με το όνομα λημνιό, τόσο σε αυτό το νησί, όσο και στον αμπελώνα στη Βόρεια Ελλάδα. Από την Τουρκοκρατία, το νησί ταυτίστηκε με την καλλιέργεια του μοσχάτου Αλεξανδρείας και την παραγωγή επιδόρπιων κρασιών. Στη Λέσβο (Μυτιλήνη), ο ομώνυμος ευωδιαστός μαύρος γλυκός οίνος, συναγωνιζόταν σε ποιότητα και φήμη αυτόν της Χίου. Το κρασί αυτό διέπρεψε εμπορικά για πολλούς αιώνες. Σήμερα, η οινοπαραγωγή του νησιού είναι ελάχιστη, σε αντίθεση με την παραγωγή του φημισμένου ούζου του. Στη Χίο παραγόταν ο Αριούσιος οίνος, ο πιο ονομαστός και –για τους περισσότερους γευσιγνώστες της εποχής– ο καλύτερος ελληνικός οίνος της αρχαιότητας, αλλά και των επόμενων αιώνων. Στη Χίο η αμπελοκαλλιέργεια «έσβησε» με το κάψιμο του νησιού από τους Τούρκους και την κατοπινή μετανάστευση των κατοίκων της. Ωστόσο, πολύ πρόσφατα άρχισε μια προσπάθεια με νέες φυτεύσεις αμπελώνων. Στον αμπελώνα στη Σάμο παραγόταν από την αρχαιότητα ονομαστός οίνος. Η μεγάλη όμως οινική άνθηση παρουσιάστηκε στη Βυζαντινή εποχή και από τότε είναι διαρκής. Το καταπληκτικό γλυκό κρασί της Σάμου, από μοσχάτο άσπρο, αποτελούσε ένα από τα πιο διάσημα ελληνικά κρασιά, με έντονη παρουσία στο εξωτερικό, ακόμη και στις δύσκολες στιγμές του ελληνικού αμπελώνα. Ο αμπελώνας της Σάμου είναι ένα ζωντανό παράδειγμα των αρχαίων αμπελότοπων του Αιγαίου πελάγους, που τα φυτά καλλιεργούνταν σε πεζούλες, χρησιμοποιώντας μοναδικές αμπελουργικές πρακτικές. Στη γειτονική Ικαρία παραγόταν ο περίφημος Πράμνιος οίνος, ερυθρός ξηρός, που αναφέρει ο Όμηρος σαν τον αγαπημένο των Ελλήνων. Τον είχαν άλλωστε πάρει μαζί τους στην Τροία και τον διακινούσαν σε όλο το βόρειο Αιγαίο. Για πολλούς αιώνες, ο Πράμνιος οίνος ήταν δημοφιλέστατος. Με την πάροδο του χρόνου άρχισε να θεωρείται τύπος κρασιού και να παράγεται και σε άλλες περιοχές, παρόλο που το όνομά του ήταν τοπωνύμιο της Ικαρίας. Φτάνοντας στις Κυκλάδες, παντού σχεδόν συναντώνται οι ιστορικοί αμπελώνες νησιών Αιγαίου. Ο αμπελώνας στην Πάρο, αλλά και στη Νάξο, την Αμοργό, την Κέα (Τζια) και τη Σύρο, είχαν φήμη από την αρχαιότητα. Σε ορισμένες δε ιστορικές περιόδους, όπως στη Βενετοκρατία, παρουσίασαν ιδιαίτερη άνθηση. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1602",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1602_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Αναλυτικά χαρακτηριστικά",
+     "Οργανοληπτικά χαρακτηριστικά",
+     "Voidomatis",
+     "Begleri",
+     "Fokiano",
+     "Agianiotiko",
+     "Mandilaria Aspri",
+     "Asprouda Santorinis",
+     "Kritiko",
+     "Avgoustiatis",
+     "Potamisi",
+     "Chidiriotiko",
+     "Chiotiko Krassero"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Οίνος λικέρ",
+     "Αφρώδης οίνος",
+     "Ημιαφρώδης οίνος",
+     "Οίνος από λιαστά σταφύλια"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Sparkling wine",
+   "Semi-sparkling wine",
+   "Liqueur wine",
+   "Wine from raisined grapes"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός, ημίξηρος, ημίγλυκος και γλυκός | Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός | Οίνος Ερυθρωπός ξηρός, ημίξηρος ημίγλυκος και γλυκός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11322",
+   "title": "Single document PGI-GR-A1602",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

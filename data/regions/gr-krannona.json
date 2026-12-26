@@ -1,0 +1,178 @@
+{
+ "id": "gr-krannona",
+ "name": {
+  "local": "Κραννώνα",
+  "translit": "Krannona"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0142",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-04-28"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0142 — Κραννώνα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5341"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "merlot-noir",
+   "syrah"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0142",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0142_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0142",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0142_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-krannona.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.35,
+   39.517
+  ],
+  "bbox": [
+   22.23311,
+   39.42683,
+   22.46689,
+   39.60717
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR142 Larisa). The demarcated area lies within them and can be smaller. The pin stands on Krannonas, the village the area is named after.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Krannonas",
+    "title": "Krannonas",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0142",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0142_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry white and red wines.\n\nDry white: at least 11.5% alcohol and up to 9 g/L of sugar. Dry red: at least 12% alcohol.\n\nThe grapes must give a natural alcohol of at least 10%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 mg/L.\n\nThe taste is balanced, with a rich body, complex flavours and fresh acidity.",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0 % Vol -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου: 200 mg/L *όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Χρώμα χρυσοπράσινο φωτεινό και χρυσό λαμπερό όταν ο οίνος έχει παλαιώσει. Άρωμα αναπτυγμένο και σύνθετο, τυπικό των ποικιλιών από τις οποίες παράγεται. Ισορροπημένη γεύση με πλούσιο σώμα, γευστική πολυπλοκότητα και δροσερή οξύτητα. Οίνος ερυθρός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 12,0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 12,0% Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0142",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0142_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The main vineyards lie on the Vounaina plateau, from 300 to 370 m. The land is uneven, but slopes do not pass 10%. Soils are of medium texture, mostly loamy sand and clay loam, neutral and well drained.\n\nThe lowest temperature of the year is 3°C, in January, and the mean high in July and August 29°C, when some irrigation is needed. Winters are mild, with the expected rain, and summers hot and dry.\n\nOld texts speak of vines in Thessaly since Byzantine times. Many refugees from Asia Minor settled around Krannonas and told of its vineyards. With little water, people chose crops that need little of it. Phylloxera led to vines being pulled out in the 20th century, and the Krannonas name was created to revive the wine tradition.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Παλαιές γραπτές αναφορές μαρτυρούνε την ιστορία του αμπελιού από τους βυζαντινούς χρόνους στη περιοχή της Θεσσαλίας. Ιδιαίτερα στην περιοχή του Κραννώνα , όπου μετά τη Μικρασιατική καταστροφή βρήκανε τόπο διαμονής πολλοί πρόσφυγες, οι οποίοι μαρτυρούνε την ύπαρξη αμπελώνων, και τη σημαντική θέση της παραγωγής αυτών στην οικονομία της Θεσσαλίας. Τα δεδομένα της περιοχής άλλωστε κατευθύνανε τους κατοίκους σε καλλιέργειες που να μην δημιουργούνε μεγάλες απαιτήσεις σε νερό. Όπως και σε άλλες περιοχές, η φυλλοξήρα του 20 ου αιώνα δυστυχώς οδήγησε σε εκριζώσεις των αμπελώνων. Ο νομοθέτης αναγνωρίζοντας στην περιοχή του Κραννώνα τα εδάφη που είναι εξαιρετικά για αμπελοκαλλιέργεια, πλούσια σε οργανική ουσία καθώς και το ιδιαίτερο ανάγλυφο των μικρών λόφων, χάρισε την ένδειξη Τοπικός Οίνος Κραννώνος, με σκοπό την αναβίωση της οινικής παράδοσης, της προστασίας αυτής, δημιουργώντας προιόντα ποιότητας. Συνέβαλλε έτσι και στην προστασία του περιβάλλοντος και του εν γένει οικοσυστήματος της περιοχής αλλά και της οικονομίας της περιοχής. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Η κύρια αμπελουργική ζώνη τοποθετείται γεωγραφικά στο υψίπεδο των Βουναίνων, σε υψόμετρο από 300-370 m. Το ανάγλυφο είναι έντονο χωρίς οι κλίσεις στην περιοχή να ξεπερνούν το 10 %. Τα εδάφη των αμπελώνων είναι μέσης σύστασης, κυρίως πηλοαμμώδη και αργιλοπηλώδη, με καλή στράγγιση. Το PH του εδάφους είναι ουδέτερο. Η ελάχιστη θερμοκρασία του έτους είναι 3 º C τον Ιανουάριο και 29 º C η μέση μέγιστη τον Ιούλιο και τον Αύγουστο. Εκείνη την περίοδο υπάρχει ανάγκη ελεγχόμενης άρδευσης. Η περιοχή χαρακτηρίζεται από ήπιο χειμώνα με τις αναμενόμενες βροχοπτώσεις για την εποχή και με έντονες ξηροθερμικές συνθήκες το καλοκαίρι. Λεπτομέρειες του προϊόντος: Ο συνδυασμός αυτών των κλιματικών συνθηκών, με την ποικιλία των εδαφών της περιοχής, τις καλλιεργούμενες ποικιλίες αμπέλου, τις εφαρμοζόμενες καλλιεργητικές φροντίδες της αμπέλου και τις οινοποιητικές τεχνικές, συμβάλουν στα ποιοτικά χαρακτηριστικά των οίνων Π.Γ.Ε. Κραννώνα. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0142",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0142_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-04-28; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος ερυθρός ξηρός | Οίνος λευκός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10521",
+   "title": "Single document PGI-GR-A0142",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

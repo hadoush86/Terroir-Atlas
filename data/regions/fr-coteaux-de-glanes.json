@@ -1,0 +1,190 @@
+{
+ "id": "fr-coteaux-de-glanes",
+ "name": {
+  "local": "Coteaux de Glanes"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1216",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1216 — Coteaux de Glanes",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7903"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cot",
+   "viognier",
+   "chardonnay-blanc",
+   "valdiguie",
+   "chenin-blanc",
+   "segalin",
+   "castets",
+   "jurancon-noir",
+   "gamay-noir",
+   "fer",
+   "gamay-teinturier-de-chaudenay",
+   "abouriou",
+   "sauvignon-blanc",
+   "gamay-teinturier-de-bouze",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "merille",
+   "semillon",
+   "cabernet-franc",
+   "mauzac-blanc"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1216",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1216_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1216",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1216_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-coteaux-de-glanes.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   1.66599,
+   44.62419
+  ],
+  "bbox": [
+   0.98151,
+   44.20334,
+   2.21121,
+   45.04667
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR625 Lot). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1216",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1216_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Coteaux de Glanes covers still red, rosé and white wines. Actual alcohol is at least 10%. Reds must finish malolactic fermentation before sale, except “primeur” or “nouveau” wines.\n\nAt bottling, volatile acidity is at most 12.24 milliequivalents per litre in whites and rosés with less than 20 g/L of sugar, and 15.29 in reds and in sweeter whites and rosés. Whites and rosés hold at most 175 mg/L of sulphur dioxide with less than 5 g/L of sugar, and 200 mg/L with more. The limit for total alcohol is that of EU law.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Coteaux de Glanes » est réservée aux vins tranquilles rouges, rosés et blancs. Les vins présentent un titre alcoométrique volumique acquis minimum de 10 % vol. pour les vins rouges, rosés et blancs. Au stade du conditionnement, les vins présentent une teneur en acidité volatile maximale de : -15.29 meq/l (0,75g/l en acide sulfurique) pour les vins rouges, quelle que soit leur teneur en sucres résiduels, et pour les vins blancs et rosés contenant plus de 20 g/l de sucres résiduels (glucose + fructose) ; -12.24 meq/l (0.60g/l en acide sulfurique) pour les vins blancs et rosés contenant moins de 20 g/l de sucres résiduels (glucose + fructose). Au stade du conditionnement, les vins présentent une teneur en anhydride sulfureux maximale de : -175 mg/l pour les vins blancs et rosés contenant moins de 5 g/l de sucres résiduels (glucose + fructose) ; -200 mg/l pour les vins blancs et rosés contenant plus de 5 g/l de sucres résiduels (glucose + fructose). A l’exception des vins revendiquant les mentions «primeur» ou «nouveau», les vins rouges bénéficiant de l’indication géographique protégée « Coteaux de Glanes » doivent avoir terminé leur fermentation malolactique au stade de la mise à la consommation. Le titre alcoométrique volumique total maximum des vins est fixé par la règlementation communautaire. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1216",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1216_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is 7 communes in the north-east of the Lot, where the limestone plateaus of Quercy meet the first slopes of the Massif Central. The Cère, the Mamoul and the Bave, which feed the Dordogne, have cut the plateaus into steep, broken hills.\n\nVines stand high on well-exposed slopes, on clay and limestone that drains well, among walnut orchards, meadows and oak woods.\n\nThe climate is Atlantic with continental and Mediterranean touches. Winters are cold because the Massif Central is near. Spring brings warmth and more rain, summer is hot and sunny, and early autumn is mild and bright.\n\nBenedictine monks of the abbey of Beaulieu-sur-Dordogne, founded in 855, probably planted the first vines. The wine was sold in nearby Auvergne: at the end of the 19th century the poet Arsène Vermenouze described ox carts climbing back to the mountains loaded with barrels. Pilgrims on the way to Santiago passed here too. Phylloxera then destroyed much of the vineyard.",
+   "original": "Informations détaillées sur la zone géographique: La zone géographique de l’indication géographique protégée « Coteaux de Glanes » est réservée à sept communes du nord-est du département du Lot, dans le sud-ouest de la France. Le vignoble des Coteaux de Glanes se situe aux confins nord-est du Haut-Quercy, où les grands causses calcaires du secondaire viennent buter sur les terrains primaires des premiers contreforts du Massif Central (le Ségala). Le réseau hydrographique secondaire lié aux affluents de la Dordogne que sont la Cère, le Mamoul et la Bave, a disséqué les causses jurassiques en coteaux accidentés au relief contrasté. Les parcelles de vigne sont implantées sur le haut des coteaux bien exposés, présentant un sol argilo-calcaire bien drainé. Les vergers de noyers, les prairies et les bois de chênes ponctuent le paysage. Le climat est de type atlantique, avec des influences continentales et méditerranéennes. Globalement, les hivers sont froids, marqués par l’influence continentale due à la proximité du Massif Central. Le printemps présente une nette élévation des températures et de la pluviométrie. L’été est caractérisé par un ensoleillement important et des températures élevées. Le début de l’automne est doux et ensoleillé. Informations détaillées sur le produit: La vigne a été implantée dans la région de Glanes vraisemblablement par les moines bénédictins de l’Abbaye de Beaulieu-sur-Dordogne, fondée en 855 sur l’autre rive de la vallée de la Dordogne. Il n’existe pas d’écrits, mais la mémoire populaire parle de la vigne en tant que monoculture pendant plusieurs siècles. Le vignoble des Coteaux de Glanes se situe dans une frange de vignobles qui allait de la basse Corrèze au nord de l’Aveyron. De par leur situation géographique, ces zones de production commercialisaient traditionnellement le vin en Auvergne, région toute proche. Vers la fin du XIXème siècle, Arsène Vermenouze, poète cantalou, évoque les Auvergnats des environs d’Aurillac et de leurs voisins Ségalins qui repartaient vers « la montagne » avec des cargaisons de barriques sur des chars tirés par des bœufs salers. Ainsi, la réputation des vins de Glanes est liée à la proximité des montagnes auvergnates ainsi qu’au passage des pèlerins de Saint-Jacques de Compostelle se rendant à Rocamadour ou à Conques. L’arrivée du phylloxera à la fin du XIXème siècle décime le vignoble en grande partie et génère un important exode rural. La culture de la vigne se perpétue tant bien que mal sur la région, entravée par les deux guerres mondiales. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1216",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1216_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1978-03-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles rouges, rosés et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1216",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

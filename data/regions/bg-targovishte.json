@@ -1,0 +1,249 @@
+{
+ "id": "bg-targovishte",
+ "name": {
+  "local": "Търговище",
+  "translit": "Targovishte"
+ },
+ "country": "BG",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BG-A1439",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BG-A1439 — Търговище",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6381"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/bg/bg-targovishte.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   26.55989,
+   43.28432
+  ],
+  "bbox": [
+   26.3258,
+   43.07262,
+   26.80183,
+   43.49552
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "colombard",
+   "cot",
+   "dimyat",
+   "feteasca-alba",
+   "garnacha-tinta",
+   "merlot-noir",
+   "misket-varnenski",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "pamid",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "rkatsiteli",
+   "roussanne",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "verdot-petit",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-BG-A1439",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BG-A1439_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "chardonnay-blanc": "Chardonnay",
+   "chenin-blanc": "Chenin Blanc",
+   "colombard": "Colombard",
+   "cot": "Cot",
+   "dimyat": "Dimiat",
+   "feteasca-alba": "Fetyaska Alba",
+   "garnacha-tinta": "Grenache",
+   "merlot-noir": "Merlot",
+   "misket-varnenski": "Misket Varnenski",
+   "muscat-ottonel": "Muscat Ottonel",
+   "pamid": "Pamid",
+   "verdot-petit": "Petit Verdot",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling",
+   "rkatsiteli": "Rkatsiteli",
+   "roussanne": "Roussanne",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "muscat-a-petits-grains-blancs": "Tamyanka",
+   "savagnin-blanc": "Traminer",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "savagnin-blanc",
+   "chardonnay-blanc",
+   "muscat-ottonel",
+   "dimyat",
+   "rkatsiteli",
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "pamid"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-BG-A1439",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BG-A1439_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 1112.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Whites are strongly scented, with flowers and fruit that carry on into a fresh, balanced taste. Reds have black and red forest fruit and spice, full and fruity, with oak and soft tannins.\n\nWhites and rosés need at least 10.5% alcohol, 4 g/L of total acidity and 16 g/L of extract without sugar. Volatile acidity is at most 13.3 meq/L and total sulphur dioxide at most 200 mg/L.\n\nReds need at least 11.5% alcohol, 4 g/L of total acidity and 20 g/L of extract without sugar. Volatile acidity is at most 15 meq/L and total sulphur dioxide at most 150 mg/L. For Cabernet Sauvignon the document gives 200 mg/L of sulphur dioxide and 16 g/L of extract instead. For Pamid, a light red, 10.5% alcohol is enough.\n\nThe wines are dry: residual sugar is at most 4 g/L, or 9 g/L if total acidity is no more than 2 g/L below it.\n\nSauvignon Blanc: light straw with green tints. Tropical fruit, freshly cut grass and fig, fresh, full and mineral.\n\nRkatsiteli: straw with green tints. Pear and peach, full, fresh and soft.\n\nMuscat Ottonel: straw yellow. Yellow and white fruit, white flowers and wild herbs, fresh, full and mineral.\n\nChardonnay: gold with green tints. Apricot, pineapple, acacia honey, butter and vanilla, juicy and full, with oak.\n\nTraminer: light straw with green tints. Rose, mango, lychee, grapefruit, violet and geranium, fresh and full.\n\nDimyat: yellow with green tints. Peach and apricot, fresh, with gentle oak.\n\nItalian Riesling (Welschriesling): greenish gold. Green apple, quince and white flowers, full, with sweet fruit, freshness and minerals.\n\nRiesling: light straw with a green tint. Apple, peach and apricot, fresh, with minerals, honey and wild herbs.\n\nPinot Gris: straw with gold tints. Quince, honey and a little spice, balanced, with apple and pear.\n\nViognier: pale gold with green tints. Flowers, jasmine and peach, with citrus.\n\nTamyanka: gold with a green tint. Muscat and incense scent with flowers, orchard fruit and acacia honey, gentle.\n\nVarnenski Misket: pale yellow with a green tint. Muscat scent with green apple, herbs and wormwood, gentle and fresh.\n\nFetească Albă: amber gold with light green tints. Gooseberry, fig, white peach, wax and flowers, lasting and full.\n\nChenin Blanc: amber gold with green tints. Dried fruit, herbs, resin, orange peel, tea and spice.\n\nRoussanne: lemon yellow. Apple, citrus and herbal tea, balanced, fresh and mineral.\n\nColombard: pale yellow to gold. Apple, apricot and orange, fresh and light, ending on white currant.\n\nRosé: bright raspberry. Forest fruit, cinnamon and cardamom, soft and fruity.\n\nCabernet Sauvignon: deep ruby red. Blackcurrant, mint, red pepper, smoke and dried mushroom, full, with soft tannins.\n\nMerlot: deep garnet red. Red fruit, chocolate, cinnamon, smoke and nuts, full, with oak and soft tannins.\n\nPinot Noir: cherry red. Tobacco, dried fruit, mint and chocolate, velvety, with a fruity finish.\n\nPamid: light red. Red forest fruit, light, smooth and fresh.\n\nCarmenère: deep ruby red. Blueberry, black pepper and red pepper, full, with velvety tannins.\n\nPetit Verdot: ruby red. Flowers, spice and smoke, with soft tannins, earth and light smoke.\n\nMalbec: dark red to purple. Violet, cherry, plum and chocolate, with fine tannins and a velvety feel.\n\nCabernet Franc: strong cherry red. Blackcurrant, blueberry, black pepper and roasted meat, with soft tannins.\n\nGrenache: dense ruby. Ripe fruit and sweet spice, round, with strawberry, blackberry, plum, leather and vanilla.",
+   "original": "Совиньон блан Аналитични характеристики: •действително алкохолно съдържание: минимум 10,5 об. %; •общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина: не повече от 13.3 meq; •общ серен диоксид: не повече от 200 mg/l; •беззахарен екстракт: минимум 16 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. Допуска се незначителна утайка от багрилна материя, възникнала в следствие продължително стареене в бутилки; •Цвят: светло-сламен със зелени нюанси; •Аромат и вкус: аромат на тропически плодове, прясно окосена трева и смокиня, вкусът е плодов, свеж, плътен и с минералност. Ркацители Аналитични характеристики: •действително алкохолно съдържание: минимум 10,5 об. %; •общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина: не повече от 13.3 meq; •общ серен диоксид: не повече от 200 mg/l; •беззахарен екстракт: минимум 16 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. …",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A1439",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A1439_sd0.txt. Summed up in English for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The vineyards of the places listed below are in north-east Bulgaria. Most lie in the foothills below the northern slopes of the Preslav mountain, the rest in the hilly Danube plain. The land is hilly, at 220 to 520 m. The climate is moderate continental, with a hot summer and a cold winter.\n\nOver the growing season, days above 10°C add up to 3,500°C of warmth. The hottest month averages 22°C. Some 600 mm of rain falls a year. The soils are dark grey forest soils and leached black earth.\n\nThe hills, the nearby slopes of the Preslav mountain and the Razgrad and Antonovo heights shape the local climate.\n\nThe area covers land in Ovcharovo, Kralevo, Dalgach, Pevets, Strazha, Ruets, Krashno, Vardun, Zdravets and Loznitsa.",
+   "original": "Търговище Данни за географския район Лозовите насаждения в землищата на с. Овчарово, с. Кралево, с. Дългач, с. Певец, с. Стража, с. Руец, с. Кръшно, с. Вардун, и с. Здравец и гр. Лозница попадат в Североизточна България, като в по-голямата си част те са разположени в Предбалкана, в подножието на северните склонове на Преславската планина, а другата част – в Дунавската хълмиста ранина. Характерен е хълмистия релеф, като надморската височина е между 220 и 520 m. Климатът е умерено-континентален, с горещо лято и студена зима. Общата температурна сума за периода със средни дневни температури над 10 ºС (април-октомври) е около 3500 ºC. Средно-дневната температура на най-топлия месец е 22.0 ºC. Средната годишна сума на валежите е 600 mm. Почвените типове са; тъмносиви горски почви неерозирани или слабо ерозирани тежко песъчливо-глинести и оподзолени черноземни почви неерозирани или слабо ерозирани, средно песъчливо-глинести. Данни за продукта Белите вина са силно ароматни, с комплекс от цветисти и плодови аромати, вкусово са свежи, хармонични, балансирани, като ароматите продължават и във вкуса. Червените вина са с плодови аромати на черни и червени горски плодове с нюанси на подправки, вкусът е плътен, балансиран, плодов, с дъб и меки танини. Причинна взаимовръзка Умерено-континенталният климат на района, предимно хълмистия характер на релефа, близостта на склоновете на Преславската планина, Разградските и Антоновските височини, оформят специфичен микроклимат. Този микроклимат, в съчетание с благоприятните почвени условия и ограниченията на човешкия фактор, предполага производството на типични за района вина.",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A1439",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A1439_sd0.txt. Summed up in English for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Траминер: Траминер"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Ризлинг италиански: Ризлинг италиански",
+     "Тамянка: Тамянка"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

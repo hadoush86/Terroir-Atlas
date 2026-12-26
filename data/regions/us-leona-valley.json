@@ -1,0 +1,146 @@
+{
+ "id": "us-leona-valley",
+ "name": {
+  "local": "Leona Valley",
+  "en": "Leona Valley"
+ },
+ "country": "US",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.212",
+  "status": "registered",
+  "year_created": {
+   "value": 2008,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.212",
+     "title": "27 CFR § 9.212 Leona Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2008-11-28."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.212",
+   "title": "27 CFR § 9.212 Leona Valley",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-leona-valley.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -118.29698,
+   34.61463
+  ],
+  "bbox": [
+   -118.37702,
+   34.5854,
+   -118.21789,
+   34.6522
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) From the beginning point on the Ritter Ridge map at the intersection of Elizabeth Lake Pine Canyon Road and the section 23 east boundary line, T6N, R13W, proceed straight south along the section 23 east boundary line approximately 0.1 mile to its intersection with the 3,000-foot elevation line, T6N, R13W; then (2) Proceed west along the 3,000-foot elevation line to its intersection with the section 23 west boundary line, T6N, R13W; then (3) Proceed south along the section 23 west boundary line to the southwest corner of section 23 at the 3,616-foot marked elevation point, T6N, R13W; then (4) Proceed west along the section 22 south boundary line, crossing onto the Sleepy Valley map, and continuing along the section 21 south boundary line, crossing over Pine Creek, to its intersection with the 3,400-foot elevation line, T6N, R13W; then (5) Proceed west along the 3,400-foot elevation line to its intersection with the section 19 south boundary line and Bouquet Canyon Road, T6N, R13W; then (6) Proceed straight west along the section 19 south boundary line to its intersection with the 3,560-foot elevation line, an unimproved road, and a power transmission line, north of Lincoln Crest, T6N, R13W; then (7) Proceed northeast along the 3,560-foot elevation line across section 19 to its east boundary line, T6N, R13W; then (8) Proceed in a straight line north-northwest approximately 0.25 mile to its intersection with a trail and the 3,800-foot elevation line, T6N, R13W; then (9) Proceed northwest along the meandering 3,800-foot elevation line through section 19 to its intersection with the section 13 southeast corner, T6N, R14W; then (10) Proceed straight west, followed by straight north, along the marked Angeles National Forest border to the section 11 southeast corner; then (11) Proceed straight north along the section 11 east boundary line to its intersection with the 3,400-foot elevation line south of an unimproved road, T6N, R14W; then (12) Proceed generally northwest along the 3,400-foot elevation line through section 11, crossing onto the Del Sur map, to its intersection with the section 3 southeast corner, T6N, R14W; then (13) Proceed straight west to the section 4 southeast corner, T6N, R14W; then (14) Proceed straight north along the section 4 east boundary line approximately 0.05 mile to its intersection with the 3,600-foot elevation line, T6N, R14W; then (15) Proceed northwest along the 3,600-foot elevation line, through section 4 and crossing onto the Lake Hughes map, to its intersection with the Angeles National Forest border and the section 4 western boundary line, T6N, R14W; then (16) Proceed straight north along the section 4 western boundary line to its intersection with BM 3402, south of Andrade Corner, T7N, R14W; then (17) Proceed in a line straight northeast, crossing onto the Del Sur map, to its intersection with the marked 3,552-foot elevation point, section 33, T7N, R14W; then (18) Proceed in a line straight east-southeast to its intersection with the marked 3,581-foot elevation point, and continue in a straight line east-southeast to its intersection with the marked 3,637-foot elevation point, T6N, R14W; then (19) Proceed in a line straight northeast to its intersection with the section 2 northwest corner, T6N, R14W; then (20) Proceed straight east along the section 2 north boundary line 0.35 mile to its intersection with the 3,600-foot elevation line, T6N, R14W; then (21) Proceed north and then generally southeast along the 3,600-foot elevation line that runs parallel to and south of the Portal Ridge to the elevation line's intersection with the section 7 east boundary line, T6N, R13W; then (22) Proceed straight south along the section 7 east boundary line, crossing onto the Sleepy Valley map, to its intersection with the 3,400-foot elevation line north of the terminus of 90th Street, T6N, R13W; then (23) Proceed generally east-southeast along the 3,400-foot elevation line that runs north of the San Andreas Rift Zone to its intersection with the section 16 east boundary line, T6N, R13W; then (24) Proceed straight south along the section 16 east boundary line to its intersection with the 3,000-foot elevation line, between Goode Hill Road and Elizabeth Lake Pine Canyon Road, T6N, R13W; then (25) Proceed generally southeast along the 3,000-foot elevation line, crossing onto the Ritter Ridge map, to its intersection with the section 23 east boundary line, north of the intermittent Amargosa Creek and Elizabeth Lake Pine Canyon Road, T6N, R13W; then (26) Proceed straight south along the section 23 east boundary line, returning to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.212",
+     "title": "27 CFR § 9.212 Leona Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

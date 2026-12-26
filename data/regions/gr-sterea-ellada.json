@@ -1,0 +1,246 @@
+{
+ "id": "gr-sterea-ellada",
+ "name": {
+  "local": "Στερεά Ελλάδα",
+  "translit": "Sterea Ellada"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1609",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1609 — Στερεά Ελλάδα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8115"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-blancs",
+   "semillon",
+   "cabernet-franc",
+   "moschofilero",
+   "aglianico",
+   "sauvignon-blanc",
+   "verdicchio-bianco",
+   "merlot-noir",
+   "aidani-aspro",
+   "chardonnay-blanc",
+   "robola",
+   "limnio",
+   "syrah",
+   "carignan-noir",
+   "limniona",
+   "karabraimis",
+   "athiri-lefko-kotinis",
+   "garnacha-blanca",
+   "trebbiano-toscano",
+   "mandilaria",
+   "malagouzia",
+   "monemvassia",
+   "garnacha-tinta",
+   "schioppettino",
+   "mavroudi-arachovis"
+  ],
+  "unresolved": [
+   {
+    "name": "Vradyano",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Mavroudi",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Mouchtaro",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Kontokladi",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Refosco",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1609",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1609_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1609",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1609_sd0.txt."
+  },
+  "spec_names": {
+   "monemvassia": "Monemvasia",
+   "garnacha-tinta": "Grenache Rouge",
+   "schioppettino": "Scioppettino",
+   "mavroudi-arachovis": "Ritino"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-sterea-ellada.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.53193,
+   38.70883
+  ],
+  "bbox": [
+   21.37463,
+   37.9562,
+   24.68185,
+   39.27231
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR24 Sterea Ellada). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1609",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1609_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry, medium sweet and sweet white, red and rosé wines. There are also liqueur white and red wines.\n\nThe white wines must hold at least 11% alcohol. Sugar by style: dry up to 9 g/L; medium dry 4.5 to 17.5 g/L; medium sweet 12.5 to 45 g/L.\n\nThe grapes must give a natural alcohol of at least 10%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Oίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( gr/l ): Μέγιστη 9,0* -Ολική οξύτητα έκφραση σε τρυγικό οξύ ( gr/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ ( gr/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος:10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( gr/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα έκφραση σε τρυγικό οξύ ( gr/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ ( gr /l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L *** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( gr/ l ): Ελάχιστη 12,5 -Μέγιστη 45 -Ολική οξύτητα έκφραση σε τρυγικό οξύ ( gr/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ ( gr/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L. 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1609",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1609_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The old vineyards of Central Greece run on from Thessaly into this region. Here the poet Hesiod drank Bibline wine, made from the Bibline vine that also grew on Pangaion in the north.\n\nFurther south, the vineyards of Attica and Evia have been worked since antiquity and supplied Athens and other places. In recent centuries they built a strong tradition of retsina, wine flavoured with pine resin.\n\nIn the myth, King Ikarios welcomed Dionysus to the Attic town of Ikaria. The god thanked him with a vine and taught him to make wine. From then on, the story says, all the people of Attica learned to grow vines and make wine.\n\nAthens marked the god with country festivals, with the Choes, a feast of cheerful drinking, and with the great City Dionysia.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον (κατηγορία 1) Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Οι ιστορικοί αμπελώνες κεντρικής Ελλάδας βρίσκουν την συνέχεια τους στη Στερεάς Ελλάδας. Ο Ησίοδος έπινε εκεί βίβλινο οίνο, που προερχόταν από κλήματα της βιβλίας αμπέλου, όπως και στο Παγγαίο (ιστορικοί αμπελώνες Βόρειας Ελλάδας). Ακόμα πιο κάτω, στον αμπελώνα στην Αττική (και στην Εύβοια), το αμπέλι καλλιεργείται από την αρχαιότητα και τροφοδοτούσε την Αθήνα και άλλες περιοχές. Τους τελευταίους αιώνες δημιουργήθηκε μεγάλη παράδοση στην παραγωγή ρετσίνας. Όταν, σύμφωνα με τον μύθο, ο θεός του κρασιού Διόνυσος περιπλανώμενος στην Αττική βρέθηκε στην Ικαρία, έγινε δεκτός από τον Ικάριο με πολλές τιμές. Από ευγνωμοσύνη για τη φιλοξενία του άρχοντα ο Διόνυσος του έμαθε την τέχνη της αμπελουργίας και της οινοποιίας. Από τότε όλοι οι κάτοικοι της Αττικής έμαθαν πώς να καλλιεργούν τα αμπέλια και να παράγουν κρασί. Οι Αθηναίοι στον καιρό του Ευριπίδη δεν είχαν χειμωνιάτικες τελετές χρόνο παρά χρόνο, ούτε χορούς στα βουνά, ούτε ωμοφαγίες τους έφτανε να στέλνουν μια πρεσβεία γυναικών για να τους αντιπροσωπεύσει στη διονυσιακή τριετηρίδα. Όσο ξέρουμε, τα δικά τους διονυσιακά πανηγύρια ήταν πολύ διαφορετικά: ευκαιρίες για κάτι παλαιικές αγροτικές γητειές, όπως στα “κατ' αγρούς Διονύσια”· είτε για ευλαβικό και φαιδρό μεθύσι, όπως στους “Χόες”· είτε για επίδειξη του πολιτικού και πολιτιστικού μεγαλείου της Αθήνας, όπως στα “εv άστει Διονύσια”. Ο Πειραιάς στην αρχαιότητα, όπως και σήμερα, ήταν κυρίως εισαγωγικό λιμάνι, με μεγάλη ναυτιλιακή και εμπορευματική κίνηση, ιδιαίτερα από τον Οκτώβριο έως τον Απρίλιο, που οι καιρικές συνθήκες διευκόλυναν τα ταξίδια των ιστιοφόρων. Το μεγαλύτερο μέρος των φορτίων προερχόταν από τα λιμάνια της Μεσογείου και της Μαύρης Θάλασσας και ιδιαίτερα της Σκυθίας. από την οποία εισάγονταν σιτηρά. Το εξαγωγικό εμπόριο ήταν περιορισμένο, με φορτώσεις ορισμένων προϊόντων της Αττικής (όπως λάδι, κρασί, μέλι) και ειδών αγγειοπλαστικής. Οι Αθηναίοι πουλούσαν λάδι, ιδίως στην Κριμαία στο βόρειο Εύξεινο Πόντο, καθώς και στην Αίγυπτο, όπου δεν υπήρχαν ελιές. Πουλούσαν επίσης κρασί σε διάφορα μέρη, όπως στην Αίγυπτο, και έκαναν εξαγωγή αγγείων, που έχουν βρεθεί σε κάθε άκρη της Μεσογείου. Οι αρχαίοι Αθηναίοι ήταν ιδιαίτερα λιτοδίαιτοι. Αυτή ακριβώς την λιτή διατροφή τους ο Αριστφάνης θεωρεί μεγάλο πλεονέκτημα. Υποστήριζε οτι η πρόοδος και η πνευματική καλλιέργεια των Αθηναίων οφείλεται κατά μεγάλο βαθμό σε αυτές ακριβώς τις στερήσεις τους. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1609",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1609_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Vradyano",
+     "Mouchtaro",
+     "Kontokladi"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Mavroudi",
+     "Refosco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Οίνος από λιαστά σταφύλια"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Liqueur wine"
+  ],
+  "colours_words": "1. Οίνος Ερυθρός ξηρός | 1. Οίνος λευκός ξηρός | 1. Οίνος Ερυθρωπός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/16168",
+   "title": "Single document PGI-GR-A1609",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

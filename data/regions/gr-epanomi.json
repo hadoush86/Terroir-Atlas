@@ -1,0 +1,189 @@
+{
+ "id": "gr-epanomi",
+ "name": {
+  "local": "Επανομή",
+  "translit": "Epanomi"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0858",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0858 — Επανομή",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5930"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "merlot-noir",
+   "monastrell",
+   "xynomavro",
+   "chardonnay-blanc",
+   "limnio",
+   "syrah",
+   "malagouzia",
+   "viognier",
+   "garnacha-tinta"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0858",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0858_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0858",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0858_sd0.txt."
+  },
+  "spec_names": {
+   "viognier": "Viogner",
+   "garnacha-tinta": "Grenache Rouge"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-epanomi.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.933,
+   40.433
+  ],
+  "bbox": [
+   22.81454,
+   40.34283,
+   23.05146,
+   40.52317
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR122 Thessaloniki). The demarcated area lies within them and can be smaller. The pin stands on Epanomi, the town the area is named after.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Epanomi",
+    "title": "Epanomi",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0858",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0858_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry white and red wines.\n\nDry white: at least 11% alcohol and up to 9 g/L of sugar. Dry red: at least 12% alcohol.\n\nThe grapes must give a natural alcohol of 10.5 to 11.5%, depending on the wine. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 mg/L.\n\nThe taste of the white is complex and rich, in good balance, with fresh acidity and a long, very aromatic finish.",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένησε τρυγικό οξύ (g/l):Ελάχιστη 3.5-Μέγιστη 7,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l):200 *όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Χρώμα έντονο αχνόξανθο με πρασινωπές ανταύγειες ή έντονο χρυσοκίτρινο χρώμα όταν ο οίνος έχει παλαιώσει για ορισμένο χρονικό διάστημα. Άρωμα εξωτικών και καλοκαιρινών φρούτων, γιασεμιού, εσπεριδοειδών, βανίλιας, μελιού και νότες καπνού. Σύνθετο και πλούσιο στόμα με αρμονικά ισορροπημένη γεύση, δροσερή οξύτητα και έντονα αρωματική & μακριά επίγευση. Οίνος Ερυθρός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος:12.0 % Vol -Ολικός αλκοολικός τίτλος: Ελάχιστος 12,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,5 % Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0858",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0858_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "People have lived at Epanomi for almost 6,000 years, and wine has been made here for 1,500. It belonged to Kalamaria, the good side, named for the quality of its produce.\n\nThe first known mention of the village, in a record of 1302, comes with vineyards. At the end of Ottoman rule an army officer described vines between the beach and the town. The story goes that in May 1821 two women put out their burning house with water and wine.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η περιοχή της Επανομής κατοικείται αδιάκοπα εδώ και 6.000 σχεδόν χρόνια. Ανήκε στην ευρύτερη περιοχή της «Καλαμαριάς» που σημαίνει Καλή Μεριά, τίτλος που δόθηκε από Γάλλους περιηγητές για να αποδώσουν την καλή ποιότητα των αγροτικών προϊόντων της περιοχής. Η οινοποίηση μαρτυρείται εδώ και 1.500 χρόνια ενώ ως γνωστός αμπελότοπος αναφέρεται και κατά τη βυζαντινή περίοδο. Είναι μάλιστα χαρακτηριστικό ότι η πρώτη γνωστή μνεία του οικισμού ως Πανομή (απογραφή του 1302) συνδέεται με την ύπαρξη αμπελιών στην περιοχή. Αναφορά γίνεται σε ένα πρακτικό απογραφής το οποίο συνέταξε ο Δημήτριος Απελμένε: «Γεώργιος ο Θηριανός, προσκαθήμενος εις την περιοχήν της Αγάθης, και ανήκων εις την γυναικείαν μονήν της Θεομήτορος και επικεκλημένης της Καντακουζηνής, έχει αμπέλιον εις την Πανομήν εκ προικός μοδίων δύο ... και Ράδος ο Πελαγωνίτης έχει αμπέλιον εις το αυτό χωρίον υποτελές τη δεσποτική μονή του Προδρόμου... » Η παράδοση της αμπελοκαλλιέργειας στην Επανομή συνεχίζεται και ως τα τελευταία χρόνια της τουρκοκρατίας (Απανομή, όπως ονομάζονταν η περιοχή κατά την τουρκοκρατία). Σύντομη αναφορά βρίσκουμε σε έκθεση του ταγματάρχη του ελληνικού στρατού Νικόλαου Σχινά: « ... η Απανομή ... κείται εντός χαράδρας και εις απόστασιν 10’ της ώρας από της αμμώδους παραλίας. Μεταξύ της παραλίας και της κωμοπόλεως υπάρχουν αμπελώνες.» Το Μάιο του 1821 όταν ήρθαν τα τουρκικά στρατεύματα να κάψουν την Επανομή που επαναστάτησε, λέγεται ότι δύο γυναίκες έσβησαν τη φωτιά του σπιτιού τους με νερό και κρασί. Πάντοτε σε περιόδους επιδρομών ή πριν παραδοθεί ένας τόπος, ανοίγονται τα βαρέλια και χύνεται το κρασί για να μην πέσει στα χέρια του εχθρού. Παραδόσεις για κρασί που χύνεται υπάρχουν φυσικά σε τόπους, όπου παράγεται κρασί και είναι γνωστο ήδη απο τη βυζαντινή περίοδο, από τα τέλη του ου 11 αιώνα, ότι στην ευρύτερη περιοχή της Επανομής υπήρχαν αμπέλια και παραγόνταν εκλεκτό κρασί. Σε απογραφή που πραγματοποιήθηκε το 1875 καταγράφονται 325 αμπελώνες ενώ σε απογραφή του 1907 καταγράφονται 586 ιδιοκτησίες αμπελώνων σε 17 περιοχές της Επανομής. Στην καταγραφή των κτηρίων του χωριού το 1907 απαντώνται 27 πατητήρια ως αυτοτελή κτίσματα. Πατητήρια όμως υπήρχαν και σε σπίτια του χωριού. Συνολικά στην Επανομή το 1907 δηλώθηκαν 49 πατητήρια. Υπάρχουν επίσης καταγεγραμμένα στοιχεία πληρωμής φόρων στις τοπικές τουρκικές αρχές (Καπετανίκειον της Επανομής) για καλλιέργεια αμπελώνων και αντίστοιχα παραγωγής τοπικών οίνων Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0858",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0858_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός | Οίνος λευκός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11507",
+   "title": "Single document PGI-GR-A0858",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

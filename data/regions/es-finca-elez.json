@@ -1,0 +1,188 @@
+{
+ "id": "es-finca-elez",
+ "name": {
+  "local": "Finca Élez"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A0053",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A0053 — Finca Élez",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7652"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Young Chardonnay is yellow to golden, of medium colour. The nose is intense, with fruit and flowers, and alcohol and acidity are in balance. Young red is very deep, violet and red, with intense scents, a long taste and a round finish. Alcohol is at least 11%, total acidity at least 4 g/L and volatile acidity at most 15 milliequivalents per litre. Sulphur dioxide is at most 130 mg/L, or 150 mg/L in the young Chardonnay.\n\nChardonnay partly fermented in barrel has the same colour. The nose is intense and complex, with fruit, flowers and ageing. The finish is long, with tannin, alcohol and glycerine in balance. Aged reds (barrica, crianza and reserva) stay deep in colour, violet and red, and turn to garnet and brick with longer ageing.",
+   "original": "Vino Chardonnay joven y Tinto joven\n\nBreve descripción textual Chardonnay de color entre amarillo y dorado, de intensidad media. Alta intensidad olfativa con aromas primarios frutales y florales. Equilibrados entre alcohol y acidez. Tinto joven de intensidad de color muy alta tonos violetas y rojos, alta intensidad en aromas primarios con postgusto largo y final redondo. * Sulfuroso máximo: 150 mg/l para Chardonnay joven.\n\nCaracterísticas analíticas generales Grado alcohólico 11 volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\n4 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 15 miliequivalentes por litro):\n\nAcidez total mínima:\n\nFICHA TÉCNICA\n\nContenido máximo total 130 de anhídrido sulfuroso (en miligramos por litro): Vino Chardonnay Parcialmente Fermentado en Barrica y Tintos \"barrica\", \"crianza\" y \"reserva\"\n\nBreve descripción textual Chardonnay de color entre amarillo y dorado, de intensidad media. Aromas de intensidad alta, presencia de aromas complejos, aromas frutales,florales y de crianza. Postgusto largo; estructura tánica equilibrada con alcohol y glicerina. Los tintos envejecidos mantienen una intensidad de color alta, con tonos violetas y rojos, con más crianza tonos granates y tejas. …",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0053",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0053_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The estate lies at 1,080 metres. The climate is continental, with very dry air and a great gap between day and night while the grapes ripen. The soils are clay and lime, poor, stony, well drained and alkaline, with a pH of about 8.\n\nGood acidity balances the alcohol, which is usually rather high. The wines are therefore fresher and better suited to ageing. They are wines to keep, with fresh, more acid fruit and touches of flowers and minerals. In style they seem more continental than Mediterranean: elegant, balanced and fresh.",
+   "original": "La finca se encuentra a 1.080 m de altura, tiene un clima continental con aire muy seco y una gran diferencia térmica entre el día y la noche en el periodo de maduración. Los suelos son arcillo-calcáreos, pobres, pedregosos y bien drenados, con un pH básico entorno a 8. Los vinos son equilibrados entre una buena acidez y el grado alcohólico, que suele ser relativamente elevado dando vinos más frescos y mejor adaptados para el envejecimiento. Son vinos de guarda con fruta fresca más ácida, toques florales y minerales, pareciendo vinos con un corte más continental que mediterráneo. con una concentración media-alta de aromas, elegantes, equilibrados y frescos.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0053",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0053_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "syrah",
+   "tempranillo-tinto"
+  ],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A0053",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29498; text saved as pipeline/raw/specs/PDO-ES-A0053_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "merlot-noir": "Merlot",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo"
+  },
+  "principal": [
+   "cabernet-sauvignon",
+   "tempranillo-tinto",
+   "chardonnay-blanc"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 96.2,
+   "max_yield_kg_ha": 12000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -2.53306,
+   38.95
+  ],
+  "bbox": [
+   -2.56306,
+   38.92,
+   -2.50306,
+   38.98
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 1 municipalities placed from the product specification's list. This is a marker, not the boundary.",
+  "photo_note": "This photo is also used for Guijoso, because both areas are placed at the same point."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-08; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

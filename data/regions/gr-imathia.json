@@ -1,0 +1,187 @@
+{
+ "id": "gr-imathia",
+ "name": {
+  "local": "Ημαθία",
+  "translit": "Imathia"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1524",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1524 — Ημαθία",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7265"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "syrah",
+   "athiri-lefko-kotinis",
+   "malagouzia"
+  ],
+  "unresolved": [
+   {
+    "name": "Priknadi",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1524",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1524_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1524",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1524_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-imathia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.18459,
+   40.51491
+  ],
+  "bbox": [
+   21.88199,
+   40.30185,
+   22.68242,
+   40.73421
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR121 Imathia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1524",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1524_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry and medium sweet white, red and rosé wines.\n\nDry white: at least 11% alcohol and up to 9 g/L of sugar. Medium dry white: at least 11% alcohol and 4.5 to 17.5 g/L of sugar. Medium sweet white: at least 11% alcohol.\n\nThe grapes must give a natural alcohol of at least 10.5%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος και ημίγλυκος Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος : 10.5 % Vol -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος : 10.5 % Vol -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g /l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0% Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1524",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1524_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Vine growing in Imathia is tied above all to Naousa. In myth Semele, the mother of Dionysus, lived on the slopes of Mount Vermio, and his companion Silenus was born there.\n\nOttoman records of 1528 show the Naousa area as vineyard land. In 1728 Meletios, bishop of Athens, called the town famous for its excellent wine. The French consul Pouqueville wrote that its grapes taste sharp and astringent, so the wine is drunk in the 4th or 5th year after the harvest.\n\nIn 1831 Cousinery wrote that Naousa is to Macedonia what Burgundy is to France, and that its wine sold for twice the price of others. In the early 20th century it travelled across central and eastern Europe and to Alexandria. The growers themselves had brought in a seal to prove it was genuine.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η αμπελοκαλλιέργεια στο Νομό Ημαθίας συνδέεται κυρίως με την ζώνη της Νάουσας στην οποία υπάρχει μακρόχρονη παράδοση. Η αρχή της καλλιέργειας της αμπέλου στην περιοχή της Νάουσας χάνεται στα βάθη του χρόνου, ενώ η φήμη του ναουσαίικου κρασιού πέρασε, από πολύ νωρίς, τα σύνορα της χώρας και εξαπλώθηκε στον κόσμο όλο. Η μυθολογία αναφέρει ότι στις πλαγιές του Βερμίου, που στις υπώρειες του είναι σκαρφαλωμένη η Νάουσα, έζησε η μητέρα του θεού Διόνυσου, Σεμέλη, και γεννήθηκε ο συνοδός του και έξοχος χορευτής Σειληνός. Με βάση ανέκδοτα κατάστιχα που βρίσκονται στην Εθνική Βιβλιοθήκη της Βουλγαρίας στη Σόφια και αναφέρονται στις καλλιεργούμενες εκτάσεις της Οθωμανικής Αυτοκρατορίας στην κεντρική και δυτική Μακεδονία, το 1528, η περιοχή της Νάουσας (Άγουστος) εμφανίζεται ως αμπελότοπος του καζά της Βέροιας. Οι πρώτες βέβαια αξιόλογες γραπτές μαρτυρίες σχετικά με την ποιότητα του παραγόμενου στην περιοχή κρασιού αναφέρονται στην περίοδο μετά το 1700. «...Η Νάουσα ή Νιάουστα κωμόπολις ακουστή δια τον εξαίρετον οίνον...» σημειώνει στο βιβλίο του «Γεωγραφία παλαιά και νέα» (Βενετία 1728) ο μητροπολίτης Αθηνών Μελέτιος. Ο γάλλος πρόξενος του Μεγάλου Ναπολέοντα, Francois Pouqueville, γράφει στο βιβλίο του «Voyage de la Gece» (1826) ότι ο οίνος της Νάουσας είναι εκ των καλυτέρων της Μακεδονίας. «Αι σταφυλαί αι παράγουσαι τον οίνον τούτον έχουν γεύσιν ον ον οξύ-στυπτικήν, ού ένεκα ο οίνος πίνεται το 4 ή 5 έτος από του τρυγητού». Το 1831 ο Cousinery στο «Voyage dans la Macedoine» αναφέρει ότι «ο οίνος της Ναούσης είναι εν Μακεδονία ότι ο Βουργουνδίας εν Γαλλία, τον πωλούν πάντοτε εις τιμήν διπλασίαν των άλλων οίνων... Τον μεταφέρουν εις την Θεσσαλονίκη και τας Σέρρας, όπου καταναλίσκεται αφθόνως. Εξαιρουμένου του της Τενέδου, ο οίνος ούτος θεωρούμενος ως συνήθης οίνος είναι πράγματι ο καλύτερος των οίνων όλης της Τουρκίας». Και η Mary Adelaide Walker, που επισκέπτεται τη Δυτική Μακεδονία στα 1860 αναφέρει ότι «τα κρασιά της Κοζάνης και της Νάουσας ήταν περίφημα σε όλη τη χώρα». ου Στις αρχές του 20 αιώνα το Ναουσαίικο κρασί ταξιδεύει παντού στην κεντρική και ανατολική Ευρώπη αλλά και στην Αλεξάνδρεια της Αιγύπτου. Το αμπέλι καταλαμβάνει το σύνολο σχεδόν της γεωργικής γης της Νάουσας, το εξαγωγικό εμπόριο βρίσκεται σε ακμή και οι κάτοικοι εξασφαλίζουν ένα πολύ καλό εισόδημα. Έχουν μάλιστα επιβάλλει οι ίδιοι οι παραγωγοί του κρασιού τον έλεγχο γνησιότητας του προϊόντος με την ύπαρξη σε αυτό ετικέτας-σφραγίδας γνησιότητας. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1524",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1524_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Priknadi"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός, ημίξηρος και ημίγλυκος | Οίνος λευκός ξηρός, ημίξηρος και ημίγλυκος | Οίνος Ερυθρωπός ξηρός και ημίξηρος και ημίγλυκος",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11082",
+   "title": "Single document PGI-GR-A1524",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

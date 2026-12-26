@@ -1,0 +1,188 @@
+{
+ "id": "fr-chatillon-en-diois",
+ "name": {
+  "local": "Châtillon-en-Diois"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0177",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0177 — Châtillon-en-Diois",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8004"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-chatillon-en-diois.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.46161,
+   44.69257
+  ],
+  "bbox": [
+   5.35166,
+   44.60388,
+   5.51172,
+   44.72906
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "chardonnay-blanc",
+   "gamay-noir",
+   "pinot-noir",
+   "syrah"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-FR-A0177",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0177_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "chardonnay-blanc": "Chardonnay",
+   "gamay-noir": "Gamay",
+   "pinot-noir": "Pinot Noir",
+   "syrah": "Syrah"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "aligote",
+   "gamay-noir",
+   "chardonnay-blanc",
+   "syrah",
+   "pinot-noir"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0177",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0177_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Châtillon-en-Diois: still white, rosé and red wines, with a natural alcohol of 10.5%.\n\nThe whites are made from Aligoté and Chardonnay. They are dry and fresh, usually with aromas of white flowers and citrus. The reds are made mainly from Gamay. They are very fruity, sometimes with herbal notes of garrigue, the wild scrub of the south.\n\nReds hold at most 0.4 g/L of malic acid when bottled. Fermentable sugar (glucose and fructose), maximum: 3 g/L in reds; in whites and rosés, the total acidity (as tartaric acid) plus 2, and never more than 6 g/L.\n\nIf the must is enriched, total alcohol may not pass 12.5%.",
+   "original": "Description textuelle concise L’appellation d’origine « Châtillon-en-Diois » est réservée aux vins tranquilles blancs, rosés et rouges. Les vins présentent un titre alcoométrique volumique naturel de 10.5%. -Les vins rouges présentent, au stade du conditionnement, une teneur en acide malique inférieure ou égale à 0,4 gramme par litre. -Au stade de la mise en marché à destination du consommateur, les vins présentent une teneur en sucres fermentescibles : [table of figures left out] -Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5 %. -Les teneurs en acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Les vins blancs, élaborés à partir des cépages aligoté B et chardonnay B, sont secs, frais, avec généralement des arômes de fleur blanche et d’agrumes. Les vins rouges, essentiellement élaborés à partir du cépage gamay N, offrent ici une expression particulière. S’ils restent très fruités, d’autres notes plus végétales (garrigue…) peuvent s’exprimer. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0177",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0177_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "translated_by": "editorial"
+  },
+  "link": {
+   "text": "The vineyards lie on the slopes of the Vercors regional park, south-east of Die, where the rivers Bez and Drôme meet. The Glandasse mountain, part of the Vercors cliffs, closes the area to the north. The Claps of Luc-en-Diois, a giant limestone rockfall, marks the south.\n\nThe area covers 12 communes, but the vines only 36 hectares. This is a mountain vineyard: clay-limestone slopes, mostly at 500 to 650 metres, sheltered from the north wind by the cliffs. The climate is temperate, with only a faint Mediterranean touch, because of the height and the nearby Vercors.\n\nThe best-known and largest vineyard is at Châtillon-en-Diois itself. It lies at about 550 metres, faces south and leans against the Glandasse, which rises to 2,000 metres.\n\nMost writers date the first vines nearby to the Roman conquest, in the 2nd century BC. Pliny the Elder mentions wines from this land of the Voconces, a Gaulish people, in AD 77.",
+   "original": "Description des facteurs naturels contribuant au lien La zone géographique se situe sur les coteaux du Parc Régional Naturel du Vercors, entre les Préalpes drômoise et la Provence, au sud-est de Die , dans la partie septentrionale des chaînes subalpines méridionales dénommée « Haut-Diois », et à la confluence du Bez et de la Drôme. Elle est limitée, au nord, par la montagne du Glandasse (falaises du Vercors), et au sud, par le Claps (gigantesque éboulement calcaire) de Luc-en-Diois. La zone géographique repose sur le territoire de 12 communes. Au sein de cette zone géographique, le vignoble de montagne s’étend sur seulement 36 hectares et est implanté sur des coteaux argilo-calcaires, dont l’altitude est généralement comprise entre 500 mètres et 650 mètres, et qui sont protégés du vent du nord par les falaises du Vercors. Le climat est tempéré, à nuances méditerranéennes très dégradées, directement lié à cette altitude et à la proximité du massif du Vercors. Le vignoble le plus emblématique et le plus important en production est celui de la commune de Châtillon-en-Diois, adossé au massif du Glandasse (2000 mètres d’altitude) et dominant la vallée du Bez, affluent torrentiel de la Drôme. Le coteau, dont l’altitude moyenne est d’environ 550 mètres, y bénéficie d’une exposition sud extrêmement favorable. Cette situation offre au vignoble un mésoclimat particulier très propice à la culture de la vigne et lui permet de jouir d’une forte notoriété. Description des facteurs humains contribuant au lien La plupart des écrits concordent pour dater l’installation de la vigne via le couloir Rhodanien, dans les vallées proches, au moment de la conquête romaine c'est-à-dire au cours du II ème siècle avant JC. A cette époque, l’actuelle frange méridionale du département de la Drôme appartient au territoire des Voconces, peuple gaulois, dont Luc-en-Diois ( Lucus Augusti ), situé au cœur du vignoble, fut longtemps la capitale. A partir du I er siècle après JC, des traces écrites corroborent la production de vin dans le Diois. PLINE L’ANCIEN (77 après JC) offre, dans son « Histoire Naturelle », une preuve historique de premier choix sur l’existence d’au moins deux vins réputés produits dans ce pays de Voconces. D’autres preuves de l’antériorité de la culture de la vigne et du vin abondent aussi sous forme de vestiges archéologiques. Citons notamment, des dolias (jarres de vin) provenant d’un cellier d’une villa Augustéenne découverte à Pontaix. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0177",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0177_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

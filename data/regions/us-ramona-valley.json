@@ -1,0 +1,146 @@
+{
+ "id": "us-ramona-valley",
+ "name": {
+  "local": "Ramona Valley",
+  "en": "Ramona Valley"
+ },
+ "country": "US",
+ "parent": "us-south-coast",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.191",
+  "status": "registered",
+  "year_created": {
+   "value": 2006,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.191",
+     "title": "27 CFR § 9.191 Ramona Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2006-01-06."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.191",
+   "title": "27 CFR § 9.191 Ramona Valley",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-ramona-valley.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -116.84434,
+   33.02258
+  ],
+  "bbox": [
+   -116.98881,
+   32.92562,
+   -116.71006,
+   33.11826
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) Beginning in the southwest corner of the Borrego Valley map at the 882-meter (2,894-foot) peak of Woodson Mountain, T13S, R1W, proceed straight north-northwest approximately 3.25 miles to the 652-meter (2,140-foot) peak of Starvation Mountain, T13S, R1W (Borrego Valley map); then (2) Proceed straight east-northeast approximately 12.5 miles to the Gaging Station on the northwest shoreline of Sutherland Lake, T12S, R2E (Borrego Valley map); then (3) Proceed straight southeast approximately 4.4 miles to the 999-meter (3,278-foot) peak of Witch Creek Mountain, T13S, R2E, east of Ballena Valley (Borrego Valley map); then (4) Proceed straight south-southeasterly approximately 6.6 miles, crossing onto the El Cajon map, to the summit of Eagle Peak (3,166 feet), T14S, R3E, northeast of the El Capitan Reservoir (El Cajon map); then (5) Proceed straight west-southwest approximately 12.7 miles, passing through Barona Valley, to the peak (1,002 feet) near the center of the unnamed island in the San Vicente Reservoir, T14S, R1E (El Cajon map); then (6) Proceed straight northwesterly approximately 3.9 miles to the 822-meter (2,697-foot) peak of Iron Mountain, T14S, R1W (El Cajon map); and (7) Proceed straight north-northwest approximately 2.8 miles, crossing onto the Borrego Valley map, and return to the beginning point at the peak of Woodson Mountain.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.191",
+     "title": "27 CFR § 9.191 Ramona Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

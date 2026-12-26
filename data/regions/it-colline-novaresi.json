@@ -1,0 +1,224 @@
+{
+ "id": "it-colline-novaresi",
+ "name": {
+  "local": "Colline Novaresi"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1100",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1100 — Colline Novaresi",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5982"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colline-novaresi.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   8.53757,
+   45.6182
+  ],
+  "bbox": [
+   8.31059,
+   45.4996,
+   8.70478,
+   45.73761
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "barbera-nera",
+   "croatina",
+   "erbaluce-bianca",
+   "nebbiolo",
+   "uva-rara",
+   "vespolina"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Piemonte in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1100",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1100_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "barbera-nera": "Barbera",
+   "croatina": "Croatina",
+   "erbaluce-bianca": "Erbaluce",
+   "nebbiolo": "Nebbiolo",
+   "uva-rara": "Uva Rara",
+   "vespolina": "Vespolina"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "vespolina",
+   "barbera-nera",
+   "erbaluce-bianca",
+   "croatina",
+   "nebbiolo",
+   "uva-rara"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1100",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1100_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica 1. I vini a denominazione di origine controllata “Colline Novaresi”devono essere ottenuti da uve provenienti da vigneti aventi in ambito aziendale la seguente composizione ampelografica: “Colline Novaresi” rosso, rosato e novello: Nebbiolo (Spanna) minimo 50%; possono concorrere alla produzione di detti vini fino a un massimo del 50%, altri vitigni a bacca rossa, non aromatici, idonei alla coltivazione nella Regione Piemonte, iscritti nel registro nazionale 1 delle varietà di vite per uve da vino approvato, con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. “Colline Novaresi” Vespolina: Vespolina minimo 85%; possono concorrere, fino a un massimo del 15%, altri vitigni non aromatici idonei alla coltivazione nella Regione Piemonte come sopra identificati; “Colline Novaresi” Nebbiolo (Spanna): Nebbiolo minimo 85%; possono concorrere, fino a un massimo del 15%, altri vitigni non aromatici idonei alla coltivazione nella Regione Piemonte come sopra identificati; “Colline Novaresi” Uva rara (Bonarda novarese): Uva rara minimo 85%; possono concorrere, fino a un massimo del 15%, altri vitigni non aromatici idonei alla coltivazione nella Regione Piemonte come sopra identificati; “Colline Novaresi” Croatina: Croatina minimo 85%; possono concorrere, fino a un massimo del 15%, altri vitigni non aromatici idonei alla coltivazione nella Regione Piemonte come sopra identificati; “Colline Novaresi” Barbera : Barbera minimo 85%; possono concorrere, fino a un massimo del 15%, altri vitigni non aromatici idonei alla coltivazione nella Regione Piemonte come sopra identificati; “Colline Novaresi” bianco:100% Erbaluce.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 70.0,
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 2500.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Colline Novaresi Rosso is red, light to deep, with an intense nose and a harmonious, full taste. The Novello runs from pink to red, with a delicate, fruity nose and a harmonious, intense taste. The Nebbiolo is red, sometimes pink, with an intense, characteristic nose and a typical, harmonious taste.\n\nThe Uva Rara is ruby, winy and harmonious, sometimes lively. The Barbera is ruby and winy, with a dry, sometimes lively taste. The Vespolina is winy and fruity, dry and harmonious. Total alcohol is at least 11%. Total acidity is at least 4.5, a figure that the text gives in milliequivalents per litre.\n\nThe Bianco is straw yellow, light to deep. The nose is fragrant and delicate, and the taste lightly bitter, sometimes lively. Total alcohol is at least 11%.",
+   "original": "Colline Novaresi rosso,novello,Nebbiolo,Vespolina,Uva Rara,Barbera,Croatina Breve descrizione testuale Rosso: colore rosso più o meno intenso, profumo intenso e sapore armonico e pieno Novello: da rosato a rosso più o meno intenso profumo delicato e fruttato, sapore armonico e intenso Nebbiolo: colore rosso più o meno intenso, talvolta rosato, dal caratteristico profumo intenso e sapore tipico e armonnico Uva Rara: colore rubino più o meno intenso , profumo vinoso e sapore armonico talvolta vivace Barbera: colore rosso rubino e profumo vinoso, sapore asciutto e talvolta vivace Vespolina: colore più o meno intenso e profumo vinoso e fruttato sapore asciutto e armonico titolo alcolometrico volumico totale minimo: 11.00% vol Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in milliequivalenti per litro Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Colline Novaresi Bianco Breve descrizione testuale Bianco: colore giallo paglierino più o meno intenso profumo fragrante e delicato, sapore leggermente amarognolo, talvolta vivace titolo alcolometrico volumico totale minimo: 11,00% vol; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effet …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1100",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1100_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Many old records tell of grapes, vineyards and growers who built up the culture and craft of wine here over the centuries. The area is a strip of Alto Piemonte between the left bank of the Sesia and the right bank of the Ticino. The soils are moraine and river deposits, with silt and clay low on the hills and looser soil higher up.\n\nThe many native grapes bring different ways of training the vines and mark the landscape. Rows of vines wind between woods and small valleys, with unique views dominated by Monte Rosa, which helps to create an ideal microclimate.",
+   "original": "DOC Colline Novaresi Molte antiche testimonianze raccontano storie di vitigni, vigne e vignaioli che nel corso dei secoli hanno sviluppato la cultura e la sapienza del vino in queste terre. Una fascia di territorio dell’Alto Piemonte che corre tra la sponda sinistra del Sesia e la destra del Ticino. I suoli morenico alluvionali e limoso-argillosi nella parte bassa delle colline sono più sciolti nella parte superiore La ricchezza e la diversità dei vitigni autoctoni differenziano le forme di allevamento e caratterizzano il paesaggio attraversato da filari di vigneti che si snodano tra boschi, piccole valli con scorci panoramici unici, dominati dal Monte Rosa, che favorisce un microclima ideale",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1100",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1100_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Colline Novaresi novello"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,257 @@
+{
+ "id": "gr-makedonia",
+ "name": {
+  "local": "Μακεδονία",
+  "translit": "Makedonia"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1616",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1616 — Μακεδονία",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8116"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "malagouzia",
+   "negoska",
+   "trebbiano-toscano",
+   "negro-amaro",
+   "tannat",
+   "cinsaut",
+   "athiri-lefko-kotinis",
+   "limniona",
+   "tempranillo-tinto",
+   "syrah",
+   "nebbiolo",
+   "limnio",
+   "robola",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "monastrell",
+   "merlot-noir",
+   "gewuerztraminer",
+   "sauvignon-blanc",
+   "sangiovese",
+   "cabernet-franc",
+   "semillon",
+   "barbera-nera",
+   "montepulciano",
+   "garnacha-tinta",
+   "sevka",
+   "pamid",
+   "muscat-of-alexandria",
+   "dimyat",
+   "viognier"
+  ],
+  "unresolved": [
+   {
+    "name": "Priknadi",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Refosco",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Koiniariko",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Asprouda Serron",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Moschomavro",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Batiki",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Agoumastos",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1616",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1616_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1616",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1616_sd0.txt."
+  },
+  "spec_names": {
+   "garnacha-tinta": "Grenache Rouge",
+   "sevka": "Sefka",
+   "pamid": "Pamidi",
+   "muscat-of-alexandria": "Moschato Alexandrias",
+   "dimyat": "Zoumiatiko",
+   "viognier": "Viogner"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-makedonia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.60709,
+   40.7894
+  ],
+  "bbox": [
+   20.77675,
+   39.83196,
+   26.62996,
+   41.7485
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR13 Dytiki Makedonia, GR12 Kentriki Makedonia, GR11 Anatoliki Makedonia, Thraki). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1616",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1616_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry, medium sweet and sweet white, red and rosé wines. There are also semi-sparkling white and liqueur white and red wines.\n\nDry white: at least 10% alcohol, total alcohol of at least 11% and up to 9 g/L of sugar. Medium dry white: at least 10% alcohol and 4.5 to 17.5 g/L of sugar. Medium sweet white: at least 10% alcohol and 12.5 to 45 g/L of sugar.\n\nTotal acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος, γλυκός της Κατηγόρίας 1 Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 10.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11.0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( gr/l ): Μέγιστη 9.0* -Ολική οξύτητα έκφραση σε τρυγικό οξύ ( gr/l ): Ελάχιστη 3.5 -Μέγιστη 7.5 -Πτητική οξύτητα έκφραση σε οξικό οξύ ( gr/l ): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 10,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( gr/l ): Ελάχιστη 4.5 -Μέγιστη 17.5** -Ολική οξύτητα έκφραση σε τρυγικό οξύ ( gr/l ): Ελάχιστη 3.5 -Μέγιστη 7.5 -Πτητική οξύτητα έκφραση σε οξικό οξύ ( gr /l ): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L *** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 10,.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( gr/l ): Ελάχιστη 12.5 -Μέγιστη 45,0 -Ολική οξύτητα έκφραση σε τρυγικό οξύ ( gr/l ): Ελάχιστη 3.5 -Μέγιστη 7.5 -Πτητική οξύτητα έκφραση σε οξικό οξύ ( gr /l ): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L *** 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1616",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1616_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Eastern Macedonia holds some of the earliest signs of vine growing in Greece. Grape seeds from the mound of Fotolivos near Drama date from the Neolithic, around 4,000 BC, and others from Sitagroi, where the land was watered by people, from 3000 BC.\n\nPhilippi is thought to be the first wine-growing area of Greece, already between 2800 and 2200 BC.\n\nIn the Odyssey, Maron gives Odysseus the jars of wine that make the Cyclops drunk. The wine came from the city of Ismaros, and the Achaeans also favoured it during the war at Troy.\n\nAn inscription kept on Thasos sets rules for the harvest, the winemaking and the sale of wine. It could be sold only in jars sealed by the market inspectors.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον (κατηγορία 1) Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η καλλιέργεια της αμπέλου στην αρχαία Ελλάδα ήταν ιδιαίτερα διαδεδομένη, όχι μόνον στην Αθήνα και την Πελοπόννησο, αλλά και στα νησιά, στη Μακεδονία και τη Θράκη. Ειδικότερα στην περιοχή της Μακεδονίας το κρασί έχει μεγάλη ιστορία. Σύμφωνα με τον Κλέαρχο τον Σολέα, ο πρώτος που ανακάλυψε την τέχνη της οινοποιίας ήταν ο Μάρων, ο γιος του Ευάνθη, που τον τιμούσαν στη Μαρώνεια της Θράκης. Όμως τα πρώτα δείγματα αμπελοκαλλιέργειας βρέθηκαν στην ανατολική Μακεδονία. Κοντά στις Κρηνίδες της Καβάλας σε πρόσφατη ανασκαφή βρέθηκαν σπόροι σταφυλιού, που ανάγονται στα τέλη της προϊστορικής περιόδου. Σπόροι σταφυλιών έχουν βρεθεί ακόμη στις ανασκαφές στην Τούμπα του Φωτολίβους της Δράμας, που χρονολογούνται στη Νεολιθική εποχή (περίπου το 4.000 π.Χ.). Επίσης σπόροι σταφυλιών που μοιάζουν σε γενικές γραμμές με τις οινοποιήσιμες ποικιλίες, έχουν βρεθεί και στην ίδια περιοχή κοντά στο χωριό Σιταγροί σε μια περιοχή που υδρευόταν με τεχνητό τρόπο. Οι σπόροι αυτοί χρονολογούνται από το 3000 π.Χ. Ως πρώτη αμπελουργική περιοχή στην Ελλάδα θεωρούνται οι Φίλιπποι στην ανατολική Μακεδονία ήδη από την περίοδο 2800-2200 π.Χ. Για τους επόμενους αιώνες μέχρι την ύστερη μυκηναϊκή περίοδο οι γνώσεις μας για το κρασί στη Μακεδονία είναι περιορισμένες. Η σημαντικότερη πληροφορία μας έρχεται από τον Όμηρο. Αναφέρει στην Οδύσσεια ότι ο Μάρων είχε προσφέρει δέκα αμφορείς κρασί στον Οδυσσέα, με το οποίο μάλιστα ο τελευταίος μέθυσε τον Κύκλωπα. Στον ίδιο οίνο, της πόλης του Ίσμαρου, έδειχναν προτίμηση και οι Αχαιοί κατά την Τρωική εκστρατεία. Για την αρχαϊκή και την κλασική περίοδο έχουμε πολλές πληροφορίες για την καλλιέργεια της αμπέλου και την οινοποιία στη Μακεδονία κυρίως από κείμενα της περιόδου, από παραστάσεις σε νομίσματα κυρίως του 6ου αι π.Χ. και σε μικρότερο βαθμό από παραστάσεις σε αγγεία της κλασικής περιόδου. Σύμφωνα με τις πληροφορίες, υπήρχαν αμπελώνες στη Χαλκιδική (στη Μένδη, Σκιώνη, Άκανθο και στη χερσόνησο του Αγίου Όρους), στη Θάσο, στην Πέλλα και στα Στάγειρα, όπου και ο ίδιος ο Αριστοτέλης διατηρούσε αμπελώνα. Επίσης, σε επιγραφή του 5ου αι. π.Χ. που βρίσκεται στη Θάσο σώζεται κείμενο που καθορίζει όλα τα θέματα σχετικά με τον τρύγο, την οινοποιία, αλλά και την πώληση του οίνου, ο οποίος πωλούνταν μόνο μέσα σε αμφορείς σφραγισμένους από τους ελεγκτές της αγοράς. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1616",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1616_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Priknadi",
+     "Koiniariko",
+     "Asprouda Serron",
+     "Moschomavro",
+     "Batiki",
+     "Agoumastos"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Refosco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Semi-sparkling wine",
+   "Liqueur wine"
+  ],
+  "colours_words": "Οίνος ερυθρός ξηρός, ημίξηρος, ημίγλυκος, γλυκός της Κατηγορίας 1 | Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος, γλυκός της Κατηγόρίας 1 | Οίνος ερυθρωπός ξηρός, ημίξηρος, ημίγλυκος, γλυκός της Κατηγορίας 1",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/16180",
+   "title": "Single document PGI-GR-A1616",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

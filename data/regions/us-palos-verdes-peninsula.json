@@ -1,0 +1,146 @@
+{
+ "id": "us-palos-verdes-peninsula",
+ "name": {
+  "local": "Palos Verdes Peninsula",
+  "en": "Palos Verdes Peninsula"
+ },
+ "country": "US",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.274",
+  "status": "registered",
+  "year_created": {
+   "value": 2021,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.274",
+     "title": "27 CFR § 9.274 Palos Verdes Peninsula",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2021-07-19."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.274",
+   "title": "27 CFR § 9.274 Palos Verdes Peninsula",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-palos-verdes-peninsula.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -118.36634,
+   33.76581
+  ],
+  "bbox": [
+   -118.42842,
+   33.72197,
+   -118.30876,
+   33.80429
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "The White Bluffs viticultural area is located in Franklin County in Washington. The boundary of the White Bluffs viticultural area is as described below: \n\n(1) The beginning point is on the Richland map at the intersection of Columbia River Road and an unnamed secondary highway known locally as Sagemoor Road. From the beginning point, proceed north along Columbia River Road, crossing onto the Wooded Island map, to the Potholes Canal; then \n\n(2) Proceed west along the Potholes Canal for 150 feet to its intersection with the shoreline of the Columbia River; then \n\n(3) Proceed north along the Columbia River shoreline, crossing onto the Savage Island map, to the intersection of the shoreline with the Wahluke Slope Habitat Management boundary on Ringold Flat; then \n\n(4) Proceed east, then generally northwesterly, along the Wahluke Slope Habitat Management boundary to its intersection with the 950-foot elevation contour along the western boundary of section 16, T13N/R29E; then \n\n(5) Proceed easterly, then generally northeasterly, along the 950-foot elevation contour, passing over the Hanford NE map and onto the Eagle Lakes map, to the intersection of the elevation contour with an unimproved road in the southeast corner of section 32, T14N/T29E; then \n\n(6) Proceed east along the unimproved road for 100 feet to its intersection with an unnamed light-duty improved road known locally as Albany Road; then \n\n(7) Proceed south along Albany Road, crossing onto the Basin City map, to the road's intersection with an unnamed improved light-duty road known locally as Basin Hill Road along the southern boundary of section 21, T13N/R29E; then \n\n(8) Proceed south in a straight line for 2 miles to an improved light-duty road known locally as W. Klamath Road; then \n\n(9) Proceed east along W. Klamath Road, crossing onto the Mesa West map, to the road's intersection with another improved light-duty road known locally as Drummond Road; then \n\n(10) Proceed north along Drummond Road for 0.75 mile to its intersection with a railroad; then \n\n(11) Proceed easterly along the railroad to its intersection with an improved light-duty road known locally as Langford Road in the northeastern corner of section 4, T12N/R30E; then \n\n(12) Proceed south along Langford Road for 0.5 mile to its intersection with the 800-foot elevation contour; then \n\n(13) Proceed southwesterly along the 800-foot elevation contour, crossing onto the Eltopia map, to the contour's intersection with Eltopia West Road; then \n\n(14) Proceed east along Eltopia West Road to its intersection with the 700-foot elevation contour; then \n\n(15) Proceed southerly, then northerly along the 700-foot elevation contour, circling Jackass Mountain, to the contour's intersection with Dogwood Road; then \n\n(16) Proceed west along Dogwood Road for 1.1 mile, crossing onto the Matthews Corner map, to the road's intersection with the 750-foot elevation contour; then \n\n(17) Proceed southwesterly along the 750-foot elevation contour to its intersection with Taylor Flats Road; then \n\n(18) Proceed south along Taylor Flats Road, crossing onto the Columbia Point map, to the road's intersection with Birch Road; then \n\n(19) Proceed west along Birch Road for 1 mile to its intersection with Alder Road; then \n\n(20) Proceed south along Alder Road for 0.7 mile to its intersection with the 550-foot elevation contour; then \n\n(21) Proceed westerly along the 550-foot elevation contour to its intersection with Sagemoor Road; then \n\n(22) Proceed westerly along Sagemoor Road for 0.7 mile, crossing onto the Richland map and returning to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.274",
+     "title": "27 CFR § 9.274 Palos Verdes Peninsula",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

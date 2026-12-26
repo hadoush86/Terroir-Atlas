@@ -1,0 +1,204 @@
+{
+ "id": "gr-attiki",
+ "name": {
+  "local": "Αττική",
+  "translit": "Attiki"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1569",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1569 — Αττική",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7382"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "merlot-noir",
+   "aidani-aspro",
+   "chardonnay-blanc",
+   "syrah",
+   "carignan-noir",
+   "limniona",
+   "athiri-lefko-kotinis",
+   "trebbiano-toscano",
+   "mandilaria",
+   "malagouzia",
+   "garnacha-tinta"
+  ],
+  "unresolved": [
+   {
+    "name": "Mouchtaro",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1569",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1569_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1569",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1569_sd0.txt."
+  },
+  "spec_names": {
+   "garnacha-tinta": "Grenache Rouge"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-attiki.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   23.80166,
+   37.99782
+  ],
+  "bbox": [
+   22.8949,
+   35.82952,
+   24.08364,
+   38.3403
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR30 Attiki). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1569",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1569_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry, medium sweet and sweet white, red and rosé wines.\n\nThe white wines must hold at least 11% alcohol. Sugar by style: dry up to 9 g/L; medium dry 4.5 to 17.5 g/L; medium sweet 12.5 to 45 g/L.\n\nThe grapes must give a natural alcohol of at least 10.5%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος:10.5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g /l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/ l ): Ελάχιστη 12,5 -Μέγιστη 45 -Ολική οξύτητα εκφρασμένη σετρυγικό οξύ ( g/l ): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σεοξικό οξύ ( g/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1569",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1569_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The zone covers the whole prefecture of Attica, the land around Athens.\n\nIt takes in ancient Ikaria, where the worship of Dionysus in Attica began around 1450 BC. In the myth, King Ikarios welcomed Dionysus to the Attic town of Ikaria. The god thanked him with a vine and taught him to make wine.\n\nIkarios shared the new drink with farmers and shepherds. They drank too much, thought they had been poisoned and killed him. His daughter Erigone found his grave with the help of her dog Maira. The Athenians tied the story to the Rural Dionysia, the oldest festival of the god.\n\nMore than 3,500 years later, vines are still one of the main crops of the area.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός των οίνων της κατηγορίας 1 και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η περιοχή στην οποία αναφέρεται ο ΠΓΕ Αττική περιλαμβάνει τον αρχαίο δήμο της Ικαρίας , που ήταν ‘‘μέγας δήμος της Αττικής ανήκων εις την Αιγηίδα φυλήν’’. ( Μυθολογία της Γεωργίας Α.Ν. Λέτσα, Θεσσαλονίκη 1952). Από την Ικαρία ξεκίνησε η λατρεία του Διονύσου στην Αττική περί το 1450 π.Χ. Τη διάδοση αυτής της λατρείας, της αμπελουργίας και της παραγωγής οίνου στην Αττική συμβολίζει ο μύθος του Ικάριου. Σύμφωνα με τον μύθο , στην Ικαρία της Αττικής βασίλευε ο Ικάριος. Ο Διόνυσος επισκεπτόμενος την περιοχή έγινε δεκτός με τιμές από τον βασιλιά. Φεύγοντας ο Διόνυσος για να τον ευχαριστήσει του δώρισε ένα κλήμα και τον δίδαξε πώς να παράγει κρασί. Μετά τον πρώτο τρύγο και την παραγωγή οίνου, ο ενθουσιασμένος Ικάριος θέλησε να διδάξει την τέχνη και στους άλλους ανθρώπους. Αφού τους πρόσφερε να δοκιμάσουν το νέο ποτό, οι γεωργοί και οι βοσκοί ενθουσιασμένοι ήπιαν περισσότερο από ότι έπρεπε με αποτέλεσμα να μεθύσουν. Αισθάνθηκαν τότε ότι ο βασιλιάς προσπάθησε να τους δηλητηριάσει και μέσα στη μανία τους τον σκότωσαν. Η κόρη του Ηριγόνη με τη σκύλα της Μαίρα έψαξαν να τον βρουν και αφού η σκύλα ανακάλυψε τον τάφο του Ικάριου, η Ηριγόνη στην απελπισία της κρεμάστηκε. Οι Αθηναίοι με τον μύθο του Ικάριου συνέδεσαν την γιορτή των ‘‘κατ’ αγρούς Διονυσίων’’, την αρχαιότερη γιορτή προς τιμή του Διονύσου. Σήμερα, παρ’ ότι έχουν περάσει πάνω από 3500 χρόνια από τότε που πρωτολατρεύτηκε ο Διόνυσος, η καλλιέργεια του αμπελιού συνεχίζει να καταλαμβάνει στην περιοχή πρωτεύουσα θέση μεταξύ των γεωργικών απασχολήσεων. Το ποιοτικό δυναμικό της περιοχής επιβεβαιώνεται και από μελέτες των Ινστιτούτων Αμπέλου και Οίνου που χαρακτηρίζουν τα βορειοανατολικά αντερείσματα της Πάρνηθας καθώς και τα βόρεια αντερείσματα του Πεντελικού ως ‘‘μία εκ των προσφορότερων αμπελουργικών περιοχών της Αττικής δια καλλιέργεια αμπέλου’’ (Σκοπιμότης καλλιέργειας εν Ελλάδι ποικιλιών οινοποιίας διαδεδομένων εις την αλλοδαπήν, 1975). Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Η αμπελουργική ζώνη από την οποία προέρχονται τα σταφύλια για τον ΠΓΕ Αττική εκτείνεται στο Νομό Αττικής. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1569",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1569_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Mouchtaro"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Οίνος λικέρ",
+     "Οίνος από λιαστά σταφύλια"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός, ημίξηρος , ημίγλυκος και γλυκός | Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός | Οίνος Ερυθρωπός ξηρός και ημίξηρος, ημίγλυκος και γλυκός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10700",
+   "title": "Single document PGI-GR-A1569",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

@@ -1,0 +1,278 @@
+{
+ "id": "it-rotae",
+ "name": {
+  "local": "Rotae"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0688",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0688 — Rotae",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 10629"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "verdicchio-bianco",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "barbera-nera",
+   "aglianico",
+   "garganega",
+   "fiano",
+   "greco",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "moscato-nero-di-acqui",
+   "moscato-giallo",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "merlot-noir",
+   "malvasia-di-candia-aromatica",
+   "malvasia-bianca-di-candia",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "sagrantino",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "trebbiano-modenese",
+   "gewuerztraminer",
+   "welschriesling",
+   "riesling-weiss",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "negro-amaro",
+   "tintilia-del-molise"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Malvasia Rosa.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0688",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0688_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0688",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0688_sd0.txt."
+   }
+  ],
+  "principal": [
+   "verdicchio-bianco",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "barbera-nera",
+   "aglianico",
+   "garganega",
+   "fiano",
+   "falanghina-flegrea",
+   "greco",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "negro-amaro",
+   "moscato-nero-di-acqui",
+   "moscato-giallo",
+   "montepulciano",
+   "merlot-noir",
+   "malvasia-di-candia-aromatica",
+   "malvasia-bianca-di-candia",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "sagrantino",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "trebbiano-modenese",
+   "gewuerztraminer",
+   "tintilia-del-molise",
+   "riesling-weiss",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "muscat-a-petits-grains-blancs",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0688",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0688_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Malvasia Rosa"
+  ],
+  "spec_names": {
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "bombino-bianco": "Bombino Bianco",
+   "barbera-nera": "Barbera",
+   "aglianico": "Aglianico",
+   "garganega": "Garganega",
+   "fiano": "Fiano",
+   "falanghina-flegrea": "Falanghina",
+   "greco": "Greco",
+   "ciliegiolo": "Ciliegiolo",
+   "chardonnay-blanc": "Chardonnay",
+   "negro-amaro": "Negroamaro",
+   "moscato-nero-di-acqui": "Moscato Nero di Acqui",
+   "moscato-giallo": "Moscato Giallo",
+   "montepulciano": "Montepulciano",
+   "merlot-noir": "Merlot",
+   "malvasia-di-candia-aromatica": "Malvasia di Candia Aromatica",
+   "malvasia-bianca-di-candia": "Malvasia Bianca di Candia",
+   "syrah": "Syrah",
+   "sauvignon-blanc": "Sauvignon",
+   "sangiovese": "Sangiovese",
+   "sagrantino": "Sagrantino",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "trebbiano-modenese": "Trebbiano Modenese",
+   "gewuerztraminer": "Traminer Aromatico",
+   "tintilia-del-molise": "Tintilia",
+   "riesling-weiss": "Riesling",
+   "primitivo": "Primitivo",
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "verdot-petit": "Petit Verdot",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "welschriesling": "Riesling Italico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-rotae.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   14.20886,
+   41.64858
+  ],
+  "bbox": [
+   13.94104,
+   41.38977,
+   14.52098,
+   41.90795
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF21 Isernia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0688",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0688_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The Bianco, lightly sparkling and with a named grape, is straw yellow, light to deep. The nose is fresh and fruity, and the taste harmonious, dry and pleasant. Total alcohol is at least 10%, dry extract without sugar at least 16 g/L and total acidity at least 5 g/L.\n\nThe Bianco Passito is yellow towards amber, light to deep depending on its age. The nose is fruity and intense, and the taste harmonious, sweet and characteristic. Total alcohol is at least 14% and dry extract without sugar at least 22 g/L.",
+   "original": "Rotae Bianco, frizzante con specifica del nome del vitigno Breve descrizione testuale colore: giallo paglierino, più o meno intenso odore:fruttato fresco, sapore:armonico secco, gradevole. Titolo alcolometrico volumico totale minimo: 10% vol; Estratto non riduttore minimo: 16 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Rotae Bianco passito Breve descrizione testuale colore: giallo tendente all’ambra, più o meno intenso a secondo dell’invecchiamento; odore:fruttato, intenso; sapore:armonico, dolce, caratteristico. Titolo alcolometrico volumico totale minimo: 14% vol; Estratto non riduttore minimo: 22 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0688",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0688_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area covers about a third of the region, with fairly even relief and soils but slightly different climates. The yearly average temperature is 13.5 to 14.8°C, and average rainfall 696.8 to 1,067 mm. Together with the different grounds and exposures, this suits the growth and fruiting of the vine.\n\nThese conditions, and decades of work by growers and winemakers, gave rise to wines that the text calls of great quality and tied to their land and grape.",
+   "original": "IGT Rotae Il territorio in esame, che copre circa un terzo del territorio regionale, presenta un’orografia ed una pedologia piuttosto omogenea, è caratterizzato da condizioni climatiche leggermente diferrenti, temperatura media annua di 13,5-14,8°C, e precipitazioni medie annue comprese di 696,8-1067 mm, che associate alla diversa natura dei terreni ed all’esposizione determina un ambiente favorevole per tutte le funzioni vegeto produttive della vite. Dall’influenza reciproca di questi fattori naturali e dall’esperienza maturata dai viticoltori e vinificatori in decenni di lavoro sul territorio sono nati vini di grande qualità e tipicita legati al territorio e al vitigno di provenienza.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0688",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0688_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Malvasia Rosa"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

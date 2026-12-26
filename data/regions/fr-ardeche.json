@@ -1,0 +1,408 @@
+{
+ "id": "fr-ardeche",
+ "name": {
+  "local": "Ardèche"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1198",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1198 — Ardèche",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7941"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "villard-noir",
+   "muscat-a-petits-grains-rouges",
+   "danlas",
+   "mouyssagues",
+   "persan",
+   "muscadelle",
+   "cot",
+   "mueller-thurgau-weiss",
+   "vermentino",
+   "perdea",
+   "villard-blanc",
+   "bourboulenc",
+   "couderc-noir",
+   "counoise",
+   "monastrell",
+   "negrette",
+   "pascal-blanc",
+   "sangiovese",
+   "viognier",
+   "courbu-petit",
+   "ondenc",
+   "muscat-hamburg",
+   "mourvaison",
+   "muscat-a-petits-grains-roses",
+   "muscat-ottonel",
+   "muscardin",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "chasselas-rose",
+   "sciaccarello",
+   "aramon-blanc",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chasan",
+   "valdiguie",
+   "garnacha-tinta",
+   "alphonse-lavallee",
+   "chambourcin",
+   "chatus",
+   "chenanson",
+   "aligote",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "romorantin",
+   "chasselas-blanc",
+   "rayon-d-or",
+   "teoulier-noir",
+   "segalin",
+   "ravat-blanc",
+   "terret-blanc",
+   "terret-gris",
+   "varousset",
+   "aramon-gris",
+   "terret-noir",
+   "aranel",
+   "tibouren",
+   "aramon-noir",
+   "jurancon-noir",
+   "garnacha-roja",
+   "saint-macaire",
+   "trousseau-noir",
+   "sauvignon-gris",
+   "ganson",
+   "gamay-noir",
+   "sacy",
+   "gamay-teinturier-de-chaudenay",
+   "gewuerztraminer",
+   "rubilande",
+   "sauvignon-blanc",
+   "saint-pierre-dore",
+   "gamay-teinturier-de-bouze",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "savagnin-rose",
+   "clairette-rose",
+   "clarin",
+   "roublot",
+   "gramon",
+   "savagnin-blanc",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "roussanne",
+   "roussette-d-ayze",
+   "colombard",
+   "tourbat",
+   "aleatico",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "merlot-blanc",
+   "semillon",
+   "cabernet-franc",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "piquepoul-noir",
+   "semebat",
+   "barbaroux",
+   "marselan",
+   "marsanne",
+   "plantet",
+   "melon",
+   "biancu-gentile",
+   "meslier-petit",
+   "egiodola",
+   "servanin",
+   "verdot-petit",
+   "graciano",
+   "montils",
+   "monerac",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mondeuse-blanche",
+   "mollard",
+   "pinot-blanc",
+   "verdesse",
+   "brun-argente",
+   "pinot-meunier",
+   "pineau-d-aunis",
+   "caladoc",
+   "veltliner-fruehrot",
+   "tempranillo-tinto",
+   "calitor-noir",
+   "poulsard-noir",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "viura",
+   "mauzac-rose",
+   "cardinal",
+   "prunelard",
+   "garnacha-peluda",
+   "carignan-noir",
+   "select",
+   "portan",
+   "portugieser-blau",
+   "seinoir",
+   "raffiat-de-moncade",
+   "gamaret",
+   "negret-de-banhars",
+   "plant-de-brunel",
+   "aspiran-blanc",
+   "aspiran-gris",
+   "aspiran-noir",
+   "arbois-blanc",
+   "seyval-blanc",
+   "gamay-teinturier-freaux",
+   "tressot-noir",
+   "malingre-precoce",
+   "palomino-fino",
+   "servant",
+   "honigler"
+  ],
+  "unresolved": [
+   {
+    "name": "Muscat Cendré",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Muresconu",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Noir Fleurien",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Pagadebiti",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Oberlin",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Valerien",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Riminèse",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Rosé du Var",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Lival",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Picardan",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1198",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1198_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1198",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1198_sd0.txt."
+  },
+  "spec_names": {
+   "arbois-blanc": "Orbois",
+   "seyval-blanc": "Seyval",
+   "gamay-teinturier-freaux": "Gamay Freaux",
+   "tressot-noir": "Tressot",
+   "malingre-precoce": "Precoce de Malingre",
+   "palomino-fino": "Listán",
+   "servant": "Gros Vert",
+   "honigler": "Precoce Bousquet"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-ardeche.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   4.31478,
+   44.41585
+  ],
+  "bbox": [
+   3.26311,
+   43.46019,
+   4.88659,
+   45.36567
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR812 Gard, FR712 Ardèche). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1198",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1198_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Ardèche covers still wines and quality sparkling wines, in red, rosé and white. Still wines have at least 9% actual alcohol. The other limits, including alcohol and carbon dioxide for the sparkling wines, are those of EU law.\n\nThe wines are always fruity, more or less so depending on the grape and the winemaking. Reds are made for a soft frame and ripe, smooth tannins. Whites and rosés keep their balance, freshness and fruit. The sparkling wines have fine, fruity aromas, good acidity and fine bubbles.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Ardèche» est réservée aux vins tranquilles, vins mousseux de qualité rouges, rosés et blancs. Les vins tranquilles bénéficiant de l’indication géographique protégée « Ardèche » présentent un titre alcoométrique volumique acquis au moins égal à 9 %. Pour les vins tranquilles et vins mousseux de qualité, les teneurs (seuil ou limite) en titre alcoométrique acquis (mousseux seulement), titre alcoométrique total, acidité totale, acidité volatile, anhydride sulfureux total et anhydride carbonique (mousseux seulement) sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins produits sont caractérisés par des arômes fruités, toujours présents, même si leur intensité et leur nature varient selon les cépages et les technologies utilisées. Pour les vins rouges, les extractions sont conduites pour obtenir des structures douces aux tannins mûrs et suaves. Pour les vins blancs et rosés, les vinifications mises en œuvre permettent de maintenir d’excellents équilibres, de préserver la fraîcheur des vins et le fruité. Les vins mousseux de qualité présentent une finesse aromatique allant sur le fruité et une bonne acidité donnant en bouche une fraicheur gustative agréable associée à de fines bulles.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1198",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1198_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The Ardèche, once called Vivarais, climbs from 40 m, where the river Ardèche meets the Rhône, to 1,754 m on Mont Mézenc. The Rhône valley is its eastern limit for 140 km, and the high plateaus of the Massif Central close it to the west. It has five natural regions, and our copy describes three.\n\nThe mountains in the west are granite topped with lava flows and peaks. The climate is harsh, with snow, violent winds and about 1,500 mm of rain a year. Cattle graze there. The plateaus of Haut-Vivarais and the Cévennes, at 300 to 400 m, are narrow green ridges cut by wild gorges. They are used for dairy cows, goats, sheep, apricots and cherries.\n\nBas-Vivarais, cradle of the river Ardèche, is the land of vines, garrigue and cereals. It is low country of limestone and marl. The climate is hot and dry, almost Mediterranean, with a mild 3 to 4°C in January. The Mistral dominates, and damp winds from the south and west bring short, heavy rain.",
+   "original": "Informations détaillées sur la zone géographique: L'Ardèche, département du sud-est de la France, correspondant à l'ancien pays du Vivarais, offre une physionomie très contrastée comme le suggère le dénivelé relevé de la confluence du Rhône et de la rivière Ardèche (40 m au dessus du niveau de la mer), situé au sud-est du département, jusqu’au sommet du Mont Mézenc culminant à 1.754 m (au centre-ouest). La vallée du Rhône est sa limite naturelle à l’est, sur une longueur de 140 km, les hauts-plateaux du Massif Central le confinent à l’ouest. On distingue cinq grandes régions naturelles : La montagne qui se trouve en bordure occidentale du département. Les reliefs granitiques peu érigés (altitude moyenne : 1.000 m) du Velay basaltique, du massif du Mézenc, des monts du Forez, sont recouverts en leur centre de coulées volcaniques d'où émergent des pitons (mont Mézenc : 1 754 mètres – mont Gerbier de Jonc : 1 551 mètres). Inclinée en pente douce vers l'ouest où naissent des cours d'eau tel le fleuve Loire. Le climat y est rude : neige et vents violents (« la burle ») en période hivernale, brouillards fréquents dans les vallées, écarts de température très sensibles entre les saisons, pluies abondantes (1 500 mm/an en moyenne) fortement concentrées en septembre-octobre. L’activité agricole dominante est l’élevage bovin. Les plateaux du Haut-Vivarais et des Cévennes (altitude : 300 à 400 m) assurent la transition vers la vallée du Rhône, sous la forme de crêtes verdoyantes élevées et étroites, séparées par des gorges sauvages et infranchissables. Le réseau hydrographique y est torrentiel, nourri par de fréquentes et intenses pluies d'été. Le climat est relativement moins rigoureux qu’en montagne. Cette région est dédiée à l’élevage laitier (vaches et chèvres), ovin (partie cévenole) et à la production fruitière (abricots, cerises). Le Bas-Vivarais : c’est le berceau de la rivière Ardèche. Affluent du Rhône, elle suit une pente générale sud-est, en marquant de son empreinte les paysages (Gorges de l’Ardèche). D’une altitude faible, cette région de calcaires ou de marnes présente des dépressions mollement ondulées, au profil parfois aigu. Le climat y est chaud et sec, déjà presque méditerranéen. Les températures hivernales sont douces (+3° à +4° C en janvier). Si les vents du nord-est (Mistral) dominent, soufflent aussi ceux du sud (« vent du midi ») et de l'ouest, humides, générant quelques brefs mais intenses épisodes pluvieux. Le réseau hydrographique y est moins dense que dans les sols cristallins. C'est le pays de la vigne et de la garrigue, des céréales. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1198",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1198_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Muscat Cendré",
+     "Noir Fleurien",
+     "Oberlin",
+     "Valerien",
+     "Rosé du Var",
+     "Lival"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Muresconu",
+     "Pagadebiti",
+     "Riminèse",
+     "Picardan"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Primeur"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1978-03-17; that is the register's date, often later than the name's own history."
+   },
+   {
+    "what": "Wine basin",
+    "why": "In Gard, Lot-et-Garonne and Isère the official annex names whole 2008 cantons rather than communes, so areas mostly in those cantons have no basin listed."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Quality sparkling wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles, vins mousseux de qualité rouges, rosés et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1198",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

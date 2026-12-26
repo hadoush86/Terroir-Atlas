@@ -1,0 +1,192 @@
+{
+ "id": "fr-grignan-les-adhemar",
+ "name": {
+  "local": "Grignan-les-Adhémar"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0929",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-16",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0929 — Grignan-les-Adhémar",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8005"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-grignan-les-adhemar.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.87902,
+   44.313
+  ],
+  "bbox": [
+   4.71275,
+   44.30361,
+   5.06769,
+   44.53158
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "bourboulenc",
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "garnacha-blanca",
+   "garnacha-tinta",
+   "marsanne",
+   "marselan",
+   "monastrell",
+   "roussanne",
+   "syrah",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "bourboulenc": "Bourboulenc",
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-tinta": "Grenache",
+   "marsanne": "Marsanne",
+   "marselan": "Marselan",
+   "monastrell": "Mourvèdre",
+   "roussanne": "Roussanne",
+   "syrah": "Syrah",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0929",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0929_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Grignan-les-Adhémar covers still red, rosé and white wines. Natural alcohol is at least 11%, and total alcohol at most 13% if the must is enriched. Sugar (glucose and fructose) is at most 4 g/L in whites and rosés. In reds it is at most 3 g/L, or 4 g/L where natural alcohol is above 14%.\n\nAt bottling, reds hold at most 0.4 g/L of malic acid. Volatile acidity is at most 18.37 milliequivalents per litre in reds and 14.28 in whites and rosés. The text also sets a minimum for tannin and colour: a total polyphenol index of at least 40 and a colour intensity above 5. Limits for total acidity and total sulphur dioxide are those of EU law.",
+   "original": "Caractéristiques analytiques Les vins de l’appellation d'origine « Grignan-les-Adhémar » sont des vins tranquilles qui se déclinent en vins rouges, rosés ou blancs. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 %. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins présentent, après fermentation, une teneur en sucres fermentescibles(glucose + fructose) inférieure ou égale à, suivantes: -Vins blancs et rosés: 4 g/l -Vins rouges avec titre alcoométrique volumique naturel inférieur ou égal à 14 %: 3 g/l -Vins rouges avec titre alcoométrique volumique naturel supérieur à 14 %: 4 g/l Au stade du conditionnement, les vins présentent une teneur en acidité volatile inférieure ou égale à : -18,37 milliéquivalents par litre pour les vins rouges; -14,28 milliéquivalents par litre pour les vins blancs et rosés. Au stade du conditionnement, les vins présentent un indice de polyphénols totaux (DO 280nm) Supérieur ou égal à 40. Au stade du conditionnement, les vins présentent une intensité colorante modifiée (DO 420 nm + DO 520 nm + DO 620 nm) supérieure à 5. Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13 %. Les teneurs en acidité totale et anhydride sulfureux total sont celles fixées par la réglementation communautaire. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0929",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0929_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is in the heart of the Drôme Provençale, where the Dauphiné, the Comtat, the Massif Central and the foothills of the Alps meet. It covers 21 communes on the left bank of the Rhône, south of Montélimar and north of Bollène. The land is flat or hilly in turn, at about 200 m on average.\n\nMost of the ground is Miocene. In the east there is marly sand and marl, in the centre yellowish sand and sandstone with light, poor soils. The south has stony limestone and clay terraces left by the Aygues. The Rhône made terraces in the west, and older ones lie in the north against limestone hills. These thin soils were scrubland. Most vines came only between 1960 and 1970.\n\nThe climate marks a border. It is Mediterranean, less so towards the north, where the olive tree and Grenache reach their limit. Rain is irregular, 700 to 1000 mm a year. The average is 13°C, with about 2,500 hours of sun. Frequent wind, mostly the Mistral, dries the slopes.",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique de l’appellation d’origine contrôlée « Grignan-les-Adhémar » est implantée au cœur de la Drôme Provençale, dénomination qui désigne un territoire de transition et un carrefour entre le Dauphiné actuel et le Comtat, le Massif Central et les Préalpes. Elle est située sur la rive gauche du Rhône, au sud de Montélimar, et au nord de Bollène dans le département de la Drôme et couvre le territoire de 21 communes comprises entre le Rhône, à l’ouest, et l’Enclave des Papes, à l’est. Le relief présente une alternance de situations tantôt planes, tantôt collinaires mais avec une altitude modérée, de 200 mètres en moyenne. Le substratum de l'ensemble de la zone géographique est principalement constitué par les formations du Miocène moyen. Ce sont, à l’est (communes de Grignan et de Colonzelle), des sables marneux et des marnes à bancs de molasse appelés « Molasses de Grignan ». Au centre, ces dépôts helvétiens se poursuivent ensuite par les sables et grès jaunâtres (Saffres) de Valréas. Ils donnent des sols légers sablonneux plus ou moins profonds, peu riches en réserves minérales. Au sud, la commune de La Baume-de-Transit se singularise par des terrasses wurmiennes aux sols argilo-calcaires et caillouteux déposés par la rivière l’Aygues tandis qu’à l’ouest, se situent les terrasses fluviatiles du fleuve Rhône. Au nord, des terrasses fluviatiles plus anciennes viennent s’appuyer sur les collines calcaires fermant la vallée du Rhône et sont en partie recouvertes d’éboulis calcaires issus de ces versants. Ces territoires aux sols pauvres et maigres étaient le domaine de la garrigue (Bois des Mattes). Ils ont fait l’objet d’une colonisation viticole relativement récente, dans la décennie 1960-1970. Le climat général de ce territoire marque une frontière. Il est de type méditerranéen, plus ou moins dégradé en allant vers le nord de cette région qui coïncide avec la limite septentrionale de culture de l’olivier et du cépage grenache N. Les précipitations sont irrégulières, les moyennes annuelles variant entre 700 millimètres et 1000 millimètres. Les températures clémentes se situent autour d'une moyenne annuelle de 13°C avec une insolation importante d’environ 2500 heures par an (station de Montélimar). La fréquence du vent (mistral surtout) renforce l’aridité des coteaux voués souvent à la vigne. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0929",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0929_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,233 @@
+{
+ "id": "za-hemel-en-aarde-valley",
+ "name": {
+  "local": "Hemel-en-Aarde Valley",
+  "alt": [
+   "Hemel-en-Aarde Vallei"
+  ]
+ },
+ "country": "ZA",
+ "parent": "za-walker-bay",
+ "children": [],
+ "classification": {
+  "scheme": "South Africa: Wine of Origin scheme (Liquor Products Act 60 of 1989)",
+  "level": "WO ward",
+  "eu_type": null,
+  "register_id": "UK hemel-en-aarde-valley",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "Date of demarcation not in the list; the regulator's register (SAWIS) is unreachable from this build environment."
+  },
+  "governing_body": "Wine Certification Authority (formerly the Wine and Spirit Board), administered by SAWIS",
+  "status_note": "Also protected in the UK (UK registration 2020-12-31)."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.gov.uk/protected-food-drink-names/hemel-en-aarde-valley",
+   "title": "UK GI register: Hemel-en-Aarde Valley",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  },
+  {
+   "url": "https://www.wosa.co.za/DocumentLibrary/DownloadDoc/32B8A60F-4513-476E-9CDE-D567DB3B5249",
+   "title": "Production areas defined in terms of the Wine of Origin Scheme (February 2026)",
+   "publisher": "Wines of South Africa (WOSA)",
+   "accessed": "2026-12-12",
+   "tier": "secondary",
+   "note": "The scheme's official list of production areas as republished by the industry body WOSA (linked from https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa); the regulator's site (SAWIS / Wine Certification Authority) is unreachable from this build environment. Saved as pipeline/raw/za_wosa/Production_areas_Eng_Afr_Feb26.pdf."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   19.22012,
+   -34.39455
+  ],
+  "bbox": [
+   19.16012,
+   -34.44455,
+   19.28012,
+   -34.34455
+  ],
+  "sources": [
+   {
+    "url": "https://www.wosa.co.za/DocumentLibrary/DownloadDoc/32B8A60F-4513-476E-9CDE-D567DB3B5249",
+    "title": "Production areas defined in terms of the Wine of Origin Scheme (February 2026)",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-12",
+    "tier": "secondary",
+    "note": "The scheme's official list of production areas as republished by the industry body WOSA (linked from https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa); the regulator's site (SAWIS / Wine Certification Authority) is unreachable from this build environment. Saved as pipeline/raw/za_wosa/Production_areas_Eng_Afr_Feb26.pdf."
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/ZA.zip",
+    "title": "GeoNames gazetteer, South Africa (ZA.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the place the unit is named after (GeoNames: Hemel-en-Aarde Valley), not the Wine of Origin boundary set by the Wine Certification Authority."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "A Wine of Origin area certifies where the grapes were grown; it has no grape list of its own (the national list of approved varieties applies)."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The Afrikaans name means “heaven and earth”. The Wine Society says that a Moravian missionary gave it. Tim Hamilton Russell bought 170 ha here in 1975. The first modern vines were planted in 1976, and the first wine was the 1981. Bouchard Finlayson followed in 1989 or 1991, depending on the source. In 2006 the area became two wards, Hemel-en-Aarde Valley and Upper Hemel-en-Aarde Valley. Hemel-en-Aarde Ridge joined them in 2009.",
+  "key_dates": [
+   {
+    "year": 1975,
+    "event": "Tim Hamilton Russell buys 170 ha"
+   },
+   {
+    "year": 1976,
+    "event": "First modern vines"
+   },
+   {
+    "year": 1981,
+    "event": "First vintage"
+   },
+   {
+    "year": 2006,
+    "event": "Hemel-en-Aarde Valley becomes a ward"
+   },
+   {
+    "year": 2009,
+    "event": "Hemel-en-Aarde Ridge becomes the third ward"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.thewinesociety.com/discover/explore/regional-guides/into-the-fold/",
+    "title": "Into the fold: Hemel-en-Aarde",
+    "publisher": "The Wine Society (wine merchant)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.decanter.com/premium/south-africas-hemel-en-aarde-a-chardonnay-paradise-524145",
+    "title": "South Africa’s Hemel-en-Aarde: a Chardonnay paradise",
+    "publisher": "Decanter",
+    "accessed": "2026-12-23",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://wineanorak.com/southafrica/hemelenaarde1intro.htm",
+    "title": "Hemel-en-Aarde: introduction",
+    "publisher": "Wineanorak (Jamie Goode)",
+    "accessed": "2026-12-23",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.winewithseth.com/winewiki/walker-bay/",
+    "title": "Walker Bay: wine guide",
+    "publisher": "Wine with Seth",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of articles in Decanter and Wineanorak, with The Wine Society.\n\nThis ward is the lowest of three in a valley behind Hermanus. It begins about 2 km from the sea, at 50 to 100 m. The soil is shale rich in clay and iron. Cool breezes and fog come from the ocean and its cold Benguela Current. About 750 mm of rain falls in a year.\n\nFarther inland, Upper Hemel-en-Aarde Valley lies at 150 to 350 m, mostly on broken-down granite. Hemel-en-Aarde Ridge is the highest, at 300 to 400 m. Each has its own page.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.decanter.com/premium/south-africas-hemel-en-aarde-a-chardonnay-paradise-524145",
+     "title": "South Africa’s Hemel-en-Aarde: a Chardonnay paradise",
+     "publisher": "Decanter",
+     "accessed": "2026-12-23",
+     "tier": "reliable"
+    },
+    {
+     "url": "https://wineanorak.com/southafrica/hemelenaarde1intro.htm",
+     "title": "Hemel-en-Aarde: introduction",
+     "publisher": "Wineanorak (Jamie Goode)",
+     "accessed": "2026-12-23",
+     "tier": "reliable"
+    },
+    {
+     "url": "https://www.thewinesociety.com/discover/explore/regional-guides/into-the-fold/",
+     "title": "Into the fold: Hemel-en-Aarde",
+     "publisher": "The Wine Society (wine merchant)",
+     "accessed": "2026-12-23",
+     "tier": "secondary"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“W.O. Hemel-en-Aarde Valley” on the label",
+     "rule": "All of the grapes (100%) must come from the ward."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest, and the wine must be certified."
+    },
+    {
+     "term": "The seal on the bottle",
+     "rule": "It shows that the wine was certified: what the label says about origin, grape and vintage has been checked."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_scheme.php",
+    "title": "Wine of Origin scheme",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_cultivar.php",
+    "title": "Wine of Origin: cultivar",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_vintage.php",
+    "title": "Wine of Origin: vintage",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_seal.php",
+    "title": "The certification seal",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

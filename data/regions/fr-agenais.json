@@ -1,0 +1,210 @@
+{
+ "id": "fr-agenais",
+ "name": {
+  "local": "Agenais"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1207",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1983-12-09"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1207 — Agenais",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8125"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscadelle",
+   "cot",
+   "perdea",
+   "bouchales",
+   "ondenc",
+   "manseng-petit-blanc",
+   "chardonnay-blanc",
+   "chasan",
+   "manseng-gros-blanc",
+   "arriloba",
+   "segalin",
+   "jurancon-noir",
+   "gamay-noir",
+   "fer",
+   "abouriou",
+   "sauvignon-blanc",
+   "alicante-henri-bouschet",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "semillon",
+   "baroque",
+   "cabernet-franc",
+   "semebat",
+   "egiodola",
+   "mauzac-blanc",
+   "tannat",
+   "prunelard",
+   "liliorila",
+   "palomino-fino"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1207",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1207_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1207",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1207_sd0.txt."
+  },
+  "spec_names": {
+   "palomino-fino": "Listán"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-agenais.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   0.45396,
+   44.37069
+  ],
+  "bbox": [
+   -0.14069,
+   43.97435,
+   1.07821,
+   44.76453
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR614 Lot-et-Garonne). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1207",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1207_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Agenais covers still red, rosé and white wines, sparkling rosé and white wines, and white wines from overripe grapes. Actual alcohol is at least 9.5% for still whites and rosés and for sparkling wines, and 10% for reds.\n\nVolatile acidity is at most 16.36 milliequivalents per litre in still reds, 12.27 in still whites and rosés and 8.18 in sparkling wines. Sparkling wines hold less than 125 mg/L of total sulphur dioxide.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Agenais » est réservée aux vins tranquilles rouges, rosés et blancs, aux vins mousseux rosés et blancs et aux vins blancs de raisins surmûris. Les vins tranquilles et mousseux bénéficiant de l’indication géographique protégée « Agenais » présentent les caractéristiques suivantes : -Titre alcoométrique volumique acquis minimal de 9,5% pour les vins tranquilles blancs et rosés et pour les vins mousseux rosés et blancs et 10% pour les vins rouges, -Teneur en acidité volatile maximale de 16,36 milliéquivalents par litre pour les vins tranquilles rouges, de 12,27 milliéquivalents par litre pour les vins tranquilles blancs et rosés et de 8,18 milliéquivalents par litre pour les vins mousseux rosés et blancs, -Teneur en SO total inférieure à 125 milligrammes par litre pour les vins 2 mousseux rosés et blancs. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1207",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1207_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Agenais is the name of an old district of Guyenne in the south-west. Its vineyard spreads across the Lot-et-Garonne, upstream from Bordeaux, on both banks of the Garonne.\n\nThe river is wide here, in the middle of a vast plain. Hills rise on each side, facing south and south-west on the right bank and north and north-east on the left. To the west the sands of the Landes carry pine forest. To the south, the Nérac country carries on the soft sandstone and clay hills of the Gers, with cereals and vines. North of the river are rolling limestone hills: the Duras country in the north-east, with vines and plum trees, and the wooded Lémance in the north-west. Between the Lot and the Garonne lies the deeply cut plateau of Pays de Serres, with cereals, meadows and plum orchards. The tip of the Cahors limestone plateau around Tournon-d'Agenais is left out.\n\nThe climate is balanced, between the ocean and the more continental Toulouse region. Winters are mild and damp, summers often very hot, with hail storms that can be devastating. Most rain falls in autumn and spring, and valley fogs are common. Slope, rock, plants and winds make a patchwork of small climates.\n\nThe Romans probably brought the vine. Monks then spread it along the road to Santiago de Compostela.",
+   "original": "Informations détaillées sur la zone géographique: Le vignoble de l’IGP « Agenais », qui fait référence à une ancienne contrée française du Sud-Ouest de la France qui dépendait de la Guyenne, s’étend sur le département du Lot-et-Garonne. Au cœur de l’Aquitaine, en amont de Bordeaux, il est implanté sur les terroirs qui bordent les deux rives de la Garonne. Les terroirs sont variés, délimités par la Garonne, large et située au milieu d’une vaste plaine alluviale. De chaque côté, s’étendent des collines dont l’orientation dépend de la rive : sud -sud-ouest pour la rive droite et nord -nord-est pour la rive gauche. A l’ouest et au sud de la Garonne, les sables des Landes recouvrent la pointe du plateau landais pour former la forêt de résineux des landes de Gascogne. Au sud, le Néracais est la continuité des coteaux molassiques du Gers et porte une agriculture céréalière et viticole. Au nord de la Garonne, c’est globalement une zone de collines calcaires aux formes vallonnées. Au nord-est le Duraquois est la continuité des plateaux girondins et porte la vigne et le prunier. Au nord-ouest, la Lémance est la continuité du Périgord noir avec d’importants boisements de feuillus. Enfin entre Lot et Garonne s’étend le pays de Serres, vaste plateau très découpé qui porte des cultures céréalières, des prairies et des vergers de pruniers. La pointe occidentale du causse cadurcien qui pénètre dans le canton de Tournon-d’Agenais est exclue de la zone de production de l’IGP « Agenais ». Au-delà de ces terroirs variés, le trait commun reste le climat équilibré de la Moyenne Garonne, à mi-chemin entre les tendances océaniques et le climat plus continental de la région toulousaine. Les hivers sont doux et humides et les étés propices à de lourdes chaleurs avec des orages de grêle parfois dévastateurs. Les maxima de pluviométrie se situent à l’automne et au printemps. Les brouillards sont fréquents dans les vallées une bonne partie de l’année. En définitive, le département est soumis à une mosaïque de microclimats selon la topographie, la situation, la géologie, le couvert végétal et la dominance des vents. L’homme sait adapter ses pratiques viticoles (cépages, modes de conduites) pour tirer la meilleure partie de cette diversité. Informations détaillées sur le produit: Comme dans de nombreux vignobles, la vigne a été probablement introduite par les romains avant d’être développée par les ordres monastiques le long du chemin de Saint Jacques de Compostelle. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1207",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1207_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1983-12-09; that is the register's date, often later than the name's own history."
+   },
+   {
+    "what": "Wine basin",
+    "why": "In Gard, Lot-et-Garonne and Isère the official annex names whole 2008 cantons rather than communes, so areas mostly in those cantons have no basin listed."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Sparkling wine",
+   "Wine of overripe grapes"
+  ],
+  "colours_words": "est réservée aux vins tranquilles rouges, rosés et blancs, aux vins mousseux rosés et blancs et aux vins blancs de raisins surmûris",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1207",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

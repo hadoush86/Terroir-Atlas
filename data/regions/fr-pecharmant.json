@@ -1,0 +1,198 @@
+{
+ "id": "fr-pecharmant",
+ "name": {
+  "local": "Pécharmant"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0823",
+  "status": "registered",
+  "year_created": {
+   "value": 1946,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5852",
+     "title": "Cahier des charges (PDO-FR-A0823, eAmbrosia attachment 5852)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 12 mars 1946 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1801 of 6 décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5852",
+     "title": "Cahier des charges (PDO-FR-A0823, eAmbrosia attachment 5852)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0823 — Pécharmant",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1061"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-pecharmant.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   0.57887,
+   44.86597
+  ],
+  "bbox": [
+   0.49693,
+   44.85425,
+   0.59955,
+   44.90672
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cot",
+   "merlot-noir"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cot": "Cot",
+   "merlot-noir": "Merlot"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0823",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0823_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 54.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5852",
+    "title": "Cahier des charges (PDO-FR-A0823, eAmbrosia attachment 5852)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Pécharmant covers dry still red wines. Natural alcohol is at least 11.5%, and total alcohol at most 13.5% if the must is enriched. Bottled wines hold at most 0.3 g/L of malic acid. Sugar (glucose and fructose) is at most 3 g/L, and volatile acidity at most 16.32 milliequivalents per litre.\n\nThe index of total polyphenols, a measure of colour and tannin, is at least 50 at bottling. The limit for total sulphur dioxide is that of EU law.\n\nThe wines are known as generous, full-bodied and well built. They blend Cabernet Franc, Cabernet Sauvignon, Cot and Merlot, none of them above 65%. The colour is usually a fine, dense, dark red. Ample and rich in tannin, they promise a long life and gain elegance with time.",
+   "original": "Caractéristiques analytiques Les vins sont des vins rouges secs tranquilles. Les vins présentent, au stade du conditionnement, une teneur en acide malique inférieure ou égale à 0,3 gramme par litre. Les vins présentent après fermentation : -une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale à 3 grammes par litre ; -une teneur en acidité volatile inférieure ou égale à 16, 32 milliéquivalents par litre (0, 80 gramme par litre de H2SO4). Les vins présentent, au stade du conditionnement un indice de polyphénols totaux (IPT) mesuré à 280 nanomètres supérieur ou égal à 50. Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13,5 %. La teneur en anhydride sulfureux total est celle fixée par la règlementation communautaire. Les vins présentent un titre alcoométrique volumique naturel minimum de 11,5 %. Caractéristiques organoleptiques Les vins sont des vins rouges réputés pour être généreux, corsés et charpentés. Ils sont issus de l’assemblage des cépages cabernet franc N, cabernet sauvignon N, cot N et merlot N, assemblage dans lequel aucun d’entre eux ne doit être présent dans une proportion supérieure à 65 %. Ils possèdent généralement une belle robe rouge sombre et dense. Amples et riches en tanins, ils laissent présager de leur longévité et acquièrent de l’élégance au fil du temps. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0823",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0823_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Bergerac lies at the foot of an amphitheatre of hills. Rosette is in the western part and Pécharmant in the eastern part, between the Dordogne valley to the south and forests to the east and north. The plots are in the north-east of Bergerac and in Creysse, Lembras and Saint-Sauveur.\n\nThe bedrock is Cretaceous limestone, seen along the valleys. Over it lie brown clayey sand and pebbles, with scraps of old Dordogne terraces on the hilltops. Iron built up below ground and made a layer of iron-rich clay known here as “tran”. The clays are mottled yellow, red and even bluish, mixed with bits of sandstone and flint.\n\nThe hills face south around Bergerac. The climate is a softened oceanic one, with less rain and a little more cold than on the Atlantic coast.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La ville de Bergerac se situe au pied d’un amphithéâtre de collines dont la partie occidentale abrite la zone géographique de l’appellation d’origine contrôlée « Rosette » et la partie orientale abrite celle de l’appellation d’origine contrôlée « Pécharmant ». Cette dernière est limitée naturellement, au sud, par la vallée de la Dordogne, à l’est, par les forêts de Liorac et de Monclard et, au nord, par la forêt du Landais. Elle est traversée par la vallée du Caudeau. La zone géographique est située sur un axe nord-ouest/sud-est correspondant à un changement de faciès géologique.Au nord de cet axe, les calcaires du Crétacé affleurent et constituent le soubassement de l’immense plateau calcaire du Périgord qui s’appuie sur les contreforts métamorphiques du Massif Central.Au sud de cet axe, les calcaires crétacés sont recouverts par les molasses lacustres du Tertiaire. Au cœur du vignoble Bergeracois, les parcelles précisément délimitées pour la récolte des raisins se situent dans la partie nord-est du territoire de la commune de Bergerac ainsi que sur les territoires des communes de Creysse, Lembras et Saint-Sauveur. Elles reposent sur un substratum constitué de calcaires crétacés qui affleurent le long des vallées de la Dordogne et du Caudeau, sur des versants recouverts par les formations de l’Eocène supérieur constituées de sables argileux bruns et de galets, ou au sommet des croupes des lambeaux de terrasses quaternaires de la Dordogne plus ou moins remaniées avec les formations superficielles. Le climat subtropical à l’Eocène, combiné à une forte érosion, a conduit à la formation d’une quantité considérable de silex largement exploités au paléolithique. L’accumulation de fer dans le sous-sol a favorisé la formation d’une couche d’argile ferrugineuse localement appelée « tran ». Les formations pédologiques sont variées, avec des argiles bigarrées, mêlées de débris de grès et de silex, avec des lentilles argileuses versicolores, jaunes, rouges et même bleutées. Souvent des galets roulés quartzeux sont mêlés à ces argiles. Ces formations détritiques sont recouvertes de limons, d’origine plus récente, en partie éolienne. Le réseau hydrographique a construit un ensemble de coteaux remarquables, exposés au midi, et entourant la ville de Bergerac. Le climat est un climat océanique atténué, moins pluvieux et un peu plus froid que sur la façade atlantique. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0823",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0823_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ }
+}

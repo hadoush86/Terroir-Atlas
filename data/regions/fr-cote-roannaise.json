@@ -1,0 +1,185 @@
+{
+ "id": "fr-cote-roannaise",
+ "name": {
+  "local": "Côte Roannaise"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0201",
+  "status": "registered",
+  "year_created": {
+   "value": 1994,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2426",
+     "title": "Cahier des charges (PDO-FR-A0201, eAmbrosia attachment 2426)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 14 février 1994 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0201 — Côte Roannaise",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2261"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cote-roannaise.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   3.91511,
+   46.06017
+  ],
+  "bbox": [
+   3.85309,
+   45.92661,
+   4.04486,
+   46.17588
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "gamay-noir"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "gamay-noir": "Gamay"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0201",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0201_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 66.0,
+   "min_planting_density_vines_ha": 4500.0,
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 66.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2426",
+    "title": "Cahier des charges (PDO-FR-A0201, eAmbrosia attachment 2426)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Côte Roannaise covers dry still red and rosé wines. Natural alcohol is at least 10%, and total alcohol at most 12.5% if the must is enriched. Bottled reds hold at most 0.4 g/L of malic acid.\n\nSugar (glucose and fructose) is at most 2 g/L in reds and 3 g/L in rosés. Volatile acidity is at most 13.17 milliequivalents per litre in reds and 12.17 in rosés, and total sulphur dioxide at most 125 mg/L in both. The limit for total acidity is that of EU law.\n\nReds are a bright cherry red with violet glints. The nose usually has red fruit with vegetal and spicy notes. They range from light, fruity and supple with silky tannins to fuller wines with mineral notes, which age better.",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles rouges ou rosés. Les vins ont un titre alcoométrique volumique naturel minimum de 10%. Les vins ne dépassent pas après enrichissement, le titre alcoométrique volumique total de 12,5 %. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins finis prêts à être mis à la consommation, présentent les normes analytiques suivantes : PARAMETRE Vins rouges Vins rosés ANALYTIQUE Teneur maximale en sucres fermentescibles 2 3 (Glucose + Fructose) (grammes par litre) Teneur maximale en acidité volatile 13,17 12,17 (milliéquivalents par litre) Teneur maximale en SO 2 total 125 125 (milligrammes par litre) Les teneurs en acidité totale sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges ont une robe vive, d’un rouge cerise à reflets violacés. Le nez développe généralement des arômes de fruits rouges avec des notes végétales et épicées. En bouche, les vins présentent une grande amplitude aromatique, allant, de vins légers et fruités dans lesquels s’expriment souplesse et tanins soyeux, à des vins plus corsés aux notes minérales. Ces derniers sont alors plus aptes au vieillissement. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0201",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0201_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is 14 communes in the north-west of the Loire, stretched over 35 km on the eastern side of the Monts de la Madeleine, 10 km from Roanne. Those hills rise to 1164 m. A fault made when the Alps rose parts them from the plain, where the Loire flows.\n\nVines stand at 350 to 550 m in rolling country that faces mostly east and south-east. The rock is old granite, schist and gneiss. It weathers to acid, sandy, light soils that drain and warm up fast. They are fairly uniform, and a little deeper and more clayey at the foot.\n\nThe climate is oceanic with a clear continental side. Winters are fairly cold, with 73 days of frost on average. Rain is moderate, with slightly more in summer. Summers are hot: above 20°C on average in July and August, and above 15°C from June to September.\n\nThe hills are the key. They block wet Atlantic weather and leave a dry island at their foot. Above the plain, the vines escape late spring frost, and morning fog clears quickly. Texts mention wine near Villerest as early as 970.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique s’étend sur le versant oriental des Monts de la Madeleine qui culminent à 1164 mètres d’altitude, à 10 kilomètres de Roanne. Elle occupe un relief rectiligne d'origine tectonique séparant les Monts de la Madeleine, à l'ouest, de la plaine de Roanne, à l'est, où coule la Loire. La zone géographique couvre ainsi le territoire de 14 communes, dans la partie nord-ouest du département de la Loire, et s’étire sur 35 kilomètres. Le relief séparant les Monts de la Madeleine et le bassin de la Loire correspond à une fracture formée à l’ère Tertiaire lors du soulèvement alpin. La plaine de Roanne est un fossé d'effondrement creusé au sein du socle paléozoïque du Massif Central, de nature granitique ou métamorphique (schistes, gneiss). Le vignoble est situé sur des coteaux d'altitude comprise entre 350 mètres et 550 mètres, au cœur d’un paysage vallonné d'exposition générale est/sud-est. Les substrats sont principalement des granites et des roches métamorphiques de l’ère Primaire représentées par des schistes et des gneiss. L’altération des roches du socle génère des arènes siliceuses et acides sur lesquelles se développent des sols sableux, légers, qui s’égouttent et se réchauffent rapidement. Ces sols d’arène sont assez homogènes, les piémonts étant un peu plus profonds et riches en argile. Le climat est océanique, avec de nettes nuances continentales. Il s'exprime par des hivers assez froids avec des jours de gel nombreux (73 jours en moyenne par an), et une pluviométrie modérée (avec un léger maximum estival). Les étés sont particulièrement chauds, avec des températures supérieures à 20°C en moyenne pour les mois de juillet et août, ainsi qu’une moyenne mensuelle supérieure à 15°C de juin à septembre. L’élément déterminant du climat de la zone géographique est lié aux Monts de la Madeleine, qui constituent, à l’ouest, une barrière efficace contre les perturbations humides venues de l’Atlantique et induisent un effet de foehn. Un îlot de sécheresse s’étire au pied du relief. Le vignoble, dominant la plaine de Roanne, est à l’abri des gelées tardives de printemps et les brouillards matinaux s'y dissipent rapidement. b) – Description des facteurs humains contribuant au lien L’ancienneté de la tradition viticole dans la région roannaise est attestée par de nombreux documents, comme les chartes du Forez. Les textes les plus anciens remontent au Moyen-âge (970) et font état de vins dans la région de Villerest. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0201",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0201_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ }
+}

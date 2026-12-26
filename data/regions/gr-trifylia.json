@@ -1,0 +1,191 @@
+{
+ "id": "gr-trifylia",
+ "name": {
+  "local": "Τριφυλία",
+  "translit": "Trifylia"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0063",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0063 — Τριφυλία",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 61"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "roditis",
+   "cabernet-sauvignon",
+   "trebbiano-toscano",
+   "garnacha-blanca",
+   "tempranillo-tinto",
+   "carignan-noir",
+   "syrah",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "agiorgitiko",
+   "cabernet-franc",
+   "garnacha-tinta"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0063",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0063_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0063",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0063_sd0.txt."
+  },
+  "spec_names": {
+   "garnacha-tinta": "Grenache Rouge"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-trifylia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.667,
+   37.25
+  ],
+  "bbox": [
+   21.49708,
+   37.11474,
+   21.83692,
+   37.38526
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR255 Messinia). The demarcated area lies within them and can be smaller. The pin stands on Kyparissia, the main town of Trifylia.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Kyparissia",
+    "title": "Kyparissia",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0063",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0063_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry and medium sweet white, red and rosé wines.\n\nOur stored copy of the official text holds no full set of limits, so none are given here.\n\nThe medium sweet rosé is a lively, intense pomegranate colour. It is very fruity, with cherry, strawberry and red rose, well-built acidity, a rich body, a complex taste and a long, aromatic finish.",
+   "original": "Οίνος Ερυθρωπός ημίγλυκος Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0% Vol -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Ελάχιστη 12,5 -Μέγιστη 45,0 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l ): Ελάχιστη 4,8 -Μέγιστη 7,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l): Μέγιστη 1,0 -Περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg / l): 250 Οργανοληπτικά χαρακτηριστικά: Ο ερυθρωπός ημίγλυκος οίνος με Π.Γ.Ε. Τριφυλία διακρίνεται για το ζωηρό και έντονο χρώμα ροδιού. Έντονα φρουτώδης οίνος με αρώματα κερασιού, φράουλας και κόκκινου τριαντάφυλλου. Καλοδομημένη οξύτητα, πλούσιο σώμα, γεύση με θαυμαστή πολυπλοκότητα και μακριά αρωματική επίγευση. Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 10,5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 10,5% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0% Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0063",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0063_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Homer mentions several places in Messinia with a tradition of wine and calls Methoni, ancient Pedasos, full of vines. Nestor, king of Pylos, serves Telemachus wine in golden cups.\n\nTablets in the ancient Linear B script, found at Pylos, already carry the name of Dionysus, so the god of wine was known here by the 13th century BC. Pylos was one of the kingdoms that flourished in the 14th and 13th centuries BC.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η αμπελοκαλλιέργεια στην Μεσσηνία, όπως και σε όλη την Ελλάδα, ήταν γνωστή από την αρχαιότητα. Στα έπη του Ομήρου υπάρχουν αναφορές για διάφορες περιοχές της Μεσσηνίας, οι οποίες μαρτυρούν παράδοση στην παραγωγή κρασιού. Συγκεκριμένα την περιοχή Μεθώνης Μεσσηνίας (παλαιά Πήδασο) χαρακτηρίζει κατάφυτη από αμπέλια: «…καλήν τ΄ Αίπειαν και Πήδασον αμπελόεσσαν» (Ι στιχ. 152 και 294 ). Ακόμη, στο γεύμα, που παρέθεσε ο βασιλιάς της Πύλου Νέστορας στον Τηλέμαχο, ο Όμηρος αναφέρει ότι οι καλεσμένοι ήπιαν κρασί μέσα σε χρυσά κύπελλα: «….εν δ΄ οίνον έχευεν χρυσείω δέπαι…» (γ στιχ. 41). Ο Παυσανίας επίσης, στα «Μεσσηνιακά» αναφέρει ότι το βουνό Εύα πήρε το όνομά του από το Βακχικό επιφώνημα «ευοί», που πρώτος εδώ είπε ο Διόνυσος και οι γυναίκες, που τον ακολουθούσαν. ης Η διονυσιακή λατρεία ήταν γνωστή στον ελλαδικό χώρο τουλάχιστον από τα τέλη της 2 χιλιετίας π.Χ. Στο γεγονός αυτό συνηγορεί και η ανακάλυψη ότι το όνομα του θεού μαρτυρείται σε πινακίδες της Γραμμικής Β΄από την Πύλο, ίσως μάλιστα ο σε σύνδεση με τον οίνο κι αποδεικνύει ότι ο Διόνυσος ήταν γνωστός ήδη από τον 13 αιώνα π. Χ, (Otto 1969, σελ. 152). Το ος όνομα του (Di-wo-nu-so-jo) μαρτυρείται και σε πινακίδες της Γραμμικής Β΄από την Πύλο (13 αι. π. Χ.) από τους Chadwick και Ventri. ο ο Ένα από τα βασίλεια που άκμασαν στην Ελλάδα τον 14 και 13 αιώνα π. Χ. ήταν η Πύλος, με τον σοφό βασιλιά της Νέστορα να διεκδικεί μία από τις πλέον σεβαστές θέσεις στα ομηρικά έπη, ενώ στα νεότερα χρόνια οι ανασκαφές στο ανάκτορο φέρνουν στο φώς περί τις χίλιες πινακίδες με Γραμμική Β΄γραφή και προσφέρουν πλήθος πληροφοριών για την μυκηναϊκή εποχή. Πρώτοι ανασκαφείς της αρχαίας Πύλου στον απάνω Εγκλιανό, οι Αμερικανοί Καρλ Μπλέγκεν – πρωτοπόρος της αρχαιολογίας στην Ελλάδα-και Μάριον Ρόουσον, είναι οι συγγραφείς του μικρού οδηγού « Στο ανάκτορο του Νέστορα », όπου στο Δωμάτιο Αναμονής υπήρχαν δύο μεγάλοι πίθοι με κρασί για τους επισκέπτες. Το διπλανό δωμάτιο ήταν αποθήκη τροφίμων με εκατοντάδες κύλικες πάνω σε ξύλινα ράφια όπου αποθήκευαν το λάδι και το κρασί. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Στην επαρχία Τριφυλίας του νομού Μεσσηνίας, σε μια περιοχή που άλλοτε ήταν κατάφυτη από αμπέλια και σταφίδες βρίσκεται το χωριό Αμπελόφυτο. Όπως είναι προφανές, το χωριό πήρε το όνομά του από τα πολλά αμπέλια. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0063",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0063_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός | Οίνος λευκός ξηρός | Οίνος Ερυθρωπός ημίγλυκος",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10472",
+   "title": "Single document PGI-GR-A0063",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

@@ -1,0 +1,266 @@
+{
+ "id": "fr-fronsac",
+ "name": {
+  "local": "Fronsac"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A1103",
+  "status": "registered",
+  "year_created": {
+   "value": 1937,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5850",
+     "title": "Cahier des charges (PDO-FR-A1103, eAmbrosia attachment 5850)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 4 mars 1937 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1757 of 2 décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5850",
+     "title": "Cahier des charges (PDO-FR-A1103, eAmbrosia attachment 5850)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A1103 — Fronsac",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 263"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-fronsac.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.27606,
+   44.94463
+  ],
+  "bbox": [
+   -0.34214,
+   44.91975,
+   -0.26236,
+   44.98023
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "cot",
+   "merlot-noir",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "verdot-petit": "Petit Verdot"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carmenère",
+      "id": "carmenere"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Petit verdot",
+      "id": "verdot-petit"
+     }
+    ]
+   }
+  ],
+  "roles_version": "2 décembre 2011",
+  "proportion_rules": {
+   "text": "The main grapes make up at least 80% of the vineyard, and Carmenère and Petit Verdot at most 10% each.",
+   "lang": "fr",
+   "original": "- La proportion des cépages principaux est supérieure ou égale à 80 % de l'encépagement. - La proportion de chacun des cépages carmenère N ou petit verdot N est inférieure ou égale à 10 % de l'encépagement. La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation.",
+   "translated_by": "editorial"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5850",
+   "title": "Cahier des charges (PDO-FR-A1103, eAmbrosia attachment 5850)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A1103",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A1103_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 65.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 53.0,
+     "ceiling_hl_ha": 65.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5850",
+    "title": "Cahier des charges (PDO-FR-A1103, eAmbrosia attachment 5850)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 2 décembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5850",
+    "title": "Cahier des charges (PDO-FR-A1103, eAmbrosia attachment 5850)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Fronsac covers dry still red wines. Natural alcohol is at least 11%, and total alcohol at most 13.5% if the must is enriched. Every lot sold holds at most 0.30 g/L of malic acid, 3 g/L of sugar and 140 mg/L of total sulphur dioxide. Volatile acidity is at most 13.26 milliequivalents per litre, or 0.79 g/L as acetic acid. The limit for total acidity is that of EU law.\n\nThe wine is made from Merlot, often with Cabernet Franc and Cabernet Sauvignon. They bring freshness and structure, so the wine ages longer and its aromas grow more complex. The colour is deep, tinged with purple or ruby.",
+   "original": "Caractéristiques analytiques Le vin est un vin rouge tranquille sec. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. Tout lot de vin commercialisé (en vrac ou conditionné) présente une teneur en acide malique inférieure ou égale à 0,30 gramme par litre. Tout lot de vin commercialisé (en vrac ou conditionné) présente une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre ; Tout lot de vin commercialisé (en vrac ou conditionné) présente une teneur en acidité volatile inférieure ou égale à 13,26 milliéquivalents par litre, soit 0,79 gramme par litre exprimé en acide acétique (0,65 gramme par litre exprimé en H2SO4) ; Tout lot de vin commercialisé (en vrac ou conditionné) présente une teneur en anhydride sulfureux total inférieure ou égale à 140 milligrammes par litre. La teneur en acidité totale est celle fixée par la règlementation communautaire. Caractéristiques organoleptiques Le vin est produit avec le cépage merlot N, souvent accompagné des cépages cabernet franc N et cabernet-sauvignon N qui apportent de la fraîcheur et de la structure, ce qui augmente le potentiel de vieillissement de ces vins et leur complexité aromatique. Les vins sont de couleur intense, teintée de pourpre ou rubis. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1103",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1103_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is on the right bank of the Dordogne, where the Isle joins it, across the valley from Libourne: 6 communes and a few plots of Galgon. The climate is mild and oceanic, with moderate swings, as in the rest of the Gironde.\n\nThe land is uneven, with rocky outcrops called “tertres”. The highest, the Tertre de Fronsac, reaches 76 m above the two valleys, and Pomerol and Saint-Émilion can be seen from it.\n\nOnly hillside vines count: the river soils of the low valleys are left out. Most are on slopes of sand, sometimes with sandstone, or sandy clay, where the soils are brown and limey. On the plateau, over limestone full of fossil starfish, they are clay and limestone or sandy clay. A white limestone ledge, usually wooded, runs along the edge above the river.\n\nLimestone villages dot the vineyards, with Romanesque churches, some from the 11th and 12th centuries.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique de l’appellation d’origine contrôlée « Fronsac », se situe sur la rive droite de la Dordogne, au confluent avec l’Isle. Cette région se situe au nord-est du département, séparée de Libourne, à l’est, par la vallée de l’Isle. Le climat est océanique tempéré avec des écarts de températures modérés favorisant la culture de la vigne, comme pour l’ensemble de la Gironde en bordure de l’Océan Atlantique. Imprévisible, le climat océanique peut, certaines années, se traduire par des dépressions automnales pluvieuses ou, au contraire, par des arrière-saisons chaudes et très ensoleillées. Cette variabilité est à l’origine de l’effet millésime marqué. Les coteaux assez abrupts et la proximité des deux rivières, la Dordogne et l'Isle, favorisent la protection des vignes contre les gelées et les accumulations d'air froid. Le relief est accidenté, marqué par plusieurs promontoires rocheux appelé « tertres ». Le plus élevé est le Tertre de Fronsac qui culmine à 76 mètres dominant la vallée de l’Isle et de la Dordogne, et depuis lequel on peut voir à quelques kilomètres, Pomerol et Saint-Emilion. Les parcelles destinées à la récolte du raisin font partie d’une aire précisément délimitée qui exclut les zones alluviales des basses vallées de l’Isle et de la Dordogne pour ne retenir que les vignes en coteaux. Le vignoble est principalement implanté sur les versants molassiques (molasses du « Fronsadais ») représentés par des sables plus ou moins grossiers, parfois accompagnés de grès, ou d’une argile sableuse où se sont formés des sols bruns calcaires et sur le plateau sur calcaire à « Astéries » où se sont formés des sols argilo-calcaires ou des sols argilo-sableux. Le calcaire de « Castillon » forme une corniche généralement boisée qui affleure sur le flanc des plateaux longeant la Dordogne. Ainsi la zone géographique de l’appellation d’origine contrôlée « Fronsac » s’étend sur le territoire de 6 communes du département de la Gironde et quelques parcelles de la commune de Galgon. Le paysage s’inscrit parmi les paysages viticoles libournais, formé de coteaux recouverts de vignobles parfois établis sur des terrasses et soulignés d’une corniche de calcaire blanc boisée, surplombant la Dordogne et l’Isle. Les vignobles sont ponctués de villages construits en pierre calcaire aux toits de tuiles et d’églises romanes érigées pour certaines aux XIème et XIIème siècles. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1103",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1103_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ }
+}

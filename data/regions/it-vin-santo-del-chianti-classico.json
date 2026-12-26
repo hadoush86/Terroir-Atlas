@@ -1,0 +1,216 @@
+{
+ "id": "it-vin-santo-del-chianti-classico",
+ "name": {
+  "local": "Vin Santo del Chianti Classico"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1514",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1514 — Vin Santo del Chianti Classico",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7007"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-vin-santo-del-chianti-classico.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.28149,
+   43.50187
+  ],
+  "bbox": [
+   11.08016,
+   43.29501,
+   11.60039,
+   43.70843
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "sangiovese",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1514",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1514_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "malvasia-bianca-di-candia": "Malvasia Bianca di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "sangiovese": "Prugnolo Gentile",
+   "trebbiano-toscano": "Trebbiano Toscano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "malvasia-bianca",
+   "sangiovese",
+   "trebbiano-toscano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1514",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1514_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 (Base ampelografica) 2.1 La Denominazione di Origine Controllata “Vin Santo del Chianti Classico” e “Vin Santo del Chianti Classico” occhio di pernice, è riservata ai vini ottenuti dalle uve provenienti dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: «Vin Santo del Chianti Classico»: 1 Trebbiano Toscano, Malvasia Bianca Lunga, Malvasia Bianca di Candia, da soli o congiuntamente, minimo 60%. Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca e rossa, idonei alla coltivazione nell'ambito della Regione Toscana fino ad un massimo del 40%. «Vin Santo del Chianti Classico» occhio di pernice: Sangiovese, minimo 80%. Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca e rossa, idonei alla coltivazione nell'ambito della Regione Toscana fino ad un massimo del 20%.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 28.0,
+   "max_yield_kg_ha": 8000.0,
+   "min_planting_density_vines_ha": 3350.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Vinsanto del Chianti Classico runs from straw yellow to gold and deep amber. The nose is ethereal, intense and characteristic. The taste is dry to medium-sweet, harmonious and velvety, and rounder in the medium-sweet type.\n\nTotal alcohol is at least 16%, of which at least 12% is actual alcohol. Total acidity is at least 4.5 g/L and dry extract at least 23 g/L. Volatile acidity is at most 30 milliequivalents per litre.\n\nVinsanto del Chianti Classico Occhio di Pernice is deep pink to pale pink. The nose is ethereal and intense, and the taste sweet, soft, velvety and round. Total alcohol is at least 16%, of which 12% is actual. Total acidity is at least 4 g/L and dry extract at least 26 g/L. Volatile acidity is again at most 30 milliequivalents per litre.",
+   "original": "Vinsanto del Chianti Classico Breve descrizione testuale colore: dal giallo paglierino al dorato, all'ambrato intenso; odore: etereo, intenso, caratteristico; sapore: da secco ad amabile, armonico, vellutato, con piu' pronunciata rotondita' per il tipo amabile; titolo alcolometrico volumico totale minimo: 16,00% vol di cui almeno il 12,00% vol svolto; acidita' totale minima: 4,5 g/l; acidita' volatile massima: 30 milliequivalenti per litro; estratto non riduttore minimo: 23,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 30 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vinsanto del Chianti Classico Occhio di Pernice Breve descrizione testuale colore: da rosa intenso a rosa pallido; odore: etereo, intenso; sapore: dolce, morbido, vellutato e rotondo; titolo alcolometrico volumico totale minimo: 16,00 % vol di cui 12,00% vol svolto; acidita' totale minima: 4,0 g/l; acidita' volatile massima: 30 milliequivalenti per litro; estratto non riduttore minimo: 26,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1514",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1514_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Vinsanto has had an important place in the Chianti Classico area since the Middle Ages, and its origins go back to the 1400s. Making it is a true art that takes experience. It starts with picking the best-suited grapes, such as Trebbiano, Malvasia and Sangiovese, from vines trained in the traditional Tuscan arched-cane form.\n\nThe grapes dry naturally, helped by the gap between day and night temperatures. Fermentation, racking and ageing follow the experience of the local growers. A local practice is the “madre” (mother), which starts the wine with yeasts that each estate has selected over time.",
+   "original": "DOC Chianti Classico anche Occhio di Pernice Nel territorio del Chianti Classico Il vinsanto ha avuto un posto importante fin dal Medioevo. Le sue origini risalgono al 1400. La sua produzione è una vera arte che richiede esperienza. Inizia con la raccolta delle uve più adatte come Trebbiano, Malvasia, Sangiovese allevate con forme tradizionali del territorio (archetto toscano). Il metodo di appassimento è naturale grazie all’escursione termica presente nella zona. I tempi di fermentazione, i travasi e le modalità di invecchiamento son legati all’esperienza dei viticoltori locali. Durante la vinificazione è utilizzata la tecnica tipicamente locale della “madre”, inseminazione con lieviti selezionali nel tempo dalle singole aziende.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1514",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1514_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Yield in litres compared with grapes",
+    "why": "28 hl of wine from 8,000 kg of grapes per hectare is about 35 litres per 100 kg, far below the usual 60 to 75, because the grapes are dried before pressing. Shown as the specification gives it."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

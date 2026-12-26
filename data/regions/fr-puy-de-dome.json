@@ -1,0 +1,209 @@
+{
+ "id": "fr-puy-de-dome",
+ "name": {
+  "local": "Puy-de-Dôme"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1211",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1211 — Puy-de-Dôme",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3181"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cot",
+   "viognier",
+   "chardonnay-blanc",
+   "chasan",
+   "chatus",
+   "aligote",
+   "chenin-blanc",
+   "grolleau-noir",
+   "grolleau-gris",
+   "arriloba",
+   "sauvignon-gris",
+   "gamay-noir",
+   "gamay-teinturier-de-chaudenay",
+   "sauvignon-blanc",
+   "gamay-teinturier-de-bouze",
+   "roussanne",
+   "syrah",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir",
+   "cabernet-franc",
+   "marsanne",
+   "pinot-gris",
+   "mondeuse-noire",
+   "pinot-blanc",
+   "pineau-d-aunis",
+   "portan",
+   "portugieser-blau",
+   "corbeau",
+   "gamaret"
+  ],
+  "unresolved": [
+   {
+    "name": "Noir Fleurien",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1211",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1211_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1211",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1211_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-puy-de-dome.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   3.08372,
+   45.77218
+  ],
+  "bbox": [
+   2.38801,
+   45.28707,
+   3.98469,
+   46.25659
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR724 Puy-de-Dôme). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1211",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1211_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The IGP Puy-de-Dôme covers still red, rosé, “gris” and white wines with at least 9% actual alcohol. Limits for total alcohol, total acidity, volatile acidity and sulphur dioxide are those of EU law.\n\nFruit often marks the wines, though its strength and kind vary with the grapes and methods. Whites, rosés and gris keep some freshness. Reds are made gently, to keep freshness and fruit. Some wines, notably Pinot Noir, are aged in barrel and stand out for roundness and structure.",
+   "original": "Caractéristiques analytiques Les vins bénéficiant de l'indication géographique protégée « Puy-de-Dôme » sont des vins tranquilles rouges, rosés, gris et blancs. Les vins tranquilles à indication géographique protégée « Puy-de-Dôme » présentent un titre alcoométrique volumique acquis minimum de 9 %. Les teneurs (minimum ou maximum) en acidité volatile, en acidité totale, en anhydride sulfureux total et le titre alcoométrique volumique total sont fixés par la règlementation communautaire. Caractéristiques organoleptiques Les vins produits sont marqués par des arômes fruités souvent présents même si leur intensité et leur nature varient selon les cépages et les technologies utilisés. Pour les vins blancs, rosés et gris, les méthodes de vinification permettent de conserver une certaine fraicheur. Pour les vins rouges, les extractions sont conduites de manière à conserver fraicheur et fruité. Parfois élevées en fûts, certaines cuvées, notamment celles issues de pinot noir, se distinguent toutefois par leur rondeur et leur structure.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1211",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1211_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The Puy-de-Dôme is in the Auvergne, in the Massif Central. The vines are mostly on the edges of the Limagne basin and on the sides of its old volcanoes, between the Livradois hills to the east and the Sancy to the west. They grow in many small scattered plots, nearly always on clear slopes at 300 to 600 m.\n\nThe soils warm up well, hold little water and mostly face the sun. They lie on very varied ground: marl, basalt, volcanic debris, granite or gravel.\n\nThe climate is semi-continental. The Puys and the Sancy keep off damp air from the west, and the warm, dry foehn wind keeps the temperature up, so the grapes ripen well.\n\nVines are recorded here from at least the 5th century. Barges later took the wines to Paris, and the vineyard reached 45,000 hectares in 1895. Phylloxera, which spread fast from 1890, dealt it a terrible blow. Today professional growers farm about 400 hectares. Reds are 75% of the volume, rosés 15% and whites 10%.",
+   "original": "Informations détaillées sur la zone géographique: Le département du Puy-de-Dôme est situé dans le Massif Central, dans la région Auvergne. Le vignoble est principalement localisé sur les rebords du bassin de la Limagne et sur les flancs des édifices volcaniques qui la ponctuent entre la chaîne des Monts du Livradois à l'Est, et la chaîne du Sancy à l'Ouest. Les vignes sont en général dispersées en une multitude de petits îlots, presque toujours en situation de coteau bien marqué, à une altitude comprise entre 300 et 600 m. Les vignes sont implantés sur des sols caractérisés par un très bon comportement thermique, une faible réserve en eau et sont le plus souvent bien exposés. Ils reposent toutefois sur des matériaux très variés pouvant être des marnes, des basaltes, des colluvions volcaniques, des granits, des graves… Le climat est semi-continental. L’effet de foehn dû à la présence de la chaîne des Puys et du massif du Sancy, protège la zone viticole des masses humides venant de l’ouest et maintient une température élevée permettant une bonne maturité des raisins. Informations détaillées sur le produit: e La culture de la vigne dans le Puy-de-Dôme remonte au moins au v siècle, comme en témoignent les écrits de Sidoine Apollinaire, alors évêque de Clermont. Sous l'impulsion de la noblesse et du clergé, puis de la bourgeoisie, un vignoble e de qualité se développe tout au long du Moyen-âge, et jusqu'à la fin du xviii siècle, où la surface plantée atteint environ 21 000 ha, pour atteindre 34000 ha après la Révolution. Grâce au développement des transports fluviaux, les vins d’Auvergne conquièrent le marché parisien, et la superficie plantée atteint 45000 ha en 1895. Dès 1890, le Phylloxéra se développe rapidement et porte un coup terrible au vignoble auvergnat, qui ne se reconstitue que partiellement après 1900 sous l’impulsion de quelques leaders. Les producteurs unissent alors leurs efforts et créent dès 1935 une cave coopérative à Aubière puis une seconde en 1950, la Cave des Coteaux d’Auvergne aujourd’hui connue sous le nom de Cave Saint-Verny. Enfin une confrérie vigneronne en charge de la promotion des vins d’Auvergne voit le jour en 1948 et favorise la reconquête qualitative. La production familiale est restée particulièrement forte en Auvergne. La viticulture professionnelle représente aujourd’hui environ 400 ha, et compte environ 120 déclarants, répartis entre une quarantaine de caves particulières et 80 apporteurs à la cave coopérative. Les vins rouges constituent 75% des volumes produits, suivis par les rosés (15%) et les blancs (10%). …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1211",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1211_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Noir Fleurien"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1978-03-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "sont des vins tranquilles rouges, rosés, gris et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1211",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

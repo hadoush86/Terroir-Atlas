@@ -1,0 +1,175 @@
+{
+ "id": "gr-pallini",
+ "name": {
+  "local": "Παλλήνη",
+  "translit": "Pallini"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0265",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0265 — Παλλήνη",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5581"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "malagouzia"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0265",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0265_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0265",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0265_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-pallini.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   23.883,
+   38.0
+  ],
+  "bbox": [
+   23.78001,
+   37.91885,
+   23.98599,
+   38.08115
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR300 Attiki). The demarcated area lies within them and can be smaller. The pin stands on Pallini, the town the area is named after.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pallini",
+    "title": "Pallini",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0265",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0265_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry white wine.\n\nDry white: at least 11% alcohol and up to 9 g/L of sugar.\n\nThe grapes must give a natural alcohol of at least 10.5%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 mg/L.\n\nThe white smells of flowers and fruit, above all melon, peach, orange, grapefruit and pineapple. The taste is rich and balanced, smooth and generous, with a long, aromatic finish.",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11,0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l ): Ελάχιστη 3.5-Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l ): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l):200 *όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Χρώμα κρυστάλλινης διαύγειας λευκοκίτρινο. Αρώματα λουλουδιών και φρούτων με κυρίαρχα αυτά του πεπονιού, ροδάκινου, πορτοκαλιού, γκρέιπφρούτ και ανανά. Γεύση πλούσια και ισορροπημένη, στόμα λιπαρό και γενναιόδωρο με μακρά αρωματική επίγευση.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0265",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0265_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The climate is mild Mediterranean, with 2,400 hours of sun on average and a growing season of 275 days. Winters are mild and frost is very rare. Rain averaged 573 mm over the seven years measured.\n\nThe ripening month has a mean of 27°C and only 2.5 mm of rain. Dry summers keep fungal disease away, and the north-easterly meltemi winds ease the heat.\n\nSoils are clay loam, sandy clay loam and clay, slightly stony, moderately fertile, slightly alkaline and rich in calcium, with marl. They hold enough potassium and a lot of manganese, and are not salty.\n\nPallini has kept its name since ancient times. Vine growing expanded at the end of the 19th century, mainly through the historic Kambas estate at Kantza, joined by the Matsa estate from 1875.",
+   "original": "Ιστορικός, πολιτιστικός ,κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Ο Δήμος Παλλήνης συναντάται από τους αρχαίους Ελληνικούς χρόνους με το ίδιο όνομα και στην περιοχή καλλιεργείται η άμπελος μέχρι σήμερα. ου Η καλλιέργεια της αμπέλου αναπτύχθηκε στα τέλη του 19 αιώνα με την ανάπτυξη κυρίως του ιστορικού κτήματος ΚΑΜΠΑ στην περιοχή της Κάντζας. Το Κτήμα Καμπά μαζί με το Κτήμα Μάτσα που από το 1875 περιήλθε στην ιδιοκτησία των Ανδρέα, Αλκιβιάδη και Αλέξανδρου Καμπά (προπάππου της Ρωξάνης Μάτσα), δραστηριοποιήθηκαν αποκλειστικά με την παραγωγή, μεταποίηση και την εμπορία των προϊόντων της αμπέλου. Αποτελούν δε τα μόνα αγροτικά συγκροτήματα που βάσει της Υπουργικής Απόφασης του ΥΠΕΧΩΔΕ δημοσιευμένης στα ΦΕΚ 1195/29-12-1995 και 288/24-04-1986, έχουν χαρακτηριστεί ως ιστορικά, διατηρητέα μνημεία για την Ανατολική Αττική. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Το κλίμα είναι ήπιο μεσογειακό και ιδανικό για την αμπελοκαλλιέργεια καθώς έχει άφθονη ηλιοφάνεια 2.400 ώρες κατά μέσο όρο και μεγάλη διάρκεια ευνοϊκής περιόδου βλαστήσεως 275 ημέρες. Χαρακτηρίζεται από ήπιο χειμώνα και μακρά ξηρή και θερμή βλαστική περίοδο. Οι παγετοί είναι πολύ σπάνιοι και εκτός βλαστικής περιόδου της αμπέλου. Η ημερήσια διακύμανση των θερμοκρασιών είναι ομαλή. Οι καλοκαιρινοί μήνες είναι ξηροί με αποτέλεσμα την απουσία μυκητολογικών ασθενειών και την πρώιμη ωρίμανση των σταφυλιών. Το μέσο ύψος βροχόπτωσης των τελευταίων 7 ετών είναι 573 mm. Μέση θερμοκρασία κατά τον μήνα ωρίμανσης 27°C. Βροχόπτωση κατά τον μήνα ωρίμανσης 2,5 mm. Το καλοκαίρι επικρατούν κυρίως Βορειοανατολικοί άνεμοι ( μελτέμια ) που μειώνουν την επίδραση των θερμοκρασιών της θερινής περιόδου. Τα εδάφη της περιοχής είναι μέτριας γονιμότητας, μέσης μηχανικής σύστασης αργιλοπηλώδη, αμμοαργιλοπηλώδη έως και αργιλλώδη. Τα εδάφη είναι ελαφρά χαλικώδη, με καλή ικανότητα ανταλλαγής κατιόντων. Είναι ελαφρώς αλκαλικά, πλούσια σε ασβέστιο, μαργώδη, χωρίς προβλήματα αλατότητας και είναι επαρκώς εφοδιασμένα σε αφομοιώσιμο κάλιο. Χαρακτηρίζονται επίσης από υψηλά επίπεδα Μαγγανίου. Το βάθος του υπόγειου υδροφόρου ορίζοντα δεν δημιουργεί προβλήματα για την καλλιέργεια του αμπελιού. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0265",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0265_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος λευκός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11738",
+   "title": "Single document PGI-GR-A0265",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

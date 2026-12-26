@@ -1,0 +1,92 @@
+{
+ "id": "notardomenico",
+ "prime_name": "NOTARDOMENICO",
+ "display_name": "Notardomenico",
+ "vivc": 8609,
+ "berry_colour": "noir",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "MAGLIOCCO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NOTAR DOMENICO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "OTTAVIANA NERA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SAN NICOLA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "ITALY",
+  "parents": [
+   "SOMARELLO NERO",
+   "CARRICANTE"
+  ],
+  "pedigree_confirmed_by_markers": true,
+  "pedigree_as_given": null,
+  "breeder": null,
+  "year_crossed": null,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=8609",
+    "title": "VIVC passport 8609 — NOTARDOMENICO",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-11",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=8609",
+   "title": "VIVC passport 8609 — NOTARDOMENICO",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-11",
+   "tier": "scholarly"
+  }
+ ],
+ "regions": [
+  "it-murgia",
+  "it-ostuni",
+  "it-puglia",
+  "it-salento",
+  "it-tarantino",
+  "it-valle-d-itria"
+ ],
+ "inclusion": {
+  "reasons": [
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

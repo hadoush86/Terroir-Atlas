@@ -1,0 +1,244 @@
+{
+ "id": "it-valdichiana-toscana",
+ "name": {
+  "local": "Valdichiana toscana"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1510",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-23",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1510 — Valdichiana toscana",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6623"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-valdichiana-toscana.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.91807,
+   43.2672
+  ],
+  "bbox": [
+   11.61177,
+   42.97623,
+   12.22372,
+   43.55752
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "grechetto-bianco",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-istriana",
+   "merlot-noir",
+   "pinot-blanc",
+   "pinot-gris",
+   "sangiovese",
+   "syrah",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Grechetto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1510",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1510_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "grechetto-bianco": "Grechetto",
+   "malvasia-bianca-di-candia": "Malvasia Bianca di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-istriana": "Malvasia Istriana",
+   "merlot-noir": "Merlot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "sangiovese": "Prugnolo Gentile",
+   "syrah": "Syrah",
+   "trebbiano-toscano": "Trebbiano Toscano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "grechetto-bianco",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "malvasia-istriana",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "syrah",
+   "sangiovese",
+   "trebbiano-toscano",
+   "pinot-gris",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1510",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1510_sd0.txt."
+  },
+  "named_as": {
+   "grechetto-bianco": "Grechetto"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 (Base ampelografica) 2.1 I vini a denominazione di origine controllata «Valdichiana toscana» devono essere ottenuti da uve provenienti da vigneti aventi nell’ambito aziendale la seguente composizione ampelografica: Bianco o Bianco vergine, Spumante e Frizzante: Trebbiano toscano min. 20%; Chardonnay, Pinot bianco, Grechetto, Pinot grigio, da soli o congiuntamente, fino all’80%. Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca, idonei alla coltivazione nell’ambito della regione Toscana fino ad un massimo del 15%. 1 Chardonnay: Chardonnay minimo 85%. Possono concorrere alla produzione di detti vini altri vitigni a bacca bianca idonei alla coltivazione nell’ambito della regione Toscana fino ad un massimo del 15%. Grechetto: Grechetto minimo: 85%. Possono concorrere alla produzione di detti vini altri vitigni a bacca bianca idonei alla coltivazione nell’ambito della regione Toscana fino ad un massimo del 15%. Rosso e Rosato: Sangiovese minimo 50%; Cabernet (Cabernet franc e Cabernet sauvignon), Merlot, Sirah da soli o congiuntamente massimo 50%. Possono concorrere alla produzione di detti vini altri vitigni a bacca rossa idonei alla coltivazione nell’ambito della regione Toscana fino ad un massimo del 15%. Sangiovese: Sangiovese minimo 85%. Possono concorrere alla produzione di detti vini altri vitigni a bacca rossa idonei alla coltivazione nell’ambito della regione Toscana fino ad un massimo del 15%. Vin Santo anche con la menzione riserva: Trebbiano toscano e Malvasia bianca (Malvasia Bianca di Candia, Malvasia Bianca lunga, Malvasia istriana)da soli o congiuntamente minimo 50%. Possono concorrere alla produzione di detti vini altri vitigni a bacca bianca idonei alla coltivazione nell’ambito della regione Toscana fino ad un massimo del 50%. 2.2 Si riportano nell'allegato 1 i vitigni complementari che possono concorrere alla produzione dei vini sopra indicati, iscritti nel Registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 (pubblicato sulla G.U. n. 242 del 14 ottobre 2004 e successivi aggiornamenti.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Bianco, or Bianco Vergine, is straw yellow, possibly with greenish glints. The text calls the nose neutral and characteristic, with a rich, delicate, pleasant scent. The taste is dry, possibly with a light aftertaste of bitter almond. Total alcohol is at least 10%, dry extract without sugar at least 14 g/L and total acidity at least 5 g/L. Volatile acidity is at most 18 milliequivalents per litre. Sugar is at most 8 g/L.\n\nChardonnay is straw yellow with greenish glints. The nose is delicate and characteristic, and the taste dry, harmonious and soft. Total alcohol is at least 10.5%, dry extract without sugar at least 14 g/L and total acidity at least 5 g/L. Volatile acidity is at most 18 milliequivalents per litre. Sugar is at most 8 g/L.",
+   "original": "«Bianco» o «Bianco Vergine»: Breve descrizione testuale -colore: paglierino, anche con riflessi verdognoli; -odore: neutro, caratteristico, ricco di delicato e gradevole profumo; -sapore: asciutto, anche con lieve retrogusto di mandorla amara; -zuccheri riduttori residui massimo: 8 g/l; -titolo alcolometrico volumico totale minimo: 10,00% vol; -estratto non riduttore minimo: 14,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,00 in grammi per litro espresso in acido tartarico Acidità volatile massima 18,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Chardonnay Breve descrizione testuale -colore: giallo paglierino con riflessi verdognoli; -odore: delicato, caratteristico; -sapore: secco, armonico, morbido; zuccheri riduttori residui massimo: 8 g/l; -titolo alcolometrico volumico totale minimo: 10,50% vol; -acidità totale minima: 5,0 g/l; -estratto non riduttore minimo: 14,0 g/l; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,00 in grammi per litro espresso in acido tartarico Acidità volatile massima 18,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligram …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1510",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1510_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The climate is Mediterranean. The soils are of medium texture, well drained and rich in minerals and organic matter. There have been vineyards here since the Etruscans. Pliny the Elder praised the local red (Talpone) and white (Ethesiaca).\n\nThe vineyards have gentle slopes and more than 3,300 vines a hectare, trained on wires and mostly pruned short. The “Bianco Vergine” was recognised in 1972, and other traditional wines were added later. In 2011 “toscana” joined the name, to stress that only the Tuscan part of the valley belongs to the area.",
+   "original": "DOC \"Valdichiana toscana\" Il territorio ha clima mediterraneo, terreni di medio impasto drenati ricchi di elementi minerali e sostanza organica. Fin dagli Etruschi vi erano vigneti. Plinio il Vecchio descrive la bontà del rosso (Talpone) e del bianco (Ethesiaca). I vigneti hanno pendenze lievi con più di 3.300 piante/ha allevate in controspalliere e potature generalmente corte.Dal “Bianco Vergine” riconosciuto nel 1972, si sono aggiunte poi le altre tipologie oggi tutelate dalla DOC, che già facevano parte della tradizione viticola. Nel 2011, si è aggiunto a Valdichiana l’aggettivo “toscana” per far risaltare l’appartenenza della zona di produzione solo alla parte del territorio ricadente nella Regione Toscana.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1510",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1510_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-23; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

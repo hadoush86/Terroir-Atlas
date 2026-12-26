@@ -1,0 +1,175 @@
+{
+ "id": "fr-sainte-marie-la-blanche",
+ "name": {
+  "local": "Sainte-Marie-la-Blanche"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1113",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1113 — Sainte-Marie-la-Blanche",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8122"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "aligote",
+   "gamay-noir",
+   "pinot-noir",
+   "melon",
+   "pinot-gris",
+   "pinot-blanc",
+   "auxerrois"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1113",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1113_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1113",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1113_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-sainte-marie-la-blanche.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   4.71939,
+   47.09049
+  ],
+  "bbox": [
+   3.62259,
+   46.15681,
+   5.51854,
+   48.02909
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR263 Saône-et-Loire, FR261 Côte-d'Or). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1113",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1113_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Sainte-Marie-la-Blanche covers still red, rosé and white wines. Actual alcohol is at least 9%. Limits for total alcohol, total acidity, volatile acidity and total sulphur dioxide are those of EU law.\n\nMost of the wines come from a single grape, as is the custom on the Côte de Beaune. Reds have red fruit, very complex from Pinot Noir and livelier from Gamay. Rosés and whites have great finesse. Depending on the grape they show flowers or white fruit, or grow more complex and mineral.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Sainte-Marie-la-Blanche » est réservée aux vins tranquilles rouges, rosés et blancs. Les vins tranquilles bénéficiant de l’indication géographique protégée « Sainte-Marie-la-Blanche » présentent un titre alcoométrique volumique acquis minimum de 9 %. Les teneurs (minimum ou maximum) en acidité totale, acidité volatile et anhydride sulfureux total, le titre alcoométrique volumique total, sont fixés par la réglementation communautaire. Caractéristiques organoleptiques La plupart des vins bénéficiant de l’indication géographique protégée « Sainte-Marie-la-Blanche », sont selon la tradition locale commune à la Côte de Beaune, produits en mono-cépage. Le savoir-faire des producteurs permet à ces vins de révéler les caractéristiques aromatiques de ces différents cépages. Les vins rouges sont caractérisés par des arômes de fruits rouges, très complexes lorsqu’ils sont issus de pinot noir, ou plus vifs lorsqu’ils sont élaborés à partir de gamay. Selon le cépage, les vins rosés et blancs s’expriment avec beaucoup de finesse, soit par des nuances florales, soit par des arômes de fruits blancs, ou évoluent au contraire vers des notes plus complexes et minérales.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1113",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1113_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The name comes from a small village in the south of Côte-d'Or, less than 10 km from Beaune. The area is a set of low plateaus at 210 to 220 m, cut by wide, gentle valleys. The Dheune valley is to the south, the Côte de Beaune to the west, the Saône valley to the east and the forest of Cîteaux to the north.\n\nThe ground is mainly clay and sand from the end of the Tertiary, with clay river deposits in the valleys. Soils are generally deep clay and silt, sometimes waterlogged. The traditional vine sites are on the rises, mostly along the valleys, where the slope drains well.\n\nThe climate is cool and oceanic, with continental and southern air coming along the Rhône and Saône. Rain is moderate and steady, about 750 mm a year, with no real summer drought. The yearly average is 10.5°C. The Morvan and the plateaus shelter the area, so it is warmer and drier than most of the region.\n\nMany 19th-century records show a large vineyard in the plain of Beaune, at Corcelles-les-Arts, Merceuil and Demigny, where Gamay was widely planted. Fine wine was made too: in 1919 Corcelles-les-Arts declared 60 hectares of “bourgogne” and 14 hectares of “Corcelles gamay”.",
+   "original": "Informations détaillées sur la zone géographique: Le nom de cette IGP viticole vient d’un petit village, Sainte-Marie-la-Blanche, dans le sud du département de la Côte d’Or, situé à moins de 10 kilomètres de la ville de Beaune entre Dijon et Chalon-sur-Saône. La zone géographique correspond à un ensemble de plateaux d’altitude modérée (210 à 220 mètres), entrecoupés de vallées larges au relief doux. Elle est limitée au sud par la vallée de la Dheune, à l’ouest par les vignobles de la « Côte de Beaune », à l’est par la vallée de la Saône et au nord par la forêt de Cîteaux. Le substrat géologique de la région est constitué principalement d’argiles et sables d’âge Pliocène (fin de l’ère tertiaire). Les vallées entaillant ces formations ont déposé des alluvions argileuses d’âge quaternaire. A l’exception de quelques secteurs de superficie limitée où les matériaux peuvent être légèrement carbonatés, les sols sont en général argilo-limoneux, profonds et parfois hydromorphes. Dans cet ensemble, les sites traditionnellement viticoles sont regroupés sur les reliefs, où les pentes permettent un drainage efficace : bordures des vallées, principalement. Le climat est à dominante océanique fraîche, modifié par des influences continentales ou méridionales conduites par l'axe Rhône-Saône. Le caractère océanique régional se manifeste par un régime pluviométrique modéré et régulier (environ 750 millimètres par an), sans sécheresse estivale affirmée. Les températures témoignent d'une certaine fraîcheur avec une moyenne annuelle de 10,5°C. La situation de cette zone à l'est du massif du Morvan et des plateaux de Bourgogne, offre un abri climatique induisant un avantage thermique local ainsi qu'un déficit pluviométrique notable pour la région et propice au développement de la vigne. Informations détaillées sur le produit: Au XIXème siècle, de nombreuses archives attestent de la présence d'un vignoble important sur tout ou partie des communes de la Plaine de Beaune : Corcelles-les-Arts, Merceuil, Demigny. D’ailleurs dans cette dernière, il y est aussi précisé que cette commune est largement complantée de \"gamets\". Par la suite, pour les communes où l’on trouve des archives, on observe une incontestable production de vins fins, ainsi à Corcelles-les-Arts en 1919 sont déclarés 60 hectares de \"bourgogne\" et 14 hectares de \"Corcelles gamay\". …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1113",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1113_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles rouges, rosés et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1113",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

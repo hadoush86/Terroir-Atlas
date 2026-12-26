@@ -1,0 +1,304 @@
+{
+ "id": "fr-cahors",
+ "name": {
+  "local": "Cahors"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0302",
+  "status": "registered",
+  "year_created": {
+   "value": 1971,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3920",
+     "title": "Cahier des charges: Cahors",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://vindecahors.fr/en/cahors-vineyard/history/",
+     "title": "History of Cahors wine",
+     "publisher": "Union Interprofessionnelle du Vin de Cahors (UIVC)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC recognised on 15 April 1971."
+  },
+  "governing_body": "Union Interprofessionnelle du Vin de Cahors (UIVC)",
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1367 of 24 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3920",
+     "title": "Cahier des charges (PDO-FR-A0302, eAmbrosia attachment 3920)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0302 — Cahors",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1982"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cahors.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   1.49607,
+   44.38469
+  ],
+  "bbox": [
+   1.0117,
+   44.3487,
+   1.57938,
+   44.58371
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cot",
+   "merlot-noir",
+   "tannat"
+  ],
+  "unresolved": [],
+  "note": "Every variety the rule book permits, with its part in the wine shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "tannat": "Tannat"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0302",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0302_sd0.txt."
+  },
+  "roles": [
+   {
+    "wine": "rouges",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Cot",
+      "id": "cot"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     },
+     {
+      "name": "Tannat",
+      "id": "tannat"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [],
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3920",
+   "title": "Cahier des charges: Cahors",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  "roles_version": "24 October 2011"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 50.0,
+     "ceiling_hl_ha": 60.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3920",
+    "title": "Cahier des charges (PDO-FR-A0302, eAmbrosia attachment 3920)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 24 octobre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3920",
+    "title": "Cahier des charges (PDO-FR-A0302, eAmbrosia attachment 3920)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   },
+   "ageing": [
+    {
+     "term": "All wines",
+     "rule": "Aged until at least 1 March after the harvest; on sale from 15 March"
+    },
+    {
+     "term": "Making",
+     "rule": "The berries must be taken off their stems"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3920",
+    "title": "Cahier des charges: Cahors",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Cahors is a still red wine, mostly from Malbec. The young wine is very dark.\n\nIt smells and tastes of red or black fruit, with spices. The tannins can be strong. Some wines are fruity and easy, others have more structure: it depends on the place and on the grower.\n\nCahors ages well. Older wines smell of dried fruit and truffle, and the tannins turn soft and round.",
+   "original": "Les vin bénéficiant de l’appellation d’origine contrôlée « Cahors » sont des vins rouges tranquilles dans lesquels le cépage cot N est très majoritairement présent. Ce sont des vins présentant généralement, dans leur jeunesse, une forte intensité colorante. Les vins sont caractérisés, au nez et en bouche, par des arômes de fruits rouges et/ou noirs accompagnés d'épices. Les tanins peuvent être particulièrement bien présents. De plaisants à fruités, les vins évoluent vers plus de structure selon la provenance des raisins et les usages. Ils présentent une bonne aptitude au vieillissement et acquièrent alors des arômes plus évolués de fruits secs et de truffe, tandis que les tanins se bonifient et se fondent en donnant une structure dense et arrondie. Afin d’extraire les arômes les plus fins, l’éraflage de la vendange est obligatoire. Les vins font l’objet d’un élevage avant commercialisation.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3920",
+     "title": "Cahier des charges: Cahors",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The area lies on both sides of the river Lot, which has cut a deep, winding valley into a chalky plateau, the causse. It covers 45 villages.\n\nVines grow in three places: on river terraces in the valley, on the high limestone hills, up to about 300 metres, and on the pale marl of “white Quercy” in the south.\n\nThe weather mixes Atlantic rain, cold winters and hot, sunny summers. A warm, dry wind from the south-east, the Autan, helps the grapes to ripen at the end of summer.",
+   "original": "La zone géographique de l’appellation d’origine contrôlée « Cahors » s’étend de part et d’autre du Lot, rivière qui a creusé sa vallée et déployé ses méandres dans les plateaux calcaires des causses du Quercy. Elle recouvre trois entités géomorphologiques distinctes : - Les plateaux caussenards, constitués de calcaires jurassiques et crétacés, qui s’étendent de part et d’autre du Lot ; ces plateaux sont entaillés par des vallées et vallons secondaires, donnant naissance à un paysage de hautes collines, au sommet plan, culminant à environ 300 mètres d’altitude et aux versants à forte pente ; - Le plateau du Quercy « blanc » correspond aux affleurements de marnes et calcaires lacustres de l'Oligocène et du Miocène, situés dans la partie sud de la zone géographique ; - La vallée du Lot, encaissée dans le causse d’est en ouest, qui présente des terrasses alluviales étagées et d’amples méandres modelés par le fleuve au cours de l’ère Quaternaire. Le climat est océanique, avec des influences continentales et méditerranéennes. Les hivers sont froids alors que le printemps marque une nette élévation des températures. Les étés sont caractérisés par un ensoleillement important et des températures élevées. La pluviométrie annuelle moyenne est de 700 millimètres. Elle est bien répartie tout au long de l’année, avec un pic de pluviométrie plus important au printemps. Les vents dominants sont les vents d'ouest. Ces vents, océaniques, amènent les formations nuageuses et les précipitations. Un peu moins fréquent, le vent d'Autan est un vent chaud et sec venant du sud- est. Il souffle par courtes périodes de quelques jours au printemps et en automne. Un gradient d'influence atlantique entre les limites orientales et occidentales de la zone géographique engendre des écarts de précocité notables. […]",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3920",
+     "title": "Cahier des charges: Cahors",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "The Romans brought vines to this land, called Quercy. In the 7th century, the bishop of Verdun thanked the bishop of Cahors for a gift of ten jars of wine. For centuries, boats took the wine down the river Lot to Bordeaux, and on to Holland, Germany and Russia. In the 19th century, this was one of the largest vineyards of France. Then phylloxera killed almost all of it, and in 1956 and 1957 frost struck. A few growers did not give up.",
+  "key_dates": [
+   {
+    "year": 1531,
+    "event": "King Francis I takes vines from Cahors to Fontainebleau"
+   },
+   {
+    "year": 1876,
+    "event": "Phylloxera arrives"
+   },
+   {
+    "year": 1956,
+    "event": "Hard frost destroys many vines"
+   },
+   {
+    "year": 1971,
+    "event": "Cahors becomes an AOC (15 April)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3920",
+    "title": "Cahier des charges: Cahors",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://vindecahors.fr/en/cahors-vineyard/history/",
+    "title": "History of Cahors wine",
+    "publisher": "Union Interprofessionnelle du Vin de Cahors (UIVC)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

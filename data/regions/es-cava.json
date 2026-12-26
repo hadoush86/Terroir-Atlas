@@ -1,0 +1,271 @@
+{
+ "id": "es-cava",
+ "name": {
+  "local": "Cava"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A0735",
+  "status": "registered",
+  "year_created": {
+   "value": 1986,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/pliegodecondicionesdopcava_tcm30-564756.pdf",
+     "title": "Pliego de condiciones DOP Cava, last changed 9 January 2026 (in Spanish)",
+     "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Cava was set up as a denomination of origin in the first months of 1986. A regulatory council for sparkling wines had existed since 1972."
+  },
+  "governing_body": "Consejo Regulador de la Denominación de Origen Protegida Cava",
+  "eu_protection_date": "1986-06-13"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A0735 — Cava",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 10562"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Cava is a sparkling wine that ferments a second time in the bottle in which it is aged. It can be white or rosé. It is clear and bright, with small bubbles that rise in a steady stream.\n\nWhite Cava is pale to straw yellow. It smells of fresh fruit, with a light trace of yeast from its time in the bottle, and is fresh and balanced.\n\nGran Reserva is more complex. It has ripe fruit, nuts and toast from long contact with the yeast.\n\nThe rarest kind, “Paraje Calificado”, comes from one small named place. It has nuts and toast, and is creamy with well-balanced acidity.",
+   "original": "Se caracteriza por aromas frutales, frescos y limpios. Sin aromas de reducción u oxidación, con un recuerdo de la crianza con lías en la botella. Serán vinos frescos y equilibrados. […] Gran Reserva: Serán vinos equilibrados, con recuerdos a fruta madura, frutos secos, tostados […] Paraje Calificado: Se distinguirán por la complejidad de sus aromas de frutos secos y tostados perfectamente ensamblados. El paso de boca denotará un perfecto equilibrio en su estructura, cremosidad y acidez.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/pliegodecondicionesdopcava_tcm30-564756.pdf",
+     "title": "Pliego de condiciones DOP Cava, last changed 9 January 2026 (in Spanish)",
+     "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Cava does not come from one block of land. Its villages lie in four zones: Comtats de Barcelona, the Ebro Valley, Viñedos de Almendralejo and Requena.\n\nThe soils are mostly chalky, with some clay and little sand, and are not rich. The climate is Mediterranean, between the mild coast and the harsher inland. There are about 2,500 hours of sun a year and about 500 mm of rain, mostly in autumn and spring.\n\nMost Cava is made from three local grapes: Macabeo, Xarel·lo and Parellada. Together they make up about 85% of the grapes used. The cellars matter too: they are cool, humid and still, so the second fermentation is slow.",
+   "original": "Los suelos de la zona geográfica del “Cava” son en su mayoría de naturaleza calcárea, poco arenosos y relativamente arcillosos. […] Las variedades de vid más cultivadas en la DOP “Cava” son: \"Macabeo\" \"Xarello\" y \"Parellada\", que representan aproximadamente el 85% de las uvas que se dedican a la elaboración del Cava.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/pliegodecondicionesdopcava_tcm30-564756.pdf",
+     "title": "Pliego de condiciones DOP Cava, last changed 9 January 2026 (in Spanish)",
+     "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "alarije",
+   "chardonnay-blanc",
+   "garnacha-tinta",
+   "monastrell",
+   "parellada",
+   "pinot-noir",
+   "trepat",
+   "viura",
+   "xarello"
+  ],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A0735",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/31005; text saved as pipeline/raw/specs/PDO-ES-A0735_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "alarije": "Alarije",
+   "chardonnay-blanc": "Chardonnay",
+   "garnacha-tinta": "Garnacha Tinta",
+   "viura": "Macabeo",
+   "monastrell": "Monastrell",
+   "parellada": "Parellada",
+   "pinot-noir": "Pinot Noir",
+   "trepat": "Trepat",
+   "xarello": "Xarello"
+  },
+  "principal": [
+   "xarello",
+   "trepat",
+   "pinot-noir",
+   "parellada",
+   "viura",
+   "garnacha-tinta",
+   "chardonnay-blanc"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 1500.0,
+   "ageing": [
+    {
+     "term": "Cava",
+     "rule": "At least 9 months on the lees, in the same bottle"
+    },
+    {
+     "term": "Reserva",
+     "rule": "At least 18 months"
+    },
+    {
+     "term": "Gran Reserva",
+     "rule": "At least 30 months, all in the same winery"
+    },
+    {
+     "term": "Paraje Calificado",
+     "rule": "At least 36 months; at most 8,000 kg of grapes per hectare, picked by hand"
+    },
+    {
+     "term": "Cava de Guarda Superior",
+     "rule": "The group name for Reserva, Gran Reserva and Paraje Calificado. The vines must be at least 10 years old and certified organic"
+    }
+   ],
+   "note": "The figure above is for basic Cava. Reserva and Gran Reserva may give at most 10,000 kg (66.66 hl) per hectare. Vineyards may have at most 3,500 vines per hectare. Sweetness, in grams of sugar per litre: Brut Nature under 3, Extra Brut up to 6, Brut under 12, Extra Seco 12–17, Seco 17–32, Semi-Seco 32–50, Dulce over 50."
+  },
+  "sources": [
+   {
+    "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/pliegodecondicionesdopcava_tcm30-564756.pdf",
+    "title": "Pliego de condiciones DOP Cava, last changed 9 January 2026 (in Spanish)",
+    "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   1.49947,
+   41.35486
+  ],
+  "bbox": [
+   0.60333,
+   41.13478,
+   2.82211,
+   41.82806
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 124 municipalities placed from the product specification's list (4 names could not be placed). This is a marker, not the boundary.",
+  "photo_note": "The photo shows the land around one point in this area, not all of it."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Cava Gran Reserva"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "In the second half of the 19th century, wine families near Barcelona began to make sparkling wine as in Champagne, with a second fermentation in the bottle. The first bottles were made in Sant Sadurní d’Anoia in 1872. They rested in cool underground cellars, called “cavas”, and in time the wine took that name. A regulatory council followed in 1972 and the denomination of origin in 1986.",
+  "key_dates": [
+   {
+    "year": 1872,
+    "event": "First bottles made in Sant Sadurní d’Anoia"
+   },
+   {
+    "year": 1972,
+    "event": "A council for sparkling wines is set up"
+   },
+   {
+    "year": 1986,
+    "event": "Cava becomes a denomination of origin"
+   },
+   {
+    "year": 2026,
+    "event": "Latest change to the rule book, on single-place Cava"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/pliegodecondicionesdopcava_tcm30-564756.pdf",
+    "title": "Pliego de condiciones DOP Cava, last changed 9 January 2026 (in Spanish)",
+    "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

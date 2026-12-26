@@ -1,0 +1,450 @@
+{
+ "id": "hu-balatonmelleki",
+ "name": {
+  "local": "Balatonmelléki"
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-HU-A1508",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-04-28"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-HU-A1508 — Balatonmelléki",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5796"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "zweigeltrebe-blau",
+   "veltliner-gruen",
+   "silvaner-gruen",
+   "pecsi-szagos",
+   "zeusz",
+   "zenit",
+   "zengoe",
+   "zefir",
+   "vulcanus",
+   "viognier",
+   "cabernet-franc",
+   "silvaner-blau",
+   "pinot-precoce-noir",
+   "blauburger",
+   "biborkadarka",
+   "bianca",
+   "bacchus-weiss",
+   "odesskii-chernyi",
+   "furmint",
+   "ezerjo",
+   "ezerfuertue",
+   "dornfelder",
+   "domina",
+   "veltliner-fruehrot",
+   "feteasca-regala",
+   "portugieser-blau",
+   "keknyelue",
+   "blaufraenkisch",
+   "bakator-kek",
+   "karat",
+   "kadarka-kek",
+   "juhfark",
+   "irsai-oliver",
+   "harslevelue",
+   "muscat-hamburg",
+   "csomorika",
+   "csoka-szoeloe",
+   "cserszegi-fueszeres",
+   "csaba-gyoengye",
+   "chasselas-blanc",
+   "chardonnay-blanc",
+   "patria",
+   "muscat-ottonel",
+   "welschriesling",
+   "nero",
+   "nektar",
+   "merlot-noir",
+   "medoc-noir",
+   "koevidinka",
+   "grasa-de-cotnari",
+   "tannat",
+   "pinot-gris",
+   "syrah",
+   "semillon",
+   "sauvignon-blanc",
+   "muscat-a-petits-grains-blancs",
+   "sarfeher",
+   "sagrantino",
+   "rubintos",
+   "rozsakoe",
+   "rozala-bianca",
+   "turan",
+   "savagnin-blanc",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "bequignol-gris",
+   "pinot-noir",
+   "pinot-blanc",
+   "zala-gyoengye",
+   "cabernet-sauvignon",
+   "budai-zoeld",
+   "alicante-henri-bouschet",
+   "poeloeske-muskotaly",
+   "bakator-roz"
+  ],
+  "unresolved": [
+   {
+    "name": "Viktória gyöngye",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Leányka",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Korona",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Piros veltelíni",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 6 names in that list could not be matched to a variety in the atlas: Zöld szagos, Viktória gyöngye, Leányka, Korona, Rozália, Piros veltelíni.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1508",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-HU-A1508_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1508",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-HU-A1508_sd0.txt."
+   }
+  ],
+  "principal": [
+   "zweigeltrebe-blau",
+   "veltliner-gruen",
+   "silvaner-gruen",
+   "zeusz",
+   "zenit",
+   "zengoe",
+   "zefir",
+   "zala-gyoengye",
+   "vulcanus",
+   "viognier",
+   "cabernet-franc",
+   "budai-zoeld",
+   "silvaner-blau",
+   "blauburger",
+   "biborkadarka",
+   "bianca",
+   "bacchus-weiss",
+   "odesskii-chernyi",
+   "furmint",
+   "ezerjo",
+   "dornfelder",
+   "domina",
+   "veltliner-fruehrot",
+   "feteasca-regala",
+   "portugieser-blau",
+   "keknyelue",
+   "blaufraenkisch",
+   "bakator-kek",
+   "karat",
+   "kadarka-kek",
+   "juhfark",
+   "irsai-oliver",
+   "harslevelue",
+   "muscat-hamburg",
+   "csomorika",
+   "csoka-szoeloe",
+   "chasselas-blanc",
+   "chardonnay-blanc",
+   "patria",
+   "muscat-ottonel",
+   "welschriesling",
+   "nero",
+   "nektar",
+   "merlot-noir",
+   "medoc-noir",
+   "koevidinka",
+   "grasa-de-cotnari",
+   "tannat",
+   "pinot-gris",
+   "syrah",
+   "semillon",
+   "sauvignon-blanc",
+   "muscat-a-petits-grains-blancs",
+   "sarfeher",
+   "sagrantino",
+   "rubintos",
+   "turan",
+   "savagnin-blanc",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "poeloeske-muskotaly",
+   "bakator-roz",
+   "bequignol-gris",
+   "pinot-noir",
+   "pinot-blanc",
+   "cabernet-sauvignon",
+   "pinot-precoce-noir",
+   "alicante-henri-bouschet",
+   "ezerfuertue",
+   "cserszegi-fueszeres",
+   "csaba-gyoengye",
+   "rozsakoe"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-HU-A1508",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-HU-A1508_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Zöld szagos",
+   "Viktória gyöngye",
+   "Leányka",
+   "Korona",
+   "Rozália",
+   "Piros veltelíni"
+  ],
+  "spec_names": {
+   "zweigeltrebe-blau": "Zweigelt",
+   "veltliner-gruen": "Zöld veltelini",
+   "silvaner-gruen": "Zöld szilváni",
+   "zeusz": "Zeus",
+   "zenit": "Zenit",
+   "zengoe": "Zengő",
+   "zefir": "Zefír",
+   "zala-gyoengye": "Zala gyöngye",
+   "vulcanus": "Vulcanus",
+   "viognier": "Viognier",
+   "cabernet-franc": "Cabernet franc",
+   "budai-zoeld": "Budai",
+   "silvaner-blau": "Blauer silvaner",
+   "blauburger": "Blauburger",
+   "biborkadarka": "Bíbor kadarka",
+   "bianca": "Bianca",
+   "bacchus-weiss": "Bacchus",
+   "odesskii-chernyi": "Alibernet",
+   "furmint": "Furmint",
+   "ezerjo": "Ezerjó",
+   "dornfelder": "Dornfelder",
+   "domina": "Domina",
+   "veltliner-fruehrot": "Korai piros veltelíni",
+   "feteasca-regala": "Királyleányka",
+   "portugieser-blau": "Kékoportó",
+   "keknyelue": "Kéknyelű",
+   "blaufraenkisch": "Kékfrankos",
+   "bakator-kek": "Kék Bakator",
+   "karat": "Karát",
+   "kadarka-kek": "Kadarka",
+   "juhfark": "Juhfark",
+   "irsai-oliver": "Irsai Olivér",
+   "harslevelue": "Hárslevelű",
+   "muscat-hamburg": "Hamburgi muskotály",
+   "csomorika": "Csomorika",
+   "csoka-szoeloe": "Csókaszőlő",
+   "chasselas-blanc": "Chasselas",
+   "chardonnay-blanc": "Chardonnay",
+   "patria": "Pátria",
+   "muscat-ottonel": "Ottonel muskotály",
+   "welschriesling": "Olasz rizling",
+   "nero": "Nero",
+   "nektar": "Nektár",
+   "merlot-noir": "Merlot",
+   "medoc-noir": "Menoire",
+   "koevidinka": "Kövidinka",
+   "grasa-de-cotnari": "Kövérszőlő",
+   "tannat": "Tannat",
+   "pinot-gris": "Szürkebarát",
+   "syrah": "Syrah",
+   "semillon": "Semillon",
+   "sauvignon-blanc": "Sauvignon",
+   "muscat-a-petits-grains-blancs": "Sárga muskotály",
+   "sarfeher": "Sárfehér",
+   "sagrantino": "Sagrantino",
+   "rubintos": "Rubintos",
+   "turan": "Turán",
+   "savagnin-blanc": "Tramini",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "riesling-weiss": "Rajnai rizling",
+   "poeloeske-muskotaly": "Pölöskei muskotály",
+   "bakator-roz": "Piros bakator",
+   "bequignol-gris": "Pintes",
+   "pinot-noir": "Pinot noir",
+   "pinot-blanc": "Pinot blanc",
+   "cabernet-sauvignon": "Cabernet sauv",
+   "alicante-henri-bouschet": "Alicante boushet",
+   "pinot-precoce-noir": "Blauer Frühburgunder",
+   "ezerfuertue": "Ezerfürtű",
+   "cserszegi-fueszeres": "Cserszegi fűszeres",
+   "csaba-gyoengye": "Csabagyöngye",
+   "rozsakoe": "Rózsakő"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-balatonmelleki.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   17.25164,
+   46.71236
+  ],
+  "bbox": [
+   16.37079,
+   45.84784,
+   18.96591,
+   47.57707
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (HU232 Somogy, HU223 Zala, HU213 Veszprém, HU211 Fejér). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1508",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-HU-A1508_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Balatonmelléki makes white, rosé and red wines. All need at least 8% total alcohol and 4 g/L of total acidity. Volatile acidity may reach 18 meq/L in whites and rosés and 20 meq/L in reds.\n\nWhite: greenish to golden yellow. A discreet, medium-strong scent of white flowers such as elderflower, linden and acacia, often with mignonette. Fruity and light, with rounded acidity.\n\nRosé: salmon to light red, with a medium-strong scent of blackberry and raspberry. Light, with rounded acidity.\n\nRed: red to ruby, with a medium-strong scent of blackberry, sour cherry and raspberry. Medium tannin and alcohol keep it light. Rounded acidity blends smoothly with blackberry, raspberry, redcurrant and sour cherry.",
+   "original": "fehér Rövid szöveges leírás Zöldessárgától az aranysárga színig változó színű fehérbor. Diszkrét, közepes illatintenzitású bor, melyben a fehér virágokra /bodza, hársfavirág, akác/ jellemző illatjegyek jelennek meg, melyek több esetben kiegészülhetnek a rezeda illatával. Ízérzetben a gyümölcsösség mellett a lekerekedet savak, és könnyedség jellemző. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 8 alkoholtartalom (tömegszázalék): Minimális teljes 4 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): rozé Rövid szöveges leírás A lazacszíntől a világos piros színig terjedő rozébor. Illatintenzitása közepes a piros húsú gyümölcsök (szeder, málna) illata jellemző rá. Ízében a lekerekedett savak mellett a könnyedség jellemző. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 8 alkoholtartalom (tömegszázalék): Minimális teljes 4 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): vörös Rövid szöveges leírás Színe a vöröstől a rubinvörös színig terjed. Gyümölcsös illatú vörösbor, melyben a piros húsú bogyós gyümölcsök /szeder, meggy, málna/ illata közepes intenzitással jelenik meg. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-HU-A1508",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-HU-A1508_sd0.txt. Summed up in English for this atlas from the official Hungarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Lake Balaton's own mix of sub-Mediterranean and continental climate gives the vines good growing conditions all year. Vegetal or stuffy smells and raw, unripe acidity do not appear in the wines.\n\nThe lake reflects extra light onto the vineyards, which matters most in the long, sunny autumn. The wines are therefore full-bodied and rich in flavour.\n\nConstant air movement holds back fungal disease, so the grapes are picked healthy. The wines are fruity, with ripe, rounded acidity, and the tannins of the rosés and reds are silky and elegant.",
+   "original": "A Balaton egyedi szubmediterrán-kontinentális klímájának köszönhetően a szőlő növekedéséhez egész évben biztosítottak az optimális feltételek, így a borban a vegetális és fülledt illatok, valamint éretlen, nyers savak nem jelennek meg. A Balaton vízfelületének reflektáló hatására több fény éri az ültetvényeket az átlagosnál. Különösen fontos ez a tény a hosszú, napos ősz folyamán. Így a borok testesek, telt ízérzetűek, zamatosak. Az állandó légmozgás a szőlőn a gombás megbetegedések elterjedését fékezi, így a szőlő egészségesen szüretelhető. Így a Balatonmelléki borok gyümölcsösek, savai lekerekedettek, érettek, rozé-és vörösborok esetében a tanninok selymesek és elegánsak.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-HU-A1508",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-HU-A1508_sd0.txt. Summed up in English for this atlas from the official Hungarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Viktória gyöngye",
+     "Leányka",
+     "Korona"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Piros veltelíni"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Zöld szagos",
+     "Viktória gyöngye",
+     "Leányka",
+     "Korona",
+     "Rozália",
+     "Piros veltelíni"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-04-28; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "fehér | rozé | vörös",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/23006",
+   "title": "Technical file PGI-HU-A1508-AM01",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

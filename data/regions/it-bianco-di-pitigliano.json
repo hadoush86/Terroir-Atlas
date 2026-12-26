@@ -1,0 +1,258 @@
+{
+ "id": "it-bianco-di-pitigliano",
+ "name": {
+  "local": "Bianco di Pitigliano"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1339",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1339 — Bianco di Pitigliano",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6907"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-bianco-di-pitigliano.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.55329,
+   42.61974
+  ],
+  "bbox": [
+   11.19328,
+   42.4341,
+   11.81951,
+   42.80662
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "ansonica",
+   "chardonnay-blanc",
+   "grechetto-bianco",
+   "greco",
+   "malvasia-bianca-lunga",
+   "pinot-blanc",
+   "sauvignon-blanc",
+   "trebbiano-toscano",
+   "viognier",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Verdello",
+    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
+   }
+  ],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Grechetto and Greco without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1339",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1339_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "ansonica": "Ansonica",
+   "chardonnay-blanc": "Chardonnay",
+   "grechetto-bianco": "Grechetto",
+   "greco": "Greco",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "pinot-blanc": "Pinot Bianco",
+   "welschriesling": "Riesling Italico",
+   "sauvignon-blanc": "Sauvignon",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "viognier",
+   "verdicchio-bianco",
+   "ansonica",
+   "grechetto-bianco",
+   "greco",
+   "chardonnay-blanc",
+   "malvasia-bianca-lunga",
+   "sauvignon-blanc",
+   "trebbiano-toscano",
+   "pinot-blanc",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1339",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1339_sd0.txt."
+  },
+  "named_as": {
+   "grechetto-bianco": "Grechetto",
+   "greco": "Greco"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 (Base ampelografica) 2.1 I vini a denominazione di origine controllata «Bianco di Pitigliano» devono essere ottenuti dalle uve provenienti da vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: «Bianco di Pitigliano», «Bianco di Pitigliano» superiore e «Bianco di Pitigliano» spumante: Trebbiano toscano dal 40% al 100%; 1 Greco, Malvasia bianca lunga, Verdello, Grechetto, Ansonica, Chardonnay, Sauvignon, Viognier, Pinot bianco e Riesling italico, da soli o congiuntamente, da 0 a 60%. Possono concorrere alla produzione di detti vini, fino a un massimo del 15%, le uve a bacca bianca provenienti da altri vitigni idonei alla coltivazione per la regione Toscana. «Bianco di Pitigliano» Vin Santo: Trebbiano toscano dal 40% al 100%; Greco, Malvasia bianca lunga, Verdello, Grechetto, Ansonica, Chardonnay, Sauvignon, Viognier, Pinot bianco e Riesling italico, da soli o congiuntamente, da 0 a 60%. Possono concorrere alla produzione di detti vini, fino a un massimo del 15%, le uve a bacca bianca provenienti da altri vitigni idonei alla coltivazione per la regione Toscana. 2.2 I vitigni idonei alla coltivazione per la Regione Toscana, citati al precedente comma 1, sono quelli iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n. 242 del 14 ottobre 2004, e successivi aggiornamenti, il cui elenco completo è riportato nell’allegato 1 al presente disciplinare.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 87.5,
+   "max_yield_kg_ha": 12500.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The white wine is straw yellow, light to deep. The nose is fine and delicate. The taste is dry, fresh and medium-bodied, sometimes lively, with a lightly bitter undertone. Total alcohol is at least 11%, dry extract without sugar at least 16 g/L and total acidity at least 4.5 g/L. Volatile acidity is at most 18 milliequivalents per litre.\n\nThe Vin Santo runs from straw to amber and brown. The nose is ethereal, warm and characteristic. The taste is dry to sweet, harmonious and velvety. Total alcohol is at least 16%, dry extract without sugar at least 22 g/L and total acidity at least 4.5 g/L. Volatile acidity is at most 30 milliequivalents per litre.\n\nThe sparkling wine is straw yellow with greenish glints and fine, lasting foam. The nose is delicate.",
+   "original": "Vino Bianco Breve descrizione testuale Colore: giallo paglierino più o meno intenso. Odore: fine e delicato. Sapore: asciutto, fresco, talvolta vivace, con fondo leggermente amarognolo, di medio corpo. Titolo alcolometrico volumico totale minimo (% vol)11,00; Estratto non riduttore minimo (g/l)16. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 18,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vin Santo Breve descrizione testuale Colore: dal paglierino all’ambrato al bruno. Odore: etereo, caldo e caratteristico. Sapore: da secco a dolce, armonico e vellutato. Titolo alcolometrico volumico totale minimo (% vol)16,00; Estratto non riduttore minimo (g/l)22. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 30,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino Spumante Breve descrizione testuale Colore: paglierino con riflessi verdolini, con spuma fine e persistente. Odore: delicato. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1339",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1339_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The land is hills and foothills, with good rainfall but little of it in summer. The soils are tufa, mostly on lava and volcanic rock, and very fertile. Wine growing here goes back to the Etruscans, who kept their wine in caves dug in the tufa. Vineyards were already densely planted in ancient times.\n\nThe traditional grapes are Trebbiano Toscano, Greco, Grechetto and Malvasia Bianca Lunga. The modern ones are Chardonnay, Sauvignon and Viognier. The wines are fresh, savoury and scented, with good structure.\n\nSparkling wine is a tradition here because the cellars dug in the tufa keep the best temperatures. It is delicate, tart and fresh.",
+   "original": "Bianco di Pitigliano Bianco anche Vin Santo Il territorio è collinare e pedecollinare, con buona piovosità e scarse piogge estive; i terreni sono su formazioni costituite prevalentemente da rocce effusive e vulcanoclastiche, tufacei, la cui fertilità chimica e biologica è elevata. È una zona viticola storica, risalente agli Etruschi, dove i vini erano conservati in grotte scavate nel tufo. I vigneti già anticamente avevano elevate densità di impianto. Le varietà presenti sono le tradizionali del territorio (Trebbiano toscano, Greco, Grechetto, Malvasia bianca lunga) e altre più moderne (Chardonnay, Sauvignon, Viognier), che riescono a esprimere una forte caratterizzazione dei vini, freschi, sapidi e profumati, di buona struttura. Vino Spumante Il territorio è collinare e pedecollinare, con buona piovosità e scarse piogge estive; i terreni sono su formazioni costituite prevalentemente da rocce effusive e vulcanoclastiche, tufacei, la cui fertilità chimica e biologica è elevata. La tradizionale elaborazione di vini spumanti è legata alla presenza in zona di cantine naturalmente scavate nel tufo, che consentono il mantenimento di temperature ottimali. I vigneti già anticamente avevano elevate densità di impianto. Le varietà sono quelle tradizionali del territorio (Trebbiano toscano, Greco, Grechetto, Malvasia bianca lunga) e altre più moderne (Chardonnay, Sauvignon, Viognier), che caratterizzano i vini, delicati, aciduli e freschi.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1339",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1339_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Verdello"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Bianco di Pitigliano: Verdello",
+     "Bianco di Pitigliano Superiore: Verdello",
+     "Bianco di Pitigliano Vin Santo: Verdello",
+     "Bianco di Pitigliano Spumante: Verdello"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

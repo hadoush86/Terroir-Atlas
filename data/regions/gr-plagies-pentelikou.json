@@ -1,0 +1,178 @@
+{
+ "id": "gr-plagies-pentelikou",
+ "name": {
+  "local": "Πλαγιές Πεντελικού",
+  "translit": "Plagies Pentelikou"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0863",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0863 — Πλαγιές Πεντελικού",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6524"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "aidani-aspro",
+   "riesling-weiss",
+   "chardonnay-blanc",
+   "athiri-lefko-kotinis",
+   "malagouzia"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0863",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0863_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0863",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0863_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-plagies-pentelikou.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   23.867,
+   38.117
+  ],
+  "bbox": [
+   23.76385,
+   38.03585,
+   23.97015,
+   38.19815
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR300 Attiki). The demarcated area lies within them and can be smaller. The pin stands on Stamata, a town on the north side of Mount Penteli.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Stamata",
+    "title": "Stamata",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0863",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0863_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry white wine.\n\nDry white: at least 11% alcohol and up to 9 g/L of sugar.\n\nThe grapes must give a natural alcohol of at least 10.5%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 mg/L.\n\nThe taste is full and fresh, with a rich body and a long, aromatic finish.",
+   "original": "1.Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5% Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5-Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l):200 * όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Αχυροκίτρινο χρώμα με πρασινωπές ανταύγειες, που μπορεί να εξελιχθεί σε χρυσοκίτρινο με την παλαίωση σε δρύινο βαρέλι. Σύνθετη, έντονη φρουτώδης μύτη, χαρακτηριστική της ποικιλίας, με νότες λευκού ροδάκινου, ανανά και λεμονιού, που συμπληρώνεται από νότες βανίλιας, ξηρών καρπών και βουτύρου από την ωρίμανσή του σε δρύινα βαρέλια. Γεύση γεμάτη, δροσερή, με πλούσιο στόμα. Αρωματική επίγευση μεγάλης διάρκειας.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0863",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0863_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The zone lies on the northern side of Mount Penteli, between Drosia, Anoixi, Agios Stefanos, Lake Marathon and Dionysos. It is above 300 m and faces mostly north to north-east, with most vines on slopes. Soils are sandy and stony, with limestone and schist.\n\nThe climate is Mediterranean, with 500 to 600 mm of rain a year, mostly from November to May, and low humidity of 50 to 70%.\n\nThis was part of ancient Ikaria, where by tradition the worship of Dionysus in Attica began. Athenaeus wrote in the 3rd century AD that Ikaria had its own grape and made a famous wine, Ikarios.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η περιοχή του ΠΓΕ Βόρειες Πλαγιές Πεντελικού αποτελεί τμήμα του αρχαίου δήμου της Ικαρίας, μεγάλου δήμου της Αττικής, ο οποίος βρισκόταν επί του Πεντελικού όρους όχι όμως στην σημερινή θέση Διόνυσος , αλλά βορειότερα μεταξύ των θέσεων Σταματοβούνι – Αγριλίκι Βρανά. Από τον δήμο αυτόν ξεκίνησε σύμφωνα με παράδοση η λατρεία του Διονύσου στην Αττική. ο Ο Αθήναιος, πολύ αργότερα, τον 3 μ.Χ. αιώνα μας πληροφορεί ότι η αρχαία Ικαρία όχι μόνο πρωτοστάτησε στη λατρεία του Διονύσου, στην καλλιέργεια της αμπέλου και στην παραγωγή οίνου, αλλά δημιούργησε και δικιά της ποικιλία αμπέλου ‘‘τον κατά την Αττική γινόμενον νικοστράτειον βότρυν’’ και παρήγαγε ονομαστό οίνο, έναν από τους πιο ξακουστούς της εποχής, τον Ικάριο οίνο. Στην περιοχή βρίσκεται και η αρχαία Πλωθεία , η σημερινή Αμυγδαλέζα, όπου σώζεται ακόμη οινοποιείο της ρωμαϊκής εποχής. Το ποιοτικό δυναμικό της περιοχής επιβεβαιώνεται στις μέρες μας από τις εργασίες των Ινστιτούτων Αμπέλου και Οίνου που χαρακτηρίζουν τα βόρεια αντερείσματα του Πεντελικού ‘‘ως μια εκ των προσφοροτέρων αμπελουργικών περιοχών της Αττικής δια την καλλιέργεια εκλεκτών ποικιλιών αμπέλου’’ (Σκοπιμότης καλλιέργειας εν Ελλάδι ποικιλιών οινοποιίας διαδεδομένων εις την αλλοδαπήν, 1975). Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Η αμπελουργική ζώνη από την οποία προέρχονται τα σταφύλια για τον ΠΓΕ Βόρειες Πλαγιές Πεντελικού οριοθετείται από την διαχωριστική γραμμή Δροσιά-Άνοιξη-Άγιος Στέφανος-Λίμνη Μαραθώνα – Αγ. Γεώργιος Βρανά – Κουκουνάρι – Σταματοβούνι – Διόνυσος – Δροσιά. Το υψόμετρο της περιοχής είναι μεγαλύτερο από 300 μέτρα, η γενική έκθεση των αμπελώνων είναι βόρεια – βορειοανατολική και οι περισσότεροι αμπελώνες βρίσκονται σε πλαγιές. Τα εδάφη είναι αμμοχαλικώδη, με ασβεστολιθικά πετρώματα και με σχιστόλιθους. Το κλίμα είναι Μεσογειακό, με ετήσιες βροχοπτώσεις που κυμαίνονται από 500-600mm με τον κύριο όγκο βροχοπτώσεων τους μήνες Νοέμβριο-Μάιο, και μικρή ατμοσφαιρική υγρασία 50-70%. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0863",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0863_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "1.Οίνος λευκός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11784",
+   "title": "Single document PGI-GR-A0863",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "id": "fr-val-de-loire",
+ "name": {
+  "local": "Val de Loire"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1225",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2008-03-12"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1225 — Val de Loire",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3421"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cot",
+   "negrette",
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "grolleau-noir",
+   "grolleau-gris",
+   "sauvignon-gris",
+   "gamay-noir",
+   "sacy",
+   "gamay-teinturier-de-chaudenay",
+   "abouriou",
+   "folle-blanche",
+   "sauvignon-blanc",
+   "gamay-teinturier-de-bouze",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir",
+   "cabernet-franc",
+   "melon",
+   "egiodola",
+   "pinot-gris",
+   "pinot-blanc",
+   "pineau-d-aunis",
+   "arbois-blanc"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1225",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1225_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1225",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1225_sd0.txt."
+  },
+  "spec_names": {
+   "arbois-blanc": "Orbois"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-val-de-loire.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   0.966,
+   46.88219
+  ],
+  "bbox": [
+   -2.55895,
+   45.28707,
+   4.23194,
+   48.48049
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR724 Puy-de-Dôme, FR721 Allier, FR534 Vienne, FR533 Deux-Sèvres, FR515 Vendée, FR514 Sarthe, FR512 Maine-et-Loire, FR511 Loire-Atlantique, FR262 Nièvre, FR246 Loiret, FR245 Loir-et-Cher, FR244 Indre-et-Loire, FR243 Indre, FR241 Cher). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1225",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1225_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Val de Loire covers still red, rosé, gris (very pale rosé) and white wines. Actual alcohol is at least 8.5% in zone B and 9% in zone C, two zones of EU wine law. Reds must have finished malolactic fermentation before they are sold, except “primeur” or “nouveau” wines.\n\nWines made with no enrichment may have total alcohol of 15% to 20%. This does not apply to wines made in appellation areas, or on land planted with Chenin Blanc, in Maine-et-Loire and Indre-et-Loire. Wines with at least 45 g/L of sugar (glucose and fructose) follow a special limit for volatile acidity, set by ministerial order.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Val de Loire » est réservée aux vins tranquilles rouges, rosés, gris et blancs. Les vins tranquilles à indication géographique protégée « Val de Loire » présentent un titre alcoométrique volumique acquis minimum de 8,5 % vol pour la zone B, et 9% vol. pour la zone C. Les vins bénéficiant de l’indication géographique protégée « Val de Loire » rouges doivent avoir fini leur fermentation malolactique au moment de la mise à la consommation, à l’exception des vins « primeurs » ou « nouveaux ». L’indication géographique protégée « Val de Loire » peut être accordée aux vins obtenus sans aucun enrichissement et dont le titre alcoométrique volumique total est compris entre 15 % vol. et 20 % vol., excepté pour les vins produits en zone d’appellation et sur les superficies complantées en cépage Chenin B, dans les départements de Maine-et-Loire et d’Indre-et-Loire. Les vins blancs présentant une teneur en sucres fermentescibles (glucose+fructose) supérieure ou égale à 45 grammes par litre présentent à titre dérogatoire une teneur maximale en acidité volatile fixée par arrêté conjoint du ministre chargé de la consommation et du ministre chargé de l’agriculture. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1225",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1225_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area covers 14 departments of the Loire basin. France's longest river runs from the Massif Central to its estuary near Nantes. On the way it crosses old rock in the Nantes area and Anjou, white chalk in Saumur and Touraine, and the volcanic rock of Auvergne.\n\nThe climate is mild. It is oceanic around Nantes and in Anjou, with a continental touch in Touraine, and semi-continental in the Centre. Rain is even through the year, 600 to 700 mm, and temperatures have no extremes. For all this variety, its northern place and Loire climate give the region one character.\n\nThe Romans planted vines, mainly around Nantes. The vineyard really grew from the 5th century, and boomed after Henry II, Count of Anjou, took the throne of England in 1154. The river carried the wine, and notables and kings of France helped the vineyard grow. In the 19th century the railway brought competition from other regions, which pushed growers towards quality.\n\n“Vins de pays” were created in 1968. A decree of 16 November 1981 set up the regional wine as Vins de Pays du Jardin de la France, a name made famous by Rabelais. A decree of 12 May 2007 changed it to Val de Loire. About 400,000 hl is made a year: 53% white, 27% red and 20% rosé.",
+   "original": "Informations détaillées sur la zone géographique: La zone géographique de production de l’IGP Val de Loire s’étend sur 14 départements du bassin hydrographique de la Loire. Ce fleuve, le plus long de France, dessine ses paysages du Massif Central à l’estuaire du Pays Nantais. Des terrains anciens du Massif armoricain du Nantais et de l’Anjou, de la craie blanche du Saumurois et de la Touraine, jusqu’aux roches volcaniques des Monts d’Auvergne, la Loire traverse une grande diversité de situations géo-pédologiques. Globalement tempéré, le climat du Val de Loire est océanique en région Nantaise et en Anjou ; une influence continentale se développe en Touraine, pour devenir semi continentale en Centre Loire. Le vignoble bénéficie de précipitations régulières tout au long de l’année (de 600 à 700 mm par an) et de températures clémentes, sans extrêmes. Bien que marqué par des situations climatiques et géo-pédologiques d’une grande diversité, le Val de Loire présente dans sa globalité un caractère homogène de part sa localisation septentrionale et son climat ligérien. Informations détaillées sur le produit: Territoire septentrional, le Val de Loire n’en est pas moins un ancien berceau viticole. Ce sont les Romains qui ont implanté la vigne principalement dans la région nantaise. Le vignoble se développe réellement à partir du Vème siècle et connaît un véritable essor, lorsqu’Henri II, comte d’Anjou, accède au trône d’Angleterre en 1154. La Loire est un formidable moyen de circulation qui favorise l’existence des vignobles qui la borde et le commerce des vins. Notables et Rois de France ont fortement contribué au développement du vignoble ligérien. Au XIXème, l’arrivée du chemin de fer met les vignerons du Val de Loire en concurrence avec les autres vignobles français ce qui incite à une production de qualité. En 1968 sont créés les vins de pays et le décret du 16 novembre 1981 marque la naissance d’un vin de pays régional dans le bassin de la Loire : les Vins de Pays du Jardin de la France. Dénomination rendue célèbre par l’œuvre de Rabelais, les vins de pays ligériens sont passés d’une identité historique à une réelle identité géographique par le décret du 12 mai 2007. Les Vins de Pays du Jardin de la France sont devenus les Vins de Pays du Val de Loire. Sur une production annuelle de 400 000 hl ces dernières années, l’IGP Val de Loire se décline dans les trois couleurs. Les blancs y trouvent un territoire de prédilection et prédominent avec 53% des volumes déclarés, les rouges représentent 27% et les rosés 20%. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1225",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1225_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Val de Loire primeur / nouveau"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2008-03-12; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles rouges, rosés, gris et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1225",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

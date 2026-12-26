@@ -1,0 +1,217 @@
+{
+ "id": "bg-sungurlare",
+ "name": {
+  "local": "Сунгурларе",
+  "translit": "Sungurlare"
+ },
+ "country": "BG",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BG-A1489",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BG-A1489 — Сунгурларе",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6378"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/bg/bg-sungurlare.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   26.78555,
+   42.73496
+  ],
+  "bbox": [
+   26.1784,
+   42.43296,
+   27.15975,
+   43.03492
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "misket-cherven",
+   "muscat-ottonel",
+   "pinot-noir",
+   "riesling-weiss",
+   "rkatsiteli",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "syrah",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-BG-A1489",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BG-A1489_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "merlot-noir": "Merlot",
+   "misket-cherven": "Misket Cherven",
+   "muscat-ottonel": "Muscat Ottonel",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling",
+   "rkatsiteli": "Rkatsiteli",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "syrah": "Syrah",
+   "savagnin-blanc": "Traminer",
+   "trebbiano-toscano": "Ugni Blanc"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "savagnin-blanc",
+   "riesling-weiss",
+   "trebbiano-toscano",
+   "chardonnay-blanc",
+   "muscat-ottonel",
+   "misket-cherven",
+   "rkatsiteli",
+   "merlot-noir",
+   "cabernet-sauvignon"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-BG-A1489",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BG-A1489_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 1112.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Whites mix fruit and flowers, with fresh acidity. Reds have red forest fruit and spice, fresh and structured, with smooth tannins.\n\nWhites and rosés need at least 10.5% alcohol, 4 g/L of total acidity and 16 g/L of extract without sugar. Volatile acidity is at most 13.3 meq/L and total sulphur dioxide at most 200 mg/L.\n\nReds need at least 11.5% alcohol, 4 g/L of total acidity and 20 g/L of extract without sugar. Volatile acidity is at most 15 meq/L and total sulphur dioxide at most 150 mg/L.\n\nThe wines are dry: residual sugar is at most 4 g/L, or 9 g/L if total acidity is no more than 2 g/L below it.\n\nRed Misket: light straw. White flowers and apricot, balanced and fresh, with a flowery finish.\n\nPinot Noir: light ruby. Sour cherry and cherry stone, fruity, with a soft, smooth finish.\n\nMerlot: cherry red. Ripe cherry, blue plum and light smoke, structured, with soft tannins and a spicy finish.\n\nSyrah: garnet. Juicy ripe sour cherry, ground pepper, spice and vanilla, fresh, with soft tannins and a long finish.\n\nCabernet Sauvignon: cherry red. Smoke, red fruit and spice, with forest fruit, round, with light acidity.\n\nRosé: lively raspberry pink. Strawberry, raspberry and small forest fruit, fresh and balanced.\n\nSauvignon Blanc: straw with green tints. Citrus led by grapefruit, pineapple and field grass, mineral, with spicy freshness.\n\nRiesling: pale yellow with light green tints. Apple and lemon, balanced, fresh and gently sweet.\n\nTraminer: light straw. Rose, fresh, with spice and a slight bitterness at the end.\n\nUgni Blanc: pale straw gold. Kiwi and nuts, mineral, fresh and gentle.\n\nChardonnay: gold with a lemon-yellow tint. Smoke and spice, concentrated and full, with a spicy finish.\n\nRkatsiteli: pale yellow with green tints. Ripe yellow orchard fruit, fresh and balanced.\n\nMuscat Ottonel: bright pale yellow. Flowers and rose, fresh, with flowers and honey.",
+   "original": "Мискет червен Аналитични характеристики: •действително алкохолно съдържание: минимум 10,5 об. %; •общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина: не повече от 13.3 meq; •общ серен диоксид: не повече от 200 mg/l; •беззахарен екстракт: минимум 16 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. Допуска се незначителна утайка от багрилна материя, възникнала в следствие продължително стареене в бутилки; •Цвят: светло-сламен; •Аромат и вкус: аромат на бели цветчета и кайсия, вкусът е с добре балансирана свежест с флорален финал. Пино ноар Аналитични характеристики: •действително алкохолно съдържание -минимум 11,5 об. %; •общо съдържание на захари-до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина -не повече от 15 meq; •общ серен диоксид– не повече от 150 mg/l; •беззахарен екстракт – минимум 20 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. …",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A1489",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A1489_sd0.txt. Summed up in English for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The vineyards of the places listed below are in the Sungurlare valley, in eastern Bulgaria. Ridges of the Balkan Mountains close the valley on three sides and protect it from northern and western winds. To the east it is open to a weak influence from the Black Sea. Winter is fairly mild, autumn warm, and summer cool with high humidity. The land is mostly hilly and faces south.\n\nOver the growing season, days above 10°C add up to 3,600°C of warmth. The hottest month averages 21.1°C. About 650 mm of rain falls a year. The soils are sandy clay that holds water, air and warmth well, mainly leached cinnamon forest soils.\n\nThe nearby mountains, the Black Sea and the slopes around the valley, which let air drain only weakly, shape the local climate. The light, sandy soils are not very fertile. Together they give wines with their own taste, typical scents and a good balance of acidity, alcohol and extract.\n\nThe area covers land in Sungurlare, Slavyantsi, Valchin, Grozden, Esen, Klimash, Kosten, Lozarevo, Lozitsa, Nevestino, Podvis, Prilep, Chernitsa, Chubra, Gorovo, Beronovo, Balabanchevo, Mokren and Padarevo.",
+   "original": "Данни за географския район Лозовите насаждения в землищата на гр. Сунгурларе, с. Славянци с. Вълчин, с. Грозден, с. Есен, с. Климаш, с. Костен, с. Лозарево, с. Лозица, с. Невестино, с. Подвис, с. Прилеп, с. Черница, с. Чубра, с. Горово, с. Бероново, с. Балабанчево, с. Мокрен и с. Пъдарево са разположени в Сунгурларската долина, която се намира в Източна България. Долината е оградена от три страни от ридове на Стара планина, които я пазят от северни и западни ветрове, а на изток е открита и е изложена, макар и слабо на влиянието на Черно море. Тези условия обуславят на Сунгурларската долина сравнително мека зима, топла есен и прохладно лято с висока атмосферна влажност. Почвите са песъчливо-глинести, характеризиращи се с добър воден, въздушен и топлинен режим. Основното почвено различие са лесивираните канелени горски почви и в по-малка част излужени канелени горски почви. Терените са предимно хълмисти с преобладаващо южно изложение. Общата температурна сума за периода със средно-дневни температурни суми над 10º С (април-октомври) е около 3600 ºC. Средно-дневната температура на най-топлия месец е 21,1º C. Средната сума на годишните валежи е около 650 mm. Данни за продукта Белите вина са с примесени плодови и цветисти аромати, хармонични и със свежи киселини. Червените вина са с аромати на червени горски плодове и подправки, свеж структуриран и хармоничен вкус и загладени танини. Причинна взаимовръзка Специфичният микроклимат на Сунгурларската долина се обуславя от близостта на Стара планина и Черно море, както и от наличието на оградни склонове, които създават слаб въздушен дренаж. Тези климатични условия, съчетани с характерните леки песъчливи почви, със сравнително ниско плодородие и ограниченията наложени от човешкия фактор благоприятстват получаването на вина с оригинални вкусови качества, характерни аромати и хармонично съчетание на киселини, алкохол и екстракт.",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A1489",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A1489_sd0.txt. Summed up in English for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Траминер: Траминер"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

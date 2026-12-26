@@ -1,0 +1,454 @@
+{
+ "id": "fr-maures",
+ "name": {
+  "local": "Maures"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1152",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1152 — Maures",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3023"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "crouchen",
+   "villard-noir",
+   "muscat-a-petits-grains-rouges",
+   "mouyssagues",
+   "persan",
+   "muscadelle",
+   "cot",
+   "mueller-thurgau-weiss",
+   "vermentino",
+   "perdea",
+   "villard-blanc",
+   "bourboulenc",
+   "courbu-noir",
+   "couderc-noir",
+   "bouchales",
+   "counoise",
+   "monastrell",
+   "negrette",
+   "pascal-blanc",
+   "sangiovese",
+   "viognier",
+   "courbu-blanc",
+   "courbu-petit",
+   "ondenc",
+   "muscat-hamburg",
+   "mourvaison",
+   "muscat-a-petits-grains-roses",
+   "duras",
+   "bouillet",
+   "muscat-ottonel",
+   "muscardin",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "sciaccarello",
+   "aramon-blanc",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chasan",
+   "valdiguie",
+   "altesse",
+   "garnacha-tinta",
+   "alphonse-lavallee",
+   "chatus",
+   "chenanson",
+   "aligote",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "grolleau-noir",
+   "grolleau-gris",
+   "gringet",
+   "arrouya",
+   "arriloba",
+   "teoulier-noir",
+   "lauzet",
+   "segalin",
+   "carmenere",
+   "terret-blanc",
+   "terret-gris",
+   "joubertin",
+   "varousset",
+   "aramon-gris",
+   "terret-noir",
+   "castets",
+   "knipperle",
+   "arbane",
+   "aranel",
+   "tibouren",
+   "cesar",
+   "aramon-noir",
+   "jurancon-noir",
+   "jurancon-blanc",
+   "garnacha-roja",
+   "saint-macaire",
+   "gascon",
+   "sauvignon-gris",
+   "gamay-noir",
+   "sacy",
+   "fer",
+   "gewuerztraminer",
+   "feunate",
+   "fuella-nera",
+   "saint-pierre-dore",
+   "folignan",
+   "folle-blanche",
+   "sauvignon-blanc",
+   "gamay-teinturier-de-bouze",
+   "cudiverta",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "clarin",
+   "roublot",
+   "gramon",
+   "graisse",
+   "genovese",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "gouget",
+   "roussanne",
+   "roussette-d-ayze",
+   "colombard",
+   "goldriesling",
+   "tourbat",
+   "claverie",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "merlot-blanc",
+   "merille",
+   "semillon",
+   "baroque",
+   "cabernet-franc",
+   "meslier-saint-francois",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "piquepoul-noir",
+   "semebat",
+   "barbaroux",
+   "marselan",
+   "marsanne",
+   "melon",
+   "biancu-gentile",
+   "meslier-petit",
+   "egiodola",
+   "servanin",
+   "verdot-petit",
+   "graciano",
+   "blanc-dame",
+   "ekigaina",
+   "elbling-weiss",
+   "montils",
+   "monerac",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mauzac-blanc",
+   "mondeuse-blanche",
+   "mollard",
+   "pinot-blanc",
+   "molette",
+   "etraire-de-la-dui",
+   "verdesse",
+   "brun-argente",
+   "milgranet",
+   "pinot-meunier",
+   "pineau-d-aunis",
+   "caladoc",
+   "veltliner-fruehrot",
+   "auxerrois",
+   "tempranillo-tinto",
+   "calitor-noir",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "aubin-vert",
+   "aubin-blanc",
+   "viura",
+   "mauzac-rose",
+   "prunelard",
+   "parraleta",
+   "garnacha-peluda",
+   "liliorila",
+   "marechal-foch",
+   "carignan-noir",
+   "manseng-noir",
+   "select",
+   "mancin",
+   "portan",
+   "portugieser-blau",
+   "seinoir",
+   "raffiat-de-moncade",
+   "brun-fourca",
+   "corbeau",
+   "plant-de-couston",
+   "furmint",
+   "gamaret",
+   "negret-de-banhars",
+   "plant-de-brunel",
+   "aspiran-blanc",
+   "aspiran-gris",
+   "aspiran-noir",
+   "arbois-blanc",
+   "braquet-noir",
+   "tressot-noir",
+   "camaralet",
+   "malingre-precoce",
+   "palomino-fino",
+   "bukettrebe",
+   "servant",
+   "alvarega",
+   "beclan-petit",
+   "planta-fina",
+   "honigler",
+   "bachet-noir"
+  ],
+  "unresolved": [
+   {
+    "name": "Muscat Cendré",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Muresconu",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Noir Fleurien",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Pagadebiti",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Oberlin",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Riminèse",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Rosé du Var",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Grassen",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Durif",
+    "why": "ambiguous"
+   },
+   {
+    "name": "Picardan",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1152",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1152_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1152",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1152_sd0.txt."
+  },
+  "spec_names": {
+   "arbois-blanc": "Orbois",
+   "braquet-noir": "Brachet",
+   "tressot-noir": "Tressot",
+   "camaralet": "Camaralet de Lasseube",
+   "malingre-precoce": "Precoce de Malingre",
+   "palomino-fino": "Listán",
+   "bukettrebe": "Bouquettraube",
+   "calitor-noir": "Bouteillan",
+   "servant": "Gros Vert",
+   "alvarega": "Carcajolo Blanc",
+   "beclan-petit": "Béclan",
+   "planta-fina": "Mayorquin",
+   "fer": "Bequignol",
+   "honigler": "Precoce Bousquet",
+   "bachet-noir": "Bachet"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-maures.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   6.26423,
+   43.41514
+  ],
+  "bbox": [
+   5.65603,
+   42.98182,
+   6.93372,
+   43.80873
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR825 Var). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1152",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1152_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Maures covers still and quality sparkling wines, red, rosé or white. Still wines have at least 10% actual alcohol. All other limits, for still and for sparkling wines, are those of EU law.\n\nRosés are usually pale, lively and fruity, and vary with the grapes and the way they are made. Reds tend to be fleshy and tannic, with a good structure. Whites are fewer, pleasantly aromatic and round. Vermentino, called Rolle here, is often in the blend and may lead it.\n\nQuality sparkling wines are very elegant and mostly rosé. They show either fruit or flowers and are round on the palate.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Maures » est réservée aux vins tranquilles et aux vins mousseux de qualité rouges, rosés et blancs. Les vins tranquilles bénéficiant de l’indication géographique protégée « Maures » présentent un titre alcoométrique volumique acquis minimum de 10 %. Pour les vins tranquilles et vins mousseux de qualité, les teneurs (seuil ou limite) en titre alcoométrique acquis (mousseux seulement), titre alcoométrique total, acidité totale, acidité volatile, anhydride sulfureux total et anhydride carbonique (mousseux seulement) sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rosés présentent généralement une couleur pâle et sont marqués principalement par des arômes vifs et fruités, variant selon les cépages et les techniques de vinification utilisées. Dans la zone des Maures sont aussi produits des vins rouges aux profils plutôt charnus et tanniques, campés sur une bonne structure. Les vins blancs, quantitativement minoritaires, sont agréablement aromatiques et ronds. Le cépage vermentino B, localement appelé « rolle » est souvent présent voire majoritaire dans les assemblages. Les vins mousseux de qualité sont très élégants et majoritairement élaborés en rosé. Ils révèlent soit des arômes de fruits, soit des arômes floraux et sont caractérisés en bouche par leur rondeur.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1152",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1152_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The area is 42 communes of the Var, in the south-east of France, around the Maures hills. It runs from Toulon east to the plain of Fréjus, with the islands of Hyères and the peninsula of Giens. The rivers Gapeau and Réal Martin mark the west, the Argens the east, the sea the south, and a narrow trough with the plain of the Maures the north.\n\nThe hills are old crystalline rock, in ridges that run from east to west, with slopes in full sun that suit vines. A Permian hollow wraps around them to the west, north and north-east. It is a rolling plain of purplish-red sandstone and claystone, worn from the hills long ago. Vines grow there, often on later deposits.\n\nThe climate is Mediterranean, with about 900 mm of rain a year, very unevenly spread and mostly in autumn and at the end of winter. Heat lasts from May to September, with scorching summer days. Spring frost is a risk only in a few narrow, high valleys. There are up to 3,000 hours of sun a year. The main winds are the cold, violent Mistral from the north and the east wind.",
+   "original": "Informations détaillées sur la zone géographique: La zone géographique couvre un ensemble de 42 communes du département du Var au sud-est de la France en région Provence-Alpes-Côte d’Azur. Elle s’articule autour du massif cristallin des Maures, composante essentielle, avec le Tanneron et l’Estérel, de la Provence cristalline. S’étirant d’ouest en est, depuis l’agglomération Toulonnaise jusqu’à la plaine de Fréjus, la zone géographique est délimitée à l'ouest par le Gapeau (petit fleuve côtier) et par le Réal Martin (petit affluent), à l'est par le fleuve Argens (plaine de Fréjus), et par la Méditerranée au sud. Un sillon étroit (dépression permienne), où coule l'Aille (affluent de l'Argens), prolongé au nord-est par la plaine des Maures (Le Cannet, Le Luc, Gonfaron) marque la limite nord. Les îles d'Hyères et la presqu'île de Giens appartiennent à cette zone géographique. Cette zone présente donc une unité géographique certaine marquée principalement par le massif des Maures et par la dépression permienne qui le borde sur son versant nord. Le massif cristallin (hercynien) offre de nombreuses lignes de relief alignées est-ouest, caractérisées par des coteaux parfaitement ensoleillés, propices à l’implantation de la vigne. La dépression permienne enveloppe le massif des Maures à l’ouest, au nord et nord-est. Elle offre le paysage d’une plaine vallonnée dont le soubassement est constitué de grés et argilites de couleur rouge violine caractéristique, résidus d’une intense érosion lithique des sols recouvrant le massif des Maures, à la fin de l’ère primaire. Sur ces sols permiens, souvent recouverts par des apports alluviaux et colluviaux, est implanté le vignoble. Le climat est typiquement méditerranéen, avec une pluviométrie moyenne de l’ordre de 900 mm/an très inégalement distribuée au cours de l’année, surtout concentrée sur l’automne et à l’intersaison entre hiver et printemps. L’élévation de la température est progressive et la chaleur s’installe durablement de mai à septembre, avec des températures maximales caniculaires en période estivale. Les risques de gelées printanières sont limités à quelques vallées étroites situées en hauteur. L’ensoleillement est très important, la zone recevant jusqu’à 3 000 heures de soleil par an. Le Mistral, vent violent, froid, du nord et le vent d’est sont dominants. Ce sont autant de paramètres favorables au bon déroulement du cycle de la vigne. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1152",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1152_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Muscat Cendré",
+     "Noir Fleurien",
+     "Oberlin",
+     "Rosé du Var",
+     "Grassen"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Muresconu",
+     "Pagadebiti",
+     "Riminèse",
+     "Durif",
+     "Picardan"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Maures mousseux de qualité",
+     "Maures primeur"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1978-03-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Quality sparkling wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles et aux vins mousseux de qualité rouges, rosés et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1152",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

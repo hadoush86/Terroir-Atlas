@@ -1,0 +1,213 @@
+{
+ "id": "fr-valencay",
+ "name": {
+  "local": "Valençay"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0320",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0320 — Valençay",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8009"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-valencay.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   1.5452,
+   47.23568
+  ],
+  "bbox": [
+   1.37902,
+   47.08332,
+   1.68614,
+   47.28319
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "chardonnay-blanc",
+   "cot",
+   "gamay-noir",
+   "pineau-d-aunis",
+   "pinot-noir",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "arbois-blanc"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Orbois.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-FR-A0320",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0320_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "chardonnay-blanc": "Chardonnay",
+   "cot": "Cot",
+   "gamay-noir": "Gamay",
+   "pineau-d-aunis": "Pineau D'Aunis",
+   "pinot-noir": "Pinot Noir",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris",
+   "arbois-blanc": "Orbois"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "cabernet-franc",
+   "gamay-noir",
+   "cot",
+   "chardonnay-blanc",
+   "sauvignon-gris",
+   "sauvignon-blanc",
+   "pinot-noir",
+   "pineau-d-aunis"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0320",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0320_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Orbois"
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 68.0,
+   "min_planting_density_vines_ha": 6000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Valençay covers still white, red and rosé wines. Natural alcohol is at least 10%, and total alcohol at most 12.5% if the must is enriched.\n\nBottled whites and rosés hold at most 4 g/L of sugar (glucose and fructose) and at least 3.5 g/L of total acidity, as tartaric acid. Volatile acidity is at most 14.3 milliequivalents per litre. Whites hold at most 10 mg/L of iron.\n\nReds hold at most 2 g/L of sugar, with volatile acidity of at most 16.3 milliequivalents per litre. They must have finished malolactic fermentation, with at most 0.3 g/L of malic acid. All other limits are those of EU law.",
+   "original": "Description textuelle concise Les vins sont des vins tranquilles blancs, rouges et rosés. Les vins présentent un titre alcoométrique volumique naturel minimum de 10 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5 %. Après conditionnement les vins présentent : -une teneur maximale en sucres fermentescibles (glucose + fructose) de 4 grammes par litre pour les vins blancs et rosés et de 2 grammes par litre pour les vins rouges ; -une teneur maximale en acidité volatile exprimée en milliéquivalents par litre de 14,3 pour les vins blancs et rosés et de 16,3 pour les vins rouges ; -une teneur maximale en fer exprimée en milligrammes par litre de 10 pour les vins blancs; -une teneur minimale en acidité totale exprimée en grammes d'acide tartrique par litre de 3,5 pour les vins blancs et rosés. La fermentation malolactique est achevée pour les vins rouges, leur teneur en acide malique est inférieure ou égale à 0,3 gramme par litre. Les teneurs en anhydride sulfureux total, en acidité totale pour les vins rouges et les teneurs en anhydride sulfureux total pour les vins blancs et rosés sont celles fixées par la réglementation communautaire. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0320",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0320_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is a wide plateau about ten kilometres south-west of Romorantin-Lanthenay. Small streams that run north cut valleys into it, and some join the Fouzon, which flows beside the Cher before meeting it. It covers 13 communes in the north of Indre and one in Loir-et-Cher, Selles-sur-Cher.\n\nSmall woods, old hedges and the forest of Valençay close in the view. Vines are mostly on the edges of the plateau and on small rises.\n\nSoils in the south are on soft chalk and flinty clay. In the south-east they are on clay and sand, sometimes quite stony. In the north, near the Cher and the Fouzon, they are mainly on lake limestone, with some clay and sand from Sologne.\n\nThe climate is a weakened oceanic one. While the vines grow, average and lowest temperatures are a little higher than in the rest of the region, and the highest a little cooler.\n\nValençay was part of the old province of Berry. The first known mention of vines is from the 10th century, in gifts to the abbey. A 15th-century deed speaks of “many vines along the Nahon”, and later records show that vine growing went on.",
+   "original": "-Description des facteurs naturels contribuant au lien La zone géographique de l'appellation d’origine contrôlée « Valençay », à une dizaine de kilomètres au sud-ouest de la ville de Romorantin-Lanthenay, forme un vaste plateau, entaillé de vallées par de petits cours d'eau coulant vers le nord. Certains d'entre eux confluent dans le val du Fouzon, parallèle à celui du Cher, avant de rejoindre ce dernier en limite nord de la zone géographique. La zone géographique s'étend alors sur le territoire de 13 communes au nord du département de l'Indre, et sur le territoire d’une commune du Loir-et-Cher, Selles-sur-Cher. Le paysage, marqué par de nombreux petits boisements, des restes bocagers, et par le massif de la forêt de Valençay, est fermé. Les parcelles de vigne se situent préférentiellement sur les rebords du plateau dégagés par l'érosion, ainsi que sur les petites éminences du paysage. Les parcelles précisément délimitées pour la récolte du raisin présentent des sols principalement développés : -au sud de la zone géographique, dans les niveaux crayeux tendres du Turonien (rendzines, sols bruns calcaires) et les argiles à silex du Crétacé supérieur (sols bruns lessivés ou d'érosion), -au sud-est de la zone géographique, dans les matériaux argilo-sableux de l'Eocène détritique, présentant parfois une charge caillouteuse notable, -au nord de la zone géographique, près des vallées du Cher et du Fouzon, principalement dans les calcaires lacustres du Berry et de Beauce de l’Eocène et de l’Aquitanien (rendzines et sols bruns calcaires), et plus ponctuellement dans les formations argilo-sableuses de Sologne (Burdigalien). Le climat océanique dégradé se distingue, dans le climat régional, par des températures moyennes et minimales légèrement plus élevées et des maximales légèrement plus fraîches au cours de la période végétative de la vigne. b) -Description des facteurs humains contribuant au lien La région de « Valençay » était rattachée à l'ancienne province du Berry. Les premières indications connues de vignes remontent au Xème siècle, et concernent des dons faits à l'abbaye. Un acte notarié du XVème siècle fait état « de nombreuses vignes le long du Nahon », et les nombreuses autres indications relevées dans les documents des siècles suivants attestent, sinon du développement, au moins du maintien de la viticulture. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0320",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0320_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Orbois"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

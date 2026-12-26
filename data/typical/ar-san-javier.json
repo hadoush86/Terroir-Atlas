@@ -1,0 +1,88 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "San Javier"
+  ],
+  "label": "the department of San Javier"
+ },
+ "year": 2025,
+ "total_ha": 19,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 43.8,
+   "ha": 8,
+   "id": "cot"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 12.1,
+   "ha": 2,
+   "id": "syrah"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 7.8,
+   "ha": 1,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 7.8,
+   "ha": 1,
+   "id": "corbeau"
+  },
+  {
+   "name": "Viognier",
+   "colour": "white",
+   "pct": 6.7,
+   "ha": 1,
+   "id": "viognier"
+  },
+  {
+   "name": "Tannat",
+   "colour": "red",
+   "pct": 6.5,
+   "ha": 1,
+   "id": "tannat"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 4.1,
+   "ha": 1,
+   "id": "cabernet-franc"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 2.9,
+   "ha": 1,
+   "id": "chardonnay-blanc"
+  }
+ ],
+ "other_pct": 8.3,
+ "colours": {
+  "red": 89.2,
+  "white": 10.8
+ },
+ "note": "Share of vineyard area by variety in the department of San Javier, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 43% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-san-javier"
+}

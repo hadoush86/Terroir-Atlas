@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Albardón"
+  ],
+  "label": "the department of Albardón"
+ },
+ "year": 2025,
+ "total_ha": 670,
+ "grapes": [
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 55.5,
+   "ha": 372,
+   "id": "cereza"
+  },
+  {
+   "name": "Cardinal",
+   "colour": "pink",
+   "pct": 11.8,
+   "ha": 79,
+   "id": "cardinal"
+  },
+  {
+   "name": "Moscatel De Alejandria",
+   "colour": "white",
+   "pct": 9.6,
+   "ha": 64,
+   "id": "muscat-of-alexandria"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 7.4,
+   "ha": 50,
+   "id": "syrah"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 3.7,
+   "ha": 25,
+   "id": "corbeau"
+  },
+  {
+   "name": "Sultanina",
+   "colour": "white",
+   "pct": 3.0,
+   "ha": 20,
+   "id": "sultanina"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 2.1,
+   "ha": 14,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Torrontes Sanjuanino",
+   "colour": "white",
+   "pct": 1.2,
+   "ha": 8,
+   "id": "torrontes-sanjuanino"
+  }
+ ],
+ "other_pct": 5.7,
+ "colours": {
+  "pink": 67.8,
+  "white": 17.2,
+  "red": 15.1
+ },
+ "note": "Share of vineyard area by variety in the department of Albardón, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 53% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-albardon"
+}

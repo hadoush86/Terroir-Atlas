@@ -1,0 +1,283 @@
+{
+ "id": "be-cotes-de-sambre-et-meuse",
+ "name": {
+  "local": "Côtes de Sambre et Meuse"
+ },
+ "country": "BE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BE-A0009",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BE-A0009 — Côtes de Sambre et Meuse",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5343"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/be/be-cotes-de-sambre-et-meuse.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   5.39934,
+   50.15481
+  ],
+  "bbox": [
+   4.02726,
+   49.49724,
+   6.40787,
+   50.81212
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "auxerrois",
+   "cabernet-blanc",
+   "cabernet-dorsa",
+   "cabernet-jura",
+   "cabertin",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "chenin-blanc",
+   "dornfelder",
+   "gamaret",
+   "gamay-noir",
+   "garanoir",
+   "gewuerztraminer",
+   "helios",
+   "johanniter",
+   "madeleine-angevine",
+   "merlot-noir",
+   "merzling",
+   "mueller-thurgau-weiss",
+   "muscat-noir",
+   "optima",
+   "ortega",
+   "phoenix",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "pinotin",
+   "regent",
+   "riesling-weiss",
+   "rondo",
+   "saint-laurent",
+   "savagnin-blanc",
+   "solaris",
+   "bronner-17129"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Muscat, Seibel.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-BE-A0009",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BE-A0009_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "auxerrois": "Auxerrois",
+   "chardonnay-blanc": "Chardonnay",
+   "chasselas-blanc": "Chasselas",
+   "chenin-blanc": "Chenin",
+   "dornfelder": "Dornfelder",
+   "gamay-noir": "Gamay",
+   "gewuerztraminer": "Gewürztraminer",
+   "johanniter": "Johanniter",
+   "madeleine-angevine": "Madeleine Angevine",
+   "merlot-noir": "Merlot",
+   "merzling": "Merzling",
+   "muscat-noir": "Muscat",
+   "optima": "Optima",
+   "ortega": "Ortega",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "regent": "Regent",
+   "riesling-weiss": "Riesling",
+   "mueller-thurgau-weiss": "Rivaner",
+   "savagnin-blanc": "Traminer",
+   "cabernet-blanc": "Cabernet Blanc",
+   "cabernet-dorsa": "Cabernet Dorsa",
+   "cabernet-jura": "Cabernet Jura",
+   "cabertin": "Cabertin",
+   "gamaret": "Gamaret",
+   "garanoir": "Garanoir",
+   "helios": "Hélios",
+   "phoenix": "Phoenix",
+   "pinotin": "Pinotin",
+   "rondo": "Rondo",
+   "saint-laurent": "Saint-Laurent",
+   "solaris": "Solaris",
+   "bronner-17129": "Bronner",
+   "acolon": "Acolon",
+   "siegerrebe": "Sieger",
+   "pinot-precoce-noir": "Pinot noir précoce"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "cabernet-jura",
+   "cabernet-dorsa",
+   "bronner-17129",
+   "auxerrois",
+   "acolon",
+   "gewuerztraminer",
+   "gamay-noir",
+   "dornfelder",
+   "johanniter",
+   "chenin-blanc",
+   "chasselas-blanc",
+   "chardonnay-blanc",
+   "ortega",
+   "mueller-thurgau-weiss",
+   "merzling",
+   "merlot-noir",
+   "madeleine-angevine",
+   "siegerrebe",
+   "savagnin-blanc",
+   "rondo",
+   "riesling-weiss",
+   "regent",
+   "pinot-precoce-noir",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-BE-A0009",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BE-A0009_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Muscat",
+   "Seibel"
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 65.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Côtes de Sambre et Meuse is still wine: white, red or rosé. The wines are dry and fruity, with a marked acidity, little tannin and a clear taste of their grapes. Whites are pale and finish mineral; reds are well coloured and finish with a slight bitterness. Wine that has matured in wood may taste of oak.\n\nThe grapes must bring at least 8% natural alcohol, and the finished wine needs at least 9%. Residual sugar stays under 8 g/l, and total acidity lies between 4 and 7 g/l, counted as sulphuric acid. Total sulphur dioxide is limited to 150 mg/l in reds and 200 mg/l in whites and rosés.\n\nGrowers may enrich by up to 3% alcohol, to a total of no more than 11.5% in whites and 12% in reds. Acidity may be lowered by at most 1 g/l, counted as tartaric acid. The yield limit is 65 hl/ha, and the wine must be made inside the area.\n\nOnly Vitis vinifera grapes are allowed. Rows stand 1 to 2.5 m apart with 0.9 to 1.3 m between vines, pruned to single or double Guyot or Cordon de Royat. Grass usually grows between the rows and is mown, and the harvest is late.",
+   "original": "Caractéristiques analytiques Description textuelle concise Le titre alcoométrique volumique naturel minimal est de 8 % vol La teneur en sucre résiduels doit être inférieure à 8g/l. L'acidité totale doit être comprise entre 4 et 7 g/l exprimée en H2SO4. L'acidité volatile maximale est de 18 méq/l pour les vins rouge et de 20 méq/l pour les vins blancs et rosés. La teneur maximale en anhydride sulfureux totale est de 150 mg/l pour les vins rouges et de 200 mg/l pour les vins blancs et rosés. [table of figures left out] ",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BE-A0009",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BE-A0009_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The area is the basin of the river Meuse in Wallonia, in the south of Belgium. The Sambre and the Meuse cut across it: loam soils, dry, damp or over clay, lie mostly north of that line, and stony loam with limestone or schist lies to the south.\n\nThe climate is cool, damp and short of sun. Grapes build sugar slowly and keep their acids, and tannin and colour stay low as well. That is why the wines are light, fruity and lively, with fairly little natural alcohol.\n\nVines were common on the slopes of the Meuse and the Sambre from the 9th to the 16th century. Winegrowing came back from the 1960s, led by enthusiasts who trained in Germany, France and Luxembourg. The name itself dates from 2004.\n\nGrowers have learned to manage the acidity. They thin leaves, harvest some bunches green, trim the vines and choose sites by soil and exposure, then steer the alcoholic and malolactic fermentations in the cellar.",
+   "original": "Côtes de Sambre et Meuse Le climat tempéré humide et les sols riches et diversifiés, caractérisent la zone et le vin qu'on y produit. Le raisin produit est acide, et peu chargé en sucres et en tanins. Cela permet d'obtenir des vins à l'acidité spécifique, avec un taux d'alcool naturel faible. Les méthodes de vinification mises en oeuvre permettent de maintenir les notes fruitées typiques des cépages. Ces éléments, associés aux savoir-faire des vignerons permettent d'obtenir des vins légers, fruités et vifs, spécifiques de la zone délimitée.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BE-A0009",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BE-A0009_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Muscat",
+     "Seibel"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

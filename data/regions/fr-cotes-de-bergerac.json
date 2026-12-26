@@ -1,0 +1,294 @@
+{
+ "id": "fr-cotes-de-bergerac",
+ "name": {
+  "local": "Côtes de Bergerac"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0191",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2635",
+     "title": "Cahier des charges (PDO-FR-A0191, eAmbrosia attachment 2635)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 11 septembre 1936 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1260 of 7 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2635",
+     "title": "Cahier des charges (PDO-FR-A0191, eAmbrosia attachment 2635)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0191 — Côtes de Bergerac",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1004"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-de-bergerac.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   0.39845,
+   44.79602
+  ],
+  "bbox": [
+   -0.00796,
+   44.65107,
+   0.83503,
+   45.00698
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chenin-blanc",
+   "cot",
+   "merlot-noir",
+   "muscadelle",
+   "ondenc",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "semillon",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chenin-blanc": "Chenin",
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "muscadelle": "Muscadelle",
+   "ondenc": "Ondenc",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris",
+   "semillon": "Semillon",
+   "trebbiano-toscano": "Ugni Blanc"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Muscadelle",
+      "id": "muscadelle"
+     },
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     },
+     {
+      "name": "Sauvignon gris",
+      "id": "sauvignon-gris"
+     },
+     {
+      "name": "Sémillon",
+      "id": "semillon"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     },
+     {
+      "name": "Ondenc",
+      "id": "ondenc"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cot",
+   "merlot-noir"
+  ],
+  "roles_version": "7 octobre 2011",
+  "proportion_rules": {
+   "text": "The shares are checked over all the plots of the estate that make this wine.\n\nWhite wines: the main grapes make up at least 75% of the vineyard and the accessory grapes at most 20%. Ugni Blanc makes up at most 25%, and no more than Sauvignon Blanc and Sauvignon Gris together.\n\nRed wines: the estate grows at least two of these four grapes: Cabernet Franc, Cabernet Sauvignon, Cot and Merlot.",
+   "lang": "fr",
+   "original": "a) - La proportion de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée ; b) - Pour les vins blancs, la proportion des cépages principaux est supérieure ou égale à 75 % de l'encépagement de l'exploitation. - La proportion du cépage ugni blanc B est inférieure ou égale à 25 % de l'encépagement de l'exploitation et inférieure ou égale à la proportion de l'ensemble des cépages sauvignon B et sauvignon gris G. - La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 20 % de l'encépagement de l'exploitation. c) - Pour les vins rouges, l'encépagement de l'exploitation comporte au minimum deux des quatre cépages suivants : cabernet franc N, cabernet sauvignon N, cot N et merlot N.",
+   "translated_by": "editorial"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2635",
+   "title": "Cahier des charges (PDO-FR-A0191, eAmbrosia attachment 2635)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0191",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0191_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 66.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "Vins blancs",
+     "wine_en": "white wines",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 66.0
+    },
+    {
+     "wine": "Vins rouges",
+     "wine_en": "red wines",
+     "base_hl_ha": 50.0,
+     "ceiling_hl_ha": 60.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2635",
+    "title": "Cahier des charges (PDO-FR-A0191, eAmbrosia attachment 2635)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 7 octobre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2635",
+    "title": "Cahier des charges (PDO-FR-A0191, eAmbrosia attachment 2635)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Côtes de Bergerac covers dry still red wines and medium-dry, semi-sweet or sweet whites. Natural alcohol is at least 11.5%, and total alcohol at most 14.5% if the must is enriched. Whites have at least 11% alcohol.\n\nReds hold at most 3 g/L of sugar and, at bottling, 0.4 g/L of malic acid. Whites hold more than 4 and at most 54 g/L of sugar. Limits for volatile acidity and total sulphur dioxide are those of EU law.\n\nReds are blends of at least two grapes. In whites, the main grapes make up at least 50% of the blend.",
+   "original": "Caractéristiques analytiques Les vins rouges sont des vins secs tranquilles et les vins blancs tranquilles se déclinent en demi-sec, moelleux ou doux pour les blancs. Les vins rouges présentent, au stade du conditionnement, une teneur en acide malique inférieure ou égale à 0,4 gramme par litre. Les vins rouges présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre. Les vins blancs présentent une teneur en sucres fermentescibles (glucose + fructose) supérieure à 4 grammes par litre et inférieure ou égale à 54 grammes par litre. Les vins blancs présentent un titre alcoométrique volumique minimum de 11 % vol. Les vins rouges et blancs ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 14,5%. Les teneurs en acidité volatile et en anhydride sulfureux total sont celles fixées par la règlementation communautaire. Le titre alcoométrique volumique naturel minimum est de 11,5% pour les vins blancs et rouges. Caractéristiques organoleptiques Les vins rouges proviennent de l'assemblage de raisins ou de vins issus d'au moins deux cépages. Pour les vins blancs, la proportion de l'ensemble des cépages principaux est supérieure ou égale à 50% de l'assemblage. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0191",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0191_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area lies on hills on both sides of the Dordogne, in the south-west of Périgord: 90 communes in all. The valley is narrow above Bergerac and widens below it to 7 or 8 km.\n\nOn the right bank it keeps to the first hills above the valley, up to the forest of the Landais. The rock changes from east to west: Cretaceous marine limestone above Bergerac, Périgord sand and gravelly clay down to Le Fleix, then clay and limestone left by a Tertiary sea. Hard limestone stands out as ledges topped with oak woods.\n\nOn the left bank it runs to the valley of the Dropt. The rock is Tertiary: lake limestone, as at Castillon, Monbazillac and Issigeac, between softer layers.\n\nTypical soils are brown soils on limestone, washed silty soils called boulbènes, and clay and gravel on the river terraces. They are poor and supply water well. The climate is a softer oceanic one, drier than the coast, hotter in summer and colder in winter.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique s’étend de part et d’autre de la vallée de la Dordogne sur un ensemble de coteaux situés au sud-ouest du Périgord. La rivière occupe une vallée, étroite et encaissée en amont de Bergerac, qui s’évase en aval pour atteindre une largeur de 7 à 8 kilomètres. Avec la vallée et les coteaux, la zone géographique recouvre le territoire de 90 communes. Sur la rive droite, la zone géographique se limite aux premiers coteaux qui dominent la vallée de la Dordogne, bordés au nord par la forêt du Landais. D’est en ouest, les formations géologiques affleurantes sont constituées : -en amont de Bergerac, par les calcaires marins du Crétacé déposés au Secondaire, -de Bergerac au Fleix, par les sables et argiles à graviers du Périgord qui proviennent du démantèlement des arènes granitiques du Massif Central, -de la commune de Le Fleix jusqu’au département de la Gironde, par un substratum argilo-calcaire tertiaire qui correspond à la limite d’extension de la mer stampienne dans laquelle s’est déposé le calcaire à astéries au Tertiaire. Les niveaux de calcaires durs apparaissent nettement dans ce paysage en formant des corniches ou des cuestas souvent couronnées par des taillis ou des bois de chêne. Sur la rive gauche, la zone géographique s’étend sur l’interfluve Dordogne – Dropt, cette vallée constituant la limite sud du département. Sur cette rive affleurent uniquement des formations tertiaires avec des calcaires lacustres (Castillon, Monbazillac, Issigeac) intercalés dans des niveaux plus molassiques. Le paysage est ainsi constitué par une succession de coteaux aux expositions variées nettement ciselés par le réseau hydrographique. Les sols les plus caractéristiques sont : -les rendzines et sols bruns calcaires plus ou moins épais en fonction de l’origine du substrat (marin ou lacustre) et de leur position topographique, -les sols lessivés de boulbènes sur les sables et argiles à graviers du Périgord et sur les molasses tertiaires, -les sols alluviaux argilo-graveleux des terrasses de la Dordogne. Ces sols pauvres assurent une bonne maîtrise de la production des raisins et un bon régime hydrique. Le climat est un climat océanique atténué, moins pluvieux et un peu plus froid que sur la façade atlantique. L’éloignement de la côte atlantique crée quelques nuances dans le climat océanique avec des températures plus élevées l’été et plus froides l’hiver. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0191",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0191_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ }
+}

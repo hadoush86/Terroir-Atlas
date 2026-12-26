@@ -1,0 +1,237 @@
+{
+ "id": "it-arghilla",
+ "name": {
+  "local": "Arghillà"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0662",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0662 — Arghillà",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4804"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "magliocco-dolce",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "manzoni-bianco",
+   "greco-nero",
+   "chardonnay-blanc",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "aglianico",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "welschriesling",
+   "nerello-mascalese",
+   "ansonica",
+   "gaglioppo",
+   "magliocco-canino",
+   "pinot-blanc",
+   "montonico-bianco",
+   "castiglione",
+   "calabrese",
+   "malvasia-nera-di-brindisi",
+   "prunesta",
+   "pecorello",
+   "marsigliana-nera",
+   "malvasia-bianca",
+   "guarnaccia",
+   "guardavalle",
+   "nocera"
+  ],
+  "unresolved": [
+   {
+    "name": "Greco Bianco",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0662",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0662_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0662",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0662_sd0.txt."
+   }
+  ],
+  "principal": [
+   "magliocco-dolce",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "manzoni-bianco",
+   "greco-nero",
+   "chardonnay-blanc",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "aglianico",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0662",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0662_sd0.txt."
+  },
+  "spec_names": {
+   "magliocco-dolce": "Nerello Cappuccio",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "merlot-noir": "Merlot",
+   "manzoni-bianco": "Manzoni Bianco",
+   "greco-nero": "Greco Nero",
+   "chardonnay-blanc": "Chardonnay",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "barbera-nera": "Barbera",
+   "aglianico": "Aglianico",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "gewuerztraminer": "Traminer Aromatico",
+   "semillon": "Semillon",
+   "sauvignon-blanc": "Sauvignon",
+   "sangiovese": "Sangiovese",
+   "welschriesling": "Riesling Italico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-arghilla.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   16.64404,
+   39.02536
+  ],
+  "bbox": [
+   15.63222,
+   37.91655,
+   17.19099,
+   40.13556
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF65 Reggio di Calabria, ITF64 Vibo Valentia, ITF63 Catanzaro, ITF62 Crotone, ITF61 Cosenza). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0662",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0662_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Arghillà Rosso is ruby, with a winy, characteristic nose and an intense, harmonious taste. Total alcohol is at least 12%, dry extract without sugar at least 19 g/L and total acidity at least 4.5 g/L.\n\nThe Rosso Novello is deep red, with an intense, fruity nose and a pleasant, harmonious taste. Total alcohol is at least 11%, dry extract without sugar at least 18 g/L and total acidity at least 4.5 g/L.\n\nArghillà Rosato is pink, light to deep. The nose is fine and characteristic, and the taste fresh and harmonious. Total alcohol is at least 12%, dry extract without sugar at least 16 g/L and total acidity at least 5 g/L.\n\nThe Rosato Novello is pink, light to deep. The nose is fruity and characteristic, and the taste harmonious and pleasant. Total alcohol is at least 11%, dry extract without sugar at least 16 g/L and total acidity at least 4.5 g/L.",
+   "original": "«Arghillà» Rosso Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 12,00% vol; acidità totale minima: 4,5 g/l; estratto non riduttore minimo: 19,0 g/l; Caratteristiche organolettiche: colore: rosso rubino; odore: vinoso, caratteristico; sapore: intenso, armonico. «Arghillà» Rosso novello Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 11,00% vol; acidità totale minima: 4,5 g/l; estratto non riduttore minimo: 18,0 g/l; Caratteristiche organolettiche: colore: rosso carico; odore: intenso, fruttato; sapore: gradevole, armonico. «Arghillà» Rosato Caratteristiche analitiche: titolo alcolometrico volumico totale minimo:12,00% vol; acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 16,0 g/l; Caratteristiche organolettiche: colore: rosa più o meno intenso; odore: fine, caratteristico; sapore: fresco, armonico. «Arghillà»» Rosato novello Caratteristiche analitiche: titolo alcolometrico volumico totale minimo:11,00% vol; acidità totale minima: 4,5 g/l; estratto non riduttore minimo: 16,0 g/l; Caratteristiche organolettiche: colore: rosa più o meno intenso; odore: fruttato, caratteristico; sapore: armonico, gradevole.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0662",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0662_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The area covers the communes of Calanna, Campo Calabro, Fiumara and Villa San Giovanni, and these parts of Reggio Calabria: Archi, Arghillà di Catona, Arghillà di Salice Concessa, Arghillà di Villa San Giuseppe, Diminniti di Sambatello, Orti, Rosalì, Sambatello, San Giovanni di Sambatello, Terreti and Vito. It looks over the Strait of Messina.\n\nThe land is mostly hills, shut in by the sea on one side and by slopes that climb fast to the Aspromonte on the other. Very old vineyards have sun from dawn to dusk in the climate of the coast. The ground is mostly clay and sandstone of the Miocene, with sand of the Pliocene. The soils vary a good deal. Those laid down by rivers are moderately deep, medium in texture and slightly acid, with a layer where clay builds up.\n\nArghillà is a rare Calabrian wine made in the old way, and takes its name from a quarter in the north of Reggio Calabria. The text counts it among the best-known reds and rosés of Calabria. It grows on very sunny hills, on yellow-grey clay soils with fine texture and many stones. Growers handed down the traditional methods over the centuries, and better technology has since refined them.",
+   "original": "IGT \"Arghillà\" Informazioni sulla zona geografica: 1) Fattori naturali rilevanti per il legame La zona geografica delimitata comprende l’intero territorio amministrativo dei seguenti comuni: Calanna, Campo Calabro, Fiumara, Villa San Giovanni, e parte del territorio amministrativo del comune di Reggio Calabria limitatamente alle frazioni: Archi, Arghillà di Catona, Arghillà di Salice Concessa, Arghillà di Villa San Giuseppe, Diminniti di Sambatello, Orti, Rosalì, Sambatello, San Giovanni di Sambatello, Terreti e Vito. Questi territori si trovano nella parte superiore della punta dello stivale e si affacciano sullo stretto di Messina. Si tratta di un territorio prevalentemente collinare, chiuso su di un lato dal mare dello stretto di Messina e sull’altro dal versante che sale in fretta verso i rilievi dell’Aspromonte. Qui sorgono vigneti antichissimi soleggiati dall'alba al tramonto nel tipico microclima costiero. Il Miocene argilloso-arenaceo è dominante in tutta la porzione meridionale della penisola calabra ed è affiancato dal Pliocene sabbioso. La variabilità delle forme, i diversi tipi di substrato, e la diversa azione del fattore tempo, esprimono a questa zona pedologica una spiccata diversità nelle tipologie di suolo che si rinvengono. Più nello specifico su questa tipologia di origine fluviale di rinvengono suoli fortemente alterati che differenziano un orizzonte di accumulo d’argilla. Si tratta di suoli moderatamente profondi a tessitura media e reazione subacida. 2) Fattori umani rilevanti per il legame Con queste particolari caratteristiche naturali nasce l'Arghillà, raro vino calabrese vinificato all'antica maniera. Il suo nome deriva da un quartiere a nord di Reggio Calabria, cioè Arghillà. È uno dei più rinomati vini rossi e rosati calabresi. Viene prodotto su colline molto soleggiate, dal terreno argilloso giallo-grigio scuro e di tessitura fine e scheletro abbondante. La produzione viene sapientemente gestita dai vignaioli del luogo che hanno tramandato nel corso dei secoli le tradizionali tecniche produttive che, oggi, pur mantenendo ogni legame con il passato sono state perfezionate grazie anche al miglioramento tecnologico introdotto anche in queste piccole aree. base ampelografica dei vigneti: i vitigni idonei alla produzione del vino in questione sono quelli tradizionalmente coltivati nell’area di produzione. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0662",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0662_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

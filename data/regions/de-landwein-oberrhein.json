@@ -1,0 +1,273 @@
+{
+ "id": "de-landwein-oberrhein",
+ "name": {
+  "local": "Landwein Oberrhein"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-DE-A1285",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-DE-A1285 — Landwein Oberrhein",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4689"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "regent",
+   "blaufraenkisch",
+   "schiava-grossa",
+   "kerner",
+   "pinot-blanc",
+   "portugieser-blau",
+   "pinot-gris",
+   "silvaner-gruen",
+   "dornfelder",
+   "pinot-noir",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "cabernet-dorsa",
+   "chasselas-blanc",
+   "scheurebe",
+   "helios",
+   "bronner-17129",
+   "merlot-noir",
+   "merzling",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "cabernet-mitos",
+   "cabernet-dorio",
+   "muscat-ottonel",
+   "deckrot",
+   "prior",
+   "palas",
+   "tauberschwarz",
+   "solaris",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "auxerrois",
+   "dakapo",
+   "johanniter",
+   "bacchus-weiss",
+   "acolon",
+   "muscat-a-petits-grains-blancs",
+   "perle",
+   "nobling",
+   "freisamer",
+   "monarch",
+   "sauvignon-blanc",
+   "dunkelfelder",
+   "saint-laurent",
+   "bouvier",
+   "pinot-meunier",
+   "gewuerztraminer",
+   "viognier",
+   "baron",
+   "cabernet-franc",
+   "syrah",
+   "muscat-a-petits-grains-rouges",
+   "chasselas-rose",
+   "savagnin-rose"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1285",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1285_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1285",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1285_sd0.txt."
+   }
+  ],
+  "principal": [
+   "riesling-weiss",
+   "mueller-thurgau-weiss",
+   "pinot-noir",
+   "dornfelder",
+   "silvaner-gruen",
+   "pinot-gris",
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "schiava-grossa",
+   "pinot-meunier",
+   "blaufraenkisch",
+   "regent",
+   "chasselas-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1285",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1285_sd0.txt."
+  },
+  "spec_names": {
+   "chasselas-blanc": "Gutedel",
+   "regent": "Regent",
+   "blaufraenkisch": "Blauer Limberger",
+   "pinot-meunier": "Schwarzriesling",
+   "schiava-grossa": "Blauer Trollinger",
+   "kerner": "Kerner",
+   "portugieser-blau": "Blauer Portugieser",
+   "dornfelder": "Dornfelder",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "riesling-weiss": "Weißer Riesling",
+   "muscat-a-petits-grains-rouges": "Roter Muskateller",
+   "chasselas-rose": "Roter Gutedel",
+   "savagnin-rose": "Roter Traminer",
+   "pinot-blanc": "Weißer Burgunder",
+   "pinot-gris": "Ruländer",
+   "silvaner-gruen": "Grüner Silvaner",
+   "pinot-noir": "Blauer Spätburgunder"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-landwein-oberrhein.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   9.07498,
+   48.66265
+  ],
+  "bbox": [
+   7.51386,
+   47.5325,
+   10.4884,
+   49.79148
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (DE1 Baden-Württemberg). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1285",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1285_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wine must hold at least 4.5% alcohol. If its natural alcohol is raised in the cellar, total alcohol may reach 12% in whites and rosés and 12.5% in reds. Dry means at most 4 g/L of sugar, or 9 g/L when total acidity is no more than 2 g/L below the sugar. Medium dry goes up to 12 g/L, or 18 g/L when total acidity is no more than 10 g/L below the sugar. Sweeter wines up to 45 g/L are called lieblich, and those from 45 g/L up are sweet (süß). The sugar may differ from the label by at most 1 g/L.\n\nThe reds are clear, medium to dark red, at times with brown or blue tints. They smell mostly of fruit and spice, with noticeable tannin, and are usually full in taste. The rosés run from pale pink to light red, with a scent of flowers, fruit and spice. Blanc de noirs has the colour of a white wine. The whites are more or less pale yellow, at times with green or golden tints. Whites and rosés run from light to substantial, usually with mild acidity.",
+   "original": "Analysemerkmale: 2.1. Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Werte, die bei den angegebenen Weinsorten erreicht werden müssen bzw. dürfen, um die Bezeichnung verwenden zu dürfen: •· Vorhandener Alkoholgehalt von mindestens 4,5% vol. Gesamtalkoholgehalt nach Erhöhung des natürlichen Alkoholgehalts: max. 12 % vol bei Weiß-und Roséwein sowie 12,5 % vol bei Rotwein, •· Zuckergehalt bei Erzeugnissen mit Geschmacksangaben zulässige Geschmacksangaben Zuckergehalt (Abweichung höchstens 1 g/l) trocken Wenn sein Zuckergehalt folgende Werte nicht überschreitet: -4 g/l oder -9 g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 2 g/l niedriger ist als der Zuckergehalt. halbtrocken Wenn sein Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte aber nicht überschreitet: -12 g/l oder -18 g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Zuckergehalt. lieblich Wenn sein Zuckergehalt den vorgenannten Höchstwert überschreitet, aber nicht mehr als 45 g/l beträgt. süß Wenn sein Zuckergehalt mindestens 45 g/l beträgt. •· Gesamtsäure: mindestens 3,5 g/l •· Gehalte an flüchtiger Säure: a) max. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1285",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1285_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area lies between Lake Constance, the High Rhine, the Upper Rhine valley, the Bergstraße and Tauberfranken. Vines grow from about 115 to 520 metres. In river valleys and in the Black Forest foothills, slopes of up to about 60% are mostly worked by tractors that drive straight up and down. On the Upper Rhine, the Tuniberg and the Kaiserstuhl most vineyards are on terraces.\n\nMost soils come from granite, gneiss, shell limestone or volcanic rock, largely covered by loess of varying depth. Freiburg averages 10.8 °C, 955 mm of rain and 1,740 hours of sun a year. Dry, hot spells take turns with warm, damp ones, and this is why the Pinot family is grown so much.",
+   "original": "Angaben zum geografischen Gebiet 7.1 Geografische Verhältnisse 7.1.1 Landschaft und Morphologie Das Anbaugebiet erstreckt sich über das Gebiet zwischen Bodensee, Hochrhein, Oberrheingraben, Bergstraße und Tauberfranken. Die Rebflächen liegen in einem Höhenbereich von rund 115 m über NN bis 520 m über NN. In den Flusstälern und an den höher gelegenen Standorten der Vorbergzone des Schwarzwaldes werden Rebflächen mit einer Hangneigung bis rund 60 % überwiegend im Direktzug bewirtschaftet. Am Oberrhein, Tuniberg und im Kaiserstuhl liegen die Rebflächen überwiegend auf Terrassen unterschiedlicher Größe. 7.1.2 Geologie Wein wird überwiegend an Standorten angebaut, an denen Böden aus der Verwitterung von Granit, Gneis, Muschelkalk oder Vulkangestein entstanden sind, die großteils mit unterschiedlich mächtigen Lössauflagen überdeckt worden sind. 7.2 Natürliche Einflüsse Mit einer Jahresdurchschnittstemperatur von 10,8 °C, einer Niederschlagsmenge von 955 l/m² und einer Sonnenscheindauer von 1740 Stunden pro Jahr für den Standort Freiburg im Breisgau ist das südlichste deutsche Anbaugebiet geprägt vom Wechsel trockener und heißer Witterungsperioden mit feucht-warmen Bedingungen. Hieraus resultiert die besonders intensive Nutzung der Rebsorten der Burgunderfamilie. Angaben zum Erzeugnis: Beschreibung für Reintönig mit ausreichender Fülle, von Rebsorte(n), Jahrgang Kategorie 1 – Wein und den zugelassenen oenologischen Verfahren geprägt. Kategorie 11 – Teilweise gegorener Traubenmost Wein: Rotweine: -klar, mittleres bis dunkles Rot, ggf. mit bräunlichen oder blauen Reflexen -fehlerfrei im Duft mit Aromen, die überwiegend an Früchte und Gewürze erinnern -erkennbare Gerbstoffnote, meist kräftig im Geschmack, teils mit Holznoten Roséweine: -klar, helles Rosa bis helles Rot, ggf. mit rotgoldenen oder bläulichen Tönen; Blanc de Noirs weißweinfarben, allenfalls minimale rötliche Tönung, -fehlerfrei im Duft mit Aromen, die überwiegend an Blüten, Früchte und Gewürze erinnern -je nach verwendeten Rebsorten und Reife geschmacklich leicht bis stoffig, meist in der Säure mild, allenfalls minimale Gerbstoffnote Weißweine: -klar, mehr oder weniger hellgelblich, ggf. mit grünlichen oder goldenen Tönen -fehlerfrei im Duft mit Aromen, die überwiegend an Blüten, Früchte und Gewürze erinnern -je nach verwendeten Rebsorten und Reife geschmacklich leicht bis stoffig, meist in der Säure mild Rotling -klar, helles Rosa bis helles Rot, ggf. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1285",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1285_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Federweißer"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Weiß-und Roséwein | Rotwein",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1285",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

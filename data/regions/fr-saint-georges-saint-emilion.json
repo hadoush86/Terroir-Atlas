@@ -1,0 +1,210 @@
+{
+ "id": "fr-saint-georges-saint-emilion",
+ "name": {
+  "local": "Saint-Georges-Saint-Emilion"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0991",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2422",
+     "title": "Cahier des charges (PDO-FR-A0991, eAmbrosia attachment 2422)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 14 novembre 1936 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1335 of 20 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2422",
+     "title": "Cahier des charges (PDO-FR-A0991, eAmbrosia attachment 2422)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0991 — Saint-Georges-Saint-Emilion",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1882"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-saint-georges-saint-emilion.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.1354,
+   44.92346
+  ],
+  "bbox": [
+   -0.15664,
+   44.91356,
+   -0.12393,
+   44.93329
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "cot",
+   "merlot-noir",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "verdot-petit": "Petit Verdot"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0991",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0991_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 65.0,
+   "min_planting_density_vines_ha": 5500.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 53.0,
+     "ceiling_hl_ha": 65.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2422",
+    "title": "Cahier des charges (PDO-FR-A0991, eAmbrosia attachment 2422)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 20 octobre 2011; later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Saint-Georges-Saint-Émilion covers still red wines. Natural alcohol is at least 11%, and total alcohol at most 13.5% if the must is enriched. Every lot sold in bulk or bottled holds at most 0.3 g/L of malic acid and 3 g/L of sugar (glucose and fructose).\n\nIn wine sold in bulk, volatile acidity is at most 13.26 milliequivalents per litre until 31 July of the year after the harvest, and at most 16.33 after that. Total sulphur dioxide in bulk wine is at most 140 mg/L.",
+   "original": "Caractéristiques analytiques Les vins sont des vins rouges tranquilles. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 % et ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. Tout lot de vin commercialisé (en vrac) ou conditionné présente une teneur en acide malique inférieure ou égale à 0,3 gramme par litre. Tout lot de vin commercialisé (en vrac) ou conditionné présente une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale à 3 grammes par litre. Tout lot de vin commercialisé (en vrac) présente une teneur en acidité volatile inférieure ou égale à 13,26 milliéquivalents par litre, soit 0,79 gramme par litre exprimé en acide acétique (0,65 gramme par litre exprimé en H SO ) jusqu’au 31 2 4 juillet de l’année qui suit la récolte, et à 16,33 milliéquivalents par litre, soit 0,98 gramme par litre exprimé en acide acétique (0,80 gramme par litre exprimé en H SO ) après cette date. 2 4 Tout lot de vin commercialisé (en vrac) présente une teneur en SO total inférieure 2 ou égale à 140 milligrammes par litre. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0991",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0991_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is a limestone plateau with the village of Saint-Georges on it, above the Barbanne stream. It is the former commune of Saint-Georges, which became part of Montagne in 1973. It lies 45 km from Bordeaux, in the Libourne district.\n\nThe rock is crumbly limestone left by the sea, cut by streams. The narrow Barbanne divides the area from Saint-Émilion to the south. The land is all alike: slopes covered with vines, with a few groves and châteaux. Soils are clay and limestone on starfish limestone and face south, like those on the slopes of Saint-Émilion next door.\n\nThe climate is mild and oceanic, under the influence of the Gulf Stream. A north-eastern position in Gironde adds a continental touch, with warmer summers and autumns that help the grapes ripen. Holm oaks and fig trees grow here and there. Some autumns are rainy and others warm and very sunny, so vintages differ clearly.\n\nVines have grown here for nearly two thousand years. The former commune holds the remains of a large Gallo-Roman villa of the 4th-century poet Ausonius. Château Saint-Georges, which belonged to Henri IV, was built on this land.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien : La zone géographique de l’appellation d’origine contrôlée « Saint-Georges-Saint-Emilion », est constituée d’un plateau calcaire où s’est construit le village de Saint-Georges dominant le ruisseau la Barbanne. Elle est limitée à une partie du territoire de la commune de Montagne correspondant à l’ancienne commune de Saint-Georges avant la fusion des deux communes en 1973. Cette zone géographique se situe à 45 kilomètres de Bordeaux, en pays libournais, dans le département de la Gironde. Le socle géologique de l’appellation d’origine contrôlée « Saint-Georges-Saint-Emilion » est constitué d’un soubassement tertiaire constitué de dépôts calcaires lors de transgressions marines de l’oligocène. Ces roches calcaires friables ont été entaillées par des ruisseaux tels que la Barbanne, étroite rivière séparant au sud l’ancienne commune de Saint-Georges de la juridiction de Saint-Emilion. Le paysage de l’appellation d’origine contrôlée « Saint-Georges-Saint-Emilion » est ainsi caractérisé par une grande homogénéité territoriale de coteaux couverts de vignes et ponctués de quelques bosquets et châteaux. Ces coteaux sont constitués de sols argilo-calcaire sur calcaire à astéries, bénéficiant d’une belle exposition sud et de sols que l’on retrouve dans les terroirs de coteaux de « Saint-Emilion », sa voisine. Le climat, comme l’ensemble de la Gironde, en bordure de l’Océan Atlantique sous l’influence du courant du Gulf Stream, est tempéré océanique, avec des écarts de températures modérés favorisant la culture de la vigne. Sa situation au nord-est de la Gironde lui confère des nuances continentales perceptibles par des températures plus élevées en été et en automne, favorisant la maturation des raisins. La flore locale en témoigne par la présence sporadique d’espèces méditerranéennes telles que chênes verts et figuiers. Le climat océanique, imprévisible et accompagné certaines années de quelques dépressions automnales pluvieuses ou, au contraire d’arrière-saisons chaudes et très ensoleillées, est à l’origine de l’effet millésime marqué. b) – Description des facteurs humains contribuant au lien : La présence de vigne dans cette région est attestée depuis près de deux mille ans, développée par les gallo-romains. On trouve, sur le territoire de l’ancienne commune de Saint-Georges, les vestiges d’une grande villa gallo-romaine du ème siècle d’Ausone, poète du IV siècle. Sur ces terres s’est construit le château Saint-Georges ayant appartenu à Henri IV. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0991",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0991_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ }
+}

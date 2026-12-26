@@ -1,0 +1,202 @@
+{
+ "id": "gr-thiva",
+ "name": {
+  "local": "Θήβα",
+  "translit": "Thiva"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1195",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1195 — Θήβα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7101"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "moschofilero",
+   "sauvignon-blanc",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "syrah",
+   "carignan-noir",
+   "athiri-lefko-kotinis",
+   "trebbiano-toscano",
+   "malagouzia",
+   "garnacha-tinta"
+  ],
+  "unresolved": [
+   {
+    "name": "Mouchtaro",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1195",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1195_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1195",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1195_sd0.txt."
+  },
+  "spec_names": {
+   "garnacha-tinta": "Grenache Rouge"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-thiva.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   23.31778,
+   38.32083
+  ],
+  "bbox": [
+   23.17986,
+   38.21262,
+   23.4557,
+   38.42904
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR241 Voiotia). The demarcated area lies within them and can be smaller. The pin stands on Thiva (Thebes), the town the area is named after.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Thebes,_Greece",
+    "title": "Thebes, Greece",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1195",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1195_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry, medium sweet and sweet white, red and rosé wines.\n\nThe white wines must hold at least 11% alcohol. Sugar by style: dry up to 9 g/L; medium dry 4.5 to 17.5 g/L; medium sweet 12.5 to 45 g/L.\n\nThe grapes must give a natural alcohol of at least 10.5%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5% Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5-Μέγιστη7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ):Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/ l ): Ελάχιστη 12,5 -Μέγιστη 45 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1195",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1195_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The zone covers the Thiva area from 10 m up to 700 m, the highest vines standing on Mount Helicon in the Valley of the Muses. Soils range from sandy to clay. Those under vine are of medium texture and mostly neutral. Most vines once stood on the most fertile land, but many are now on slopes, for better drainage and sun.\n\nThe climate is Mediterranean. The yearly mean is 17.16°C, with a mean low of 10.94°C and a mean high of 23.41°C.\n\nOne version of the myth has Dionysus, god of wine, born in Thebes. Hesiod, who lived in the Valley of the Muses, describes how wine was made from sun-dried grapes, giving the strong sweet wines so prized in the ancient world.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Σύμφωνα με μια εκδοχή της μυθολογίας, ο Θεός του κρασιού Διόνυσος, γεννήθηκε στην περιοχή της Στερεάς Ελλάδας και συγκεκριμένα στη Θήβα, συνεπώς το επίκεντρο της οινοπαραγωγής στον ελλαδικό χώρο έχει τις ρίζες του στη Θήβα. Ο αρχαίος ιστορικός Ησίοδος που κατοικούσε στην κοιλάδα των Μουσών μας μεταφέρει μια μέθοδο παραγωγής οίνου, αυτή που σήμερα λέμε από λιαστά σταφύλια και δίνει υψηλόβαθμους γλυκείς οίνους, ονομαστούς και περιζήτητους στον αρχαίο κόσμο, διότι εκτός από γευστικοί, επιδέχονταν μεγαλύτερη κράση, συντηρούνταν άριστα και μεταφέρονταν δίχως τον κίνδυνο να «χαλάσουν». «Κι όταν ο Ωρίων και ο Σείριος έλθουν στη μέση τ΄ ουρανού Και τον Αρκτούρο κοιτά η ροδοδάκτυλη Ηώ, ω Πέρση, τότε τρύγα και φέρε σπίτι όλα τα σταφύλια δείξτα στον Ήλιο δέκα ημέρες και δέκα νύχτες πέντε σκίασέ τα και την έκτη άδειασε στα αγγεία τα δώρα του πολυγηθέος Διονύσου» -ΕΡΓΑ ΚΑΙ ΗΜΕΡΑΙ (609) Σήμερα η ποιότητα των παραγώμενων οίνων είναι αρκετά υψηλή με αποτέλεσμα τα κρασιά της περιοχής να έχουν διακριθεί τόσο σε εγχώριους όσο και σε διεθνής διαγωνισμούς κρασιών. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Η αμπελουργική ζώνη μέσα στην οποία μπορεί να παραχθεί ο ΠΓΕ Θήβα βρίσκεται στα διοικητικά όρια του Νομού Θήβας (βλέπε Χάρτη περικλυκλωμένο απο την ερυθρή γραμμή), σε υψόμετρο μεγαλύτερο από 10 μέτρα. Πρόκειται για μια μεγάλη έκταση με ποικιλομορφία εδαφών και τοπογραφίας. Τα εδάφη ποικίλουν από αμμώδη, πηλοαμμώδη, πηλώδη, αμμοαργιλώδη, έως και αργιλώδη. Οι καλλιεργούμενοι αμπελώνες ξεκινούν στα 10m. υψόμετρο και οι πιο ορεινοί είναι στα 700m. στον ορεινό όγκο του βουνού του Ελικωνα, στην Κοιλάδα των Μουσών. Παραδοσιακά τα περισσότερα αμπέλια ήταν φυτεμένα στις πιο εύφορες περιοχές, αλλά πλέον αρκετά καλλιεργούνται σε πλαγιές με κλίση ώστε να ευνοείται η αποστράγγιση και η καλύτερη έκθεση στον ήλιο. Τα εδάφη των αμπελώνων είναι μέσης μηχανικής σύστασης (SL, SCL) κυρίως με ουδέτερο pH. Το κλίμα της περιοχής χαρακτηρίζεται ως Μεσογειακό. Η μέση ετήσια θερμοκρασία κατά την διάρκεια του έτους είναι 17,16 °C με μέσο όρο ελάχιστη θερμοκρασία 10,94°C και μέση υψηλότερη 23,41 °C . …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1195",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1195_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Mouchtaro"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός, ημίξηρος, ημίγλυκος και γλυκός | Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός | Οίνος Ερυθρωπός ξηρός, ημίξηρος, ημίγλυκος και γλυκός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11189",
+   "title": "Single document PGI-GR-A1195",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "id": "fr-vallee-du-torgan",
+ "name": {
+  "local": "Vallée du Torgan"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1112",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1112 — Vallée du Torgan",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8124"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-rouges",
+   "cot",
+   "vermentino",
+   "bourboulenc",
+   "monastrell",
+   "negrette",
+   "sangiovese",
+   "viognier",
+   "muscat-hamburg",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chasan",
+   "altesse",
+   "garnacha-tinta",
+   "chenanson",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "carmenere",
+   "terret-blanc",
+   "garnacha-roja",
+   "sauvignon-gris",
+   "gamay-noir",
+   "gewuerztraminer",
+   "sauvignon-blanc",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "trebbiano-toscano",
+   "roussanne",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "semillon",
+   "cabernet-franc",
+   "piquepoul-blanc",
+   "marselan",
+   "marsanne",
+   "verdot-petit",
+   "graciano",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mauzac-blanc",
+   "pinot-blanc",
+   "tempranillo-tinto",
+   "carignan-blanc",
+   "viura",
+   "carignan-noir",
+   "portan"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1112",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1112_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1112",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1112_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-vallee-du-torgan.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   2.51233,
+   43.05455
+  ],
+  "bbox": [
+   1.68842,
+   42.6489,
+   3.24056,
+   43.46011
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR811 Aude). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1112",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1112_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Vallée du Torgan covers still red, rosé, gris, gris de gris (both very pale rosés) and white wines, with at least 11% actual alcohol. Volatile acidity is at most 13.26 milliequivalents per litre (0.65 g/L, as sulphuric acid), or 15.30 (0.75 g/L) if malolactic fermentation is finished at bottling. Limits for total alcohol, total acidity and total sulphur dioxide are those of EU law.\n\nReds vary in depth of colour. They have a Mediterranean character of red fruit and wild herbs, often turning to spice with age. Their build depends on ripeness and method, but the tannins are generally ripe and fine. Rosés run from the palest grey, for gris de gris, to a deeper pink, depending on the grapes and the time on the skins.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Vallée du Torgan » est réservée aux vins tranquilles rouges, rosés, gris, gris de gris et blancs. Les vins bénéficiant de l’indication géographique protégée « Vallée du Torgan » présentent un titre alcoométrique volumique acquis minimum de 11 % vol. Les vins bénéficiant de l’indication géographique protégée « Vallée du Torgan » présentent une teneur en acidité volatile maximale de 13,26 meq/l (0,65 g/l exprimée en H2SO4), ou de 15,30 meq/l (0,75 g/l en H2SO4) pour les vins ayant terminé leur fermentation malolactique au stade du conditionnement. Les teneurs (minimum ou maximum) en titre alcoométrique volumique total, acidité totale et anhydrique sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges présentent des robes plus ou moins soutenues. Tant sur le plan olfactif que gustatif, ils s’expriment par un caractère méditerranéen, alliant des notes de fruits rouges et de garrigues, qui évoluent souvent sur des nuances épicées. La structure varie en fonction de la maturité et des profils d’élaboration mais les vins présentent généralement des tanins murs et fins. Les vins rosés présentent des robes allant du gris le plus clair, pour les vins gris de gris, au rosé plus soutenu en fonction des cépages utilisés et des techniques de macération. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1112",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1112_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is the communes of Tuchan and Paziols, about 30 km from the Mediterranean, in the east of the Corbières hills in Aude. They lie at the foot of the Montagne de Tauch, 917 m. Vines are the main crop and cover more than 1200 ha there.\n\nIt is a kind of valley ringed by steep slopes. A pass closes it to the north. The limestone plateau of Serre d'en Mouysset, to the east, faces the sea air. A winding road leads south to Pyrénées-Orientales, and a steep gorge follows the Verdouble west to Cucugnan. The Torgan is a stream that runs from Mont Tauch into the Verdouble.\n\nThere are about twenty kinds of soil. The main ones are schist in the north, limestone rubble at the foot of Tauch, Triassic marl, and rounded pebbles above Paziols and east of Tuchan. All of these are very stony, with little to medium depth. The middle has stony terraces and deeper clay and limestone soils.\n\nThe climate is hot, dry and very sunny. Rain averages about 700 mm a year, on few days in autumn and spring, and often in violent storms. A strong north wind, the Tramontane, blows up to 200 days a year. It can last several days at more than 80 km/h. This dry wind helps against mildew while the vines grow, and against rot at harvest.",
+   "original": "Informations détaillées sur la zone géographique: A une trentaine de kilomètres de la mer Méditerranée à vol d’oiseau et à l’est du Massif des Corbières dans le département de l’Aude, situé au sud de la France en Languedoc-Roussillon, la zone géographique s’étend sur les communes de Tuchan et Paziols au pied de la montagne du Tauch qui culmine à 917 mètres d’altitude. Le paysage est constitué d’une zone centrale, « sorte de vallée », entourée de coteaux escarpés. La vigne est la principale culture et couvre plus de 1200 ha sur ces deux communes. La limite au nord est marquée par le col d’extrême qui, une fois franchi, permet de poursuivre sa route vers Villeneuve. A l’est, le plateau calcaire de la Serre d’en Mouysset s’élève et fait front aux entrées maritimes. Au sud, c’est par une route aux nombreux lacets qu’on accède à la limite du département des Pyrénées-Orientales. Enfin, l’accès vers l’ouest se fait par une gorge escarpée qui remonte le long du cours d’eau « le Verdouble » en direction du village de Cucugnan. Le Torgan, qui a donné son nom à l’IGP « Vallée du Torgan », est un ruisseau qui s’écoule du Mont Tauch et conflue avec le Verdouble. L’histoire géologique de cette zone est complexe et a donné naissance à une très grande multiplicité de sols. Parmi la vingtaine de sols ainsi définis, les plus représentés sont les schistes au nord de la zone, les colluvions calcaires ou grèzes au pied de la montagne de Tauch, les marnes du Trias, les poudingues ou conglomérats constitués de galets roulés sur les hauts de Paziols et l’est de Tuchan : tous présentent une pierrosité importante et une profondeur faible à moyenne. Enfin, la zone centrale est constituée de terrasses caillouteuses et sols argilo-calcaires dont la profondeur est plus importante. Le climat est de type méditerranéen chaud et sec. Les précipitations annuelles sont en moyenne de l’ordre de 700 mm, les pluies se concentrant sur un nombre de jours limité à l’automne et au printemps et tombent souvent sous formes d’orages et d’averses violentes. L’ensoleillement est important. Un fort vent du nord appelé Tramontane (jusqu’à 200 jours de vent par an) peut souffler plusieurs jours consécutifs à plus de 80 km/h. Ce vent sec est un allié dans la lutte contre le mildiou durant la période végétative et limite les risques d’attaque par botrytis cinerea durant les vendanges. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1112",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1112_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1978-03-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles rouges, rosés, gris, gris de gris et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1112",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

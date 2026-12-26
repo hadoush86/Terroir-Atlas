@@ -1,0 +1,195 @@
+{
+ "id": "bg-lyaskovets",
+ "name": {
+  "local": "Лясковец",
+  "translit": "Lyaskovets"
+ },
+ "country": "BG",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BG-A0951",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BG-A0951 — Лясковец",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6276"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/bg/bg-lyaskovets.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   25.80028,
+   43.10858
+  ],
+  "bbox": [
+   25.69035,
+   43.04115,
+   25.9626,
+   43.1767
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "dimyat",
+   "kadarka-kek",
+   "merlot-noir"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-BG-A0951",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BG-A0951_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "dimyat": "Dimiat",
+   "kadarka-kek": "Gamza",
+   "merlot-noir": "Merlot"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "aligote",
+   "kadarka-kek",
+   "chardonnay-blanc",
+   "dimyat",
+   "merlot-noir",
+   "cabernet-sauvignon"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-BG-A0951",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BG-A0951_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 1112.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Whites have southern fruit and a fresh, soft, balanced taste. Reds are deep red, led by black forest fruit, round and fresh, with soft tannins.\n\nWhites need at least 10.5% alcohol, 4 g/L of total acidity and 16 g/L of extract without sugar. Volatile acidity is at most 13.3 meq/L and total sulphur dioxide at most 200 mg/L.\n\nReds need at least 11.5% alcohol, 4 g/L of total acidity and 20 g/L of extract without sugar. Volatile acidity is at most 15 meq/L and total sulphur dioxide at most 150 mg/L.\n\nThe wines are dry: residual sugar is at most 4 g/L, or 9 g/L if total acidity is no more than 2 g/L below it.\n\nChardonnay: pale gold with a green tint. Pineapple, banana and papaya, balanced and fresh.\n\nMerlot: garnet red. Black fruit with cinnamon, vanilla and nuts, smooth, with a soft fruity finish.\n\nCabernet Sauvignon: deep ruby. Ripe forest fruit, very soft tannins, a hint of oak and a fruity finish.\n\nAligoté: straw yellow with green tints. Apple and quince, light, fresh and soft.\n\nDimyat: gold with a green tint. Fruit with vanilla and smoke, full, with fruity freshness.\n\nGamza: deep red. Hyacinth, sweet cherry and forest fruit, light-bodied and fresh, with soft tannins.",
+   "original": "Шардоне Аналитични характеристики: •действително алкохолно съдържание: минимум 10,5 об. %; •общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина: не повече от 13.3 meq; •общ серен диоксид: не повече от 200 mg/l; •беззахарен екстракт: минимум 16 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. Допуска се незначителна утайка от багрилна материя, възникнала в следствие продължително стареене в бутилки; •Цвят: светло-златист със зеленикав отенък; •Аромат и вкус: ароматът е плодов, с нюанси на ананас, банан, папая, вкусът е хармоничен и свеж. Мерло Аналитични характеристики: •действително алкохолно съдържание -минимум 11,5 об. %; •общо съдържание на захари-до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина -не повече от 15 meq; •общ серен диоксид– не повече от 150 mg/l; •беззахарен екстракт – минимум 20 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. …",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A0951",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A0951_sd0.txt. Summed up in English for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The vineyards of Lyaskovets lie where the Balkan foothills begin, east of the Arbanasi plateau. The northern slopes of the Balkan Mountains are to the south, and the Yantra valley and the Danube plain to the east. The land is hilly plain, at 150 to 200 m. The climate is moderate continental. It warms quickly in spring and cools quickly in autumn.\n\nOver the growing season, days above 10°C add up to 3,700 to 3,820°C of warmth. The hottest month averages 20.3 to 23.8°C. Some 540 to 675 mm of rain falls a year. The soils are strongly leached black earth and dark grey and grey forest soils.\n\nThe high Arbanasi plateau stops the western winds and keeps temperatures favourable. Cold air drains away naturally, so late spring frosts and deadly winter cold are rare.",
+   "original": "Данни за географския район Лозовите насаждения в землището на гр. Лясковец попадат в началото на Предбалкана , източно от Арбанашкото плато. На юг са северните склонове на Стара планина, а на изток – долината на река Янтра и Дунавската равнина. Релефът е хълмисто равнинен с надморска височина 150–200 m. Климатът е умерено-континентален, като характерна особеност на температурния режим е бързото затопляне през пролетта и застудяване през есента. Районът се характеризира със естествен въздушен дренаж, поради което са рядко явление късните пролетни застудявания и фатални зимни студове. Общата температурна сума за периода със средни дневни температури над 10 ºС (април-октомври ) е около 3700-3820 ºC. Средно-дневната температура на най-топлия месец е 20,3 до 23,8 ºC. Средната годишна сума на валежите е от 540 до 675 mm. Почвените типове са силно излужени черноземи, слабо еродирани, леко глинести и тъмносиви и сиви горски почви, тежко песъчливо-глинести. Данни за продукта Белите вина са с плодови аромати на южни плодове, вкусът е свеж, мек и балансиран. Червените вина са с наситен червен цвят, в ароматите преобладават черни горски плодове, вкусът е заоблен, свеж и с меки танини. Причинна взаимовръзка Изразеният континентален климат със специфичните климатични показатели дължащи се на близостта на високото Арбанашко плато, което спира западните ветрове и осигурява благоприятен температурен режим, естествения въздушен дренаж, в съчетание с благоприятните почвени типове и ограниченията наложени от човешкия фактор, определят характерността на виното със ЗНП „Лясковец”.",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A0951",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A0951_sd0.txt. Summed up in English for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

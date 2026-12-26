@@ -1,0 +1,228 @@
+{
+ "id": "it-val-di-magra",
+ "name": {
+  "local": "Val di Magra"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A1431",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A1431 — Val di Magra",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6666"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino",
+   "albarola",
+   "durella",
+   "groppello-gentile",
+   "groppello-di-mocasina",
+   "ciliegiolo",
+   "merlot-noir",
+   "trebbiano-toscano",
+   "pollera-nera"
+  ],
+  "unresolved": [
+   {
+    "name": "Verdello",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Verdello.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1431",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1431_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1431",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A1431_sd0.txt."
+   }
+  ],
+  "principal": [
+   "vermentino",
+   "albarola",
+   "durella",
+   "groppello-gentile",
+   "groppello-di-mocasina",
+   "ciliegiolo",
+   "merlot-noir",
+   "trebbiano-toscano",
+   "pollera-nera"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A1431",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A1431_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Verdello"
+  ],
+  "spec_names": {
+   "vermentino": "Vermentino",
+   "albarola": "Albarola",
+   "durella": "Durella",
+   "groppello-gentile": "Groppello Gentile",
+   "groppello-di-mocasina": "Groppello di S. Stefano",
+   "ciliegiolo": "Ciliegiolo",
+   "merlot-noir": "Merlot",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "pollera-nera": "Pollera Nera"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-val-di-magra.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.04968,
+   44.22615
+  ],
+  "bbox": [
+   9.6867,
+   43.97575,
+   10.25522,
+   44.47271
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITE11 Massa-Carrara). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1431",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1431_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The Bianco, also with a named grape, is straw yellow, light to deep. The nose is delicate, intense and characteristic. The taste is dry, fruity, full, harmonious and characteristic. The official list of grapes that may be named is Vermentino, Albarola, Durella, Trebbiano, Verdello, Groppello and Merlot. Total alcohol is at least 10.5%, dry extract without sugar at least 16 g/L and total acidity at least 4.5 g/L. Volatile acidity is at most 18 milliequivalents per litre.\n\nThe Rosso, also with Pollera, Ciliegiolo, Groppello or Merlot named, is ruby. The nose is fruity with spicy notes, and the taste dry, rightly tannic and balanced. Total alcohol is at least 10.5%, dry extract without sugar at least 22 g/L and total acidity at least 4.5 g/L.",
+   "original": "Vino Bianco anche con vitigni Vermentino,Albarola, Durella, Trebbiano, Verdello, Groppello, Merlot Breve descrizione testuale colore: giallo paglierino più o meno intenso; odore: profumo delicato, intenso, caratteristico; sapore: asciutto, fruttato, pieno, armonico, caratteristico; titolo alcolometrico volumico totale minimo: 10,50% vol; acidità totale minima: 4,5 g/l; estratto non riduttore minimo: 16,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 18,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino Rosso anche con vitigni Pollera, Ciliegiolo, Groppello e Merlot Breve descrizione testuale colore: rosso rubino; odore: fruttato con note speziate; sapore: asciutto, giustamente tannico equilibrato; titolo alcolometrico volumico totale minimo: 10,50% vol; acidità totale minima: 4,5 g/l; estratto non riduttore minimo: 22.0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1431",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1431_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is wide, with rainfall and temperature swings that differ from place to place. Vineyards hold over 4,000 vines per hectare, on slopes of varying steepness, at times on terraces wide enough for farm machines. The growers are on average over 50 years old.\n\nFor centuries people have held up the very steep slopes with dry-stone walls and grassed banks. The grapes are unusual: Durella for the whites and Pollera Nera for the reds. They mark the wines strongly and give high freshness, softness and structure.",
+   "original": "IGT \"Val di Magra\" Il territorio si presenta esteso, con regime pluviometrico e escursioni termiche variabili. I vigneti, con oltre 4000 piante/ha, hanno pendenze variabili e adeguate sistemazioni: talvolta in terrazzamenti di larghezza tale comunque da consentire accesso ai mezzi agricoli Gli imprenditori , hanno mediamente oltre 50 anni di età. Il consolidamento delle pendici, assai declivi, avviene da secoli mediante la costruzione di muretti a secco con pietre e ciglioni inerbiti. L’ampelografia è particolare: per i bianchi la Durella, per i rossi la Pollera Nera esprimono una forte caratterizzazione ai vini, garantendo elevata freschezza, morbidezza e struttura.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1431",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1431_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Verdello"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Verdello"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Val di Magra Bianco: Verdello",
+     "Val di Magra Rosato: Verdello"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Val di Magra Bianco: Groppello",
+     "Val di Magra Rosso: Groppello",
+     "Val di Magra Rosato: Groppello"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

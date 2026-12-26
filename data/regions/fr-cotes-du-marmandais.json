@@ -1,0 +1,294 @@
+{
+ "id": "fr-cotes-du-marmandais",
+ "name": {
+  "local": "Côtes du Marmandais"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0683",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1784 of 5 décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5240",
+     "title": "Cahier des charges (PDO-FR-A0683, eAmbrosia attachment 5240)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0683 — Côtes du Marmandais",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1206"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-du-marmandais.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   0.09808,
+   44.46465
+  ],
+  "bbox": [
+   -0.01551,
+   44.38859,
+   0.33518,
+   44.63137
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "abouriou",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cot",
+   "fer",
+   "gamay-noir",
+   "merlot-noir",
+   "muscadelle",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "semillon",
+   "syrah"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "abouriou": "Abouriou",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cot": "Cot",
+   "fer": "Fer",
+   "gamay-noir": "Gamay",
+   "merlot-noir": "Merlot",
+   "muscadelle": "Muscadelle",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris",
+   "semillon": "Semillon",
+   "syrah": "Syrah"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     },
+     {
+      "name": "Sauvignon gris",
+      "id": "sauvignon-gris"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Muscadelle",
+      "id": "muscadelle"
+     },
+     {
+      "name": "Sémillon",
+      "id": "semillon"
+     }
+    ]
+   },
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Abouriou",
+      "id": "abouriou"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Fer",
+      "id": "fer"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ]
+   }
+  ],
+  "roles_version": "5 décembre 2011",
+  "proportion_rules": {
+   "text": "White wines: Muscadelle and Sémillon together make up at most 30% of the vineyard.\n\nRed and rosé wines: Cabernet Franc, Cabernet Sauvignon and Merlot together make up at most 85% of the vineyard, and Abouriou, Cot, Fer, Gamay and Syrah together at most 50%.",
+   "lang": "fr",
+   "original": "La proportion de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. a) – Vins blancs : La proportion de l'ensemble des cépages muscadelle B et sémillon B est inférieure ou égale à 30 % de l'encépagement. b) – Vins rouges et rosés : - La proportion de l'ensemble des cépages cabernet franc N, cabernet-sauvignon N et merlot N est inférieure ou égale à 85 % de l'encépagement ; - La proportion de l'ensemble des cépages abouriou N, cot N, fer N, gamay N et syrah N est inférieure ou égale à 50 % de l'encépagement.",
+   "translated_by": "editorial"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5240",
+   "title": "Cahier des charges (PDO-FR-A0683, eAmbrosia attachment 5240)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0683",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0683_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 72.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5240",
+    "title": "Cahier des charges (PDO-FR-A0683, eAmbrosia attachment 5240)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Côtes du Marmandais covers dry still white, red and rosé wines. Natural alcohol is at least 10%, and total alcohol at most 13% if the must is enriched. Sugar is at most 4 g/L in whites and rosés and 3 g/L in reds. Bottled reds hold at most 0.4 g/L of malic acid.\n\nSauvignon Blanc leads the whites. They are usually round, lively, light and long, mainly with exotic fruit and white flowers, and a clear, balanced palate.",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles blancs, rouges et rosés. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique fixée à 0,4 gramme par litre. Les vins blancs et rosés présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 4 grammes par litre. Les vins rouges présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre. Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13 %. Les teneurs en acidité volatile et en anhydride sulfureux total sont celles fixées par la règlementation communautaire. Le titre alcoométrique volumique naturel minimum est de 10% pour les vins blancs, rosés et rouges. Caractéristiques organoleptiques Avec une proportion dominante du cépage sauvignon B, les vins blancs secs sont généralement à la fois ronds, vifs, légers et persistants. Les arômes, rappelant principalement les fruits exotiques, et les fleurs blanches, s’harmonisent avec une bouche franche et équilibrée. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0683",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0683_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is in the west of the Lot-et-Garonne, on both sides of the Garonne valley. The marked-out plots cover 12,908 hectares, less than a third of it.\n\nThe right bank has 19 communes on hills of clay and limestone, which join the Entre-deux-Mers in the west and the country of Duras in the north. The slopes are quite narrow, with small valleys, usually wooded, between them. Plum orchards and cereals share the plateaus with vines.\n\nThe left bank has 9 communes, where the pine forest of the Landes gives way to hills and river terraces. The rivers stopped the blown sand of the Landes from spreading further.\n\nThe rock differs between the banks. On the right are soft sandstones and marls, with limestone full of fossil starfish on the upper slopes. On the left limestone caps the plateaus, under patches of clay and gravel from old terraces. In the valley a gravel terrace 4 to 5 km wide lies under wind-blown silt. Where streams have worn the silt away, good gravel soils for vines come to the surface.",
+   "original": "Informations détaillées sur la zone géographique: a) Description des facteurs naturels contribuant au lien La zone géographique de production s’étend à l’ouest du département du Lot-et-Garonne de part et d’autre de la vallée de la Garonne. L’aire délimitée représente Garonne de part et d’autre de la vallée de la Garonne. L’aire délimitée représente 12 908 hectares soit moins d’un tiers de l’aire géographique. En rive droite de la Garonne, la zone s’étend sur 19 communes dont les différents reliefs sont constitués par une succession de collines argilo-calcaires qui rejoint l’Entre-deux-Mers à l’ouest et le Duraquois au nord. Le paysage de ce secteur est très varié avec des coteaux assez étroits séparés par des vallons aux pentes généralement boisées comme celles du Caubon ou de la Gupie. Outre le vignoble, l’arboriculture avec le prunier et la céréaliculture sont bien présentes sur les plateaux. Sur les 9 communes de ln rive gauche, la futaie de pin maritime s’estompe progressivement vers les coteaux et les terrasses de la Garonne. Le réseau hydrographique, au-delà de l’influence sur le modelé du paysage, a stoppé l’avancée des sables éoliens du plateau landais tout en permettant l’affleurement des terrains oligocène et miocène sous-jacents. Les formations géologiques affleurantes présentent une dissymétrie importante de part de d’autre du fleuve. En rive droite, le bas du coteau est constitué par la partie sommitale des molasses du Fronsadais. On y rencontre quelques niveaux intercalaires de calcaire dans les vallées de la Gupie et du Caubon. Le sommet des pentes est constitué par la formation transgressive stampienne du calcaire à Astéries qui passe latéralement à l’est de la vallée du Caubon à des faciès palustres à dominante gréseux. La puissante formation détritique des molasses de l’Agenais vient recouvrir le calcaire à Astéries avec des faciès à dominante limoneuse. En rive gauche, les molasses de l’Agenais constituent l’ossature des coteaux. Les calcaires aquitaniens couronnent l’ensemble des plateaux et sont recouverts par des lambeaux argilo-graveleux d’anciennes terrasses de la Garonne. Dans la vallée de la Garonne une importante terrasse graveleuse recouverte de limons éoliens s’est développée sur une largeur de 4 à 5 kilomètres. A la faveur du réseau hydrographique qui a décapé ces limons, des sols graveleux intéressants pour la viticulture affleurent. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0683",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0683_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

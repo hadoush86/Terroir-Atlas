@@ -1,0 +1,319 @@
+{
+ "id": "dk-jylland",
+ "name": {
+  "local": "Jylland"
+ },
+ "country": "DK",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-DK-A1247",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-21"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-DK-A1247 — Jylland",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 10922"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "zala-gyoengye",
+   "villaris",
+   "cabernet-cortis",
+   "cabernet-carol",
+   "cabernet-cantor",
+   "bolero",
+   "baron",
+   "baco-noir",
+   "auxerrois",
+   "acolon",
+   "johanniter",
+   "helios",
+   "chardonnay-blanc",
+   "ortega",
+   "orion",
+   "muscat-bleu",
+   "muscaris",
+   "monarch",
+   "merzling",
+   "madeleine-sylvaner",
+   "leon-millot",
+   "souvignier-gris",
+   "solaris",
+   "siegerrebe",
+   "sibera",
+   "rondo",
+   "riesling-weiss",
+   "regent",
+   "piroso",
+   "pinot-noir",
+   "pinot-meunier",
+   "phoenix",
+   "pinot-precoce-noir"
+  ],
+  "unresolved": [
+   {
+    "name": "Lucie/Lucy Kuhlmann",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Reform",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 3 names in that list could not be matched to a variety in the atlas: Madeleine Angevine 7672, Lucie/Lucy Kuhlmann, Reform.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DK-A1247",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DK-A1247_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DK-A1247",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DK-A1247_sd0.txt."
+   }
+  ],
+  "principal": [
+   "zala-gyoengye",
+   "villaris",
+   "cabernet-cortis",
+   "cabernet-carol",
+   "cabernet-cantor",
+   "bolero",
+   "baron",
+   "baco-noir",
+   "auxerrois",
+   "acolon",
+   "johanniter",
+   "helios",
+   "chardonnay-blanc",
+   "castel-19637",
+   "ortega",
+   "orion",
+   "muscat-bleu",
+   "muscaris",
+   "monarch",
+   "merzling",
+   "madeleine-sylvaner",
+   "leon-millot",
+   "pinot-noir",
+   "souvignier-gris",
+   "solaris",
+   "siegerrebe",
+   "sibera",
+   "rondo",
+   "riesling-weiss",
+   "regent",
+   "piroso",
+   "pinot-meunier",
+   "phoenix",
+   "pinot-precoce-noir"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DK-A1247",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DK-A1247_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Madeleine Angevine 7672",
+   "Lucie/Lucy Kuhlmann",
+   "Reform"
+  ],
+  "spec_names": {
+   "zala-gyoengye": "Zalas Perle",
+   "villaris": "Villaris",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-carol": "Cabernet Carol",
+   "cabernet-cantor": "Cabernet Cantor",
+   "bolero": "Bolero",
+   "baron": "Baron",
+   "baco-noir": "Baco Noir",
+   "auxerrois": "Auxerrois",
+   "acolon": "Acolon",
+   "johanniter": "Johanniter",
+   "helios": "Helios",
+   "chardonnay-blanc": "Chardonnay",
+   "castel-19637": "Castel 19637",
+   "ortega": "Ortega",
+   "orion": "Orion",
+   "muscat-bleu": "Muscat Bleu",
+   "muscaris": "Muscaris",
+   "monarch": "Monarch",
+   "merzling": "Merzling",
+   "madeleine-sylvaner": "Madeleine Sylvaner",
+   "leon-millot": "Léon Millot",
+   "pinot-noir": "Spätburgunder",
+   "souvignier-gris": "Souvignier gris",
+   "solaris": "Solaris",
+   "siegerrebe": "Siegerrebe",
+   "sibera": "Sibera",
+   "rondo": "Rondo",
+   "riesling-weiss": "Riesling",
+   "regent": "Regent",
+   "piroso": "Piroso",
+   "pinot-meunier": "Pinot Meunier",
+   "phoenix": "Phoenix",
+   "pinot-precoce-noir": "Frühburgunder"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/dk/dk-jylland.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   8.69061,
+   56.28755
+  ],
+  "bbox": [
+   8.076,
+   54.80249,
+   11.19792,
+   57.73374
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (DK050 Nordjylland, DK041 Vestjylland, DK032 Sydjylland). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DK-A1247",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DK-A1247_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Jylland (Jutland) is a regional name (PGI) for red, white and rosé wine, sparkling wine and quality sparkling wine. The official text sets the wines apart from the rest of Denmark by their crispness and elegance. The yield limit is 60 hl per hectare.\n\nActual alcohol is at least 9.5%. Sweet wines may have less if their total alcohol reaches 10.5%, and quality sparkling wine needs 10%. Total acidity is at least 4.5 g/l, and volatile acidity at most 1.0 g/l for whites, rosés and sparkling wines and 1.1 for reds.\n\nSulphur dioxide is capped at 135 mg/l for reds and 180 for whites and rosés. If sugar passes 5 g/l the limits are 180 and 200. Sparkling wine must stay within 180 mg/l and hold more than 3.5 bar of pressure at 20 °C.\n\nReds are fairly light and lighter red. Sugar is best added to the must, so that the alcohol matches the acidity.\n\nWhites and rosés are light and not high in alcohol, and their clear acidity makes them crisp.\n\nSparkling wines are light and elegant, led by crisp acidity. Much malic acid at the start has turned into lactic acid.",
+   "original": "Hvidvin og rosévin Kortfattet tekstbeskrivelse Virkeligt alkoholindhold, min. 9,5 % vol., dog således at søde vine kan fremstilles med et lavere virkeligt alkoholindhold, hvis det totale alkoholindhold er min. 10,5% vol. Totalt svovldioxidindhold: Maks. 180 mg/l som SO 2 , dog maks. 200 mg/l hvis restsukker > 5g/l Alle vinområdets vinavlsprodukter er karakteriseret ved deres særlige sprødhed og elegance, sammenlignet med landets øvrige vinområder. De hvide og rosé vine ligger ikke højt i alkohol og er lette i stilen, men opnår i kraft af deres lethed kombineret med en tydelig syre og en sprødhed, der ikke findes andre steder i landet. Generelle analytiske karakteristika Totalt alkoholindhold (i % 9,5 vol.): Virkeligt minimumsalkoholindhold (i % vol.): Totalt 4,5 i g/l udtrykt i vinsyre minimumssyreindhold: Maksimalt indhold af 1,0 flygtig syre (i milliækvivalenter/l): Maksimalt indhold af 180 svovldioxid (i mg/l) Rødvin Kortfattet tekstbeskrivelse Totalt svovldioxidindhold: max 135 mg/l som SO 2 , dog max 180 mg/l hvis restsukker > 5g/l. Alle vinområdets vinavlsprodukter er karakteriseret ved deres særlige sprødhed og elegance, sammenlignet med landets øvrige vinområder. De røde vine er ret lette, lysere røde og med en syre, der bedst matches ved at chaptalisere for at opnå en passende alkoholprocent. …",
+   "lang": "da",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DK-A1247",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DK-A1247_sd0.txt. Summed up in English for this atlas from the official Danish text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area covers the Danish mainland: Central Jutland, North Jutland and Southern Denmark, without Funen and the islands around it. Soils are mostly sandy in the north, the west and parts of the east, and richer in clay in the rest of the east and the south. The official text calls their effect on the wines neutral.\n\nThe climate is coastal, with 1,461 hours of sun a year, 754 mm of rain, 128 rainy days and an average of 7.6 °C. It varies a lot over such a large area. The north has as much sun as Zealand, the centre and west only 1,395 hours, and the south the most rain in Denmark, 823 mm.\n\nIn the most demanding parts, the ripening season is about 1 °C cooler than in the rest of the country, with up to 20 hours less sun a month. The grapes store less sugar and keep more acidity, and the text links the crisp, elegant style to that.",
+   "original": "Vinområde Jylland hører med til de nordlige vinzoner i Europa med kystklima, som er karakteriseret ved en relativ kort vækstsæson, lange dage om sommeren og stærkt reduceret dagslængde i forårs-og efterårsmånederne. Området har i gennemsnit 1.461 solskinstimer, 754 mm regn, middeltemp. 7,6 o C, og 128 nedbørsdage.Der er dog med store variationer pga. områdets størrelse. Undergrunden varierer fra nord til syd, men består generelt af yngre og ældre bjergarter. Jordbunden i Nord-, Vest-og dele af Østjylland er generelt sandede, men den øvrige del af Østjylland og det sydlige Jylland er mere lerholdige jorder. Vin og mousserende vin fra vinområde Jylland er generelt kendte for deres særlige sprødhed og elegance, som kan henføres til områdets specifikkeforhold.",
+   "lang": "da",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DK-A1247",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DK-A1247_sd0.txt. Summed up in English for this atlas from the official Danish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Lucie/Lucy Kuhlmann",
+     "Reform"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Madeleine Angevine 7672",
+     "Lucie/Lucy Kuhlmann",
+     "Reform"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Mousserende vin",
+     "Mousserende kvalitetsvin"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-21; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Vin (røde, hvide og rosé)",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/22297",
+   "title": "Product specification PGI-DK-A1247",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

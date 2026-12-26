@@ -1,0 +1,171 @@
+{
+ "id": "gr-mavrodafni-kefallinias",
+ "name": {
+  "local": "Μαυροδάφνη Κεφαλληνίας",
+  "translit": "Mavrodafni Kefallinias"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GR-A1055",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GR-A1055 — Μαυροδάφνη Κεφαλληνίας",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6876"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-mavrodafni-kefallinias.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   20.76621,
+   38.08686
+  ],
+  "bbox": [
+   20.3504,
+   38.05713,
+   21.11996,
+   38.66463
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "korinthiaki-mavro",
+   "mavrodaphni"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "korinthiaki-mavro": "Korinthiaki",
+   "mavrodaphni": "Mavrodafni"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-GR-A1055",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-GR-A1055_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 90.0,
+   "max_yield_kg_ha": 12000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Fortified red: 15% to 22% alcohol and total alcohol of at least 17.5%.\n\nThe grapes must give a natural alcohol of at least 12.5%. Total acidity is at least 4 g/L, volatile acidity at most 1.8 g/L and total sulphur dioxide at most 200 mg/L.\n\nThe wine is deep red. Young, it smells of dried red fruit: raisin, plum and fig. With age come chocolate, coffee and fine spices. It can also show forest fruit and sour cherry with a touch of leather. The mouth is tannic, full of aroma and long.",
+   "original": "Οίνος Ερυθρός Λικέρ Αναλυτικά χαρακτηριστικά: Ελάχιστος φυσικός αλκοολικός τίτλος: 12,5 % vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 17,5 % vol. -Αποκτημένος αλκοολικός τίτλος: 15,0 – 22,0 % vol. -Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l) : Ελάχιστη 4,0 Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1.8 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/l Οργανοληπτικά χαρακτηριστικά: 1. Όψη: βαθύ ερυθρό χρώμα. 2. Οσμή: αρώματα αποξηραμένων κόκκινων φρούτων (σταφίδα, δαμάσκηνο, σύκο) σε νεαρή ηλικία και κατά την παλαίωση εμφανίζει αρώματα σοκολάτας καφέ και ευγενών μπαχαρικών. Επίσης μπορεί να αναπτύξει αρώματα φρούτων του δάσους και βύσσινου, με δερματικές οσμές. 3. Γεύση: Στόμα τανικό, με γεμάτο άρωμα και μακρά επίγευση.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1055",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1055_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The island's vine growing goes back into myth. The story says that Cephalus planted here the vine he had brought with him, to remind him of his home. The vineyards are mostly in low hills near the sea. They are not irrigated and yields are fairly low, which builds strong aroma and flavour.\n\nUnder Venice the wine was prized for its character and because it survived long journeys. It became part of a monopoly, and heavy taxes then led to decline. A 19th-century geographer wrote that a few drops of it deeply colour a glass of white wine.\n\nGrowth returned in 1858 with a wine company founded by Dr Nik. Piniatoros, bought in 1872 by the English merchant Ernest Toole, who turned to foreign markets. Today the vines are mostly on the Palliki peninsula, and less in Thinaia.\n\nNew plantings and new ways of making the wine have revived interest in recent years.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: α. Ποιότητα Δεν είναι τυχαίο ότι το κρασί Θηναίας, που βασική του ποικιλία είναι η μαυροδάφνη, ακόμα και μέχρι σήμερα είναι ονομαστό, μνημονευόταν δε ιδιαίτερα από τον καθηγητή αμπελουργίας της Ανωτάτης Γεωπονικής Σχολής Αθηνών Ο. Νταβίδη στο σύγγραμμά του περί Αμπελολογίας. Οι οίνοι αυτοί προερχόμενοι κατά βάση από ημιορεινούς μη αρδευόμενους αμπελώνες που γειτνιάζουν με την θαλάσσια ζώνη, με σχετικά χαμηλές αποδόσεις, γεγονός που τους επιτρέπει να αναπτύσσουν έντονα ιδιαίτερα αρωματικά και γευστικά χαρακτηριστικά. β. Ιστορικός δεσμός Η αμπελοκαλλιέργεια στην Κεφαλονιά έχει βαθιές ρίζες που χάνονται στον μύθο. Ο Κέφαλος ήρθε να εγκατασταθεί στην αποικία της πατρίδας του στην Αθηναίαν γην. Μόλις πάτησε το πόδι στο νησί κάρφωσε το κλήμα που είχε μαζί του για να του θυμίζει τον τόπο του. Η Αθηναία γη έγινε με τον χρόνο Θηναία γη, Θηνιά και το νησί πήρε το όνομά του. Κατά την Ενετοκρατία εκτιμώνται ιδιαίτερα τα χαρακτηριστικά του κρασιού της μαυροδάφνης και επειδή μάλιστα παρουσίαζε αντοχή κατά τις χρονοβόρες μετακινήσεις προτιμάται ιδιαίτερα και αποτελεί μέρος ενός ιδιότυπου μονοπωλίου. «Αρωματικός οίνος βαθυτάτου χρώματος ερυθρού» που όπως αναφέρει ο Ιωσήφ Πάρτς (γεωγράφος του 19ου αιώνα) «ολίγαι σταγόνες εξ αυτής μεταχρωματίζουσι σφόδρα ποτήριον λευκού οίνου». Κέντρα παραγωγής οι περιοχές της Θηναίας και της Παλλικής. Το κρασί είναι περιζήτητο και οι Ενετοί επιβάλλουν δυσβάστακτους φόρους, που οδηγούν στην σχετική παρακμή της καλλιέργειας. Η Μαυροδάφνη γνωρίζει νέα ακμή με την δημιουργία από τον Δρα Νικ. Πινιατώρο Οινουργικής Εταιρείας τον Απρίλιο του 1858. Η εταιρεία αγοράζεται το 1872 από τον Άγγλο μεγαλέμπορο Ερνέστο Τούλ, γνωστό παράγοντα του εμπορικού κυκλώματος του κρασιού και στρέφεται προς τις ξένες αγορές. Με το πέρασμα του χρόνου η παραγωγή συγκεντρώνεται στην Παλλική και λιγότερο στην Θηνιά, ενώ μικρές νησίδες διατηρούνται στις άλλες γεωγραφικές ενότητες της ονομασίας. γ. Πολιτιστικός, κοινωνικός & οικονομικός δεσμός Η καλλιέργεια της Μαυροδάφνης ακολουθεί την εξέλιξη και τις περιπέτειες του νησιού συνεχώς μέχρι σήμερα. Μάλιστα τα τελευταία χρόνια το ενδιαφέρον για το κρασί αυτό αναζωπυρώθηκε με νέες οινοποιήσεις, με αποτέλεσμα να έχουμε νέες φυτεύσεις, ιδιαίτερα στην περιοχή της Παλλικής της οποίας αποτελούν, μαζί με το μοσχάτο λευκό, τις πιο χαρακτηριστικές καλλιέργειες της. Αποτελεί στοιχείο οργανικό του τοπικού πολιτισμού που διατηρεί, ακόμα και σήμερα, έντονα αγροτικά χαρακτηριστικά. δ. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1055",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1055_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1981-06-11; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

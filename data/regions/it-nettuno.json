@@ -1,0 +1,212 @@
+{
+ "id": "it-nettuno",
+ "name": {
+  "local": "Nettuno"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0758",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0758 — Nettuno",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6292"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-nettuno.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.67278,
+   41.47636
+  ],
+  "bbox": [
+   12.55283,
+   41.40843,
+   12.77807,
+   41.5446
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "bellone",
+   "merlot-noir",
+   "sangiovese",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lazio in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0758",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0758_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "bellone": "Bellone",
+   "merlot-noir": "Merlot",
+   "sangiovese": "Sangiovese",
+   "trebbiano-toscano": "Trebbiano Toscano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "bellone",
+   "merlot-noir",
+   "sangiovese",
+   "trebbiano-toscano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0758",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0758_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata «Nettuno» devono essere ottenuti da uve provenienti da vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: «Nettuno» bianco: Bellone, localmente noto come Cacchione dal 30 al 70%; Trebbiano toscano dal 30 al 50%. Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca, fra quelli idonei alla coltivazione per la regione Lazio, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare, in misura non superiore al 20%. La denominazione di origine controllata «Nettuno», con la specificazione del vitigno «Bellone» o «Cacchione», è riservata alla tipologia bianco prodotta con uve provenienti almeno per l’85% dallo stesso vitigno e, per il restante 15%, da quelli idonei alla coltivazione per la regione Lazio. «Nettuno» rosso e «Nettuno» novello: 1 Merlot dal 30 al 70%; Sangiovese dal 30 al 50%. Possono concorrere alla produzione di detto vino altri vitigni a bacca rossa, fra quelli idonei alla coltivazione per la regione Lazio, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare, in misura non superiore al 20%. «Nettuno» rosato: Sangiovese e Trebbiano toscano nella misura minima del 40% ciascuno. Possono altresì concorrere altri vitigni, idonei alla coltivazione per la regione Lazio, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare, fino ad un massimo del 20%.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 2500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The white may be lightly sparkling or a named Bellone, also lightly sparkling. It is straw yellow, light to deep, with greenish glints in the Bellone. The nose is fruity, characteristic, delicate and pleasant, and winy in the Bellone. The taste is dry, fresh and harmonious. Total alcohol is at least 11%, dry extract without sugar at least 15 g/L and total acidity at least 5 g/L.\n\nThe red, also as a Novello, is ruby, light to deep. The nose is winy, characteristic, marked and very lasting, and fruity in the Novello. The taste is harmonious, full, pleasant and dry. The Novello is fresh, lively and fragrant. Total alcohol is at least 11.5% and dry extract without sugar at least 18 g/L.",
+   "original": "Vino bianco (anche frizzante), anche con la specifica del vitigno Bellone (anche frizzante) Breve descrizione testuale Il vino presenta: Colore: giallo paglierino più o meno intenso, con riflessi verdognoli nella tipologia “Bellone” Odore: fruttato, caratteristico, delicato, gradevole; vinoso nella tipologia “Bellone” Sapore: secco, fresco, armonico, secco Titolo alcolometrico volumico totale minimo: 11% vol. Estratto non riduttore minimo:15 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino rosso, anche novello Breve descrizione testuale Il vino presenta: Colore: rosso rubino più o meno intenso; Odore: vinoso, caratteristico, accentuato molto persistente; fruttato nella tipologia “novello” Sapore: armonico, pieno, gradevole, secco; fresco, vivace per fragranza nella tipologia “novello” Titolo alcolometrico volumico totale minimo: 11,50% vol. Estratto non riduttore minimo:18 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0758",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0758_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is the flat coastal strip of central Lazio, facing west. The soil is sandy with volcanic parts and drains naturally. The place is airy and bright, very well suited to vines.\n\nWine history here runs from Roman times through the Middle Ages to today, as many documents show; the text calls this the main proof of the close link between people and the quality and character of the wine.",
+   "original": "DOC \"Nettuno\" L’orografia pianeggiante della fascia costiera del Lazio centrale e l’esposizione a ovest concorrono a determinare un ambiente arioso, luminoso che con un suolo sabbioso con presenza di elementi vulcanici naturalmente sgrondante dalle acque reflue è particolarmente vocato per la coltivazione dei vigneti. La millenaria storia vitivinicola di questa terra, dall’epoca romana, al medioevo, fino ai giorni nostri, attestata da numerosi documenti, è la generale e fondamentale prova della stretta connessione ed interazione esistente tra i fattori umani e la qualità e le peculiari caratteristiche dei vini della DOC “Nettuno”",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0758",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0758_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

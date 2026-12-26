@@ -1,0 +1,190 @@
+{
+ "id": "fr-saone-et-loire",
+ "name": {
+  "local": "Saône-et-Loire"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1212",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1212 — Saône-et-Loire",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8123"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "viognier",
+   "chardonnay-blanc",
+   "aligote",
+   "chenin-blanc",
+   "chasselas-blanc",
+   "cesar",
+   "sauvignon-gris",
+   "gamay-noir",
+   "sauvignon-blanc",
+   "saint-pierre-dore",
+   "savagnin-blanc",
+   "syrah",
+   "merlot-noir",
+   "pinot-noir",
+   "melon",
+   "pinot-gris",
+   "pinot-blanc",
+   "pinot-meunier",
+   "auxerrois",
+   "gamaret"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1212",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1212_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1212",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1212_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-saone-et-loire.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   4.55936,
+   46.65715
+  ],
+  "bbox": [
+   3.62259,
+   46.15681,
+   5.46514,
+   47.15541
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR263 Saône-et-Loire). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1212",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1212_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Saône-et-Loire covers still wines and quality sparkling wines in red, rosé and white, and white wines from overripe grapes. Still wines have at least 9% actual alcohol. Wines with at least 45 g/L of sugar (glucose and fructose) follow a special limit for volatile acidity, set by ministerial order. All other limits, for the three kinds, are those of EU law.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée «Saône-et-Loire» est réservée aux vins tranquilles et aux vins mousseux de qualité rouges, rosés et blancs, et aux vins de raisins surmûris blancs. Les vins tranquilles à indication géographique protégée « Saône-et-Loire » présentent un titre alcoométrique volumique acquis minimum de 9 %. Les vins présentant une teneur en sucres fermentescibles (glucose et fructose) supérieure ou égale à 45 grammes par litre présentent à titre dérogatoire une teneur en acidité volatile fixée par arrêté conjoint du ministre chargé de la consommation et du ministre chargé de l’agriculture. Pour les vins tranquilles, les teneurs (maximum ou minimum) en acidité totale, acidité volatile, anhydride sulfureux total, le titre alcoométrique volumique total, sont fixés par la réglementation communautaire. Pour les vins mousseux de qualité, les teneurs (maximum ou minimum) en acidité totale, acidité volatile, anhydride sulfureux, anhydride carbonique, les titres alcoométriques volumiques acquis et total, sont fixés par la réglementation communautaire. Pour les vins de raisins surmûris, les teneurs (maximum ou minimum) en acidité volatile, anhydride sulfureux, les titres alcoométriques volumiques naturel, acquis et total, sont fixés par la réglementation communautaire. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1212",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1212_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is the whole department of Saône-et-Loire, in the south of Burgundy. The Loire valley is in the west and the plain of Bresse, drained by the Saône, in the east. The higher middle, the Charolais and Morvan, is the northern end of the Massif Central.\n\nThe Charolais and Morvan are mainly old granite, schist and volcanic rock. The hills on both sides are Jurassic, mostly limestone and full of faults. The low trenches of Bresse and Roanne are filled with marl, sand and lake limestone, often under sandy river deposits.\n\nSoils vary a great deal. They are acid on the old rock and on the fill of the trenches, where they are leached and drain poorly. On the limestone plateaus they are limey.\n\nThe climate is cool and oceanic with a slight continental touch. Rain is 600 to 800 mm a year, and over 1000 mm on the tops of the Morvan. The average is close to 11°C. Summer storms bring a peak of rain. Bresse is more southern, with dry summers and a wet autumn.\n\nThe department has two historic wine regions. The west looks to the Loire, and the river gave its wines and crops a way to Paris and the ocean.",
+   "original": "Informations détaillées sur la zone géographique: La zone géographique s’étend sur l’ensemble du département de la Saône-et-Loire, dans la partie méridionale de la région Bourgogne. Comme son nom l’indique, le département est partagé entre deux bassins : la vallée de la Loire à l’ouest, la plaine de Bresse, drainée par la Saône à l’est. La partie centrale du département, plus élevée, correspond à l’axe Charolais-Morvan, terminaison nord du Massif Central. Les substrats des régions du Charolais et du Morvan sont principalement composés de roches souvent métamorphiques du paléozoïque, granites, schistes, roches volcaniques, et dans l’Autunois et le Bassin de Montceau-les-Mines de sédiments continentaux, grès, schistes parfois houillers. Les versants est et ouest de l’axe charollais sont formés de roches sédimentaires du Jurassique, à dominante calcaire, intensément fracturées. Enfin, des fossés d’effondrement tertiaires (Bresse à l’est et Bassin du Roannais à l’ouest) sont comblés par des sédiments à dominante marneuse (calcaires argileux) où s’intercalent des sables et des calcaires lacustres. Les remplissages sont souvent masqués par les alluvions quaternaires de nature sableuse de la Loire, la Saône et leurs affluents. Les sols sont extrêmement variés du fait de la diversité des substrats. Acides sur les massifs anciens ainsi que sur les formations tertiaires où ils apparaissent lessivés et peu drainants, ils sont calcaires ou faiblement décarbonatés sur les plateaux calcaires. Le département baigne dans un climat océanique frais légèrement marqué par des nuances continentales. Les précipitations sont modérées (de 600 à 800 millimètres, annuels, plus de 1000 millimètres sur les sommets du Morvan) et se répartissent régulièrement au cours de l’année. La température moyenne annuelle est proche de 11 °C. La continentalité se marque par un pic pluvieux estival (pluies orageuses). Dans la partie bressane toutefois, des influences méridionales se font sentir, marquées principalement par la sécheresse estivale et un pic pluvieux automnal. La combinaison de ces éléments créé ainsi un milieu propice à la culture de la vigne. Informations détaillées sur le produit: Le département de Saône-et-Loire est partagé entre deux régions viticoles historiques ayant chacune leurs particularités. A l’ouest, les régions tournées vers la vallée de la Loire ont bénéficié du fleuve leur assurant des débouchés commerciaux en direction de Paris et de l’océan, tant pour les produits agricoles que pour les vins. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1212",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1212_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Quality sparkling wine",
+   "Wine of overripe grapes"
+  ],
+  "colours_words": "est réservée aux vins tranquilles et aux vins mousseux de qualité rouges, rosés et blancs, et aux vins de raisins surmûris blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1212",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

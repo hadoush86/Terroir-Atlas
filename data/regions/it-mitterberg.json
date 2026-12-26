@@ -1,0 +1,268 @@
+{
+ "id": "it-mitterberg",
+ "name": {
+  "local": "Mitterberg"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0295",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0295 — Mitterberg",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8165"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "zweigeltrebe-blau",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "diolinoir",
+   "kerner",
+   "chardonnay-blanc",
+   "carmenere",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "merlot-noir",
+   "malvasia-22968",
+   "lagrein",
+   "tannat",
+   "syrah",
+   "silvaner-gruen",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "veltliner-gruen",
+   "gewuerztraminer",
+   "teroldego",
+   "tempranillo-tinto",
+   "welschriesling",
+   "riesling-weiss",
+   "portugieser-blau",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "manseng-petit-blanc",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0295",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0295_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0295",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0295_sd0.txt."
+   }
+  ],
+  "principal": [
+   "zweigeltrebe-blau",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "diolinoir",
+   "kerner",
+   "chardonnay-blanc",
+   "carmenere",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-roses",
+   "moscato-giallo",
+   "merlot-noir",
+   "malvasia-22968",
+   "lagrein",
+   "tannat",
+   "syrah",
+   "silvaner-gruen",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "veltliner-gruen",
+   "gewuerztraminer",
+   "teroldego",
+   "tempranillo-tinto",
+   "riesling-weiss",
+   "portugieser-blau",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "manseng-petit-blanc",
+   "viognier",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0295",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0295_sd0.txt."
+  },
+  "spec_names": {
+   "zweigeltrebe-blau": "Zweigelt",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "diolinoir": "Diolinoir",
+   "kerner": "Kerner",
+   "chardonnay-blanc": "Chardonnay",
+   "carmenere": "Carmenere",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "muscat-a-petits-grains-roses": "Moscato Rosa",
+   "moscato-giallo": "Moscato Giallo",
+   "merlot-noir": "Merlot",
+   "malvasia-22968": "Malvasia",
+   "lagrein": "Lagrein",
+   "tannat": "Tannat",
+   "syrah": "Syrah",
+   "silvaner-gruen": "Sylvaner Verde",
+   "schiava-grossa": "Schiava Grossa",
+   "schiava-grigia": "Schiava Grigia",
+   "schiava-gentile": "Schiava Gentile",
+   "sauvignon-blanc": "Sauvignon",
+   "veltliner-gruen": "Veltliner",
+   "gewuerztraminer": "Traminer Aromatico",
+   "teroldego": "Teroldego",
+   "tempranillo-tinto": "Tempranillo",
+   "riesling-weiss": "Riesling",
+   "portugieser-blau": "Portoghese",
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "verdot-petit": "Petit Verdot",
+   "manseng-petit-blanc": "Petit manseng",
+   "viognier": "Viogner",
+   "welschriesling": "Riesling Italico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-mitterberg.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   11.23065,
+   46.65699
+  ],
+  "bbox": [
+   10.38241,
+   46.2187,
+   12.47872,
+   47.093
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD1 Provincia Autonoma Bolzano/Bozen). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0295",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0295_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The Bianco, with or without a named grape, is straw yellow. The nose is pleasant, fruity and at times aromatic, and the taste full, harmonious and pleasant. Total acidity is at least 3.5 g/L.\n\nThe Rosso and Rosato, with or without a named grape, run from pale to deep ruby and to dark garnet, typical of the grape. The nose is pleasant and delicate, and the taste soft, pleasant, full and harmonious, each typical of the grape. Total acidity is at least 3.5 g/L.\n\nThe lightly sparkling wine has fine, lasting foam. The colour is typical of the grape, and the nose delicate, pleasant and fruity.",
+   "original": "Mitterberg bianco con o senza indicazione del vitigno Breve descrizione testuale Colore: giallo paglierino Odore: gradevole, fruttato, talvolta anche aromatico Sapore: pieno, armonico, gradevole Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Mitterberg rosso o rosato con o senza indicazione del vitigno Breve descrizione testuale Colore: da rosso rubino chiaro a intenso fino a granato carico, caratteristico del vitigno di provenzienza Odore: gradevole, delicato caratteristico del vitigno di provenzienza Sapore: morbido, gradevole, pieno, armonico, caratteristico del o dei vitigni di provenienza Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Mitterberg frizzante Breve descrizione testuale Spuma: sottile, persistente Colore: caratteristico del vitigno di provenienza Odore: delicato, gradevole, fruttato, ta …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0295",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0295_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area has wide stretches of very well-exposed hills, and soils that strongly favour wine of very high quality. The land varies greatly and makes many small climates, so many grapes can be grown, both native and from elsewhere.\n\nThe Alps to the north shield the area from arctic winds and the cold Atlantic climate. To the south it lies open to warm Mediterranean air, which reaches into the Val Venosta and the Valle Isarco.",
+   "original": "Mitterberg La zona di produzione per il vino IGP Mitterberg è privilegiata dalle vaste zone collinari mirabilmente esposte e dalle caratteristiche del suolo che favoriscono in modo determinante una produzione di livello qualitativo molto alto. Le caratteristiche morfologiche estremamente varie del territorio di produzione creano una molteplicità di microambienti, che permettono la coltivazione di numerosi vitigni, autoctoni e alloctoni. Protetto a nord dalla catena alpina dai venti artici e dal clima freddo atlantico, la zona di produzione si apre a sud all’influsso del caldo benefico proveniente dal Meditteraneo, che si spinge fino all’interno della Val Venosta e della Valle Isarco.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0295",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0295_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Mitterberg frizzante",
+     "Mitterberg novello",
+     "Mitterberg passito"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

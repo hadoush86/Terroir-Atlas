@@ -1,0 +1,219 @@
+{
+ "id": "gr-plagies-aigialeias",
+ "name": {
+  "local": "Πλαγιές Αιγιαλείας",
+  "translit": "Plagies Aigialeias"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1563",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1563 — Πλαγιές Αιγιαλείας",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7323"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "mavrodaphni",
+   "cabernet-franc",
+   "sauvignon-blanc",
+   "merlot-noir",
+   "riesling-weiss",
+   "chardonnay-blanc",
+   "robola",
+   "syrah",
+   "lagorthi",
+   "malagouzia"
+  ],
+  "unresolved": [
+   {
+    "name": "Sideritis",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Volitsa Mavri",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Kalavritino Mavro",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Chondromavro Kalavriton",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Psilomavro Kalavryton",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1563",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1563_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1563",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1563_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-plagies-aigialeias.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.08111,
+   38.25056
+  ],
+  "bbox": [
+   21.90888,
+   38.1153,
+   22.25334,
+   38.38582
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR232 Achaia). The demarcated area lies within them and can be smaller. The pin stands on Aigio, the main town of Aigialeia.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Aigio",
+    "title": "Aigio",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1563",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1563_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry white, red and rosé wines. There are also semi-sparkling white wines.\n\nDry white: at least 11% alcohol and up to 9 g/L of sugar. Dry red: at least 11.5% alcohol and up to 9 g/L of sugar. Dry rosé: at least 11% alcohol.\n\nThe grapes must give a natural alcohol of 10.5 to 11%, depending on the wine. Total acidity is 3.5 to 7.5 g/L or 3.5 to 7 g/L, volatile acidity at most 1.08 or 1.2 g/L and total sulphur dioxide at most 150 or 200 mg/L, depending on the wine.",
+   "original": "Οίνος λευκός , ερυθρός και ερυθρωπός ξηρός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος Ερυθρός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,5 % Vol -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3,5 -Μέγιστη 7,0 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1,2 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 150 mg/L 3.Οίνος Ερυθρωπός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1563",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1563_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Aigialeia is a vast vineyard of hills and mountains, cut by the deep gorges of rivers that run to the Gulf of Corinth. The slopes face north to north-east, which spares the vines too much sun and catches the cool summer winds.\n\nThe climate is Mediterranean. Up to 270 m winters are mild, with a mean low of 2.9°C in January, the coldest month. From there up to 800 m winters are cold, with a mean low of 0°C.\n\nVines grow from 300 to 850 m and have done so without a break since antiquity. Pausanias wrote in the 2nd century AD that the land is well suited to planting vines. Under Ottoman rule the monastery of Mega Spilaio kept winemaking alive in its cellars. Old Greek grapes such as Roditis and Lagorthi grow beside Chardonnay and Cabernet Sauvignon.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. ο «ες φυτείαν αμπέλων εστίν επιτήδεια» γράφει ο περιηγητής Παυσανίας τον 2 μ.Χ. αιώνα για τις πλαγιές της Αιγιάλειας, βορεινές πλαγιές -μπαλκόνια πάνω από τον Κορινθιακό κόλπο, ως τις παρυφές των Καλαβρύτων. Τα αμπέλι καλλιεργείται εδώ σε υψόμετρο 300-850μ., με αδιάσπαστη συνέχεια από την αρχαιότητα μέχρι τις μέρες μας, από ντόπιους αμπελουργούς με ξεχωριστή γνώση και πειθαρχία ποιότητας. Εδώ υπάρχει το Μέγα Σπήλαιο, το μοναστήρι που τα χρόνια της Τουρκοκρατίας κράτησε ζωντανή την τέχνη της οινοποίησης στις υπόγειες κάβες του με τα πελώρια κρασοβάρελα! Εδώ καλλιεργούνται παλιές ελληνικές ποικιλίες όπως ο Ροδίτης και το Λαγόρθι ενώ φυτεύονται και οι καλλίτερες διεθνείς (Chardonnay, Cabernet Sauvignon κ.α.) Τέλος εδώ δραστηριοποιούνται οινοποιεία γνωστά είτε για την εξαιρετική τους ποιότητα (ΟΙΝΟΦΟΡΟΣ-ΑΣΠΡΟΛΙΘΙ) είτε για τις εξαγωγικές τους επιδόσεις (CAVINO) είτε για τας βιολογικά τους προϊόντα (ΤΕΤΡΑΜΥΘΟΣ). Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Η Αιγιάλεια είναι ένας ημιορεινός και ορεινός απέραντος αμπελότοπος ο οποίος διαιρείται σε επιμέρους αμπελοτόπια από Η Αιγιάλεια είναι ένας ημιορεινός και ορεινός απέραντος αμπελότοπος ο οποίος διαιρείται σε επιμέρους αμπελοτόπια από βαθιές χαράδρες που έχουν διαμορφώσει οι ποταμοί -χείμαρροι που εκβάλουν τα νερά της ορεινής Πελοποννήσου στον Κορινθιακό κόλπο (Φοίνικας – Μεγανίτης – Σελινούς -Κερυνίτης -Βουραϊκος – Κριός -Κράθις). Η βορεινή – βορειοανατολική έκθεση των πλαγιών της Αιγιάλειας είναι επιθυμητό χαρακτηριστικό για τους Μεσογειακούς αμπελώνες γιατί έτσι αποφεύγουν την υπερβολική επίδραση του ήλιου και αξιοποιούν τα δροσερά μελτέμια του καλοκαιριού. Το γενικότερο μεσογειακό κλίμα της περιοχής χαρακτηρίζεται ως το υψόμετρο των 270μ. ύφυγρο με ήπιο χειμώνα (μέση ο ελάχιστη θερμοκρασία του ψυχρότερου Ιανουαρίου 2,9 C) ενώ στην συνέχεια ως τα 800μ. υψόμετρο ως υγρό με ψυχρό ο χειμώνα (αντίστοιχη μέση ελάχιστη θερμοκρασία του ψυχρότερου Ιανουαρίου 0 C) Τα παραπάνω στοιχεία είναι αποτελέσματα των γεωμορφολογικών συνθηκών της περιοχής που έχουν να κάνουν με το υψηλό μέσο υψόμετρο της Β.Α. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1563",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1563_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Sideritis",
+     "Volitsa Mavri",
+     "Kalavritino Mavro",
+     "Chondromavro Kalavriton",
+     "Psilomavro Kalavryton"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Semi-sparkling wine"
+  ],
+  "colours_words": "Οίνος λευκός , ερυθρός και ερυθρωπός ξηρός | Οίνος λευκός , ερυθρός και ερυθρωπός ξηρός | Οίνος λευκός , ερυθρός και ερυθρωπός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11317",
+   "title": "Single document PGI-GR-A1563",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

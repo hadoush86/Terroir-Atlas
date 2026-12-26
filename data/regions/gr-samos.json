@@ -1,0 +1,197 @@
+{
+ "id": "gr-samos",
+ "name": {
+  "local": "Σάμος",
+  "translit": "Samos"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GR-A1564",
+  "status": "registered",
+  "year_created": {
+   "value": 1970,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://winesofgreece.org/pdo/pdo-samos/",
+     "title": "PDO Samos (ΠΟΠ Σάμος)",
+     "publisher": "Wines of Greece (National Interprofessional Organization of Vine and Wine, EDOAO)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "PDO Samos was established in 1970 (Wines of Greece). The EU register dates its protection from 11 June 1981."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GR-A1564 — Σάμος",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8113"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "hierarchy",
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-samos.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   26.88782,
+   37.72457
+  ],
+  "bbox": [
+   26.62709,
+   37.62396,
+   27.06853,
+   37.81296
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-blancs"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "muscat-a-petits-grains-blancs": "Moschato Aspro"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected. The dataset's hl/ha figure (95.37) is left out because its hl/ha and kg/ha cannot both be right"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Our stored copy of this text lost most of its letters. This summary comes from the full product specification for Samos in the EU register.\n\nAll Samos wines are sweet and made only from Muscat Blanc. There are four kinds.\n\nVin doux naturel and vin doux naturel grand cru are fortified while they ferment, with 5 to 10% of wine alcohol. The grapes need at least 14% natural alcohol, or 14.8% for grand cru, which comes from selected vineyards.\n\nVin doux is fortified before fermentation, from grapes of at least 13%. These three wines hold 15 to 22% alcohol and at least 17.5% in total. Volatile acidity is at most 1.08 g/L and total sulphur dioxide at most 200 mg/L.\n\nVin naturellement doux comes from grapes partly dried in sun or shade, with nothing added. It has at least 12% alcohol, 17.6% in total and 5.5 g/L of total acidity, with up to 1.6 g/L of volatile acidity and 400 mg/L of sulphur dioxide.\n\nGrand cru is straw yellow with green glints and smells of flowers, rose, banana, honey and fig. Vin doux is golden, with flowers, fruit, honey and banana. Naturellement doux is gold with brown glints, with flowers, spice, dried fruit, nuts and honey. All are sweet but balanced by acidity.\n\nA hectare may give at most 10,000 kg of grapes, or 5,300 kg for grand cru. Vines are bush-trained, pruned short, over three years old and not irrigated.",
+   "original": "Οίνος Γλυκύς Φυσικός Συνοπτική κειμενική περιγραφή : : , , : . , . . Γενικά αναλυτικά χαρακτηριστικά Μέγιστος ολικός αλκοολικός τίτλος (σε % vol): Ελάχιστος αποκτημένος 15,0 αλκοολικός τίτλος (σε % vol): Ελάχιστη ολική οξύτητα: 4,0 , Μέγιστη πτητική οξύτητα 30 (σε χιλιοστοϊσοδύναμα ανά λίτρο): Μέγιστος ολικός θειώδης 200 ανυδρίτης (σε χιλιοστόγραμμα ανά λίτρο): Οίνος Γλυκύς Συνοπτική κειμενική περιγραφή : . : , , , ν. : . . . . Γενικά αναλυτικά χαρακτηριστικά Μέγιστος ολικός αλκοολικός τίτλος (σε % vol): Ελάχιστος αποκτημένος 15,0 αλκοολικός τίτλος (σε % vol): Ελάχιστη ολική οξύτητα: 3,5 Μέγιστη πτητική οξύτητα 30 (σε χιλιοστοϊσοδύναμα ανά λίτρο): Μέγιστος ολικός θειώδης 200 ανυδρίτης (σε χιλιοστόγραμμα ανά λίτρο): Οίνος Γλυκύς Φυσικός από διαλεχτούς αμπελώνες Συνοπτική κειμενική περιγραφή : . : , , , , .. :, . . . . Γενικά αναλυτικά χαρακτηριστικά Μέγιστος ολικός αλκοολικός τίτλος (σε % vol): Ελάχιστος αποκτημένος 15,0 αλκοολικός τίτλος (σε % vol): Ελάχιστη ολική οξύτητα: 4,0 , Μέγιστη πτητική οξύτητα 30 (σε χιλιοστοϊσοδύναμα ανά λίτρο): Μέγιστος ολικός θειώδης 200 ανυδρίτης (σε χιλιοστόγραμμα ανά λίτρο): Οίνος Φυσικώς Γλυκύς Συνοπτική κειμενική περιγραφή : . : , , , , . : , . . . …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1564",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1564_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Our stored copy of this text lost most of its letters. This summary comes from the full product specification for Samos in the EU register.\n\nThe vineyards cover the slopes of Mount Ampelos and the foot of Mount Kerketeas, from sea level up to 900 m. They stand on terraces held by dry stone walls and are not irrigated. The soil is mostly schist, stony, moderately fertile and well drained.\n\nVines were grown on Samos before the 1st millennium BC, and coins of the 5th century BC show wine jars and bunches of grapes. Muscat is recorded from the 16th century, and by the middle of the 17th its fragrant wine was one of the main goods traded. In 1702 a French traveller put output at 3,000 barrels.\n\nSamos wines won medals in London in 1862, Paris in 1867, Vienna in 1873 and Athens in 1875. Around 1865 the island's ruler sent growers to train in France and invited French experts, and fortified sweet wines began.\n\nThe union of cooperatives was founded in 1934 by 25 local cooperatives and speaks for all growers. It makes the wine in two wineries, at Malagari and Karlovasi. About 80% of the wine is exported, half of the total to France.",
+   "original": "Οίνος γλυκύς φυσικός (Vin doux Naturel) 1 .. . 18 . 80% , 70000HL. 900 . . , , . . . Οίνος γλυκύς φυσικός από διαλεχτούς αμπελώνες (Vin doux Naturel-Grand Cru) 1 .. . 18 . 80% , 70000HL. 900 . . , , . . . Οίνος γλυκύς (Vin doux) 1 .. . 18 . 80% , 70000HL. 900 . . , , . . . Οίνος φυσικώς γλυκύς (Vin Νaturellement Doux) 1 .. . 18 . 80% , 70000HL. 900 . . , , . . .",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1564",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1564_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Sweet Muscat wines from the stone-terraced mountain slopes of Samos in the eastern Aegean are Greece’s best-known dessert wines abroad. The PDO Samos zone was established in 1970, and Samos is the only Greek Muscat PDO where the island name alone stands for the designation without requiring the word Muscat. Under a special local wine-management system, the Union of Vinicultural Cooperatives of Samos (EOSS) was the sole PDO producer until 2016; since 2016 both cooperative and private wineries have been active.",
+  "key_dates": [
+   {
+    "year": 1970,
+    "event": "PDO Samos production zone established"
+   },
+   {
+    "year": 1981,
+    "event": "EU wine register dates PDO Samos protection from 11 June"
+   },
+   {
+    "year": 2016,
+    "event": "Private wineries permitted to produce PDO Samos alongside EOSS"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://winesofgreece.org/pdo/pdo-samos/",
+    "title": "PDO Samos (ΠΟΠ Σάμος)",
+    "publisher": "Wines of Greece (National Interprofessional Organization of Vine and Wine, EDOAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://winesofgreece.org/articles/samos/",
+    "title": "Samos (regional article)",
+    "publisher": "Wines of Greece (National Interprofessional Organization of Vine and Wine, EDOAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ }
+}

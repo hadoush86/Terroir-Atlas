@@ -1,0 +1,112 @@
+{
+ "id": "it-casauria",
+ "name": {
+  "local": "Casauria"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-02972",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2025-11-11",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-02972 — Casauria",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 21268"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "unresolved": [],
+  "principal": [
+   "montepulciano"
+  ],
+  "permitted": [
+   "montepulciano"
+  ],
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica La Denominazione di Origine Controllata e Garantita “Casauria” è riservata al vino ottenuto dalle uve provenienti da vigneti che nell'ambito aziendale risultano composti dal vitigno Montepulciano almeno per un minimo del 90%; possono concorrere alla produzione di detto vino le uve di altri vitigni a bacca nera non aromatici, idonei alla coltivazione nella regione Abruzzo, fino ad un massimo del 10%.",
+   "lang": "it"
+  },
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. Article 2 names Montepulciano, at least 90%. It also allows other varieties authorised for cultivation in Abruzzo in a minor share, which are not listed here. Main grape as article 2 names it.",
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   13.917,
+   42.217
+  ],
+  "bbox": [
+   13.797,
+   42.097,
+   14.037,
+   42.337
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tocco_da_Casauria",
+    "title": "Tocco da Casauria",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at Tocco da Casauria. Position approximate, no defined boundary in the data."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2025-11-11; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

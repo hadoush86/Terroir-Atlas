@@ -1,0 +1,180 @@
+{
+ "id": "fr-haute-vallee-de-l-aude",
+ "name": {
+  "local": "Haute Vallée de l'Aude"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1126",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1126 — Haute Vallée de l'Aude",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3044"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cot",
+   "viognier",
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "sauvignon-blanc",
+   "syrah",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir",
+   "cabernet-franc",
+   "pinot-gris",
+   "pinot-blanc",
+   "pinot-meunier"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1126",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1126_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1126",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1126_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-haute-vallee-de-l-aude.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   2.51233,
+   43.05455
+  ],
+  "bbox": [
+   1.68842,
+   42.6489,
+   3.24056,
+   43.46011
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR811 Aude). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1126",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1126_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Haute Vallée de l'Aude covers still red, rosé, “gris” and white wines. Actual alcohol is at least 11%. Limits for total alcohol, total acidity, volatile acidity and sulphur dioxide are those of EU law.\n\nAbove all, the wines have intense fresh fruit and a pleasant liveliness. Reds are usually bright in colour. Short time on the skins gives strong fruit. Longer time gives spice and a powerful frame, and these wines often age in wood. Rosés, gris and whites are led by freshness, which brings out fruit or flowers and makes them long.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Haute Vallée de l’Aude» est réservée aux vins tranquilles rouges, rosés, gris et blancs. Les vins bénéficiant de l’indication géographique protégée « Haute Vallée de l’Aude» présentent un titre alcoométrique volumique acquis minimum de 11%. Les teneurs(minimum ou maximum) en titre alcoométrique volumique total, acidité totale,acidité volatile et anhydrique sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins produits sont avant tout caractérisés par une expression aromatique intense sur des tonalités de fruits frais et une agréable vivacité en bouche. Les vins rouges bénéficient généralement d’une couleur vive, avec selon les techniques de vinification, des notes fruitées intenses pour les cuvaisons courtes et un caractère épicé et une structure puissante pour les cuvaisons plus longues, fréquemment élevées sous bois. Les vins rosés, gris et blancs, s’expriment en général avec un équilibre marqué par la fraîcheur qui met en exergue le caractère fruité ou floral de ces vins et leur apporte beaucoup de longueur en bouche.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1126",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1126_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The river Aude rises in the Pyrenees nearby, crosses the vineyard and gives it its name. The area is a wide oval bowl around Limoux. The foothills of the Pyrenees close it to the south, with the Pic de Bugarach at 1230 m, the hills of Chalabre and the Razès to the west and the Corbières to the east. It opens a little to the north, towards Carcassonne.\n\nThe rise of the Pyrenees broke up the rock and made it very varied. Most soils are a mix of sand, gravel and clay from soft sediment, worn thin high on the slopes. In the south some are on limestone and very red clay. Others are old river terraces, with pebbles left bare.\n\nMediterranean and oceanic air meet here, and height sharpens the effect. The sunniest vines reach 500 m. Rain is around 750 mm a year, west winds blow, spring comes late and September is cool. Grapes ripen late, so the choice of variety matters a great deal.\n\nVines around Limoux are named in a deed of 931. Custom soon set firm rules, the best known being the “ban de vendange”, which opened the harvest.",
+   "original": "Informations détaillées sur la zone géographique: C’est la rivière Aude, qui traverse le vignoble et dont la source jaillit dans le massif pyrénéen voisin, qui a donné son identité à l’Indication Géographique Protégée Haute Vallée de l’Aude. La zone géographique de production se présente comme un vaste cirque ovale autour de Limoux, le long de la vallée de l’Aude, dans son axe sud/nord, et de ses affluents. Ce vignoble du sud de la France, blotti au sud sur les contreforts des Pyrénées audoises culminant à 1230 m au Pic de Bugarach, est fermé à l’ouest par les monts de Chalabre et du Razès, à l’est par les Corbières et s’entrouvre au nord sur le Carcassonnais par la vallée de l’Aude. La géologie a un caractère complexe, mouvementé et très compartimenté lié à l’orogénèse des Pyrénées. La nature des roches-mères, dont la variété est liée à la surrection des Pyrénées, forme des sols très favorables à la vigne qui a été implantée sur trois ensembles de sols principaux : -Les sols formés sur molasse, d’origine détritique, hétérogènes (sables, graviers, argiles) et érodés sur le haut des versants ; ils représentent l’essentiel des sols de l’appellation. -Les sols formés sur calcaire et argiles du Sparnacien (base de l’Eocène), caractérisés par une forte teneur en argile rouge ; ils sont présents surtout au sud de l’aire. -Les sols formés sur alluvions anciennes : zones de terrasses où les limons décapés laissant apparaître des galets et qui se situent en position de plateau par rapport aux vallées actuelles. L’originalité climatique de cette zone géographique réside dans la combinaison de 2 influences climatiques majeures : le climat méditerranéen et le climat océanique, accentuée par le gradient altitudinal. Avec des vignes à une altitude atteignant 500 mètres sur les expositions les plus ensoleillées, des précipitations de l’ordre de 750 millimètres par an, ce secteur balayé par les vents d’ouest se caractérise par un printemps tardif et un mois de septembre frais. La maturité y est tardive et le choix des cépages devient déterminant. Informations détaillées sur le produit: Les origines du vignoble limouxin sont très anciennes puisque des vignes sont déjà mentionnées sur ce terroir dans un acte de 931. Même si la vigne n’occupe qu’une modeste seconde place en superficie, loin derrière les superficies céréalières, sa culture est rapidement soumise à des règles bien définies, établies par le droit coutumier, dont la plus connue est sans doute celle du ban de vendange qui marque le début de la récolte des raisins. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1126",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1126_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1978-03-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles rouges, rosés, gris et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1126",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

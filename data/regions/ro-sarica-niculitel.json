@@ -1,0 +1,230 @@
+{
+ "id": "ro-sarica-niculitel",
+ "name": {
+  "local": "Sarica Niculiţel"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A1575",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A1575 — Sarica Niculiţel",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8085"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-sarica-niculitel.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   28.65087,
+   45.20845
+  ],
+  "bbox": [
+   28.05,
+   44.97606,
+   28.91299,
+   45.44126
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "feteasca-alba",
+   "feteasca-regala",
+   "merlot-noir",
+   "muscat-ottonel",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "rkatsiteli",
+   "sauvignon-blanc",
+   "syrah",
+   "welschriesling",
+   "blaufraenkisch",
+   "feteasca-neagra"
+  ],
+  "unresolved": [
+   {
+    "name": "Băbească Neagră",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "feteasca-alba": "Fetească Albă",
+   "feteasca-regala": "Fetească Regală",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muscat Ottonel",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling de Rhin",
+   "welschriesling": "Riesling Italian",
+   "rkatsiteli": "Rkatiteli",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "blaufraenkisch": "Burgund Mare",
+   "feteasca-neagra": "Fetească Neagră"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-RO-A1575",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-RO-A1575_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 82.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 3330.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Sarica Niculițel makes white and red wines. The wines need at least 11% alcohol, 4.5 g/L of total acidity and extract without sugar of 18.5 g/L in whites and 22 g/L in reds.\n\nVolatile acidity is at most 18 meq/L (1.08 g/L) in whites and rosés and 20 meq/L (1.2 g/L) in reds. Total sulphur dioxide is at most 150 mg/L in dry reds and 200 mg/L in dry whites and rosés. From 5 g/L of sugar upwards the ceilings are 200 and 250 mg/L.\n\nMuscat Ottonel: Greenish white to straw yellow, with the floral muscat aroma typical of the grape and the area. Attractive and pleasant.\n\nFetească albă: Greenish white to golden yellow, smelling of ripe grapes. Round, velvety and full-bodied, with an excellent balance of sugar, alcohol and acidity.\n\nFetească regală: Greenish white to greenish yellow. Fresh and floral, with aromas of wild flowers. Fruity and savoury.\n\nSauvignon: Greenish white to straw yellow, smelling of elderflower and vine flowers. Fine and complex.\n\nAligoté: Greenish yellow to straw yellow. Neutral on the nose, sometimes with a fermentation aroma. The taste is neutral, or of green apricots, or earthy in a pleasant way.\n\nRiesling italian: Greenish white to straw yellow. Neutral on the nose, sometimes with a fermentation aroma, and neutral or with a taste of green fruit.\n\nRhine Riesling: Straw yellow with a greenish tint. A fine, neutral nose, sometimes with a fermentation aroma. Full, slightly tart, lively and fruity.\n\nChardonnay: Greenish yellow to straw yellow. Hay and fresh butter on the nose, and fresh butter again in a savoury, lasting taste.\n\nPinot gris: Greenish yellow to golden yellow, with no colour from the grape skins. An aroma of wild flowers. Full and smooth, from dry to sweet, supported by its acidity.\n\nRkatsiteli: Greenish white to straw yellow. A slightly floral aroma, stronger after a short time on the skins. Lively from its high acidity, which helps wines with some sugar left.\n\nMerlot: Deep red with violet tints when young, intense ruby after two years, then brick tints with age. An aroma of overripe fruit. Full-bodied and velvety, recalling overripe sour cherries.\n\nCabernet Sauvignon: Deep red with violet tints when young, intense ruby after two years, then brick tints with age. Aromas range from herbaceous to hot pepper. Full-bodied and rich in extract, sometimes astringent and herbaceous.\n\nCabernet franc: Deep red with violet tints when young, intense ruby after two years, then brick tints with age. A hot-pepper aroma, sometimes floral. Velvety, less herbaceous and less astringent.\n\nPinot noir: Ruby red and neutral in aroma. Fine, ample, round and soft.\n\nBurgund mare: Dark red, with violet tints when young and brick tints after two years. An aroma of ripe forest fruit. Balanced, substantial and velvety, without astringency.\n\nBăbească neagră: Ruby red. Neutral on the nose, with a slight floral hint. Balanced, easy to drink and not too alcoholic, with modest extract.\n\nSyrah: Bright red or ruby red. Pepper and overripe red fruit on the nose. Delicate, supple and slightly spicy.",
+   "original": "Caracteristici analitice şi organoleptice Caracteristici analitice: -tărie alcoolică dobândită: minim 11 % vol.; -aciditate totală (acid tartric): minim 4,5 g/l; -aciditate volatilă: 18 miliechivalenţi/litru sau 1,08 g/l exprimat în acid acetic pentru vinurile albe şi roze şi 20 miliechivalenţi/litru sau 1,2 g/l exprimat în acid acetic, pentru vinurile roşii, -extract sec nereducător: minim 18,5 g/l pentru vinuri albe şi 22 g/l pentru vinuri roşii -zaharuri totale exprimate prin suma glucoză+fructoză, g/l: în funcţie de tipul vinului; -dioxid de sulf total, maxim : -150 mg/l pentru vinuri roşii seci; -200 mg/l pentru vinuri albe şi roze seci; -250 mg/l pentru vinurile albe al căror conţinut în zaharuri totale exprimate prin suma glucoză + fructoză este mai mare sau egal cu 5 g/l; -200 mg/l pentru vinurile roşii al caror conţinut în zaharuri totale exprimate prin suma glucoză + fructoză este mai mare sau egal cu 5 g/l; Caracteristici organoleptice: Muscat Ottonel Aspect : Limpede cristal, Culoare : de la alb-verzui până la galben-pai, Mirosul şi aroma sunt imprimate mai ales de alcoolul terpenic denumit linalol, sunt specifice soiului şi arealului de provenienţă, fără miros străin, Gust : atrăgător, plăcut, în corelare cu aroma specifică, de vin sănătos, specific soiului, ariei de provenienţă, fără gust străin. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A1575",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A1575_sd0.txt. Summed up in English for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The vineyards are in Tulcea county, in the north of Dobrogea, in natural amphitheatres at 50 to 200 m by the Măcin mountains. Most slopes face north, except at Valea Teilor, Carcaliu and Cerna. Loess covers granite, basalt and other old hard rocks. Soils are well-drained black earths (chernozems) with a pH of 8.0 to 8.2.\n\nThe yearly average is just over 10°C, with about 440 mm of rain. Hot summers and cold winters are softened by the Danube and its delta, and by the forests to the south.\n\nVines have grown here longer than anywhere else in Dobrogea, near Roman forts of the 2nd century such as Noviodunum and Troesmis.",
+   "original": "Legătura cu aria geografică Detalii privind zona geografică: Descrierea factorilor naturali care contribuie la legătură Arealul aferent DOC Sarica Niculiţel se află în unitatea morfostructurală Dobrogea de nord, unde roca principală pe seama căreia s-au format solurile din zonă este loesul. Solul are însuşiri fizico-chimice foarte bune, cu permeabilitate, porozitate şi textură medie, lutonisipoasă, şi drenaj foarte bun, încât apa nu bălteşte decât pentru scurt timp. Solurile predominante sunt din clasa Cernoziomuri, cu caracteristici de sol slab tasat, cu reacţie alcalină, pH = 8,0 – 8,2, cu carbonat de calciu moderat, aprovizionat cu NPK, cu o clasă de pretabilitate III, ce indică condiţii foarte bune pentru cultura viţei de vie. Temperatura medie anuală este cu puţin peste 10 grade Celsius iar precipitaţiile anuale sunt de aprox. 440 mm. Clima este continental excesivă, cu precipitaţii reduse (sub 400 mm/an), cu veri călduroase, ierni reci, însă vecinătatea cu Dunărea si Delta Dunării la nord, cu pădurile întinse de la sud, coroborată cu expunerea preponderant Nordică a arealului, atenuează efectele caniculei din timpul verii (excepţii la expunerea nordică o constiutie plantaţiile de la Valea Teilor, Carcaliu şi Cerna). Podgoria Sarica Niculiţel este cea mai veche podgorie a Dobrogei, localizată în judeţul Tulcea (Dobrogea de nord), o zonă cu un pitoresc aparte ce-şi întinde trecutul dincolo de perioada colonizării romane (în nordul Dobrogei romanii s-au instalat temeinic în acele vremuri, încă din secolul II, construindu-şi o serie de castre pentru apărarea imperiului de atacurile populaţiilor barbare, mărturie stând castrele Arrubium (localitatea Măcin), Noviodunum (Isaccea), Aegesius (Tulcea), Troesmis (Turcoaia), etc. Ca localizare, viticultura din acest areal este organizată în jurul dealurilor Niculiţelului şi Munţilor Măcin, resturi ale vechiului lanţ muntos Hercinic. În unele locuri, Isaccea sau Somova, viile sunt foarte aproape de lacurile riverane Dunării. Viile podgoriei sunt amplasate pe terenuri cu altitudini cuprinse între 50 şi 200 metri, formând amfiteatre largi, cu deschideri către valea Dunării. Viticultura din acest areal este organizată în jurul dealurilor Niculiţelului şi Munţilor Măcin -resturi ale vechiului lanţ muntos hercinic-cel mai vechi lanţ muntos din Europa. Fundamentul este format din: roci cristaline cutate prehercinic, roci magmatice (granite şi bazalte) şi roci sedimentare. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A1575",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A1575_sd0.txt. Summed up in English for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Băbească Neagră"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "D.O.C.-C.T."
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "vinuri roşii: Băbească neagră"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

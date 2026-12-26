@@ -1,0 +1,198 @@
+{
+ "id": "fr-cour-cheverny",
+ "name": {
+  "local": "Cour-Cheverny"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0304",
+  "status": "registered",
+  "year_created": {
+   "value": 1993,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3117",
+     "title": "Cahier des charges (PDO-FR-A0304, eAmbrosia attachment 3117)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 24 mars 1993 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1200 of 26 septembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3117",
+     "title": "Cahier des charges (PDO-FR-A0304, eAmbrosia attachment 3117)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0304 — Cour-Cheverny",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1282"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cour-cheverny.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   1.44689,
+   47.52875
+  ],
+  "bbox": [
+   1.33994,
+   47.4587,
+   1.51586,
+   47.64876
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "romorantin"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "romorantin": "Romorantin"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0304",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0304_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 72.0,
+   "min_planting_density_vines_ha": 4500.0,
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 60.0,
+     "ceiling_hl_ha": 72.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3117",
+    "title": "Cahier des charges (PDO-FR-A0304, eAmbrosia attachment 3117)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 26 septembre 2011; later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Cour-Cheverny covers still white wines. Natural alcohol is at least 10%, and total alcohol at most 12.5% if the must is enriched. Bottled dry wines hold at most 8 g/L of sugar, and their total acidity, as tartaric acid, is no more than 2 g/L below it. Limits for total acidity, volatile acidity and total sulphur dioxide are those of EU law.\n\nThe wines are full of life when young, often with citrus, yellow fruit or white flowers, and sometimes rhubarb, spice or menthol. Time shows them best. After a few years they often have honey, lemon, wax or prune, with some gentle notes of oxidation typical of Romorantin. Wines with some sugar are usually more complex and keep longer.",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles blancs. Les vins présentent un titre alcoométrique volumique naturel minimum de 10 %. Les vins secs présentent, après conditionnement, une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 8 grammes par litre et une teneur en acidité totale, exprimée en gramme d’acide tartrique par litre, qui n’est pas inférieure de plus de 2 grammes par litre à la teneur en sucres fermentescibles (glucose + fructose). Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5 %. Les teneurs en acidité volatile, acidité totale et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins sont des vins blancs tranquilles plein de vivacité dans leur jeunesse. Leur nez exprime souvent des arômes d'agrumes, de fruits à chair jaune ou de fleurs blanches. On peut parfois y déceler des notes de rhubarbe, d'épices ou de menthol. Leur originalité s'exprime cependant pleinement avec le temps, et quelques années de garde révèlent souvent des arômes de miel, de citron, de cire ou de pruneau, ainsi que quelques notes douces d'oxydation, caractéristiques du cépage romorantin B. Lorsqu'ils présentent des sucres fermentescibles, leur complexité et leur potentiel de garde sont en général encore plus importants.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0304",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0304_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The area is on the left bank of the Loire, from the river south to Cheverny and Cour-Cheverny. The forest of Russy borders it to the north-west, and the woods of the Grande Sologne to the east and south, with Chambord and the forest of Cheverny. Away from the river, vines stand in clearings among the woods.\n\nIt is a gently rolling plateau drained by the Cosson and the Beuvron. Soils are sand to sandy clay over clay, from the Sologne, or brown soils on Beauce limestone. High river terraces and blown sand cover some places.\n\nThe climate is oceanic but more continental than further down the Loire. It has 25 to 50 mm less rain a year and is clearly cooler while the vines grow: 0.5 to 1°C less on average and 1°C less at the lowest.\n\nKing François I is said to have brought 80,000 vines of a white grape from Burgundy to his home at Romorantin in 1519. That town, about forty kilometres to the south-east, gave the grape its name. Recent genetic studies show that it is a cross of Gouais and Pinot Noir, like Aligoté, Auxerrois, Chardonnay, Gamay and Melon, so an origin in Burgundy is very likely.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien Située en rive gauche de la Loire, la zone géographique s'étend entre les bords du fleuve, au nord, et les communes de Cherverny et Cour-Cheverny, au sud. Elle est limitée, au nord-ouest, par la Loire et la forêt de Russy, et à l'est et au sud, par la Grande Sologne (en particulier les boisements continus du parc de Chambord et de la forêt de Cheverny). La forêt est très importante au sein de la zone géographique, et lorsqu'il n'est pas à proximité de la Loire, le vignoble est au coeur de clairières, entre les nombreux massifs boisés de plus ou moins grande taille. La zone géographique repose sur un plateau assez mollement ondulé, drainé, d'est en ouest, par les deux affluents de la Loire que sont le Cosson et le Beuvron et quelques-uns de leurs affluents. Le substratum géologique est essentiellement constitué par les formations argilo-siliceuses sénoniennes, surmontées par les calcaires de Beauce (Aquitanien), eux-mêmes recouverts par les formations argilo-sableuses de Sologne (Burdigalien). L'ensemble est, par endroits, recouvert de hautes terrasses de la Loire et de sables éoliens. Les parcelles précisément délimitées pour la récolte des raisins présentent : -des sols à dominante texturale sableuse à argilo-sableuse, reposant en profondeur sur un horizon argileux (formations de Sologne) -des sols bruns calcaires à bruns calciques (calcaires de Beauce). Le climat, océanique dégradé, présente une nuance continentale un peu plus marquée que celui des appellations d’origine contrôlées ligériennes tourangelles en aval : un peu plus sec (25 millimètres à 50 millimètres de précipitations annuelles en moins), et sensiblement plus frais (sur la période végétative, les températures moyennes sont inférieures de 0,5°C à 1°C, et les minimales sont inférieures de 1°C). Ce climat est sous l'influence locale des massifs boisés et des vallées du Beuvron, du Cosson et de leurs petits affluents. b) -Description des facteurs humains contribuant au lien FRANÇOIS Ier aurait introduit, en 1519, 80 000 plants d'un cépage blanc provenant de Bourgogne dans sa résidence de Romorantin. Cette ville, située à une quarantaine de kilomètres au sud-est de Cour-Cheverny, a ensuite donné son nom au cépage. Des études génétiques récentes montrent que ce cépage est issu d'un croisement entre les cépages gouais B et pinot noir N, comme d'autres cépages bourguignons (aligoté B, auxerrois B, chardonnay B, gamay N et melon B), rendant très plausible son origine bourguignonne. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0304",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0304_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ }
+}

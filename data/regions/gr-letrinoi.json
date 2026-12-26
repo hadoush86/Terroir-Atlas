@@ -1,0 +1,188 @@
+{
+ "id": "gr-letrinoi",
+ "name": {
+  "local": "Λετρίνοι",
+  "translit": "Letrinoi"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0421",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0421 — Λετρίνοι",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5501"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "mavrodaphni",
+   "merlot-noir",
+   "syrah"
+  ],
+  "unresolved": [
+   {
+    "name": "Refosco",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0421",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0421_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0421",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0421_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-letrinoi.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.433,
+   37.667
+  ],
+  "bbox": [
+   21.2963,
+   37.55879,
+   21.5697,
+   37.77521
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR233 Ileia). The demarcated area lies within them and can be smaller. The pin stands on Pyrgos, the town the official text identifies with ancient Letrinoi.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pyrgos,_Elis",
+    "title": "Pyrgos, Elis",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0421",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0421_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry red wine.\n\nDry red: at least 12% alcohol and up to 9 g/L of sugar.\n\nThe grapes must give a natural alcohol of at least 11%. Total acidity is 3.5 to 7 g/L, volatile acidity at most 1.2 g/L and total sulphur dioxide at most 150 mg/L.\n\nThe dry red smells of red fruit with notes of chocolate or coffee, and of vanilla and cinnamon when aged in oak. It has medium body, balance, and full but soft tannins.",
+   "original": "Οίνος Ερυθρός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 12,0 % Vol -Ολικός αλκοολικός τίτλος: Ελάχιστος 12,0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3,5 -Μέγιστη 7,0 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1,2 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου:150 mg/L *όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Βαθύ κόκκινο χρώμα. Αρώματα κόκκινων φρούτων με νότες σοκολάτας, ή καφέ μαζί με (στην περίπτωση ωρίμανσης σε βαρέλι) αρώματα βανίλιας και κανέλλας από το ξύλο. Μέσο σώμα, ισορροπημένο, με γεμάτες αλλά μαλακές τανίνες.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0421",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0421_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "Letrinoi was the first name recognised for wines of Elis, in 1993. It is tied to an area of vines and currants around the town of Pyrgos, the ancient Letrinoi.\n\nThe Italian red grape Refosco was first brought to Greece here in 1870, by the Mercouri estate, and spread from there. At first Refosco and Mavrodafni, the other historic red of the area, were the only grapes allowed.\n\nSeveral ancient wine presses have been dug up, one of them a fine example at ancient Olympia. In the late 19th and early 20th centuries part of the wine was exported to Central Europe and France.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η ονομασία ΠΓΕ «Λετρίνοι» (πρ. Τ.Ο Λετρίνων) είναι η πρώτη που αναγνωρίσθηκε για οίνους παραγόμενους στον νομό Ηλείας. Η ονομασία συνδέεται ιστορικά αφ’ ενός με μία περιοχή έντονης αμπελοκαλλιέργειας και σταφιδοκαλλιέργειας με κέντρο την πόλη του Πύργου (= Αρχαίοι Λετρίνοι), αφ’ ετέρου δε με την για πρώτη φορά εισαγωγή στην Ελλάδα, το 1870 μέσω του Κτήματος Μερκούρη, καλλιέργεια στη συγκεκριμένη ζώνη και, στη συνέχεια, διάδοση της Ιταλικής προελεύσεως ερυθρής ποικιλίας Ρεφόσκο. Η ποικιλία αυτή, κατά την αρχική αναγνώριση της ζώνης (1993), αποτέλεσε μαζί με την άλλη ιστορική ερυθρή ποικιλία της βόρειας και δυτικής Πελοποννήσου τη Μαυροδάφνη τις μοναδικές επιτρεπόμενες ποικιλίες για την παραγωγή Τ.Ο. Λετρίνων. Αναφορές για την αμπελοκαλλιέργεια στην Ηλεία από τους χρόνους της αρχαιότητας μέχρι σήμερα υπάρχουν άφθονες. (βλ. εκτεταμένες αναφορές στα πρακτικά του Επιστημονικού Συμποσίου «Οίνον ιστορώ – Αμπελοοινική Ιστορία και Αρχαιολογία της ΒΔ Πελοποννήσου», Έκδοση της Εταιρείας Κτήμα Μερκούρη, Αθήνα 2001) Η αρχαιολογική σκαπάνη επίσης έχει αποκαλύψει και αναδείξει αρκετά αρχαία πατητήρια, μεταξύ των οποίων ένα εξαιρετικό δείγμα μέσα στον Αρχαιολογικό χώρο της Αρχ. Ολυμπίας καθώς και άλλα τεκμήρια της σημασίας που η καλλιέργεια της αμπέλου και η παραγωγή οίνου είχαν για την περιοχή σε όλη τη διάρκεια της ιστορικής της διαδρομής . (βλ. ως άνω Πρακτικά Συμποσίου «Οίνον Ιστορώ»κλπ) Στη νεώτερη εποχή, παράλληλα με την εκτεταμένη σταφιδοκαλλιέργεια, η παρουσία στην περιοχή μεγάλων οινοποιητικών μονάδων ( Εταιρεία Οίνων και Οινοπνευμάτων στον Πύργο, Οινοποιεία ΑΣΟ σε διάφορες περιοχές , Οινοποιείο του Κτήματος Μερκούρη στο Κορακοχώρι Πύργου , Δαφαράνος στην περιοχή Ζαχάρως κ.α) είχε σαν αποτέλεσμα την παραγωγή οίνων σε σημαντικές ποσότητες κυρίως ξηρών αλλά και γλυκών, με βάση τις τοπικά καλλιεργούμενες ποικιλίες Ρεφόσκο, Μαυροδάφνη, Μαυρούδια, Ροδίτη, Φιλέριακ.α. Μέρος της παραγωγής αυτής αποτέλεσε αντικείμενο εξαγωγής ου στην Κεντρική Ευρώπη, τη Γαλλία –στο τέλος του 19 και τις αρχές του 20ού αιώνα-και αλλού . Κέντρο της οινοποιητικής δραστηριότητας ήταν η πόλη και η περιοχή του Πύργου, η οποία ταυτίζεται ιστορικά με την περιοχή της αρχαίας πόλης Λετρίνοι, από όπου πήρε το όνομά της και η ζώνη ΠΓΕ. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0421",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0421_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Refosco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10523",
+   "title": "Single document PGI-GR-A0421",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

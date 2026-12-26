@@ -1,0 +1,218 @@
+{
+ "id": "fr-vin-des-allobroges",
+ "name": {
+  "local": "Vin des Allobroges"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1144",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1144 — Vin des Allobroges",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8118"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "persan",
+   "viognier",
+   "muscat-a-petits-grains-blancs",
+   "chasselas-rose",
+   "jacquere",
+   "chardonnay-blanc",
+   "altesse",
+   "aligote",
+   "gringet",
+   "chasselas-blanc",
+   "gamay-noir",
+   "gamay-teinturier-de-chaudenay",
+   "sauvignon-blanc",
+   "gamay-teinturier-de-bouze",
+   "savagnin-blanc",
+   "roussanne",
+   "roussette-d-ayze",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir",
+   "cabernet-franc",
+   "marsanne",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mondeuse-blanche",
+   "molette",
+   "etraire-de-la-dui",
+   "verdesse",
+   "veltliner-fruehrot",
+   "poulsard-noir",
+   "corbeau",
+   "gamaret"
+  ],
+  "unresolved": [
+   {
+    "name": "ArvineB",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1144",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1144_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1144",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1144_sd0.txt."
+  },
+  "spec_names": {
+   "poulsard-noir": "Mècle"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-vin-des-allobroges.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   6.12742,
+   45.78508
+  ],
+  "bbox": [
+   4.7291,
+   45.05172,
+   7.18558,
+   46.51423
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR718 Haute-Savoie, FR717 Savoie, FR711 Ain). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1144",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1144_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Vin des Allobroges covers still red, rosé and white wines, quality sparkling whites and rosés, white wines from overripe grapes and white wines from dried grapes. Still wines have at least 9% actual alcohol. Wines with at least 45 g/L of sugar (glucose and fructose) follow a special limit for volatile acidity, set by ministerial order. Bottled reds hold at most 0.4 g/L of malic acid.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Vin des Allobroges » est réservée aux vins tranquilles rouges, rosés et blancs, aux vins mousseux de qualité, blancs et rosés, aux vins de raisins surmûris blancs et aux vins de raisins passerillés blancs. a) Les vins tranquilles bénéficiant de l’indication géographique protégée « Vin des Allobroges » présentent un titre alcoométrique volumique acquis minimum de 9 % vol. b) Les vins présentant une teneur en sucres fermentescibles (glucose et fructose) supérieure ou égale à 45 grammes par litre présentent à titre dérogatoire une teneur en acidité volatile fixée par arrêté conjoint du ministre chargé de la consommation et du ministre chargé de l’agriculture. c) La teneur en acide malique des vins rouges est inférieure ou égale à 0,4 g/l au stade du conditionnement. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1144",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1144_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is a wide space between Lake Geneva and the Rhône to the north and west, the Isère to the south and the Alps to the east. It covers Savoie, Haute-Savoie and the canton of Seyssel in Ain.\n\nIt runs from the last ridges of the Jura in the west, with rounded hills of soft sandstone, to sunny slopes with more schist along the Isère, sheltered from rain and cold wind by the hills before the Alps. On the west edge of the Bauges, vines grow on limestone debris.\n\nThe ground was mostly worn from the Alps: sand and gravel from rivers, glacial rubble, debris at the foot of the hills and soft sandstone. Older rock shows in places.\n\nRain is heavy, always more than 1000 mm a year. Lakes, snow and ice add to the damp and feed many rivers. There are about 1600 hours of sun a year, and autumns are warm. South winds bring mild air. Vineyards face south, south-east or west, at 250 to 600 m, and each site has its own local climate.\n\nThe name comes from the Allobroges, a Celtic people thought to have settled in the northern Alps at the start of the 3rd century BC. Their land ran from the Alps to the Rhône. The name is said to mean “those who come from elsewhere”. They helped build a dense network of routes that carried local goods such as wine.",
+   "original": "Informations détaillées sur la zone géographique: Le vignoble de l’IGP « Vin des Allobroges » couvre un vaste espace confiné au nord et à l'ouest par le Léman et le Rhône, au sud par l'Isère, et à l'est par la chaîne alpine au travers des départements de la Savoie, de la Haute-Savoie ainsi que le canton de Seyssel dans l’Ain. L’aire géographique de l’IGP s’étend des derniers chaînons jurassiens à l’Ouest comprenant des sols de molasses en croupes successives aux adrets plus schisteux des rives du fleuve Isère, protégés des pluies et des vents froids par les massifs préalpins environnants. Elle occupe aussi la bordure ouest du massif des Bauges où les vignes sont installées sur les éboulis calcaires. Les substrats sont des formations issues de l’érosion du massif alpin avec des alluvions quaternaires sablo-graveleuses, des moraines glaciaires, des éboulis au pied des reliefs, des molasses tertiaires mais aussi des affleurements localisés de roches plus anciennes. Le climat présente des tendances océaniques, sous l'influence des vents d’ouest qui apportent humidité et variation de températures modérée. Il est cependant soumis à des influences continentales et méridionales. Les flux du nord apportent périodiquement des froids secs. Les flux du sud apportent la douceur. La topographie module ces influences. La situation du vignoble en façade ouest du massif alpin est marquée par une forte pluviométrie, toujours supérieure à 1000 millimètres par an. Cette humidité climatique est renforcée par la présence de réserves hydriques (lacs, neige et glace) à l’origine d’un important réseau hydrographique permanent. L’ensoleillement est de l’ordre de 1600 heures par an avec une arrière saison chaude. Les orientations des vignobles sont sud et sud-est, ou ouest, et sont situés entre 250 et 600 mètres d’altitude. Ces éléments, relief, altitude, exposition au soleil, variation verticale des températures, déterminent des climats locaux discontinus qui caractérisent l’aire géographique de l’IGP « Vin des Allobroges ». Informations détaillées sur le produit: L’IGP « Vin des Allobroges » tire son nom du territoire des Allobroges, peuple celte qui se seraient installé dans les Alpes du Nord au début du IIIe siècle av. JC, et qui s’étendait des montagnes alpines jusqu’aux rives du Rhône. Ce peuple dont le nom signifierait « ceux qui viennent d'ailleurs » a façonné la région et notamment à contribuer à la création d’un dense réseau de communication favorisant l'exportation de produits locaux, tels les vins. Dès le premier siècle ap. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1144",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1144_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "ArvineB"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1978-03-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Quality sparkling wine",
+   "Wine of overripe grapes",
+   "Wine from raisined grapes"
+  ],
+  "colours_words": "est réservée aux vins tranquilles rouges, rosés et blancs, aux vins mousseux de qualité, blancs et rosés, aux vins de raisins surmûris blancs et aux vins de raisins passerillés blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1144",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

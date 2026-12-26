@@ -1,0 +1,264 @@
+{
+ "id": "pt-transmontano",
+ "name": {
+  "local": "Transmontano"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-PT-A1467",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-04-28"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-PT-A1467 — Transmontano",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6342"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "viosinho",
+   "vital",
+   "pinot-blanc",
+   "sercial",
+   "siria",
+   "pinot-noir",
+   "semillon",
+   "cornifesto",
+   "vinhao",
+   "malvasia-parda",
+   "malvasia-preta",
+   "tamarez",
+   "malvasia-fina",
+   "marufo",
+   "syrah",
+   "cabernet-franc",
+   "verdelho-branco",
+   "cabernet-sauvignon",
+   "camarate-tinto",
+   "arinto",
+   "rabigato",
+   "merlot-noir",
+   "folgasao",
+   "trincadeira",
+   "gamay-noir",
+   "carrega-branco",
+   "carignan-noir",
+   "fernao-pires",
+   "sauvignon-blanc",
+   "cercial",
+   "castelao",
+   "aramon-noir",
+   "tempranillo-tinto",
+   "riesling-weiss",
+   "alicante-henri-bouschet",
+   "grand-noir",
+   "codega-do-larinho",
+   "tinto-cao",
+   "chasselas-blanc",
+   "gouveio",
+   "gewuerztraminer",
+   "touriga-franca",
+   "touriga-nacional",
+   "alvarelhao",
+   "tinta-francisca",
+   "rufete",
+   "mouraton",
+   "chardonnay-blanc",
+   "tinta-barroca",
+   "jaen-tinto",
+   "mourisco-de-trevoes",
+   "donzelinho-tinto",
+   "donzelinho-branco",
+   "mourisco-de-semente",
+   "meslier-saint-francois",
+   "moscatel-galego-branco",
+   "trousseau-noir",
+   "palomino-fino",
+   "jampal"
+  ],
+  "unresolved": [
+   {
+    "name": "Branda",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Gouveio Roxo",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Dorinto",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Donzelinho Roxo",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Moscatel Galego Tinto",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1467",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1467_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-PT-A1467",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-PT-A1467_sd0.txt."
+  },
+  "spec_names": {
+   "trousseau-noir": "Bastardo",
+   "palomino-fino": "Malvasia Rei",
+   "siria": "Dona Branca",
+   "vinhao": "Sousao",
+   "jampal": "Pinheira Branca",
+   "trincadeira": "Mourisco Branco"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-transmontano.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -6.96361,
+   41.59236
+  ],
+  "bbox": [
+   -8.11946,
+   41.19358,
+   -6.18935,
+   41.99253
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (PT118 Alto Trás-os-Montes). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1467",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1467_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wines must hold at least 10% alcohol.\n\nThe reds are deep in colour, with intense, complex fruit. They are well structured and full, with soft tannins, a long finish and fairly high alcohol.\n\nThe whites are usually lemon in colour, with fresh, fruity aromas, sound acidity and fairly high alcohol.",
+   "original": "Vinhos IG Tansmontano Características analíticas: Os vinhos com direito à Indicação Geográfica Transmontano devem ter um título alcoométrico volúmico adquirido mínimo de 10% vol.. Características organolépticas: Os vinhos tintos caracterizam-se por serem vinhos concentrados de cor, com aromas frutados intensos e complexos, muito estruturados e encorpados, com taninos presentes mas suaves, final de boca longo e persistente e com teores alcoólicos medianamente elevados. No que respeita aos vinhos brancos,normalmente de cor citrina, com aromas frescos e frutados, no paladar revelam acidez fixa correcta e apresentam teores alcoólicos medianamente elevados.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-PT-A1467",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-PT-A1467_sd0.txt. Summed up in English for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "Summers are very hot, with little rain. The grapes ripen fully and give deeply coloured wines high in alcohol. The document also points to several local climates.\n\nThe document describes the soils in two ways: first as mostly schist with some granite, later as mostly granite with some schist. A small area has limestone, gneiss and river deposits.\n\nGrapes grown here for centuries stand beside new plantings of noble varieties. Together they give the wines structure and great complexity.",
+   "original": "Vinhos IG Transmontano Elementos relativos à área geográfica: O clima de Trás-os-Montes define-se entre Verões muito quentes, com temperaturas altas e baixa pluviosidade, originando assim maturações completas, permitindo desta forma a produção de vinhos concentrados de cor e com teores alcoólicos elevados. Os solos são predominantemente formados por xistos pré-câmbricos, e arcaicos, com algumas manchas graníticas, existindo numa pequena área manchas calcárias de gneisses e de aluvião. Dados sobre o produto: Os vinhos tintos desta região podem ser caracterizados por serem concentrados de cor, com aromas frutados intensos e complexos, muito estruturados e encorpados, com taninos presentes mas suaves. Apresentam um final de boca longo e persistente com teores alcoólicos medianamente elevados. No que respeita aos vinhos brancos da região, apresentam normalmente uma cor citrina; são vinhos com aromas frescos e frutados, e no paladar revelam uma acidez fixa correcta e teores alcoólicos medianamente elevados. Nexo causal: A excelente e comprovada qualidade dos vinhos da Região de Trás-os-Montes advém da simbiose perfeita entre vários factores, tais como, o clima (salientando os vários microclimas existentes), as castas implantadas no terreno e os tipos de solo, os quais definem o que é o “terroir” desta região e permitem assim obter produtos de características únicas. O clima varia entre Verões muito quentes, com temperaturas altas e baixa pluviosidade, originando assim maturações completas, permitindo desta forma a produção de vinhos concentrados de cor e com teores alcoólicos elevados. Os solos essencialmente graníticos com algumas manchas de xisto, bem como as castas seculares características da Região, em união com novas plantações de castas nobres, conjugam-se na perfeição, imprimindo aos vinhos resultantes, uma elevada estrutura e grande complexidade aromática.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-PT-A1467",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-PT-A1467_sd0.txt. Summed up in English for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Branda",
+     "Gouveio Roxo",
+     "Dorinto",
+     "Donzelinho Roxo",
+     "Moscatel Galego Tinto"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-04-28; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Os vinhos tintos caracterizam-se | No que respeita aos vinhos brancos",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-PT-A1467",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

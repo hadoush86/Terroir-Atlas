@@ -1,0 +1,232 @@
+{
+ "id": "ro-tarnave",
+ "name": {
+  "local": "Târnave"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A0365",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10",
+  "other_register_ids": [
+   "PDO-RO-A1064"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A0365 — Târnave",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4883"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A1064 — Târnave",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6561"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-tarnave.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   23.97861,
+   46.16216
+  ],
+  "bbox": [
+   23.67983,
+   45.63387,
+   24.77651,
+   46.43635
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "feteasca-alba",
+   "feteasca-regala",
+   "iordan",
+   "muscat-ottonel",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "welschriesling"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "feteasca-alba": "Fetească Albă",
+   "feteasca-regala": "Fetească Regală",
+   "muscat-ottonel": "Muscat Ottonel",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling de Rhin",
+   "welschriesling": "Riesling Italian",
+   "sauvignon-blanc": "Sauvignon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-RO-A0365",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-RO-A0365_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 90.0,
+   "max_yield_kg_ha": 15000.0,
+   "min_planting_density_vines_ha": 3500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Târnave makes white, rosé and red wines. The wines need at least 11% alcohol, 4.5 g/L of total acidity and extract without sugar of 17 g/L in whites and 18 g/L in reds.\n\nDry wines hold at most 4 g/L of sugar, or 9 g/L if sugar is less than 2 g/L above acidity. Medium-dry wines hold at most 12 g/L, or 18 g/L on the same condition. Medium-sweet wines go up to 45 g/L, and sweet wines start at 45 g/L.\n\nVolatile acidity is at most 18 meq/L in whites and rosés and 20 meq/L in reds.\n\nTotal sulphur dioxide is at most 150 mg/L in dry reds and 200 mg/L in dry whites and rosés. From 5 g/L of sugar upwards the ceilings are 200 and 250 mg/L. Wines from overripe grapes may reach 350 mg/L. No more than 50 mg/L may be free.\n\nFetească regală: A discreet, pleasant aroma of acacia blossom. Fruity, fresh and balanced, with lively acidity that comes from the cool climate.\n\nSauvignon blanc: A distinctive herbaceous aroma, halfway between neutral and aromatic wines. Balanced and supple.\n\nRiesling italian: Greenish to straw yellow. Young wines recall freshly cut hay. Very fresh and fruity, with extract and glycerol that make it velvety and smooth.\n\nMuscat Ottonel: A floral aroma of great finesse, with balanced acidity that brings out the fruit.\n\nTraminer: Fine and aromatic, suggesting rose petals. Smooth and velvety, with a slightly spicy taste. Some wines are higher in alcohol and glycerol, and stand out for their body and length.\n\nFetească albă: Fermented at low temperature it can develop fermentation aromas, and with ageing a honey aroma of its own. Velvety, full-bodied and rich in extract.\n\nPinot gris: A fine aroma and a bittersweet, slightly spicy taste. Rich, complex, balanced and of great finesse.\n\nChardonnay: It recalls freshly cut hay or sometimes acacia blossom, and gains a hint of sweet almonds with time. Velvety yet rich, perfectly balanced and of great finesse.\n\nRhine Riesling: Greenish yellow. Grapefruit, floral notes, honey and musk on the nose. Complex, with fairly high acidity and a grapefruit taste. It ages well.\n\nNeuburger: Greenish yellow with golden tints and fine citrus aromas. Ample and complex, it turns velvety and very pleasant after ageing in wood and in bottle.\n\nFurmint: Straw yellow to greenish yellow, golden yellow when picked at noble rot. Aromas of citrus and kiwi. Young wines have high acidity. Noble-rot wines are rich in extract, smooth and very savoury.\n\nCabernet Sauvignon: Intense red. The aroma takes in blueberries or mint, with fine vanilla after maturing in barriques. The first sip brings a fine blackcurrant aroma.\n\nPinot noir: Floral and pleasant when correctly made. Velvety and less harsh than Cabernet Sauvignon, it suits being dry or keeping some sugar. Softened by malolactic fermentation and aged in wood, it is elegant and fine.\n\nMerlot: Ruby red after a light ageing in wood, with aromas of bitter cherries, violets and oranges. Light and delicious, and good to drink young too.\n\nFetească Neagră: Ruby, with aromas of dried plums, raspberries and blackberries. Velvety, harmonious and balanced.\n\nSyrah: Deeply coloured. Currants, blueberries, hot pepper and minerals, with a scent of violets. Fine and tannic.",
+   "original": "Caracteristici analitice şi organoleptice Caracteristici analitice: Vinurile cu D.O.C. “Târnave” trebuie să prezinte următoarele caracteristici de compoziţie: -tărie alcoolică dobândită: minim 11 % vol.; -aciditate totală (acid tartric ): minim 4,5 g/l; -aciditate volatilă (acid acetic ): -maxim 18 miliechivalenţi pe litru pentru vinurile albe şi roze; -maxim 20 de miliechivalenţi pe litru pentru vinurile roşii; -extract sec nereducător: minim 17 g/l la vinurile albe şi 18 g/l la vinurile roşii; -zaharuri totale, exprimate ca fructoză şi glucoză, în funcţie de tipul vinului: * sec: maxim 4 g/l sau 9 g/l, cu condiţia ca diferenţa dintre conţinutul în zahăr rezidual şi aciditatea totală exprimată în grame de acid tartric pe litru să fie mai mică decât doi; * demisec: maxim 12 g/l sau 18 g/l, cu condiţia ca diferenţa dintre conţinutul în zahăr rezidual şi aciditatea totală exprimată în grame de acid tartric pe litru să fie mai mică decât doi; * demidulce: maxim 45 g/l; * dulce: minim 45 g/l. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0365",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0365_sd0.txt. Summed up in English for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The vineyards lie in the basins of the Târnava Mică and Târnava Mare (45°57' to 46°32' N). Hills mostly reach 400 to 600 m. Vines grow from 250 or 270 m up to 400 or 450 m, on slopes of 5 to 20% facing south, south-east and south-west, over clays, marls and sandstones.\n\nThe climate is moderate continental, sheltered by the Carpathians, with long, clear autumns. Jidvei averaged 9.7°C between 1995 and 2006, 0.7°C above the average for Târnave as a whole.",
+   "original": "Legătura cu aria geografică Detalii privind zona geografică: Podgoria Târnave este situată în bazinul hidrografic al celor două râuri, Târnava Mică şi Târnava Mare. Coordonatele geografice: între paralelele 45°57' şi 46°32' latitudine nordică şi între meridianele 23°52' şi 24°48' longitudine estică, care atestă favorabilitatea cultivării viţei de vie. II. 1. Relieful. Relieful este frământat, caracterizat printr-o configuraţie tipic deluroasă, cu orientare generală sud-vestică. Cuprinde aproape toate formele de relief şi elementele de pantă. Ponderea cea mai mare o au formele de relief cu altitudine mijlocie, de 400-600 m. Începând cu altitudinea de 250-270 m până la 400-450 m, panta terenurilor este cuprinsă între 5-20% şi permite mecanizarea lucrărilor în plantaţiile viticole. Versanţii cu expoziţii însorite (S, S-E, S-V) pe care se cultivă viţa de vie sunt scurţi, cu înclinări mai accentuate în treimea superioară şi mijlocie, fiind afectaţi de procesele de eroziune. Piciorul pantelor acestor versanţi este uniform, slab înclinat, pretându-se pentru agricultură. Plantaţiile viticole sunt situate în general pe versanţii sudici, sud-estici şi sud-vestici şi pe văile dintre dealuri unde există resurse de căldură şi lumină; acestea constitue un adăpost pentru viţa-de-vie, împotriva vânturilor, brumelor târzii de primăvară şi a brumelor timpurii de toamnă. Reţeaua hidrografică cu alimentare subterană prin izvoare de adâncime este alimentată parţial şi de către izvoarele de coastă, care apar destul de frecvent pe versanţii alcătuiţi din straturi alternante de argile sau marne impermeabile, gresii sau nisipuri permeabile, caracteristice. II.2. Regimul termic. Climatul reprezintă o componentă ecologică esenţială în formarea şi dezvoltarea podgoriei Târnave. Este de tip temperat continental moderat, cu veri potrivit de calde, ierni aspre şi umede, dar cu toamne lungi şi predominant senine, influenţate de masele de aer vestice şi de prezenţa arcului carpatic care protejează regiunea de curenţii reci din nord-est şi est. Temperatura aerului este factorul principal care limitează cultura viţei de vie, declanşarea şi parcurgerea fazelor de vegetaţie, cantitatea şi calitatea producţiei. Valoarea medie multianuală (1995-2006) a temperaturii aerului în centrul viticol Jidvei este de 9,7°C, mai ridicată cu 0,7°C decât cea înregistrată la nivelul podgoriei Târnave. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0365",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0365_sd0.txt. Summed up in English for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "D.O.C.-C.T."
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "vinuri albe: Traminer"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "vinuri albe: Neuburger",
+     "vinuri albe: Furmint",
+     "vinuri roşii: Cabernet Sauvignon",
+     "vinuri roşii: Merlot",
+     "vinuri roşii: Fetească Neagră",
+     "vinuri roşii: Syrah",
+     "D.O.C.-C.T.: Traminer aromat",
+     "D.O.C.-C.T.: Cabernet Sauvignon",
+     "D.O.C.-C.T.: Fetească Neagră",
+     "D.O.C.-C.T.: Merlot",
+     "D.O.C.-C.T.: Syrah",
+     "D.O.C.-C.I.B.: Traminer aromat"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,223 @@
+{
+ "id": "ro-bohotin",
+ "name": {
+  "local": "Bohotin"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A0138",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A0138 — Bohotin",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4840"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-bohotin.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   27.95268,
+   46.91017
+  ],
+  "bbox": [
+   27.78883,
+   46.80583,
+   28.12749,
+   47.01463
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "feteasca-alba",
+   "feteasca-regala",
+   "merlot-noir",
+   "muscat-a-petits-grains-rouges",
+   "muscat-ottonel",
+   "pinot-gris",
+   "pinot-noir",
+   "sauvignon-blanc",
+   "welschriesling",
+   "feteasca-neagra"
+  ],
+  "unresolved": [
+   {
+    "name": "Băbească Neagră",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "muscat-a-petits-grains-rouges": "Busuioacă de Bohotin",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "feteasca-alba": "Fetească Albă",
+   "feteasca-regala": "Fetească Regală",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muscat Ottonel",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "welschriesling": "Riesling Italian",
+   "sauvignon-blanc": "Sauvignon",
+   "feteasca-neagra": "Fetească Neagră"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-RO-A0138",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-RO-A0138_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 94.0,
+   "max_yield_kg_ha": 12500.0,
+   "min_planting_density_vines_ha": 3330.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Bohotin makes white, rosé and red wines. The wines need at least 11% alcohol, 4.5 g/L of total acidity and extract without sugar of 17 g/L in whites and 18 g/L in rosés and reds.\n\nVolatile acidity is at most 18 meq/L (1.08 g/L) in whites and rosés and 20 meq/L (1.2 g/L) in reds, or 25 meq/L for some traditional terms. Total sulphur dioxide is at most 150 mg/L in dry reds and 200 mg/L in dry whites and rosés. From 5 g/L of sugar upwards the ceilings are 200 and 250 mg/L.\n\nFree sulphur dioxide should be 10 to 20 mg/L in dry reds, 20 to 30 mg/L in dry whites and rosés and 50 to 60 mg/L in wines with sugar.\n\nMuscat Ottonel: Straw yellow or intense yellow, depending on how ripe the grapes were. A typical muscat aroma. Full, fine, harmonious and velvety.\n\nSauvignon: Brilliant canary yellow with greenish tints. Elderflower and green citrus on the nose. Fruity, pleasantly acidic and very fresh.\n\nPinot Gris: Brilliant lemon yellow with greenish tints. An aroma of freshly cut summer apples. Supple, recalling rye-bread crust.\n\nFetească regală: Yellow with greenish tints, sometimes golden with time. A discreet wild-flower aroma, moving to cut hay and honey with slight ageing. Savoury and refreshing.\n\nFetească albă: Straw yellow with greenish tints, and a delicate, typical scent of vine flowers. Harmonious and naturally fine.\n\nChardonnay: Golden yellow with greenish tints. Acacia flower with hints of freshly cut hay. Pleasant, floral and balanced.\n\nAligoté: Greenish to straw yellow. Damp earth and mushrooms on the nose. Full and slightly bitter, but short and, in the document's words, not very impressive.\n\nRiesling italian: Greenish yellow. A mix of citrus and wild flowers. Slightly bitter, with high acidity.\n\nBusuioacă de Bohotin: Brilliant pink with violet tints, or the colour of dry onion skin. It smells of rose petals and basil, and rose returns in a long, impressive taste.\n\nCabernet Sauvignon: Dark ruby red, turning brick red with age. A distinct aroma of red forest fruit, moving to violets, tobacco and leather. Herbaceous and astringent, with discreet vanilla if aged in barrique.\n\nMerlot: Brilliant ruby red. A herbaceous aroma of ripening grapes, with raspberries and wild strawberries. Velvety and only moderately astringent, recalling bitter cherries.\n\nPinot noir: Brilliant brownish red. Cherries, plums and very ripe sour cherries on the nose. Fine, velvety, delicate and complex.\n\nFetească neagră: Garnet red, intense and brilliant. A complex, original aroma that recalls dried plums. Well built, pleasant and full-bodied.\n\nBăbească neagră: Lightly coloured garnet red with violet tints, smelling of fresh fruit. Balanced, substantial and long, never aggressive.",
+   "original": "Caracteristici analitice şi organoleptice Caracteristici analitice: Vinurile cu D.O.C. „BOHOTIN” trebuie să prezinte următoarele caracteristici de compoziţie : -tărie alcoolică dobândită: minim 11 % în vol. ; -aciditate totală (acid tartric): minim 4,5 g/l ; -aciditate volatilă (acid acetic): 18 miliechivalenti pe litru sau 1,08 g/l, pentru vinurile albe şi roze; 20 miliechivalenti pe litru sau 1,2 g/l, pentru vinurile roşii; 25 miliechivalenti pe litru, în funcţie de utilizarea menţiunilor tradiţionale -extract sec nereducător: minim 17 g/l pentru soiurile albe şi 18 g/l pentru soiurile roze şi roşii; -zaharuri totale (exprimate ca fructoză şi glucoză), g/l, în funcţie de tipul vinului; -dioxid de sulf total, maxim : * 150 mg/l pentru vinuri roşii seci; * 200 mg/l pentru vinuri albe şi roze seci; * 200 mg/l pentru vinuri roşii, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; * 250 mg/l pentru vinuri albe şi roze, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l ; -dioxid de sulf liber : 10-60 mg/l, în funcţie de tipul de vin, astfel : -la vinurile roşii seci, 10-20 mg/l -la vinurile albe şi roze seci, 20-30 mg/l -la vinurile cu rest de zahăr, 50-60 mg/l. Caracteristici organoleptice: 1. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0138",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0138_sd0.txt. Summed up in English for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Bohotin is part of the Central Moldavian Plateau, on slopes of 10 to 15%. The land rises in three steps, from about 30 m to 200 m, over clays, limy sandstones and sands with 3 to 4 m of loess-like cover. A third of the soils (30 to 35%) are black earths (cambic chernozems).\n\nThe climate is strongly continental. The yearly average is 9.6°C, with -3.6°C in January and 21.3°C in July, and extremes of -26.8°C and 41.6°C have been recorded. The growing season lasts 183 days and brings 1,348 of the year's 2,137 hours of sun. Rain comes to 517.8 mm a year, 320.5 mm of it in the season.",
+   "original": "Legătura cu aria geografică Detalii privind zona geografică: Factorul natural caracteristic este zona Podişului Central Moldovenesc. Relieful este format din interfluvii sculpturale, uşor bombate, slab înclinate spre Sud -Vest. Versanţii sunt prelungi, relativ uniformi, cu panta medie de 10 – 15 %. Prima treaptă de relief cu altitudini de până la 30 m, se află la vest de valea pârîului Moşna; a doua treaptă de relief cu altitudine de 50 – 100 m este reprezentată printr-un versant lung de 7 – 8 km şi lat de 1,5 – 2 km; iar a treia treapta de relief cu altitudine ce nu depăşeşte 200 m, ocupă jumătatea de Est a bazinului pîrâului Moşna. Factorii geologici, aparţin: bassarabianului (argile, gresii calcaroase, nisipuri), peste care sunt depuse depozitele loessoidale în grosime de 3 – 4 m; kerssonianul (argile nisipoase, nisipuri intercalate cu concreţiuni de gresii), care formează partea superioară a reliefului la altitudini de peste 200 m; meoţianului (cinerite nisipoase cu grosimi de 10 – 20 m), care apar insular pe zonele cele mai înalte, cuaternarului inferior (depozite fluviatile) la Est de Cozmeşti, în terasele Prutului. Reţeaua hidrografică este slab reprezentată, prin pârîul Moşnişoara în partea de Est a teritoriului şi pâraiele adiacente mai mici, care drenează partea dreaptă a teritoriului. Climatul. Este de tip continental – excesiv, cu ierni aspre şi veri secetoase, influenţat de circulaţia aerului spre valea deschisă a Prutului. Caracteristici: temperatura medie anuală 9,6°C, durata perioadei de vegetaţie în medie 183 zile, bilanţul termic global 3693 – 4309°C, bilanţul termic activ 3223 – 3879°C şi bilanţul termic util pentru viţa de vie 1330 – 1739°C. Luna cea mai rece a anului este ianuarie (-3,6°C), când se înregistrează temperaturi minime absolute de până la -26,8°C, care pun în pericol cultura neprotejată a viţei de vie, iar luna cea mai caldă a anului este iulie (+ 21,3°C), când se înregistrează temperaturi maxime absolute de până la +41,6°C ce se suprapun deseori cu perioadele de secetă. Insolaţia anuală globală însumează 2137 de ore, din care în perioada de vegetaţie a viţei de vie 1348 ore.Precipitaţiile anuale însumează, în medie 517,8 mm din care, în perioada de vegetaţie a viţei de vie 320,5 mm. Maximum de precipitaţii se înregistrează în timpul verii (lunile iunie – iulie) şi minimum în timpul iernii (lunile ianuarie – februarie). Solurile. Predomină molisolurile/cernoziomurile cambice (30 – 35%), urmate de argilosoluri în zonele înalte (altitudine 250 – 300 m). …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0138",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0138_sd0.txt. Summed up in English for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Băbească Neagră"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "D.O.C.-C.T.",
+     "D.O.C.-C.I.B."
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Vin roşu: Băbească neagră"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

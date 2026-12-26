@@ -1,0 +1,148 @@
+{
+ "id": "es-laderas-del-genil",
+ "name": {
+  "local": "Laderas del Genil"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-ES-A1409",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-ES-A1409 — Laderas del Genil",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 10545"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The whites, rosés and reds are clean and bright, and the reds are well coloured. The clean scents show the grapes used. The taste is fresh, savoury and balanced. The wines show no faults, and no sign of oxidation except what comes from proper ageing.\n\nTotal acidity is at least 3.5 g/L. Volatile acidity is at most 13.3 milliequivalents per litre, with a higher limit for aged wines. For sulphur dioxide the general EU wine rules apply.",
+   "original": "Blancos, rosados y tintos: elaborados a partir de las variedades clasificadas.\n\nBreve descripción textual Organolépticamente, los vinos dispuestos para el consumo deberán ser vinos limpios, brillantes, y, en el caso de vinos tintos, bien cubiertos de color en fase visual, con aromas francos en los que se aprecien las características propias de la materia prima de que procedan, en boca serán frescos, sabrosos y equilibrados. No presentarán más sensaciones de oxidación en ninguno de sus caracteres, que los derivados de su correcto envejecimiento, en cuyo caso deberán presentar las características aromáticas y gustativas propias de dicha maduración. No presentan defectos organolépticos en aroma, sabor o color. *Sulfuroso según OCM. Y volátil aumenta el límite para vinos envejecidos, ver pliego.\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\nFICHA TÉCNICA\n\n3,5 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 13,3 miliequivalentes por litro):\n\nAcidez total mínima:\n\nContenido máximo total de anhídrido sulfuroso (en miligramos por litro):",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-ES-A1409",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-ES-A1409_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "This is the upper valley of the river Genil and its tributaries. The slopes have a climate of their own. They lie in a kind of corridor, closed in by high-mountain climates such as that of the Sierra Nevada, which joins the high plain of Granada to the Mediterranean.\n\nWith traditional vine growing and up-to-date winemaking, this gives the wines their own traits. They have good natural alcohol, an unctuous feel and a fresh, aromatic character. The reds are fairly deep in colour.",
+   "original": "Gracias a los factores naturales y humanos propios de la zona alta del valle del rió Genil y sus afluentes, con un régimen térmico determinado por el mesoclima particular de las laderas, localizadas en esta especie de corredor confinado entre climas de alta montaña, como el de Sierra Nevada, y que comunica la altiplanicie de Granada con su salida al Mediterráneo; unido a la viticultura tradicional que se practica en esta zona, y a la actualización de las técnicas enológicas, determina que estos vinos tengan unas caraterísticas específicas, especialmente su buena graduación natural y untuosidad, su capa media alta de color en los tintos, y en general su carácter aromático y frescura en boca.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-ES-A1409",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-ES-A1409_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -3.61732,
+   37.07073
+  ],
+  "bbox": [
+   -4.01807,
+   36.70441,
+   -3.40861,
+   37.35595
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-ES-A1409, section 5 (demarcated area)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Municipality list read from pipeline/raw/specs/PGI-ES-A1409_sd0.txt"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 52 municipalities placed from the single document's list of municipalities (3 names could not be placed). This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "The official single document in the EU register leaves its grape section empty."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Blancos, rosados y tintos: | Blancos, | Blancos, rosados",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-ES-A1409",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

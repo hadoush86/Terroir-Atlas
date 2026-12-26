@@ -1,0 +1,174 @@
+{
+ "id": "fr-hermitage",
+ "name": {
+  "local": "Hermitage",
+  "alt": [
+   "Ermitage",
+   "L'Hermitage",
+   "L'Ermitage"
+  ]
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A1002",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin de paille, Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A1002 — Hermitage / Ermitage / L'Hermitage / L'Ermitage",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7990"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-hermitage.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.85431,
+   45.07333
+  ],
+  "bbox": [
+   4.83002,
+   45.07135,
+   4.86519,
+   45.08146
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "marsanne",
+   "roussanne",
+   "syrah"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "marsanne": "Marsanne",
+   "roussanne": "Roussanne",
+   "syrah": "Syrah"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A1002",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A1002_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 46.0,
+   "min_planting_density_vines_ha": 6000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Hermitage, also written “l’Hermitage” or without the H: still white and red wines. Only whites may be “vin de paille”, straw wine.\n\nNatural alcohol is at least 10.5% for reds, 11% for whites and 19.5% for straw wine. Reds hold at most 0.4 g/L of malic acid when bottled.\n\nFermentable sugar (glucose and fructose), maximum at bottling, straw wine apart: 3 g/L when natural alcohol is at most 14%, 4 g/L above that.\n\nVolatile acidity in straw wine is at most 30 milliequivalents per litre.",
+   "original": "Caractéristiques analytiques L’appellation d’origine contrôlée « Hermitage » ou « l’Hermitage », avec ou sans H, est réservée aux vins tranquilles blancs et rouges. La mention « vin de paille » est réservée aux vins blancs tranquilles. Les vins présentent un titre alcoométrique volumique naturel minimum qui répond aux caractéristiques suivantes : [table of figures left out] Les vins rouges présentent, au stade du conditionnement, une teneur en acide malique inférieure ou égale à 0,4 gramme par litre. Au stade du conditionnement : -à l’exception des vins susceptibles de bénéficier de la mention « vin de paille », les vins présentent une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale à 3 grammes par litre, pour les vins présentant un titre alcoométrique volumique naturel inférieur ou égal à 14 %, et inférieure ou égale à 4 grammes par litre, pour les vins présentant un titre alcoométrique volumique naturel supérieur à 14 % ; -les vins susceptibles de bénéficier de la mention « vin de paille » présentent une teneur en acidité volatile inférieure ou égale à 30 milliéquivalents par litre. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1002",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1002_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The hill of Hermitage is a piece of granite that the Rhône cut off from the Ardèche mountains. It stands alone on the left bank, in the Drôme, and can be seen from the motorway, the railway and the river. Its southern end is the rock of Pierreaiguille, at 335 metres.\n\nNearly all of it is in Tain-l’Hermitage, with very small parts in Crozes-Hermitage and Larnage.\n\nThe soils change over a short distance. In the west, granite covered with mica schist and gneiss has broken down into fragile, sandy-clayey soils. In the east there are old river terraces from the melting of the glaciers, the oldest at the top and the youngest nearest the river. Strong north winds later added loess, a chalky wind-blown dust, which remains only on flat spots high on the hill.\n\nThe hill lies across the valley, so its steep slopes shelter the vines from the north wind. It is very warm here: a few old olive trees even grow in the part called Les Beaumes.",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique se situe sur un lambeau de massif granitique que le Rhône a séparé de la montagne ardéchoise, créant ainsi un îlot unique dans le département de la Drôme et emblématique du paysage par son extrême visibilité depuis les principaux réseaux de communication de la vallée du Rhône (Autoroute A7 et Route Nationale 7, fleuve Rhône, voie ferrée). L’extrémité sud de ce relief forme le rocher de Pierreaiguille (335 mètres d’altitude) qui marque la limite ouest du coteau, fermant ainsi la vallée du Rhône entre le défilé de Tain et Tournon et celle de la Bouterne, vers l’est où le substratum granitique est recouvert par des formations plus récentes. La majeure partie de son territoire englobe le coteau éponyme qui s’étend essentiellement sur la commune de Tain-l’Hermitage et déborde sur une infime partie des communes limitrophes de Crozes-Hermitage et Larnage. Cette zone s’inscrit ainsi sur 3 communes du département de la Drôme, localisées sur la rive gauche du Rhône, au sein desquelles des parcelles précisément délimitées pour la récolte des raisins permettent une gestion optimale de la plante, une maîtrise de la vigueur et du potentiel de production traduit par des pratiques de faibles rendements issus de tailles courtes, par une gestion des densités de plantation et des modes de conduite adaptés à ces coteaux. Sur une superficie restreinte, on rencontre : -A l’ouest, des terrains d’origine primaire constitués de granite, recouvert de micaschistes et de gneiss qui, par dégradation ont donné des sols d’arène granitiques sablo-argileux fragiles. -A l’est, des terrains d’origine quaternaire formés pour l’essentiel de différents niveaux de terrasses alluviales anciennes superposées lors de la fonte des glaciers (diluvium alpin). Les dépôts les plus anciens sont situés les plus hauts dans le paysage, alors que les dépôts les plus récents sont les plus proches de l’actuelle vallée du Rhône. A la fin du Quaternaire, des vents violents, venant du Nord, ont ajouté sur ces formations, des loess (dépôts éoliens calcaires). Ils subsistent uniquement dans les sites où ils n’ont pas été repris par l’érosion, sur les replats en haut de coteau. Orienté perpendiculairement à l’axe de la vallée du Rhône, le vignoble est particulièrement bien protégé des vents du Nord par les coteaux abrupts, favorisant l’installation d’un mésoclimat très chaud ayant notamment permis à quelques oliviers « reliques » de s’implanter dans le quartier des « Beaumes ». …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1002",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1002_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

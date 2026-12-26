@@ -1,0 +1,270 @@
+{
+ "id": "it-marca-trevigiana",
+ "name": {
+  "local": "Marca Trevigiana"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0520",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0520 — Marca Trevigiana",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8222"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "verduzzo-trevigiano",
+   "verduzzo-friulano",
+   "verdiso",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "glera",
+   "bela-dinka",
+   "blaufraenkisch",
+   "chardonnay-blanc",
+   "carmenere",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "marzemino",
+   "marzemina-bianca",
+   "manzoni-moscato",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "cot",
+   "syrah",
+   "sauvignon-blanc",
+   "gewuerztraminer",
+   "friulano",
+   "welschriesling",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "rebo",
+   "raboso-veronese",
+   "raboso-piave",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Manzoni Rosa.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0520",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0520_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0520",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0520_sd0.txt."
+   }
+  ],
+  "principal": [
+   "verduzzo-trevigiano",
+   "verduzzo-friulano",
+   "verdiso",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "glera",
+   "blaufraenkisch",
+   "manzoni-2-15",
+   "chardonnay-blanc",
+   "carmenere",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "marzemino",
+   "marzemina-bianca",
+   "manzoni-moscato",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "cot",
+   "syrah",
+   "sauvignon-blanc",
+   "gewuerztraminer",
+   "friulano",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "rebo",
+   "raboso-veronese",
+   "raboso-piave",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0520",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0520_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Manzoni Rosa"
+  ],
+  "spec_names": {
+   "verduzzo-trevigiano": "Verduzzo Trevigiano",
+   "verduzzo-friulano": "Verduzzo Friulano",
+   "verdiso": "Verdiso",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "glera": "Glera b, Glera lunga",
+   "blaufraenkisch": "Franconia",
+   "manzoni-2-15": "Incrocio Manzoni 2.15",
+   "chardonnay-blanc": "Chardonnay",
+   "carmenere": "Carmenere",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "merlot-noir": "Merlot",
+   "marzemino": "Marzemino",
+   "marzemina-bianca": "Marzemina Bianca",
+   "manzoni-moscato": "Manzoni Moscato",
+   "manzoni-bianco": "Manzoni Bianco",
+   "malvasia-istriana": "Malvasia Istriana",
+   "cot": "Malbech",
+   "syrah": "Syrah",
+   "sauvignon-blanc": "Sauvignon",
+   "gewuerztraminer": "Traminer Aromatico",
+   "friulano": "Tocai Friulano",
+   "riesling-weiss": "Riesling",
+   "refosco-dal-peduncolo-rosso": "Refosco dal Peduncolo Rosso",
+   "rebo": "Rebo",
+   "raboso-veronese": "Raboso Veronese",
+   "raboso-piave": "Raboso Piave",
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "verdot-petit": "Petit Verdot",
+   "welschriesling": "Riesling Italico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-marca-trevigiana.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   12.20699,
+   45.80631
+  ],
+  "bbox": [
+   11.74267,
+   45.53126,
+   12.68503,
+   46.08255
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD34 Treviso). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0520",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0520_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The reds, also lightly sparkling or Novello and also named after a grape, run from pale red to ruby and garnet. Nose and taste may be intense and recall ripe fruit, sometimes jam, depending on the grape. The taste is medium-sweet to dry and suitably savoury. Natural alcohol is at least 9.5% and dry extract at least 17 g/L. Total acidity is at least 3.5 g/L.\n\nThe whites, also lightly sparkling and also named after a grape, are straw yellow, pale to deep.",
+   "original": "Rosso, Rosso frizzante, Novello, anche con il nome del vitigno Breve descrizione testuale Le varie tipologie di vini rossi presentano un colore che può variare dal rosso chiaro al rubino, al rosso granato. In relazione alle peculiarità del vitigno presentano all’olfatto e al sapore profumi talvolta intensi, che ricordano la frutta più o meno matura, a volte con sentore di confettura. Sono da amabili ad asciutti intensi e presentano, in relazione alla varietà anche una adeguata sapidità. Estratto non riduttore minimo 17,0 g/l; titolo alcolometrico volumico naturale min. 9,50 % vol. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Bianco, Bianco frizzante, anche con il nome del vitigno Breve descrizione testuale I vini bianchi sono caratterizzati da un colore da giallo paglierino scarico a intenso. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0520",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0520_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The foothills of the Alps shelter the area from the north winds. This suits white grapes especially well and gives fresh, fruity wines. The lightly sparkling white of the Marca Trevigiana is also well known and liked in Germany.\n\nThe soils favour a balance of aromas, above all in the skins of black grapes, which makes the land good for Novello. The province of Treviso is still one of the leading producers in Italy, in volume and quality, of Novello and lightly sparkling rosé.",
+   "original": "Marca Trevigiana L’ambiente dell’area IGT Marca Trevigiana, protetto dalle Prealpi dai venti del nord, é particolarmente adatto alla coltivazione di vitigni a bacca bianca, determinando vini dai profumi fruttati e freschi. Il bianco frizzante Marca Trevigiana è molto conosciuto e apprezzato anche dai consumatori tedeschi. I terreni di quest’area favoriscono un equilibrio tra le componenti aromatiche, in particolare nelle bucce delle uve a bacca rossa, che rendono questo territorio vocato alla produzione dei vini novelli. Infatti ancora oggi il trevigiano è una delle principali realtà a livello nazionale sia per volume sia per qualità per la produzione di vino novello e rosati frizzanti.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0520",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0520_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Manzoni Rosa"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

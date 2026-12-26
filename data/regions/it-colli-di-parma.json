@@ -1,0 +1,231 @@
+{
+ "id": "it-colli-di-parma",
+ "name": {
+  "local": "Colli di Parma"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0292",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0292 — Colli di Parma",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4301"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colli-di-parma.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   10.09052,
+   44.70439
+  ],
+  "bbox": [
+   9.87628,
+   44.47013,
+   10.41697,
+   44.9389
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "barbera-nera",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "croatina",
+   "lambrusco-maestri",
+   "malbo-gentile",
+   "malvasia-di-candia-aromatica",
+   "merlot-noir",
+   "muscat-a-petits-grains-blancs",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "sauvignon-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "Bonarda",
+    "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
+   }
+  ],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Emilia-Romagna in a minor share, which are not listed here. It also names Bonarda without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "croatina": "Croatina",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "malbo-gentile": "Malbo Gentile",
+   "malvasia-di-candia-aromatica": "Malvasia di Candia Aromatica",
+   "merlot-noir": "Merlot",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "sauvignon-blanc": "Sauvignon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica La denominazione di origine controllata “Colli di Parma” Rosso (anche nella tipologia frizzante), è riservata al vino rosso ottenuto dalle uve delle varietà di vitigni presenti nei vigneti, in ambito aziendale, nelle percentuali appresso indicate: Barbera: dal 60% al 75%; Bonarda e Croatina, da soli o congiuntamente, dal 25% al 40%. Possono, inoltre, concorrere alla produzione di detto vino le uve di varietà a bacca nera, non aromatiche, provenienti dai vitigni, presenti in ambito aziendale, idonei alla coltivazione in Emilia- Romagna presenti nei vigneti fino ad un massimo del 15%. La denominazione di origine controllata “Colli di Parma” Malvasia (anche nella tipologia frizzante e spumante), è riservata al vino ottenuto dalle uve delle varietà di vitigno presente nei vigneti, in ambito aziendale, nelle percentuale appresso indicata: Malvasia di Candia aromatica: dall’85% al 100% sia per la tipologia secco che per la tipologia amabile. In tal caso, secondo l’uso, possono concorrere alla produzione di detto vino le uve provenienti dalla varietà di vitigno Moscato bianco presente nei vigneti in ambito aziendale, fino ad un massimo del 15%. La denominazione di origine controllata “Colli di Parma” Sauvignon (anche nella tipologia frizzante e spumante), è riservata al vino ottenuto dalle uve delle varietà di vitigno presente nei vigneti, in ambito aziendale, nelle percentuale appresso indicata: Sauvignon: dall’95%. Possono concorrere alla produzione di detto vino le uve provenienti dalla varietà a bacca di colore analogo, non aromatiche, idonei alla coltivazione in Emilia-Romagna presenti nei vigneti sino ad un massimo del 5%. La denominazione di origine controllata “Colli di Parma” Chardonnay (anche nelle tipologie frizzante e spumante) è riservata al vino ottenuto dalle uve delle varietà di vitigno presente nei vigneti, in ambito aziendale, nella percentuale appresso indicata: Chardonnay: 95%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, non aromatiche, idonei alla coltivazione in Emilia-Romagna presenti nei vigneti in ambito aziendale, sino ad un massimo del 5%. La denominazione di origine controllata “Colli di Parma” Pinot bianco (anche nelle tipologie frizzante e spumante) è riservata al vino ottenuto dalle uve delle varietà di vitigno presente nei vigneti, in ambito aziendale, nella percentuale appresso indicata: Pinot bianco: 95%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, non aromatiche, idonei alla coltivazione in Emilia-Romagna presenti nei vigneti in ambito aziendale, sino ad un massimo del 5%. 2 La denominazione di origine controllata “Colli di Parma” Pinot grigio è riservata al vino ottenuto dalle uve delle varietà di vitigno presente nei vigneti, in ambito aziendale, nella percentuale appresso indicata: Pinot grigio: 95%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, non aromatiche, idonei alla coltivazione in Emilia-Romagna presenti nei vigneti in ambito aziendale, sino ad un massimo del 5%. La denominazione di origine controllata “Colli di Parma” spumante è riservata allo spumante ottenuto dalle uve delle varietà di vitigno presente nei vigneti, in ambito aziendale, da soli o congiuntamente, nella percentuale appresso indicata: Pinot Nero, Chardonnay, Pinot bianco: da zero al 100%. La denominazione di origine controllata “Colli di Parma” Pinot nero è riservata al vino ottenuto dalle uve delle varietà di vitigno presente nei vigneti, in ambito aziendale, nella percentuale appresso indicata: Pinot nero: dall’85% al 100%. Possono, inoltre, concorrere alla produzione di detto vino, altre varietà a bacca nera, non aromatiche, presenti nei vigneti in ambito aziendale, idonei alla coltivazione in Emilia-Romagna, ad esclusione delle varietà Lambrusco, sino ad un massimo del 15%. La denominazione di origine controllata “Colli di Parma” Merlot è riservata al vino ottenuto dalle uve delle varietà di vitigno presente nei vigneti, in ambito aziendale, nella percentuale appresso indicata: Merlot: dall’85% al 100%. Possono, inoltre, concorrere alla produzione di detto vino, altre varietà a bacca nera, non aromatiche, presenti nei vigneti in ambito aziendale, idonei alla coltivazione in Emilia-Romagna, ad esclusione delle varietà Lambrusco, sino ad un massimo del 15%. La Denominazione di origine controllata “Colli di Parma” Cabernet franc è riservata al vino ottenuto dalle uve delle varietà di vitigno presente nei vigneti, in ambito aziendale, nella percentuale appresso indicata: Cabernet franc: dall’85% al 100%. Possono, inoltre, concorrere alla produzione di detto vino, altre varietà a bacca nera, non aromatiche, presenti nei vigneti in ambito aziendale, idonei alla coltivazione in Emilia-Romagna, ad esclusione delle varietà Lambrusco, sino ad un massimo del 15%. La denominazione di origine controllata “Colli di Parma” Cabernet Sauvignon è riservata al vino ottenuto dalle uve delle varietà di vitigno presente nei vigneti, in ambito aziendale, nella percentuale appresso indicata: Cabernet Sauvignon: dall’85% al 100%. Possono, inoltre, concorrere alla produzione di detto vino, altre varietà a bacca nera, non aromatiche, presenti nei vigneti in ambito aziendale, idonei alla coltivazione in Emilia-Romagna, ad esclusione delle varietà Lambrusco, sino ad un massimo del 15%. La denominazione di origine controllata “Colli di Parma” Barbera è riservata al vino ottenuto dalle uve delle varietà di vitigno presente nei vigneti, in ambito aziendale, nella percentuale appresso indicata: Barbera: dall’85% al 100%. Possono, inoltre, concorrere alla produzione di detto vino, altre varietà a bacca nera, non aromatiche, presenti nei vigneti in ambito aziendale, idonei alla coltivazione in Emilia-Romagna, ad esclusione delle varietà Lambrusco, sino ad un massimo del 15%. 3 La denominazione di origine controllata “Colli di Parma” Bonarda è riservata al vino ottenuto dalle uve delle varietà di vitigno presente nei vigneti, in ambito aziendale, nella percentuale appresso indicata: Bonarda: dall’85% al 100%. Possono, inoltre, concorrere alla produzione di detto vino, altre varietà a bacca nera, non aromatiche, presenti nei vigneti in ambito aziendale, idonei alla coltivazione in Emilia-Romagna, ad esclusione delle varietà Lambrusco, sino ad un massimo del 15%. La denominazione di origine controllata “Colli di Parma” Lambrusco è riservata al vino ottenuto dalle uve delle varietà di vitigno presente nei vigneti, in ambito aziendale, nella percentuale appresso indicata: Lambrusco Maestri: dall’85% al 100%. Possono, inoltre, concorrere alla produzione di detto vino, altre varietà a bacca nera, non aromatiche, presenti nei vigneti in ambito aziendale, idonei alla coltivazione in Emilia-Romagna, sino ad un massimo del 15%.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 77.0,
+   "max_yield_kg_ha": 11000.0,
+   "min_planting_density_vines_ha": 2800.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Colli di Parma Rosso, also lightly sparkling, is made from 60 to 75% Barbera and 25 to 40% Bonarda, with natural fermentation. It is ruby and winy, dry and harmonious. Total alcohol is at least 11%, dry extract without sugar at least 18 g/L and total acidity at least 5 g/L.\n\nColli di Parma Malvasia is made from Malvasia di Candia Aromatica, with at most 15% Moscato. It may be still, lightly sparkling or sparkling. The colour is straw yellow. The nose is aromatic and pleasant, and the taste runs from dry to sweet. The bubbles of the sparkling wine are fine and lasting, and it goes from brut nature to sweet. Total alcohol is at least 10.5%.",
+   "original": "\"Colli di Parma Rosso\" anche frizzante Ricavato da uve Barbera e Bonarda in percentuali 60/75 e 40/25 con fermentazione naturale. Può essere anche frizzante. Di colore rosso rubino e profumo vinoso, secco e armonico. Titolo alcolometrico volumico totale minimo: 11,00 % vol. Estratto non riduttore minimo: 18 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Colli di Parma Malvasia” anche frizzante e spumante Ricavato da uve Malvasia aromatica di Candia con la possibilità di aggiunta di uve moscato max 15%; può essere anche frizzante e spumante; colore giallo paglierino, profumo aromatico, gradevole, sapore da secco a dolce. Nella tipologia spumante perlage fine e persistente, da brut nature a dolce. Titolo alcolometrico volumico totale minimo: 10,50 % vol. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0292",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0292_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area covers part of the hills in the province of Parma. Vines are very old here and found the climate, soil and people that they needed. With wheat, they were once the main crop of the province.\n\nThe main grapes are Barbera, Bonarda, Malvasia di Candia Aromatica and Sauvignon. They take their typical traits from the soils, which are silty clay with nodules of lime and a few fine ones of iron and manganese.",
+   "original": "“Colli di Parma” La zona di produzione comprende parte della collina della provincia di Parma dove la vite ha origini molto antiche e ha trovato clima, terreno e uomini favorevoli alla sua coltura che assieme a quella del grano era la più importante della provincia. I vitigni si sono concentrati nelle varietà principali: Barbera, Bonarda, Malvasia aromatica di Candia e Sauvignon. Le uve, hanno peculiarità dovute ai terreni dove sono ubicati: la concentrazione di vari elementi come il terreno argilloso limoso, concrezioni di carbonato di calcio, effervescenza di HCI, aggregati secondari poliedrici, pochi noduli fini di ferro e manganese, diversificatamente estesi conferiscono le caratteristiche tipiche.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0292",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0292_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Bonarda"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Colli di Parma Spumante"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

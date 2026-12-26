@@ -1,0 +1,191 @@
+{
+ "id": "ar-lujan-de-cuyo",
+ "name": {
+  "local": "Luján de Cuyo"
+ },
+ "country": "AR",
+ "parent": "ar-mendoza",
+ "children": [
+  "ar-agrelo",
+  "ar-alto-agrelo",
+  "ar-las-compuertas",
+  "ar-vistalba"
+ ],
+ "classification": {
+  "scheme": "Ley 25.163 (Argentina): Indicación Geográfica / Denominación de Origen Controlada",
+  "level": "I.G.",
+  "eu_type": null,
+  "register_id": "INV Res. C.32/2002",
+  "status": "registered",
+  "year_created": {
+   "value": 2002,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+     "title": "Indicaciones Geográficas y Denominaciones de Origen reconocidas y protegidas de la República Argentina (listado completo, actualizado a septiembre 2025)",
+     "publisher": "Instituto Nacional de Vitivinicultura (INV), Departamento de Protección del Origen",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Linked from https://www.argentina.gob.ar/inv/proteccion-del-origen-ig-y-doc"
+    }
+   ],
+   "note": "Year of the first INV recognition resolution listed"
+  },
+  "governing_body": "Instituto Nacional de Vitivinicultura (INV)",
+  "status_note": "Location per INV: Mendoza. Norm: Resolución INV Nº C.32/2002 Parent set from the INV list's location column (geographic containment); Argentine law has two categories, I.G. and D.O.C., not nested legal tiers."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+   "title": "Indicaciones Geográficas y Denominaciones de Origen reconocidas y protegidas de la República Argentina (listado completo, actualizado a septiembre 2025)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Departamento de Protección del Origen",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Linked from https://www.argentina.gob.ar/inv/proteccion-del-origen-ig-y-doc"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ar/ar-lujan-de-cuyo.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -69.73418,
+   -33.00907
+  ],
+  "bbox": [
+   -70.09376,
+   -33.39848,
+   -68.61825,
+   -32.61939
+  ],
+  "sources": [
+   {
+    "url": "https://wms.ign.gob.ar/geoserver/ows",
+    "title": "IGN WFS: ign:departamento, ign:localidad_bahra, ign:sublocalidad_entidad_bahra",
+    "publisher": "Instituto Geográfico Nacional de la República Argentina (IGN); BAHRA",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Drawn as the IGN department of Luján de Cuyo (Mendoza), whose name the I.G. carries; the INV resolution's legal limit was not transcribed and may be smaller."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An Argentine geographical indication (I.G.) certifies where the grapes were grown; it sets no grape list of its own."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "A few wineries here founded a controlled origin name (D.O.C.) for their Malbec in 1989, before Argentina had a law for it. The world wine body OIV recognised it in 1991. The province of Mendoza calls it the first in Latin America with that support. Luján de Cuyo was registered as a geographical indication (I.G.) in 2002, and the D.O.C. in 2005. The two names cover the same place but follow different rules, so the D.O.C. has a page of its own.",
+  "key_dates": [
+   {
+    "year": 1989,
+    "event": "Wineries found the D.O.C. for Malbec"
+   },
+   {
+    "year": 1991,
+    "event": "The OIV recognises it"
+   },
+   {
+    "year": 2002,
+    "event": "Luján de Cuyo is registered as a geographical indication (I.G.)"
+   },
+   {
+    "year": 2005,
+    "event": "The D.O.C. Luján de Cuyo is registered"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://blog.winesofargentina.com/destacadas/doc-lujan-de-cuyo/",
+    "title": "D.O.C. Luján de Cuyo (25 October 2021)",
+    "publisher": "Wines of Argentina",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.mendoza.gov.ar/prensa/encuentro-anual-de-las-bodegas-nucleadas-en-denominacion-de-origen-controlada-lujan-de-cuyo/",
+    "title": "Annual meeting of the wineries of the D.O.C. Luján de Cuyo (2 November 2023, in Spanish)",
+    "publisher": "Government of Mendoza",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+    "title": "Indicaciones Geográficas y Denominaciones de Origen (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the descriptions by Wines of Argentina and Great Wine Capitals.\n\nThe department lies just south of the city of Mendoza, at the foot of the Andes. Vines grow at about 800 to 1,100 m. The climate is close to desert, with about 250 mm of rain a year, so the vines are watered. Rivers laid down the soils: gravel with lime and clay at Las Compuertas, Vistalba and Perdriel, deep clay at Agrelo, and shallower, stonier ground in the east.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://blog.winesofargentina.com/destacadas/doc-lujan-de-cuyo-2/",
+     "title": "D.O.C. Luján de Cuyo (25 April 2023)",
+     "publisher": "Wines of Argentina",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.greatwinecapitals.com/wine-stories/d-o-c-lujan-de-cuyo-showcases-its-terroir-through-science-history-and-wine/",
+     "title": "D.O.C. Luján de Cuyo showcases its terroir (10 August 2026)",
+     "publisher": "Great Wine Capitals (network of wine cities, Mendoza among them)",
+     "accessed": "2026-12-24",
+     "tier": "reliable"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Luján de Cuyo” on the label",
+     "rule": "A place name may be used only if it is registered, for example as an I.G. (geographical indication), and the winery has been given the right to use it for that wine."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. Two or three grapes may be named in order of their share if together they reach 85%; any below 10% needs its percentage."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    },
+    {
+     "term": "“Gran Reserva”",
+     "rule": "For a red, at least 18 months of ageing once the wine is stable, and at least 140 kg of listed grapes for every 100 litres of wine."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.argentina.gob.ar/inv/consultas-inv/etiquetado-de-productos-vitivinicolas",
+    "title": "Etiquetado de productos vitivinícolas: Resolución 37/2025, Anexo D (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

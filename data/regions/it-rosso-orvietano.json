@@ -1,0 +1,230 @@
+{
+ "id": "it-rosso-orvietano",
+ "name": {
+  "local": "Rosso Orvietano",
+  "alt": [
+   "Orvietano Rosso"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0847",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0847 — Rosso Orvietano / Orvietano Rosso",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5485"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-rosso-orvietano.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.13788,
+   42.75189
+  ],
+  "bbox": [
+   11.89191,
+   42.55941,
+   12.41112,
+   42.94307
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aleatico",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "canaiolo-nero",
+   "ciliegiolo",
+   "merlot-noir",
+   "montepulciano",
+   "pinot-noir",
+   "sangiovese"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Umbria in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0847",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0847_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "aleatico": "Aléatico",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "canaiolo-nero": "Canaiolo Nero",
+   "ciliegiolo": "Ciliegiolo",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "pinot-noir": "Pinot Nero",
+   "sangiovese": "Prugnolo Gentile"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "canaiolo-nero",
+   "ciliegiolo",
+   "pinot-noir",
+   "sangiovese",
+   "montepulciano",
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "aleatico"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0847",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0847_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata “Rosso Orvietano” o “Orvietano Rosso” devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica. Per la tipologia “Rosso Orvietano” o “Orvietano Rosso”: Aleatico, Cabernet Franc, Cabernet Sauvignon, Canaiolo R., Ciliegiolo, Merlot, Montepulciano, Pinot Nero, Sangiovese, da soli o congiuntamente per almeno il 70%. 1 Possono concorrere alla produzione di detto vino altri vitigni a bacca di colore analogo idonei alla coltivazione per la regione Umbria, da soli o congiuntamente nella misura massima del 30%, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. I vini a denominazione di origine controllata “Rosso Orvietano” o “Orvietano Rosso” con la specificazione di uno dei vitigni indicati all’ art. 1, devono essere ottenuti dalle uve provenienti dai corrispondenti vitigni presenti, nell’ambito aziendale, per almeno l’85%. Possono concorrere alla produzione dei predetti vini altri vitigni a bacca di colore analogo idonei alla coltivazione per la regione Umbria, da soli o congiuntamente nella misura massima del 15%. Per la produzione del vino Cabernet possono concorrere, congiuntamente o disgiuntamente, le uve delle varietà di vitigno Cabernet franc e Cabernet sauvignon.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 70.0,
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 2500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Rosso Orvietano, or Orvietano Rosso, also named after a grape, is deep ruby with violet glints, or tending to garnet with age in certain single-grape wines. The nose is intense, winy and characteristic. It is aromatic for Aleatico and delicate for Canaiolo and Ciliegiolo.\n\nThe grapes are Aleatico, Cabernet Franc, Cabernet Sauvignon, Canaiolo, Ciliegiolo, Merlot, Montepulciano, Pinot Nero and Sangiovese. Depending on the grape, the wines are soft and elegant, sometimes velvety with a characteristic aftertaste, full-bodied and harmonious. Total alcohol starts at 11.5%, and dry extract is at least 18 g/L.",
+   "original": "Vino rosso, anche con specificazione di vitigno Breve descrizione testuale Colore: rosso rubino intenso con riflessi violacei o tendenti al granato con l’invecchiamento per determinate tipologie monovarietali. Odore: intenso, vinoso e caratteristico, aromatico per l’Aleatico e delicato per Canaiolo e Ciliegiolo. I vini sono incentrati su uve rappresentate da uve di Aleatico, Cabernet Franc, Cabernet Sauvignon, Canaiolo R., Ciliegiolo, Merlot, Montepulciano, Pinot Nero e Sangiovese che si esaltano a seconda del vitigno, in vini morbidi ed eleganti, talvolta vellutati con retrogusto caratteristico, di corpo ed aromonici. Titolo alcolometrico volumico totale minimo: da 11,50% vol. Estratto non riduttore minimo:18 g/l . …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0847",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0847_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is on hills in the south-west of Umbria. The Etruscans are thought to have seen that the mass of tufa here was good for making and keeping wine.\n\nThe name is only for red wine. The text says that the wines have traits of their own, tied to the place. Growing methods and skilled producers have helped to raise the image of the wines of Orvieto in the world.",
+   "original": "DOC \"Rosso Orvietano\" o \"Orvietano Rosso\" Vino rosso, anche con specificazione di vitigno La zona è situata in ambiente collinare a sud ovest dell’Umbria; si ritiene che la civiltà etrusca abbia intuito che la particolare costituzione del masso tufaceo era favorevole alla lavorazione ed alla conservazione del vino. È riservata alle tipologie rosso e con riferimento al nome dei vitigni Aleatico, Cabernet Franc, Cabernet Sauvignon, Canaiolo, Ciliegiolo, Merlot, Pinot Nero e Sangiovese che presentano caratteristiche peculiari, che ne permettono una chiara individuazione e tipicizzazione legata all’ambiente geografico. Le tecniche di coltivazione e l’alta professionalità degli operatori hanno contributo ad accrescere l’immagine dei vini di Orvieto nel mondo.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0847",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0847_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

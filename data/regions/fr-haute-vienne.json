@@ -1,0 +1,474 @@
+{
+ "id": "fr-haute-vienne",
+ "name": {
+  "local": "Haute-Vienne"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1157",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1157 — Haute-Vienne",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1123"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "crouchen",
+   "villard-noir",
+   "muscat-a-petits-grains-rouges",
+   "danlas",
+   "mouyssagues",
+   "persan",
+   "muscadelle",
+   "cot",
+   "mueller-thurgau-weiss",
+   "vermentino",
+   "perdea",
+   "villard-blanc",
+   "bourboulenc",
+   "courbu-noir",
+   "couderc-noir",
+   "bouchales",
+   "counoise",
+   "monastrell",
+   "negrette",
+   "pascal-blanc",
+   "sangiovese",
+   "viognier",
+   "courbu-blanc",
+   "courbu-petit",
+   "ondenc",
+   "muscat-hamburg",
+   "mourvaison",
+   "muscat-a-petits-grains-roses",
+   "duras",
+   "bouillet",
+   "muscat-ottonel",
+   "muscardin",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "chasselas-rose",
+   "sciaccarello",
+   "aramon-blanc",
+   "ribol",
+   "jacquere",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chasan",
+   "valdiguie",
+   "altesse",
+   "garnacha-tinta",
+   "alphonse-lavallee",
+   "chambourcin",
+   "chatus",
+   "chenanson",
+   "aligote",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "grolleau-noir",
+   "grolleau-gris",
+   "romorantin",
+   "gringet",
+   "arrouya",
+   "chasselas-blanc",
+   "rayon-d-or",
+   "len-de-l-el",
+   "arriloba",
+   "teoulier-noir",
+   "lauzet",
+   "segalin",
+   "carmenere",
+   "landal",
+   "ravat-blanc",
+   "terret-blanc",
+   "servant",
+   "terret-gris",
+   "joubertin",
+   "varousset",
+   "aramon-gris",
+   "terret-noir",
+   "castets",
+   "knipperle",
+   "arbane",
+   "aranel",
+   "tibouren",
+   "cesar",
+   "aramon-noir",
+   "jurancon-noir",
+   "jurancon-blanc",
+   "garnacha-roja",
+   "saint-macaire",
+   "gascon",
+   "garonnet",
+   "trousseau-noir",
+   "sauvignon-gris",
+   "ganson",
+   "gamay-noir",
+   "sacy",
+   "fer",
+   "gamay-teinturier-de-chaudenay",
+   "gewuerztraminer",
+   "feunate",
+   "rubilande",
+   "sauvignon-blanc",
+   "fuella-nera",
+   "saint-pierre-dore",
+   "florental",
+   "folignan",
+   "franc-noir-de-la-haute-saone",
+   "abouriou",
+   "abondant",
+   "folle-blanche",
+   "gamay-teinturier-de-bouze",
+   "cudiverta",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "savagnin-rose",
+   "clairette-rose",
+   "clarin",
+   "roublot",
+   "gramon",
+   "graisse",
+   "genovese",
+   "savagnin-blanc",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "colobel",
+   "gouget",
+   "roussanne",
+   "roussette-d-ayze",
+   "colombard",
+   "goldriesling",
+   "tourbat",
+   "aleatico",
+   "colombaud",
+   "claverie",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "merlot-blanc",
+   "merille",
+   "semillon",
+   "baroque",
+   "cabernet-franc",
+   "meslier-saint-francois",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "leon-millot",
+   "piquepoul-noir",
+   "semebat",
+   "barbaroux",
+   "marselan",
+   "marsanne",
+   "plantet",
+   "melon",
+   "biancu-gentile",
+   "meslier-petit",
+   "egiodola",
+   "servanin",
+   "verdot-petit",
+   "graciano",
+   "blanc-dame",
+   "ekigaina",
+   "elbling-weiss",
+   "montils",
+   "monerac",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mauzac-blanc",
+   "mondeuse-blanche",
+   "mollard",
+   "pinot-blanc",
+   "molette",
+   "etraire-de-la-dui",
+   "verdesse",
+   "brun-argente",
+   "milgranet",
+   "pinot-meunier",
+   "pineau-d-aunis",
+   "caladoc",
+   "veltliner-fruehrot",
+   "auxerrois",
+   "tempranillo-tinto",
+   "calitor-noir",
+   "poulsard-noir",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "aubin-vert",
+   "aubin-blanc",
+   "viura",
+   "mauzac-rose",
+   "cardinal",
+   "prunelard",
+   "parraleta",
+   "garnacha-peluda",
+   "liliorila",
+   "marechal-foch",
+   "baco-blanc",
+   "arrufiac",
+   "carignan-noir",
+   "manseng-noir",
+   "select",
+   "mancin",
+   "portan",
+   "portugieser-blau",
+   "seinoir",
+   "raffiat-de-moncade",
+   "arbois-blanc",
+   "seyval-blanc",
+   "braquet-noir",
+   "gamay-teinturier-freaux",
+   "tressot-noir",
+   "camaralet",
+   "malingre-precoce",
+   "palomino-fino",
+   "bukettrebe",
+   "alvarega",
+   "beclan-petit",
+   "planta-fina",
+   "honigler",
+   "bachet-noir"
+  ],
+  "unresolved": [
+   {
+    "name": "Muscat Cendré",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Muresconu",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Noir Fleurien",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Pagadebiti",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Oberlin",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Bouteillan",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Valerien",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Riminèse",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Rosé du Var",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Grassen",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Lival",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1157",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1157_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1157",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1157_sd0.txt."
+  },
+  "spec_names": {
+   "arbois-blanc": "Orbois",
+   "seyval-blanc": "Seyval",
+   "braquet-noir": "Brachet",
+   "gamay-teinturier-freaux": "Gamay Freaux",
+   "tressot-noir": "Tressot",
+   "camaralet": "Camaralet de Lasseube",
+   "malingre-precoce": "Precoce de Malingre",
+   "palomino-fino": "Listán",
+   "bukettrebe": "Bouquettraube",
+   "servant": "Gros Vert",
+   "alvarega": "Carcajolo Blanc",
+   "beclan-petit": "Béclan",
+   "planta-fina": "Mayorquin",
+   "fer": "Bequignol",
+   "honigler": "Precoce Bousquet",
+   "bachet-noir": "Bachet"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-haute-vienne.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   1.18011,
+   45.91819
+  ],
+  "bbox": [
+   0.62974,
+   45.43643,
+   1.91119,
+   46.40012
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR633 Haute-Vienne). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1157",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1157_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Haute-Vienne covers still red, rosé and white wines. Actual alcohol is at least 9%. Limits for total alcohol, total acidity, volatile acidity and sulphur dioxide are those of EU law.\n\nReds are supple and mostly from Gamay, with strong fresh red fruit, sometimes boiled-sweet notes, and good balance without much acidity. Rosés come mainly from Gamay, with some Pinot Noir. They are dry, very fresh, slightly sharp and pale, with intense red fruit such as raspberry. Whites are lively and fruity. Rosés and whites are drunk young.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Haute-Vienne » est réservée aux vins tranquilles rouges, rosés et blancs. Les vins à indication géographique protégée \"Haute-Vienne\" présentent un titre alcoométrique volumique acquis minimum de 9 %. Le titre alcométrique volumique total, l'acidité totale, l'acidité volatile et la teneur en anhydride sulfureux total sont fixés par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges sont des vins souples, principalement issus de la vinification du cépage gamay N. Ces vins expriment la typicité du cépage gamay N en présentant d’intenses arômes de fruits rouges frais, voire d’arômes plus amyliques et un bon équilibre, sans acidité trop marquée. Les vins rosés sont issus de la vinification de gamay N principalement mais aussi de pinot noir N. Ce sont des vins secs très frais et légèrement acides qui présentent une faible intensité colorimétrique et développent d’intenses arômes de fruits rouges tels que la framboise. La rondeur et le bon équilibre des vins permettent à ces arômes de s’exprimer pleinement. Les vins blancs sont vifs et fruités et se consomment jeunes, à l’instar des rosés.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1157",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1157_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The department is in the centre of France, where the Massif Central ends in the north-west. It is a gentle land of hills, small valleys and plateaus, crossed from east to west by the Vienne. The rock is granite, gneiss and schist, and it gives acid soils, usually rich in sand and poor in clay.\n\nThe vineyard is in one commune, Verneuil-sur-Vienne, about ten kilometres from Limoges, on slopes of gneiss and schist.\n\nThe climate is mild and oceanic, with plenty of steady rain, cool winters and fairly warm summers. Rain averages 1,050 mm a year, well above the French average, and nears 1,200 mm in the hills, where it is colder. The north and centre are milder and drier, and that is where vines stood in the past.\n\nThe Limousin was once a wine region, with vines on record since the Middle Ages, but most were given up in the 19th and 20th centuries.",
+   "original": "Informations détaillées sur la zone géographique: Situé au centre de la France, le département de la Haute-Vienne s’inscrit dans la terminaison nord-ouest du Massif Central dont il constitue les premiers contreforts occidentaux. La zone géographique se caractérise donc par la présence de larges massifs granitiques et de plateaux métamorphiques (gneiss et schistes) mis en place durant l’ère primaire. Les principaux sols observés, issus de l’altération de ces formations rocheuses, sont donc des sols acides généralement riches en sables et pauvres en argiles. La nature de la roche altérée est toutefois à l’origine d’une certaine variabilité de textures. Parcourue d’est en ouest par le fleuve « Vienne », la Haute-Vienne offre un paysage au relief doux, constitué de collines, vallons et plateaux, issus de la lente érosion différentielle du socle hercynien. Le vignoble de la Haute-Vienne s’étend sur la commune de Verneuil-sur-Vienne, située à une dizaine de kilomètres à l’est de Limoges, dont il occupe les coteaux gneisseux et schisteux. La Haute-Vienne bénéficie d’un climat océanique tempéré, localement altéré par les variations d’altitudes. Il est principalement marqué par une forte et régulière pluviométrie ainsi que par des hivers frais et des étés assez chauds. La pluviométrie moyenne de 1 050 mm par an, bien supérieure à la moyenne nationale, offre des conditions propices au développement de la végétation. Les zones de montagne présentent toutefois une pluviométrie plus importante et proche des 1 200 mm par an, associée à des températures plus basses. Le nord et le centre du département ne subissent pas cette influence montagnarde et présentent ainsi un climat plus doux et plus sec, plus propice à la culture de la vigne. C’est d’ailleurs sur ces secteurs que la vigne était historiquement implantée en Haute-Vienne. La répartition équilibrée de la pluviométrie au cours de l’année permet un bon approvisionnement hydrique de la vigne au cours de son cycle végétatif. Informations détaillées sur le produit: La Haute-Vienne, et plus globalement le Limousin auquel elle appartient, est une ancienne région viticole française qui a toutefois connu une forte déprise durant les XIXe et XXe siècles. Divers écrits attestent de l’existence de vignes dans la région dès le Moyen-Âge. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1157",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1157_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Muscat Cendré",
+     "Noir Fleurien",
+     "Oberlin",
+     "Valerien",
+     "Rosé du Var",
+     "Grassen",
+     "Lival"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Muresconu",
+     "Pagadebiti",
+     "Bouteillan",
+     "Riminèse"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles rouges, rosés et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1157",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "id": "it-sovana",
+ "name": {
+  "local": "Sovana"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1490",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1490 — Sovana",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6906"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-sovana.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.56489,
+   42.60719
+  ],
+  "bbox": [
+   11.28279,
+   42.4341,
+   11.81951,
+   42.77986
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aleatico",
+   "cabernet-sauvignon",
+   "ciliegiolo",
+   "merlot-noir",
+   "sangiovese"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1490",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1490_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "aleatico": "Aléatico",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "ciliegiolo": "Ciliegiolo",
+   "merlot-noir": "Merlot",
+   "sangiovese": "Prugnolo Gentile"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "aleatico",
+   "ciliegiolo",
+   "merlot-noir",
+   "sangiovese",
+   "cabernet-sauvignon"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1490",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1490_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 (Base ampelografica) 2.1 I vini a denominazione di origine controllata «Sovana» devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: «Sovana» Rosso, «Sovana» Rosso Superiore, «Sovana» Rosso Riserva e «Sovana» Rosato: Sangiovese: almeno il 50%. Possono concorrere alla produzione di detti vini, fino a un massimo del 50%, le uve a bacca rossa provenienti da altri vitigni idonei alla coltivazione per la regione Toscana. «Sovana» Aleatico Superiore, «Sovana» Aleatico Riserva, «Sovana» Aleatico Passito e «Sovana» Aleatico Riserva Passito Aleatico: minimo 85%. Possono concorrere alla produzione di detti vini, fino a un massimo del 15%, le uve a bacca rossa provenienti da altri vitigni idonei alla coltivazione per la regione Toscana. «Sovana» Cabernet Sauvignon Superiore e «Sovana» Cabernet Sauvignon Riserva: Cabernet Sauvignon: minimo 85%. Possono concorrere alla produzione di detti vini, fino a un massimo del 15%, le uve a bacca rossa provenienti da altri vitigni idonei alla coltivazione per la regione Toscana. «Sovana» Ciliegiolo Superiore e «Sovana» Ciliegiolo Riserva: Ciliegiolo: minimo 85%. Possono concorrere alla produzione di detti vini, fino a un massimo del 15%, le uve a bacca rossa provenienti da altri vitigni idonei alla coltivazione per la regione Toscana. «Sovana» Merlot Superiore e «Sovana» Merlot Riserva: Merlot: minimo 85%. Possono concorrere alla produzione di detti vini, fino a un massimo del 15%, le uve a bacca rossa provenienti da altri vitigni idonei alla coltivazione per la regione Toscana. «Sovana» Sangiovese Superiore e «Sovana» Sangiovese Riserva: Sangiovese: minimo 85%. Possono concorrere alla produzione di detti vini, fino a un massimo del 15%, le uve a bacca rossa provenienti da altri vitigni idonei alla coltivazione per la regione Toscana. 2.2 I vitigni idonei alla coltivazione per la Regione Toscana, citati al precedente comma 1, sono quelli iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n. 242 del 14 ottobre 2004, e successivi aggiornamenti, il cui elenco completo è riportato nell’allegato 1 al presente disciplinare.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 77.0,
+   "max_yield_kg_ha": 11000.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Sovana red is ruby with violet glints. The Superiore wines are ruby or deep red, turning towards garnet with age. They may name Cabernet Sauvignon, Aleatico, Sangiovese, Ciliegiolo or Merlot. The rosé is pale pink to cherry pink.\n\nThe nose is winy and characteristic, with spice in the Cabernet Sauvignon Superiore and fruit in the Sangiovese Superiore and Merlot Superiore. The rosé is delicate, with intense fruit.\n\nThe taste is dry, harmonious and balanced, and fuller in the Superiore wines. The Aleatico Passito is sweet, and the Aleatico Superiore runs from dry to sweet. The rosé is dry, harmonious and lightly tart.",
+   "original": "Sovana DOC Tipologie -Vino -rosso -Caratteristiche organolettiche Breve descrizione testuale Colore: rosso rubino con riflessi violacei; rosso rubino o rosso intenso tendente al granato con l’invecchiamento nelle tipologie Superiore e Superiore Cabernet Sauvignon, Aleatico, Sangiovese, Ciliegiolo e Merlot; dal rosa tenue al rosa cerasuolo nel rosato. Odore: vinoso, più o meno intenso e caratteristico, con note speziate nel Cabernet Sauvignon Superiore e note fruttate nel Sangiovese Superiore e Merlot Superiore; delicato, con intense note fruttate nel rosato. Sapore: asciutto, armonico ed equilibrato, più corposo nelle tipologie Superiore; dolce nell’Aleatico Passito, da secco a dolce nell’Aleatico Superiore; asciutto, armonioso, leggermente acidulo nel rosato. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1490",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1490_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The land is hills and foothills, with good rainfall but little of it in summer. The soils are tufa, mostly on lava and volcanic rock, and very fertile.\n\nWine growing here goes back to the Etruscans, who kept their wine in caves dug in the tufa. Vineyards were already densely planted in ancient times. Traditional grapes (Aleatico, Ciliegiolo, Sangiovese) stand beside modern ones (Cabernet Sauvignon, Merlot). The wines are full, round, broad and velvety, with complex aromas.",
+   "original": "Sovana DOC Il territorio è collinare e pedecollinare, con buona piovosità e scarse piogge estive; i terreni sono su formazioni costituite prevalentemente da rocce effusive e vulcanoclastiche, tufacei, la cui fertilità chimica e biologica è elevata. È una zona viticola storica, risalente agli Etruschi, dove i vini erano conservati in grotte scavate nel tufo. I vigneti già anticamente avevano elevate densità di impianto e, tra le varietà, sono presenti sia le tradizionali del territorio (Aleatico, Ciliegiolo, Sangiovese) che altre più moderne (Cabernet Sauvignon, Merlot), che riescono a esprimere una forte caratterizzazione dei vini, pieni, rotondi, ampi, vellutati, con un quadro aromatico complesso.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1490",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1490_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

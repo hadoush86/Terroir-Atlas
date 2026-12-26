@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Zonda"
+  ],
+  "label": "the department of Zonda"
+ },
+ "year": 2025,
+ "total_ha": 581,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 34.9,
+   "ha": 203,
+   "id": "cot"
+  },
+  {
+   "name": "Moscatel De Alejandria",
+   "colour": "white",
+   "pct": 16.5,
+   "ha": 96,
+   "id": "muscat-of-alexandria"
+  },
+  {
+   "name": "Tannat",
+   "colour": "red",
+   "pct": 12.0,
+   "ha": 70,
+   "id": "tannat"
+  },
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 8.6,
+   "ha": 50,
+   "id": "cereza"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 6.6,
+   "ha": 39,
+   "id": "syrah"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 4.9,
+   "ha": 28,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 3.0,
+   "ha": 17,
+   "id": "cabernet-franc"
+  },
+  {
+   "name": "Pinot Gris",
+   "colour": "pink",
+   "pct": 2.6,
+   "ha": 15,
+   "id": "pinot-gris"
+  }
+ ],
+ "other_pct": 10.9,
+ "colours": {
+  "red": 62.9,
+  "white": 24.6,
+  "pink": 12.4
+ },
+ "note": "Share of vineyard area by variety in the department of Zonda, as registered with INV in 2025 (vines in production). Published per department, so this covers more than Valle de Zonda alone. What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 40% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-valle-de-zonda"
+}

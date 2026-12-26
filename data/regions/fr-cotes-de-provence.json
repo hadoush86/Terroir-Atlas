@@ -1,0 +1,374 @@
+{
+ "id": "fr-cotes-de-provence",
+ "name": {
+  "local": "Côtes de Provence"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [
+  "fr-cotes-de-provence-sainte-victoire",
+  "fr-cotes-de-provence-la-londe"
+ ],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0392",
+  "status": "registered",
+  "year_created": {
+   "value": 1977,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3911",
+     "title": "Cahier des charges: Côtes de Provence",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC recognised on 24 October 1977."
+  },
+  "governing_body": "Conseil Interprofessionnel des Vins de Provence (CIVP)",
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1158 of 22 septembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3911",
+     "title": "Cahier des charges (PDO-FR-A0392, eAmbrosia attachment 3911)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0392 — Côtes de Provence",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 323"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-de-provence.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   6.18053,
+   43.39401
+  ],
+  "bbox": [
+   5.43585,
+   42.98526,
+   7.10564,
+   43.94729
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "barbaroux",
+   "cabernet-sauvignon",
+   "calitor-noir",
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "garnacha-tinta",
+   "monastrell",
+   "semillon",
+   "syrah",
+   "tibouren",
+   "trebbiano-toscano",
+   "vermentino"
+  ],
+  "unresolved": [],
+  "note": "Every variety the rule book permits, with its part in the wine shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "barbaroux": "Barbaroux",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calitor-noir": "Calitor",
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "garnacha-tinta": "Grenache",
+   "monastrell": "Mourvèdre",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "tibouren": "Tibouren",
+   "trebbiano-toscano": "Ugni Blanc",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     },
+     {
+      "name": "Tibouren",
+      "id": "tibouren"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet Sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Semillon",
+      "id": "semillon"
+     },
+     {
+      "name": "Ugni Blanc",
+      "id": "trebbiano-toscano"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     }
+    ]
+   },
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Semillon",
+      "id": "semillon"
+     },
+     {
+      "name": "Ugni Blanc",
+      "id": "trebbiano-toscano"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     }
+    ],
+    "accessory": []
+   }
+  ],
+  "roles_not_in_version": [],
+  "roles_version": "22 September 2011",
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3911",
+   "title": "Cahier des charges: Côtes de Provence",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0392",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0392_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 66.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 66.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3911",
+    "title": "Cahier des charges (PDO-FR-A0392, eAmbrosia attachment 3911)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 22 septembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3911",
+    "title": "Cahier des charges (PDO-FR-A0392, eAmbrosia attachment 3911)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   },
+   "ageing": [
+    {
+     "term": "Vineyard",
+     "rule": "Main grapes make up at least 70% of the vines, and none more than 90%"
+    },
+    {
+     "term": "Sub-areas",
+     "rule": "Sainte-Victoire, Fréjus, La Londe and Pierrefeu may stand on the label under stricter rules"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3911",
+    "title": "Cahier des charges: Côtes de Provence",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Almost nine bottles in ten are rosé. The colour is pale pink. The scent can be white fruit, citrus, exotic fruit, red fruit or flowers. The wine is round and lively at the same time.\n\nThere are two kinds of red. Some are fruity and best young. Others are made to keep: they smell of black fruit, cocoa and spices, and their tannins are strong but silky.\n\nWhites are dry, with citrus, white flowers, resin or honey.",
+   "original": "Les vins rosés tranquilles constituent la grande majorité de la production. Ils représentent 89 % de la production en 2009. Le vignoble produit également des vins rouges et blancs. Les vins rosés offrent une robe rose pâle. Produits de haute expression, ils présentent, selon leur origine, une palette aromatique fruitée (fruits blancs, agrumes, fruits exotiques, fruits rouges,…) ou florale, mêlée de notes minérales ou empyreumatiques, et soutenue par une structure équilibrée entre rondeur et vivacité. Les vins rouges, de couleur sombre, couvrent deux types : - des vins rouges fruités, issus de cuvaison courte, à consommer rapidement ; - des vins rouges de longue garde, aux arômes complexes de fruits noirs, cacao, venaison, épices et aux tanins puissants, soyeux obtenus grâce à des cuvaisons longues. 14 Les vins blancs, secs, présentent une robe jaune à reflets verts, brillante et limpide, avec des arômes fruités d’agrumes, floraux (fleurs blanches), balsamique ou de miel.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3911",
+     "title": "Cahier des charges: Côtes de Provence",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The area runs from the limestone of lower Provence in the west to old crystalline rock in the east, the hills of the Maures and the Tanneron near the sea.\n\nVines grow in very different places: by the coast, in the valley inland, on terraces in the hills behind it, and at the foot of the mountain Sainte-Victoire.\n\nThe climate is Mediterranean, but it changes from place to place. The strong wind Mistral blows hard in the west. Because each grape reacts differently to heat and drought, growers mix many of them.",
+   "original": "Localisation géographique La zone géographique s’étend de la basse Provence calcaire, à l’ouest et au nord, à la basse Provence cristalline, au sud et à l’est (Maures et Esterel). La vigne marque le paysage de cette zone géographique. Elle longe les plages de la Méditerranée, se faufile dans les vallées, s’étale sur la rocaille écrasée de soleil, s’arrête aux lisières parfumées des pinèdes, s’ouvrant ainsi à la douceur du domaine maritime et excluant les territoires dominés par des influences climatiques continentales. Elle est ainsi délimitée sur 84 communes, dont 68 dans le département du Var, 15 dans le département des Bouches-du-Rhône et une dans le département des Alpes-Maritimes, sur les rives du fleuve Var. Un climat contrasté La zone géographique est soumise au climat méditerranéen de type provençal caractérisé par une longue saison sèche et chaude, des hivers doux et secs, des automnes et des printemps pluvieux. Des nombreuses variantes climatiques, aux incidences fortes, peuvent être décrites selon la présence de lignes de reliefs et en fonction des ouvertures permettant l’influence plus ou moins prononcée de la mer Méditerranée. Les températures moyennes annuelles atteignent 15°C. Les précipitations moyennes annuelles sont comprises entre 600 millimètres et 900 millimètres. L’ensoleillement annuel est supérieur à 2700 heures. Les vents du nord et du nord-ouest sont les plus importants (Mistral). Leur influence est décroissante d’ouest en est. Ces vents froids dégagent le ciel et dessèchent l’atmosphère. 12 Les vents du sud et du sud-est sont porteurs d’humidité et de pluies. Leur influence est croissante de l’ouest vers l’est de la zone géographique. Ce climat détermine de nombreux mésoclimats. […]",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3911",
+     "title": "Cahier des charges: Côtes de Provence",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Greek sailors, the Phocaeans, planted the first vines about 600 years before our era. Under the Romans the vineyard grew. Divers in the bay of Toulon have found wine jars from the 2nd century that carry the name of the seller. After phylloxera, villages rebuilt their vineyards and founded co-operative cellars. From 1936, workers in France had paid holidays. Many came to the coast in summer and learned to love the fresh rosé.",
+  "key_dates": [
+   {
+    "year": 1858,
+    "event": "The name “Côtes de Provence” is first used officially"
+   },
+   {
+    "year": 1951,
+    "event": "Côtes de Provence becomes a VDQS wine"
+   },
+   {
+    "year": 1955,
+    "event": "A list of 23 estates may use the words “cru classé”"
+   },
+   {
+    "year": 1977,
+    "event": "AOC recognised (24 October)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3911",
+    "title": "Cahier des charges: Côtes de Provence",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.tastefrance.com/essentials/wine-and-spirits/cotes-de-provence",
+    "title": "Côtes de Provence",
+    "publisher": "Taste France (French Ministry of Agriculture)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "id": "fr-haute-vallee-de-l-orb",
+ "name": {
+  "local": "Haute Vallée de l'Orb"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1163",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1983-12-09"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1163 — Haute Vallée de l'Orb",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3161"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-rouges",
+   "cot",
+   "vermentino",
+   "bourboulenc",
+   "monastrell",
+   "viognier",
+   "muscat-a-petits-grains-blancs",
+   "chardonnay-blanc",
+   "chasan",
+   "garnacha-tinta",
+   "terret-blanc",
+   "terret-gris",
+   "terret-noir",
+   "garnacha-roja",
+   "sauvignon-blanc",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "roussanne",
+   "syrah",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir",
+   "cabernet-franc",
+   "marselan",
+   "marsanne",
+   "verdot-petit",
+   "graciano",
+   "tempranillo-tinto",
+   "carignan-blanc",
+   "viura",
+   "carignan-noir"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1163",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1163_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1163",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1163_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-haute-vallee-de-l-orb.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   3.38915,
+   43.59094
+  ],
+  "bbox": [
+   2.53992,
+   43.2128,
+   4.19445,
+   43.97157
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR813 Hérault). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1163",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1163_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Haute Vallée de l'Orb covers still wines, quality sparkling wines and wines from overripe grapes, red, rosé or white. Still wines have at least 11.5% actual alcohol. All other limits, for each of the three kinds, are those of EU law.\n\nThe wines are known above all for intense aroma and freshness.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Haute Vallée de l’Orb » est réservée aux vins tranquilles, vins mousseux de qualité, vins de raisins surmûris, rouges, rosés, blancs. Les vins tranquilles bénéficiant de l’indication géographique protégée «Haute Vallée de l’Orb» présentent un titre alcoométrique volumique acquis minimum de 11,5% vol. Pour les vins tranquilles, les teneurs (minimum ou maximum) en titre alcoométrique volumique total, acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Pour les vins mousseux de qualité, les teneurs (minimum ou maximum) en titre alcoométrique volumique acquis, en titre alcoométrique volumique total, acidité totale, acidité volatile, anhydride sulfureux total et anhydride carbonique sont celles fixées par la réglementation communautaire. Pour les vins de raisins surmûris, les teneurs (minimum ou maximum) en titre alcoométrique volumique acquis, titre alcoométrique volumique total, titre alcoométrique volumique naturel et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins produits sont avant tout caractérisés par leur expression aromatique intense et leur fraicheur. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1163",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1163_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is in the Hérault, and mountains draw its limits: the Espinouse and the Caroux, 1065 m, to the north, the Avants-Monts, 753 m, to the south, and the Monts d'Orb and the Escandorgue. It is the far western end of the Cévennes. Three valleys, the Orb, the Mare and the Jaur, follow the main faults and cut into the hills.\n\nIt sits on broken ground at the southern edge of the Massif Central, so the rock and soils are very mixed. Seven kinds of land have been told apart: volcanic plateaus, hills of metamorphic rock, slopes of sandstone and marl, the red “ruffes” of Lodève, limestone plateaus and hills, young plains and acid sandstone.\n\nThe climate is a softened Mediterranean one. Most vines get 800 to 1200 mm of rain a year and stand in a cool to cold zone. Water is never short early on and only moderately so as the grapes ripen. Nights are cool, which suits the vine.\n\nVines came in antiquity. In the Middle Ages the monks of Joncels and Villemagne planted the slopes, and in the 19th century many miners worked small plots of their own.",
+   "original": "Informations détaillées sur la zone géographique: La zone géographique de cet indication géographique située dans le département de l’Hérault au sud de la France, est naturellement bien définie par les montagnes qui l’entourent : -L’Espinouse et le Caroux (1065 m d’altitude) au nord, -les Avants-Monts (753 m d’altitude) au sud, -les Monts d’Orb et l’Escandorgue d’est en ouest, Cette région correspond à l’extrême ouest des Cévennes, elle est prolongée par la Montagne Noire à l’ouest. Trois vallées suivant les failles principales, l’Orb, la Mare et le Jaur incisent les montagnes et soulignent le contact brutal des reliefs. La Haute Vallée de l’Orb est marquée par de nombreux substrats. Elle se situe sur la zone de fractures géologiques des Cévennes au sud du Massif Central. Les sols présentent une diversité tant au niveau de leur composition chimique qu’au niveau de leur texture. Ainsi sur la zone de production ont été identifiées 7 unités pédo-paysagères sur lesquelles le comportement de la vigne se révèle homogène, au regard des pentes, des profondeurs et de la pierrosité (plateaux sur formations volcaniques, collines sur substrats métamorphiques, versants sur grès et marnes, Ruffes du Lodévois, plateaux et collines calcaires, plaines colluviales récentes, grès acides). En ce qui concerne le climat, la Haute Vallée de l’Orb se définit par un mésoclimat méditerranéen atténué. La majeure partie de la zone viticole se caractérise par : -des niveaux d’humidité différents qui reçoivent entre 800 et 1200 mm d’eau par an, -des vignes se situant dans une zone « fraîche à froide » recevant moins de 1350 °C de températures actives durant la période végétative de la vigne. Il n’existe pas de contraintes hydriques précoces. Elles sont modérées durant la maturité. Enfin, cette zone de production est considérée comme une zone à nuits fraîches ou fraîches à tempérées, condition favorable au bon développement de la vigne. Informations détaillées sur le produit: Dès l’antiquité, la vigne fut introduite dans la région et au moyen âge, les moines des abbayes de Joncels et Villemagne, communes de l’Indication géographique Protégée, surent développer la culture de la vigne sur les coteaux de la Haute vallée de l’Orb. L’agriculture des Hauts cantons restera toutefois diversifiée sur une agriculture vivrière basée sur l’élevage, un peu de céréales, la châtaigne et la vigne. C’est au XIXème siècle avec le développement de l’activité minière que l’on verra de nombreux mineurs cultiver de petites parcelles de vigne, contribuant ainsi au développement de la viticulture locale. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1163",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1163_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Haute Vallée de l'Orb vin de raisins surmûris",
+     "Haute Vallée de l'Orb vin mousseux de qualité"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1983-12-09; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Quality sparkling wine",
+   "Wine of overripe grapes"
+  ],
+  "colours_words": "est réservée aux vins tranquilles, vins mousseux de qualité, vins de raisins surmûris, rouges, rosés, blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1163",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "id": "us-sierra-foothills",
+ "name": {
+  "local": "Sierra Foothills",
+  "en": "Sierra Foothills"
+ },
+ "country": "US",
+ "parent": null,
+ "children": [
+  "us-california-shenandoah-valley",
+  "us-el-dorado",
+  "us-fair-play",
+  "us-fiddletown",
+  "us-north-yuba",
+  "us-el-dorado"
+ ],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.120",
+  "status": "registered",
+  "year_created": {
+   "value": 1987,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.120",
+     "title": "27 CFR § 9.120 Sierra Foothills",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 1987-12-18."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.120",
+   "title": "27 CFR § 9.120 Sierra Foothills",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-sierra-foothills.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -120.65216,
+   38.34056
+  ],
+  "bbox": [
+   -121.35149,
+   37.18179,
+   -119.72328,
+   39.45517
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) Beginning on the “Chico” map at the point of intersection of the north border of T(ownship) 18 N(orth), R(ange) 6 E(ast), with S. Honcut Creek the boundary proceeds approximately 3.5 miles, in a generally south and southwesterly direction, along the eastern bank of S. Honcut Creek to the point where S. Honcut Creek meets the western border of T. 18 N., R. 6 E.; (2) Then south, approximately 15 miles, along the western borders of T. 18 N., T. 17 N., and T. 16 N. in R. 6 E., to the point where the western border of T. 16 N., R. 6 E. meets the northernmost perimeter of Beale Air Force Base in the southwestern corner of T. 16 N., R. 6 E.; (3) Then east, south and west along the perimeter of Beale Air Force Base to the point where the perimeter of Beale Air Force Base intersects the western border of R. 7 E. in T. 14 N.; (4) Then south, approximately 24 miles, along the western borders of T. 14 N., T. 13 N., T. 12 N., and T. 11 N. in R. 7 E., to the southwestern corner of T. 11 N., R. 7 E. (see “Sacramento” map); (5) Then east, approximately six miles, along the south border of T. 11 N., R. 7 E., to the southeastern corner of T. 11 N., R. 7 E.; (6) Then in a south southeasterly direction, in a straight line, approximately three miles, to the northeasternmost corner of Sacramento County in T. 10 N., R. 8 E.; (7) Then continuing in a south southeasterly direction, in a straight line, along the Sacramento County—El Dorado County line, approximately 15 miles, to the point where the county line meets the Cosumnes River in the southwestern corner of T. 8 N., R. 9 E.; (8) Then south, in a straight line, approximately 14.1 miles, along the Sacramento County—Amador County line, to the point where the county line meets Dry Creek in the northwestern corner of T. 5 N., R. 9 E.; (9) Then in a south southeasterly direction, in a stright line, approximately 5.4 miles. along the San Joaquin County—Amador County line, to the point where the Mokelumne River forms the Amador County—Calaveras County line in T. 4 N., R. 9 E.; (10) Then continuing in a south southeasterly direction, in a straight line, approximately 10.4 miles, along the San Joaquin County-Calaveras County line, to the point where the power line meets the western border of T. 3 N., R. 10 E.; (11) Then in a southeasterly direction, in a straight line, approximately 22.4 miles, along the Calaveras County-Stanislaus County line to the point where the county line meets the Stanislaus River in T. 1 S., R. 12 E. (see “San Jose” map); (12) Then in a southeasterly direction, in a straight line, approximately 20 miles, along the Tuolumne County-Stanislaus County line to the point where the county lines of Tuolumne, Mariposa, Stanislaus and Merced counties meet in the southeast corner of T. 3 S., R. 14 E.; (13) Then continuing along the Mariposa County-Merced County line in a generally southeasterly direction, approximately 37 miles, to the point where the county lines of Mariposa, Merced and Madera counties meet in the northwestern corner of T. 9 S, R. 18 E.; (14) Then northeasterly in a straight line, approximately 23 miles, along the Mariposa County-Merced County line to the point, approximately one mile west of Miami Mountain, where the Mariposa County-Merced County line meets the western border of the boundary of the Sierra National Forest in T. 6S, R. 20 E. (see “Mariposa” map); (15) Then in a generally northerly and westerly direction, along the western borders of the Sierra and Stanislaus National Forests in Mariposa County (see “San Jose” map); (16) Then in a generally northerly and westerly direction, along the western border of the Stanislaus National Forest in Tuolumne County (see “Sacramento” map); (17) Then in a generally northerly and westerly direction, along the western border of the Stanislaus National Forest in Calaveras and Amador counties; (18) Then in a generally northerly and westerly direction, along the western border of the El Dorado National Forest in Amador, El Dorado and Placer counties (see “Chico” map); (19) Then in a generally northerly and westerly direction, along the western border of the Tahoe National Forest in Placer, Nevada and Yuba counties to the point south of Ruef Hill where the western border of the Tahoe National Forest intersects the northeast corner of T. 18 N., R. 6 E.; (20) Then west, approximately five miles, along the north border of T. 18 N., R. 6 E., to the point of beginning.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.120",
+     "title": "27 CFR § 9.120 Sierra Foothills",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

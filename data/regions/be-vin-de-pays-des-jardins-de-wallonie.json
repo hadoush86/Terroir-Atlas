@@ -1,0 +1,243 @@
+{
+ "id": "be-vin-de-pays-des-jardins-de-wallonie",
+ "name": {
+  "local": "Vin de pays des jardins de Wallonie"
+ },
+ "country": "BE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-BE-A0010",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-BE-A0010 — Vin de pays des jardins de Wallonie",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5344"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabertin",
+   "cabernet-jura",
+   "bronner-17129",
+   "auxerrois",
+   "gewuerztraminer",
+   "gamay-noir",
+   "dornfelder",
+   "helios",
+   "chardonnay-blanc",
+   "mueller-thurgau-weiss",
+   "leon-millot",
+   "solaris",
+   "sirius",
+   "saint-laurent",
+   "rondo",
+   "regent",
+   "pinotin",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "phoenix"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-BE-A0010",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-BE-A0010_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-BE-A0010",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-BE-A0010_sd0.txt."
+   }
+  ],
+  "principal": [
+   "cabertin",
+   "cabernet-jura",
+   "bronner-17129",
+   "auxerrois",
+   "gewuerztraminer",
+   "gamay-noir",
+   "dornfelder",
+   "helios",
+   "chardonnay-blanc",
+   "mueller-thurgau-weiss",
+   "leon-millot",
+   "solaris",
+   "sirius",
+   "siegerrebe",
+   "saint-laurent",
+   "rondo",
+   "regent",
+   "pinotin",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "phoenix"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-BE-A0010",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-BE-A0010_sd0.txt."
+  },
+  "spec_names": {
+   "cabertin": "Cabertin",
+   "cabernet-jura": "Cabernet Jura",
+   "bronner-17129": "Bronner",
+   "auxerrois": "Auxerrois",
+   "gewuerztraminer": "Gewürztraminer",
+   "gamay-noir": "Gamay",
+   "dornfelder": "Dornfelder",
+   "helios": "Helios",
+   "chardonnay-blanc": "Chardonnay",
+   "mueller-thurgau-weiss": "Muller-Thurgau",
+   "leon-millot": "Léon-millot",
+   "solaris": "Solaris",
+   "sirius": "Sirius",
+   "siegerrebe": "Sieger",
+   "saint-laurent": "Saint laurent",
+   "rondo": "Rondo",
+   "regent": "Regent",
+   "pinotin": "Pinotin",
+   "pinot-noir": "Pinot Noir",
+   "pinot-gris": "Pinot Gris",
+   "pinot-blanc": "Pinot Blanc",
+   "phoenix": "Phoenix"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/be/be-vin-de-pays-des-jardins-de-wallonie.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   5.401,
+   50.15486
+  ],
+  "bbox": [
+   2.84672,
+   49.49724,
+   6.40503,
+   50.81192
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (BE3 Région wallonne). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-BE-A0010",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-BE-A0010_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Vin de Pays des Jardins de Wallonie is the regional wine (PGI) of Wallonia. It is still wine, white, red or rosé, dry and fruity, with a lively acidity, little tannin and a clear taste of its grapes. Whites are pale and finish mineral; reds are well coloured with a slight bitterness at the end. Wine matured in wood may taste of oak.\n\nThe grapes need at least 8% natural alcohol and the wine at least 9%. Residual sugar stays below 8 g/l, and total acidity lies between 4 and 7 g/l, counted as sulphuric acid. Total sulphur dioxide is limited to 150 mg/l in reds and 200 mg/l in whites and rosés.\n\nGrowers may enrich by up to 3% alcohol, to a total of no more than 11.5% in whites and 12% in reds, and may lower acidity by at most 1 g/l. The yield limit is 90 hl/ha.\n\nBoth Vitis vinifera and crossings of it with other vine species are allowed. That opens the door to varieties bred for cool places, such as Solaris, Regent, Rondo and Helios.",
+   "original": "Caractéristiques analytiques Description textuelle concise Le titre alcoométrique volumique naturel minimal est de 8 % vol. La teneur en sucre résiduels doit être inférieure à 8 g/l. L'acidité totale doit être comprise entre 4 et 7 g/l exprimée en H2SO4. L'acidité volatile maximale est de 18 méq/l pour les vins rouge et de 20méq/l pour les vins blancs et rosés. La teneur maximale en anhydride sulfureux totale est de 150 mg/l pour les vins rouges et de 200 mg/l pour les vins blancs et rosés. [table of figures left out] ",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-BE-A0010",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-BE-A0010_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "Grapes may come from anywhere in the Walloon Region: the provinces of Walloon Brabant, Hainaut, Liège, Luxembourg and Namur.\n\nThe climate is temperate and damp, and the soils are rich and varied. Growers plant both traditional grapes and crossings that suit the cold.\n\nThe grapes come in sharp, with little sugar or tannin. The cellar work aims to keep their fruit, and the result is light, fruity, lively wine with fairly low natural alcohol.\n\nRows stand 1 to 2.5 m apart with 0.9 to 1.3 m between vines, pruned to Guyot or Cordon de Royat, mostly with mown grass between them. The harvest is late.",
+   "original": "Vin de pays des Jardins de Wallonie Le climat tempéré humide et les sols riches et diversifiés, caractérisent la Wallonie et le vin qu'on y produit. Le vignobles est composé de variétés adaptées au climat froid, traditionnelles et inter spécifiques. Le raisin produit est acide, et peu chargé en sucres et en tanins. Cela donne des vins à l'acidité spécifique, avec un taux d'alcool naturel faible. Les méthodes de vinification mises en oeuvre permettent de maintenir les notes fruitées typiques des cépages. Ces éléments, associés aux savoir-faire des vignerons permettent d'obtenir des vins légers, fuités et vifs, spécifiques de la Wallonie.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-BE-A0010",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-BE-A0010_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-01-26; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Les vins sont tranquilles blancs, rouges ou rosés",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10993",
+   "title": "Technical file PGI-BE-A0010",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "id": "it-costa-viola",
+ "name": {
+  "local": "Costa Viola"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0640",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0640 — Costa Viola",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4807"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "magliocco-dolce",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "manzoni-bianco",
+   "greco-nero",
+   "chardonnay-blanc",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "aglianico",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "welschriesling",
+   "greco",
+   "nerello-mascalese",
+   "ansonica",
+   "gaglioppo",
+   "magliocco-canino",
+   "pinot-blanc",
+   "montonico-bianco",
+   "castiglione",
+   "calabrese",
+   "malvasia-nera-di-brindisi",
+   "prunesta",
+   "pecorello",
+   "marsigliana-nera",
+   "malvasia-bianca",
+   "guarnaccia",
+   "guardavalle",
+   "nocera"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0640",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0640_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0640",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0640_sd0.txt."
+   }
+  ],
+  "principal": [
+   "magliocco-dolce",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "manzoni-bianco",
+   "greco-nero",
+   "chardonnay-blanc",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "aglianico",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0640",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0640_sd0.txt."
+  },
+  "spec_names": {
+   "magliocco-dolce": "Nerello Cappuccio",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "merlot-noir": "Merlot",
+   "manzoni-bianco": "Manzoni Bianco",
+   "greco-nero": "Greco Nero",
+   "chardonnay-blanc": "Chardonnay",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "barbera-nera": "Barbera",
+   "aglianico": "Aglianico",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "gewuerztraminer": "Traminer Aromatico",
+   "semillon": "Semillon",
+   "sauvignon-blanc": "Sauvignon",
+   "sangiovese": "Sangiovese",
+   "welschriesling": "Riesling Italico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-costa-viola.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   15.96429,
+   38.23614
+  ],
+  "bbox": [
+   15.63222,
+   37.91655,
+   16.58208,
+   38.57103
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF65 Reggio di Calabria). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0640",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0640_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Costa Viola Bianco is straw yellow, light to deep. The nose is intense and characteristic, and the taste dry and harmonious. Total alcohol is at least 11%, dry extract without sugar at least 14 g/L and total acidity at least 5 g/L.\n\nThe Rosso is ruby, with a winy, characteristic nose and a warm, harmonious taste. Total alcohol is at least 12%, dry extract without sugar at least 19 g/L and total acidity at least 4.5 g/L.\n\nThe Rosso Novello is deep red, with an intense, fruity nose and a pleasant, harmonious taste. Total alcohol is at least 12%, dry extract without sugar at least 18 g/L and total acidity at least 4.5 g/L.\n\nThe Rosato is pink, light to deep. The nose is fine and characteristic, and the taste fresh and pleasant. Total alcohol is at least 11%, dry extract without sugar at least 16 g/L and total acidity at least 5 g/L.",
+   "original": "«Costa Viola» Bianco Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 11,00% vol; acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 14,0 g/l; Caratteristiche organolettiche: colore: giallo paglierino più o meno intenso; odore: intenso, caratteristico; sapore: asciutto, armonico. «Costa Viola» Rosso Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 12,00% vol; acidità totale minima: 4,5 g/l; estratto non riduttore minimo: 19,0 g/l; Caratteristiche organolettiche: colore: rosso rubino; odore: vinoso, caratteristico; sapore: caldo, armonico. «Costa Viola» Rosso novello Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 12,00% vol; acidità totale minima: 4,5 g/l; estratto non riduttore minimo: 18,0 g/l; Caratteristiche organolettiche: colore: rosso carico; odore: intenso, fruttato; sapore: gradevole, armonico. «Costa Viola» Rosato Caratteristiche analitiche: titolo alcolometrico volumico totale minimo:11,00% vol; acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 16,0 g/l; Caratteristiche organolettiche: colore: rosa più o meno intenso; odore: fine, caratteristico; sapore: fresco, gradevole. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0640",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0640_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area covers the communes of Bagnara Calabra, Palmi, Scilla and Seminara, in the province of Reggio Calabria. It is the stretch of coast just outside the Strait of Messina, from Scilla to Palmi. The land rises sharply and soon passes 500 m above sea level. The name is very old, and the text says that it seems to come from Homer.\n\nSheer rocky ridges stand over a sea that turns violet. Countless terraces, held up by dry-stone walls called armacie, support ground won from the wild slope.\n\nVines in Calabria go back to before 744 BC, when the Greeks landed on the eastern coast and called it Enotria, the land of wine. By the text’s account, Calabrian wines were given to winning athletes at the Olympic games. They were strong, travelled well and were shipped round the Mediterranean from Sibari, Crotone and Locri. The grapes, training, spacing and pruning are still the traditional ones.",
+   "original": "IGT \"Costa Viola\" Informazioni sulla zona geografica: 1) Fattori naturali rilevanti per il legame La zona geografica delimitata comprende l’intero territorio amministrativo dei seguenti comuni: Bagnara Calabra, Palmi, Scilla e Seminara in provincia di Reggio Calabria. Questo territorio costituisce la parte terminale dello stivale calabrese, è il tratto di costa appena fuori dallo stretto di Messina, che va da Scilla a Palmi ed è da tempo immemorabile che è definito Costa Viola. Pare sia stato Omero ad attribuire questo nome a tale territorio costiero che si esprime con bruschi innalzamenti, che portano il livello a superare in fretta i 500 m.s.l.m.-2) Fattori umani rilevanti per il legame Dire Scilla significa far tornare alla mente la leggenda omerica che descriveva il mitico mostro dalle sei teste e dai dodici piedi riparato nella rupe sotto il castello di Scilla, da dove scatenava il terrore tra i navigatori. Storicamente, l’origine della città si fa risalire al IV o III secolo a.C. con la costruzione del primo castello. Al 1085 d. C. risale, invece, Bagnara Calabra, fondata da Ruggiero il Normanno , che ne avviò una storia importante grazie all’interesse che suscitò nei Normanni. In Calabria il culto della vite ha origini antichissime, antecedenti al 744 a.C. quando sulle sue coste orientali vi approdarono i greci che la battezzarono col nome di Enotria, il cui significato deriva dalla radice greca “Oinos” (Vino) Terra del vino. I vini calabresi vantano un illustre passato di grande celebrità che raggiunse l’apice quando furono offerti come dono agli atleti vittoriosi alle gare olimpiadi. Vini robusti di alta gradazione e resistenti ai viaggi, i vini calabresi erano avviati al mercato Mediterraneo dai porti di Sibari Crotone e Locri. Particolare rilievo per la coltura della vite riveste la Costa Viola caratterizzata da costoni rocciosi a strapiombo su un mare che si dipinge di viola. Si tratta di un paesaggio segnato da innumerevoli terrazzamenti o armacìe (muretti di pietra a secco) che sostengono i terrapieni strappati alla natura selvaggia. base ampelografica dei vigneti: i vitigni idonei alla produzione del vino in questione sono quelli tradizionalmente coltivati nell’area di produzione. le forme di allevamento, i sesti d’impianto e i sistemi di potatura che, anche per i nuovi impianti, sono quelli tradizionali e tali da perseguire la migliore e razionale disposizione sulla superficie delle viti, sia per agevolare l’esecuzione delle operazioni colturali, sia per consentire la razionale gestione della chioma. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0640",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0640_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

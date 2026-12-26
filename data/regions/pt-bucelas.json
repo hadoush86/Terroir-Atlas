@@ -1,0 +1,182 @@
+{
+ "id": "pt-bucelas",
+ "name": {
+  "local": "Bucelas"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1463",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1991-12-24",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1463 — Bucelas",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5565"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-bucelas.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -9.15064,
+   38.88708
+  ],
+  "bbox": [
+   -9.19091,
+   38.83248,
+   -9.07043,
+   38.94082
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "arinto",
+   "rabo-de-ovelha",
+   "sercial"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "arinto": "Arinto",
+   "rabo-de-ovelha": "Rabo de Ovelha",
+   "sercial": "Sercial"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-PT-A1463",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-PT-A1463_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 70.0,
+   "min_planting_density_vines_ha": 3300.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Still and sparkling wines must hold at least 10.5% alcohol and 4 g/L of fixed acidity. Sparkling wine must be made by fermentation in the bottle. The wines must be clear.",
+   "original": "Vinho e vinho espumante Bucelas Características analíticas: Os vinhos Bucelas devem apresentar as características gerais definidas na legislação em vigor e ter um título alcoométrico volúmico adquirido mínimo de 10,5% vol. e uma acidez fixa mínima de 4,0 g/l, expressa em ácido tartárico. O método tecnológico a utilizar na preparação dos vinhos espumantes Bucelas deve ser o método de fermentação clássica em garrafa, devendo o produto apresentar um título alcoométrico volúmico adquirido mínimo de 10,5% vol. e uma acidez fixa mínima de 4,0 g/l, expressa em ácido tartárico. Características organolépticas: O vinho com direito à DO Bucelas deve apresentar-se límpido. O vinho branco deve apresentar cor entre citrino e palha dourado e o vinho tinto deve apresentar cor entre rubi e granada. Quanto ao aroma e sabor, os requisitos mínimos determinam que devem ter ausência de defeito. No que concerne o aroma, são aceites como descritivos organolépticos os seguintes: pouco aromático (tintos) ou ligeiro frutado (brancos) e sem defeitos, aroma com certa distinção, fino ou típico e aroma distinto ou típico intenso. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1463",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1463_sd0.txt. Summed up in English for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Bucelas is made mainly from Arinto, which must be at least 75%. The whites are lemon in colour and fruity, with the acidity typical of this grape. They are dry and soft, and turn golden and complex with age. Sparkling wines are fruity and very fresh, with fine, lasting bubbles.\n\nThe vineyards lie mainly on the slopes of the Trancão valley. The local climate is quite cold in winter and mild in summer. The soils are poor, from marl and hard limestone, with coarse material.\n\nWellington knew and valued the wine. After the Peninsular War it was very popular at the English court.",
+   "original": "Vinho e vinho espumante Bucelas Elementos relativos à área geográfica: A área de produção da denominação de origem Bucelas localiza-se principalmente nas encostas do vale do Rio Trancão e beneficia dum microclima típico da zona, bastante frio no Inverno e temperado no Verão. Os solos são pobres, predominantemente derivados de margas e calcários duros correspondentes às tradicionais “caeiras\", em rega profundos e com materiais grosseiros. Dados sobre o produto: O vinho BUCELAS é constituído predominantemente pela casta Arinto (mínimo de 75%), o que os qualifica como detentores de uma “personalidade forte”. Os vinhos brancos BUCELAS apresentam uma cor citrina, um sabor e aroma frutados e um acídulo característico da casta Arinto. São secos, suaves e quando envelhecidos ganham um sublime tom amarelo dourado e aromas terciários complexos. Os vinhos espumantes exibem-se com aroma e sabor bastante frutados, acentuada frescura e uma bolha muito fina e persistente que lhes confere uma excelente qualidade. Nexo causal: Bucelas encontra-se escondida e encastoada entre os seus vales apertados e abafados pelas altas colinas. Wellington conheceu e apreciou bastante o vinho de bucelas que foi aliás muito popular na corte inglesa, após a guerra peninsular, tendo dado a conhecer ao Príncipe Regente, mais tarde Jorge III. As principais características destes vinhos, que quando novos são vinhos levíssimos e acídulos e quando mais velhos se apresentam mais encorpados mas com aromas mais complexos, são uma consequência da boa conjugação entre a reduzida diversidade do encepamento com o clima e os solos da região. Estas características são também os principais elementos que influenciam os vinhos espumantes de Bucelas.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1463",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1463_sd0.txt. Summed up in English for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1991-12-24; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

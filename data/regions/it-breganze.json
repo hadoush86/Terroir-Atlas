@@ -1,0 +1,250 @@
+{
+ "id": "it-breganze",
+ "name": {
+  "local": "Breganze"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0439",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0439 — Breganze",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3961"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-breganze.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.56609,
+   45.72049
+  ],
+  "bbox": [
+   11.46766,
+   45.61976,
+   11.76307,
+   45.82188
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "chardonnay-blanc",
+   "friulano",
+   "marzemino",
+   "merlot-noir",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "sauvignon-blanc",
+   "vespaiola"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0439",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0439_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "sauvignon-blanc": "Sauvignon",
+   "friulano": "Tocai Friulano",
+   "vespaiola": "Vespaiola",
+   "carmenere": "Carmenere"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "vespaiola",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "chardonnay-blanc",
+   "carmenere",
+   "merlot-noir",
+   "marzemino",
+   "sauvignon-blanc",
+   "friulano",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0439",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0439_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 1. I vini a denominazione di origine controllata «Breganze» con uno dei seguenti riferimenti Tai (da Tocai friulano), Pinot bianco, Pinot grigio, Vespaiolo (da Vespaiola - anche in versione spumante), Chardonnay, Sauvignon, Pinot nero, Marzemino, Merlot, Cabernet Sauvignon e Cabernet (da Cabernet Franc e/o Cabernet Sauvignon e/o Carmenère) devono essere ottenuti da uve provenienti dai corrispondenti vitigni per almeno l'85%. Possono concorrere, fino a un massimo del 15%, le altre uve di altri vitigni di colore analogo non aromatici, ammessi alla coltivazione per la provincia di Vicenza . 2. I vigneti delle varietà Cabernet franc e Carmenère devono essere iscritti in elenchi distinti per ciascuna varietà. 3. Il vino a denominazione di origine controllata «Breganze» bianco è ottenuto dalle uve, dai mosti e dai vini delle seguenti varietà, provenienti dai vigneti in ambito aziendale, idonei alla produzione dei vini di cui al comma 1, nella seguente composizione: - Tocai friulano (albo vino Tai) per almeno il 50%; - altre varietà a bacca bianca congiuntamente o disgiuntamente, non aromatiche, elencate al precedente comma 1, fino a un massimo del 50%. 4. Il vino a denominazione di origine controllata «Breganze» rosso è ottenuto dalle uve, dai mosti e dai vini delle seguenti varietà, provenienti dai vigneti in ambito aziendale, idonei alla produzione dei vini di cui al comma 1, nella seguente composizione: - Merlot per almeno il 50%; - altre varietà a bacca rossa congiuntamente o disgiuntamente, non aromatiche, elencate al precedente comma 1, fino a un massimo del 50%. 5. Il vino a denominazione di origine controllata «Breganze» Torcolato è il vino ottenuto dalle uve provenienti dai vigneti idonei alla produzione dei vini della varietà Vespaiola e che rispondono ai requisiti di cui all'art. 4, comma quarto.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The whites are Bianco, Tai, Pinot Bianco, Pinot Grigio, Vespaiolo, Chardonnay and Sauvignon, all also as Superiore, and a sparkling Vespaiolo. They stand out for minerality, roundness, freshness and delicate, fruity scents. Total alcohol is at least 11%, dry extract without sugar at least 15 g/L and total acidity at least 5 g/L.\n\nBreganze Torcolato, also as Riserva, has intense scents of honey and raisins. The taste is off-dry to sweet, harmonious, velvety and firm. Total alcohol is at least 14% and dry extract without sugar at least 25 g/L.",
+   "original": "Bianco, Tai, Pinot b, Pinot g, Vespaiolo, Chardonnay, Sauvignon, tutti anche in versione \"superiore\"; Vespaiolo spumante. Breve descrizione testuale I vini bianchi della denominazione si contraddistinguono per caratteristiche di mineralità, rotondità, freschezza, profumi delicati e fruttati. Titolo alcolometrico volumico totale minimo 11,0 %; l’estratto non riduttore minimo 15,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,0 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): \"Breganze\": Torcolato, Torcolato riserva. Breve descrizione testuale Il vino a D.O.C. Breganze Torcolato si distingue per profumi intensi, caratteristici di miele e uva passita, sapore da abboccato a dolce, armonico, vellutato, deciso. Titolo alcolometrico volumico totale minimo 14,0 %; l’estratto non riduttore minimo 25,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0439",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0439_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The volcanic soils give the whites their minerality, and the reds good structure with mineral notes. Summers are hot but not sultry, rain comes at intervals and temperatures swing well. This builds floral and fruity scents in the whites, and fruit and spice in the reds.\n\nLittle rain in summer gives loose, healthy bunches. The wines are concentrated, with intense structure and body.",
+   "original": "Breganze La natura vulcanica dei suoli si riflette nei vini bianchi con caratteristiche di mineralità e nei rossi una buona struttura con note minerali. Il clima con estati calde non afose, precipitazioni cadenzate e buoni sbalzi termici favoriscono nei vini bianchi la formazione di precursori aromatici e dei profumi floreali e fruttati; nei rossi note fruttate e speziate. La scarsa piovosità in estate, favorisce la formazione di grappoli d’uva spargoli e sani che danno vini di qualità particolarmente concentrati, intensi di struttura e corpo.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0439",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0439_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Breganze Torcolato",
+     "Breganze Torcolato riserva"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Breganze Tai: Tai",
+     "Breganze Cabernet: Cabernet"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

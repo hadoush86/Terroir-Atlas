@@ -1,0 +1,442 @@
+{
+ "id": "cz-slovacka",
+ "name": {
+  "local": "Slovácká"
+ },
+ "country": "CZ",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-CZ-A0890",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-CZ-A0890 — Slovácká",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8348"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cz/cz-slovacka.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   17.26978,
+   48.91093
+  ],
+  "bbox": [
+   16.79493,
+   48.61725,
+   17.62605,
+   49.3052
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "acolon",
+   "agni",
+   "andre",
+   "ariana",
+   "aurelius",
+   "auxerrois",
+   "blauburger",
+   "blaufraenkisch",
+   "bojanka-bela",
+   "cabernet-dorsa",
+   "cabernet-moravia",
+   "cabernet-sauvignon",
+   "cerason",
+   "chardonnay-blanc",
+   "devin",
+   "domina",
+   "dornfelder",
+   "erilon",
+   "florianka",
+   "fratava",
+   "hans",
+   "hibernal",
+   "irsai-oliver",
+   "kerner",
+   "kofranka",
+   "laurot",
+   "lena",
+   "merlot-noir",
+   "mopr",
+   "mueller-thurgau-weiss",
+   "muscat-ottonel",
+   "nativa",
+   "neronet",
+   "neuburger",
+   "odesskii-chernyi",
+   "palava",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "pinot-precoce-noir",
+   "portugieser-blau",
+   "portugieser-grau",
+   "prachttraube",
+   "riesling-weiss",
+   "rinot",
+   "rubinet",
+   "saint-laurent",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "savilon",
+   "sevar",
+   "silvaner-gruen",
+   "veltliner-fruehrot",
+   "veltliner-gruen",
+   "veritas",
+   "vrboska",
+   "welschriesling",
+   "zweigeltrebe-blau",
+   "malverina",
+   "gewuerztraminer"
+  ],
+  "unresolved": [
+   {
+    "name": "Bílý Portugal",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Damascenka",
+    "why": "ambiguous: [1341, 10196]"
+   },
+   {
+    "name": "Mladen",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Modrava",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Ranuše Muškátová",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Rulenka",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Ryzlink Buketový",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Veltlínské Červenobílé",
+    "why": "ambiguous: [16157, 22521]"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Tramín červený.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-CZ-A0890",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-CZ-A0890_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "agni": "Agni",
+   "odesskii-chernyi": "Alibernet",
+   "andre": "André",
+   "ariana": "Ariana",
+   "aurelius": "Aurelius",
+   "auxerrois": "Auxerrois",
+   "blauburger": "Blauburger",
+   "cabernet-moravia": "Cabernet Moravia",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cerason": "Cerason",
+   "chardonnay-blanc": "Chardonnay",
+   "domina": "Domina",
+   "dornfelder": "Dornfelder",
+   "devin": "Dĕvín",
+   "erilon": "Erilon",
+   "florianka": "Florianka",
+   "blaufraenkisch": "Frankovka",
+   "fratava": "Fratava",
+   "hibernal": "Hibernal",
+   "irsai-oliver": "Irsai Oliver",
+   "kerner": "Kerner",
+   "kofranka": "Kofranka",
+   "laurot": "Laurot",
+   "lena": "Lena",
+   "merlot-noir": "Merlot",
+   "portugieser-blau": "Modrý Portugal",
+   "mopr": "Muškát Moravský",
+   "muscat-ottonel": "Muškát Ottonel",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "nativa": "Nativa",
+   "neronet": "Neronet",
+   "neuburger": "Neuburské",
+   "palava": "Pálava",
+   "rinot": "Rinot",
+   "rubinet": "Rubinet",
+   "pinot-blanc": "Rulandské Bílé",
+   "pinot-noir": "Rulandské Modré",
+   "pinot-gris": "Rulandské Šedé",
+   "riesling-weiss": "Ryzlink Rýnský",
+   "welschriesling": "Ryzlink Vlašský",
+   "sauvignon-blanc": "Sauvignon",
+   "savilon": "Savilon",
+   "sevar": "Sevar",
+   "saint-laurent": "Svatovavřinecké",
+   "silvaner-gruen": "Sylvánské Zelené",
+   "veltliner-gruen": "Veltlínské Zelené",
+   "veltliner-fruehrot": "Veltlínské červené rané (Malvasier)",
+   "veritas": "Veritas",
+   "vrboska": "Vrboska",
+   "zweigeltrebe-blau": "Zweigeltrebe",
+   "acolon": "Acolon",
+   "cabernet-dorsa": "Cabernet Dorsa",
+   "pinot-precoce-noir": "Jakubské",
+   "bojanka-bela": "Kamenorůžák Bílý",
+   "hans": "Modrý Janek",
+   "prachttraube": "Prachttraube",
+   "savagnin-blanc": "Tramín Bílý",
+   "portugieser-grau": "Šedý Portugal",
+   "gewuerztraminer": "Tramín červený (syn. Tramín, Gewürztraminer)",
+   "malverina": "Malverina"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "zweigeltrebe-blau",
+   "vrboska",
+   "veritas",
+   "veltliner-gruen",
+   "malvasia-22968",
+   "gewuerztraminer",
+   "saint-laurent",
+   "sevar",
+   "savilon",
+   "sauvignon-blanc",
+   "welschriesling",
+   "riesling-weiss",
+   "pinot-gris",
+   "pinot-noir",
+   "pinot-blanc",
+   "rubinet",
+   "rinot",
+   "palava",
+   "neuburger",
+   "neronet",
+   "nativa",
+   "muscat-ottonel",
+   "mopr",
+   "mueller-thurgau-weiss",
+   "portugieser-blau",
+   "merlot-noir",
+   "malverina",
+   "lena",
+   "laurot",
+   "kofranka",
+   "kerner",
+   "pinot-precoce-noir",
+   "irsai-oliver",
+   "hibernal",
+   "fratava",
+   "blaufraenkisch",
+   "florianka",
+   "erilon",
+   "dornfelder",
+   "domina",
+   "devin",
+   "chardonnay-blanc",
+   "cerason",
+   "cabernet-sauvignon",
+   "cabernet-moravia",
+   "cabernet-dorsa",
+   "blauburger",
+   "auxerrois",
+   "aurelius",
+   "ariana",
+   "andre",
+   "odesskii-chernyi",
+   "agni",
+   "acolon",
+   "veltliner-fruehrot",
+   "silvaner-gruen"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-CZ-A0890",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-CZ-A0890_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Tramín červený"
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Aerated Semi-Sparkling Wine",
+   "Liqueur Wine",
+   "Partially Fermented Grape Must",
+   "Quality Aromatic Sparkling Wine",
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine",
+   "Wine From Raisined Grapes",
+   "Wine Of Overripe Grapes"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 14000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Slovácká is the quality-wine name (PDO) for the Slovácko sub-region of Moravia: white, rosé and red wines. Grapes for quality wine need at least 15 degrees on the Czech must scale (degrees NM), the yield may not pass 14,000 kg per hectare, and the wine must hold at least 4.5% actual alcohol. Volatile acidity is capped at 18 meq per litre for whites and 20 for reds and rosés. A quality wine may be labelled varietal (odrůdové), made from no more than 3 grape varieties, or branded (známkové), made as a blend.\n\nWhites are fruity and flowery, with green apple, pear, citrus, meadow flowers and lime blossom. The acidity is marked and fresh, and the colour green-yellow to yellow-green. Late-harvest whites add quince, apricot, peach, jasmine and rose, with a fuller taste and clear mineral notes.\n\nRosés show red fruit (sour cherry and cherry), redcurrant and wild strawberry, with fresh, spicy acidity.\n\nReds combine fruit and herbs: cherry, sour cherry and redcurrant, sometimes with green pepper and meadow flowers. Acidity and tannin are more noticeable. Late-harvest reds turn to prune, ripe sour cherry and forest berries with light chocolate undertones.\n\nAbove the base wine stands the quality wine with attributes, whose grapes must come from a single sub-region and be checked by the state wine inspectorate. The ladder follows grape sugar on the Czech must scale (degrees NM): Kabinett (kabinetní víno) at least 19, late harvest (pozdní sběr) 21, selection of grapes (výběr z hroznů) 24, and selection of berries (výběr z bobulí) 27.\n\nThree sweet classes complete the ladder. Raisin selection (výběr z cibéb) is made only from selected berries with noble rot, or overripe ones, at 32 degrees NM or more. Ice wine (ledové víno) comes from grapes picked at minus 7 °C or colder and pressed still frozen, at 27 degrees or more. Straw wine (slámové víno) comes from grapes kept on straw or reeds, or hung in an airy room, for at least 3 months, at 27 degrees or more; they may be pressed after 2 months if they already reach 32.\n\nThe name also covers liqueur wine (15 to 22% actual alcohol), sparkling wine from a second fermentation (3 bar of pressure at 20 °C), aromatic sparkling wine, semi-sparkling wine with natural or added gas, and partly fermented grape must, sold as burčák when it meets the conditions. Labels may carry traditional terms such as Pěstitelský sekt (grower's sparkling wine), Klaret and Panenské víno (first-crop wine).\n\nWhites usually ferment in temperature-controlled steel and mature in large steel tanks. Rosés take 8 to 12 hours on the skins, and reds 5 to 10 days, followed by malolactic fermentation. Base wines are bottled young: rosés and reds after 3 to 5 months. Late-harvest whites may also use wild yeasts, wooden casks of acacia or oak, or barriques.\n\nThe main grapes on the official list are Müller-Thurgau, Grüner Veltliner, St. Laurent, Welschriesling, Riesling, Blaufränkisch, Zweigelt, Sauvignon Blanc, Pinot Blanc, Chardonnay, Pinot Gris, Pinot Noir, Blauer Portugieser, Gewürztraminer, Neuburger, Moravian Muscat, André, Frühroter Veltliner and Cabernet Sauvignon.",
+   "original": "bílé jakostní víno Stručný textový popis Jakostní víno je vyrobeno z vinných hroznů, sklizených na vinici vhodné pro jakostní víno stanovené oblasti, které byly sklizeny ve stejné vinařské oblasti. Hrozny pro výrobu jakostního vína musí dosáhnout cukernatost nejméně 15°NM. Bílé jakostní víno se vyznačuje ovocně-květinovým aromatickým charakterem, který se projevuje ve vůni a chuti. Ve vůni a chuti je možné rozeznat výrazné tóny zeleného jablka, hrušky, citrusů, rozkvetlých lučních květin a lipového květu. Kyselina je výrazná, svěží. Chuť vína je aromaticky bohatá, svěží, ovlivněná podobně jako kyseliny půdními podmínkami, klimatickými podmínkami a také geomorfologickými parametry vinice. Barva vína je zelenožlutá až žlutozelená. Všeobecné analytické vlastnosti Maximální celkový obsah alkoholu (v % objemových): Minimální skutečný obsah 4,5 alkoholu (v % objemových): Minimální celková kyselost: Maximální obsah 18 těkavých kyselin (v miliekvivalentech na litr): Maximální celkový obsah oxidu siřičitého (v miligramech na litr): růžová vína Stručný textový popis Jakostní víno je vyrobeno z vinných hroznů, sklizených na vinici vhodné pro jakostní víno stanovené oblasti, které byly sklizeny ve stejné vinařské oblasti. Hrozny pro výrobu jakostního vína musí dosáhnout cukernatost nejméně 15°NM. …",
+   "lang": "cs",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-CZ-A0890",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-CZ-A0890_sd0.txt. Summed up in English for this atlas from the official Czech text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "lang": "cs",
+   "original": "5. VYMEZENÁ OBLAST V jižní a jihovýchodní části jsou hranice podoblasti tvořené státní hranicí se Slovenskou republikou od Břeclavi až po Hrubou Vrbku. Ve vinařských obcích Poštorná a Břeclav potom i státní hranicí s Rakouskem. Na jihozápadě podoblast sousedí s Mikulovskou podoblastí a na západě potom téměř po celé délce s Velkopavlovickou podoblastí. Na severu je ohraničená pásem Ždánického lesa a Chřibů, které pozitivně působí na terroir podoblasti. Nejseverněji položené obce ve směru ke krajskému městu Zlín jsou Napajedla, Spytihněv, Traplice, Hradčovice a Vlčnov.\n\n1.1 Zhodnocení podoblasti po stránce meteorologické Meteorologická data pochází z měření a výpočtů Českého hydrometeorologického ústavu (ČHMÚ). Meteorologická data jsou představovaná 30-letými průměry klimatických parametrů za období 1980- 2010. Průměrná roční teplota je 9,2°C. Průměrná teplota za vegetační období (1. dubna – 31. října) je 14,9°C. Suma efektivních teplot za vegetační období je 1173,8°C a tuto podoblast je možné podle HUGLIN a SCHNEIDER (1998) zařadit do zóny 1. Hodnota heliotermického indexu podle HUGLIN (1978) je 1732,1 a zařazuje podoblast do kategorie H-2 (oblast chladná). Průměrná teplota nejteplejšího měsíce je 19,5°C a nejchladnějšího měsíce – 1,5°C. Průměrná maximální teplota za vegetační období představuje 20,9°C a minimální teplota za vegetační období 9,3°C. Průměrný roční úhrn srážek ve Slovácké podoblasti je 577,4 mm a průměrný úhrn srážek za vegetační období je 396,1 mm. Počet hodin slunečního svitu za vegetační období je 1431,9 hodin. 1.2 Zhodnocení podoblasti po stránce geologické a půdní Na jihovýchodě Moravy leží rozsáhlá Slovácká podoblast s velmi různorodými přírodními podmínkami. Celou podoblastí protéká řeka Morava, Jižní část podoblasti patří do regionu dyjsko- moravského, s teplým, suchým podnebím. V této části na mírných svazích jsou především písčité půdy vhodné pro pěstování modrých moštových odrůd. Součástí podoblasti je dále bioregion hodonínský na převážně rovinatých pozemcích Dolnomoravského úvalu s vátými písky a vlhkými depresemi. Tyto půdy jsou vhodné především pro pěstování bílých moštových odrůd. Severní část podoblasti je ohraničená Ždánickým lesem a Chřiby. Tato část patří do bioregionu Ždánicko-litenčického, který spadá do západokarpatské podprovincie ovlivněné geologií a geomorfologií karpatské soustavy. Vrstvy pískovců a jílovců se tu střídají s nesouvislým řetězem bradlových vápenců. Na jihovýchodě je oblast tvořená bioregionem hluckým, který sahá od nivy řeky Moravy až do podhůří Bílých Karpat. Vinice leží na těžších půdách vzniklých na autochtonních jílech. Jsou to půdy vododržné a hluboké.\n\n7. POPIS SOUVISLOSTI (SOUVISLOSTÍ) bílé jakostní víno Bílé jakostní víno se vyznačuje ovocně-květinovým aromatickým charakterem, který se projevuje ve vůni a chuti. Ve vůni a chuti je možné rozeznat výrazné tóny zeleného jablka, hrušky, citrusů, rozkvetlých lučních květin a lipového květu. Struktura aromatických látek je výrazně ovlivněná klimatickými podmínkami během zrání hroznů, zejména teplotou a slunečním zářením. Kyselina je výrazná, svěží. Struktura kyselin je ovlivněná půdními a klimatickými podmínkami viničních tratí. Chuť vína je aromaticky bohatá, svěží, ovlivněná podobně jako kyseliny půdními podmínkami, klimatickými podmínkami a také geomorfologickými parametry vinice. Barva vína je zelenožlutá až žlutozelená. růžové jakostní víno Růžové jakostní víno je charakteristické zejména aromatickým charakterem červeného ovoce (višní, třešní), červeného rybízu a lesních jahod. Tyto aromatické vlastnosti se projevují ve vůni a chuti vína. Struktura aromatických látek je ovlivněná kombinací půdních podmínek a klimatických podmínek, zejména slunečním zářením a průběhem teplot. Kyselina ve víně je svěží, pikantní. Obsah a struktura kyselin jsou patrně nejvíce ovlivněné teplotou a slunečním zářením v období zrání hroznů. Chuť vína je pikantní, osvěžující. Barva vína je světle růžová, lososová až světle meruňková. Vliv klimatických podmínek na kvalitu vína je výraznější než vliv půdních a geologických podmínek. …",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/17650",
+     "title": "Technical file PDO-CZ-A0890",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-23",
+     "tier": "official",
+     "note": "Summed up in English for this atlas from the official Czech text; the original is shown alongside."
+    },
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/17649",
+     "title": "Product specification PDO-CZ-A0890",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    }
+   ],
+   "text": "Slovácko lies in the south-east of Moravia. The Slovak border runs along it from Břeclav to Hrubá Vrbka, and the villages of Poštorná and Břeclav also touch Austria. Mikulov is its neighbour to the south-west and Velké Pavlovice to the west. In the north the Ždánice Forest and the Chřiby hills close it off, and Napajedla, Spytihněv, Traplice, Hradčovice and Vlčnov are the northernmost villages.\n\nNature varies a great deal here. The warm, dry south, along the river Morava, has mostly sandy soils on gentle slopes that suit black grapes. The flat land around Hodonín, with wind-blown sands and damp hollows, suits mostly white grapes. In the north, sandstones and claystones alternate with limestone. In the south-east, up to the foot of the White Carpathians, the soils are heavier, deep, and hold water well.\n\nAverages for 1980 to 2010 are 9.2 °C over the year, 14.9 °C in the growing season (April to October) and 577.4 mm of rain a year.\n\nThe official text credits the change between warm, sunny days and cooler nights during ripening for the very aromatic whites, and finds that for the base rosés the weather counts for more than the soil.",
+   "translated_by": "editorial",
+   "summary": true,
+   "machine_translated": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Bílý Portugal",
+     "Mladen",
+     "Modrava",
+     "Ranuše Muškátová",
+     "Rulenka",
+     "Ryzlink Buketový"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Damascenka",
+     "Veltlínské Červenobílé"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Tramín červený"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Varieties that are not pure Vitis vinifera",
+    "names": [
+     "Cerason",
+     "Erilon",
+     "Kofranka",
+     "Sevar"
+    ],
+    "why": "VIVC classes them as crosses with other vine species; the rules for this name permit them."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

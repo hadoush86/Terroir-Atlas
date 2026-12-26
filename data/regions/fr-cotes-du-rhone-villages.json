@@ -1,0 +1,637 @@
+{
+ "id": "fr-cotes-du-rhone-villages",
+ "name": {
+  "local": "Côtes du Rhône Villages"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [
+  "fr-cotes-du-rhone-villages-chusclan",
+  "fr-cotes-du-rhone-villages-gadagne",
+  "fr-cotes-du-rhone-villages-massif-d-uchaux",
+  "fr-cotes-du-rhone-villages-nyons",
+  "fr-cotes-du-rhone-villages-plan-de-dieu",
+  "fr-cotes-du-rhone-villages-puymeras",
+  "fr-cotes-du-rhone-villages-roaix",
+  "fr-cotes-du-rhone-villages-rochegude",
+  "fr-cotes-du-rhone-villages-rousset-les-vignes",
+  "fr-cotes-du-rhone-villages-sablet",
+  "fr-cotes-du-rhone-villages-saint-andeol",
+  "fr-cotes-du-rhone-villages-saint-gervais",
+  "fr-cotes-du-rhone-villages-saint-maurice",
+  "fr-cotes-du-rhone-villages-saint-pantaleon-les-vignes",
+  "fr-cotes-du-rhone-villages-sainte-cecile",
+  "fr-cotes-du-rhone-villages-signargues",
+  "fr-cotes-du-rhone-villages-suze-la-rousse",
+  "fr-cotes-du-rhone-villages-seguret",
+  "fr-cotes-du-rhone-villages-vaison-la-romaine",
+  "fr-cotes-du-rhone-villages-valreas"
+ ],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0664",
+  "status": "registered",
+  "year_created": {
+   "value": 1966,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2670",
+     "title": "Cahier des charges (PDO-FR-A0664, eAmbrosia attachment 2670)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 2 novembre 1966 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-14",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges approved by the arrêté of 27 November 2026",
+   "year": 2026,
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+     "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+     "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0664 — Côtes du Rhône Villages",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 182"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-du-rhone-villages.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.9214,
+   44.18326
+  ],
+  "bbox": [
+   4.47137,
+   43.84146,
+   5.16709,
+   44.44911
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "bourboulenc",
+   "brun-argente",
+   "caladoc",
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "counoise",
+   "garnacha-blanca",
+   "garnacha-roja",
+   "garnacha-tinta",
+   "marsanne",
+   "marselan",
+   "monastrell",
+   "muscardin",
+   "piquepoul-blanc",
+   "piquepoul-noir",
+   "plant-de-couston",
+   "roussanne",
+   "syrah",
+   "terret-noir",
+   "trebbiano-toscano",
+   "vermentino",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+    "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+    "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-23",
+    "tier": "official"
+   }
+  ],
+  "spec_names": {
+   "bourboulenc": "Bourboulenc",
+   "brun-argente": "Brun Argenté",
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "clairette-rose": "Clairette Rose",
+   "counoise": "Counoise",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-roja": "Grenache Gris",
+   "garnacha-tinta": "Grenache",
+   "marsanne": "Marsanne",
+   "monastrell": "Mourvèdre",
+   "muscardin": "Muscardin",
+   "piquepoul-blanc": "Piquepoul Blanc",
+   "piquepoul-noir": "Piquepoul Noir",
+   "roussanne": "Roussanne",
+   "syrah": "Syrah",
+   "terret-noir": "Terret Noir",
+   "trebbiano-toscano": "Ugni Blanc",
+   "viognier": "Viognier",
+   "vermentino": "Vermentino",
+   "caladoc": "Caladoc",
+   "marselan": "Marselan",
+   "plant-de-couston": "Couston"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Clairette rose",
+      "id": "clairette-rose"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Piquepoul blanc",
+      "id": "piquepoul-blanc"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     }
+    ]
+   },
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Brun argenté",
+      "id": "brun-argente"
+     },
+     {
+      "name": "Caladoc",
+      "id": "caladoc"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Clairette rose",
+      "id": "clairette-rose"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Couston",
+      "id": "plant-de-couston"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Marselan",
+      "id": "marselan"
+     },
+     {
+      "name": "Muscardin",
+      "id": "muscardin"
+     },
+     {
+      "name": "Piquepoul blanc",
+      "id": "piquepoul-blanc"
+     },
+     {
+      "name": "Piquepoul noir",
+      "id": "piquepoul-noir"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Terret noir",
+      "id": "terret-noir"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ]
+   },
+   {
+    "wine": "rosés",
+    "wine_en": "rosé wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Brun argenté",
+      "id": "brun-argente"
+     },
+     {
+      "name": "Caladoc",
+      "id": "caladoc"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Clairette rose",
+      "id": "clairette-rose"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Couston",
+      "id": "plant-de-couston"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Marselan",
+      "id": "marselan"
+     },
+     {
+      "name": "Muscardin",
+      "id": "muscardin"
+     },
+     {
+      "name": "Piquepoul blanc",
+      "id": "piquepoul-blanc"
+     },
+     {
+      "name": "Piquepoul noir",
+      "id": "piquepoul-noir"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Terret noir",
+      "id": "terret-noir"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ]
+   }
+  ],
+  "roles_version": "27 November 2026",
+  "roles_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+   "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+   "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0664",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0664_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 50.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 44.0,
+     "ceiling_hl_ha": 50.0
+    },
+    {
+     "wine": "susceptibles de bénéficier d'une dénomination géographique complémentaire",
+     "wine_en": null,
+     "base_hl_ha": 41.0,
+     "ceiling_hl_ha": 45.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+    "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+    "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-23",
+    "tier": "official",
+    "note": "Version of 2026; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2670",
+    "title": "Cahier des charges (PDO-FR-A0664, eAmbrosia attachment 2670)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   },
+   "note": "Share of the vineyard: in whites the main grapes fill at least 60%; in reds and rosés at least 80%, with white grapes at most 10%. A red blend holds at least two grapes, always with Grenache, and the main grapes make up at least two thirds of it. Trial grapes (Carignan Blanc and Floréal, and Vidoc in reds and rosés) need a signed agreement and may fill at most 5% of the vineyard (20% below 3 hectares) and 10% of a blend."
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "colours_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+   "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+   "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Côtes du Rhône Villages: still white, red and rosé wines.\n\nNatural alcohol is at least 12%. Reds hold less than 0.4 g/L of malic acid when bottled.\n\nFermentable sugar (glucose and fructose), maximum at bottling: 3 g/L when natural alcohol is at most 14%, 4 g/L above that.\n\nVolatile acidity, maximum: 14.28 milliequivalents per litre until 1 December of the year after the harvest, or 16.33 for wines aged in wood.\n\nThe original table goes on with later stages and with colour rules; our copy of the text stops there.",
+   "original": "Caractéristiques analytiques L'appellation d'origine contrôlée « Côtes du Rhône Villages » est réservée aux vins tranquilles blancs, rouges ou rosés. Pour les vins rouges, la teneur en acide malique est inférieure à 0,4 gramme par litre, au stade du conditionnement. Les vins présentent un titre alcoométrique volumique naturel minimum de 12 %. Au stade du conditionnement, les vins répondent aux normes analytiques suivantes : [table of figures left out] …",
+   "lang": "fr",
+   "machine_translated": true,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0664",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0664_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "translated_by": "editorial"
+  },
+  "link": {
+   "text": "The area is part of the natural region of the Rhône valley. It stretches from Montélimar to Avignon, on both banks of the river, across 95 communes.\n\nIn the Tertiary the valley was an arm of the Mediterranean reaching up to Vienne. It left a chain of basins filled with sediment, open to the south and framed by older hills. After the sea withdrew, rain, wind and rivers carved the landscape of today: slopes and terraces. Soils are therefore very varied: on river terraces, on marl and soft limestone, or on eroded marl, sand, sandstone and molasse.\n\nIn the south of the valley the climate is Mediterranean, with hot, dry summers and little rain. Rain falls mostly in autumn and late winter. While the vines grow there are only rare summer storms, so the soil slowly dries out and growth slows, then stops.\n\nThe Mistral, an often violent and always drying north wind, blows 120 days a year on average. It clears the sky: sunshine always passes 2,500 hours a year. The mountains and hills along the valley act as a funnel and make it stronger.\n\nThe first vines were probably brought by Greek settlers 600 years before our era.",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique correspond à la région naturelle de la vallée du Rhône. Le fleuve en constitue le cœur et a permis l’ouverture de cette importante voie de communication. La zone géographique s’étend, entre Montélimar et Avignon, sur le territoire de 95 communes bordant le Rhône sur sa rive occidentale et sa rive orientale. Durant l’ère Tertiaire, la vallée du Rhône est un fjord méditerranéen qui s’allonge jusqu’à Vienne. Cette période a connu la mise en place d’une succession de bassins sédimentaires ouverts vers le sud et encadrés par les reliefs de l’ère Secondaire. Après le retrait de la mer, au cours de l’ère Quaternaire, sous l’action des phénomènes d’érosion (pluies, vents, érosion fluviatile), les traits actuels de la morphologie du paysage se sont mis en place. Le paysage est ainsi dominé par les coteaux et les terrasses. Les sols rencontrés sont de fait de natures très différentes : -sols développés sur terrasses fluviatiles ; -sols développés sur marnes et calcaires tendres ; -ou encore sols issus de l’érosion (marnes, sables, grès ou molasses). Le climat rhodanien est, pour la partie méridionale, méditerranéen avec des étés chauds et secs et une faible pluviométrie annuelle, pour la partie septentrionale, continental tempéré, avec une pluviométrie équivalente à celle constatée dans la partie sud. Les précipitations surviennent principalement en automne et à la fin de l’hiver. Ainsi, pendant la période végétative de la vigne, l’évapotranspiration n’est compensée que par de rares précipitations, sous forme orageuses en été. Les réserves en eau du sol s’épuisent progressivement et entraînent un ralentissement puis un arrêt de la croissance végétative. Le climat est également marqué par l’action du Mistral, vent du nord souvent violent et toujours asséchant. Ce vent souffle en moyenne 120 jours par an dégageant le ciel et favorisant une forte insolation dépassant toujours 2500 heures par an. La présence de montagnes et collines, encadrant la vallée, crée un effet de couloir (effet venturi du couloir rhodanien) renforçant la force du vent. Description des facteurs humains contribuant au lien Les premiers plants de vigne en Vallée du Rhône sont probablement apportés par des colons grecs, 600 ans avant Jésus-Christ. A la demande des marchands grecs, les Romains débarquent dans le pays afin de le sécuriser. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0664",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0664_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine basin",
+    "why": "In Gard, Lot-et-Garonne and Isère the official annex names whole 2008 cantons rather than communes, so areas mostly in those cantons have no basin listed."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "rule_updates": [
+  {
+   "status": "in_force",
+   "title": "Vermentino (Rolle) is allowed",
+   "text": "The rules of 27 November 2026 make Vermentino, known in France as Rolle, an accessory grape for white, red and rosé wines. Before, it was only a trial grape, listed under the name Rolle. In whites the six main grapes must fill at least 60% of the vineyard, down from 80%, so accessory grapes together stay at 40% or less. In reds and rosés, white grapes may fill at most 10%. On the label: EU law lets only wines from Italy, Australia, the United States and Croatia name the grape Vermentino. The EU table does not mention the name Rolle, so whether a label may use it is not settled here.",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+     "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+     "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    },
+    {
+     "url": "https://extranet.inao.gouv.fr/fichier/PNO2024CotesduRhoneVillages.pdf",
+     "title": "Côtes du Rhône Villages: the earlier rules and their 2024 changes (Rolle as a trial grape; main white grapes at least 80%)",
+     "publisher": "INAO (national opposition procedure)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg_del/2019/33/oj",
+     "title": "Delegated Regulation (EU) 2019/33, article 50(4) and Annex IV, part B",
+     "publisher": "European Union, EUR-Lex",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    }
+   ],
+   "checked": "2026-12-23"
+  },
+  {
+   "status": "in_force",
+   "title": "Caladoc, Couston and Marselan for reds and rosés",
+   "text": "The rules of 27 November 2026 list Caladoc, Couston and Marselan among the accessory grapes for red and rosé wines. The main grapes, Grenache, Syrah and Mourvèdre, must fill at least 80% of the vineyard.",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+     "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+     "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    }
+   ],
+   "checked": "2026-12-23"
+  },
+  {
+   "status": "in_force",
+   "title": "All 21 named villages may now make white wine",
+   "text": "The rules of 27 November 2026 open white wine to eleven more names: Chusclan, Gadagne, Massif d’Uchaux, Nyons, Plan de Dieu, Puyméras, Saint-Andéol, Sainte-Cécile, Signargues, Suze-la-Rousse and Vaison-la-Romaine. Chusclan may now make white, red and rosé; the other ten make white and red, not rosé.",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+     "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+     "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    }
+   ],
+   "checked": "2026-12-23"
+  }
+ ]
+}

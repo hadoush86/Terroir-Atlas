@@ -1,0 +1,193 @@
+{
+ "id": "bg-shumen",
+ "name": {
+  "local": "Шумен",
+  "translit": "Shumen"
+ },
+ "country": "BG",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BG-A0997",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BG-A0997 — Шумен",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6389"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/bg/bg-shumen.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   26.88794,
+   43.28425
+  ],
+  "bbox": [
+   26.71798,
+   43.05875,
+   27.3472,
+   43.5095
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "muscat-ottonel",
+   "riesling-weiss",
+   "sauvignon-blanc"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-BG-A0997",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BG-A0997_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muscat Ottonel",
+   "riesling-weiss": "Riesling",
+   "sauvignon-blanc": "Sauvignon Blanc"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "chardonnay-blanc",
+   "muscat-ottonel",
+   "merlot-noir",
+   "cabernet-sauvignon"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-BG-A0997",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BG-A0997_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 1112.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Whites show the scent of their grape and flowers, fresh and full, with a long finish. Reds have forest fruit, round tannins and a soft, warm finish.\n\nWhites need at least 10.5% alcohol, 4 g/L of total acidity and 16 g/L of extract without sugar. Volatile acidity is at most 13.3 meq/L and total sulphur dioxide at most 200 mg/L.\n\nReds need at least 11.5% alcohol, 4 g/L of total acidity and 20 g/L of extract without sugar. Volatile acidity is at most 15 meq/L and total sulphur dioxide at most 150 mg/L.\n\nThe wines are dry: residual sugar is at most 4 g/L, or 9 g/L if total acidity is no more than 2 g/L below it.\n\nChardonnay: light straw with a green tint. Citrus, tropical fruit and resin, elegant and fresh, with a long finish.\n\nMerlot: dense red. Raspberry, blackcurrant and mint, juicy, with a soft, warm finish.\n\nCabernet Sauvignon: ruby red to dark red. Blackberry, blackcurrant and spice, with sweet tannins, vanilla and mocha.\n\nRiesling: light straw with a green tint. Flowers, fresh and full, with minerals, honey and wild herbs.\n\nSauvignon Blanc: golden green. Spring flowers and grass, fruity, with a long finish.\n\nMuscat Ottonel: straw yellow. Typical Muscat scent with a trace of geranium, balanced and fruity.",
+   "original": "Шардоне Аналитични характеристики: •действително алкохолно съдържание: минимум 10,5 об. %; •общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина: не повече от 13.3 meq; •общ серен диоксид: не повече от 200 mg/l; •беззахарен екстракт: минимум 16 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. Допуска се незначителна утайка от багрилна материя, възникнала в следствие продължително стареене в бутилки; •Цвят: светло-сламест със зеленикав оттенък; •Аромат и вкус: аромат с нюанси на цитрус, тропически плод и смолисти акценти. Вкусът е елегантен и свеж с дълъг финал. Мерло Аналитични характеристики: •действително алкохолно съдържание -минимум 11,5 об. %; •общо съдържание на захари-до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина -не повече от 15 meq; •общ серен диоксид– не повече от 150 mg/l; •беззахарен екстракт – минимум 20 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. …",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A0997",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A0997_sd0.txt. Summed up in English for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The vineyards of the places listed below are in the Shumen lowland, in the south-east of the Danube plain. The climate is moderate continental, with a hot summer and a cold winter. Along the Provadiyska and Kamchia rivers, some Black Sea influence reaches the area and softens it.\n\nOver the growing season, days above 10°C add up to 3,660°C of warmth. The hottest month averages 22.2°C. Some 620 mm of rain falls a year. The soils are limey and typical black earth, grey forest soils and meadow soils.\n\nThe hills of the Shumen plateau rise to 500 m. The Kamchia and Vrana valleys cut through the lowland and carry the Black Sea influence inland. This shapes the local climate.\n\nThe area covers land in Veliki Preslav, Zlatar, Imrenchevo, Dragoevo, Osmar, the Divdyadovo quarter of Shumen, Voyvoda, Stan, Stoyan Mihaylovski, Marash, Izbul and Drumevo.",
+   "original": "Данни за географския район Лозовите насаждения в землищата на гр. Велики Преслав, с. Златар, с. Имренчево, с. Драгоево, с. Осмар, кв. Дивдядово – гр. Шумен, с. Войвода, с. Стан, с. Стоян Михайловски, с. Мараш, с. Избул, и с. Друмево се намират в Шуменската низина, която попада в югоизточната част на Дунавската равнина. Климатът е умерено-континентален с горещо лято и студена зима. По поречието на р. Провадийска и р. Камчия, които минават през района се оформя влияние на Черноморската климатична област, която отчасти смекчава континенталния климат. Общата температурна сума за периода със средни дневни температури над 10 ºС (април-октомври ) е около 3660 ºC. Средно-дневната температура на най-топлия месец е 22.2 ºC. Средната годишна сума на валежите е 620 mm. Почвените типове, върху които са разположени лозовите насаждения са; карбонатни черноземи, леко песъчливо-глинести и средно песъчливо-глинести, черноземи средно песъчливо-глинести и тежко песъчливо-глинести, сиви горски почви средно песъчливо-глинести или тежко песъчливо-глинести и алувиално и делувиално ливадни почви и карбонатни ливадни черноземи с механичен състав от леко до тежко песъчливо-глинести. Данни за продукта Белите вина са с изявен сортов аромат, флорални тонове и свеж и плътен вкус с дълъг послевкус. Червените вина са с аромат на горски плодове, със заоблени танини във вкуса и мек и топъл финал. Причинна взаимовръзка Хълмовете на Шуменското плато, което се издига на 500 m височина, долините на реките Камчия и Врана, прорязващи Шуменската низина и провеждащи Черноморското влияние оформят специфичния климат на района. Тези климатични условия, съчетани с благоприятните за лозарството почви и ограниченията, наложени от човешкия фактор, са предпоставка за оформяне на характерните качества на произведеното вино със ЗНП “Шумен”.",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A0997",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A0997_sd0.txt. Summed up in English for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

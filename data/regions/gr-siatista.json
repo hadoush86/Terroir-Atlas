@@ -1,0 +1,212 @@
+{
+ "id": "gr-siatista",
+ "name": {
+  "local": "Σιάτιστα",
+  "translit": "Siatista"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1326",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-04-28"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1326 — Σιάτιστα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7133"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "gewuerztraminer",
+   "merlot-noir",
+   "cinsaut",
+   "sevka"
+  ],
+  "unresolved": [
+   {
+    "name": "Batiki",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Moschomavro",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Priknadi",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1326",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1326_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1326",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1326_sd0.txt."
+  },
+  "spec_names": {
+   "sevka": "Chondromavro"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-siatista.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.55,
+   40.2583
+  ],
+  "bbox": [
+   21.40821,
+   40.15009,
+   21.69179,
+   40.36651
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR133 Kozani). The demarcated area lies within them and can be smaller. The pin stands on Siatista, the town the area is named after.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Siatista",
+    "title": "Siatista",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1326",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1326_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry white, red and rosé wines.\n\nDry white: at least 11% alcohol and up to 9 g/L of sugar. Dry red: at least 12% alcohol.\n\nThe grapes must give a natural alcohol of 10 to 11%, depending on the wine. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 mg/L.\n\nThe taste is rich and oily, balanced, with a long finish.",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ):Ελάχιστη 3.5-Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L *όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Ανοικτό κιτρινοπράσινο χρώμα με αρώματα λουλουδιών, φρούτων που συνθέτουν ένα χαρακτηριστικό και ιδιαίτερο μπουκέτο. Πλούσιο και λιπαρό στο στόμα, ισσοροπημένο με μακρά επίγευση. Οίνος Ερυθρός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 12,0 % Vol -Ολικός αλκοολικός τίτλος: Ελάχιστος 12,0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1326",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1326_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Vines once covered 15.000 stremmata around Siatista, and now no more than 3.000. A stremma is a tenth of a hectare. The rule book puts the quality of the wine down to the stony soils.\n\nThe English traveller Leake came in 1805 and found the wine among the best in Rumelia, sold in Macedonia, Thessaly, Epirus and Europe. He describes four kinds: a strong, sweet white from grapes left eight days in the sun or six weeks under cover, a dry white, a red, and a sweet wormwood wine.\n\nThe best known is the sun-dried \"iliasto\", from black Moschostafyla grapes dried for up to two months. Growers keep their wine in cellars for many years. The skins give a good raki.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Από πολύ παλιά ασχολήθηκαν οι κάτοικοι της Σιάτιστας με την αμπελουργία. Οι καλλιεργήσιμες εκτάσεις της παλιά ανέρχονταν σε 15.000 στρέμματα, ενώ σήμερα δεν υπερβαίνουν τις 3.000 στρέμματα. Η άριστη ποιότητα των σιατιστινών κρασιών οφείλεται στα πετρώδη εδάφη, όπου καλλιεργείται η άμπελος. Ο Άγγλος περιηγητής Lake, που επισκέφτηκε τη Σιάτιστα το 1805, διαπιστώνει ότι “Οι Σιατιστείς κατασκευάζουν εν είδος κρασιού εκ των αρίστων της Ρουμελίας”. Το κρασί αποτελούσε εμπορεύσιμο είδος από παλιά. Οι αμπελουργοί φυλάγουν τα κρασιά τους σε κατώγια για πολλά χρόνια. Ονομαστό είναι το “ηλιαστό” κρασί της Σιάτιστας, που προέρχεται από ποικιλία μαύρων μοσχοστάφυλων, που τα ηλιάζουν μέχρι και δύο μήνες. Επίσης από τα τσίπουρα παράγεται η πολύ καλή ρακή μαύρων μοσχοστάφυλων, που τα ηλιάζουν μέχρι και δύο μήνες. Επίσης από τα τσίπουρα παράγεται η πολύ καλή ρακή (τσίπουρο) της Σιάτιστας. Στο Λεξικόν Εγκυκλοπαιδικόν, τ.3, εκδ. Μπαρτ και Χηρς, Ιανουάριος, 1892, στο λήμμα «οίνος» διαβάζουμε «…από τα κρασιά της δούλης Ελλάδος ονομαστά είναι της Ναούσης, Γκομέντζας και Σιατίστης…». Διάφορες ταξιδιωτικές εντυπώσεις αλλά και λαογραφικά κείμενα μαρτυρούν τόσο την αμπελοκαλλιέργεια όσο και τη σύνδεση του κρασιού ως αναπόσπαστο στοιχείο της καθημερινής ζωής των ανθρώπων στην ευρύτερη περιοχή της μελέτης (Λαογραφικά Εράτυρας, 1993-The wines of Greece, 1990). Ενδεικτικά αναφέρουμε τις εντυπώσεις του Άγγλου περιηγητή Lake που επισκέφτηκε τη Σιάτιστα το 1805: “Από το προϊόν αυτό “Τα σταφύλια” οι Σιατιστείς παρασκευάζουν ένα είδος κρασιού εκ των αρίστων της Ρουμελίας (Βαλκανικής Χερσονήσου), από το οποίο πωλούν αρκετό εις την Μακεδονίαν, την Θεσσαλίαν, την Ήπειρον και την Ευρώπην. Το κρασί είναι τεσσάρων ειδών: 1) Ηλιασμένον ή Ηλιοστεγνωμένον, μίγμα άσπρων και κόκκινων σταφυλιών εκτεθειμένων επί οκτώ ημέρας εις τον ήλιον ή και εναποτειθεμένων εις σκεπασμένην συσκευήν επί έξι εβδομάδας, κατόπιν των οποίων το προϊόν γίνεται άσπρο γλυκό κρασί δυνατής ουσίας και υψηλής γεύσεως 2) Ένα ξηρό άσπρο κρασί 3) Ένα κόκκινο κρασί 4) Το αψιθινόν ή κρασί αψινθίου (είδος Βερμούτ), παρασκευαζόμενον και εις άλλα μέρη της Ελλάδος. Το κρασί τούτο είναι γλυκό και ευγευστότατον. Οι Σιατιστινοί φυλάγουν το κρασί των τρία, τέσσερα, πέντε, κάποτε δε και περισσότερα χρόνια, στα βαγένια, καλαισθητικώς αραδιασμένα, όπως και εις την πεπολιτισμένην Ευρώπην. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1326",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1326_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Batiki",
+     "Moschomavro",
+     "Priknadi"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Οίνος Λιαστός"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-04-28; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός | Οίνος λευκός ξηρός | Οίνος Ερυθρωπός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11091",
+   "title": "Single document PGI-GR-A1326",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

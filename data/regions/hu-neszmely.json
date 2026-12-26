@@ -1,0 +1,272 @@
+{
+ "id": "hu-neszmely",
+ "name": {
+  "local": "Neszmély",
+  "alt": [
+   "Neszmélyi"
+  ]
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HU-A1335",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1335 — Neszmély / Neszmélyi",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5936"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-neszmely.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   18.23922,
+   47.6188
+  ],
+  "bbox": [
+   17.88415,
+   47.41589,
+   18.88277,
+   47.82275
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "cserszegi-fueszeres",
+   "ezerjo",
+   "feteasca-regala",
+   "harslevelue",
+   "irsai-oliver",
+   "juhfark",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "welschriesling",
+   "zenit",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Leányka",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Fűszeres tramini, Leányka.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-HU-A1335",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1335_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "cserszegi-fueszeres": "Cserszegi Füszeres",
+   "ezerjo": "Ezerjó",
+   "harslevelue": "Hárslevelü",
+   "irsai-oliver": "Irsai Oliver",
+   "juhfark": "Juhfark",
+   "feteasca-regala": "Királyleányka",
+   "blaufraenkisch": "Kékfrankos",
+   "merlot-noir": "Merlot",
+   "welschriesling": "Olasz Rizling",
+   "muscat-ottonel": "Ottonel Muskotály",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Rajnai Rizling",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "pinot-gris": "Szürkebarát",
+   "muscat-a-petits-grains-blancs": "Sárga Muskotály",
+   "savagnin-blanc": "Tramini",
+   "zenit": "Zenit",
+   "zweigeltrebe-blau": "Zweigelt",
+   "sauvignon-blanc": "Sauvignon Blanc"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "zweigeltrebe-blau",
+   "zenit",
+   "cabernet-franc",
+   "ezerjo",
+   "feteasca-regala",
+   "blaufraenkisch",
+   "juhfark",
+   "irsai-oliver",
+   "harslevelue",
+   "chardonnay-blanc",
+   "muscat-ottonel",
+   "welschriesling",
+   "merlot-noir",
+   "pinot-gris",
+   "sauvignon-blanc",
+   "muscat-a-petits-grains-blancs",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "pinot-noir",
+   "pinot-blanc",
+   "cabernet-sauvignon",
+   "cserszegi-fueszeres"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-HU-A1335",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1335_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Fűszeres tramini",
+   "Leányka"
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 100.0,
+   "min_planting_density_vines_ha": 3333.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Neszmély makes white, rosé, red and sparkling wines. All need at least 9% total alcohol. Still wines need 4.5 g/L of total acidity, may hold at most 263 g/L of sugar and may reach 18 meq/L of volatile acidity. Sparkling wine needs 5 g/L of total acidity, may hold at most 50 g/L of sugar and may reach 13.33 meq/L.\n\nWhite: pale green to straw yellow. Dry, medium-sweet or sweet, with lively acidity, aromas that come from fermentation and mostly no trace of barrel ageing. Its mark is a spicy, floral or fruity scent. Except in blends, the grape is always clearly recognisable.\n\nRosé: pale pink, pink, violet or salmon (onion skin). Fruity, with lively acidity and no trace of barrel ageing.\n\nRed: dark violet to deeper ruby. Simple and youthful, with red berries, lively acidity and very little oak or tannin. Usually made to be drunk fresh.\n\nSparkling: pale straw yellow. Lively, with firm acidity and varied aromas, above all white-fleshed fruit. Medium-strong, lasting bubbles.",
+   "original": "Fehérbor Rövid szöveges leírás A borok színe halványzöldtől a szalmasárga színig terjed. Száraz, félédes vagy édes fehérborok, élénk savtartalommal, szekunder aromahagsúllyal többnyire hordós érlelés nyomait nélkülöző íz világgal. A borok meghatározó jegye a fűszeres, virágos vagy gyümölcsös illat. A fajtajelleg a -házasított borok kivételével -mindig egyértelműen felismerhető. A bor maximális összes cukortartalma 263g/liter lehet. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9 alkoholtartalom (tömegszázalék): Minimális teljes 4,5 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Rosé-és vörösborok Rövid szöveges leírás Rozé bor Halvány rózsaszín – rózsaszín -ibolya vagy lazac (hagymahéj) színű, élénk savérzetű, gyümölcsös illataromájú, a hordós érlelés nyomait nélkülöző illat és ízvilággal. Vörös bor Sötét ibolya – rubin – erőteljesebb rubin színű, egyszerű, piros bogyós gyümölcsös karakterű, élénk savérzetű, fiatalos, minimális tölgyfa és tannin aromájú vörösborok, jellemzően friss fogyasztásra elkészítve. A borok maximális összes cukortartalma 263g/liter lehet. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1335",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1335_sd0.txt. Summed up in English for this atlas from the official Hungarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The climate and weather are even. On the flatter Ászár side the soil is mainly brown forest soil over marl. On the hilly Neszmély side it is loess, limestone, dolomite and sandstone.\n\nThe Danube has created its own local climate on the gentle north-facing slopes. Hills and a moderately moist, cool climate favour wines rich in scent and flavour.\n\nTogether with tradition and the change of grape varieties over the 15 years before the text was written, this gives aromatic wines with fine acidity, true to their grapes. Sparkling wine is made only by bottle fermentation, which keeps these qualities.",
+   "original": "Bor A termőhely éghajlata és időjárási viszonyai kiegyenlítettek. Talaja a síkvidéki ászári körzetben főként márga alapon barna erdőtalaj, a hegyvidéki neszmélyi körzetben lösz, mészkő, dolomit és homokkő. A Duna mikroklímát hozott létre az északi irányú, enyhe lejtőkön. A dombvidéki jelleg, a mérsékelten nedves-hűvös mikroklíma kedvez az illatokban és zamatanyagban gazdag borok előállításának. A természeti környezet, a történelmi hagyományok, valamint az utóbbi 15-évben történt fajtaváltás következtében fajtajelleges, illatban, aromákban gazdag, finom savtartalmú borok készülnek. Pezsgő A termőhely éghajlata és időjárási viszonyai kiegyenlítettek. Talaja a síkvidéki ászári körzetben főként márga alapon barna erdőtalaj, a hegyvidéki neszmélyi körzetben lösz, mészkő, dolomit és homokkő. A Duna mikroklímát hozott létre az északi irányú, enyhe lejtőkön. A dombvidéki jelleg, a mérsékelten nedves-hűvös mikroklíma kedvez az illatokban és zamatanyagban gazdag borok előállításának. A természeti környezet, a történelmi hagyományok, valamint az utóbbi 15-évben történt fajtaváltás következtében fajtajelleges, illatban, aromákban gazdag, finom savtartalmú alapborok készülnek. A kizárólag palackos erjesztésű pezsgőkészítés ezen értékes tulajdonságokat őrzi meg a pezsgőben.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1335",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1335_sd0.txt. Summed up in English for this atlas from the official Hungarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Leányka"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Fűszeres tramini",
+     "Leányka"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "id": "nl-friesland",
+ "name": {
+  "local": "Friesland"
+ },
+ "country": "NL",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-NL-A0972",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-NL-A0972 — Friesland",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5553"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nl/nl-friesland.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   5.83627,
+   53.08699
+  ],
+  "bbox": [
+   4.84961,
+   52.7648,
+   6.42424,
+   53.51306
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (NL12 Friesland (NL)). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-NL-A0972",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-NL-A0972_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Friesland is the regional wine (PGI, landwijn) of the Dutch province on the northern coast, its islands included. The whites are fresh and lean towards green aromas. The reds are full and fruity, marked by red fruit. The minimum alcohol is 6.5%.\n\nIt may be still, sparkling, quality sparkling or semi-sparkling, the last with natural or added gas.\n\nNo more than 90 hl/ha may come from white grapes and 75 hl/ha from red. The permitted grapes are those on the national list in the Dutch wine regulation of 2009.",
+   "original": "Analytische kenmerken: minimumalcoholgehalte 6.5 % vol Organoleptische kenmerken: De witte wijnen zijn fris, met meer groene aromas. De rode wijnen worden gekenmerkt door rood fruit en zijn vol fruitig.",
+   "lang": "nl",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-NL-A0972",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-NL-A0972_sd0.txt. Summed up in English for this atlas from the official Dutch text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "A broad strip of sea clay follows the coast in the north and west, resting on peat in the south-west. Peat is scattered through the middle and south. The east is wind-blown sand, with or without boulder clay near the surface, and the Wadden Islands are mainly dunes and fine sea sand.\n\nRainfall averages 848 mm a year and sunshine 1,655 hours at Leeuwarden. The mean is 9.7 °C over the year and 16.6 °C in summer. Day and night differ by only 6.6 °C in September, the smallest gap of the twelve provinces in their official files.\n\nThe official text links this climate to fresh whites with green aromas and to red fruit in the reds.",
+   "original": "Gegevens over het geografische gebied: In een brede strook langs de kust in het noorden en het westen zeekleiafzettingen, in het zuidwesten is dit zeeklei op veen. Verspreid in het midden en zuiden komt veen voor Oostelijk komen dekzanden voor al dan niet met keileem nabij het maaiveld De waddeneilanden bestaan vnl. uit duinen en fijne mariene zanden Het klimaat wordt gekenmerkt door: Een gemiddelde neerslag van 848 MM / jaar 1655 zonne-uren (Leeuwarden) per jaar Een gemiddelde temperatuur van 9,7 C voor een jaar, en in de zomer 16,6 C Een verschil tussen de dag en nacht temperatuur in september van 6,6 C Gegevens van het product: De witte wijnen zijn fris, met meer groene aromas. De rode wijnen worden gekenmerkt door rood fruit en zijn vol fruitig. Causaal verband: Het klimaat maakt het mogelijk om tot de vermelde opbrengst, en een rijpheid te komen, die tot uiting komt in een frisse witte wijn met groene aromas, en rood fruit voor de rode wijn.",
+   "lang": "nl",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-NL-A0972",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-NL-A0972_sd0.txt. Summed up in English for this atlas from the official Dutch text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "The single document leaves its grape list empty and refers to the Dutch national wine rules for the full list, which are not in the sources loaded so far."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "De witte wijnen zijn fris, met meer groene aromas. / De rode wijnen worden gekenmerkt door rood fruit en zijn vol",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11489",
+   "title": "Technical file PGI-NL-A0972",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

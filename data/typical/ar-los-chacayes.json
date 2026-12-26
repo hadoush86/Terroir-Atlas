@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Tunuyán"
+  ],
+  "label": "the department of Tunuyán"
+ },
+ "year": 2025,
+ "total_ha": 10427,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 55.0,
+   "ha": 5734,
+   "id": "cot"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 11.7,
+   "ha": 1222,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 6.0,
+   "ha": 630,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 5.2,
+   "ha": 538,
+   "id": "cabernet-franc"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 4.7,
+   "ha": 491,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Pinot Negro",
+   "colour": "red",
+   "pct": 3.8,
+   "ha": 401,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 3.1,
+   "ha": 325,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 2.8,
+   "ha": 288,
+   "id": "syrah"
+  }
+ ],
+ "other_pct": 7.7,
+ "colours": {
+  "red": 89.0,
+  "white": 10.2,
+  "pink": 0.8
+ },
+ "note": "Share of vineyard area by variety in the department of Tunuyán, as registered with INV in 2025 (vines in production). Published per department, so this covers more than Los Chacayes alone. What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 1% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-los-chacayes"
+}

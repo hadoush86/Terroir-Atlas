@@ -1,0 +1,184 @@
+{
+ "id": "it-roccamonfina",
+ "name": {
+  "local": "Roccamonfina"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0263",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0263 — Roccamonfina",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8221"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "fiano",
+   "greco",
+   "sciascinoso",
+   "primitivo",
+   "piedirosso",
+   "coda-di-volpe-bianca"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0263",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0263_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0263",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0263_sd0.txt."
+   }
+  ],
+  "principal": [
+   "aglianico",
+   "fiano",
+   "falanghina-flegrea",
+   "greco",
+   "coda-di-volpe-bianca",
+   "sciascinoso",
+   "primitivo",
+   "piedirosso"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0263",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0263_sd0.txt."
+  },
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "fiano": "Fiano",
+   "falanghina-flegrea": "Falanghina",
+   "greco": "Greco",
+   "coda-di-volpe-bianca": "Coda di Volpe",
+   "sciascinoso": "Sciascinoso",
+   "primitivo": "Primitivo",
+   "piedirosso": "Piedirosso"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-roccamonfina.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   14.11775,
+   41.20326
+  ],
+  "bbox": [
+   13.7608,
+   40.89884,
+   14.5312,
+   41.50461
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF31 Caserta). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0263",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0263_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The white, also medium-sweet, lightly sparkling or Passito, is straw white. The nose is winy, pleasant and floral, and the taste dry and savoury. Total alcohol is at least 10.5%, or 12.5% for the Passito. Total acidity is at least 5 g/L and dry extract without sugar at least 14 g/L.\n\nThe red, also medium-sweet, lightly sparkling, Passito or Novello, is ruby, turning garnet. The nose is characteristic, intense and fruity, and the taste dry, typical and rightly tannic. Total alcohol is at least 11%, or 12.5% for the Passito. Total acidity is at least 4.5 g/L. Dry extract without sugar is at least 18 g/L, or 25 g/L for the Passito.",
+   "original": "“Roccamonfina” Bianco, Amabile, frizzante, passito Breve descrizione testuale colore: bianco paglierino; odore: vinoso, gradevole, floreale; sapore: asciutto, sapido titolo alcolometrico volumico totale minimo:da 10,50% vol a 12,50 %vol per il passito; acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 14,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Roccamonfina rosso, amabile, frizzante, passito, novello Breve descrizione testuale colore: rosso rubino, tendente al granata ; odore: profumo caratteristico, intenso e fruttato; sapore: asciutto, tipico e giustamente tannico titolo alcolometrico volumico totale minimo:da 11,00% vol a 12,50 %vol per il passito; acidità totale minima: 4,5 g/l; estratto non riduttore minimo: da 18,0 g/l a 25 g/l per il passito. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0263",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0263_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is a large part of the north-west of the province of Caserta, centred on the volcanic massif of Roccamonfina. The text calls the volcano the true source of the area, with traits quite unlike the rest.\n\nThe land varies greatly. Hills fit for vines and olives are not very steep, with slopes that mostly stay within 10 to 15%. Most of the land is soft hills with slopes under 10%, almost always in the sun.",
+   "original": "\"Roccamonfina\" Il territorio ubicato in una vasta zona nord occidentale della provincia di Caserta con punto centrale dell'area il massiccio vulcanico di Roccamonfina. L’apparato vulcanico di Roccamonfina invece presenta ovviamente, caratteristiche tutte diverse, ed è il vero apparato generatore della zona. Il vasto territorio interessato dalla IGT \"Roccamonfina\" è caratterizzato da una orografia molto eterogenea. Le are collinari idonee alla coltivazione di vigneti ed oliveti non presentano forti pendenza ma declivi che in genere non superano 10-15 % di pendenza, mentre la maggior parte dell'orografia presente è caratterizzata da morbide colline con pendenze inferiori al 10 % quasi sempre assolate.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0263",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0263_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

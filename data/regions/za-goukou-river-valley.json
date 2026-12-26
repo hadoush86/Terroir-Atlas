@@ -1,0 +1,75 @@
+{
+ "id": "za-goukou-river-valley",
+ "name": {
+  "local": "Goukou River Valley"
+ },
+ "country": "ZA",
+ "parent": "za-still-bay",
+ "children": [],
+ "identity_sources": [
+  {
+   "url": "https://www.wosa.co.za/DocumentLibrary/DownloadDoc/32B8A60F-4513-476E-9CDE-D567DB3B5249",
+   "title": "Production areas defined in terms of the Wine of Origin Scheme (February 2026)",
+   "publisher": "Wines of South Africa (WOSA)",
+   "accessed": "2026-12-12",
+   "tier": "secondary",
+   "note": "The scheme's official list of production areas as republished by the industry body WOSA (linked from https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa); the regulator's site (SAWIS / Wine Certification Authority) is unreachable from this build environment. Saved as pipeline/raw/za_wosa/Production_areas_Eng_Afr_Feb26.pdf."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "classification": {
+  "scheme": "South Africa: Wine of Origin scheme (Liquor Products Act 60 of 1989)",
+  "level": "WO ward",
+  "eu_type": null,
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "Date of demarcation not in the list; the regulator's register (SAWIS) is unreachable from this build environment."
+  },
+  "governing_body": "Wine Certification Authority (formerly the Wine and Spirit Board), administered by SAWIS",
+  "status_note": "Listed in the February 2026 list of production areas."
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.41667,
+   -34.36667
+  ],
+  "bbox": [
+   21.29667,
+   -34.48667,
+   21.53667,
+   -34.24667
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/993250",
+    "title": "the Goukou river",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the Goukou river. Position approximate, no defined boundary in the data."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "A Wine of Origin area certifies where the grapes were grown; it has no grape list of its own (the national list of approved varieties applies)."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

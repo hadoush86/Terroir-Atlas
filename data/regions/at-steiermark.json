@@ -1,0 +1,266 @@
+{
+ "id": "at-steiermark",
+ "name": {
+  "local": "Steiermark"
+ },
+ "country": "AT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-AT-A0225",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-AT-A0225 — Steiermark",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5521"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/at/at-steiermark.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   14.97479,
+   47.21952
+  ],
+  "bbox": [
+   13.56295,
+   46.61199,
+   16.17108,
+   47.82737
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blauburger",
+   "blaufraenkisch",
+   "bouvier",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "furmint",
+   "goldburger",
+   "jubilaeumsrebe",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "neuburger",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "rathay",
+   "riesling-weiss",
+   "roesler",
+   "rotgipfler",
+   "saint-laurent",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "scheurebe",
+   "silvaner-gruen",
+   "syrah",
+   "veltliner-fruehrot",
+   "veltliner-gruen",
+   "veltliner-rot",
+   "welschriesling",
+   "wildbacher-blau",
+   "zierfandler-rot",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-AT-A0225",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-AT-A0225_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "blauburger": "Blauburger",
+   "pinot-noir": "Blauer Burgunder",
+   "portugieser-blau": "Blauer Portugieser",
+   "wildbacher-blau": "Blauer Wildbacher",
+   "blaufraenkisch": "Blaufränkisch",
+   "bouvier": "Bouvier",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "veltliner-fruehrot": "Frühroter Veltliner",
+   "furmint": "Furmint",
+   "muscat-a-petits-grains-blancs": "Gelber Muskateller",
+   "goldburger": "Goldburger",
+   "pinot-gris": "Grauer Burgunder",
+   "veltliner-gruen": "Grüner Veltliner",
+   "jubilaeumsrebe": "Jubiläumsrebe",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muskat Ottonel",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "neuburger": "Neuburger",
+   "roesler": "Roesler",
+   "veltliner-rot": "Roter Vetliner",
+   "rotgipfler": "Rotgipfler",
+   "rathay": "Ráthay",
+   "saint-laurent": "Sankt Laurent",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "scheurebe": "Scheurebe",
+   "silvaner-gruen": "Sylvaner",
+   "syrah": "Syrah",
+   "riesling-weiss": "Weißer Riesling",
+   "welschriesling": "Welschriesling",
+   "zierfandler-rot": "Zierfandler",
+   "zweigeltrebe-blau": "Zweigelt",
+   "savagnin-blanc": "Traminer",
+   "pinot-blanc": "Weißer Burgunder"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "welschriesling",
+   "zweigeltrebe-blau"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-AT-A0225",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-AT-A0225_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "This name is used mainly for quality wine (Qualitätswein). The grape juice must reach at least 15° on the Klosterneuburg must scale, which equals 9.5% alcohol. The wine must hold at least 9% alcohol and 4 g/L of acidity.\n\nAlmost 70% of the wine is white. Sites and soils differ, and so do the wines, from the fresh, lively Steirischer Junker to powerful single-site wines.\n\nThe name is also used for other grades, such as Kabinett, Spätlese and ice wine (Eiswein). Their limits stand in the full product specification.",
+   "original": "Analysemerkmale: \"Steiermark\" wird in erster Linie als „Qualitätswein\" produziert; dabei muss der Saft der Trauben ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. der vorhandene Mindestalkoholgehalt beträgt 9 % vol. und der Mindestsäuregehalt beträgt 4 g/l. Weitere Analysenmerkmale können der Produktspezifikation entnommen werden \"Steiermark\" wird daneben auch in anderen Ausprägungen (z.B. \"Kabinett\", \"Spätlese\", \"Eiswein\", etc.) produziert. Die zugehörigen Analysemerkmale sind der Produktspezifikation zu entnehmen. Organoleptische Eigenschaften: Im Weinbaugebiet Steiermark wird zu fasst 70% Weißwein angebaut. Bedingt durch Lagen-und Bodenunterschiede wachsen Weine unterschiedlichen Charakters, vom frischen, spritzigen Steirischen Junker, bis hin zu kräftig ausgebauten Lagenweinen.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-AT-A0225",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0225_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The Styrian vineyards lie partly under the Illyrian climate of the Adriatic. They are scattered and far apart, so the wines differ from area to area. Marked differences between day and night temperatures help the aromas and the acidity.\n\nSouth-east Styria has volcanic soils, basalt and heavy, sandy loam. Here the hot, dry Pannonian climate changes to the warm, humid Illyrian one. It is a little milder, and most of the velvety reds grow here.\n\nSouth Styria lies on the southern edge of the Graz basin. The Gleinalpe, Stubalpe and Koralpe bound it in the west and the Possruck in the south, and it is open to the south-east. Slate, sand, marl and limestone are the main soils.\n\nWest Styria has mainly ancient gneiss and slate, and the Illyrian climate brings fairly high rainfall.",
+   "original": "Angaben zum geografischen Gebiet Die steirischen Weinbaugebiete befinden sich in einer Klimazone, die teilweise im Klimaeinflussbereich des illyrischen Adriaklimas liegt. Aufgrund der großen Zerstückelung und der weit auseinander liegenden Anbauflächen unterscheiden sich die Weine auch von Gebiet zu Gebiet. Im Weinbaugebiet Süd-Oststeiermark herrschen vulkanische Böden, Basaltböden und sandige, schwere Lehmböden vor. Klimatisch macht sich in der Region der Übergang vom heißen, trockenen, pannonischen Klima zum feuchtwarmen, illyrischen Mittelmeerklima bemerkbar Die Südsteiermark liegt am Südrand des Grazer Beckens, das im Westen vom Glein-, Stub-und Koralpe und im Süden vom Poßruck begrenzt wird. Nach Südosten ist es offen. Als Bodentypen herrschen Schiefer-, Sand-, Mergel-und Kalkböden vor. Das Klima wird von südeuropäischen und pannonischen Einflüssen mitgeprägt. Im Weinbaugebiet Weststeiermark herrschen Gneiß-und Schieferurgesteinsböden vor. Klimatisch macht sich das illyrische Klima mit seinen relativ hohen Niederschlägen bemerkbar. Angaben zum Erzeugnis: Im Weinbaugebiet Steiermark wird zu fasst 70% Weißwein angebaut. Bedingt durch Lagen-und Bodenunterschiede wachsen Weine unterschiedlichen Charakters, vom frischen, spritzigen Steirischen Junker, bis hin zu kräftig ausgebauten Lagenweinen. Kausaler Zusammenhang: Durch die unterschiedlichen Boden-und Lagetypen ergibt sich eine große Variationsbreite bei steirischem Wein. Von frischen, spritzigen Weißweinen, über kräftig ausgebaute Lagenweine, bis hin zu samtigen Rotweinen, deren Anbau hauptsächlich in der Südoststeiermark erfolgt, wo das Klima etwas milder ist. Die ausgeprägten Temperaturunterschiede zwischen Tag und Nacht fördern die Aromatik der Weine und wirken sich positiv auf die Säurestruktur aus.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-AT-A0225",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0225_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Steirischer Junker",
+     "Qualitätswein",
+     "Kabinett",
+     "Spätlese",
+     "Auslese",
+     "Beerenauslese",
+     "Ausbruch",
+     "Trockenbeerenauslese",
+     "Eiswein",
+     "Strohwein",
+     "Schilfwein",
+     "Qualitätsschaumwein",
+     "Schilcher"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

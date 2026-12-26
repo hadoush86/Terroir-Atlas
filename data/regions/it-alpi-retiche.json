@@ -1,0 +1,404 @@
+{
+ "id": "it-alpi-retiche",
+ "name": {
+  "local": "Alpi Retiche"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A1352",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A1352 — Alpi Retiche",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5085"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vespolina",
+   "verdese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bussanello",
+   "barbera-nera",
+   "ancellotta",
+   "garganega",
+   "freisa",
+   "blaufraenkisch",
+   "fortana-nera",
+   "erbaluce-bianca",
+   "dolcetto",
+   "kerner",
+   "invernenga",
+   "terzi-1",
+   "groppello-gentile",
+   "groppello-di-mocasina",
+   "croatina",
+   "corvina-veronese",
+   "cortese",
+   "chardonnay-blanc",
+   "carmenere",
+   "nebbiolo",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "moscato-di-scanzo",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "molinara",
+   "pinot-meunier",
+   "merlot-noir",
+   "marzemino",
+   "malvasia-di-candia-aromatica",
+   "malvasia-bianca-di-candia",
+   "lambrusco-viadanese",
+   "lambrusco-salamino",
+   "lambrusco-marani",
+   "lambrusco-maestri",
+   "lambrusco-grasparossa",
+   "lambrusco-di-sorbara",
+   "lagrein",
+   "syrah",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "sangiovese",
+   "rossola-nera",
+   "verdea",
+   "veltliner-gruen",
+   "uva-rara",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "trebbiano-giallo",
+   "verdicchio-bianco",
+   "gewuerztraminer",
+   "friulano",
+   "timorasso",
+   "teroldego",
+   "rondinella",
+   "welschriesling",
+   "riesling-weiss",
+   "rebo",
+   "raboso-veronese",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pignola-valtellinese",
+   "verdot-petit"
+  ],
+  "unresolved": [
+   {
+    "name": "Bonarda",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Negrara",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 3 names in that list could not be matched to a variety in the atlas: Bonarda, Negrara, Pignola.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1352",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1352_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1352",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A1352_sd0.txt."
+   }
+  ],
+  "principal": [
+   "vespolina",
+   "verdese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bussanello",
+   "barbera-nera",
+   "ancellotta",
+   "garganega",
+   "freisa",
+   "blaufraenkisch",
+   "fortana-nera",
+   "erbaluce-bianca",
+   "dolcetto",
+   "kerner",
+   "invernenga",
+   "terzi-1",
+   "manzoni-bianco",
+   "groppello-gentile",
+   "groppello-di-mocasina",
+   "croatina",
+   "corvina-veronese",
+   "cortese",
+   "chardonnay-blanc",
+   "carmenere",
+   "nebbiolo",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-roses",
+   "moscato-giallo",
+   "moscato-di-scanzo",
+   "montepulciano",
+   "molinara",
+   "pinot-meunier",
+   "merlot-noir",
+   "marzemino",
+   "malvasia-di-candia-aromatica",
+   "malvasia-bianca-di-candia",
+   "lambrusco-viadanese",
+   "lambrusco-salamino",
+   "lambrusco-marani",
+   "lambrusco-maestri",
+   "lambrusco-grasparossa",
+   "lambrusco-di-sorbara",
+   "lagrein",
+   "syrah",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "sangiovese",
+   "rossola-nera",
+   "verdea",
+   "veltliner-gruen",
+   "uva-rara",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "trebbiano-giallo",
+   "verdicchio-bianco",
+   "gewuerztraminer",
+   "friulano",
+   "timorasso",
+   "teroldego",
+   "rondinella",
+   "riesling-weiss",
+   "rebo",
+   "raboso-veronese",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "muscat-a-petits-grains-blancs",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A1352",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A1352_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Bonarda",
+   "Negrara",
+   "Pignola"
+  ],
+  "spec_names": {
+   "vespolina": "Vespolina",
+   "verdese": "Verdese",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "bussanello": "Bussanello",
+   "barbera-nera": "Barbera",
+   "ancellotta": "Ancellotta",
+   "garganega": "Garganega",
+   "freisa": "Freisa",
+   "blaufraenkisch": "Franconia",
+   "fortana-nera": "Fortana",
+   "erbaluce-bianca": "Erbaluce",
+   "dolcetto": "Dolcetto",
+   "kerner": "Kerner",
+   "invernenga": "Invernenga",
+   "terzi-1": "Incrocio Terzi n. 1",
+   "manzoni-bianco": "Incrocio Manzoni 6.0.13",
+   "groppello-gentile": "Groppello Gentile",
+   "groppello-di-mocasina": "Groppello di S. Stefano",
+   "croatina": "Croatina",
+   "corvina-veronese": "Corvina",
+   "cortese": "Cortese",
+   "chardonnay-blanc": "Chardonnay",
+   "carmenere": "Carmenere",
+   "nebbiolo": "Nebbiolo",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "muscat-a-petits-grains-roses": "Moscato Rosa",
+   "moscato-giallo": "Moscato Giallo",
+   "moscato-di-scanzo": "Moscato di Scanzo",
+   "montepulciano": "Montepulciano",
+   "molinara": "Molinara",
+   "pinot-meunier": "Meunier",
+   "merlot-noir": "Merlot",
+   "marzemino": "Marzemino",
+   "malvasia-di-candia-aromatica": "Malvasia di Candia Aromatica",
+   "malvasia-bianca-di-candia": "Malvasia Bianca di Candia",
+   "lambrusco-viadanese": "Lambrusco Viadanese",
+   "lambrusco-salamino": "Lambrusco Salamino",
+   "lambrusco-marani": "Lambrusco Marani",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "lambrusco-grasparossa": "Lambrusco Grasparossa",
+   "lambrusco-di-sorbara": "Lambrusco di Sorbara",
+   "lagrein": "Lagrein",
+   "syrah": "Syrah",
+   "schiava-grossa": "Schiava Grossa",
+   "schiava-grigia": "Schiava Grigia",
+   "schiava-gentile": "Schiava Gentile",
+   "sauvignon-blanc": "Sauvignon",
+   "sangiovese": "Sangiovese",
+   "rossola-nera": "Rossola Nera",
+   "verdea": "Verdea",
+   "veltliner-gruen": "Veltliner",
+   "uva-rara": "Uva Rara",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "verdicchio-bianco": "Trebbiano di Soave",
+   "gewuerztraminer": "Traminer Aromatico",
+   "friulano": "Tocai Friulano",
+   "timorasso": "Timorasso",
+   "teroldego": "Teroldego",
+   "rondinella": "Rondinella",
+   "riesling-weiss": "Riesling",
+   "rebo": "Rebo",
+   "raboso-veronese": "Raboso Veronese",
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "verdot-petit": "Petit Verdot",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "welschriesling": "Riesling Italico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-alpi-retiche.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.2592,
+   46.32018
+  ],
+  "bbox": [
+   9.24853,
+   46.01151,
+   10.62543,
+   46.63219
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITC44 Sondrio). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1352",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1352_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Terrazze Retiche di Sondrio Bianco, also with a named grape, is straw yellow, at times with greenish glints. The nose is fresh, delicate and floral, and the taste dry, savoury and pleasant. Total alcohol is at least 10.5%, dry extract without sugar at least 13 g/L and total acidity at least 3.5 g/L.\n\nThe Rosso, also with a named grape, is ruby, with a fresh, fruity nose and a savoury, lightly tannic taste. The Novello is ruby, light to deep, with a winy, lightly fruity nose and a fresh, round, velvety taste. Total alcohol is at least 10.5% and dry extract without sugar at least 17 g/L.",
+   "original": "Terrazze Retiche di Sondrio bianco anche con la specificazione del nome del vitigno Breve descrizione testuale Colore: giallo paglierino, talvolta con riflessi verdognoli; Odore: fresco, delicato, floreale; Sapore: asciutto, sapido, gradevole. Titolo alcolometrico volumico totale minimo: 10,5% vol; Estratto non riduttore minimo: 13 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Terrazze Retiche di Sondrio rosso anche con la specificazione del nome del vitigno e Terrazze Retiche di Sondrio novello Breve descrizione testuale Per il Terrazze Retiche di Sondrio rosso: Colore: rosso rubino; Odore: fresco, fruttato; Sapore: sapido, leggermente tannico. Per il Terrazze Retiche di Sondrio novello: Colore: rosso rubino più o meno intenso; Odore: vinoso, lievemente fruttato; Sapore: fresco, rotondo, vellutato; Titolo alcolometrico volumico totale minimo: 10,5% vol; Estratto non riduttore minimo: 17 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1352",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1352_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The soils, relief and climate of the area tie the wines to the place. The grapes used are those traditionally grown here.\n\nThe terraces, and the constant work of keeping them up, allowed the society of Valtellina to develop. The text says that this work and the shape of the land show the link between land and wine and bring out the wine’s own traits.",
+   "original": "Terrazze Retiche di Sondrio Fattori naturali: le specifiche caratteristiche pedologiche, orografiche e climatiche della zona geografica delimitata, comprovano il legame con il territorio. Fattori umani: il mantenimento del territorio terrazzato e il lavoro costante dell’uomo permisero lo sviluppo della società valtellinese. I vitigni idonei alla produzione del vino in questione sono quelli tradizionalmente coltivati nell’area considerata. Le caratteristiche morfologiche del territorio, il lavoro costante dell’uomo per il mantenimento di questo territorio provano la connessione esistente tra terra e vini,dove le caratteristiche peculiari di questi ultimi vengono esaltati.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1352",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1352_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Bonarda",
+     "Negrara"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Bonarda",
+     "Negrara",
+     "Pignola"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

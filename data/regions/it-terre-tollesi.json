@@ -1,0 +1,232 @@
+{
+ "id": "it-terre-tollesi",
+ "name": {
+  "local": "Terre Tollesi",
+  "alt": [
+   "Tullum"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0742",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0742 — Terre Tollesi / Tullum",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2941"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-terre-tollesi.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   14.3176,
+   42.34518
+  ],
+  "bbox": [
+   14.29364,
+   42.31924,
+   14.34208,
+   42.37142
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "montepulciano",
+   "passerina",
+   "pecorino"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Abruzzo in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0742",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0742_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "montepulciano": "Montepulciano",
+   "passerina": "Passerina",
+   "pecorino": "Pecorino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "montepulciano",
+   "pecorino",
+   "passerina",
+   "cabernet-sauvignon",
+   "falanghina-flegrea",
+   "chardonnay-blanc",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "malvasia-istriana",
+   "malvasia-del-lazio",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "sangiovese",
+   "trebbiano-toscano",
+   "trebbiano-abruzzese"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0742",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0742_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica 1. I vini della denominazione di origine controllata e garantita “Terre Tollesi” o “Tullum” devono essere ottenuti dalle uve provenienti dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: 1 “Terre Tollesi” o “Tullum” Rosso: Montepulciano per almeno il 95%. “Terre Tollesi” o “Tullum” Rosso Riserva: Montepulciano per almeno il 95%. Possono concorrere alla produzione di detti vini le uve di altri vitigni, a bacca di colore analogo, idonei alla coltivazione per la regione Abruzzo, da soli o congiuntamente, fino ad un massimo del 5%, presenti in ambito aziendale. “Terre Tollesi” o “Tullum” con le seguenti specificazioni: Pecorino, Passerina, , devono essere ottenuti per almeno il 90% da uno dei sopraccitati vitigni. Possono concorrere alla produzione di detti vini le uve di altri vitigni, a bacca di colore analogo, idonei alla coltivazione per la regione Abruzzo, da soli o congiuntamente, fino ad un massimo del 10%, presenti in ambito aziendale.",
+   "lang": "it"
+  },
+  "lead": [
+   "Montepulciano",
+   "Pecorino",
+   "Passerina"
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Sparkling Wine",
+   "Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Terre Tollesi, or Tullum, Bianco and Bianco Superiore are straw yellow. The nose is fruity, fine, intense and characteristic. The taste is dry, full and harmonious, possibly with a bitter aftertaste. Total alcohol is at least 12.5%, or 13% for the Superiore. Dry extract is at least 18 g/L, or 20 g/L for the Superiore. Total acidity is at least 4.5 g/L.\n\nThe Rosso and Rosso Riserva are ruby with violet shades, tending to garnet with age. The nose is winy, subtle, intense and characteristic. The taste is dry, full, harmonious, lightly tannic and velvety. Total alcohol is at least 13%, or 13.5% for the Riserva. Dry extract is at least 26 g/L, or 28 g/L for the Riserva.",
+   "original": "Terre Tollesi o Tullum Bianco e Terre Tollesi o Tullum Bianco Superiore Breve descrizione testuale Colore: giallo paglierino; Odore: fruttato, fine, intenso, caratteristico; Sapore: secco, pieno, armonico, con eventuale retrogusto amarognolo. Titolo alcolometrico volumico totale minimo: 12,5% vol (13% vol per la menzione superiore). Estratto non riduttore minimo: 18 g/l (20 g/l per la menzione superiore). Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Terre Tollesi o Tullum Rosso e Terre Tollesi o Tullum Rosso Riserva Breve descrizione testuale Colore: rosso rubino con sfumature violacee, tendenti al granato con l’invecchiamento; Odore: vinoso, tenue, intenso, caratteristico; Sapore: asciutto, pieno, armonico, leggermente tannico, vellutato. Titolo alcolometrico volumico totale minimo: 13% vol (13,5% vol per la menzione riserva). Estratto non riduttore minimo: 26 g/l (28 g/l per la menzione riserva). …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0742",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0742_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The land of Tollo is broad hills that slope down to the Adriatic, with the great Maiella massif near by. The vineyards face very well, the air moves freely and no water stands in the soil. These are the best conditions for good, typical grapes.\n\nThe text says that this, with historic tradition and modern methods, gives whites and reds with a strong character, typical of the area and of their grapes.",
+   "original": "Terre Tollesi o Tullum La particolare conformazione orografica del territorio Tollese, caratterizzato da ampie colline degradanti verso il mare Adriatico e la presenza dell’imponente massiccio della Maiella, associata all’ottima esposizione dei vigneti, alla buona ventilazione ed all’assenza di ristagni idrici, garantiscono ai vitigni coltivati in zona condizioni ottimali per produrre uve di qualità e dai caratteri tipici. L’interazione dei fattori per produrre uve di qualità e dai caratteri tipici. L’interazione dei fattori naturali con quelli umani, strettamente legati alla tradizione storica, alle moderne tecniche di coltivazione e di vinificazione,consentono di ottenere vini bianchi e rossi con forti elementi distintivi,caratteristici, tipici del territorio e dei vitigni di provenienza.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0742",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0742_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-08; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

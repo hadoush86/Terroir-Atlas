@@ -1,0 +1,305 @@
+{
+ "id": "fr-coteaux-d-enserune",
+ "name": {
+  "local": "Coteaux d'Ensérune"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1168",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1168 — Coteaux d'Ensérune",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3183"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "villard-noir",
+   "muscat-a-petits-grains-rouges",
+   "danlas",
+   "muscadelle",
+   "cot",
+   "mueller-thurgau-weiss",
+   "vermentino",
+   "villard-blanc",
+   "bourboulenc",
+   "couderc-noir",
+   "counoise",
+   "monastrell",
+   "negrette",
+   "sangiovese",
+   "viognier",
+   "muscat-hamburg",
+   "muscat-a-petits-grains-roses",
+   "muscardin",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "chasselas-rose",
+   "sciaccarello",
+   "aramon-blanc",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chasan",
+   "altesse",
+   "garnacha-tinta",
+   "alphonse-lavallee",
+   "chambourcin",
+   "chenanson",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "chasselas-blanc",
+   "rayon-d-or",
+   "carmenere",
+   "landal",
+   "ravat-blanc",
+   "terret-blanc",
+   "servant",
+   "terret-gris",
+   "aramon-gris",
+   "terret-noir",
+   "aranel",
+   "aramon-noir",
+   "jurancon-blanc",
+   "garnacha-roja",
+   "sauvignon-gris",
+   "gamay-noir",
+   "fer",
+   "gewuerztraminer",
+   "rubilande",
+   "sauvignon-blanc",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "savagnin-rose",
+   "clairette-rose",
+   "clarin",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "roussanne",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "semillon",
+   "cabernet-franc",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "piquepoul-noir",
+   "marselan",
+   "marsanne",
+   "egiodola",
+   "verdot-petit",
+   "graciano",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mauzac-blanc",
+   "pinot-meunier",
+   "caladoc",
+   "auxerrois",
+   "tempranillo-tinto",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "viura",
+   "garnacha-peluda",
+   "marechal-foch",
+   "baco-blanc",
+   "carignan-noir",
+   "portan",
+   "alvarinho",
+   "gamay-teinturier-de-chaudenay",
+   "cardinal",
+   "aspiran-blanc",
+   "aspiran-noir",
+   "parellada",
+   "seyval-blanc",
+   "palomino-fino",
+   "arvine-petite"
+  ],
+  "unresolved": [
+   {
+    "name": "Valerien",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Lival",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Picardan",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1168",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1168_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1168",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1168_sd0.txt."
+  },
+  "spec_names": {
+   "seyval-blanc": "Seyval",
+   "palomino-fino": "Listan",
+   "arvine-petite": "Arvine"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-coteaux-d-enserune.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   3.38915,
+   43.59094
+  ],
+  "bbox": [
+   2.53992,
+   43.2128,
+   4.19445,
+   43.97157
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR813 Hérault). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1168",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1168_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Coteaux d'Ensérune covers still red, rosé and white wines. Actual alcohol is at least 9%. Limits for total alcohol, total acidity, volatile acidity and total sulphur dioxide are those of EU law.\n\nWhites have ripe white-fleshed fruit and citrus, with a light freshness that balances them well. Rosés are usually clearly fruity and long. Reds have an intense, true red colour, firm tannins, red fruit and spice.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Coteaux d’Ensérune» est réservée aux vins tranquilles rouges, rosés, blancs. Les vins bénéficiant de l’indication géographique protégée « Coteaux d’Ensérune» présentent un titre alcoométrique volumique acquis minimum de 9%. Les teneurs (minimum ou maximum) en titre alcoométrique volumique total, acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins blancs des Coteaux d’Ensérune sont caractérisés par une gamme aromatique de fruits mûrs à chaire blanche et d’agrumes. Ces notes aromatiques sont le plus souvent accompagnées par une légère fraicheur qui apporte un remarquable équilibre aux vins. Les vins rosés s’expriment en général par un fruité marqué et une bonne longueur en bouche. Les vins rouges sont quant à eux marqués par une couleur intense rouge franc avec des tannins structurés. Ces vins rouges révèlent des arômes de fruits rouges et d’épices.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1168",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1168_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The area is the part of the Languedoc plain between Béziers and the Aude. In the north it touches the foothills of the Montagne Noire, and southwards it runs over limestone plateaus and soft hills called “puechs”, often topped with pines. Erosion has cut benches and gentle slopes around them that suit vines.\n\nThe name, chosen in 1980, comes from the hill of Ensérune, with the ruins of a Roman hill fort on top. The Canal du Midi, a UNESCO World Heritage site, runs at its foot.\n\nLimestone, or clay and limestone, covers almost everything, but depth and texture vary greatly, so many grapes can find a place. The climate is Mediterranean, with hot, dry summers, mild winters and rain in autumn and spring: 500 to 600 mm a year, with less than 100 mm from June to August.\n\nWine has been made here since Roman times. When the railway came in the middle of the 19th century, the Hérault turned almost wholly to vines.",
+   "original": "Informations détaillées sur la zone géographique: La zone de production de l’IGP « Coteaux d’Ensérune » occupe la partie de la plaine languedocienne située entre Béziers, dans le département de l’Hérault, et le département de l’Aude : elle touche vers le nord aux premiers contreforts de la Montagne Noire et s’étend vers le sud sur des plateaux calcaires et des collines molassiques (appelées localement puechs et souvent surmontées par un bosquet de pins). Autour de ces reliefs, l’érosion a créé des banquettes et des versants en pente douce où l’exposition et l’alimentation en eau sont naturellement favorables à la culture de la vigne. La dénomination « Coteaux d’Ensérune » marque la volonté des producteurs de cette zone de distinguer depuis 1980 une partie de leurs vins en se référant à la colline d’Ensérune, dont le sommet porte les vestiges d’un site archéologique et fut occupé par un oppidum romain. Au pied de cette colline coule le canal du Midi, ouvrage exceptionnel classé au patrimoine mondial de l’UNESCO, qui relie la mer Méditerranée à l’océan Atlantique en traversant l’aire géographique de l’IGP. Les sols calcaires et argilo-calcaires recouvrent la quasi-totalité de la zone : toutefois leur texture et leur profondeur est très variable. De cette diversité de situations pédologiques naît un potentiel d’adaptation pour une large gamme de cépages. L’aire de production de l’IGP « Coteaux d’Ensérune » bénéficie d’un climat méditerranéen marqué : il est caractérisé par des étés chauds et secs et des hivers doux, avec deux périodes pluvieuses en automne et au printemps. Les températures sont suffisantes pendant toute la période végétative de la vigne pour garantir une bonne maturation des raisins. La pluviométrie relevée sur la zone atteint en moyenne 500 mm à 600 mm dont moins de 100 mm pour la période de juin à août. Informations détaillées sur le produit: Région de tradition viticole depuis l’époque romaine, le Bas-Languedoc et plus particulièrement l’Hérault s’impose au milieu du XIXème siècle, avec le développement du chemin de fer, comme un territoire presque exclusivement consacré à la viticulture. Cette ouverture vers l’extérieur permet une expansion de la viticulture avec des développements technologiques et économiques importants. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1168",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1168_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Valerien",
+     "Lival"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Picardan"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1978-03-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles rouges, rosés, blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1168",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

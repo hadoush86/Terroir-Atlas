@@ -1,0 +1,326 @@
+{
+ "id": "fr-cotes-de-thau",
+ "name": {
+  "local": "Côtes de Thau"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1229",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17",
+  "other_register_ids": [
+   "PGI-FR-A1229-AM03"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1229 — Côtes de Thau",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3163"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1229-AM03 — Côtes de Thau",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 22588"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "villard-noir",
+   "muscat-a-petits-grains-rouges",
+   "danlas",
+   "muscadelle",
+   "cot",
+   "mueller-thurgau-weiss",
+   "vermentino",
+   "villard-blanc",
+   "bourboulenc",
+   "couderc-noir",
+   "counoise",
+   "monastrell",
+   "negrette",
+   "sangiovese",
+   "viognier",
+   "muscat-hamburg",
+   "muscat-a-petits-grains-roses",
+   "muscardin",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "chasselas-rose",
+   "sciaccarello",
+   "aramon-blanc",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chasan",
+   "altesse",
+   "garnacha-tinta",
+   "alphonse-lavallee",
+   "chambourcin",
+   "chenanson",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "chasselas-blanc",
+   "rayon-d-or",
+   "carmenere",
+   "landal",
+   "ravat-blanc",
+   "terret-blanc",
+   "servant",
+   "terret-gris",
+   "aramon-gris",
+   "terret-noir",
+   "aranel",
+   "aramon-noir",
+   "jurancon-blanc",
+   "garnacha-roja",
+   "sauvignon-gris",
+   "gamay-noir",
+   "fer",
+   "gewuerztraminer",
+   "rubilande",
+   "sauvignon-blanc",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "savagnin-rose",
+   "clairette-rose",
+   "clarin",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "roussanne",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "semillon",
+   "cabernet-franc",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "piquepoul-noir",
+   "marselan",
+   "marsanne",
+   "egiodola",
+   "verdot-petit",
+   "graciano",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mauzac-blanc",
+   "pinot-meunier",
+   "caladoc",
+   "auxerrois",
+   "tempranillo-tinto",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "viura",
+   "garnacha-peluda",
+   "marechal-foch",
+   "baco-blanc",
+   "carignan-noir",
+   "portan",
+   "alvarinho",
+   "gamay-teinturier-de-chaudenay",
+   "cardinal",
+   "aspiran-noir",
+   "parellada",
+   "verdelho-branco",
+   "aspiran-blanc",
+   "seyval-blanc",
+   "arvine-petite",
+   "palomino-fino"
+  ],
+  "unresolved": [
+   {
+    "name": "Valerien",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Lival",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Picardan",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1229",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1229_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1229",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1229_sd0.txt."
+  },
+  "spec_names": {
+   "seyval-blanc": "Seyval",
+   "arvine-petite": "Arvine",
+   "palomino-fino": "Listan"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-de-thau.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   3.38915,
+   43.59094
+  ],
+  "bbox": [
+   2.53992,
+   43.2128,
+   4.19445,
+   43.97157
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR813 Hérault). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1229",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1229_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Côtes de Thau covers red, rosé and white still wines and quality sparkling wines. Still wines have at least 9% actual alcohol. Wines with at least 45 g/L of sugar (glucose and fructose) follow a special limit for volatile acidity, set by ministerial order. All other limits, for still and for sparkling wines, are those of EU law.\n\nThe wines are above all intensely aromatic and balanced towards freshness. Whites are usually pale and start fresh, sometimes with a mineral touch.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Côtes de Thau » est réservée aux vins tranquilles et aux vins mousseux de qualité, rouges, rosés, blancs. Les vins tranquilles bénéficiant de l’indication géographique protégée « Coteaux de Thau» présentent un titre alcoométrique volumique acquis minimum de 9%. Pour les vins tranquilles, les teneurs (minimum ou maximum) en titre alcoométrique volumique total, acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Pour les vins mousseux de qualité, les teneurs (minimum ou maximum) en titre alcoométrique volumique acquis, en titre alcoométrique volumique total, acidité totale, acidité volatile, anhydride sulfureux total et anhydride carbonique sont celles fixées par la réglementation communautaire. Les vins présentant une teneur en sucres fermentescibles (glucose et fructose) supérieure ou égale à 45 grammes par litre présentent à titre dérogatoire une teneur en acidité volatile fixée par arrêté conjoint du ministre chargé de la consommation et du ministre chargé de l’agriculture. Caractéristiques organoleptiques Les vins produits sont avant tout caractérisés par une expression aromatique intense et un équilibre gustatif sur la fraicheur. Les vins blancs ont en général une robe claire, des attaques fraiches avec parfois une touche de minéralité. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1229",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1229_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is 6 communes on the north-east shore of the Étang de Thau. Sea, lagoons, beaches and scrubland meet here. A strip of land planted with vines, the lido, parts the lagoon from the Mediterranean.\n\nThe hills are low, about 50 m on average, and the slope is often less than 1% and rarely more than 5%. In the south the old volcano of Mont Saint-Loup, at Cap d'Agde, rises to more than 100 m. Soils are red to beige, light and sandy, with few stones and fair depth.\n\nThe lagoon, a real inland sea 20 km long, softens the climate. Rain is about 600 mm a year, mostly in autumn and winter. Sea breezes cut evaporation in the dry summer. The mild warmth suits white grapes especially well.\n\nPeople have lived around the lagoon since the end of the Neolithic. Etruscan jars found on its bed suggest a wine trade 600 years before our era. The Gallo-Romans fished and sold oysters here. From the 17th century Terret Blanc, a traditional Languedoc grape, spread around the lagoon.",
+   "original": "Informations détaillées sur la zone géographique: La zone géographique de l’indication géographique protégée « Côtes de Thau » s’étend sur 6 communes en bordure nord-est de l’étang de Thau. Mer, étangs, plages, garrigues, forment ici un ensemble naturel original, à la base d’une économie et d’un art de vivre. L’étang de Thau, qui rythme paysages et climat est protégé de la méditerranée par un cordon lagunaire appelé lido et cultivé en vignes. Ce vignoble du sud de la France est installé dans un paysage aux collines basses ouvert sur l’étang de Thau et la mer méditerranée. L’altitude moyenne est d’environ 50 mètres et les terrains ont une pente souvent inférieure à 1%, rarement supérieure à 5%, interrompue au sud par l’ancien volcan du Mont Saint-Loup au Cap d’Agde, qui à plus de 100m d’altitude, permet de découvrir le vignoble Les sols sont de couleur rouge à beige, en général de texture légère, sablo limoneuse à sablo argileuse, peu caillouteux et relativement profonds. Au niveau du climat, l’influence de l’étang de Thau, véritable mer intérieure de 20 kilomètres de long, est essentiel. Celui ci est caractérisé par des pluies automnales et hivernales assez importantes et des pluies estivales faibles, quelquefois orageuses, fort heureusement compensées par les brises marines qui réduisent l’évaporation et limite les risques de stress hydrique. La pluviométrie annuelle est de l’ordre de 600mm. Cet environnement aquatique atténue la rigueur du climat méditerranéen avec des températures douces particulièrement favorables à la maturation des cépages blancs. Ce patrimoine naturel est étroitement lié aux enjeux économiques du territoire, en particulier au tourisme (balnéaire, thermal, naturaliste…), à la viticulture, à la conchyliculture ou à la pêche. Informations détaillées sur le produit: L’homme occupe les alentours du bassin de Thau depuis la fin de l’époque néolithique. Mais c’est surtout à la fin de l’âge de Bronze que l’implantation se manifeste nettement puis à l’âge du fer. Des amphores étrusques trouvées au fond de l’étang renforce l’idée d’un commerce de vin à cette époque (-600ans avant jésus christ). La pêche, notamment des Huîtres, que les gallo-romains consommaient en grande quantité et dont ils faisaient commerce, le thermalisme (qui débute vers les années 50 de notre ère), font de l’étang de Thau un centre économique et social important. Dés le XVIIème siècle, un cépage traditionnel Languedocien, le terret B, se développe autour du bassin de Thau. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1229",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1229_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Valerien",
+     "Lival"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Picardan"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Côtes de Thau mousseux de qualité"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1978-03-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Quality sparkling wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles et aux vins mousseux de qualité, rouges, rosés, blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1229",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

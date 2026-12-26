@@ -1,0 +1,149 @@
+{
+ "id": "us-paso-robles-willow-creek-district",
+ "name": {
+  "local": "Paso Robles Willow Creek District",
+  "en": "Paso Robles Willow Creek District"
+ },
+ "country": "US",
+ "parent": "us-central-coast",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.244",
+  "status": "registered",
+  "year_created": {
+   "value": 2014,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.244",
+     "title": "27 CFR § 9.244 Paso Robles Willow Creek District",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2014-11-10."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "also_within": [
+   "us-paso-robles"
+  ],
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.244",
+   "title": "27 CFR § 9.244 Paso Robles Willow Creek District",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-paso-robles-willow-creek-district.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -120.76163,
+   35.58599
+  ],
+  "bbox": [
+   -120.83248,
+   35.54163,
+   -120.69213,
+   35.62711
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The beginning point is on the York Mountain map at the intersection of Summit Canyon Road (locally known as Peachy Canyon Road), and an unnamed unimproved road locally known as Kiler Canyon Road, section 33, T26S/R11E. From the beginning point, proceed southerly and then southwesterly on Summit Canyon Road (locally known as Peachy Canyon Road) approximately 3.3 miles to the road's intersection with Willow Canyon Road (locally known as Vineyard Drive), Paso de Robles Land Grant; then (2) Proceed southerly on Willow Creek Road (locally known as Vineyard Drive) approximately 0.35 mile to its intersection with Dover Canyon Road; then (3) Proceed westerly then southerly on Dover Canyon Road approximately 1 mile to the road's intersection with the common boundary line of section 18, T27S/R11E, and the Paso de Robles Land Grant; then (4) Proceed east, south, and southeast along the Paso de Robles Land Grant Boundary line approximately 1.9 miles to the fourth crossing of an unnamed intermittent tributary of Jack Creek by the common boundary line of section 20, T27S/R11E, and the Paso de Robles Land Grant; then (5) Proceed northerly (downstream) along the unnamed intermittent tributary of Jack Creek approximately 0.15 mile to the tributary's confluence with Jack Creek, Paso de Robles Land Grant; then (6) Proceed southeasterly (downstream) along Jack Creek approximately 1.8 miles to the creek's intersection with an unnamed light-duty road locally known as Jack Creek Road (near BM 920), Paso de Robles Land Grant; then (7) Proceed northeasterly and then east-southeasterly along Jack Creek Road approximately 1 mile to the road's intersection with State Route 46; then (8) Proceed east on State Route 46 approximately 0.15 mile to the road's intersection with an unnamed light-duty road locally known as Hidden Valley Road, Paso de Robles Land Grant; then (9) Proceed southeasterly and then easterly on Hidden Valley Road approximately 2.2 miles, crossing onto the Templeton map, to the road's intersection with an unnamed light-duty road locally known as Vineyard Drive, Paso de Robles Land Grant; then (10) Proceed east on Vineyard Drive approximately 0.85 mile to the road's intersection with an unnamed light-duty road locally known as S. Bethel Road, Paso de Robles Land Grant; then (11) Proceed north-northeasterly on S. Bethel Road and then N. Bethel Road approximately 1.7 miles to the road's fifth intersection with an unnamed intermittent stream, Paso de Robles Land Grant; then (12) Proceed westerly (upstream) along the unnamed intermittent stream and then the stream's middle branch approximately 1.1 miles to the marked end of the stream, and then continue due west in a straight line approximately 0.05 mile to State Route 46 (Cayucos Road), Paso de Robles Land Grant; then (13) Proceed northeasterly on State Route 46 (Cayucos Road) approximately 0.8 mile to BM 924, Paso de Robles Land Grant; then (14) Proceed due north in a straight line to the southeast corner of section 12, T27S/R11E, and continue north along the eastern boundary line of section 12, a total of approximately 1.1 miles, to the section boundary line's intersection with a light-duty road locally known as Live Oak Road; then (15) Proceed easterly on Live Oak Road approximately 0.2 mile to the road's intersection with an unnamed intermittent stream, Paso de Robles Land Grant; then (16) Proceed northwesterly (upstream) along the unnamed intermittent stream approximately 0.35 mile to the eastern boundary line of section 12, T27S/R11E; then (17) Proceed north along the eastern boundary line of section 12, T27S/R11E, to the section's northeast corner, and then proceed east along the southern boundary line of section 6, T27S/R11E, a total of approximately 1.3 miles, to the intersection of the section 6 boundary line with an unnamed light-duty road locally known as Arbor Road; then (18) Proceed south-southeasterly on Arbor Road approximately 0.35 mile to the road's first intersection with an unnamed intermittent stream, Paso de Robles Land Grant; then (19) Proceed southeasterly and then easterly (downstream) along the unnamed intermittent stream approximately 1.4 miles to the stream's intersection with an unnamed light-duty road known locally as S. Vine Street, just west of the U.S. 101/State Route 46 interchange, Paso de Robles Land Grant; then (20) Proceed northerly along S. Vine Street (which generally parallels U.S. 101) approximately 1.8 miles to the street's intersection with the marked city of Paso Robles Corporate Boundary line (concurrent with the locally-known intersection of S. Vine and 1st Streets), Paso de Robles Land Grant; then (21) Proceed west, north, west, and north again along the marked city of Paso Robles Corporate Boundary line approximately 1 mile to the boundary line's junction with the intersection of an unnamed light-duty road locally known as Merry Hill Road and Peachy Canyon Road, Paso de Robles Land Grant; then (22) Proceed westerly on Peachy Canyon Road approximately 2.6 miles, crossing to and from the Paso Robles map, to the road's intersection with an unnamed intermittent stream near the center of section 36, T26S/R11E; then (23) Proceed south-southeasterly (downstream) along the unnamed intermittent stream approximately 1.2 miles to the stream's intersection with the eastern boundary line of section 1, T27S/R11E; then (24) Proceed south along the eastern boundary line of section 1, T27S/R11E, approximately 0.15 mile to the line's intersection with an unnamed light-duty road locally known as Kiler Canyon Road, section 1, T27S/R11E; then (25) Proceed westerly on Kiler Canyon Road approximately 3.7 miles, crossing onto the York Mountain map, returning to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.244",
+     "title": "27 CFR § 9.244 Paso Robles Willow Creek District",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

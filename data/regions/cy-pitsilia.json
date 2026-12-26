@@ -1,0 +1,236 @@
+{
+ "id": "cy-pitsilia",
+ "name": {
+  "local": "Πιτσιλιά",
+  "translit": "Pitsilia"
+ },
+ "country": "CY",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-CY-A1627",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-CY-A1627 — Πιτσιλιά",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6782"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cy/cy-pitsilia.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   33.07904,
+   34.94449
+  ],
+  "bbox": [
+   32.91095,
+   34.84923,
+   33.26493,
+   35.04007
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "flouriko",
+   "kanella",
+   "maratheftico",
+   "merlot-noir",
+   "morocanella",
+   "promara",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "semillon",
+   "welschriesling",
+   "xynisteri",
+   "yiannoudhi",
+   "monastrell",
+   "mauro",
+   "syrah"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: ΛΕΥΚΑΔΑ.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-CY-A1627",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-CY-A1627_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "kanella": "Canella",
+   "chardonnay-blanc": "Chardonnay",
+   "yiannoudhi": "Giannoudhi",
+   "maratheftico": "Maratheftiko",
+   "merlot-noir": "Merlot",
+   "morocanella": "Morocanella",
+   "promara": "Promara",
+   "welschriesling": "Riesling Italian",
+   "riesling-weiss": "Riesling Rhine",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "flouriko": "Vlouriko",
+   "xynisteri": "Xinisteri",
+   "ophtalmo": "ΟΦΘΑΛΜΟ",
+   "monastrell": "Mataro",
+   "mauro": "Mavro",
+   "syrah": "Shiraz"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "ophtalmo",
+   "xynisteri",
+   "sauvignon-blanc",
+   "semillon",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "maratheftico",
+   "monastrell",
+   "syrah",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "mauro"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-CY-A1627",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-CY-A1627_sd0.txt."
+  },
+  "principal_unresolved": [
+   "ΛΕΥΚΑΔΑ"
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 2200.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Pitsilia is a protected designation of origin (PDO) for still red, white and rosé wine from the high eastern Troodos mountains. Reds need at least 12% natural alcohol, whites and rosés 11%, and the wine must be made inside the area.\n\nWhite wines smell of citrus. They are true to type, with a rich body, good balance, lemony acidity and an intense finish. Xynisteri whites average 12.8% alcohol, 2.0 g/l sugar, 90 mg/l total sulphur dioxide, 4.5 meq/l volatile acidity and 72 meq/l total acidity.\n\nRed wines have an intense bouquet, rich concentration, excellent structure, a full body and robust tannins, with lasting flavour and aroma and excellent potential to age. Every red must rest 6 months in bottle.\n\nMaratheftiko reds average 13.0% alcohol, 1.5 g/l sugar, 70 mg/l total sulphur dioxide, 6.5 meq/l volatile acidity and 75 meq/l total acidity, and must first spend at least 6 months in oak barrels.\n\nChardonnay, Riesling, Sauvignon Blanc and Sémillon may yield 8,500 kg/ha and other whites 10,000 kg/ha. Cabernet Franc, Cabernet Sauvignon, Merlot, Shiraz and Lefkada may yield 6,000 kg/ha and other reds 7,500 kg/ha.",
+   "original": "Αναλυτικά χαρακτηριστικά: 1. Σε ερυθρούς οίνους της ποικιλίας Μαραθεύτικο: -κτηθείς αλκοολικός τίτλος: Μέσος όρος 13,0%vol -ανάγοντα σάκχαρα: Μέσος όρος 1,5 g/l -ολικό θειώδες οξύ: Μέσος όρος 70 mg/l -πτητική οξύτητα: Μέσος όρος 6,5 meq/l -ολική οξύτητα: Μέσος όρος 75 meq/l 2. Σε λευκούς οίνους της ποικιλίας Ξυνιστέρι: -κτηθείς αλκοολικός τίτλος: Μέσος όρος 12,8% vol -ανάγοντα σάκχαρα: Μέσος όρος 2,0 g/l -ολικό θειώδες οξύ: Μέσος όρος 90 mg/l -πτητική οξύτητα: Μέσος όρος 4,5 meq/l -ολική οξύτητα: Μέσος όρος 72 meq/l Οργανοληπτικά χαρακτηριστικά: 1. Οι λευκοί οίνοι χαρακτηρίζονται από: -αρώματα εσπεριδοειδών, -τυπικότητα, -πλούσιο σώμα, -γευστική ισορροπία, -λεμονάτη οξύτητα, -έντονη επίγευση 2. Οι ερυθροί οίνοι χαρακτηρίζονται από: -έντονο μπουκέτο, -πλούσια συμπύκνωση, -εξαιρετική δομή, -γεμάτο σώμα, -γευστική και αρωματική διάρκεια, -εξαιρετική δυναμική παλαίωσης, -στιβαρές τανίνες",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-CY-A1627",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-CY-A1627_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "Pitsilia covers the north-east of the Limassol district and the south of the Nicosia district. The official list names 32 villages, among them Agros, Kyperounta, Pelendri, Alona, Palaichori, Farmakas and Odou.\n\nThis is high, steep country: 600 to 1,400 m, on slopes that average 20 to 40°, with many ravines. The soils are volcanic, stony and barren, and terraces make planting possible. Vines were given this ground because they ask for little, and the more fertile plots went to needier crops.\n\nSummers are fairly mild and winters cold. Records from 1991 to 2005 give a mean of 14.4 °C, with 21.3 to 24.5 °C in summer and 5.1 to 6.8 °C in winter, 7.6 hours of sun a day and 744.5 mm of rain a year, most of it from December to March.\n\nThe vineyards are almost entirely Mavro and Xynisteri, with a little Maratheftiko and Ofthalmo. Most vines are bushes set at uneven distances on the slopes, and weeds are cleared mainly by hand. Vines must be at least 5 years old, with at least 220 plants per 1,000 m², and watering must stop a month before harvest.",
+   "original": "Λεπτομέρειες της γεωγραφικής περιοχής: 1. Φυσικοί παράγοντες: Η Πιτσιλιά βρίσκεται στην ανατολική περιοχή της οροσειράς του Τρόοδους καλύπτοντας το βορειοανατολικό μέρος της επαρχίας Λεμεσού και το νότιο της επαρχίας Λευκωσίας. Κύριο χαρακτηριστικό είναι το μεγάλο υψόμετρο, το ιδιαίτερα επικλινές ανάγλυφο της περιοχής και οι χαμηλές θερμοκρασίες ειδικά το χειμώνα. Κλιματολογικά χαρακτηριστικά: Σχετικά ήπιο κλίμα κατά τους καλοκαιρινούς μήνες και ψυχρό τη χειμερινή περίοδο. Με βάση καταμετρήσεις την περίοδο 1991 – 2005, η μέση ημερήσια θερμοκρασία κυμαίνεται στους 14,4 βαθμούς Κελσίου. Η μέση ημερήσια θερμοκρασία κατά τη διάρκεια του καλοκαιριού κυμαίνεται μεταξύ 21,3 και 24,5 βαθμών Κελσίου, ενώ το χειμώνα κυμαίνεται μεταξύ 5,1 και 6,8 βαθμών Κελσίου. Ανάγλυφο/ εδαφολογικά χαρακτηριστικά: ορεινό εδαφικό ανάγλυφο, έντονης φυσικής κλίσης σε υψόμετρα που κυμαίνονται από 600μ μέχρι 1400μ., με μέση ο ο κλίση από 20 έως 40 , με πολλές χαράδρες και πολλαπλές οροσειρές, με ηφαιστειογενή, πετρώδη και άγονα εδάφη. Η μέση ημερήσια διάρκεια ηλιοφάνειας ανέρχεται στις 7.6 ώρες την ημέρα. Η μέση ετήσια βροχόπτωση κυμαίνεται στα 744,5mm. Οι μήνες Δεκέμβριος, Ιανουάριος, Φεβρουάριος και Μάρτιος παρουσιάζουν την πιο ψηλή βροχόπτωση ενώ οι υπόλοιποι μήνες παρουσιάζουν ελάχιστη βροχόπτωση. 2. Ανθρωπογενείς παράγοντες: Το έδαφος διαμορφώνεται σε αναβαθμίδες προκειμένου να είναι εφικτή η εγκατάσταση αμπελώνων. Το αμπέλι με λιγοστές απαιτήσεις ήταν η ιδανική καλλιέργεια για αυτά τα εδάφη ενώ τα πιο γόνιμα και προσβάσιμα προορίζονταν για καλλιέργειες με μεγαλύτερες απαιτήσεις. Με τα στοιχειώδη μέσα διενεργούν τις καλλιεργητικές φροντίδες που απαιτούνται για τη διατήρηση των αμπελώνων τους. Η διάταξη των φυτών είναι σε ακανόνιστες αποστάσεις λόγω του έντονου ανάγλυφου της περιοχής. Η καταπολέμηση των ζιζανίων γίνεται ως επί το πλείστο με χειρονακτικά μέσα, με ορισμένους αμπελώνες να αρδεύονται με την μέθοδο της επιφανειακής κατάκλισης. Η διαμόρφωση των αμπελώνων γίνεται κυρίως σε κυπελλοειδές σύστημα και η ποικιλιακή δομή αποτελείται σχεδόν αποκλειστικά από Ντόπιο Μαύρο και Ξυνιστέρι και σε μικρότερο βαθμό, από Μαραθεύτικο και Όφθαλμο. Οι μέγιστες αποδόσεις καθορίστηκαν από τους ιδίους τους παραγωγούς (αμπελοκαλλιεργητές και οινοποιούς) στη βάση εμπειρικών στοιχείων που συλλέχθηκαν διαχρονικά και θεσμοθετήθηκαν το 2004 μέσω εθνικών διαταγμάτων. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-CY-A1627",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-CY-A1627_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "ΛΕΥΚΑΔΑ"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

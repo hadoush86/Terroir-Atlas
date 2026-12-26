@@ -1,0 +1,182 @@
+{
+ "id": "fr-cotes-de-la-charite",
+ "name": {
+  "local": "Côtes de la Charité"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1372",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1372 — Côtes de la Charité",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3461"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "gamay-noir",
+   "sauvignon-blanc",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1372",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1372_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1372",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1372_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-de-la-charite.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   3.54339,
+   47.11874
+  ],
+  "bbox": [
+   2.84519,
+   46.65239,
+   4.23194,
+   47.5881
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR262 Nièvre). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1372",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1372_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Côtes de la Charité covers still red, rosé, gris and white wines, and quality sparkling wines in rosé, gris and white. Still wines have at least 8.5% actual alcohol. All other limits, for still and for sparkling wines, are those of EU law.\n\nThe wines are often fruity, more or less so depending on the grape and the winemaking. Whites show fruit and flowers and keep some finesse. Rosés and gris are made for freshness, and reds to keep their fruit.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Côtes de la Charité » est réservée aux vins tranquilles rouges, rosés, gris et blancs ainsi qu’aux vins mousseux de qualité rosés, gris et blancs. Les vins tranquilles bénéficiant de l’indication géographique protégée « Côtes de la Charité » présentent un titre alcoométrique volumique acquis au moins égal à 8,5%. Pour les vins tranquilles, les teneurs (minimum ou maximum) en acidité volatile, en acidité totale, en anhydride sulfureux, le titre alcoométrique volumique total sont fixés par la règlementation communautaire. Pour les vins mousseux de qualité, les teneurs (minimum ou maximum) en acidité volatile, en acidité totale, en anhydride sulfureux total, en anhydride carbonique, les titres alcoométriques volumiques total et acquis, sont fixés par la règlementation communautaire. Caractéristiques organoleptiques Les vins produits sont marqués par des arômes fruités souvent présents même si leur intensité et leur nature varient selon les cépages et les technologies utilisés. Pour les vins blancs, les méthodes de vinification permettent l’expression de notes fruitées et florales, tout en conservant une certaine finesse. La fraicheur est quant à elle privilégiée pour les vins rosés ou gris. Pour les vins rouges, les extractions sont conduites pour conserver les arômes fruités. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1372",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1372_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area, in the centre of France, has two parts with the forest of Les Bertranges between them. In the west, slopes on the right bank of the Loire have very stony, shallow clay and limestone soils on Upper Jurassic rock.\n\nMost vines are further east, in hilly country cut by side valleys. They stand on steep, well-exposed slopes of Middle Jurassic limestone, with stony clay and limestone soils that warm up very fast. These are often deeper and less stony than those by the Loire.\n\nThe climate is that of the middle Loire, still oceanic but clearly turning continental. There is less rain than further inland, above all in September. More sun ripens the grapes well, and nights already cool keep their acidity.\n\nIn the Middle Ages the vineyard belonged to the Cluniac abbey of La Charité and the Cistercian abbey of Bourras. The Duke of Burgundy drank its wines in Paris and Arras. Phylloxera shrank it greatly, which left vines only on the best slopes and soils.",
+   "original": "Informations détaillées sur la zone géographique: Située au centre de la France, la zone géographique s’étend sur deux entités distinctes séparées par la forêt des Bertranges. A l’ouest, une zone ligérienne en rive droite de la Loire est constituée de coteaux reposant sur des calcaires du jurassique supérieur (Oxfordien) sur lesquels se sont développés des sols argilo-calcaires peu profonds qui présentent une fraction caillouteuse très élevée. L’essentiel du vignoble est localisé plus à l’est, dans l’arrière pays charitois, séparé de la zone ligérienne par la forêt des Bertranges. Ce secteur, aux reliefs marqués, est entaillé de vallées secondaires. Les vignes sont implantées sur des coteaux aux pentes vigoureuses bien exposées, des sols argilo-calcaires riches en cailloutis qui se réchauffent très vite et conviennent parfaitement aux cépages rouges et blancs « Côtes de la Charité ». Ils y trouvent des conditions idéales pour exprimer tout leur potentiel. Le substratum de ces coteaux est constitué de calcaires du jurassique moyen (Bathonien) à partir desquels se sont développés des sols argilo-calcaires souvent plus profonds et moins caillouteux que ceux de la zone ligérienne. L’ambiance climatique générale est celle de la Loire moyenne, c'est-à-dire un climat encore océanique mais qui présente des traits déjà marqués de continentalité. Les précipitations sont plus modérées que celles de l’intérieur du Nivernais en particulier à l’automne où on constate un minimum assez marqué au mois de Septembre. Ce meilleur ensoleillement permet d’obtenir une bonne maturité alors que les nuits déjà fraîches qui résultent d’une position plus continentales assurent une bonne acidité. Ces subtiles nuances climatiques contribuent au bon équilibre des vins des « Côtes de la Charité ». Le vignoble présente donc une situation topographique et méso-climatique très propice à la culture de la vigne. Informations détaillées sur le produit: Dès le moyen-âge, ce vignoble sous l’emprise des abbayes clunisiennes de La Charité et cisterciennes de Bourras, participe aux grands courants du commerce médiéval puisque l’on retrouve ses produits sur les tables du duc de Bourgogne à Paris et à Arras. La crise phylloxérique a très largement réduit ce vignoble mais cette diminution a permis de centrer la production sur les meilleurs terroirs, les coteaux les mieux exposés et les sols les plus adaptés. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1372",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1372_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Côtes de la Charité mousseux de qualité"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Quality sparkling wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles rouges, rosés, gris et blancs ainsi qu’aux vins mousseux de qualité rosés, gris et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1372",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

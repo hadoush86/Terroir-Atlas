@@ -1,0 +1,272 @@
+{
+ "id": "de-saarlandischer-landwein",
+ "name": {
+  "local": "Saarländischer Landwein"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-DE-A1302",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-DE-A1302 — Saarländischer Landwein",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4704"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "regent",
+   "blaufraenkisch",
+   "kerner",
+   "pinot-blanc",
+   "portugieser-blau",
+   "pinot-gris",
+   "dornfelder",
+   "pinot-noir",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "domina",
+   "cabernet-dorsa",
+   "veltliner-gruen",
+   "scheurebe",
+   "bronner-17129",
+   "elbling-rot",
+   "merlot-noir",
+   "ortega",
+   "merzling",
+   "rondo",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "cabernet-mitos",
+   "cabernet-dorio",
+   "prinzipal",
+   "kernling",
+   "muscat-ottonel",
+   "arnsburger",
+   "prior",
+   "solaris",
+   "huxelrebe",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "schoenburger",
+   "auxerrois",
+   "rieslaner",
+   "dakapo",
+   "johanniter",
+   "reichensteiner",
+   "bacchus-weiss",
+   "regner",
+   "juwel",
+   "ehrenbreitsteiner",
+   "morio-muskat",
+   "phoenix",
+   "acolon",
+   "elbling-weiss",
+   "muscat-a-petits-grains-blancs",
+   "saphira",
+   "ehrenfelser",
+   "faberrebe",
+   "pinot-precoce-noir",
+   "perle",
+   "sauvignon-blanc",
+   "dunkelfelder",
+   "saint-laurent",
+   "bouvier",
+   "pinot-meunier",
+   "goldriesling",
+   "syrah",
+   "cabernet-blanc",
+   "accent",
+   "bolero",
+   "rubinet",
+   "chasselas-blanc",
+   "muscat-a-petits-grains-rouges",
+   "savagnin-rose"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1302",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1302_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1302",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1302_sd0.txt."
+   }
+  ],
+  "principal": [
+   "riesling-weiss",
+   "mueller-thurgau-weiss",
+   "pinot-noir",
+   "dornfelder",
+   "pinot-gris",
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "pinot-meunier",
+   "blaufraenkisch",
+   "regent",
+   "chasselas-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1302",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1302_sd0.txt."
+  },
+  "spec_names": {
+   "regent": "Regent",
+   "blaufraenkisch": "Blauer Limberger",
+   "pinot-meunier": "Schwarzriesling",
+   "kerner": "Kerner",
+   "portugieser-blau": "Blauer Portugieser",
+   "dornfelder": "Dornfelder",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "riesling-weiss": "Weißer Riesling",
+   "chasselas-blanc": "Gutedel",
+   "muscat-a-petits-grains-rouges": "Roter Muskateller",
+   "savagnin-rose": "Roter Traminer",
+   "pinot-blanc": "Weißer Burgunder",
+   "pinot-gris": "Ruländer",
+   "pinot-noir": "Blauer Spätburgunder"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-saarlandischer-landwein.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   6.97242,
+   49.37546
+  ],
+  "bbox": [
+   6.35729,
+   49.11454,
+   7.40208,
+   49.63944
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (DEC0 Saarland). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1302",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1302_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wine must hold at least 5.5% alcohol. If it is enriched, which means its natural alcohol is raised in the cellar, total alcohol may reach 11.5% in whites and rosés and 12% in reds. The highest total alcohol is 15%.\n\nDry means at most 4 g/L of sugar, or 9 g/L when total acidity is no more than 2 g/L below the sugar. Medium dry goes up to 12 g/L, or 18 g/L when total acidity is no more than 10 g/L below the sugar. The sugar may differ from the label by at most 1 g/L.",
+   "original": "Analysemerkmale: 1.1. Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Mindestwerte, die bei den angegebenen Weinsorten erreicht werden müssen, um die Bezeichnung „Saarländischer Landwein“ verwenden zu dürfen: •· Vorhandener Alkoholgehalt von mindestens 5,5%vol •· Gesamtalkoholgehalt nach Anreicherung max. 11,5%vol bei Weiß-und Roséwein sowie 12 %vol bei Rotwein •· Maximaler Gesamtalkoholgehalt 15%vol •· Gesamtzuckergehalt gemäß Anhang XIV Teil B der VO (EG) Nr. 607/2009 Unbeschadet der u. g. Verwendungsbedingungen in Anhang XIV Teil B darf der Zuckergehalt um nicht mehr als 1g/l von der Angabe auf dem Etikett des Erzeugnis-ses abweichen. Geschmacksangabe Zuckergehalt: Wenn der Zuckergehalt folgende Werte nicht überschreitet: trocken -4g/l oder 9g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 2 g/l niedriger ist als der Restzuckergehalt Wenn der Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte aber nicht überschreitet: halbtrocken -12g/l oder -18g/l, sofern der in g je Liter Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Restzuckergehalt. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1302",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1302_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area runs along the eastern edge of the Paris Basin in Saarland, where the valleys of the Saar, Nied and Blies offer south-facing slopes. Most soils are shell limestone and Keuper. Vines grow at 300 to 400 metres, with 800 to 1,000 mm of rain a year and many sunny days. The wines are lively.\n\nIn the Bliesgau, and near Merzig in the Saargau, coloured sandstone reaches into the limestone and gives fine, delicate wines. Woods cover about a third of the land and even out warmth and moisture.\n\nThe wines show the fruit and ripeness of their grapes, from plant-like to fruity, spicy or floral scents, with acidity and a mineral side. Sites near the rivers ripen slowly, which gives balanced fruit.",
+   "original": "Angaben zum geografischen Gebiet Das Weinbaugebiet erstreckt sich entlang des saarländischen östlichen Randes des Pariser Beckens, der durch die Taleinschnitte der Flüsse Saar, Nied und Blies an ihrer südlichen Ausrichtung gute Bedingungen für Weinbau bietet. Auf überwiegend vom Muschelkalk und Keuper geprägten Böden reifen in Höhenlagen zwischen 300 und 400 m über NN bei Niederschlägen von 800 bis 1000 mm/Jahr und einem hohen Anteil sonnenreicher Tage spritzige Landweine heran. Besonders im Bliesgau, aber auch im Saargau bei Merzig reicht der Buntsandstein des Pfälzer Waldes in den Muschelkalk hinein und ergibt filigrane feingliedrig strukturierte Weine. Der hohe Waldanteil von rund einem Drittel wirkt temperatur-und feuchtigkeitsausgleichend wirksam. Die gemäßigten Reliefunterschiede ergeben zusammen mit einem weit verzweigten Fließgewässersystem, das durch zahlreiche Stillwasserflächen ergänzt wird, gute Voraussetzungen für einen naturnahen (eher extensiveren) Weinbau. Angaben zum Erzeugnis: Die saarländischen Landweine erhalten durch die unterschiedlichen Verwitterungsböden, ihre charakteristischen Eigenschaften. Sie sind geprägt von rebsortentypischen Frucht-und Reifearomen, von pflanzlichen bis fruchtigen oder würzigen, blumigen Aromen mit Säurestruktur und natürlicher Mineralität. Kausaler Zusammenhang: Die Lagen befinden sich in Flussnähe. Dies begünstigt eine langsame physiologische Reife und trägt somit zu einer ausgeglichenen Fruchtigkeit der Weine bei. Geologie, klimatische Verhältnisse und die Exposition der Rebflächen geben dem „Saarländischen Landwein“ seine charakteristischen Eigenschaften. Bezug auf die Produktspezifikation: Die Produktspezifikation der geschützten geografischen Angabe „Saarländischer Landwein“ stellt eine differenzierte Beschreibung der Weine und des Landweingebietes dar. Darüber hinaus stellt sie die engen gesetzlichen Bedingungen, die für die Erzeugung der Saarländischen Landweine einzuhalten sind, vor.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1302",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1302_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Weiß-und Roséwein | Rotwein",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1302",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

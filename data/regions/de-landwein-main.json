@@ -1,0 +1,313 @@
+{
+ "id": "de-landwein-main",
+ "name": {
+  "local": "Landwein Main"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-DE-A1282",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-DE-A1282 — Landwein Main",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4686"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "regent",
+   "blaufraenkisch",
+   "schiava-grossa",
+   "kerner",
+   "pinot-blanc",
+   "portugieser-blau",
+   "pinot-gris",
+   "silvaner-gruen",
+   "dornfelder",
+   "pinot-noir",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "domina",
+   "osteiner",
+   "hoelder",
+   "cabernet-dorsa",
+   "hibernal",
+   "chasselas-blanc",
+   "heroldrebe",
+   "helfensteiner",
+   "scheurebe",
+   "helios",
+   "hegel",
+   "neronet",
+   "bronner-17129",
+   "elbling-rot",
+   "rotberger",
+   "merlot-noir",
+   "ortega",
+   "merzling",
+   "rondo",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "sirius",
+   "cabernet-mitos",
+   "cabernet-dorio",
+   "prinzipal",
+   "kernling",
+   "muscat-ottonel",
+   "arnsburger",
+   "kanzler",
+   "deckrot",
+   "prior",
+   "palas",
+   "wuerzer",
+   "tauberschwarz",
+   "solaris",
+   "cabernet-carol",
+   "huxelrebe",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "schoenburger",
+   "auxerrois",
+   "rieslaner",
+   "dakapo",
+   "johanniter",
+   "reichensteiner",
+   "bacchus-weiss",
+   "regner",
+   "juwel",
+   "mariensteiner",
+   "zweigeltrebe-blau",
+   "ehrenbreitsteiner",
+   "morio-muskat",
+   "phoenix",
+   "acolon",
+   "elbling-weiss",
+   "muscat-a-petits-grains-blancs",
+   "saphira",
+   "ehrenfelser",
+   "staufer",
+   "faberrebe",
+   "pinot-precoce-noir",
+   "albalonga",
+   "perle",
+   "nobling",
+   "freisamer",
+   "silvaner-blau",
+   "siegerrebe",
+   "monarch",
+   "fontanara",
+   "sauvignon-blanc",
+   "orion",
+   "dunkelfelder",
+   "saint-laurent",
+   "silcher",
+   "bouvier",
+   "pinot-meunier",
+   "goldriesling",
+   "accent",
+   "allegro",
+   "blauburger",
+   "bolero",
+   "muscat-hamburg",
+   "piroso",
+   "rubinet",
+   "muscat-a-petits-grains-rouges",
+   "chasselas-rose",
+   "savagnin-rose",
+   "veltliner-fruehrot"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1282",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1282_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1282",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1282_sd0.txt."
+   }
+  ],
+  "principal": [
+   "riesling-weiss",
+   "mueller-thurgau-weiss",
+   "pinot-noir",
+   "dornfelder",
+   "silvaner-gruen",
+   "pinot-gris",
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "schiava-grossa",
+   "pinot-meunier",
+   "blaufraenkisch",
+   "regent",
+   "chasselas-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1282",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1282_sd0.txt."
+  },
+  "spec_names": {
+   "chasselas-blanc": "Gutedel",
+   "regent": "Regent",
+   "blaufraenkisch": "Blauer Limberger",
+   "pinot-meunier": "Schwarzriesling",
+   "schiava-grossa": "Blauer Trollinger",
+   "kerner": "Kerner",
+   "portugieser-blau": "Blauer Portugieser",
+   "dornfelder": "Dornfelder",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "riesling-weiss": "Weißer Riesling",
+   "muscat-a-petits-grains-rouges": "Roter Muskateller",
+   "chasselas-rose": "Roter Gutedel",
+   "savagnin-rose": "Roter Traminer",
+   "veltliner-fruehrot": "Früher Roter Malvasier",
+   "pinot-blanc": "Weißer Burgunder",
+   "pinot-gris": "Ruländer",
+   "silvaner-gruen": "Grüner Silvaner",
+   "pinot-noir": "Blauer Spätburgunder"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-landwein-main.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   12.04403,
+   48.91149
+  ],
+  "bbox": [
+   8.98016,
+   47.27011,
+   13.83951,
+   50.56292
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (DE2 Bayern). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1282",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1282_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wine must hold at least 8.5% alcohol. Natural alcohol must be at least 5.9%, which is 50° Oechsle in the must. If the wine is enriched, total alcohol may reach 11.5% in whites and 12% in reds. Without enrichment the limit is 15% for all wines. Rosé, blanc de noirs and Rotling follow the limits for whites. The sugar may not go above the limit for medium dry.\n\nTotal acidity is at least 3.5 g/L. Volatile acidity is at most 18 milliequivalents per litre in whites, rosés, blanc de noirs and Rotling, and 20 in reds. Sulphur dioxide is at most 150 mg/L in reds and 200 mg/L in the others. From 5 g/L of sugar up, the limits are 200 and 250 mg/L.",
+   "original": "Analysemerkmale: 2.1 Analytisch Nachfolgend aufgeführte Analysewerte sind verbindlich vorgegebene Werte, die bei den angegebenen Weinsorten erreicht werden müssen bzw. dürfen, um die Bezeichnung Landwein Main verwenden zu dürfen: 2.1.1 Vorhandener Alkoholgehalt mind. 8,5 % vol 2.1.2 Natürlicher Alkoholgehalt mind. 5,9 % vol / 50 °Oe 2.1.3 Gesamtalkoholgehalt weiße Weine, Roséweine, Blanc de Noirs, Rotlinge, nach Anreicherung max. 11,5 % vol rote Weine, nach Anreicherung max. 12 % vol alle Weine, ohne Anreicherung max. 15 % vol 2.1.4 Gesamtzuckergehalt Der Zuckergehalt darf bei einem unter der Bezeichnung „Landwein Main“ in Verkehr gebrachten Wein nicht den für die Angabe „halbtrocken“ (gemäß Anhang XIV Teil B der VO (EG) Nr. 607/2009) höchstzulässigen Wert übersteigen. 2.1.5 Gesamtsäure mindestens 3,5 g/l 2.1.6 Gehalte an flüchtiger Säure: Weißwein und Roséwein, Blanc de Noirs, Rotling ≤ 18 Milliäquivalent je Liter Rotwein ≤ 20 Milliäquivalent je Liter 2.1.7 Gesamtschwefeldioxidgehalt Rotwein max. 150 mg/l Weißwein und Roséwein, Blanc de Noirs, Rotling max. 200 mg/l Bei Weinen, die einen als Summe aus Glucose und Fructose berechneten Zuckergehalt von 5 g/l oder mehr haben: Rotwein max. 200 mg/l Weißwein und Roséwein, Blanc de Noirs, Rotling max. 250 mg/l Die angegebenen Höchstwerte können entsprechend Anhang I B Abschnitt A Nr. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1282",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1282_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area lies in the north of Bavaria, framed by the Spessart, Odenwald, Rhön, Haßberge and Steigerwald hills. The Main and its side rivers drain all of it.\n\nThree rocks of the Triassic step down from west to east: coloured sandstone, shell limestone and Keuper. Vines grow on all three, side by side. The flat plates between them, covered with loess, are mostly farmed. The far west, the Vorspessart, has gneiss and mica schist, and the Main valley has some sandy soils.\n\nThe bends of the Main cut the steep slopes that mark the area. They usually face south to west and are often hollow, like a mirror. Old gullies break them up, so there are many small sites with their own climates. In the Steigerwald, steps of Keuper clay face south and west too.\n\nThe climate changes from oceanic in the west to more continental in the east. Summers are dry and hot. With less than 550 mm of rain a year this is the driest region of Bavaria. In winter, cold air from the east brings winter frost and late frost.",
+   "original": "Angaben zum geografischen Gebiet Das Landweingebiet Main liegt im nördlichen Bereich des Freistaats Bayern und wird räumlich eingefasst durch die Mittelgebirge Spessart, Odenwald, Rhön, Hassberge und den Steigerwald. Das Flusssystem des Mains entwässert den gesamten Raum und ist gleichzeitig markantes Kennzeichen der Region. 7.1 Geologie Mit Ausnahme des Vorspessarts im Westen der Region, dort wurden die Böden aus dem anstehenden Material des Grundgebirges – Gneis und Glimmerschiefer – gebildet, sind die Gesteinsfolgen der erdgeschichtlichen Periode der Trias (225 bis 195 mya) landschaftsbildend und prägend für den Landwein Main. Die charakteristische Schichtstufenlandschaft wird durch die von West nach Ost abfallenden Gesteine des Buntsandsteins, des Muschelkalkes und des Keupers und den dazwischen liegenden Verebnungsflächen geformt. Während die Verebnungsflächen, die mainfränkischen Platten, durch Lößanwehungen überwiegend landwirtschaftlich genutzt werden, stehen auf den Böden des Buntsandsteins, des Muschelkalkes und des Keupers Reben. Dieses räumliche Nebeneinander unterschiedlicher Gesteine der Trias ist für den Weinbau einzigartig. Im Maintal sind durch fluviatile Sedimente auch sandige Böden vorzufinden. 7.2. Topographie Durch den mäanderartigen Verlauf des Mains und seiner Nebenflüsse wurden die für den Weinbau und seine Landschaft so prägenden Steillagen an den sog. Prallhängen des Maintals heraus geformt. Diese Lagen weisen in der Regel eine süd-bis westlich ausgerichtete hohlspiegelartige Form auf. Vielfach sind diese noch durch sog. „Klingen“-ehemaligen Entwässerungsrinnen der Hochfläche durchbrochen-, so dass eine kleinräumige und vielschichtige Struktur an Einzellagen mit unterschiedlichen Mikroklimata entstanden ist. Im Bereich des Steigerwaldes dagegen bilden die Tonschichten des Keupers, ebenfalls nach Süden und Westen ausgerichtete, natürliche geologische Stufen für den Weinbau. 7.3. Klima Das Landweingebiet Main liegt in der Übergangszone vom kühlgemäßigten, subozeanischen zum subkontinentalen Klima. Von West nach Ost nimmt der subkontinentale Klimabereich zu. Die Kennzeichen sind trockene und heiße Sommer, das Landweingebiet Main zählt mit unter 550 mm durchschnittlicher Jahresniederschlag zu der trockensten Region Bayerns. Im Winter dagegen sorgen kontinentale östliche Strömungen für eine starke Auskühlung mit der Folge von Winterfrösten und Spätfrösten. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1282",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1282_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-01-26; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Weißwein und Roséwein | Rotwein",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1282",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

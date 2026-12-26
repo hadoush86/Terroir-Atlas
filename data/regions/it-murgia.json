@@ -1,0 +1,352 @@
+{
+ "id": "it-murgia",
+ "name": {
+  "local": "Murgia"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0600",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0600 — Murgia",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4922"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino",
+   "verdicchio-bianco",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-nero",
+   "bombino-bianco",
+   "bianco-d-alessano",
+   "barbera-nera",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "garganega",
+   "fiano",
+   "grillo",
+   "greco-nero",
+   "greco",
+   "cococciola",
+   "chardonnay-blanc",
+   "lagorthi",
+   "cinsaut",
+   "notardomenico",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "moscatello-selvatico",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "malvasia-nera-di-brindisi",
+   "malvasia-nera-di-basilicata",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca",
+   "cot",
+   "lambrusco-maestri",
+   "lacrima",
+   "syrah",
+   "silvaner-gruen",
+   "susumaniello",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "uva-di-troia",
+   "trebbiano-toscano",
+   "trebbiano-giallo",
+   "gewuerztraminer",
+   "welschriesling",
+   "refosco-dal-peduncolo-rosso",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "piedirosso",
+   "verdot-petit",
+   "riesling-weiss",
+   "negro-amaro"
+  ],
+  "unresolved": [
+   {
+    "name": "Negroamaro Precoce",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Negroamaro Precoce.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0600",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0600_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0600",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0600_sd0.txt."
+   }
+  ],
+  "principal": [
+   "vermentino",
+   "verdicchio-bianco",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-nero",
+   "bombino-bianco",
+   "bianco-d-alessano",
+   "barbera-nera",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "garganega",
+   "fiano",
+   "falanghina-flegrea",
+   "manzoni-bianco",
+   "grillo",
+   "greco-nero",
+   "trebbiano-toscano",
+   "greco",
+   "cococciola",
+   "chardonnay-blanc",
+   "lagorthi",
+   "cinsaut",
+   "notardomenico",
+   "negro-amaro",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "moscatello-selvatico",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "malvasia-nera-di-brindisi",
+   "malvasia-nera-di-basilicata",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca",
+   "cot",
+   "lambrusco-maestri",
+   "lacrima",
+   "syrah",
+   "silvaner-gruen",
+   "susumaniello",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "uva-di-troia",
+   "trebbiano-giallo",
+   "gewuerztraminer",
+   "refosco-dal-peduncolo-rosso",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "piedirosso",
+   "verdot-petit",
+   "riesling-weiss",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0600",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0600_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Negroamaro Precoce"
+  ],
+  "spec_names": {
+   "vermentino": "Vermentino",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "calabrese": "Calabrese",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "bombino-nero": "Bombino Nero",
+   "bombino-bianco": "Bombino Bianco",
+   "bianco-d-alessano": "Bianco d'Alessano",
+   "barbera-nera": "Barbera",
+   "aleatico": "Aleatico",
+   "aglianicone": "Aglianicone",
+   "aglianico": "Aglianico",
+   "garganega": "Garganega",
+   "fiano": "Fiano",
+   "falanghina-flegrea": "Falanghina",
+   "manzoni-bianco": "Incrocio Manzoni 6.0.13",
+   "grillo": "Grillo",
+   "greco-nero": "Greco Nero",
+   "trebbiano-toscano": "Greco Bianco",
+   "greco": "Greco",
+   "cococciola": "Cococciola",
+   "chardonnay-blanc": "Chardonnay",
+   "lagorthi": "Pampanuto",
+   "cinsaut": "Ottavianello",
+   "notardomenico": "Notardomenico",
+   "negro-amaro": "Negroamaro",
+   "mostosa": "Mostosa",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscatello-selvatico": "Moscatello Selvatico",
+   "montonico-bianco": "Montonico Bianco",
+   "montepulciano": "Montepulciano",
+   "merlot-noir": "Merlot",
+   "malvasia-nera-di-brindisi": "Malvasia Nera di Lecce",
+   "malvasia-nera-di-basilicata": "Malvasia Nera di Basilicata",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-bianca": "Malvasia Bianca",
+   "cot": "Malbech",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "lacrima": "Lacrima",
+   "syrah": "Syrah",
+   "silvaner-gruen": "Sylvaner Verde",
+   "susumaniello": "Susumaniello",
+   "semillon": "Semillon",
+   "sauvignon-blanc": "Sauvignon",
+   "sangiovese": "Sangiovese",
+   "uva-di-troia": "Uva di Troia",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "gewuerztraminer": "Traminer Aromatico",
+   "refosco-dal-peduncolo-rosso": "Refosco dal Peduncolo Rosso",
+   "primitivo": "Primitivo",
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "piedirosso": "Piedirosso",
+   "verdot-petit": "Petit Verdot",
+   "riesling-weiss": "Riesling renano",
+   "welschriesling": "Riesling Italico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-murgia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   16.60686,
+   41.02622
+  ],
+  "bbox": [
+   15.87026,
+   40.69199,
+   17.39944,
+   41.36186
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF42 Bari). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0600",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0600_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The Bianco, also with a named grape, is straw yellow, light to deep. The nose is pleasant and delicate, and the taste fresh, from dry to off-dry. Total alcohol is at least 10.5%, dry extract without sugar at least 15 g/L and total acidity at least 4.5 g/L.\n\nThe Bianco Spumante, also with a named grape, has fine, lasting foam and is straw yellow, light to deep, with possible golden glints. The nose is fragrant and complex, marked by the second fermentation. The taste is fresh, savoury, fine and harmonious, up to medium-sweet. Total alcohol is at least 9.5% and dry extract without sugar at least 14 g/L.",
+   "original": "Vino (1) IGP “Murgia”, Bianco anche con la specificazione del vitigno</p> Breve descrizione testuale Colore: giallo paglierino più o meno intenso; Odore: gradevole, delicato; Sapore: fresco, da secco ad abboccato; Titolo alcolometrico volumico totale minimo:10,50% vol. Estratto non riduttore minimo:15,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino spumante (4) IGP “Murgia”, Bianco spumante anche con la specificazione del vitigno Breve descrizione testuale Spuma: fine e persistente; Colore: giallo paglierino più o meno intenso con eventuali riflessi dorati; Odore: fragrante, complesso, caratteristico della rifermentazione; Sapore: fresco, sapido, fine, armonico, fino all’amabile; Titolo alcolometrico volumico totale minimo:9,50% vol. Estratto non riduttore minimo:14,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0600",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0600_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The history and natural setting of the Murgia differ from place to place. Vines and wine have very ancient roots here and, with olive oil, have always marked the culture of Puglia.\n\nDocuments, historical finds and ancient wine amphorae show the link between people, place and the quality of the wine, white, red or rosé. Over the centuries the local ways of growing vines and making wine were first handed down, then developed.",
+   "original": "Vino IGP “Murgia”: spumante; frizzante; uve stramature; novello; passito. L’areale “Murgia”: presenta caratteristiche differenti da un punto di vista storico e naturalistico. Il vino con la vite, ha origini antichissime, un legame che da sempre ha caratterizzato unitamente all'olio la cultura e la tradizione di questa regione. Documenti, reperti storici, il ritrovamento di anfore vinarie prova inconfutabile della connessione ed interazione esistente tra umani/ambientali e la qualità e le peculiari caratteristiche del vino “Murgia”, sia esso bianco, rosso o rosato, testimoniano come l’intervento dell’uomo nel territorio in questione abbia, nel corso dei secoli, tramandato prima, sviluppato poi, le tradizionali tecniche di coltivazione della vite ed enologiche.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0600",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0600_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Negroamaro Precoce"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Negroamaro Precoce"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

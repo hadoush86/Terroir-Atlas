@@ -1,0 +1,96 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Kern"
+  ],
+  "label": "Kern County"
+ },
+ "year": 2025,
+ "total_ha": 5633,
+ "grapes": [
+  {
+   "name": "Zinfandel",
+   "colour": "red",
+   "pct": 8.3,
+   "ha": 470,
+   "id": "primitivo"
+  },
+  {
+   "name": "French Colombard",
+   "colour": "white",
+   "pct": 8.2,
+   "ha": 464,
+   "id": "colombard"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 8.2,
+   "ha": 461,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Rubired",
+   "colour": "red",
+   "pct": 6.9,
+   "ha": 389,
+   "id": "rubired"
+  },
+  {
+   "name": "Ruby Cabernet",
+   "colour": "red",
+   "pct": 3.5,
+   "ha": 195,
+   "id": "ruby-cabernet"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 3.3,
+   "ha": 187,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Muscat Of Alexandria",
+   "colour": "white",
+   "pct": 3.2,
+   "ha": 181,
+   "id": "muscat-of-alexandria"
+  },
+  {
+   "name": "Pinot Gris",
+   "colour": "white",
+   "pct": 2.2,
+   "ha": 121,
+   "id": "pinot-gris"
+  }
+ ],
+ "other_pct": 56.2,
+ "colours": {
+  "red": 51.7,
+  "white": 48.3
+ },
+ "note": "Share of wine-grape area planted in Kern County in 2025. Published per county, so this describes the county as a whole, not only Tehachapi Mountains. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-tehachapi-mountains"
+}

@@ -1,0 +1,167 @@
+{
+ "id": "gr-plagies-ampelou",
+ "name": {
+  "local": "Πλαγιές Αμπέλου",
+  "translit": "Plagies Ampelou"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0841",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0841 — Πλαγιές Αμπέλου",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5585"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-blancs"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0841",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0841_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0841",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0841_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-plagies-ampelou.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   26.81873,
+   37.71939
+  ],
+  "bbox": [
+   25.97693,
+   37.50122,
+   27.06048,
+   37.81193
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR412 Ikaria, Samos). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0841",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0841_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry white wine.\n\nThe dry white must hold 11.5 to 12% alcohol and up to 9 g/L of sugar. The text gives a natural alcohol of at least 12.5%.\n\nTotal acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 mg/L.\n\nThe wine is greenish yellow. It smells of Muscat, flowers, honey and fruit, with a full taste and a long, aromatic finish.",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11,5 % Vol. -Μέγιστος αποκτημένος αλκοολικός τίτλος: 12,0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5% Vol. Μέγιστος 12,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 12,5% Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l ): Ελάχιστη 3.5-Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l):200 *όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Χρώμα Πρασινοκίτρινο. Αρώματα της ποικιλίας μοσχάτου, άνθη, μέλι και φρούτα. Γεμάτο στόμα με αρωματική και μακρά επίγευση.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0841",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0841_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "Vines have been grown on Samos since before the 1st millennium BC, and King Ankaios is held to be one of the first growers. Coins of the 5th century BC show wine jars, cups and bunches of grapes. Hesychius calls the Samian grape very sweet and aromatic.\n\nMuscat is recorded here from the 16th century. In 1702 the island made 3,000 barrels, according to the Frenchman Tournefort. After the Russo-Turkish wars of 1770-1774 Samos built a merchant fleet that carried its wine to Russia and the rest of Europe, and from about 1820 it traded with America too.\n\nThe wines won medals in London in 1862, Paris in 1867, Vienna in 1873 and Athens in 1875. The first wine company was founded in 1865 and the union of wine cooperatives in 1934.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. η Η αμπελοκαλλιέργεια στη Σάμο ξεκίνησε πριν την 1 χιλιετία π.χ. Ο βασιλιάς Αγκαίος θεωρείται από τους πρώτους αμπελοκαλλιεργητές στη Σάμο. ου Στα νομίσματα του 5 π.χ. αιώνα, εμφανίζονται αμφορείς, κρατήρες κάνθαροι, τσαμπιά σταφύλια. Ο Ησύχιος αναφέρει την Σαμία σταφυλή ως πολύ γλυκιά και αρωματική. Όπως λέγει δε, τέτοιο σταφύλι δεν βρίσκεται σε κανένα άλλο νησί, ούτε και στη γειτονική Ασία. Στα νεότερα χρόνια από τον 16 αιώνα υπάρχουν μαρτυρίες για καλλιέργεια του μοσχάτου στη Σάμο, ενώ από τα μέσα του ου 17 αιώνα, ένα από τα βασικά είδη εμπορίου είναι ο ανθοσμίας οίνος τους Σάμου. Το Σαμιώτικο κρασί σχολιάζεται από τους περιηγητές της εποχής. Το 1702 η παραγωγή ανέρχονταν σε 3.000 βαρέλια, ου σύμφωνα με τον Γάλλο Τουρνεφορ. Στα μέσα του 18 αιώνα ξεκινά η μεγάλη ανάπτυξη του εμπορίου του Σαμιώτικου κρασιού. Το κρασί αρχικά δεν υποβάλλονταν σε κανένα δασμό. Όμως η Οθωμανική Κυβέρνηση όταν μαθαίνει ότι η Σάμος παράγει πολύ κρασί, στέλνει την άνοιξη του 1770, μουμπασίρη για να διαπιστώσει το ύψος της παραγωγής. Μετά τους Ρωσοτουρκικούς πολέμους (1770-1774), αναπτύσσεται στη Σάμο εμπορικός στόλος που φέρνει τα Σαμιώτικα κρασιά στη Ρωσία και τη λοιπή Ευρώπη. Γύρω στα 1820 ξεκινούν και οι συναλλαγές με την Αμερική. Σε ένα πίνακα παραγωγής του 1828 καταγράφεται παραγωγή 47.395 (γουμάρια) κρασιού. Στην παγκόσμια έκθεση του Λονδίνου 1862, παίρνουν τιμητικά μετάλλια τα κρασιά της Σάμου. Επίσης το 1867 στο Παρίσι, η το 1873 στη Βιέννη, το 1875 στην Αθήνα. Την 1 Μαρτίου του 1865 ιδρύεται στη Σάμο με πρωτοβουλία του ηγεμόνα Μ. Αριστάρχη, η πρώτη Οινοποιητική εταιρεία με την μορφή Α.Ε. για την βελτίωση της ποιότητας και εγκαθίσταται Γάλλος τεχνικός στο νησί. Το 1934 ιδρύεται η ΄Ενωση Οινοποιητικών Συνεταιρισμών Σάμου. ο Αρχικά οι γλυκείς οίνου της Σάμου παρασκευάζονται κυρίως με λιάσιμο των σταφυλών. Τον 19 αιώνα με την χρήση αιθυλικής αλκοόλης άρχισε η παραγωγή οίνων τύπου V.D.L. ου Περί τα τέλη του 19 αιώνα μέλη της Καθολικής Αποστολής Αφρικής του Τάγματος της Λυών, ξεκίνησαν παραγωγή οίνου Vin de Messe για την Θεία Ευχαριστία. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0841",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0841_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος λευκός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11742",
+   "title": "Single document PGI-GR-A0841",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

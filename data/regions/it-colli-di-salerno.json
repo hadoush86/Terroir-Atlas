@@ -1,0 +1,237 @@
+{
+ "id": "it-colli-di-salerno",
+ "name": {
+  "local": "Colli di Salerno"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0255",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0255 — Colli di Salerno",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8168"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "bombino-bianco",
+   "biancolella",
+   "ragusano",
+   "forastera",
+   "fiano",
+   "greco",
+   "coda-di-volpe-bianca",
+   "cesanese-comune",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "malvasia-22968",
+   "malvasia-bianca",
+   "sciascinoso",
+   "trebbiano-toscano",
+   "piedirosso",
+   "lagorthi",
+   "sangiovese",
+   "primitivo",
+   "montepulciano",
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "barbera-nera",
+   "aleatico",
+   "aglianicone",
+   "aglianico"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0255",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0255_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0255",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0255_sd0.txt."
+   }
+  ],
+  "principal": [
+   "bombino-bianco",
+   "biancolella",
+   "ragusano",
+   "forastera",
+   "fiano",
+   "falanghina-flegrea",
+   "greco",
+   "coda-di-volpe-bianca",
+   "cesanese-comune",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "malvasia-22968",
+   "malvasia-bianca",
+   "sciascinoso",
+   "trebbiano-toscano",
+   "piedirosso",
+   "lagorthi",
+   "sangiovese",
+   "primitivo",
+   "montepulciano",
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "barbera-nera",
+   "aleatico",
+   "aglianicone",
+   "aglianico"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0255",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0255_sd0.txt."
+  },
+  "spec_names": {
+   "bombino-bianco": "Bombino Bianco",
+   "biancolella": "Biancolella",
+   "ragusano": "Asprinio Bianco",
+   "forastera": "Forastera",
+   "fiano": "Fiano",
+   "falanghina-flegrea": "Falanghina",
+   "greco": "Greco",
+   "coda-di-volpe-bianca": "Coda di Volpe Bianca",
+   "cesanese-comune": "Cesanese Comune",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "montonico-bianco": "Montonico Bianco",
+   "malvasia-22968": "Malvasia",
+   "malvasia-bianca": "Malvasia Bianca",
+   "sciascinoso": "Sciascinoso",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "piedirosso": "Piedirosso",
+   "lagorthi": "Verdeca",
+   "sangiovese": "Sangiovese",
+   "primitivo": "Primitivo",
+   "montepulciano": "Montepulciano",
+   "merlot-noir": "Merlot",
+   "cabernet-sauvignon": "Cabernet sauvignon",
+   "barbera-nera": "Barbera",
+   "aleatico": "Aleatico",
+   "aglianicone": "Aglianicone",
+   "aglianico": "Aglianico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colli-di-salerno.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   15.29749,
+   40.42911
+  ],
+  "bbox": [
+   14.4662,
+   39.99319,
+   15.80339,
+   40.84757
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF35 Salerno). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0255",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0255_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The whites are straw yellow, the rosés pale pink and the reds ruby, all light to deep. The nose is fruity, floral and characteristic. The taste runs from dry to sweet and is fresh and lightly fruity.\n\nWhite, red and rosé may also be lightly sparkling or medium-sweet. White and red may be Passito, and the reds also Novello. The wines may name one of ten grapes: Aglianico, Barbera, Coda di Volpe, Falanghina, Fiano, Greco, Moscato, Piedirosso, Primitivo or Sciascinoso.\n\nMinimum total alcohol runs from 10% for the white to 15% for the Passito. Total acidity is at least 4.5 g/L for the white and 5 g/L for red and rosé. Dry extract is at least 14 g/L for the white, up to 20 g/L for the Passito from black grapes.",
+   "original": "Bianco Rosato Rosso Aglianico Barbera Coda di Volpe Falanghina Fiano Greco Moscato Piedirosso Primitivo Sciascinoso Breve descrizione testuale I vini bianchi rossi e rosati possono essere prodotti anche nella versione frizzante e amabile; i bianchi e i rossi anche nella versione passito ed i rossi anche novello. Colore: giallo paglierino più o meno intenso; rosa tenue più o meno intenso; rosso rubino più o meno intenso. Odore: fruttato, floreale; caratteristico. Sapore: dal secco al dolce , fresco, di gusto leggermente fruttato. Titolo alcolometrico volumico totale minimo: da 10% vol per il bianco a 15% vol per il passito. Acidità totale minima: da 4,5 g/l per il bianco a 5 g/l per il rosso e il rosato. Estratto non riduttore minimo: da 14,0 g/l per il bianco a 20 g/l per il passito a bacca nera. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0255",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0255_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The area is quite varied. It takes in the Lattari hills and the inland hills as far as the Cilento and the Vallo di Diano.\n\nSalerno has a wide range of vineyard areas and native grapes. Some of these have been here for a very long time and grow nowhere else.\n\nThe text says that this setting, the native grapes and the choices of the growers together give a unique product.",
+   "original": "IGT Colli di Salerno La zona di produzione si presenta abbastanza variegata e comprende le zone collinari dei Lattari le colline interne sino alle colline cilentane e del vallo di Diano. Il panorama delle zone vitate salernitane e dei vitigni autoctoni è ampio, alcuni di questi presenti da moltissimo tempo ed in modo esclusivo. Sulla base degli studi effettuati non vi e’ dubbio che i vini prodotti nell’ambito dell’ IGT “Colli di Salerno” hanno caratteristiche peculiari proprio perchè in questo ambiente, con uve autoctone e le scelte fatte dall’uomo si ottiene un prodotto unico.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0255",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0255_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

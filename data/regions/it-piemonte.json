@@ -1,0 +1,297 @@
+{
+ "id": "it-piemonte",
+ "name": {
+  "local": "Piemonte"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1224",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1224 — Piemonte",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6526"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-piemonte.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   8.4901,
+   44.73102
+  ],
+  "bbox": [
+   6.84803,
+   44.14242,
+   9.21425,
+   46.29908
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "albarossa",
+   "barbera-bianca",
+   "barbera-nera",
+   "brachetto",
+   "bussanello",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "cortese",
+   "croatina",
+   "dolcetto",
+   "erbaluce-bianca",
+   "favorita",
+   "freisa",
+   "grignolino",
+   "merlot-noir",
+   "moscato-nero-di-acqui",
+   "muscat-a-petits-grains-blancs",
+   "nebbiolo",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "syrah",
+   "viognier",
+   "welschriesling",
+   "bonarda-piemontese",
+   "carmenere"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Piemonte in a minor share, which are not listed here. It names Bonarda and Moscato without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1224",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1224_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "albarossa": "Albarossa",
+   "barbera-bianca": "Barbera Bianca",
+   "barbera-nera": "Barbera",
+   "brachetto": "Brachetto",
+   "bussanello": "Bussanello",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "cortese": "Cortese",
+   "croatina": "Croatina",
+   "dolcetto": "Dolcetto",
+   "erbaluce-bianca": "Erbaluce",
+   "favorita": "Favorita",
+   "freisa": "Freisa",
+   "grignolino": "Grignolino",
+   "merlot-noir": "Merlot",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-nero-di-acqui": "Moscato Nero di Acqui",
+   "nebbiolo": "Nebbiolo",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "viognier": "Viognier",
+   "bonarda-piemontese": "Bonarda"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "barbera-nera",
+   "cortese",
+   "nebbiolo",
+   "cabernet-sauvignon",
+   "brachetto",
+   "freisa",
+   "favorita",
+   "erbaluce-bianca",
+   "dolcetto",
+   "grignolino",
+   "croatina",
+   "chardonnay-blanc",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "syrah",
+   "sauvignon-blanc",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "albarossa"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1224",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1224_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Bonarda"
+  ],
+  "named_as": {
+   "bonarda-piemontese": "Bonarda",
+   "moscato-nero-di-acqui": "Moscato"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica 1. La denominazione d'origine controllata “Piemonte” bianco è riservata al vino ottenuto da uve provenienti da vigneti aventi in ambito aziendale la seguente composizione ampelografica: Cortese e/o Chardonnay e/o Favorita e/o Erbaluce da soli o congiuntamente per almeno 60%; per la restante parte, possono concorrere i vitigni idonei alla coltivazione nella Regione Piemonte, ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti. 2. La denominazione d'origine controllata “Piemonte” rosso è riservata al vino ottenuto da uve provenienti da vigneti aventi in ambito aziendale la seguente composizione ampelografica: Barbera e/o Nebbiolo e/o Dolcetto e/o Freisa e/o Croatina da soli o congiuntamente per almeno 60% ; per la restante parte, possono concorrere i vitigni idonei alla coltivazione nella Regione 3 Piemonte, ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti. 3. La denominazione d'origine controllata “Piemonte” rosato è riservata al vino ottenuto da uve provenienti da vigneti aventi in ambito aziendale la seguente composizione ampelografica: Barbera e/o Nebbiolo e/o Dolcetto e/o Freisa e/o Croatina e/o Cortese e/o Chardonnay da soli o congiuntamente per almeno 60% ; per la restante parte, possono concorrere i vitigni idonei alla coltivazione nella Regione Piemonte, ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino ,approvato con D.M. 7 maggio 2004 e successivi aggiornamenti. 4. La denominazione d'origine controllata \"Piemonte\" seguita da una delle seguenti specificazioni di vitigno: Albarossa; Barbera; Bonarda; Dolcetto; Freisa ; Grignolino; Brachetto; Cabernet; Cabernet Franc; Cabernet Sauvignon; Croatina; Merlot; Pinot nero; Syrah; Bussanello; Cortese; Chardonnay; Sauvignon; Viognier; Pinot Grigio; Riesling; Moscato Bianco, e' riservata ai vini ottenuti da uve di vigneti composti dai corrispondenti vitigni per almeno l'85%; possono concorrere, per la restante parte, altri vitigni a bacca di colore analogo non aromatici idonei alla coltivazione nella regione Piemonte. La denominazione di origine controllata \"Piemonte\" Moscato passito è riservata ai vini ottenuti da uve di vigneti composti dal vitigno Moscato bianco per il 100%. 5. Per la produzione del vino “Piemonte” Cabernet possono concorrere, congiuntamente o disgiuntamente, le uve delle varietà Cabernet Franc, Cabernet Sauvignon e Carmenère; per la produzione del vino “Piemonte” Riesling possono concorrere, congiuntamente o disgiuntamente, le uve delle varietà Riesling, Riesling italico, Riesling renano. I vini spumanti e frizzanti con la denominazione di origine controllata “Piemonte” Cortese o “Piemonte” Cortese Marengo o “Piemonte” Marengo sono ottenuti da uve provenienti da vigneti composti dal vitigno Cortese per almeno l'85%; possono concorrere, per la restante parte, altri vitigni a bacca bianca o nera, questi ultimi vinificati in bianco, non aromatici idonei alla coltivazione nella regione Piemonte, con l’esclusione del Moscato Bianco per il quale è consentita la presenza fino al 3%. 4 6. La denominazione di origine controllata “Piemonte” con la specificazione di due vitigni è riservata al vino, al vino spumante ed al vino frizzante ottenuto dal taglio di mosti o di vini, di colore analogo, delle varietà di vite di seguito indicate: - a bacca bianca Bussanello; Cortese; Chardonnay; Favorita; Moscato; Pinot (solo per vini spumanti) Pinot bianco; Pinot Grigio; Riesling; Riesling italico; Riesling renano; Sauvignon; Viognier; nonché Pinot nero (vinificato in bianco o in rosato). -a bacca nera: Albarossa ; Barbera; Bonarda; Brachetto; Cabernet; Cabernet Franc; Cabernet Sauvignon; Carmenère; Croatina; Dolcetto; Freisa; Grignolino; Merlot; Nebbiolo; Pinot nero; Syrah Il vino così ottenuto deve derivare integralmente dai due vitigni indicati. La varietà che concorre in misura minore deve rappresentare almeno il 15% del totale e nella designazione e presentazione del prodotto, deve seguire il nome della varietà prevalente. 7. Nell’ambito dei vini spumanti, la denominazione di origine controllata \"Piemonte\" senza alcuna menzione aggiuntiva e' riservata al vino spumante ottenuto dalle uve provenienti dai vigneti composti dalle seguenti varietà di viti Cortese e/o Chardonnay e/oFavorita e/o Erbaluce e/o Pinot bianco e/o Pinot grigio e/o Pinot Nero . per almeno 60%; per la restante parte, possono concorrere i vitigni idonei alla coltivazione nella Regione Piemonte, ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti. 8. Nell’ambito dei vini spumanti, la denominazione di origine controllata \"Piemonte\" seguita da una delle specificazioni di vitigno: Pinot bianco; Pinot grigio; 5 Pinot nero; è riservata ai vini spumanti ottenuti dalle uve provenienti dai vigneti costituiti dai rispettivi vitigni per almeno l'85%; possono concorrere per la restante parte i vitigni Pinot bianco e/o Pinot grigio e/o Pinot nero e/o Chardonnay. 9. Sono iscritti allo schedario viticolo, ai fini della rivendicazione dei vini a D.O.C. \"Piemonte\" di cui all’articolo 1, i vigneti iscritti allo schedario per le D.O.C. e le D.O.C.G. le cui zone di produzione sono interamente comprese nell’area delimitata all’articolo 3, purché abbiano le caratteristiche rispondenti a quelle definite nel presente disciplinare e, in particolare, la composizione ampelografica compatibile. 10. È’ facoltà del conduttore degli stessi vigneti di cui al presente articolo all'atto della denuncia annuale delle uve, effettuare rivendicazioni anche per più denominazioni di origine per uve provenienti dallo stesso vigneto. Nel caso di più rivendicazioni, di denominazioni di origine riferite a quote parti del raccolto di uve provenienti dallo stesso vigneto, la resa complessiva di uva per ettaro del vigneto non potrà superare il limite massimo più restrittivo tra quelli stabiliti dai disciplinari di produzione dei vini a DOC e DOCG rivendicati.",
+   "lang": "it"
+  },
+  "order_basis": "rosso: Barbera, Nebbiolo, Dolcetto, Freisa, Croatina 60%; bianco: Cortese first, 60% with three others"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Aromatic Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine",
+   "Wine From Raisined Grapes",
+   "Wine Of Overripe Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 105.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 2500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Piemonte Bianco, also from two named white grapes, is straw yellow. The nose is characteristic, intense and pleasant. The taste is fresh and dry or off-dry, sometimes medium-sweet, sometimes lively. Total alcohol is at least 10%, dry extract without sugar at least 15 g/L and total acidity at least 4.5 g/L.\n\nPiemonte Bianco Frizzante is lightly sparkling. It has the same colour and nose, and lively foam that fades quickly. Total alcohol is at least 10%, dry extract without sugar at least 15 g/L and total acidity at least 4.5 g/L.\n\nThe text goes on to sparkling Piemonte, including wines labelled Pinot, Pinot Bianco, Pinot Grigio and Pinot Nero.",
+   "original": "PIEMONTE bianco, PIEMONTE con specificazione di due vitigni a bacca bianca Breve descrizione testuale colore: giallo paglierino; odore: caratteristico, intenso, gradevole; sapore: fresco, asciutto o abboccato, talvolta amabile, talvolta vivace titolo alcoolometrico volumico totale minimo: 10,00%Vol; Estratto non riduttore minimo15 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): PIEMONTE bianco frizzante Breve descrizione testuale colore: giallo paglierino odore: caratteristico, intenso, gradevole; sapore: fresco, asciutto o abboccato, talvolta amabile; spuma: vivace, evanescente titolo alcoolometrico volumico totale minimo: 10,00 Vol %; Estratto non riduttore minimo 15 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): PIEMONTE spumante; Piemonte Pinot, Pinot B.,Pinot G,.Pinot N. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1224",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1224_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Piemonte DOC takes in all the wine growing of Piedmont. About 90% of it is on the hills south of the Po. The rest is in the strip before the Alps, between the mountains and the Po plain in the west and north of the region.\n\nThe name has let growers develop new protected and controlled wines. That widens their range and supports the economy of large hill areas. The wines join a great wine tradition with skilled new methods.",
+   "original": "DOC \"Piemonte\" La DOC Piemonte abbraccia tutta la viticoltura piemontese, localizzata per circa il 90% nella fascia collinare a sud del Po e per la restante parte nella striscia prealpina che a ovest e a nord della regione si frappone tra montagna e Pianura Padana. La DO Piemonte ha offerto ai produttori del territorio la possibilità di sviluppare nuove linee di prodotti di qualità, tutelati e controllati favorendo una migliore diversificazione produttiva e consolidando l’economia di vaste aree collinari piemontesi: i vini sono il frutto della grande tradizione viticola abbinata alla sapiente innovazione enologica e consentono di rappresentare a pieno una così vasta area di produzione.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1224",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1224_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Bonarda"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

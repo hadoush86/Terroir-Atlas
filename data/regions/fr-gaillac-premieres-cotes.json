@@ -1,0 +1,265 @@
+{
+ "id": "fr-gaillac-premieres-cotes",
+ "name": {
+  "local": "Gaillac premières côtes"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0326",
+  "status": "registered",
+  "year_created": {
+   "value": 1938,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3142",
+     "title": "Cahier des charges (PDO-FR-A0326, eAmbrosia attachment 3142)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 21 mars 1938 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1558 of 15 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3142",
+     "title": "Cahier des charges (PDO-FR-A0326, eAmbrosia attachment 3142)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0326 — Gaillac premières côtes",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1962"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-gaillac-premieres-cotes.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   1.91169,
+   43.96069
+  ],
+  "bbox": [
+   1.80018,
+   43.8858,
+   2.02338,
+   43.98262
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "len-de-l-el",
+   "mauzac-blanc",
+   "mauzac-rose",
+   "muscadelle",
+   "ondenc",
+   "sauvignon-blanc"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "len-de-l-el": "Len de L'El",
+   "mauzac-blanc": "Mauzac",
+   "mauzac-rose": "Mauzac Rose",
+   "muscadelle": "Muscadelle",
+   "ondenc": "Ondenc",
+   "sauvignon-blanc": "Sauvignon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Len de l'El",
+      "id": "len-de-l-el"
+     },
+     {
+      "name": "Mauzac",
+      "id": "mauzac-blanc"
+     },
+     {
+      "name": "Mauzac rose",
+      "id": "mauzac-rose"
+     },
+     {
+      "name": "Muscadelle",
+      "id": "muscadelle"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Ondenc",
+      "id": "ondenc"
+     },
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     }
+    ]
+   }
+  ],
+  "roles_version": "15 novembre 2011",
+  "proportion_rules": {
+   "text": "The shares are checked over all the plots of the estate that make this wine. The main grapes together make up at least 50% of the vineyard.",
+   "lang": "fr",
+   "original": "a) - La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. b) - La proportion de l'ensemble des cépages principaux est supérieure ou égale à 50 % de l'encépagement.",
+   "translated_by": "editorial"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3142",
+   "title": "Cahier des charges (PDO-FR-A0326, eAmbrosia attachment 3142)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0326",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0326_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 54.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 45.0,
+     "ceiling_hl_ha": 54.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3142",
+    "title": "Cahier des charges (PDO-FR-A0326, eAmbrosia attachment 3142)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 15 novembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3142",
+    "title": "Cahier des charges (PDO-FR-A0326, eAmbrosia attachment 3142)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Gaillac Premières Côtes covers dry still white wines. Natural alcohol is at least 11%, and total alcohol at most 13.5% if the must is enriched. Bottled wines hold at most 4 g/L of sugar.\n\nThe wines come from vines more than 5 years old. They are supple, elegant and long, with fruit, flowers and moderate acidity, and they age well.",
+   "original": "Caractéristiques analytiques Les vins sont des vins blancs secs tranquilles. Les vins présentent un titre alcoométrique volumique naturel minimum de 11%. Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13,5 %. Au stade du conditionnement, les vins présentent, une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale à 4 grammes par litre. Les teneurs en acidité totale, acidité volatile, anhydride sulfureux total, sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Ces vins sont produits à partir de vignes âgées de plus de 5 ans. Ce sont des vins souples, élégants, longs en bouche, caractérisés par des arômes fruités et floraux et une acidité modérée, et qui présentent une bonne aptitude au vieillissement.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0326",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0326_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The area is inside that of Gaillac. The grapes come from the first slopes on the right bank of the Tarn, an arc that opens onto the valley and faces south and south-east. They grow in 11 communes. The wine may also be made in 53 others, so the whole area is 64 communes.\n\nThe rock is soft sediment from the rise of the Pyrenees: sandstone, marl and clay in turn. The hilltops have brown limey soils, sandy or gravelly in places. The slopes have clay and limestone of medium depth, with more clay on some north sides. Sandy clay gathers at the foot.\n\nOnly well-exposed slopes with stony, washed soils or clay and limestone were chosen. The valleys, with deep, cold, wet soils, were left out, and so were steep slopes that are badly exposed or wooded. The hills stand at 140 to 320 m and are often very steep, and vines lead there.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien : La zone géographique s’insère au sein de la zone géographique de l’appellation d’origine contrôlée « Gaillac ». Les raisins sont récoltés sur des parcelles situées sur les « premières côtes de Gaillac », entité géographique bien définie, correspondant aux premiers coteaux de la rive droite du Tarn, dominant la vallée du Tarn. Ces coteaux forment un arc de cercle ouvert sur la vallée et orienté vers le sud/sud-est, correspondant au bassin versant du Tarn. Le substratum géologique est constitué de dépôts molassiques hétérogènes du Tertiaire datant de l'Oligocène, mais surtout du Stampien, et issus de l’orogénèse pyrénéenne. Les formations de grès sableux, de marnes plus ou moins calcaires et d'argiles parfois pures se succèdent. Les sols développés sur ces formations sont variés. Sur les sommets des coteaux, les sols sont des sols bruns calcaires ou calciques, localement argilo-sableux, sableux voire graveleux. Les pentes présentent des sols argilo-calcaires moyennement profonds, avec des sols plus argileux sur certains versants nord. Sur les bas de pente, s’accumulent des colluvions argilo-sableux, plus ou moins décalcifiés et localement graveleux. Les coteaux sont découpés par le réseau hydrographique formant des vallées parfois larges et plates où se sont déposées des alluvions fertiles et humides le long des ruisseaux. Certains fonds de vallons présentent des sols de colluvions mal drainés. Les parcelles précisément délimitées pour la récolte des raisins présentent des sols caillouteux lessivés des plateaux et des sols caillouteux ou argilo-calcaires et sont situées sur des pentes à bonne exposition. L’aire parcellaire délimitée exclut les vallées et parties basses, où les parcelles présentent des sols profonds, froids et humides, et les versants abrupts mal exposés ou boisés. En conséquence, la zone géographique qui s’étend sur le territoire de 64 communes réparties de part et d’autre de la vallée du Tarn, distingue une zone de 11 communes sur le territoire desquelles toutes les étapes de la production sont réalisées, et une zone de 53 communes sur le territoire desquelles toutes les étapes de la production sont réalisées à l’exception de la récolte des raisins. Le paysage vallonné est caractérisé par des coteaux dont l’altitude varie entre 140 mètres et 320 mètres, aux pentes souvent très inclinées sur lesquelles la présence du vignoble est prépondérante. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0326",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0326_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ }
+}

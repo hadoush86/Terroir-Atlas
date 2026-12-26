@@ -1,0 +1,172 @@
+{
+ "id": "fr-menetou-salon",
+ "name": {
+  "local": "Menetou-Salon"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0300",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0300 — Menetou-Salon",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8007"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-menetou-salon.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   2.48765,
+   47.20937
+  ],
+  "bbox": [
+   2.44603,
+   47.17555,
+   2.6966,
+   47.25991
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "pinot-noir",
+   "sauvignon-blanc"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "pinot-noir": "Pinot Noir",
+   "sauvignon-blanc": "Sauvignon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0300",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0300_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 75.0,
+   "min_planting_density_vines_ha": 6200.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Menetou-Salon covers dry still white, red and rosé wines. Natural alcohol is at least 10.5%, and total alcohol at most 13% if the must is enriched. Sugar (glucose and fructose) is at most 4 g/L in whites and rosés and 2.5 g/L in reds. Reds hold at most 0.3 g/L of malic acid. Limits for total acidity, volatile acidity and total sulphur dioxide are those of EU law.\n\nWhites go from pale yellow to gold. They can join mineral notes, the character of the grape and ripe fruit such as citrus. They start out almost silky and finish fresh, which balances them. Reds vary in depth of colour.",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles blancs, rouges et rosés dont les principales caractéristiques analytiques sont les suivantes : -le titre alcoométrique volumique naturel minimum est de 10,5 % -les lots prêts à être commercialisés en vrac ou au stade du conditionnement présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 4 g/l pour les vins blancs et rosés et inférieure ou égale à 2,5 g/l pour les vins rouges. -les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. -les lots de vin rouge prêts à être commercialisés en vrac ou au stade du conditionnement, présentent une teneur en acide malique inférieure ou égale à 0,3 gramme par litre. Les teneurs en acidité volatile, en acidité totale et en anhydride sulfureux total sont celles fixées par la règlementation communautaire. Caractéristiques organoleptiques Les vins sont des vins secs et tranquilles. Les vins blancs se caractérisent par leurs robes allant du jaune pâle à l’or. Ils présentent une palette aromatique pouvant allier les notes minérales, variétales et de fruits mûrs comme les agrumes. Une sensation de « suavité » en attaque de bouche et une certaine fraîcheur en finale en font des vins équilibrés. Les vins rouges présentent des robes rouges d’intensité variable. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0300",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0300_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The vineyard is on a limestone ridge north-east of Bourges, just south-west of Sancerre. It covers 10 communes of the Cher, mostly in the Pays-Fort. The east has steep slopes, and the west is gentler.\n\nOne rock lies below all of it: the marls of Saint-Doulchard, from the end of the Jurassic. Vines follow it closely, in small islands. It gives two kinds of soil, brown limey soils and darker, thinner ones.\n\nThe climate is oceanic but fades inland. Rain is fairly plentiful, 800 to 850 mm a year. Frost is a serious risk, above all in spring. The open land takes the main winds, from the west and south-west.\n\nThe vineyard is very old. Deeds of 1063, 1097 and 1100 record gifts of vines at the Clos de Davet by the lord of Menetou-Salon to religious houses. Jacques Coeur, the king's treasurer, bought the estate in 1450 and served its wine. Agnès Sorel, favourite of Charles VII, is said to have been fond of the Clos de la Dame.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien. Le vignoble de l’appellation d’origine contrôlée « Menetou-Salon » est localisé sur une cuesta au nord-est de Bourges, et au sud-ouest de l’appellation d’origine contrôlée voisine « Sancerre ». La zone géographique s’étend sur 10 communes du département du Cher, principalement installées sur la région naturelle du Pays-Fort sancerrois. La partie la plus orientale présente des coteaux à pente forte et la partie occidentale un relief plus atténué. Le substratum géologique est représenté par une seule formation géologique de la fin du Jurassique : les « marnes de Saint-Doulchard » (kimméridgien), le long d’une cuesta calcaire orientée ouest/est. Le vignoble, implanté par îlots, suit étroitement l’affleurement des marnes dont l’altération a engendré 2 types de sols, des sols bruns calcaires et des rendzines brunifiées. Cette formation géologique et les sols qui se sont développés sont caractéristiques de cette zone géographique. Le climat est un climat océanique dégradé, avec des précipitations relativement abondantes (entre 800 millimètres et 850 millimètres par an). La zone géographique est sous le risque d’un nombre de jours de gel important, notamment au printemps. Son paysage ouvert est exposé aux vents dominants ouest/sud-ouest. b) -Description des facteurs humains contribuant au lien Le vignoble est très ancien ainsi qu’en témoignent les écrits et documents concernant la seigneurie et châtellenie de Menetou-Salon. Il existe toujours des actes de l'an 1063, 1097 et 1100, par lesquels le Seigneur de Menetou-Salon fait don à différents ordres religieux de la région, et plus particulièrement à la célèbre abbaye de Saint-Sulpice-lès-Bourges, de vignes sises au « Clos de Davet ». En 1190, Hugues de VEVRE, Seigneur de Menetou-Salon, offre lui aussi des terres et des vignes à l'Abbaye de Loroy. Enfin, les anciens écrits relatent que le vin du vignoble de « Menetou-Salon » est un des plus beaux ornements de la table seigneuriale du grand argentier Jacques CŒUR, qui acquiert la seigneurie de Menetou-Salon en 1450. Il s’avère même qu'Agnès SOREL, favorite du roi de France CHARLES VII, quand elle venait se reposer sous les vieux tilleuls toujours existants près du château de Menetou-Salon, appréciait particulièrement le vin du « Clos de la Dame ». …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0300",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0300_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

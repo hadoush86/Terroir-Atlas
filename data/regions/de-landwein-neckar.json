@@ -1,0 +1,275 @@
+{
+ "id": "de-landwein-neckar",
+ "name": {
+  "local": "Landwein Neckar"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-DE-A1284",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-DE-A1284 — Landwein Neckar",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4688"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "regent",
+   "blaufraenkisch",
+   "schiava-grossa",
+   "kerner",
+   "pinot-blanc",
+   "portugieser-blau",
+   "pinot-gris",
+   "silvaner-gruen",
+   "dornfelder",
+   "pinot-noir",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "cabernet-dorsa",
+   "chasselas-blanc",
+   "heroldrebe",
+   "helfensteiner",
+   "scheurebe",
+   "helios",
+   "bronner-17129",
+   "merlot-noir",
+   "merzling",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "cabernet-mitos",
+   "cabernet-dorio",
+   "muscat-ottonel",
+   "prior",
+   "palas",
+   "tauberschwarz",
+   "solaris",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "auxerrois",
+   "johanniter",
+   "bacchus-weiss",
+   "zweigeltrebe-blau",
+   "acolon",
+   "muscat-a-petits-grains-blancs",
+   "ehrenfelser",
+   "pinot-precoce-noir",
+   "perle",
+   "silvaner-blau",
+   "monarch",
+   "sauvignon-blanc",
+   "dunkelfelder",
+   "saint-laurent",
+   "pinot-meunier",
+   "gewuerztraminer",
+   "viognier",
+   "baron",
+   "cabernet-franc",
+   "muscat-hamburg",
+   "syrah",
+   "muscat-a-petits-grains-rouges",
+   "chasselas-rose",
+   "savagnin-rose"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1284",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1284_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1284",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1284_sd0.txt."
+   }
+  ],
+  "principal": [
+   "riesling-weiss",
+   "mueller-thurgau-weiss",
+   "pinot-noir",
+   "dornfelder",
+   "silvaner-gruen",
+   "pinot-gris",
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "schiava-grossa",
+   "pinot-meunier",
+   "blaufraenkisch",
+   "regent",
+   "chasselas-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1284",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1284_sd0.txt."
+  },
+  "spec_names": {
+   "chasselas-blanc": "Gutedel",
+   "regent": "Regent",
+   "blaufraenkisch": "Blauer Limberger",
+   "pinot-meunier": "Schwarzriesling",
+   "schiava-grossa": "Blauer Trollinger",
+   "kerner": "Kerner",
+   "portugieser-blau": "Blauer Portugieser",
+   "dornfelder": "Dornfelder",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "riesling-weiss": "Weißer Riesling",
+   "muscat-a-petits-grains-rouges": "Roter Muskateller",
+   "chasselas-rose": "Roter Gutedel",
+   "savagnin-rose": "Roter Traminer",
+   "pinot-blanc": "Weißer Burgunder",
+   "pinot-gris": "Ruländer",
+   "silvaner-gruen": "Grüner Silvaner",
+   "pinot-noir": "Blauer Spätburgunder"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-landwein-neckar.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   9.07498,
+   48.66265
+  ],
+  "bbox": [
+   7.51386,
+   47.5325,
+   10.4884,
+   49.79148
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (DE1 Baden-Württemberg). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1284",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1284_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wine must hold at least 4.5% alcohol. If it is enriched, which means its natural alcohol is raised in the cellar, total alcohol may reach 11.5% in whites and rosés and 12% in reds. Total acidity is at least 3.5 g/L.\n\nDry means at most 4 g/L of sugar, or 9 g/L when total acidity is no more than 2 g/L below the sugar. Medium dry goes up to 12 g/L, or 18 g/L when total acidity is no more than 10 g/L below the sugar. Sweeter wines up to 45 g/L are called lieblich, and those from 45 g/L up are sweet (süß). The sugar may differ from the label by at most 1 g/L.\n\nWhite wine is made only from white grapes. It is greenish to golden yellow, with noticeable fruit and acidity.",
+   "original": "Analysemerkmale: 2.1. Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Werte, die bei den angegebenen Weinsorten erreicht werden müssen bzw. dürfen, um die Bezeichnung verwenden zu dürfen: •· Vorhandener Alkoholgehalt von mindestens 4,5 % vol. Gesamtalkoholgehalt nach Erhöhung des natürlichen Alkoholgehalts: max. 11,5 % vol bei Weiß-und Roséwein sowie 12 % vol bei Rotwein, •· Zuckergehalt bei Erzeugnissen mit Geschmacksangaben zulässige Geschmacksangaben Zuckergehalt (Abweichung höchstens 1 g/l) trocken Wenn sein Zuckergehalt folgende Werte nicht überschreitet: -4 g/l oder -9 g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 2 g/l niedriger ist als der Zuckergehalt. halbtrocken Wenn sein Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte aber nicht überschreitet: -12 g/l oder -18 g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Zuckergehalt. lieblich Wenn sein Zuckergehalt den vorgenannten Höchstwert überschreitet, aber nicht mehr als 45 g/l beträgt. süß Wenn sein Zuckergehalt mindestens 45 g/l beträgt. •· Gesamtsäure: mindestens 3,5 g/l •· Gehalte an flüchtiger Säure: a) max. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1284",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1284_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area runs from Weikersheim, near Bad Mergentheim, to Metzingen, east of Tübingen. It follows the Neckar valley past Heilbronn and Stuttgart. A small part lies on Lake Constance, around Kressbronn.\n\nThe rivers Kocher and Jagst have cut deep into the shell limestone of the Hohenlohe plain. The soil on the steep slopes along the rivers is stony and full of fossils. The rest of Hohenlohe has reddish marl, rich in nutrients. The Neckar is the main artery of the area, with warm, steep slopes of shallow, stony shell limestone. Deep loess on the valley sides and higher plains, and soils on gypsum marl, are planted too.\n\nKocher-Jagst-Tauber is the most northerly part. Its vineyards gain from facing south. The rough climate, felt mostly in autumn, suits early white grapes, which give light, firm, lively wines with fairly high acidity.\n\nMost vineyards lie between 150 and 430 metres, and those on the Upper Neckar and Lake Constance at 400 to 510 metres. The year averages 9.3 to 10.5 °C. Rain runs from 550 to 650 mm a year on the Tauber, Jagst and Kocher up to 1,000 to 1,050 mm on Lake Constance.",
+   "original": "Angaben zum geografischen Gebiet 7.1 Landschaft, Geologie Das Anbaugebiet erstreckt sich von Weikersheim bei Bad Mergentheim bis nach Metzingen, östlich von Tübingen, zwischen dem nördlichen Gebiet Kocher-Jagst-Tauber, der an Franken anschließt entlang des Neckartals über Heilbronn und Stuttgart bis Tübingen. Ein kleiner Bereich am Bodensee um Kressbronn ist ebenfalls Bestandteil des abgegrenzten Gebiets. Die Neckarzuflüsse Kocher und Jagst haben sich tief in den Muschelkalk der Hohenloher Ebene eingeschnitten. Der steinige und fossilreiche Boden zeigt sich vor allem in den steilen Weinbergshängen entlang der Flussläufe. Ähnlich ist die Weinlandschaft an der württembergischen Tauber. Entlang der Flüsse findet man skelettreichen Muschelkalk, das übrige Hohenloher Weinland ist durch die rötlichen und nährstoffreichen Mergel der Keuperformation geprägt. Kocher-Jagst-Tauber als den nördlichsten Gebiet ist besonders durch die südliche Ausrichtung der Weinberge begünstigt. Das vermehrt im Herbst auftretende, raue Klima, bevorzugt vor allem frühreife weiße Rebsorten, die eher säurereiche leichte und kernige Weißweine ergeben und sich durch ihre Spritzigkeit, Filigranität und Eleganz auszeichnen. Der Neckar, der seinen Lauf mehrfach geändert hat, ist mit den sonnenwarme flachgründigen und skelettreichen Steilhänge im Muschelkalk die Hauptader des württembergischen Weinbaugebiets. Tiefgründige Lößböden der Talflanken und höher gelegenen Ebenen sowie Böden auf Gipskeuper werden ebenfalls weinbaulich genutzt. 7.2. Natürliche Einflüsse Höhenlage der Rebflächen und Klimakennwerte Gebiet Meereshöhe JahresmitteltemperaNiederschlag m.ü.d.M. tur Mittlere Jahressumme ° C mm Tauber-Jagst-180 -380 9,5 -9,8 550 -650 Kocher Hohenlohe 220 -350 9,5 -9,8 750 -850 Unterer Neckar 150 -250 10,0 -10,5 700 -900 Stromberg-220 -390 9,8 -10,0 700 -800 Heuchelberg Bottwar-, 220 -410 9,6 -10,0 750 -900 Schozachtal Mittlerer Neckar 180 -300 10,0 -10,5 650 -750 Stuttgart-Esslingen 220 -380 9,4 -9,8 700 -850 Remstal 300 -430 9,6 -9,8 720 -900 Oberer Neckar, 400 -510 9,3 -9,5 750 -850 Albtrauf Bodensee 400 -500 9,3 -9,6 1000 -1050 Angaben zum Erzeugnis: Beschreibung für Wein: Kategorie 1 -Wein Kategorie 11 – Teilweise gegorener Traubenmost Weißwein: Der Weißwein ist ein aus ausschließlich weißen Trauben hergestellter Wein von grünlicher bis goldgelber Farbe, sensorisch wahrnehmbarer Fruchtigkeit und Säure. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1284",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1284_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Federweißer"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Weiß-und Roséwein | Rotwein",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1284",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

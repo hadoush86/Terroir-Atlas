@@ -1,0 +1,264 @@
+{
+ "id": "it-val-d-arno-di-sopra",
+ "name": {
+  "local": "Val d'Arno di Sopra",
+  "alt": [
+   "Valdarno di Sopra"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1497",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-23",
+  "other_register_ids": [
+   "PDO-IT-A1497-AM03"
+  ],
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1497 — Val d'Arno di Sopra / Valdarno di Sopra",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6965"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1497-AM03 — Val d'Arno di Sopra / Valdarno di Sopra",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 22333"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-val-d-arno-di-sopra.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.59217,
+   43.51693
+  ],
+  "bbox": [
+   11.39751,
+   43.34751,
+   11.8224,
+   43.68622
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "canaiolo-nero",
+   "chardonnay-blanc",
+   "ciliegiolo",
+   "foglia-tonda",
+   "malvasia-bianca-lunga",
+   "malvasia-nera-di-brindisi",
+   "merlot-noir",
+   "montepulciano",
+   "orpicchio",
+   "pinot-noir",
+   "sangiovese",
+   "sauvignon-blanc",
+   "syrah",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Malvasia nera without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1497",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1497_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "canaiolo-nero": "Canaiolo Nero",
+   "chardonnay-blanc": "Chardonnay",
+   "ciliegiolo": "Ciliegiolo",
+   "foglia-tonda": "Foglia Tonda",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-nera-di-brindisi": "Malvasia Nera di Brindisi",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "orpicchio": "Orpicchio",
+   "pinot-noir": "Pinot Nero",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "trebbiano-toscano": "Trebbiano Toscano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "merlot-noir",
+   "chardonnay-blanc",
+   "sangiovese",
+   "canaiolo-nero",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "ciliegiolo",
+   "malvasia-nera-di-brindisi",
+   "malvasia-bianca-lunga",
+   "syrah",
+   "sauvignon-blanc",
+   "trebbiano-toscano",
+   "montepulciano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1497",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1497_sd0.txt."
+  },
+  "named_as": {
+   "malvasia-nera-di-brindisi": "Malvasia nera"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 (Base ampelografia) 2.1 I vini della denominazione di origine controllata “Val d’Arno di Sopra” o “Valdarno di Sopra” devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: “Val d’Arno di Sopra” o “Valdarno di Sopra” Bianco: Chardonnay dal 40% all’80% e da Trebbiano Toscano e/o Malvasia Bianca Lunga fino ad un massimo del 50% e/o Sauvignon fino ad un massimo del 10%. Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca, fino ad un massimo del 30%, idonei alla coltivazione nell’ambito della Regione Toscana. “Val d’Arno di Sopra” o “Valdarno di Sopra” Rosso: Merlot dal 40% all’80%, e/o Sangiovese e/o Cabernet Sauvignon e/o Syrah e/o Cabernet Franc fino ad un massimo del 50%. Possono concorrere alla produzione di detto vino altri vitigni a bacca rossa, fino ad un massimo del 30%, idonei alla coltivazione nell’ambito della Regione Toscana. “Val d’Arno di Sopra” o “Valdarno di Sopra” Rosato Spumante di qualità: Sangiovese minimo 85%. Possono concorrere alla produzione di detto vino altri vitigni a bacca rossa, fino ad un massimo del 15%, idonei alla coltivazione nell’ambito della Regione Toscana. I vini bianchi, rossi e rosati “Val d’Arno di Sopra” o “Valdarno di Sopra” con le seguenti specificazioni: Chardonnay Sauvignon Malvasia Bianca Lunga Orpicchio Trebbiano (da Trebbiano Toscano) Sangiovese Sangiovese rosato Cabernet Sauvignon Cabernet Franc Cabernet Franc rosato Merlot Syrah Malvasia nera Canaiolo nero Ciliegiolo Pinot Nero Pugnitello Pugnitello rosato Foglia Tonda devono essere ottenuti, per almeno l'85%, da uno dei sopracitati vitigni. Possono concorrere alla produzione di detti vini altri vitigni a bacca di colore analogo, idonei alla coltivazione per la Regione Toscana per un massimo del 15%. 2 “Val d’Arno di Sopra” o “Valdarno di Sopra” Vendemmia Tardiva bianca: Malvasia Bianca Lunga e/o Trebbiano Toscano e/o Sauvignon per almeno il 40%. Possono concorrere alla produzione di detto vino, altri vitigni a bacca bianca, fino ad un massimo del 30%, idonei alla coltivazione per la Regione Toscana. “Val d’Arno di Sopra” o “Valdarno di Sopra” Vendemmia Tardiva nera: Sangiovese e/o Canaiolo Nero e/o Syrah per almeno il 40%. Possono concorrere alla produzione di detto vino, altri vitigni a bacca nera, fino ad un massimo del 30%, idonei alla coltivazione per la Regione Toscana. “Val d’Arno di Sopra” o “Valdarno di Sopra” Vin Santo Malvasia Bianca Lunga e/o Trebbiano Toscano per almeno il 60%. Possono concorrere alla produzione di detto vino, altri vitigni a bacca bianca, fino ad un massimo del 40%, idonei alla coltivazione per la Regione Toscana. “Val d’Arno di Sopra” o “Valdarno di Sopra” Vin Santo Occhio di Pernice Sangiovese minimo 80%. Possono concorrere alla produzione di detto vino, altri vitigni a bacca bianca e/o nera, fino ad un massimo del 20%, idonei alla coltivazione per la Regione Toscana.",
+   "lang": "it"
+  },
+  "order_basis": "rosso Merlot 40-80%; bianco Chardonnay 40-80%; rosato spumante Sangiovese 85%"
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Val d’Arno di Sopra white may name Chardonnay or Sauvignon. It is straw yellow, light to deep. The nose is fine and delicate, and intense, fruity and floral in the Chardonnay. The taste is dry and harmonious. Total alcohol is at least 11.5%, or 12% for Chardonnay and Sauvignon. Dry extract is at least 18 g/L and total acidity at least 4.5 g/L. Volatile acidity is at most 18 milliequivalents per litre.\n\nThe white quality sparkling wine is straw yellow, with fine, lasting foam. The nose is fine and delicate. The taste runs from extra brut to demi-sec and is fruity, harmonious and pleasant. Total alcohol is at least 11%, dry extract without sugar at least 18 g/L and total acidity at least 5 g/L. Volatile acidity is at most 18 milliequivalents per litre.",
+   "original": "Vald’Arno di Sopra o Valdarno di Sopra bianco, anche con riferimento ai vitigni Chardonnay e Sauvignon Breve descrizione testuale colore: giallo paglierino più o meno intenso; odore: fine e delicato; intenso, fruttato e floreale nel vino Chardonnay; sapore: secco, armonico; Titolo alcolometrico volumico totale minimo (% vol)Bianco 11,50 Chardonnay e Sauvignon 12,00; Estratto non riduttore minimo (g/l)18,00 Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 18,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vald’Arno di Sopra o Valdarno di Sopra bianco spumante di qualità Breve descrizione testuale colore: giallo paglierino; odore: fine, delicato; spuma: fine e persistente sapore: da extra-brut a demi-sec, fruttato, armonico, piacevole Titolo alcolometrico volumico totale minimo (% vol) 11,00; Estratto non riduttore minimo (g/l)18,00 Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,00 in grammi per litro espresso in acido tartarico Acidità volatile massima 18,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa  …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1497",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1497_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The shape of the land and the climate, together with people’s work, give wines of great quality. Roman roads can still be traced here beside the edges of older Etruscan vineyards. Dry-stone terraces from the Middle Ages line the pilgrim routes to Rome.\n\nThe edict of Cosimo III de’ Medici in 1716 named the Val d’Arno as an area for quality wine. After the years of powdery mildew, growers tried many new grapes and wine growing expanded. From the 1970s wines of recognised international standing were born here, which led to the DOC.",
+   "original": "DOC \"Val d'Arno di Sopra\" o \"Valdarno di Sopra\" La zona gode di particolari condizioni orografiche e climatiche che, unite all’intervento dell’uomo, danno origine a vini di grande qualità. Sono ancora evidenti i tracciati delle strade romane con accanto i confini delle vigne, prima etrusche, e i terrazzamenti a secco di epoca medievale lungo le vie dei pellegrini verso Roma. Il bando (1716) di Cosimo III de' Medici indicava il Vald’Arno come area di produzione di vino di qualità. Dopo il periodo dell’oidio, vi fu un grande sviluppo con la sperimentazione di diversi e nuovi vitigni. A partire dagli anni ’70 del XX sec. sono nati vini di riconosciuta eccellenza internazionale. Questo ha portato alla nascita della denominazione.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1497",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1497_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-23; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

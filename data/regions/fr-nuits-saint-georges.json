@@ -1,0 +1,422 @@
+{
+ "id": "fr-nuits-saint-georges",
+ "name": {
+  "local": "Nuits-Saint-Georges"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [
+  "fr-nuits-saint-georges-premier-cru",
+  "fr-nuits-saint-georges-premier-cru-aux-argillas",
+  "fr-nuits-saint-georges-premier-cru-aux-boudots",
+  "fr-nuits-saint-georges-premier-cru-aux-bousselots",
+  "fr-nuits-saint-georges-premier-cru-aux-chaignots",
+  "fr-nuits-saint-georges-premier-cru-aux-champs-perdrix",
+  "fr-nuits-saint-georges-premier-cru-aux-cras",
+  "fr-nuits-saint-georges-premier-cru-aux-murgers",
+  "fr-nuits-saint-georges-premier-cru-aux-perdrix",
+  "fr-nuits-saint-georges-premier-cru-aux-thorey",
+  "fr-nuits-saint-georges-premier-cru-aux-vignerondes",
+  "fr-nuits-saint-georges-premier-cru-chaines-carteaux",
+  "fr-nuits-saint-georges-premier-cru-chateau-gris",
+  "fr-nuits-saint-georges-premier-cru-clos-arlot",
+  "fr-nuits-saint-georges-premier-cru-clos-saint-marc",
+  "fr-nuits-saint-georges-premier-cru-clos-de-la-marechale",
+  "fr-nuits-saint-georges-premier-cru-clos-des-argillieres",
+  "fr-nuits-saint-georges-premier-cru-clos-des-corvees",
+  "fr-nuits-saint-georges-premier-cru-clos-des-corvees-pagets",
+  "fr-nuits-saint-georges-premier-cru-clos-des-forets-saint-georges",
+  "fr-nuits-saint-georges-premier-cru-clos-des-grandes-vignes",
+  "fr-nuits-saint-georges-premier-cru-clos-des-porrets-saint-georges",
+  "fr-nuits-saint-georges-premier-cru-en-la-perriere-noblot",
+  "fr-nuits-saint-georges-premier-cru-la-richemone",
+  "fr-nuits-saint-georges-premier-cru-les-argillieres",
+  "fr-nuits-saint-georges-premier-cru-les-cailles",
+  "fr-nuits-saint-georges-premier-cru-les-chaboeufs",
+  "fr-nuits-saint-georges-premier-cru-les-crots",
+  "fr-nuits-saint-georges-premier-cru-les-damodes",
+  "fr-nuits-saint-georges-premier-cru-les-didiers",
+  "fr-nuits-saint-georges-premier-cru-les-hauts-pruliers",
+  "fr-nuits-saint-georges-premier-cru-les-perrieres",
+  "fr-nuits-saint-georges-premier-cru-les-porrets-saint-georges",
+  "fr-nuits-saint-georges-premier-cru-les-poulettes",
+  "fr-nuits-saint-georges-premier-cru-les-proces",
+  "fr-nuits-saint-georges-premier-cru-les-pruliers",
+  "fr-nuits-saint-georges-premier-cru-les-saints-georges",
+  "fr-nuits-saint-georges-premier-cru-les-terres-blanches",
+  "fr-nuits-saint-georges-premier-cru-les-vallerots",
+  "fr-nuits-saint-georges-premier-cru-les-vaucrains",
+  "fr-nuits-saint-georges-premier-cru-ronciere",
+  "fr-nuits-saint-georges-premier-cru-rue-de-chaux"
+ ],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0579",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b1623bde-4ee9-46cb-806e-556ec29a84a4/telechargement",
+     "title": "Cahier des charges: Nuits-Saint-Georges, order of 24 December 2024 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "The protected name was created by a decree of 11 September 1936."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges set by an order of 24 December 2024",
+   "year": 2024,
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b1623bde-4ee9-46cb-806e-556ec29a84a4/telechargement",
+     "title": "Cahier des charges: Nuits-Saint-Georges, order of 24 December 2024 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "Published in the official bulletin of the French Ministry of Agriculture; checked on 24 December 2026."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0579 — Nuits-Saint-Georges",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8019"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-nuits-saint-georges.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.92512,
+   47.10774
+  ],
+  "bbox": [
+   4.92238,
+   47.10586,
+   4.9562,
+   47.15819
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "Pinot Noir covers nearly all of the vineyard. Chardonnay is about 2% of it, mostly in Premeaux-Prissey.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b1623bde-4ee9-46cb-806e-556ec29a84a4/telechargement",
+   "title": "Cahier des charges: Nuits-Saint-Georges, order of 24 December 2024 (in French)",
+   "publisher": "French Ministry of Agriculture, Bulletin officiel",
+   "accessed": "2026-12-24",
+   "tier": "official"
+  },
+  "roles": [
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Pinot Noir",
+      "id": "pinot-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Pinot Blanc",
+      "id": "pinot-blanc"
+     },
+     {
+      "name": "Pinot Gris",
+      "id": "pinot-gris"
+     }
+    ]
+   },
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Pinot Blanc",
+      "id": "pinot-blanc"
+     }
+    ],
+    "accessory": []
+   }
+  ],
+  "roles_not_in_version": [],
+  "roles_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b1623bde-4ee9-46cb-806e-556ec29a84a4/telechargement",
+   "title": "Cahier des charges: Nuits-Saint-Georges, order of 24 December 2024 (in French)",
+   "publisher": "French Ministry of Agriculture, Bulletin officiel",
+   "accessed": "2026-12-24",
+   "tier": "official"
+  },
+  "roles_version": "24 December 2024",
+  "principal": [
+   "pinot-noir",
+   "chardonnay-blanc"
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 64.0,
+   "min_planting_density_vines_ha": 9000.0,
+   "irrigation": "prohibited",
+   "min_alcohol": "10.5% for reds and 11% for whites; 11% and 11.5% for premier cru",
+   "yields": [
+    {
+     "wine": "rouge",
+     "wine_en": "red",
+     "base_hl_ha": 50.0,
+     "ceiling_hl_ha": 58.0
+    },
+    {
+     "wine": "premier cru rouge",
+     "wine_en": "red, premier cru",
+     "base_hl_ha": 48.0,
+     "ceiling_hl_ha": 56.0
+    },
+    {
+     "wine": "blanc",
+     "wine_en": "white",
+     "base_hl_ha": 57.0,
+     "ceiling_hl_ha": 64.0
+    },
+    {
+     "wine": "premier cru blanc",
+     "wine_en": "white, premier cru",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 62.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b1623bde-4ee9-46cb-806e-556ec29a84a4/telechargement",
+    "title": "Cahier des charges: Nuits-Saint-Georges, order of 24 December 2024 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
+    "tier": "official",
+    "note": "Version of 24 December 2024."
+   },
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b1623bde-4ee9-46cb-806e-556ec29a84a4/telechargement",
+    "title": "Cahier des charges: Nuits-Saint-Georges, order of 24 December 2024 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   "must_weight": [
+    {
+     "term": "Red: minimum grape sugar",
+     "value": 180,
+     "unit": "g/L sugar"
+    },
+    {
+     "term": "Red, premier cru: minimum grape sugar",
+     "value": 189,
+     "unit": "g/L sugar"
+    },
+    {
+     "term": "White: minimum grape sugar",
+     "value": 178,
+     "unit": "g/L sugar"
+    },
+    {
+     "term": "White, premier cru: minimum grape sugar",
+     "value": 187,
+     "unit": "g/L sugar"
+    }
+   ],
+   "ageing": [
+    {
+     "term": "Red and white",
+     "rule": "Aged at least until 15 June of the year after the harvest, and sold from 30 June"
+    }
+   ],
+   "note": "Red and white wine. At least 9,000 vines per hectare. The figures for premier cru cover 41 named sites. If the must is enriched, total alcohol is at most 13.5%, or 14% for premier cru. Wood chips and watering the vines are banned."
+  },
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b1623bde-4ee9-46cb-806e-556ec29a84a4/telechargement",
+    "title": "Cahier des charges: Nuits-Saint-Georges, order of 24 December 2024 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Nuits-Saint-Georges covers dry still red and white wines. Natural alcohol is at least 11% for whites and 10.5% for reds (half a degree more for premier cru), and total alcohol at most 13.5% if the must is enriched (14% for premier cru). Bottled reds hold at most 0.4 g/L of malic acid. Sugar (glucose and fructose) is at most 2 g/L in reds and 3 g/L in whites, or 4 g/L in whites with at least 4.13 g/L of total acidity, as tartaric acid. Limits for total acidity, volatile acidity and sulphur dioxide are those of EU law.\n\nReds are an intense dusky purple. Young wines usually show cherry, strawberry and blackcurrant. With age they grow round, sensual and well-bred.",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles blancs ou rouges. Les vins blancs ont un titre alcoométrique volumique naturel minimum de 11%. Les vins rouges ont un titre alcoométrique volumique naturel minimum de 10,5%. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5%. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins finis, prêts à être mis à la consommation présentent une teneur maximale en sucres fermentescibles (glucose + fructose) de : [table of figures left out] Les teneurs en acidité totale, acidité volatile et anhydride sulfureux sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges se caractérisent par une robe pourpre crépusculaire intense. Jeunes, ils expriment habituellement des notes de cerise, de fraise et de cassis. La maturité les arrondit de façon sensuelle et racée, comme les producteurs qui les élaborent. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b1623bde-4ee9-46cb-806e-556ec29a84a4/telechargement",
+     "title": "Cahier des charges: Nuits-Saint-Georges, order of 24 December 2024 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "The figures in the English were checked against this version. The French shown is from the older EU document below."
+    },
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0579",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0579_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true,
+   "original_older": true
+  },
+  "link": {
+   "text": "The village lies on the Côte de Nuits, a straight ridge about 25 km long that runs from north to south, south of Dijon. The area is the communes of Nuits-Saint-Georges and Premeaux-Prissey.\n\nThe ridge is limestone and marl of the Middle Jurassic, with the very hard Comblanchien limestone as its backbone, and rises about 150 m. A band of marl lies in the lower part of the slope and shows as a slight shelf. The small river Meuzin, which does not always flow, cuts the ridge in a deep valley. Where it comes out, a wide fan of debris spreads, with part of Nuits-Saint-Georges built on it.\n\nThe bedrock is hidden under rubble mixed with clay and silt from the slopes above. The cover is very stony and thin high on the slope, and finer and thicker at the foot, from a few decimetres to 1 m. High up there is also gravel broken by ice-age frost, which drains freely and is not very fertile. The fan of the Meuzin is limey, well-drained gravel.\n\nThe vines are on the front of the Côte, on both sides of the valley, and on the upper part of the fan.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique se situe dans le vignoble de la « Côte de Nuits », relief rectiligne s'allongeant sur environ 25 kilomètres selon une direction générale nord/sud. Ce relief d'origine tectonique sépare les plateaux calcaires des « Hautes Côtes », à l'ouest, d’une altitude comprise entre 400 mètres et 500 mètres, et la plaine de Bresse, à l'est, fossé d'effondrement tertiaire dont l'altitude, au droit de la « Côte », avoisine 250 mètres. Elle s'étend ainsi sur le territoire des communes de Nuits-Saint-Georges et Premeaux-Prissey, situées entre les villes de Dijon, au nord, et Beaune dans le département de la Côte-d’Or, en Bourgogne. A « Nuits-Saint-Georges », le front de « la Côte », d'environ 150 mètres de dénivelé, est constitué d'une série de calcaires du Bajocien et du Bathonien (Jurassique moyen) dont le « calcaire de Comblanchien », particulièrement compact, forme l'ossature. Un niveau de marnes (calcaires argileux) du Bajocien s'intercale dans la série calcaire dans la partie basse du versant, se marquant, dans la topographie, par un léger replat. Le relief est interrompu par une vallée encaissée, drainant l'arrière-pays, où coule une petite rivière intermittente, le Meuzin. A son débouché, un large cône de déjection est occupé, en partie, par la commune de Nuits-Saint-Georges. Le substrat calcaire des versants est souvent masqué par des épandages mêlant des éboulis à des argiles et limons issus de l'altération du sous-sol et des reliefs sus-jacents. La nature des épandages dépend de leur position sur le talus. Très pierreux et peu épais en haut de versant, ils sont plus riches en particules fines, en piémont, et plus épais (quelques décimètres à 1 mètre). En haut de versant, apparaît une formation particulière, en placage sur le calcaire dur, constituée de graviers cryoclastiques (générés pendant les glaciations quaternaires), très filtrants et peu fertiles. Le cône de déjection du Meuzin est constitué de formations alluviales graveleuses, calcaires et bien drainées. Les parcelles délimitées pour la récolte des raisins occupent le front de « Côte », de part et d'autre de la vallée du Meuzin, lorsque les formations superficielles sont suffisamment développées pour permettre à la fois l'enracinement et un drainage satisfaisant, ainsi que le cône de déjection, dans sa partie amont. Les sols y sont peu évolués, généralement carbonatés et peu épais, bien drainants, en particulier sur le substrat calcaire. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b1623bde-4ee9-46cb-806e-556ec29a84a4/telechargement",
+     "title": "Cahier des charges: Nuits-Saint-Georges, order of 24 December 2024 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "The figures in the English were checked against this version. The French shown is from the older EU document below."
+    },
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0579",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0579_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true,
+   "original_older": true
+  }
+ },
+ "gaps": {
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "The Saint-Georges vineyard is said to have been planted around the year 1000. In the 18th century the town became the second centre of the Burgundy wine trade, after Beaune. In 1892 it added the name of its best vineyard to its own. The Confrérie des Chevaliers du Tastevin, a brotherhood that promotes Burgundy wine, was founded here in 1934. In 1971 the crew of Apollo 15 left a Nuits-Saint-Georges label on the Moon.",
+  "key_dates": [
+   {
+    "year": 1892,
+    "event": "The town adds Saint-Georges to its name"
+   },
+   {
+    "year": 1934,
+    "event": "The Confrérie des Chevaliers du Tastevin is founded"
+   },
+   {
+    "year": 1936,
+    "event": "The AOC is created (11 September)"
+   },
+   {
+    "year": 1943,
+    "event": "The premier cru sites are listed"
+   },
+   {
+    "year": 1971,
+    "event": "Apollo 15 leaves a Nuits-Saint-Georges label on the Moon"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b1623bde-4ee9-46cb-806e-556ec29a84a4/telechargement",
+    "title": "Cahier des charges: Nuits-Saint-Georges, order of 24 December 2024 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
+ }
+}

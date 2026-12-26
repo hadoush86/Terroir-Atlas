@@ -1,0 +1,245 @@
+{
+ "id": "it-valdamato",
+ "name": {
+  "local": "Valdamato"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0658",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0658 — Valdamato",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4823"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "magliocco-dolce",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "manzoni-bianco",
+   "greco-nero",
+   "chardonnay-blanc",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "aglianico",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "welschriesling",
+   "nerello-mascalese",
+   "ansonica",
+   "gaglioppo",
+   "magliocco-canino",
+   "pinot-blanc",
+   "montonico-bianco",
+   "castiglione",
+   "calabrese",
+   "malvasia-nera-di-brindisi",
+   "prunesta",
+   "pecorello",
+   "marsigliana-nera",
+   "malvasia-bianca",
+   "guarnaccia",
+   "guardavalle",
+   "nocera"
+  ],
+  "unresolved": [
+   {
+    "name": "Greco Bianco",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0658",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0658_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0658",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0658_sd0.txt."
+   }
+  ],
+  "principal": [
+   "magliocco-dolce",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "manzoni-bianco",
+   "greco-nero",
+   "chardonnay-blanc",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "aglianico",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0658",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0658_sd0.txt."
+  },
+  "spec_names": {
+   "magliocco-dolce": "Nerello Cappuccio",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "merlot-noir": "Merlot",
+   "manzoni-bianco": "Manzoni Bianco",
+   "greco-nero": "Greco Nero",
+   "chardonnay-blanc": "Chardonnay",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "barbera-nera": "Barbera",
+   "aglianico": "Aglianico",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "gewuerztraminer": "Traminer Aromatico",
+   "semillon": "Semillon",
+   "sauvignon-blanc": "Sauvignon",
+   "sangiovese": "Sangiovese",
+   "welschriesling": "Riesling Italico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-valdamato.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   16.43481,
+   38.83607
+  ],
+  "bbox": [
+   16.09315,
+   38.46598,
+   16.91592,
+   39.19421
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF63 Catanzaro). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0658",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0658_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Valdamato Bianco is straw yellow. The nose is intense and characteristic, and the taste fresh and savoury. Total alcohol is at least 10.5%, dry extract without sugar at least 14 g/L and total acidity at least 5 g/L.\n\nThe Bianco Passito is deep straw yellow, at times amber. The nose is intense and typical of its grape or grapes, and the taste sweet, fine and delicate. Total alcohol is at least 10.5%, dry extract without sugar at least 24 g/L and total acidity at least 4.5 g/L.\n\nThe Bianco Spumante has even, lasting foam and is straw yellow. The nose is fine, delicate and fragrant. The taste is rightly full, from extra brut to dry. Total alcohol is at least 12%, dry extract without sugar at least 15 g/L and total acidity at least 5 g/L.\n\nThe Rosso is deep red. The nose is complex and characteristic, and the taste harmonious and typical. Total alcohol is at least 11%, dry extract without sugar at least 18 g/L and total acidity at least 4.5 g/L.",
+   "original": "«Valdamato» Bianco Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 10,50% vol; acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 14,0 g/l; Caratteristiche organolettiche: colore: giallo paglierino; odore: intenso, caratteristico; sapore: fresco, sapido. «Valdamato» Bianco passito Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 10,50% vol; acidità totale minima: 4,5 g/l; estratto non riduttore minimo: 24,0 g/l; Caratteristiche organolettiche: colore: giallo paglierino intenso, talvolta ambrato; odore: intenso, caratteristico del vitigno o dei vitigni di provenienza; sapore: dolce, fine, delicato. «Valdamato» Bianco spumante Caratteristiche analitiche: titolo alcolometrico complessivo minimo al consumo:12,00% vol; acidità totale minima: 5,0 g/l; estratto non riduttore minimo:15,0 g/l; Caratteristiche organolettiche: spuma: regolare, persistente; colore: giallo paglierino; odore: fine, delicato, fragrante; sapore: giustamente pieno, da extra brut a dry. «Valdamato» Rosso Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 11,00% vol; acidità totale minima: 4,5 g/l; estratto non riduttore minimo: 18,0 g/l; Caratteristiche organolettiche: colore: rosso intenso; odore: complesso, caratteristico; sapore: armonico, tipico. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0658",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0658_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area lies where Calabria is narrowest between the Ionian and Tyrrhenian seas. It covers the communes of Curinga, Feroleto, Gizzeria, Lamezia Terme, Maida, Pianopoli and San Pietro a Maida, in the province of Catanzaro. They stand on both sides of the river Lamato, also called the Amato, which runs into the Gulf of Sant’Eufemia.\n\nThe land is mountain, hill and plain. Gizzeria stands at over 600 m, and the other communes between 200 and 300 m. The rock is sedimentary. The soils are recent sediments on the coastal plain and along the rivers, and wide old terraced fans around the plain. December is the wettest month and July the driest. Rainfall averages 950 mm a year and temperature 16.1°C. Summers are only slightly short of water.\n\nWine has an ancient tradition here. The Lamezia DOC comes from the same place, on a slightly wider area of about ten communes instead of seven. Whites are made from Greco Bianco and Trebbiano Toscano. Reds and rosés come from Nerello Mascalese and Nerello Cappuccio, Gaglioppo, Magliocco, Greco Nero and Marsigliana. The name probably comes from Lametos, the old name of the river. Its deposits made the plain more fertile, and the once marshy ground is now fully drained.",
+   "original": "IGT \"Valdamato\" Informazioni sulla zona geografica: 1) Fattori naturali rilevanti per il legame Dove la Calabria pone al minore distanza tra la costa ionica e quella tirrenica, il territorio dei comuni di Curinga, Feroleto, Gizzeria, Lamezia Terme, Maida, Pianopoli e San Pietro a Maida, nella provincia di Catanzaro, costituisce la zona di produzione dei vini a Indicazione Geografica Tipica “Valdamato”. I paesi sono localizzati sul versante destro e sinistro del fiume Lamato, conosciuto anche come Amato, che insieme ad altri corsi d’acqua, va a tuffarsi nel mar Tirreno in corrispondenza del golfo di Sant’Eufemia. Il territorio occupa la montagna, la collina e la pianura sia alla destra che alla sinistra del fiume: se escludiamo il comune di Gizzeria, situato a un’altitudine di oltre 600 metri, tutti gli altri sono posizionati più in basso, tra i 200 e i 300 metri. Lamezia Terme è un comune di costituzione relativamente recente (nel 1968 ha messo insieme i precedenti di Nicastro. Sambiase e Sant’Eufemia Lamezia) da capoluogo funge Nicastro, che segnala i lineamenti bizantini delle sue costruzioni. Dal punto di vista geologico nell’area si registra la presenza di litologie di natura sedimentaria. I suoli in estrema sintesi possono essere ricondotti a due grandi ambienti identificabili da una parte, con i sedimenti recenti della pianura costiera e le alluvioni dei principali corsi d’acqua e dall’altra, con le estese conoidi terrazzate pleistoceniche che coronano la piana. I dati climatici evidenziano che le piogge sono concentrate prevalentemente nel mese di dicembre ed i minimi nel mese di luglio. La media annuale delle precipitazioni è di 950 mm, la media annuale delle temperature è di 16,1°C. Il clima è umido o sub-umido con un modesto deficit idrico estivo . 2) Fattori umani rilevanti per il legame Testimone di una tradizione vitivinicola antica. Lamezia mette il suo nome a disposizione dell’omonima DOC che nasce, sempre in questa zona, su di un territorio un po’ più ampio dell’IGT “Valdamato” (una decina di comuni anziché sette); i vini bianchi sono prodotti da uve Greco Bianco e Trebbiano Toscano e i rossi e i rosati da Nerello Mascalese e Cappuccio, Gaglioppo, Magliocco, Greco Nero e Marsigliana. Il termine probabilmente deriva dall’antico nome del fiume Amato, (Lametos), che a valle nell’attuale Piana di Sant’Eufemia ( formazione alluvionale molto estesa, situata ai bordi del mar Tirreno tra Capo Suvero e Capo Pizzo), lasciava i suoi depositi, incrementando la fertilità dei suoli, un tempo stagnanti, oggi completamente bonificati. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0658",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0658_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Valdamato con la specificazione del nome del vitigno"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

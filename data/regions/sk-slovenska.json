@@ -1,0 +1,255 @@
+{
+ "id": "sk-slovenska",
+ "name": {
+  "local": "Slovenská",
+  "alt": [
+   "Slovenské",
+   "Slovenský"
+  ]
+ },
+ "country": "SK",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-SK-A1361",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-21"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-SK-A1361 — Slovenská / Slovenské / Slovenský",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6706"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "feteasca-alba",
+   "cabernet-sauvignon",
+   "riesling-weiss",
+   "pinot-blanc",
+   "saint-laurent",
+   "mueller-thurgau-weiss",
+   "blaufraenkisch",
+   "welschriesling",
+   "veltliner-gruen",
+   "odesskii-chernyi",
+   "neuburger",
+   "neronet",
+   "muscat-ottonel",
+   "mopr",
+   "portugieser-blau",
+   "milia",
+   "irsai-oliver",
+   "feteasca-regala",
+   "dunaj",
+   "devin",
+   "chardonnay-blanc",
+   "bouvier",
+   "aurelius",
+   "andre",
+   "pinot-noir",
+   "pinot-gris",
+   "palava",
+   "noria",
+   "silvaner-gruen",
+   "sauvignon-blanc",
+   "veltliner-fruehrot",
+   "zweigeltrebe-blau",
+   "breslava",
+   "hron",
+   "hetera",
+   "rimava",
+   "rudava",
+   "rosa",
+   "torysa",
+   "vah",
+   "gewuerztraminer"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-SK-A1361",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-SK-A1361_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-SK-A1361",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-SK-A1361_sd0.txt."
+   }
+  ],
+  "principal": [
+   "feteasca-alba",
+   "cabernet-sauvignon",
+   "riesling-weiss",
+   "pinot-blanc",
+   "saint-laurent",
+   "mueller-thurgau-weiss",
+   "blaufraenkisch",
+   "welschriesling",
+   "veltliner-gruen",
+   "gewuerztraminer"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-SK-A1361",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-SK-A1361_sd0.txt."
+  },
+  "spec_names": {
+   "feteasca-alba": "Dievčie hrozno",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "riesling-weiss": "Rizling rýnsky",
+   "pinot-blanc": "Rulandské biele",
+   "saint-laurent": "Svätovavrinecké",
+   "mueller-thurgau-weiss": "Müller - Thurgau",
+   "blaufraenkisch": "Frankovka modrá",
+   "welschriesling": "Rizling vlašský",
+   "veltliner-gruen": "Veltlínské zelené",
+   "gewuerztraminer": "Tramín červený"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/sk/sk-slovenska.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   19.64968,
+   48.68035
+  ],
+  "bbox": [
+   16.8385,
+   47.73191,
+   22.56684,
+   49.61377
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (SK0 Slovensko). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-SK-A1361",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-SK-A1361_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Slovenská (Slovak) is the regional wine name (PGI) for the whole country: white, rosé and red wines, mostly blends of several grapes, with a typical higher acidity that they keep as they mature. All grapes must be Slovak, and the wine must be made and bottled in the Slovak wine region.\n\nThe simplest step (víno CHZO) needs at least 7.5% actual alcohol, grapes of 13 degrees on the Slovak must scale (degrees NM), and a yield of no more than 20,000 kg per hectare. Regional wine (regionálne víno) needs 8.5%, 15 degrees and at most 18,000 kg. In practice whites usually have 11 to 11.5% alcohol and reds about 1% more.\n\nAcidity is at least 3.5 g/l. Sulphur dioxide is capped at 150 mg/l for reds and 200 for whites and rosés, 50 more if sugar passes 5 g/l, and volatile acidity at 1.1 g/l for whites and 1.2 for reds. Sugar may be added to the must within set limits.\n\nThe name also covers burčiak, the cloudy, still fermenting must sold from 1 August to 31 December. It has at least 1% alcohol, and no more than three fifths of its possible alcohol may have formed. The custom is over 300 years old and belongs to the harvest festivals.",
+   "original": "Víno s chráneným zemepisným označením (víno CHZO) Analytické vlastnosti: skutočný obsah alkoholu najmenej 7,5 % obj. obsah titrovateľných kyselín najmenej 3,5 g/l celkový obsah oxidu siričitého najviac 150 mg/l pre červené a 200 mg/l pre biele a ružové vína ak je obsah zvyškového cukru vyšší ako 5 g/l najviac 200 mg/l pre červené a 250 mg/l pre biele a ružové vína celkový obsah prchavých kyselín najviac 1,1 g/l pre biele a 1,2 g/l pre červené vína Organoleptické vlastnosti: Čírosť: číre s iskrou, pripúšťajú sa ojedinelé vlákna filtračnej hmoty a ojedinelé čiastočky z korku, jemné kryštáliky vínneho kameňa a pri červených vínach slabo vyzrážané farbivo. Farba: biela, ružová a červená zodpovedajúca označeniu a ročníku, pripúšťa sa v bielych vínach slabší hnedožltý alebo ružovkastý odtieň a v červených vínach hnedastý odtieň. Vôňa: typická, výrazná, podľa príslušnej odrody, poprípade značky, pripúšťa sa menej výrazná vôňa. Chuť: čistá, typická pre odrodu, plná, harmonická, výrazná, pripúšťa sa menej harmonická. Regionálne víno Analytické vlastnosti: skutočný obsah alkoholu najmenej 8,5 % obj. …",
+   "lang": "sk",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-SK-A1361",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-SK-A1361_sd0.txt. Summed up in English for this atlas from the official Slovak text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "lang": "sk",
+   "original": "5. VYMEDZENÁ OBLASŤ Slovenský vinohradnícky región je územie Slovenskej republiky vysadenej viničom v súlade s legislatívou SR a EU, z ktorého sa nevyrába vína s chráneným označením pôvodu, územie je vyznačené podľa prílohy. a. Oblasť NUTS (podľa nomenklatúry územných jednotiek na štatistické účely) SK0 SLOVENSKA REPUBLIKA SK SLOVENSKA REPUBLIKA b. Mapy vymedzenej oblasti Počet pripojených máp 1\n\n7. SPOJENIE SO ZEMEPISNOU OBLASŤOU Slovenská (sk) / Slovenské (sk) / Slovenský (sk) Podrobné údaje o zemepisnej oblasti: Vinič v Slovenskom vinohradníckom regióne sa pestuje na južných, juhovýchodných a juhozápadných svahoch a rovinách, v nadmorskej výške 100 až 350 m n. m. Podnebie Slovenského vinohradníckeho regiónu je mierne kontinentálne, vyznačuje sa výraznejšou sezónnou amplitúdou: teplotný rozdiel medzi zimou a letom je v priemere asi 20°C. Priemerné letné teploty sa pohybujú okolo 15 °C, s výrazným rozdielom medzi dennou a nočnou teplotou počas vegetačného obdobia viniča - najmenej 10 °C. Denné teploty umožňujú dostatočné vyzrievanie hrozna s priemernou cukornatosťou okolo 16 – 18 °NM, pri zachovaní dostatočného množstva kyselín v hrozne pri zbere - minimálne 6 g/l. Geologicky substrát slovenských vinohradníckych oblastí je veľmi variabilný. Nachádzajú sa tu kryštalické horniny, vápence, sopečné horniny, tak ako i fluviálne a eolické sedimenty. Klimatické podmienky spolu s pôdnou charakteristikou tak pre Slovenský vinohradnícky región vytvárajú vhodné podmienky pre pestovanie viniča hroznorodého, dozrievanie hrozna s optimálnym pomerom medzi cukornatosťou a obsahom kyselín pri zbere, čo sa prejaví sviežosťou a iskrivosťou vín. Táto diverzita, ktorá je ešte zdôraznená veľkou topoklimatickou variabilitou, predstavuje obrovský potenciál z hľadiska typickosti slovenských vín. Podrobnosti o výrobku: Hrozno je oberané v skorých ranných hodinách, kým teploty nevystúpia nad 25 °C, a okamžite spracúvané. Výroba vína prebieha reduktívnym spôsobom a to ako pri lisovaní, tak aj pri fermentácii. Fermentácia je riadená väčšinou použitím ušľachtilého kmeňa kvasiniek a teploty, ale povolené je aj spontánne kvasenie. Fermentácia aj vyzrievanie prebieha väčšinou v nerezových tankoch alebo drevených sudoch pri teplotách od 15 – 18 °C. Počet krov viniča na jeden hektár v Slovenskom vinohradníckom regióne je najviac 12 000 krov na ploche jedného hektára vinohradu. Na výrobu vína CHZO alebo regionálneho vína treba dodržiavať zaťaženie krov viniča očkami v počte najviac 120 000 očiek na ploche jedného hektára vinohradu. Príčinná spojitosť: Do kategórie chráneného zemepisného označenia spadá menej ako 5 % vína vyrobeného v Slovenskej republike. Pre výrobu chránené zemepisného označenia sú zaradené vína, ktoré majú rovnaké vlastnosti v rámci celého Slovenska, alebo predstavujú kupáže vín z rôznych vinohradníckych obcí. Tieto vína sa však výrazne odlišujú od vín ostatných krajín. Celkovo sa s týmto označením vyrobí okolo 300 000 litrov vína na celom území SR. Slovensko nemá žiadne iné zemepisné označenie pre tak malé množstvo vína, jediným spojivom je pojem Slovenský vinohradnícky región. Do tejto kategórie patrí napríklad burčiak, kvasiaci hroznový mušt, ktorý obsahuje okolo 3 % obj. skutočného alkoholu. Tento nápoj je významným tradičným nápojom na Slovensku už viac ako 300 rokov a spájajú sa s ním slávnosti vinobrania. Sceľovanie vín z rôznych vinohradov a rôznych odrôd preukazuje majstrovstvo vinára, pretože každý vinohrad prináša vínu niečo špecifické – arómu, extraktívnosť, farbu. Vína CHZO a regionálne vína sú vína charakteristické nižším obsahom skutočného alkoholu 11,0 - 11, 5 % obj. pre biele a o 1 % viac pre červené vína, extraktívnosťou okolo 16 g/l.",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11849",
+     "title": "Technical file PGI-SK-A1361",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-23",
+     "tier": "official",
+     "note": "Summed up in English for this atlas from the official Slovak text; the original is shown alongside."
+    }
+   ],
+   "text": "Vines grow at 100 to 350 m, on slopes facing south, south-east and south-west and on flat land. The ground varies: crystalline rock, limestone, volcanic rock, and river and wind deposits.\n\nThe climate is mild continental. Summer averages about 15 °C, winter is about 20 °C colder, and day and night differ by at least 10 °C. Grapes come in at about 16 to 18 degrees NM with at least 6 g/l acidity, which the official text links to these swings.\n\nPicking starts early in the morning, before the air reaches 25 °C, and most wines ferment and mature in steel or wood at 15 to 18 °C. This category is small: under 5% of Slovak wine.",
+   "translated_by": "editorial",
+   "summary": true,
+   "machine_translated": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Víno CHZO",
+     "Regionálne víno",
+     "Burčiak",
+     "Odrodové víno",
+     "Značkové víno"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-21; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Farba: biela, ružová a červená zodpovedajúca označeniu a ročníku",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11849",
+   "title": "Technical file PGI-SK-A1361",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "id": "es-cordoba",
+ "name": {
+  "local": "Córdoba"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-ES-A1406",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-ES-A1406 — Córdoba",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8356"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rosés are pale pink to slightly orange. They smell fresh, with touches of fruit, and taste soft and harmonious. Total acidity is at least 4.5 g/L, volatile acidity at most 8.3 milliequivalents per litre and sulphur dioxide at most 200 mg/L.\n\nYoung reds are cardinal red to ruby, with the same fresh, fruity scent and soft taste. Their limits are the same, but sulphur dioxide is at most 150 mg/L. Aged reds run from strong red to soft brick. The nose is powerful, broad and very balanced, and the taste deep, broad and lasting.",
+   "original": "Vinos Rosados\n\nBreve descripción textual Color rosa pálido a ligeramente anaranjado, aroma fresco con toques afrutados y gusto suave, armónico y característico.\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\n4,5 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 8,3 miliequivalentes por litro):\n\nAcidez total mínima:\n\nContenido máximo total 200 de anhídrido sulfuroso (en\n\nFICHA TÉCNICA\n\nmiligramos por litro): Vinos Tintos jovenes\n\nBreve descripción textual Color cardenalicio a rojizo rubí, aroma fresco con toques afrutados y gusto suave, armónico y característico.\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\n4,5 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 8,3 miliequivalentes por litro):\n\nAcidez total mínima:\n\nContenido máximo total 150 de anhídrido sulfuroso (en miligramos por litro): Vinos Titnos con envejecimiento\n\nBreve descripción textual Color de rojo potente a teja suave, aroma potente, amplio y muy equilibrado y gusto profundo, amplio y persistente\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\nAcidez total m …",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-ES-A1406",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-ES-A1406_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The wines have a personality of their own, tied to where they come from. Natural conditions and people both shape it.\n\nThe text puts their reputation down to two things acting together: the long history of vines in the area, and the drive of growers in the province of Córdoba to try new things.",
+   "original": "Los Vinos de la Tierra de Córdoba poseen una personalidad diferenciada vinculada a su origen geográfico, que gracias a las condiciones naturales y humanas, originan y fundamentan la notoriedad del producto debida a su origen, como resultado de la interacción de la tradición histórica del cultivo del viñedo en la zona, y la inquietud innovadora del sector en la provincia de Córdoba",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-ES-A1406",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-ES-A1406_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-ES-A1406",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27845; text saved as pipeline/raw/specs/PGI-ES-A1406_sd0.txt."
+   }
+  ],
+  "principal": [
+   "cabernet-sauvignon",
+   "tempranillo-tinto",
+   "syrah"
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "tempranillo-tinto": "Tempranillo, Cencibel, Tinto de Toro",
+   "syrah": "Syrah"
+  },
+  "note": "Main grapes as the single document lists them; the full permitted list is not in the sources loaded so far."
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -4.83333,
+   38.0
+  ],
+  "bbox": [
+   -5.13333,
+   37.7,
+   -4.53333,
+   38.3
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-ES-A1406, section 5",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q81972",
+    "title": "Wikidata Q81972: provincia de Córdoba",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "The single document's area is the province of Córdoba; the marker is Wikidata's coordinate for provincia de Córdoba. This is a marker, not the boundary.",
+  "photo_note": "The photo shows the land around one point in this area, not all of it."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-01-26; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Vinos rosados. | Vinos tintos.",
+  "colours_source": {
+   "url": "https://www.mapa.gob.es/images/es/cordoba_2014_06_27_tcm30-210393.pdf",
+   "title": "Pliego de condiciones, Córdoba",
+   "publisher": "Ministerio de Agricultura, Pesca y Alimentación (Spain)",
+   "accessed": "2026-12-23",
+   "tier": "A"
+  }
+ }
+}

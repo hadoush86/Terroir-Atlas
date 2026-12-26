@@ -1,0 +1,264 @@
+{
+ "id": "it-cortona",
+ "name": {
+  "local": "Cortona"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1518",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1518 — Cortona",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6481"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-cortona.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.01156,
+   43.26379
+  ],
+  "bbox": [
+   11.83344,
+   43.15638,
+   12.22388,
+   43.3726
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "grechetto-bianco",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-istriana",
+   "malvasia-nera-di-brindisi",
+   "merlot-noir",
+   "sangiovese",
+   "sauvignon-blanc",
+   "syrah",
+   "trebbiano-toscano",
+   "malvasia-22968"
+  ],
+  "unresolved": [
+   {
+    "name": "Malvasia Nera",
+    "why": "ambiguous: [7264, 7271, 7272, 7273, 9557, 41789]"
+   }
+  ],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Grechetto, Malvasia bianca and Malvasia nera without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1518",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1518_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "grechetto-bianco": "Grechetto",
+   "malvasia-bianca-di-candia": "Malvasia Bianca di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-istriana": "Malvasia Istriana",
+   "malvasia-nera-di-brindisi": "Malvasia Nera di Brindisi",
+   "merlot-noir": "Merlot",
+   "sangiovese": "Prugnolo Gentile",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "malvasia-22968": "Malvasia"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "grechetto-bianco",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "malvasia-22968",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-toscano",
+   "cabernet-sauvignon"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1518",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1518_sd0.txt."
+  },
+  "named_as": {
+   "grechetto-bianco": "Grechetto",
+   "malvasia-22968": "Malvasia bianca",
+   "malvasia-bianca-di-candia": "Malvasia bianca",
+   "malvasia-bianca-lunga": "Malvasia bianca",
+   "malvasia-istriana": "Malvasia bianca",
+   "malvasia-nera-di-brindisi": "Malvasia nera"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 (Base ampelografia) 2.1 I vini a denominazione di origine controllata \"Cortona\" devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: \"Cortona\" Rosso Syrah dal 50% al 60%, Merlot dal 10% al 20%, possono inoltre concorrere alla produzione di detto vino le uve provenienti da altri vitigni, a bacca di colore analogo, non aromatiche, idonei alla coltivazione nell’ambito della regione Toscana, fino ad un massimo del 30%. 1 \"Cortona\" Chardonnay Chardonnay: minimo 85%, possono inoltre concorrere alla produzione di detto vino le uve provenienti da altri Vitigni, a bacca di colore analogo, non aromatiche, idonei alla coltivazione nella Regione Toscana, fino ad un massimo del 15%. \"Cortona\" Grechetto Grechetto: minimo 85%, possono inoltre concorrere alla produzione di detto vino le uve provenienti da altri Vitigni, a bacca di colore analogo, non aromatiche, idonei alla coltivazione nella Regione Toscana, fino ad un massimo del 15%. \"Cortona\" Sauvignon Sauvignon: minimo 85%, possono inoltre concorrere alla produzione di detto vino le uve provenienti da altri Vitigni, a bacca di colore analogo, non aromatiche, idonei alla coltivazione nella Regione Toscana, fino ad un massimo del 15%. \"Cortona\" Cabernet Sauvignon e \"Cortona\" Cabernet Sauvignon Riserva Cabernet Sauvignon: minimo 85%, possono inoltre concorrere alla produzione di detto vino le uve provenienti da altri vitigni, a bacca di colore analogo, non aromatiche, idonei alla coltivazione nella Regione Toscana, fino ad un massimo del 15%. \"Cortona\" Merlot e \"Cortona\" Merlot Riserva Merlot: minimo 85%, possono inoltre concorrere alla produzione di detto vino le uve provenienti da altri vitigni, a bacca di colore analogo, non aromatiche, idonei alla coltivazione nella Regione Toscana, fino ad un massimo del 15%. \"Cortona\" Sangiovese e \"Cortona\" Sangiovese Riserva Sangiovese: minimo 85%, possono inoltre concorrere alla produzione di detto vino le uve provenienti da altri vitigni, a bacca di colore analogo, non aromatiche, idonei alla coltivazione nella Regione Toscana, fino ad un massimo del 15%. \"Cortona\" Syrah e \"Cortona\" Syrah Riserva Syrah: minimo 85%, possono inoltre concorrere alla produzione di detto vino le uve provenienti da altri vitigni, a bacca di colore analogo, non aromatiche, idonei alla coltivazione nella Regione, fino ad un massimo del 15%. \"Cortona\" Vin Santo e “Cortona” Vin Santo Riserva Trebbiano toscano, Grechetto e Malvasia bianca : da soli o congiuntamente minimo 70%, può inoltre concorrere alla produzione di detto vino uve provenienti da il Vitigno a bacca rossa Sangiovese vinificato in bianco previsto per la produzione dei vini “Cortona” fino ad un massimo del 30%. \"Cortona\" Vin Santo Occhio di Pernice Sangiovese, Malvasia nera: da soli o congiuntamente al 100%. 2.2 Si riportano, all’allegato 1, i vitigni complementari che possono concorrere alla produzione dei vini a DOC “Cortona”, iscritti nel Registro nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 (pubblicato sulla Gazzetta Ufficiale n. 242 del 14 ottobre 2004 e successivi aggiornamenti. 2",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 70.0,
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Cortona Rosso runs from ruby to garnet with age. The nose is characteristic and elegant, and the taste dry and harmonious. Total alcohol is at least 12.5%, dry extract without sugar at least 25 g/L and total acidity at least 4.5 g/L. Volatile acidity is at most 20 milliequivalents per litre.\n\nCortona Chardonnay is straw yellow. The nose is fruity with a lightly aromatic undertone, and the taste dry, harmonious and elegant. Total alcohol is at least 11.5% and dry extract without sugar at least 20 g/L.",
+   "original": "Cortona Rosso Breve descrizione testuale colore: da rosso rubino a granato con l’invecchiamento; odore: caratteristico, elegante; sapore: secco e armonico Titolo alcolometrico volumico totale minimo (% vol)12,50; Estratto non riduttore minimo (g/l)25,00. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 20,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): \"Cortona\" Chardonnay Breve descrizione testuale colore: giallo paglierino; odore: sentore fruttato con sottofondo leggermente aromatico; sapore: secco ed armonico, elegante Titolo alcolometrico volumico totale minimo (% vol): 11,50; Estratto non riduttore minimo (g/l): 20,00. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1518",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1518_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The land is partly flat, and the town of Cortona rises from it at 600 m, the main centre of culture and tourism in the Val di Chiana. The climate is temperate and partly continental. The sandy silt and clay soils hold moisture in hot weather. The main grapes, Syrah, Sangiovese and Merlot, do very well here.\n\nMany documents record thousands of years of wine growing, from the Etruscans and Romans through the Middle Ages to today. The text sees them as proof of the close tie between people and the quality of the wines, which now win important international recognition.",
+   "original": "Doc Cortona Il territorio è caratterizzato da parti pianeggianti dove emerge a 600 m. s.l.m, la città di Cortona, principale centro culturale e turistico della Val di Chiana. Il clima temperato e in parte continentale e i terreni limo sabbiosi/argillosi che trattengono umidità ad alte temperature, consentono alle varietà principali (Syrah, Sangiovese, Merlot) un eccellente sviluppo. La millenaria storia viticola dall’epoca etrusca, romana, al medioevo, fino ai giorni nostri, attestata da numerosi documenti, è la fondamentale prova della stretta interazione tra i fattori umani, la qualità e le caratteristiche dei vini cortonesi, vini che oggi raggiungono riconoscimenti internazionali importanti.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1518",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1518_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Malvasia Nera"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Cortona Vin Santo Occhio di Pernice"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "id": "gr-krania",
+ "name": {
+  "local": "Κρανιά",
+  "translit": "Krania"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0424",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0424 — Κρανιά",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5511"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "merlot-noir",
+   "chardonnay-blanc"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0424",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0424_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0424",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0424_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-krania.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.56326,
+   39.92801
+  ],
+  "bbox": [
+   22.44567,
+   39.83784,
+   22.68085,
+   40.01818
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR142 Larisa). The demarcated area lies within them and can be smaller. The pin stands on Krania, the village on lower Mount Olympus, near Rapsani, that the area is named after.",
+  "sources": [
+   {
+    "url": "https://www.geonames.org/258883",
+    "title": "Kraniá",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0424",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0424_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry white and red wines.\n\nDry white: at least 11.5% alcohol and up to 9 g/L of sugar. Dry red: at least 11.5% alcohol.\n\nTotal acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 mg/L.\n\nThe white is bright yellow-green in its first two years in bottle and turns golden with more age. It smells of yellow fruit with mineral and floral notes and a discreet touch of honey, smoke and vanilla. The taste is rich and elegant, balanced between sweetness and acidity, with a long finish.",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5% Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l):Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l ): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l):200 *όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Λαμπερό κιτρινοπράσινο χρώμα στα πρώτα δύο χρόνια που ακολουθούν την εμφιάλωσή του το οποίο γίνεται χρυσοκίτρινο όταν ο οίνος παλαιώνει περαιτέρω. Αρώματα κίτρινων φρούτων, ορυκτές και ανθώδεις νότες. Eπίσης, διακριτική παρουσία, από νότες μελιού, καπνού και βανίλιας. Πλούσιο και κομψό στόμα με πολύ καλή ισορροπία μεταξύ γλυκύτητας και οξύτητας. Μεγάλη αρωματική διάρκεια και μακρά επίγευση. Οίνος Ερυθρός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5% Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0424",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0424_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "In antiquity the river Pineios divided Thessaly from Macedonia, and Krania belonged to Pieria on the Macedonian side. Thrace and Macedonia were the first Greek lands to develop vine growing.\n\nAn old custom of public mockery, tied to the worship of Dionysus, has survived on these slopes since ancient times. The text takes it as proof that vines never stopped being grown here.\n\nThe Byzantine farming manual Geoponika, ordered by Constantine Porphyrogennitos in the 10th century, describes good vineyard soil in words that fit Krania and its neighbour Rapsani. Nothing is recorded about wine here under Ottoman rule.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Στην αρχαιότητα ο Πηνειός ποταμός από τα Τέμπη μέχρι της εκβολές του, χώριζε την Θεσσαλία από την Μακεδονία. Η περιοχή της Κρανιάς ανήκε στην Πιερία δηλαδή στην Μακεδονία. Η Θράκη και η Μακεδονία υπήρξαν οι πρώτες Ελληνικές περιοχές που ανέπτυξαν την αμπελοκαλλιέργεια . Όπως είναι γνωστό ο Ορφέας είναι ιδρυτής του ορφισμού, μιας θρησκευτικής κίνησης που συνδύαζε στοιχεία της λατρείας του Διονύσου με αυτά των Ελληνικών Θεών του Ολύμπου. Ο ορφισμός υιοθέτησε τη χρήση του κρασιού ως απαραίτητο στοιχείο των τελετουργιών του. Έτσι το κρασί δεν ήταν μόνο μέρος της καθημερινής ζωής των Ελλήνων, αλλά έγινε και στοιχείο της θρησκείας τους .Σε όλες τις περιοχές της αρχαίας Ελλάδας, κυρίως στις αγροτικές, υπήρχαν εκδηλώσεις, έθιμα και γιορτές, κατά τις οποίες δινόταν η ευκαιρία για αυτοσχέδιες συνθέσεις σκωπτικού κυρίως περιεχομένου. Οι εκδηλώσεις αυτές εντοπίζονταν σε όσα χωριά και πόλεις καλλιεργούνταν αμπέλια. Την συνεχή και αδιάλειπτη καλλιέργεια του αμπελιού στις πλαγιές της Κρανιάς μαρτυρά η επιβίωση από την αρχαιότητα μέχρι σήμερα ενός φαλλικού εθίμου, το ο ν ο μ α σ τ ί κ ω μ ω δ ε ί ν που συνδέεται απόλυτα με τη λατρεία του Διονύσου και τα Διονυσιακά δρώμενα. Στόχος του ονομαστί κωμωδείν , της σάτηρας δηλαδή, ήταν ο έλεγχος της κοινωνικής και πολιτικής πραγματικότητας, αποκλίσεις από την αναγνωρισμένη κοινή ηθική ή λαθεμένες ενέργειες των σημαντικών προσώπων της κοινότητας. Η επιβίωση ενός αρχαιοελληνικού δρώμενου συνδεδεμένο απόλυτα με τον Διόνυσο, τον προστάτη του κρασιού και του αμπελιού επιβεβαιώνει την άποψη ότι το αμπέλι ποτέ δεν έπαψε να καλλιεργείται στις πλαγιές της Κρανιάς. Ελάχιστες είναι οι πληροφορίες ανά περιοχή για την αμπελοκαλλιέργεια στην διάρκεια της Βυζαντινής περιόδου. Ειναι γνωστό όμως ότι η καλλιέργεια του αμπελιού ήταν από τις κύριες ασχολίες των γεωργών της αυτοκρατορίας. Γι’ αυτό και στα βυζαντινά χρονικά διάφοροι συγγραφείς δημιουργούσαν έργα σχετικά με την αμπελοκαλλιέργεια. Μέσα σε αυτό το κλίμα ο ος αυτοκράτορας Κωνσταντίνος 2 ο πορφυρογέννητος(10 μχ αι.) φρόντισε να συνταχθεί μια πραγματεία με τίτλο γεωπονικά, η οποία στηρίχτηκε στο έργο του Κασσιανού Βάσου. Ένα απόσπασμα του έργου αυτού αναφέρεται στην καταλληλότητα του εδάφους να φυτέψει κανείς κλήματα .Διαβάζοντας το έχεις την αίσθηση ότι ο συγγραφέας αναφέρεται στους αμπελότοπους της Κρανιάς και της γειτονικής Ραψάνης. Κατά την περίοδο της Τουρκοκρατίας , λείπουν παντελώς οι πληροφορίες για την περιοχή όσον αφορά την παραγωγή ου κρασιού. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0424",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0424_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός | Οίνος λευκός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11008",
+   "title": "Single document PGI-GR-A0424",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

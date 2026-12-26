@@ -1,0 +1,356 @@
+{
+ "id": "it-basilicata",
+ "name": {
+  "local": "Basilicata"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0531",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0531 — Basilicata",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2503"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-nero",
+   "bombino-bianco",
+   "bellone",
+   "barbera-nera",
+   "ragusano",
+   "ansonica",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "garganega",
+   "freisa",
+   "fiano",
+   "grillo",
+   "greco-nero",
+   "cortese",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "castiglione",
+   "pecorino",
+   "pecorello",
+   "nebbiolo",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "merlot-noir",
+   "malvasia-nera-di-basilicata",
+   "malvasia-bianca-di-basilicata",
+   "cot",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "lagorthi",
+   "uva-di-troia",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "teroldego",
+   "refosco-dal-peduncolo-rosso",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "viognier",
+   "negro-amaro",
+   "falanghina-flegrea"
+  ],
+  "unresolved": [
+   {
+    "name": "Cabernet Sauvignon",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Negroamaro Precoce",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Greco Bianco, Negroamaro Precoce.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0531",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0531_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0531",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0531_sd0.txt."
+   }
+  ],
+  "principal": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-nero",
+   "bombino-bianco",
+   "bellone",
+   "barbera-nera",
+   "ragusano",
+   "ansonica",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "garganega",
+   "freisa",
+   "fiano",
+   "falanghina-flegrea",
+   "manzoni-bianco",
+   "grillo",
+   "greco-nero",
+   "cortese",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "castiglione",
+   "pecorino",
+   "pecorello",
+   "negro-amaro",
+   "nebbiolo",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-roses",
+   "moscato-giallo",
+   "montepulciano",
+   "merlot-noir",
+   "malvasia-nera-di-basilicata",
+   "malvasia-bianca-di-basilicata",
+   "cot",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "lagorthi",
+   "uva-di-troia",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "teroldego",
+   "refosco-dal-peduncolo-rosso",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "viognier",
+   "muscat-a-petits-grains-blancs"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0531",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0531_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Greco Bianco",
+   "Negroamaro Precoce"
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "bombino-nero": "Bombino Nero",
+   "bombino-bianco": "Bombino Bianco",
+   "bellone": "Bellone",
+   "barbera-nera": "Barbera",
+   "ragusano": "Asprinio Bianco",
+   "ansonica": "Ansonica",
+   "aleatico": "Aleatico",
+   "aglianicone": "Aglianicone",
+   "aglianico": "Aglianico del Vulture",
+   "garganega": "Garganega",
+   "freisa": "Freisa",
+   "fiano": "Fiano",
+   "falanghina-flegrea": "Falanghina",
+   "manzoni-bianco": "Incrocio Manzoni 6.0.13",
+   "grillo": "Grillo",
+   "greco-nero": "Greco Nero",
+   "cortese": "Cortese",
+   "ciliegiolo": "Ciliegiolo",
+   "chardonnay-blanc": "Chardonnay",
+   "castiglione": "Castiglione",
+   "pecorino": "Pecorino",
+   "pecorello": "Pecorello",
+   "negro-amaro": "Negroamaro",
+   "nebbiolo": "Nebbiolo",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "muscat-a-petits-grains-roses": "Moscato Rosa",
+   "moscato-giallo": "Moscato Giallo",
+   "montepulciano": "Montepulciano",
+   "merlot-noir": "Merlot",
+   "malvasia-nera-di-basilicata": "Malvasia Nera di Basilicata",
+   "malvasia-bianca-di-basilicata": "Malvasia Bianca di Basilicata",
+   "cot": "Malbech",
+   "syrah": "Syrah",
+   "sauvignon-blanc": "Sauvignon",
+   "sangiovese": "Sangiovese",
+   "lagorthi": "Verdeca",
+   "uva-di-troia": "Uva di Troia",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "gewuerztraminer": "Traminer Aromatico",
+   "teroldego": "Teroldego",
+   "refosco-dal-peduncolo-rosso": "Refosco dal Peduncolo Rosso",
+   "primitivo": "Primitivo",
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "verdot-petit": "Petit Verdot",
+   "viognier": "Viogner",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-basilicata.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   16.12949,
+   40.53274
+  ],
+  "bbox": [
+   15.33502,
+   39.89736,
+   16.86726,
+   41.1399
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF52 Matera, ITF51 Potenza). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0531",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0531_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Basilicata Rosso, also as Passito, is ruby. The nose is complex, fruity and intense, and the taste harmonious, typical and velvety. Total alcohol is at least 11%, dry extract without sugar at least 18 g/L and total acidity at least 4.5 g/L.\n\nBasilicata Rosato is cherry pink. The nose is intense and lasting, and the taste typical, characteristic and dry. Total alcohol is at least 11%, dry extract without sugar at least 15 g/L and total acidity at least 4.5 g/L.\n\nBasilicata Bianco, also as Passito, is yellow, tending to amber as it ages. The nose is intense and fruity, and the taste characteristic, dry and savoury.",
+   "original": "«Basilicata» Rosso e Rosso Passito Breve descrizione testuale colore: rosso rubino; odore: complesso, fruttato, intenso; sapore: armonico, tipico, vellutato; titolo alcolometrico volumico totale minimo: 11,00% vol; acidità totale minima: 4,50 g/l; estratto non riduttore minimo: 18,00 g/l; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): «Basilicata» Rosato Breve descrizione testuale colore: rosato cerasuolo; odore: intenso, persistente; sapore: tipico, caratteristico, secco; titolo alcolometrico volumico totale minimo: 11,00% vol; estratto non riduttore minimo: 15,00 g/l; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): «Basilicata» Bianco e Bianco Passito Breve descrizione testuale colore: giallo tendente all’ambra a seconda dell’invecchiamento; odore: intenso, fruttato; sapore: caratteristico, secco, sapido …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0531",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0531_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is the whole region of Basilicata. It has three large units of land: the Apennines, the Bradano trough and the Apulian foreland.\n\nThe vineyards are on hills and mostly face east and south-east, in places especially well suited to vines. They are airy and full of light, which helps the vines in every stage of growth and bearing.",
+   "original": "\"Basilicata\" La zona geografica delimitata comprende l’intero territorio amministrativo della Regione Basilicata, caratterizzato da tre grandi unità morfologiche e geologiche: l’Appennino, la Fossa Bradanica e l’Avampaese Apulo. L’orografia collinare del territorio di produzione e l’esposizione prevalente dei vigneti, orientati a ad est sud est, e localizzati in zone particolarmente vocate alla coltivazione della vite, concorrono a determinare un ambiente adeguatamente ventilato, luminoso, favorevole all'’espletamento di tutte le funzioni vegetali e produttive della pianta.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0531",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0531_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Cabernet Sauvignon",
+     "Negroamaro Precoce"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco",
+     "Negroamaro Precoce"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Basilicata con la specificazione del nome del vitigno"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

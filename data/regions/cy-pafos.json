@@ -1,0 +1,318 @@
+{
+ "id": "cy-pafos",
+ "name": {
+  "local": "Πάφος",
+  "translit": "Pafos"
+ },
+ "country": "CY",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-CY-A1618",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-CY-A1618 — Πάφος",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3222"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "omio",
+   "xynisteri",
+   "kypreiko-kokkino",
+   "ophtalmo",
+   "yiannoudhi",
+   "carignan-noir",
+   "alicante-henri-bouschet",
+   "welschriesling",
+   "trebbiano-nero",
+   "chardonnay-blanc",
+   "savagnin-blanc",
+   "agiorgitiko",
+   "riesling-weiss",
+   "altesse",
+   "gamay-noir",
+   "vertzami",
+   "cabernet-sauvignon",
+   "muscat-of-alexandria",
+   "maratheftico",
+   "pinot-blanc",
+   "flouriko",
+   "pinot-noir",
+   "cabernet-franc",
+   "semillon",
+   "merlot-noir",
+   "silvaner-gruen",
+   "morocanella",
+   "mueller-thurgau-weiss",
+   "spourtico",
+   "kanella",
+   "muscat-a-petits-grains-blancs",
+   "promara",
+   "palomino-fino",
+   "garnacha-tinta",
+   "monastrell",
+   "syrah",
+   "sultanina",
+   "mauro",
+   "assyrtiko",
+   "muscat-hamburg"
+  ],
+  "unresolved": [
+   {
+    "name": "ΕΓΙΑΤ",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "ΛΕΥΚΑΔΑ",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "ΟΦΘΑΛΜΟ",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "ΜΑΛΑΓΑ",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Cinsault Vrai",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: ΕΓΙΑΤ.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-CY-A1618",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-CY-A1618_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-CY-A1618",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-CY-A1618_sd0.txt."
+   }
+  ],
+  "principal": [
+   "palomino-fino",
+   "ophtalmo",
+   "monastrell",
+   "sultanina",
+   "xynisteri",
+   "sauvignon-blanc",
+   "semillon",
+   "merlot-noir",
+   "vertzami",
+   "alicante-henri-bouschet",
+   "garnacha-tinta",
+   "chardonnay-blanc",
+   "maratheftico",
+   "syrah",
+   "muscat-of-alexandria",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "carignan-noir",
+   "mauro"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-CY-A1618",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-CY-A1618_sd0.txt."
+  },
+  "principal_unresolved": [
+   "ΕΓΙΑΤ"
+  ],
+  "spec_names": {
+   "palomino-fino": "ΠΑΛΟΜΙΝΟ",
+   "ophtalmo": "ΟΦΘΑΛΜΟ",
+   "carignan-noir": "ΚΑΡΙΝΙΑΝ ΝΟΥΑΡ",
+   "sultanina": "ΣΟΥΛΤΑΝΙΝΑ",
+   "xynisteri": "ΞΥΝΙΣΤΕΡΙ",
+   "sauvignon-blanc": "ΣΟΒΙΝΙΟΝ",
+   "semillon": "ΣΕΜΙΓΙΟΝ",
+   "merlot-noir": "ΜΕΡΛΟ ΝΟΥΑΡ",
+   "alicante-henri-bouschet": "ΑΛΙΚΑΝΤΕ ΜΠΟΥΣΙ",
+   "garnacha-tinta": "ΚΡΕΝΑΣ ΝΟΥΑΡ",
+   "chardonnay-blanc": "ΣΙΑΡΤΟΝΕΥ",
+   "maratheftico": "ΜΑΡΑΘΕΥΤΙΚΟ",
+   "monastrell": "ΜΑΤΑΡΟ",
+   "syrah": "ΣΙΗΡΑΖ",
+   "cabernet-sauvignon": "ΚΑΠΕΡΝΕ ΣΩΒΙΝΙΟ",
+   "cabernet-franc": "ΚΑΠΕΡΝΕ ΦΡΑΝ",
+   "mauro": "ΝΤΟΠΙΟ ΜΑΥΡΟ",
+   "assyrtiko": "Asyrtiko",
+   "muscat-hamburg": "Black Muscat",
+   "muscat-a-petits-grains-blancs": "Moschato Samou",
+   "vertzami": "ΛΕΥΚΑΔΑ",
+   "muscat-of-alexandria": "ΜΑΛΑΓΑ"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/cy/cy-pafos.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   32.4245,
+   34.7768
+  ],
+  "bbox": [
+   32.27299,
+   34.69711,
+   32.76701,
+   35.10289
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (CY Kýpros). The demarcated area lies within them and can be smaller. The pin stands on Pafos, the town the district is named after.",
+  "sources": [
+   {
+    "url": "https://www.geonames.org/146214",
+    "title": "Paphos",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-CY-A1618",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-CY-A1618_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Pafos is the regional wine (PGI, topikos oinos) of the Paphos district. It covers still wine and wine from sun-dried grapes. Still reds need at least 11% natural alcohol, whites and rosés 10%, and the wine may be made in the district or one next to it.\n\nWhites smell of fruit and flowers. The aromas are clean and very intense, the body and finish medium, with good balance and a mineral touch. The 2001 to 2009 vintages averaged 13.1% alcohol, 2.5 g/l sugar, 118.2 mg/l total sulphur dioxide, 5.8 meq/l volatile acidity and 68.2 meq/l total acidity.\n\nReds are medium in colour and fruity, with balanced acidity and soft tannins. The 2000 to 2009 vintages averaged 13.1% alcohol, 2.6 g/l sugar, 66.8 mg/l total sulphur dioxide, 9.1 meq/l volatile acidity and 69 meq/l total acidity.\n\nWine from sun-dried grapes has aromas of medium intensity, a full body, good structure and complexity, pleasant acidity and a medium finish. The 2007 to 2009 vintages averaged 15% alcohol, 88.15 g/l sugar, 120 mg/l total sulphur dioxide, 12.5 meq/l volatile acidity and 79 meq/l total acidity.\n\nChardonnay, Riesling, Sauvignon Blanc and Sémillon may yield 11,000 kg/ha and other whites 14,000 kg/ha. Cabernet Franc, Cabernet Sauvignon, Merlot and Shiraz may yield 8,500 kg/ha and other reds 10,500 kg/ha. A vineyard may exceed its limit by up to 15%.",
+   "original": "Οίνος Αναλυτικά χαρακτηριστικά: 1. Σε ερυθρούς οίνους εσοδείας 2000 -2009: -κτηθείς αλκοολικός τίτλος: Μέσος όρος 13,1% vol -ανάγοντα σάκχαρα: Μέσος όρος 2,6 g/l -ολικό θειώδες οξύ: Μέσος όρος 66,8 mg/l -πτητική οξύτητα: Μέσος όρος 9,1 meq/l -ολική οξύτητα: Μέσος όρος 69 meq/l 2. Σε λευκούς οίνους εσοδείας 2001 -2009: -κτηθείς αλκοολικός τίτλος: Μέσος όρος 13,1% vol -ανάγοντα σάκχαρα: Μέσος όρος 2,5 g/l -ολικό θειώδες οξύ: Μέσος όρος 118,2 mg/l -πτητική οξύτητα: Μέσος όρος 5,8 meq/l -ολική οξύτητα: Μέσος όρος 68,2 meq/l Οργανοληπτικά χαρακτηριστικά: 1. Οι λευκοί οίνοι χαρακτηρίζονται από: -φρουτώδες αρώματα και αρώματα λουλουδιών, -καθαρότητα αρωμάτων, -μεγάλη αρωματική ένταση , -μέτριο σώμα και επίγευση, -καλή ισορροπία, -μεταλλικότητα 2. Οι ερυθροί οίνοι χαρακτηρίζονται από: -μέτρια χρωματική ένταση, -φρουτώδες αρωματικό χαρακτήρα, -ισορροπημένη οξύτητα, -μαλακές τανίνες, Οίνος από λιαστά σταφύλια Αναλυτικά χαρακτηριστικά: Σε οίνους εσοδείας 2007-2009: -κτηθείς αλκοολικός τίτλος: Μέσος όρος 15% vol -ανάγοντα σάκχαρα: Μέσος όρος 88,15 g/l -ολικό θειώδες οξύ: Μέσος όρος 120 mg/l -πτητική οξύτητα: Μέσος όρος 12,5 meq/l -ολική οξύτητα: Μέσος όρος 79 meq/l Οργανοληπτικά χαρακτηριστικά: Οι οίνοι εσοδείας 2007 -2009 χαρακτηρίζονται από: -αρώματα μέτριας έντασης -γεμάτο σώμα -καλή δομή και πολυπλοκότητα -ευχάριστη οξύτητα -μέτρια επίγευση",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-CY-A1618",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-CY-A1618_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The Paphos district covers 1,395 km² in the south-west of Cyprus, about 15% of the island, between the Limassol district to the east and Nicosia to the north-east.\n\nVineyards lie from 150 to 1,140 m on gentle ground, with average slopes of 0 to 30°, mainly on clay and limestone soils. Most vines on slopes face south.\n\nThe climate is Mediterranean, with hot, dry summers and mild winters. From 1991 to 2005 the mean was 18.7 °C, with 22.8 to 25.7 °C in summer on low ground and 11.8 to 13.6 °C in winter, 9.3 hours of sun a day and 390 mm of rain a year, most of it from December to March.\n\nMost grapes are native ones grown since ancient times, while international grapes rule on lower ground. Most vines are bushes, worked by machine, and some areas are fertilised and then watered. Vines must be at least 4 years old, with at least 168 plants per 1,000 m². The harvest usually goes into plastic baskets.",
+   "original": "Οίνος Λεπτομέρειες της γεωγραφικής περιοχής: 1. Φυσικοί παράγοντες: Η επαρχία Πάφου βρίσκεται στο νοτιοδυτικό τμήμα της Κύπρου και συνορεύει με την επαρχία Λεμεσού στα ανατολικά και με την επαρχία Λευκωσίας στα βορειανατολικά. Καλύπτει έκταση 1395 τετρ. χιλιομέτρων και αντιπροσωπεύει το 15% περίπου της συνολικής έκτασης της Κύπρου. Ανάγλυφο/ εδαφολογικά χαρακτηριστικά: ημιορεινό έως ορεινό εδαφικό ανάγλυφο, ήπιας φυσικής κλίσης σε υψόμετρα που κυμαίνονται από 150μ μέχρι 1140μ., με ο ο μέσΗ κλίσΗ από 0 έως 30 , με κυρίως αργιλώδη και ασβεστολιθικά εδάφη. Κλιματολογικά χαρακτηριστικά: Η Πάφος έχει μεσογειακό κλίμα, το οποίο το καλοκαίρι είναι ζεστό και ξηρό ενώ το χειμώνα ήπιο. Με βάση καταμετρήσεις την περίοδο 1991 – 2005, η μέση ημερήσια θερμοκρασία κυμαίνεται στους 18.7 βαθμούς Κελσίου. Η μέση ημερήσια θερμοκρασία κατά τη διάρκεια του καλοκαιριού κυμαίνεται, σε χαμηλά υψόμετρα, μεταξύ 22.8 και 25.7 βαθμών Κελσίου, ενώ το χειμώνα κυμαίνεται μεταξύ 11.8 και 13.6 βαθμών Κελσίου. Η μέση ημερήσια διάρκεια ηλιοφάνειας ανέρχεται στις 9.3 ώρες την ημέρα. Η μέση ετήσια βροχόπτωση κυμαίνεται στα 390mm. Οι μήνες Δεκέμβριος, Ιανουάριος, Φεβρουάριος και Μάρτιος παρουσιάζουν την πιο ψηλή βροχόπτωση ενώ οι υπόλοιποι μήνες παρουσιάζουν ελάχιστη ως μηδενική βροχόπτωση. 2. Ανθρωπογενείς παράγοντες: Η πλειονότητα των οινοποιήσιμων ποικιλιών αποτελούν γηγενείς ποικιλίες τις οποίες βρίσκουμε στην περιοχή από αρχαιοτάτων χρόνων, ενώ σε χαμηλότερα υψόμετρα κυριαρχούν οι διεθνείς ποικιλίες που αποτελούν τις επιλεχθείσες ποικιλίες από τους παραγωγούς. Οι μέγιστες αποδόσεις καθορίστηκαν από τους ιδίους τους παραγωγούς (αμπελοκαλλιεργητές και οινοποιούς) στη βάση εμπειρικών στοιχείων που συλλέχθηκαν διαχρονικά και θεσμοθετήθηκαν το 2004 μέσω εθνικών διαταγμάτων. Οι επιτρεπόμενες οινολογικές πρακτικές ορίζονται στην κοινοτική νομοθεσία, όμως παραδοσιακά εφαρμόζονται κατά κύριο λόγο οι πρακτικές που αφορούν την αυξομείωση της οξύτητας, την προσθήκη θειώδους και τη διαύγαση -σταθεροποίηση των οίνων. Οι παραγωγοί, βάση εμπειρικών στοιχείων, διαπίστωσαν ότι επιτυγχάνεται καλύτερη ωρίμανση των σταφυλιών με μεγαλύτερη σακχαροπεριεκτικότητα. Συνεπώς, καθιερώθηκαν και ακολούθως θεσμοθετήθηκαν ελάχιστα όρια φυσικών κατ’ όγκο αλκοολικών τίτλων. Ο τρόπος φύτευσης ποικίλει, ανάλογα με το έδαφος που βρίσκεται ο κάθε αμπελώνας. Σε αυτή την περιοχή συναντιούνται διάφοροι τρόποι φύτευσης κυρίως σε σχηματισμούς, που μας δίνουν οι διαφορετικές αποστάσεις μεταξύ των πρεμνών. Η διαμόρφωση των πρεμνών γίνεται κυρίως σε κύπελλο. Η καλλιέργεια γίνεται με μηχανικό τρόπο. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-CY-A1618",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-CY-A1618_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "ΕΓΙΑΤ",
+     "ΛΕΥΚΑΔΑ",
+     "ΟΦΘΑΛΜΟ",
+     "ΜΑΛΑΓΑ",
+     "Cinsault Vrai"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "ΕΓΙΑΤ"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Οίνος από λιαστά σταφύλια"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-01-26; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "11% vol. για ερυθρούς και 10% vol. για λευκούς και ερυθρωπούς",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10503",
+   "title": "Technical file PGI-CY-A1618",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

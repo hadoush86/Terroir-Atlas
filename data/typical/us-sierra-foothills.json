@@ -1,0 +1,103 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Amador",
+   "Calaveras",
+   "El Dorado",
+   "Mariposa",
+   "Nevada",
+   "Placer",
+   "Tuolumne",
+   "Yuba"
+  ],
+  "label": "Amador, Calaveras, El Dorado, Mariposa, Nevada, Placer, Tuolumne and Yuba counties"
+ },
+ "year": 2025,
+ "total_ha": 2637,
+ "grapes": [
+  {
+   "name": "Zinfandel",
+   "colour": "red",
+   "pct": 34.2,
+   "ha": 903,
+   "id": "primitivo"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 12.0,
+   "ha": 316,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 7.9,
+   "ha": 210,
+   "id": "syrah"
+  },
+  {
+   "name": "Barbera",
+   "colour": "red",
+   "pct": 5.4,
+   "ha": 143,
+   "id": "barbera-nera"
+  },
+  {
+   "name": "Petite Sirah",
+   "colour": "red",
+   "pct": 5.0,
+   "ha": 132,
+   "id": "durif"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 3.9,
+   "ha": 104,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 3.3,
+   "ha": 86,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Sangiovese",
+   "colour": "red",
+   "pct": 2.7,
+   "ha": 72,
+   "id": "sangiovese"
+  }
+ ],
+ "other_pct": 25.6,
+ "colours": {
+  "red": 88.0,
+  "white": 12.0
+ },
+ "note": "Share of wine-grape area planted in Amador, Calaveras, El Dorado, Mariposa, Nevada, Placer, Tuolumne and Yuba counties in 2025. Published per county, so this describes these counties as a whole, not only Sierra Foothills. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-sierra-foothills"
+}

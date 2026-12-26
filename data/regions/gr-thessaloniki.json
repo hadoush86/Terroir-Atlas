@@ -1,0 +1,187 @@
+{
+ "id": "gr-thessaloniki",
+ "name": {
+  "local": "Θεσσαλονίκη",
+  "translit": "Thessaloniki"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0126",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-04-28"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0126 — Θεσσαλονίκη",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5062"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "limnio",
+   "syrah",
+   "athiri-lefko-kotinis",
+   "cinsaut",
+   "trebbiano-toscano",
+   "malagouzia",
+   "viognier",
+   "dimyat",
+   "pamid",
+   "garnacha-tinta"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0126",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0126_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0126",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0126_sd0.txt."
+  },
+  "spec_names": {
+   "viognier": "Viogner",
+   "dimyat": "Zoumiatiko",
+   "pamid": "Pamidi",
+   "garnacha-tinta": "Grenache Rouge"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-thessaloniki.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   23.10082,
+   40.69401
+  ],
+  "bbox": [
+   22.49146,
+   40.35036,
+   23.76508,
+   41.00603
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR122 Thessaloniki). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0126",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0126_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry white, red and rosé wines.\n\nDry white: at least 11% alcohol and up to 9 g/L of sugar. Dry red: at least 12% alcohol.\n\nThe grapes must give a natural alcohol of 10 to 11%, depending on the wine. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 mg/L.\n\nThe white has a rich body, with acidity that keeps it fresh and balances its oiliness.",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος:10,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l): 200 * όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Χρώμα λευκοκίτρινο με πράσινες ανταύγειες, το οποίο σταδιακά με την ωρίμανση-παλαίωση μετατρέπεται σε χρυσοκίτρινο. Άρωμα μέτριας έως μεγάλης έντασης, με σύνθετο χαρακτήρα φρούτων και λουλουδιών, τυπικών των ποικιλιών από τις οποίες παράγεται και αναλόγως των ποσοστών της κάθε μίας. Με την ωρίμανση σε δρύινα βαρέλια εμφανίζονται νότες βουτύρου, μελιού και ξηρών καρπών. Πλούσιο σώμα. Οξύτητα που συνεισφέρει στη φρεσκάδα του χαρακτήρα και ισορροπεί τη λιπαρότητα. Επίγευση αρωματική, αντίστοιχου χαρακτήρα με αυτόν της μύτης, και με αρκετά μεγάλη διάρκεια. Οίνος Ερυθρός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 12.0% Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 12,0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος:11,0 % Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0126",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0126_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The zone follows the borders of the prefecture of Thessaloniki, from 50 m by the Thermaic Gulf, at Epanomi and Michaniona, up to 800 m on the slopes of Mount Vertiskos, at Ossa and Askos.\n\nBy the sea soils are mostly sandy and drain well. In the hills they are clay loam, and growers have mostly picked land with an even mix of sand, silt and clay, which holds back growth. The climate is Mediterranean with continental traits. The yearly mean is 16°C and rain averages 442.1 mm.\n\nThessaloniki has always been a meeting point of sea routes and roads, and wine is part of its well-known food. In 1987 the International Organisation of Vine and Wine named it an International City of Vine and Wine.",
+   "original": "Ιστορικός, πολιτιστικός,κοινωνικός και οικονομικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η πόλη και η ευρύτερη περιοχή της Θεσσαλονίκης, υπήρξε σταθμός συνάντησης θαλασσίων οδών και οδικών αρτηριών, κόμβος συναντήσεων και ανταλλαγών, με τα αποτελέσματα της ενσωμάτωσης των ποικίλων πολιτισμών να αντικατοπτρίζονται ακόμη και σήμερα σε κάθε έκφραση της καθημερινής ζωής και σαφώς στην ονομαστή γαστρονομία της. Το κρασί αποτελεί αναπόσπαστο κομμάτι των πολλαπλών γαστρονομικών παραδόσεών της, γεγονός το οποίο επιβεβαιώνεται και από την ανάδειξη της Θεσσαλονίκης σε Διεθνή Πόλη Αμπέλου και Οίνου, το 1987, από τον Διεθνή Οργανισμό Αμπέλου και Οίνου (O.I.V.). Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Η αμπελουργική ζώνη μέσα στην οποία μπορεί να παραχθεί ο ΠΓΕ Θεσσαλονίκη βρίσκεται στα διοικητικά όρια του Νομού Θεσσαλονίκης. Είναι αρκετά εκτεταμένη ζώνη αρχίζοντας από υψόμετρο 50 μέτρων με αμπελώνες στα παράλια του Θερμαϊκού κόλπου (Δήμος Θερμαϊκού: Επανομή, Μηχανιώνα) και φθάνοντας μέχρι τα 800 μέτρα με αμπελώνες που εκτείνονται στις πλαγιές του όρους Βερτίσκου (Δήμος Λαγκαδά: Όσσα, Ασκός). Τα εδάφη στις παραθαλάσσιες περιοχές είναι εν γένει αμμώδη με μικρό ποσοστό αργιλοπηλού, καλά στραγγιζόμενα. Στις ορεινές περιοχές είναι αργιλοπηλώδη και για τους αμπελώνες έχουν επιλεχθεί ως επί το πλείστον εδάφη με ισορροπημένη περιεκτικότητα σε άμμο, ίλη και άργιλο, ιδανικά για περιορισμένη φυτική ανάπτυξη. Το κλίμα της περιοχής είναι το τυπικό μεσογειακό κλίμα, αλλά εμπεριέχει και χαρακτηριστικά ηπειρωτικού με μέση ετήσια θερμοκρασία 16°C, και μέση ετήσια βροχόπτωση 442,1 mm. Λεπτομέρειες του προϊόντος: Ο συνδυασμός αυτών των κλιματικών συνθηκών, με την ποικιλία των εδαφών της περιοχής, τις καλλιεργούμενες ποικιλίες αμπέλου, τις εφαρμοζόμενες καλλιεργητικές φροντίδες της αμπέλου και τις οινοποιητικές τεχνικές, συμβάλουν στα ποιοτικά χαρακτηριστικά των οίνων Π.Γ.Ε. Θεσσαλονίκη Αιτιώδης αλληλεπίδραση: Η μοναδικότητα των οίνων ΠΓΕ Θεσσαλονίκη οφείλεται στα ιδιαίτερα χαρακτηριστικά της περιοχής (έδαφος , κλίμα, επίδραση των ανέμων κατά τη διάρκεια του καλοκαιριού) σε συνδυασμό με τις καλλιεργούμενες ποικιλίες και τις εφαρμοζόμενες καλλιεργητικές τεχνικές.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0126",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0126_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-04-28; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός | Οίνος λευκός ξηρός | Οίνος Ερυθρωπός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11441",
+   "title": "Single document PGI-GR-A0126",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

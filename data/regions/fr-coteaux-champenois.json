@@ -1,0 +1,188 @@
+{
+ "id": "fr-coteaux-champenois",
+ "name": {
+  "local": "Coteaux champenois"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A1364",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1976-03-29"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A1364 — Coteaux champenois",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2666"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-coteaux-champenois.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   4.53432,
+   48.11264
+  ],
+  "bbox": [
+   3.16103,
+   47.92348,
+   5.01232,
+   49.40772
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "arbane",
+   "chardonnay-blanc",
+   "meslier-petit",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-meunier",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "arbane": "Arbane",
+   "chardonnay-blanc": "Chardonnay",
+   "pinot-meunier": "Meunier",
+   "meslier-petit": "Petit Meslier",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A1364",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A1364_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 15500.0,
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/8193",
+    "title": "Cahier des charges (PDO-FR-A1364, eAmbrosia attachment 8193)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Coteaux Champenois covers still white, rosé and red wines. Natural alcohol is at least 9%, and total alcohol at most 13% if the must is enriched. Sugar (glucose and fructose) is at most 3 g/L, and bottled reds hold at most 0.4 g/L of malic acid. Limits for total acidity, volatile acidity and sulphur dioxide are those of EU law.\n\nThe wines often carry the name of the commune where the grapes were picked. Reds and rosés are light and fine, with a silky start and usually red fruit. Whites are crystalline, salty and mineral, and last well. Their natural acidity gives them life, and ageing adds roundness.",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles blanc, rosé et rouges. Les vins présentent un titre alcoométrique volumique naturel minimum de 9 %. Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 13 %. La fermentation malolactique est achevée pour les vins rouges. Au stade du conditionnement, les vins rouges présentent une teneur en acide malique inférieure ou égale à 0, 4 gramme par litre. Les vins présentent une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale à 3 grammes par litre. Les teneurs en acidité volatile, en acidité totale, anhydride sulfureux sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Ce sont des vins tranquilles rouges, blancs et rosés, souvent désignés par le nom de la commune de récolte des raisins. Les vins rouges et rosés sont tout en légèreté et en finesse, avec une attaque soyeuse en bouche et des arômes généralement de fruits rouges. La texture des vins blancs est cristalline, saline, avec une minéralité qui domine et génère une belle persistance. Son acidité naturelle lui confère une certaine vivacité. L’élevage apporte du « gras » au vin et participe à son équilibre gustatif.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1364",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1364_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The area and the marked-out plots are those of Champagne itself, in the north-east of France: the Aisne, Aube, Haute-Marne, Marne and Seine-et-Marne. The vines grow on the slopes of the great ridges of the eastern Paris Basin.\n\nThe Côte d'Île-de-France holds the Montagne de Reims, the Marne valley, the Côte des Blancs and the Côte du Sézannais. The Côte de Champagne holds the Vitryat and Montgueux. The Côte des Bar, in the Aube and Haute-Marne, is cut by many valleys.\n\nSlopes face east and south, and sometimes north. Hard limestone or chalk forms the ridge fronts. The slopes below are softer chalk, marl or sand, covered with debris from above. The vineyard is far north. The ocean brings steady rain and small contrasts between seasons, and the continent brings frost, sometimes destructive, and good summer sun.\n\nVines go back to antiquity and were well settled by the 9th century, thanks to monks. In the Middle Ages the wines were called “Vins de France”, because they came from the Paris Basin beside the royal lands. Until the 18th century Champagne made mostly red wine.",
+   "original": "Informations détaillées sur la zone géographique: a) Description des facteurs naturels contribuant au lien. La zone géographique correspond à celle de l’appellation d’origine contrôlée « Champagne ». Elle se situe au nord-est du territoire français, et s’étend sur des communes réparties sur les départements de l’Aisne, de l’Aube, de la Haute-Marne, de la Marne et de la Seine-et-Marne. Comme pour la zone géographique, les parcelles sélectionnées pour la récolte des raisins correspondent à celles délimitées pour l’appellation d’origine contrôlée « Champagne ». Elles s’inscrivent dans un paysage caractérisé par un vignoble de coteau reposant sur des cuestas de l’est du Bassin parisien, structures géomorphologiques imposantes : – la Côte d’Ile-de-France dans la Marne, ainsi que les versants des vallées associées, regroupant du nord au sud la Montagne de Reims, la vallée de la Marne (qui se prolonge dans le sud de l’Aisne et jusqu’en Seine-et-Marne), la Côte des Blancs et la Côte du Sézannais pour les secteurs les plus emblématiques ; – la Côte de Champagne avec le Vitryat marnais et le secteur aubois de Montgueux ; – la Côte des Bar, entrecoupée de multiples vallées, réunissant le Bar-sur-Aubois à l’est et le Bar-Séquanais à l’ouest, dans l’Aube et la Haute-Marne. Ce relief typique de cuesta, avec ses vallées adjacentes, présente des coteaux exposés à l’est et au sud, quelquefois au nord, comme pour la Montagne de Reims septentrionale et la rive gauche de la vallée de la Marne. Les fronts de côte sont constitués de couches dures de calcaire ou de craie. Les pentes des coteaux sont crayeuses, marneuses ou sableuses, plus tendres, déblayées par l’érosion puis recouvertes de produits de colluvionnement provenant des fronts de côte sus-jacents. Le vignoble se situe en zone septentrionale. Il est soumis à une double influence climatique : – océanique, apportant de l’eau en quantité régulière avec des contrastes thermiques peu marqués d’une saison à l’autre ; – continentale, responsable de gelées parfois destructrices et d’un ensoleillement favorable l’été. b) Description des facteurs humains contribuant au lien. Remontant à l’Antiquité, la vigne est bien établie en Champagne au IXe siècle, suite au développement de la viticulture monastique. Les vins sont alors connus au cours du Moyen Age sous la dénomination de « Vins de France » parce que produits dans le bassin parisien, en bordure du domaine royal. Jusqu’au XVIIIe siècle, la province de Champagne est avant tout productrice de vins rouges. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1364",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1364_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1976-03-29; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

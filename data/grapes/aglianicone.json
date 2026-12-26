@@ -1,0 +1,114 @@
+{
+ "id": "aglianicone",
+ "prime_name": "AGLIANICONE",
+ "display_name": "Aglianicone",
+ "vivc": 24148,
+ "berry_colour": "noir",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "(AN X IO) PE-11/47",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "AGLIANICO",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 121",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "AGLIANICO BASTARDO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "AGLIANICONE NERO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GLIANICONE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RUOPOLO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "ITALY",
+  "parents": [
+   "AGLIANICO"
+  ],
+  "pedigree_confirmed_by_markers": true,
+  "pedigree_as_given": null,
+  "breeder": null,
+  "year_crossed": null,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=24148",
+    "title": "VIVC passport 24148 — AGLIANICONE",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-11",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=24148",
+   "title": "VIVC passport 24148 — AGLIANICONE",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-11",
+   "tier": "scholarly"
+  }
+ ],
+ "regions": [
+  "it-basilicata",
+  "it-benevento",
+  "it-campania",
+  "it-castel-san-lorenzo",
+  "it-colli-di-salerno",
+  "it-daunia",
+  "it-dugenta",
+  "it-epomeo",
+  "it-murgia",
+  "it-paestum",
+  "it-pompeiano",
+  "it-puglia",
+  "it-salento",
+  "it-tarantino",
+  "it-terre-del-volturno",
+  "it-valle-d-itria"
+ ],
+ "inclusion": {
+  "reasons": [
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

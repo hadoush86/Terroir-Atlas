@@ -1,0 +1,219 @@
+{
+ "id": "fr-muscadet-coteaux-de-la-loire",
+ "name": {
+  "local": "Muscadet Coteaux de la Loire"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0495",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1c85e139-c8cd-4ce4-aa5e-22fc6f165a6d/telechargement",
+     "title": "Cahier des charges: Muscadet Coteaux de la Loire (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC recognised by the decree of 14 November 1936."
+  },
+  "governing_body": "Fédération des Vins de Nantes",
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin sur lie, Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges approved by the arrêté of 26 November 2025 (JORF 29 November 2025)",
+   "year": 2025,
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1c85e139-c8cd-4ce4-aa5e-22fc6f165a6d/telechargement",
+     "title": "Cahier des charges: Muscadet Coteaux de la Loire (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0495 — Muscadet Coteaux de la Loire",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2504"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-muscadet-coteaux-de-la-loire.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -1.2201,
+   47.33874
+  ],
+  "bbox": [
+   -1.52489,
+   47.21235,
+   -0.99382,
+   47.42718
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "melon"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "melon": "Melon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0495",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0495_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 66.0,
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 66.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1c85e139-c8cd-4ce4-aa5e-22fc6f165a6d/telechargement",
+    "title": "Cahier des charges: Muscadet Coteaux de la Loire (arrêté of 26 November 2025)",
+    "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-22",
+    "tier": "official",
+    "note": "Version of 2025; later amendments may change these figures."
+   },
+   "note": "All the wines stay on their fine lees until at least 1 March after the harvest. “Sur lie” wines spend no more than one summer in tank or barrel and are bottled between 1 March after the harvest and 30 June of the second year after it.",
+   "min_planting_density_vines_ha": 5000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Muscadet Coteaux de la Loire is a still, dry white wine. Its aromas are delicate, often floral, sometimes with a mineral note, and freshness leads the balance on the palate. Longer ageing can make it richer and help it keep well. It is bottled with care, to keep and bring out its aromas.\n\nWines labelled “sur lie” (aged on their lees) are usually rounder on the palate, with a more complex nose. They can have a slight prickle, from carbon dioxide left over from fermentation.\n\nAnalysis: fermentable sugar (glucose and fructose) is at most 3 g/L, and total alcohol after enrichment at most 12% vol.",
+   "original": "Les vins de l’appellation d’origine contrôlée « Muscadet Coteaux de la Loire » sont blancs, secs et tranquilles. Ils présentent des arômes délicats, souvent à dominante florale, avec parfois quelques notes minérales, ainsi qu’un équilibre gustatif globalement orienté vers la fraîcheur. Un élevage prolongé peut leur conférer davantage de richesse en bouche et une bonne aptitude au vieillissement. Ils sont soigneusement conditionnés en bouteilles pour préserver et amplifier l’expression de leur richesse aromatique.\n\nLes vins bénéficiant de la mention « sur lie » présentent généralement un équilibre en bouche orienté davantage vers la rondeur, un bouquet olfactif plus complexe et ils peuvent présenter un léger perlant dû au gaz carbonique résiduel formé lors de la fermentation alcoolique. […]\n\nLes vins présentent, après fermentation une teneur maximale en sucres fermentescibles (glucose et fructose) de 3 grammes par litre. […] Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12 %.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1c85e139-c8cd-4ce4-aa5e-22fc6f165a6d/telechargement",
+     "title": "Cahier des charges: Muscadet Coteaux de la Loire (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Published in the Bulletin officiel on 11 December 2025. Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Most of the vines stand on the old slopes of the Loire itself. Some lie a little way from the river, on the sides of its tributaries, mainly the Divatte, the Èvre and the Erdre. The relief is marked, with slopes regularly between 5% and 10%. The area lies east of Nantes, in parts of the Loire-Atlantique and Maine-et-Loire, and is the easternmost part of Muscadet.\n\nThe oceanic climate is especially mild. The river runs from north-east to south-west, in line with the main winds, and lets sea breezes reach far inland. Less rain falls beside the Loire than on the plateaus a few kilometres away, so summers are sunny for this latitude.\n\nBelow lie rocks changed by heat and pressure, above all mica schist, with more gneiss in the west and more schist in the east. They carry very shallow brown soils with a lot of sand and stones, which drain well and warm up quickly in spring.",
+   "original": "Le vignoble de l’appellation d’origine contrôlée « Muscadet Coteaux de la Loire » est essentiellement implanté sur les coteaux primaires de la Loire, ou s’éloigne parfois légèrement du fleuve pour occuper les versants de ses affluents, dont les principaux sont la Divatte, l’Èvre et l’Erdre. La zone géographique est caractérisée par un relief accentué, avec des pentes régulièrement comprises entre 5 % et 10 %. Elle se situe à l’est de la ville de Nantes et constitue la partie la plus orientale de la zone géographique plus large de l’appellation d’origine contrôlée « Muscadet ». Elle s’étend sur une partie des départements de la Loire-Atlantique et de Maine-et-Loire. […]\n\nLa zone géographique bénéficie d’un climat océanique particulièrement doux et tempéré. […] La pénétration des brises océaniques est facilitée par l’orientation sud-ouest / nord-est du cours du fleuve, qui coïncide avec l’axe des vents dominants. Pour ces mêmes raisons, les précipitations sont sensiblement plus faibles sur les bords de la Loire que sur les plateaux situés à quelques kilomètres. Par conséquent, l’ensoleillement estival est important pour cette latitude […]\n\nLe sous-sol de la zone géographique est composé essentiellement de roches métamorphiques, surtout des micaschistes, avec davantage de gneiss à l’ouest et de schistes à l’est. Ces roches, le plus souvent désagrégées ou peu altérées, portent des sols bruns particulièrement superficiels constitués d’une forte proportion d’éléments grossiers, sables ou cailloux. Naturellement bien drainés, ces sols se réchauffent rapidement au printemps.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1c85e139-c8cd-4ce4-aa5e-22fc6f165a6d/telechargement",
+     "title": "Cahier des charges: Muscadet Coteaux de la Loire (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Published in the Bulletin officiel on 11 December 2025. Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "history": {
+  "text": "Vines have grown at Nantes since the first centuries of our era, and spread along the Loire and its tributaries in the Middle Ages. Abbey records of the 11th and 12th centuries mention them on the slopes of Varades, Oudon, Ancenis and Saint-Florent-le-Vieil. A real trade began in the 16th century, to supply the Dutch merchants of Nantes. Melon settled in the region then, and was called Muscadet by the middle of the 17th century. The port of Ancenis shipped the wines to Nantes, and being grown downstream of the customs barrier they were taxed less than wines from further up the river. After phylloxera the vineyard was replanted in rows. In 2023 it covered about 95 hectares, worked by some 24 growers, and most of the wine was labelled “sur lie”.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "AOC Muscadet Coteaux de la Loire"
+   },
+   {
+    "year": 1977,
+    "event": "The rules for “sur lie” are set"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1c85e139-c8cd-4ce4-aa5e-22fc6f165a6d/telechargement",
+    "title": "Cahier des charges: Muscadet Coteaux de la Loire (arrêté of 26 November 2025)",
+    "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

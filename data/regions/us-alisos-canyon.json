@@ -1,0 +1,146 @@
+{
+ "id": "us-alisos-canyon",
+ "name": {
+  "local": "Alisos Canyon",
+  "en": "Alisos Canyon"
+ },
+ "country": "US",
+ "parent": "us-central-coast",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.270",
+  "status": "registered",
+  "year_created": {
+   "value": 2020,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.270",
+     "title": "27 CFR § 9.270 Alisos Canyon",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2020-07-28."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.270",
+   "title": "27 CFR § 9.270 Alisos Canyon",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-alisos-canyon.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -120.20165,
+   34.75219
+  ],
+  "bbox": [
+   -120.24401,
+   34.73396,
+   -120.15358,
+   34.76716
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "Boundary. The Alisos Canyon viticultural area is located in Santa Barbara County, California. The boundary of the Alisos Canyon viticultural area is as described below:\n\n(1) The beginning point is on the Foxen Canyon map at an unnamed hilltop with a marked elevation of 1,137 feet, located west of the Cañada de los Coches in the La Laguna Grant. From the beginning point, proceed east in a straight line for 3.71 miles to the intersection of two unnamed, unimproved roads north of Rancho San Juan; then\n\n(2) Proceed east-southeast in a straight line for approximately 1.2 miles to an unnamed hilltop with a marked elevation of 1,424 feet in the La Laguna Grant; then\n\n(3) Proceed southwest in a straight line for approximately 1.7 miles, crossing onto the Zaca Creek map, to a point designated “Oil,” adjacent to the north fork of San Antonio Creek and the intersection of three unnamed light-duty roads in the Cañada del Comasa, La Laguna Grant; then\n\n(4) Proceed west-southwest in a straight line for approximately 1.56 miles to the intersection of the north fork of San Antonio Creek and the 800-foot elevation contour in the Cañada del Comasa, La Laguna Grant; then\n\n(5) Proceed west in a straight line 1.95 miles to an unnamed rectangular structure northeast of the terminus of an unnamed, unimproved road north of U.S. Highway 101 and BM 684 in the La Laguna Grant; then\n\n(6) Proceed northwesterly in a straight line 0.32 mile to the intersection of Alisos Canyon Road and an unnamed, unimproved road east of the Cañada de los Coches in the La Laguna Grant; then\n\n(7) Proceed north-northwest in a straight line for 1.68 miles, crossing onto the Foxen Canyon map, to an unnamed hilltop with a marked elevation of 997 feet in the La Laguna Grant; then\n\n(8) Proceed northeast in a straight line for 0.5 mile to return to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.270",
+     "title": "27 CFR § 9.270 Alisos Canyon",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

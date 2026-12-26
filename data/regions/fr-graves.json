@@ -1,0 +1,384 @@
+{
+ "id": "fr-graves",
+ "name": {
+  "local": "Graves"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A1012",
+  "status": "registered",
+  "year_created": {
+   "value": 1937,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-58781a8e-a41e-41df-a9eb-4b9ca4353e75/telechargement",
+     "title": "Cahier des charges: Graves, order of 19 September 2025 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "The protected name was created by a decree of 4 March 1937."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges set by an order of 19 September 2025",
+   "year": 2025,
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-58781a8e-a41e-41df-a9eb-4b9ca4353e75/telechargement",
+     "title": "Cahier des charges: Graves, order of 19 September 2025 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "Published in the official bulletin of the French Ministry of Agriculture; checked on 24 December 2026."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A1012 — Graves",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1613"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-graves.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.53051,
+   44.69907
+  ],
+  "bbox": [
+   -0.68155,
+   44.48519,
+   -0.17865,
+   44.82984
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "cot",
+   "merlot-noir",
+   "muscadelle",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "semillon",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "The reds balance Cabernet Sauvignon and Merlot; the whites are built on Sémillon. The rule book describes this; it is not a rule.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "muscadelle": "Muscadelle",
+   "verdot-petit": "Petit Verdot",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris",
+   "semillon": "Semillon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-58781a8e-a41e-41df-a9eb-4b9ca4353e75/telechargement",
+   "title": "Cahier des charges: Graves, order of 19 September 2025 (in French)",
+   "publisher": "French Ministry of Agriculture, Bulletin officiel",
+   "accessed": "2026-12-24",
+   "tier": "official"
+  },
+  "roles": [
+   {
+    "wine": "rouge",
+    "wine_en": "red",
+    "accessory": [],
+    "other": [
+     {
+      "name": "Cabernet Sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     },
+     {
+      "name": "Cabernet Franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Petit Verdot",
+      "id": "verdot-petit"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Carmenère",
+      "id": "carmenere"
+     }
+    ]
+   },
+   {
+    "wine": "blanc",
+    "wine_en": "white",
+    "accessory": [],
+    "other": [
+     {
+      "name": "Semillon",
+      "id": "semillon"
+     },
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     },
+     {
+      "name": "Sauvignon Gris",
+      "id": "sauvignon-gris"
+     },
+     {
+      "name": "Muscadelle",
+      "id": "muscadelle"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [],
+  "roles_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-58781a8e-a41e-41df-a9eb-4b9ca4353e75/telechargement",
+   "title": "Cahier des charges: Graves, order of 19 September 2025 (in French)",
+   "publisher": "French Ministry of Agriculture, Bulletin officiel",
+   "accessed": "2026-12-24",
+   "tier": "official"
+  },
+  "roles_version": "19 September 2025",
+  "principal": [
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "semillon"
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 68.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "min_alcohol": "11% for reds, 10.5% for dry whites, 13.5% for sweet whites (at least 12% of it actual alcohol)",
+   "yields": [
+    {
+     "wine": "rouge",
+     "wine_en": "red",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 65.0
+    },
+    {
+     "wine": "blanc sec",
+     "wine_en": "dry white",
+     "base_hl_ha": 58.0,
+     "ceiling_hl_ha": 68.0
+    },
+    {
+     "wine": "blanc avec sucres résiduels",
+     "wine_en": "sweet white",
+     "base_hl_ha": 40.0,
+     "ceiling_hl_ha": 48.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-58781a8e-a41e-41df-a9eb-4b9ca4353e75/telechargement",
+    "title": "Cahier des charges: Graves, order of 19 September 2025 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
+    "tier": "official",
+    "note": "Version of 19 September 2025."
+   },
+   "must_weight": [
+    {
+     "term": "Red: minimum grape sugar",
+     "value": 180,
+     "unit": "g/L sugar"
+    },
+    {
+     "term": "Sweet white: minimum grape sugar",
+     "value": 221,
+     "unit": "g/L sugar"
+    }
+   ],
+   "ageing": [
+    {
+     "term": "Red",
+     "rule": "Aged at least until 15 April of the year after the harvest, and sold from 1 May"
+    },
+    {
+     "term": "Sweet white",
+     "rule": "Aged at least until 15 January of the year after the harvest, and sold from 31 January"
+    }
+   ],
+   "note": "At least 5,000 vines per hectare. Watering the vines is allowed only in a lasting drought. That applies to reds and dry whites. Sweet whites hold more than 34 g/L of sugar. Their labels may say Graves Supérieures until the harvest of 2028."
+  },
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-58781a8e-a41e-41df-a9eb-4b9ca4353e75/telechargement",
+    "title": "Cahier des charges: Graves, order of 19 September 2025 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Graves covers still wines: red, dry white and sweet white. Reds have at least 11% natural alcohol, and total alcohol at most 13.5% if the must is enriched. They must go through malolactic fermentation, and every lot sold holds at most 0.30 g/L of malic acid.\n\nDry whites have at least 10.5% natural alcohol, and total alcohol at most 13% if the must is enriched. They hold less than 4 g/L of sugar.\n\nSweet whites come from overripe grapes. They have at least 13.5% natural alcohol and hold more than 34 g/L of sugar. They are round, full and golden, with candied fruit, and are good young or after a few years.\n\nReds are elegant and structured, with red fruit, spice and toast when young. They are usually at their best at 5 to 10 years. Dry whites are elegant and fleshy, with flowers and citrus.",
+   "original": "Caractéristiques analytiques L’appellation d’origine contrôlée « Graves » est réservée aux vins tranquilles rouges et blancs secs. Les vins rouges présentent un titre alcoométrique volumique naturel minimum de 11 %.et ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13, 5 %. La fermentation malo-lactique est obligatoire pour les vins rouges. Tout lot de vin rouge commercialisé (en vrac) ou conditionné présente une teneur en acide malique inférieure ou égale à 0,30 gramme par litre. Les vins blancs secs présentent un titre alcoométrique volumique naturel minimum de 10, 5 % et ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-58781a8e-a41e-41df-a9eb-4b9ca4353e75/telechargement",
+     "title": "Cahier des charges: Graves, order of 19 September 2025 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "Figures in the English that changed were put right from this version. The French shown is from the older EU document below."
+    },
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1012",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1012_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true,
+   "original_older": "This older text knows only red and dry white Graves. The rule book in force, set by an order of 19 September 2025, also has sweet white."
+  },
+  "link": {
+   "text": "Graves and Graves Supérieures share one area: a strip about 10 km wide on the left bank of the Garonne, from the north of Bordeaux to the south-east of Langon, around the enclave of Sauternes and Barsac. It covers 42 communes of the Gironde.\n\nThe name says what the ground is: pebbles, stones and gravel, with sand, silt and clay. Below there is limestone in places, but mostly pure sand, clay or “alios”, sand bound together by iron.\n\nThe gravel comes from the long history of the Garonne. In the ice ages the glaciers of the Pyrenees broke up rock, and rivers rolled it down to Bordeaux. What remains are gravel mounds of every size. They let water through fast, their slopes shed the rest, and many small streams carry it off. So the vines get a closely rationed supply.\n\nThe pine forest to the west shelters the vines and evens out the temperature. The Garonne nearby brings air that limits great heat and damp, and the ocean softens spring frost. On the gentle slopes, pale polished stones reflect light onto the grapes.",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien : La zone géographique des appellations d’origine contrôlées « Graves » et « Graves supérieures » forme une bande d’environ dix kilomètres de largeur sur la rive gauche de la Garonne, du nord de Bordeaux au sud-est de Langon, en contournant l’enclave des appellations d’origine contrôlées « Sauternes » et « Barsac ». Comme les noms de ces appellations d’origine contrôlées l'indiquent, le territoire des « Graves » est constitué de galets, cailloux, graviers plus ou moins grossiers, de sables mêlés à des limons et argiles, reposant par endroit sur des calcaires mais généralement sur du sable pur ou de l'alios (sables agrégés contenant des particules de fer) ou des argiles. Il s’étend sur 43 communes du département de la Gironde, Les sols des « Graves » sont issus d'une histoire géologique longue et complexe, étroitement liée à la naissance de la Garonne, aux modifications de son tracé et aux épisodes glaciaires successifs de l’ère quaternaire. Au cours de ces périodes, les glaciers pyrénéens érodent leurs vallées et préparent les stocks rocheux que les rivières rouleront ensuite jusqu’à la région bordelaise. De ces dépôts successifs ne restent plus que des reliques sous la forme de croupes de graves de toutes dimensions et de tous types. Les sols qui depuis s'y sont formés ont en commun une grande perméabilité due à leur richesse en graviers et galets. S'ils ne sont pas les seuls sols très qualitatifs des « Graves », ils en constituent l'ossature et l'image même de l'excellence. Leurs pentes, en favorisant l'écoulement des eaux sont garantes d'un parfait assainissement superficiel. Ce drainage est par ailleurs renforcé par un réseau hydrographique important de petits cours d’eau, affluents de la Garonne. Ce sont des sols où l'alimentation hydrique de la vigne est très fortement régulée. Protégé des intempéries à l'ouest par la forêt de pins jouant un rôle thermorégulateur important, des grosses chaleurs et des excès d'humidité par une aération et une ventilation naturelle dues à la proximité de la Garonne, bénéficiant des influences océaniques modératrices sur le gel de printemps, le vignoble des « Graves » jouit d'un climat particulier et propice. Les paysages viticoles des Graves, constitués de pentes douces où les cailloux clairs et polis réfléchissent la lumière sur les raisins, s’inscrivent entre fleuve et forêts de pins. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-58781a8e-a41e-41df-a9eb-4b9ca4353e75/telechargement",
+     "title": "Cahier des charges: Graves, order of 19 September 2025 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "Figures in the English that changed were put right from this version. The French shown is from the older EU document below."
+    },
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1012",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1012_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true,
+   "original_older": true
+  }
+ },
+ "gaps": {
+  "items": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Finds of wine jars date the first vines to about the year 40. In the Middle Ages vines grew inside the city of Bordeaux and around it. The marriage of Eleanor of Aquitaine to the future king of England in 1152 brought wealth. From the 16th to the 18th century “vins de Graves” meant the best wine of Bordeaux. The name became protected in 1937. The sweet whites were long sold as Graves Supérieures; the rule book of 2025 covers them under Graves.",
+  "key_dates": [
+   {
+    "year": 1152,
+    "event": "Eleanor of Aquitaine marries the future king of England"
+   },
+   {
+    "year": 1937,
+    "event": "The AOC is created (4 March)"
+   },
+   {
+    "year": 2025,
+    "event": "The rule book in force covers the sweet white wines too (19 September)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-58781a8e-a41e-41df-a9eb-4b9ca4353e75/telechargement",
+    "title": "Cahier des charges: Graves, order of 19 September 2025 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.bordeaux.com/en/designations/graves-sauternes/graves/",
+    "title": "Graves",
+    "publisher": "Conseil Interprofessionnel du Vin de Bordeaux (bordeaux.com)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "id": "nl-zeeland",
+ "name": {
+  "local": "Zeeland"
+ },
+ "country": "NL",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-NL-A0963",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-NL-A0963 — Zeeland",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5517"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nl/nl-zeeland.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   3.77471,
+   51.30895
+  ],
+  "bbox": [
+   3.36284,
+   51.20276,
+   4.27956,
+   51.7733
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (NL34 Zeeland). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-NL-A0963",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-NL-A0963_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Zeeland is the regional wine (PGI, landwijn) of the Dutch province on the south-west coast. The whites have fresh acidity and plenty of fruit, with green aromas too. The reds are full and fruity, led by red fruit. The minimum alcohol is 6.5%.\n\nIt can be a still wine, a sparkling or quality sparkling wine, or a semi-sparkling wine with natural or added gas.\n\nThe yield may reach 100 hl/ha for white grapes and 85 hl/ha for red. The permitted grapes are those on the national list in the Dutch wine regulation of 2009.",
+   "original": "Analytische kenmerken: De wijnen hebben een minimaal alcohol gehalte van 6,5% Vol Organoleptische kenmerken: De witte wijnen hebben frisse zuren, zijn vol fruitig met ook groene aromas. De rode wijnen worden gekenmerkt door rood fruit en zijn vol fruitig.",
+   "lang": "nl",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-NL-A0963",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-NL-A0963_sd0.txt. Summed up in English for this atlas from the official Dutch text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The land is mainly clay and sand left by the sea, often with peat beneath. Along the coast run sand dunes, usually with a strip behind them where sea sand is mixed with clay or peat, known locally as geestgrond.\n\nZeeland is the sunniest and mildest of the twelve provinces by the figures in their official files: 1,739 hours of sun a year, measured at Vlissingen and Wilhelminadorp, and a mean of 10.6 °C. Summer averages 17.1 °C and rainfall 825 mm a year. September days are only 7.5 °C warmer than the nights.\n\nThe official text ties this climate to the permitted yield and to a ripeness that gives fresh, fruity whites with some green notes and reds with red fruit.",
+   "original": "Gegevens over het geografische gebied: Voornamelijk holecene zeeklei-en zeezandafzettingen, vaak op een veenondergrond Langs de kust duin (zand) afzettingen met daarbinnen veelal een strook zeezand vermengd met klei of veen (zgn. geestgronden) Het klimaat wordt gekenmerkt door: Een gemiddelde neerslag is 825 MM / jaar 1739 Zonne-uren (Vlissingen en Wilhelminadorp) ) / jaar Een gemiddelde temperatuur van 10,6 C voor een jaar, en in de zomer 17,1 C Een verschil tussen de dag en nacht temperatuur in september van 7,5 C Gegevens van het product: De witte wijnen hebben frisse zuren, zijn vol fruitig met ook groene aromas. De rode wijnen worden gekenmerkt door rood fruit en zijn vol fruitig. Causaal verband: Het klimaat maakt het mogelijk om tot de vermelde opbrengst, en een rijpheid te komen, die tot uiting komt in een frisse vol fruitige wijn met ook groene tonen, en rood fruit voor de rode wijn.",
+   "lang": "nl",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-NL-A0963",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-NL-A0963_sd0.txt. Summed up in English for this atlas from the official Dutch text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "The single document leaves its grape list empty and refers to the Dutch national wine rules for the full list, which are not in the sources loaded so far."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "De witte wijnen hebben frisse zuren, zijn vol fruitig met ook groene aromas. / De rode wijnen worden gekenmerkt door rood fruit en zijn vol",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11209",
+   "title": "Technical file PGI-NL-A0963",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

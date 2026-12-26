@@ -1,0 +1,318 @@
+{
+ "id": "fr-luberon",
+ "name": {
+  "local": "Luberon"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0920",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-16",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1378 of 25 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2942",
+     "title": "Cahier des charges (PDO-FR-A0920, eAmbrosia attachment 2942)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0920 — Luberon",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 184"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-luberon.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.53993,
+   43.70322
+  ],
+  "bbox": [
+   5.08248,
+   43.66869,
+   5.74223,
+   43.88325
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "bourboulenc",
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "garnacha-blanca",
+   "garnacha-tinta",
+   "marsanne",
+   "marselan",
+   "monastrell",
+   "roussanne",
+   "syrah",
+   "trebbiano-toscano",
+   "vermentino",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "bourboulenc": "Bourboulenc",
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-tinta": "Grenache",
+   "marsanne": "Marsanne",
+   "marselan": "Marselan",
+   "monastrell": "Mourvèdre",
+   "roussanne": "Roussanne",
+   "syrah": "Syrah",
+   "trebbiano-toscano": "Ugni Blanc",
+   "vermentino": "Vermentino",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ]
+   },
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "marselan"
+  ],
+  "roles_version": "25 octobre 2011",
+  "proportion_rules": {
+   "text": "The shares are checked for each colour over all the plots of the estate that make this wine. White wines: Ugni Blanc makes up at most 50% of the vineyard and Viognier at most 10%.\n\nRed and rosé wines: Grenache and Syrah must both be planted. Together they make up at least 60%, and Syrah alone at least 20%. Cinsaut and Carignan are limited to 20% each, and Marselan to 10%. White grapes together make up at most 10% for reds and 20% for rosés. For rosés, Viognier makes up at most 10%.",
+   "lang": "fr",
+   "original": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation affectée à la production du vin de l'appellation d'origine contrôlée. a) - Vins blancs : - La proportion du cépage ugni blanc B est inférieure ou égale à 50 % de l'encépagement ; - La proportion du cépage viognier B est inférieure ou égale à 10 % de l'encépagement. b) - Vins rouges et vins rosés : - Les 2 cépages grenache N et syrah N sont obligatoirement présents dans l'encépagement. - La proportion des cépages grenache N et syrah N est supérieure ou égale à 60 % de l'encépagement ; - La proportion du cépage syrah N est supérieure ou égale à 20 % de l'encépagement ; - La proportion du cépage cinsaut N est inférieure ou égale à 20 % de l'encépagement ; - La proportion du cépage carignan N est inférieure ou égale à 20 % de l'encépagement ; - La proportion du cépage marselan N est inférieure ou égale à 10 % de l'encépagement ; - La proportion de l'ensemble des cépages blancs est inférieure ou égale à 10 % de l'encépagement pour les vins rouges ; - La proportion de l'ensemble des cépages blancs est inférieure ou égale à 20 % de l'encépagement pour les vins rosés ; - La proportion du cépage viognier B est inférieure ou égale à 10 % de l'encépagement, pour les vins rosés.",
+   "translated_by": "editorial"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2942",
+   "title": "Cahier des charges (PDO-FR-A0920, eAmbrosia attachment 2942)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0920",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0920_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 66.0,
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2942",
+    "title": "Cahier des charges (PDO-FR-A0920, eAmbrosia attachment 2942)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Luberon: still red, rosé and white wines. Natural alcohol is at least 11.5% for whites and rosés and 12% for reds. Reds hold less than 0.4 g/L of malic acid when bottled.\n\nFermentable sugar (glucose and fructose), maximum when sold in bulk: 4 g/L in whites and rosés, 3 g/L in reds with up to 14% natural alcohol, 4 g/L in stronger reds.\n\nAt the same stage, volatile acidity is at most 15.3 milliequivalents per litre. Total sulphur dioxide is at most 175 mg/L in whites and rosés and 150 mg/L in reds.\n\nA second table sets the figures for bottling; our copy of the text stops there.",
+   "original": "Caractéristiques analytiques L'appellation d'origine « Luberon » est réservée aux vins tranquilles rouges, rosés et blancs. Les vins présentent un titre alcoométrique volumique naturel minimum de : -11,5 % pour les vins blancs et rosés ; -12 % pour les vins rouges. Pour les vins rouges, la teneur en acide malique est inférieure à 0,4 gramme par litre, au stade du conditionnement. -Au stade de la transaction en vrac ou de la retiraison, les vins répondent aux normes analytiques suivantes : [table of figures left out] …",
+   "lang": "fr",
+   "machine_translated": true,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0920",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0920_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "translated_by": "editorial"
+  },
+  "link": {
+   "text": "The area surrounds the Luberon, a limestone massif 55 kilometres long and 18 wide that runs from Cavaillon to Manosque. Its highest point, the Mourre Nègre, reaches 1,125 metres.\n\nIt covers 36 communes of the Vaucluse. The Coulon (or Calavon) valley, beside the Ventoux appellation, is its northern limit, and the Durance valley its southern one. Vines grow on the mountainsides and hills, on both the north and the south side of the Luberon.\n\nThe climate is Mediterranean with some Alpine influence: cold air in winter, sudden heat in summer, and a wide gap between day and night. The massif softens the Mistral all year. The two sides differ little: the yearly average is 12.9°C at Apt, in the north, and 13.1°C at Cucuron, in the south. With more than 2,600 hours a year, this is one of the sunniest places in France.\n\nSoils are mostly stony: old terraces, frost-broken rubble, scree, sand on molasse, and plateaus of pebbles and clay. Nearly all of them take in stones fallen from the hard limestone above.",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique forme une unité remarquable autour du massif calcaire du Luberon. De forme oblongue, cette masse montagneuse s’étend de Cavaillon, à l’ouest, jusqu’à Manosque, à l’est, sur 55 kilomètres de long et 18 kilomètres de large et culmine, au Mourre Nègre, à 1125 mètres d’altitude. Cette zone, inscrite à l’intérieur de l’ensemble des vignobles de la Vallée du Rhône, est limitée, au nord, par la vallée du Coulon/Calavon (vallée d’Apt), limitrophe de l’appellation d’origine contrôlée « Ventoux », au sud, par la vallée de la Durance (Cavaillon Pertuis), et est bordée, à l’est, par le début des Alpes de Haute Provence et, à l’ouest, par la plaine du Vaucluse. La zone géographique couvre ainsi le territoire de 36 communes du département du Vaucluse, réparties autour de ce massif, à flanc de montagne et sur les reliefs collinaires, des versants sud des Monts du Vaucluse aux versants nord et sud du Luberon. Le climat, méditerranéen, se caractérise, d’une part, par des influences alpines à l’origine de courant froid en hiver et l’arrivée brusque de fortes chaleurs en été et, d’autre part, par des amplitudes thermiques quotidiennes importantes. Le massif du Luberon atténue l’influence du Mistral tout au long de l’année. A l’intérieur de la zone géographique, la comparaison de moyennes sur de nombreuses années démontre les faibles écarts de température moyenne annuelle entre le versant nord (12,9°C à Apt) et le versant méridional du Luberon (13,1°C à Cucuron). L’ensoleillement est remarquable, parmi les plus importants de France, avec plus de 2600 heures de soleil par an. Les sols les plus caractéristiques appartiennent à cinq types favorables à la qualité des produits : -les sols caillouteux des terrasses anciennes ; -les sols à pierrailles du glacis cryoclastique ; -les sols d’éboulis ; -les sols sableux sur molasse miocène ; -les conglomérats de plateaux formés de galets et d’argile. La quasi-totalité de ces sols est fortement influencée par la présence des massifs de calcaires urgoniens durs et compacts qui fournissent d’importantes réserves d’éboulis caillouteux qui viennent se mêler aux fractions sableuses ou argileuses. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0920",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0920_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

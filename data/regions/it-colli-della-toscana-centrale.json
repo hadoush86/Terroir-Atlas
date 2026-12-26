@@ -1,0 +1,222 @@
+{
+ "id": "it-colli-della-toscana-centrale",
+ "name": {
+  "local": "Colli della Toscana centrale"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A1436",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A1436 — Colli della Toscana centrale",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7022"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino",
+   "canaiolo-nero",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "gamay-noir",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "malvasia-bianca-lunga",
+   "syrah",
+   "sauvignon-blanc",
+   "trebbiano-toscano",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "riesling-weiss",
+   "vernaccia-di-san-gimignano"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Vernaccia di San Gimignano, Riesling Renano.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1436",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1436_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1436",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A1436_sd0.txt."
+   }
+  ],
+  "principal": [
+   "vermentino",
+   "canaiolo-nero",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "gamay-noir",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "malvasia-bianca-lunga",
+   "syrah",
+   "sauvignon-blanc",
+   "trebbiano-toscano",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A1436",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A1436_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Vernaccia di San Gimignano",
+   "Riesling Renano"
+  ],
+  "spec_names": {
+   "vermentino": "Vermentino",
+   "canaiolo-nero": "Canaiolo Nero",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "gamay-noir": "Gamay",
+   "ciliegiolo": "Ciliegiolo",
+   "chardonnay-blanc": "Chardonnay",
+   "merlot-noir": "Merlot",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "syrah": "Syrah",
+   "sauvignon-blanc": "Sauvignon",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "riesling-weiss": "Riesling Renano",
+   "vernaccia-di-san-gimignano": "Vernaccia di San Gimignano"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colli-della-toscana-centrale.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   11.46661,
+   43.5171
+  ],
+  "bbox": [
+   10.62094,
+   42.78576,
+   12.37104,
+   44.23925
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITE19 Siena, ITE18 Arezzo, ITE15 Prato, ITE14 Firenze, ITE13 Pistoia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1436",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1436_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The red and the Novello may name one or two grapes. The colour comes in shades of violet or ruby, and the red turns towards garnet as it matures. The nose is simple and lively at first and grows more complex with age. It varies with the share of each grape. The Novello gets its scent from its special winemaking.\n\nThe taste is young and easy. In wines fit for longer ageing it gains structure, with a lasting aftertaste from the polyphenols. Total alcohol is at least 10.5% for the red and 11% for the Novello. Dry extract is at least 20 g/L and total acidity at least 4.5 g/L. Volatile acidity is at most 20 milliequivalents per litre.\n\nThe rosé may also name one or two grapes. It is pale, and its shade depends on the grapes and the winemaking.",
+   "original": "Colli della Toscana centrale Rosso e Rosso novello, anche con la specificazione di uno o due vitigni Breve descrizione testuale Colore: nelle varie tonalità violetto o rubino; per il rosso, tendente al granato con la maturità; Odore: di aromi primari e secondari, semplice con evidente vivacità, che tende ad una maggiore complessità per l’evoluzione di aromi terziari con la maturazione, differenziato a seconda della percentuale dei vitigni impiegati; caratterizzato nel rosso novello dalla particolare vinificazione.Sapore: giovane, facile, raggiunge una maggiore strutturazione per un persistente retrogusto causato dagli specifici polifenoli nei vini idonei ad una prolungata maturazione. Titolo alcolometrico volumico totale minimo (% vol)10,50 nel rosso e 11,00 nel rosso novello; Estratto non riduttore minimo (g/l)20 Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 20,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Colli della Toscana centrale Rosato, anche con la specificazione di uno o due vitigni Breve descrizione testuale Colore: di intensità tenue, con tonalità che può variare in funzione del o dei vitigni utilizzati o della vinificaz …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1436",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1436_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The hilly shape of the area and the way the vineyards are placed give the wines a clear character of high quality. The area is large and has several soils: clay, stony clay, medium texture and sand. As a rule they are of medium fertility and lie on hills, even on terraces.\n\nThe text says that the place and the people together give a wine that is unique in the world.",
+   "original": "IGT Colli della Toscana centrale L’orografia collinare della zona di produzione, nonché l’ubicazione e l’orientamento degli stessi vigneti, contribuiscono ad attribuire una caratterizzazione inequivocabile per una produzione vitivinicola di qualità eccelsa. La dimensione dell’area ricomprende diverse tipologie di terreno, che vanno dal terreno argilloso a quello argilloso con presenza di scheletro, a quello di medio impasto, fino al sabbioso. Di regola, sono terreni con media fertilità, con giacitura collinare financo a terreni terrazzati .E’ grazie alla combinazione dell’ambiente con i fattori umani, che si riesce ad avere un prodotto, il quale, nelle sue articolazioni e specificità, rappresenta un vino unico al mondo",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1436",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1436_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Vernaccia di San Gimignano",
+     "Riesling Renano"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

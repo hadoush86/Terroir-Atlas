@@ -1,0 +1,350 @@
+{
+ "id": "it-lazio",
+ "name": {
+  "local": "Lazio"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0771",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0771 — Lazio",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2761"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "malvasia-bianca-di-candia",
+   "lambrusco-maestri",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "piedirosso",
+   "verdot-petit",
+   "pecorino",
+   "passerina",
+   "mostosa",
+   "moscato-giallo",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "merlot-noir",
+   "manzoni-bianco",
+   "malvasia-del-lazio",
+   "malvasia-bianca-lunga",
+   "greco-nero",
+   "grechetto-bianco",
+   "fiano",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "cesanese-d-affile",
+   "cesanese-comune",
+   "carignan-noir",
+   "canaiolo-nero",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "bellone",
+   "barbera-nera",
+   "ancellotta",
+   "alicante-42205",
+   "aleatico",
+   "aglianico",
+   "vermentino",
+   "verdicchio-bianco",
+   "trebbiano-toscano",
+   "trebbiano-giallo",
+   "tempranillo-tinto",
+   "syrah",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "welschriesling",
+   "riesling-weiss",
+   "nero-buono-di-cori",
+   "greco",
+   "grechetto-rosso",
+   "friulano",
+   "forastera",
+   "abbuoto",
+   "sciascinoso",
+   "biancolella",
+   "moscato-di-terracina",
+   "calabrese",
+   "bombino-nero",
+   "tannat",
+   "guarnaccia",
+   "manseng-petit-blanc",
+   "capolongo",
+   "maturano-bianco",
+   "pampanaro",
+   "viognier",
+   "vernaccia-di-san-gimignano"
+  ],
+  "unresolved": [
+   {
+    "name": "Lecinaro",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Vernaccia di San Gimignano.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0771",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0771_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0771",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0771_sd0.txt."
+   }
+  ],
+  "principal": [
+   "malvasia-bianca-di-candia",
+   "lambrusco-maestri",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "piedirosso",
+   "verdot-petit",
+   "pecorino",
+   "passerina",
+   "mostosa",
+   "muscat-a-petits-grains-roses",
+   "moscato-giallo",
+   "montepulciano",
+   "merlot-noir",
+   "manzoni-bianco",
+   "malvasia-del-lazio",
+   "malvasia-bianca-lunga",
+   "greco-nero",
+   "trebbiano-toscano",
+   "grechetto-bianco",
+   "fiano",
+   "falanghina-flegrea",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "cesanese-d-affile",
+   "cesanese-comune",
+   "carignan-noir",
+   "canaiolo-nero",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "bellone",
+   "barbera-nera",
+   "ancellotta",
+   "alicante-42205",
+   "aleatico",
+   "aglianico",
+   "vermentino",
+   "verdicchio-bianco",
+   "trebbiano-giallo",
+   "tempranillo-tinto",
+   "syrah",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "riesling-weiss",
+   "muscat-a-petits-grains-blancs",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0771",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0771_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Vernaccia di San Gimignano"
+  ],
+  "spec_names": {
+   "malvasia-bianca-di-candia": "Malvasia Bianca di Candia",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "primitivo": "Primitivo",
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "piedirosso": "Piedirosso",
+   "verdot-petit": "Petit Verdot",
+   "pecorino": "Pecorino",
+   "passerina": "Passerina",
+   "mostosa": "Mostosa",
+   "muscat-a-petits-grains-roses": "Moscato Rosa",
+   "moscato-giallo": "Moscato Giallo",
+   "montepulciano": "Montepulciano",
+   "merlot-noir": "Merlot",
+   "manzoni-bianco": "Manzoni Bianco",
+   "malvasia-del-lazio": "Malvasia del Lazio",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "greco-nero": "Greco Nero",
+   "trebbiano-toscano": "Greco Bianco",
+   "grechetto-bianco": "Grechetto",
+   "fiano": "Fiano",
+   "falanghina-flegrea": "Falanghina",
+   "ciliegiolo": "Ciliegiolo",
+   "chardonnay-blanc": "Chardonnay",
+   "cesanese-d-affile": "Cesanese d'Affile",
+   "cesanese-comune": "Cesanese Comune",
+   "carignan-noir": "Carignano",
+   "canaiolo-nero": "Canaiolo nero",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "bombino-bianco": "Bombino Bianco",
+   "bellone": "Bellone",
+   "barbera-nera": "Barbera",
+   "ancellotta": "Ancellotta",
+   "alicante-42205": "Alicante",
+   "aleatico": "Aleatico",
+   "aglianico": "Aglianico",
+   "vermentino": "Vermentino",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "tempranillo-tinto": "Tempranillo",
+   "syrah": "Syrah",
+   "semillon": "Semillon",
+   "sauvignon-blanc": "Sauvignon",
+   "sangiovese": "Sangiovese",
+   "riesling-weiss": "Riesling",
+   "viognier": "Viogner",
+   "vernaccia-di-san-gimignano": "Vernaccia di San Gimignano",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "welschriesling": "Riesling Italico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-lazio.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   12.49955,
+   42.02269
+  ],
+  "bbox": [
+   11.44978,
+   40.87727,
+   14.02749,
+   42.83874
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITE45 Frosinone, ITE44 Latina, ITE43 Roma, ITE42 Rieti, ITE41 Viterbo). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0771",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0771_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Lazio Bianco is yellow, at times tending to golden or greenish. The nose is intense and fruity, and the taste typical, dry and savoury. It may also be lightly sparkling. Total alcohol is at least 10.5%, dry extract without sugar at least 14 g/L and total acidity at least 4.5 g/L.\n\nLazio Bianco Passito is yellow, tending to amber with age. The nose is intense and fruity, and the taste sweet, characteristic and savoury. Total alcohol is at least 16%, actual alcohol at least 9%, dry extract without sugar at least 24 g/L and total acidity at least 4 g/L.\n\nLazio Bianco Vendemmia Tardiva, a late-harvest wine, is golden yellow. The nose is intense and characteristic, and the taste velvety and pleasant. Total alcohol is at least 15%, actual alcohol at least 12%, dry extract without sugar at least 20 g/L and total acidity at least 4.5 g/L.",
+   "original": "«Lazio» bianco Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 10,50% vol.; acidità totale minima: 4,50 g/l; estratto non riduttore minimo: 14,00 g/l; Caratteristiche organolettiche: colore: giallo, a volte tendente al dorato o al verdognolo; odore: intenso, fruttato; sapore: tipico, secco, sapido. E’ prevista la tipologia frizzante. «Lazio» bianco passito Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 16,00% vol e con un titolo alcolometrico volumico effettivo non inferiore a 9,00%; acidità totale minima: 4,00 g/l; estratto non riduttore minimo: 24,00 g/l; Caratteristiche organolettiche: colore: giallo tendente all’ambra a seconda dell’invecchiamento; odore: intenso, fruttato; sapore: dolce, caratteristico, sapido. «Lazio» bianco vendemmia tardiva Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 15,00% vol e con un titolo alcolometrico volumico effettivo non inferiore a 12,00%; acidità totale minima: 4,50 g/l; estratto non riduttore minimo: 20,00 g/l; Caratteristiche organolettiche: colore: giallo dorato; odore: intenso,caratteristico sapore: vellutato, gradevole. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0771",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0771_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is the whole of Lazio. It has three large units: the coast, the hills of the volcanic districts and the Apennine mountains. Hills cover 54% of the region, plains 20% and mountains 26%.\n\nLimestone from the Mesozoic and volcanic matter from Quaternary eruptions make up most of the soils. The sea covered much of the land before the Tertiary. In the Quaternary the land rose, and four volcanic systems then spread layers of ground that suit the vine. The oldest rock is Triassic limestone, followed by Lias and Jurassic limestone, common on Monte Circeo for example. Cretaceous limestone forms, among others, the Ausoni and Aurunci mountains.\n\nThere are three main groups of soil. Old sediments, mostly limestone, lie in the Apennines and the Lepini, Ausoni and Aurunci chain. Recent sediments of marl, sandstone and marly limestone lie in the hills and plains. Volcanic soils lie over Pleistocene ground of yellowish sand and greyish clay.\n\nVineyards lie between 20 and 1,000 m and mostly face west and south-west. The region has four climates: temperate, temperate in transition, Mediterranean in transition and Mediterranean. In the temperate part, which includes the Apennines near Rieti and the tops of the Alban Hills, rain is generally plentiful, up to 1,614 mm, and summers are hardly dry.",
+   "original": "IGT \"Lazio\" Informazioni sulla zona geografica: 1) Fattori naturali rilevanti per il legame La zona geografica delimitata comprende l’intero territorio amministrativo della Regione Lazio ed è caratterizzato da tre grandi unità morfologiche e geologiche: la fascia litoranea, le colline dei distretti vulcanici ed i rilievi appenninici. Il Lazio è una regione prevalentemente collinare (54%), con solo il 20 % del territorio occupato da pianure ed il restante 26% montuoso. Dal punto di vista genetico i suoli della regione si sono formati attraverso complesse vicende geologiche, alla cui costituzione partecipano in gran parte le rocce calcaree dell’Era mesozoica e i materiali vulcanici dovuti alle eruzioni del Quaternario. Prima del Terziario il mare copriva gran parte del territorio; nel Quaternario si verificò un sollevamento tettonico a cui seguirono imponenti fenomeni vulcanici da parte di quattro sistemi eruttivi i cui prodotti si estesero su largo raggio creando coltri di terreni favorevoli alla coltivazione della vite. La formazione geologica più antica è rappresentata dai calcari del Trias, seguiti da quelli del Lias e del Giura, assai diffusi per esempio nel monte Circeo. Particolarmente estesi si presentano i calcari del Cretaceo che formano tra l’altro i monti Ausoni ed i monti Aurunci. Si possono distinguere nel Lazio tre grandi gruppi di terreni: •terreni sedimentari antichi, con prevalenza di rocce calcaree, presenti nelle catene appenniniche ed in quella dei Lepini-Ausoni-Aurunci; •sedimenti recenti delle plaghe collinari e delle pianure con prevalenza di marne, arenarie e calcari marnosi; •terreni vulcanici, sovrapposti a terreni pleistocenici, rappresentati da sabbie giallastre e da argille grigiastre. L’altitudine dei terreni coltivati a vite è compresa tra i 20 e i 1.000 m s.l.m. con pendenza variabile; l’esposizione generale è orientata verso ovest e sud-ovest. Il clima della regione si può suddividere in quattro regioni climatiche con condizioni meteorologiche sostanzialmente omogenee: regione temperata, regione temperata di transizione, regione mediterranea di transizione e regione mediterranea. La regione temperata comprende l’Appennino reatino, i Lepini, Ausoni, Aurunci, le vette dei Colli Albani, l’area Vulsina e Vicana, i M.ti Simbruini ed i M.ti Ernici. Le precipitazioni sono in genere abbondanti, fino a 1.614 mm; l’aridità estiva è assente o poco accentuata. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0771",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0771_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Lecinaro"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Vernaccia di San Gimignano"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

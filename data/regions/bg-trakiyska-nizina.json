@@ -1,0 +1,272 @@
+{
+ "id": "bg-trakiyska-nizina",
+ "name": {
+  "local": "Тракийска низина",
+  "translit": "Trakiyska nizina"
+ },
+ "country": "BG",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-BG-A1552",
+  "status": "registered",
+  "year_created": {
+   "value": 2005,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://jancisrobinson.com/articles/bulgarian-wine-today",
+     "title": "Bulgarian wine today",
+     "publisher": "JancisRobinson.com",
+     "accessed": "2026-12-22",
+     "tier": "reliable"
+    },
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11830",
+     "title": "Trakiyska nizina: official single document (in Bulgarian)",
+     "publisher": "European Commission, eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Bulgaria has used this wide regional name, and one for the Danube plain, since 2005. The EU register dates its protection from 28 April 2007."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-04-28"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-BG-A1552 — Тракийска низина",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6380"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/bg/bg-trakiyska-nizina.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   24.69276,
+   42.00736
+  ],
+  "bbox": [
+   22.36021,
+   41.23824,
+   26.58121,
+   42.79292
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (BG425 Kardzhali, BG424 Smolyan, BG423 Pazardzhik, BG422 Haskovo, BG421 Plovdiv, BG415 Kyustendil, BG413 Blagoevgrad). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-BG-A1552",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-BG-A1552_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wines are golden with a green tint. The smell is strong, with flowers and sweet notes, and the taste is full and fruity.\n\nRosé smells of wild strawberry and cherry. It is fresh and juicy.\n\nReds are dark ruby. They smell of red and black fruit and are full in body, with ripe, soft tannins.\n\nEvery wine has at least 10% alcohol. Each colour may be dry, medium-dry, medium-sweet or sweet.",
+   "original": "Бели вина Аналитични характеристики: •действително алкохолно съдържание – минимум 10 об. %; •общо съдържание на захари: -за сухи вина – до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; -за полусухи – над максималните стойности за сухи вина, но не повече от 12 g/l или 18 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 10 грама под съдържанието на остатъчната захар; -за полусладки – над максималните стойности за полусухи вина, но не повече от 45 g/l; -за сладки – над 45 g/l. •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина -не повече от 13.3 meq; •общ серен диоксид -не повече от 200 mg/l; •беззахарен екстракт -минимум 16 g/l; Органолептични характеристики: •Бистрота – бистра течност, допуска се незначителна утайка от багрилна материя, възникнала в следствие продължително стареене в бутилки; •Цвят – жълто-зелен; •Аромат и вкус -ароматът е интензивен, многопластов, развива се в чашата и придобива сладък характер, комбиниран с цветисти нюанси. Вкусът е обемен, балансиран, хармоничен, плътен и с изразен плодов характер. Розе Аналитични характеристики: •действително алкохолно съдържание – минимум 10 об. …",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-BG-A1552",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-BG-A1552_sd0.txt. Translated for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "This very large area covers the south of Bulgaria. It runs from the Struma valley in the west to the Black Sea in the east. The Balkan Mountains close it off to the north, and the Rila, Rhodope and Strandzha mountains to the south.\n\nVines grow on flat or gently rolling land at 100 to 500 metres. The northern mountains block cold air, so winters are mild, with an average of about 0 °C in January. Summers are hot and dry, at 21.5 to 24.5 °C in the warmest month. About 500 to 650 mm of rain falls each year. Warm air from the Mediterranean comes up the river valleys.\n\nThe most common soil is reddish-brown forest soil. There are also soils rich in lime, and river soils.",
+   "original": "Данни за географския район Лозовите насаждения в очертания район за производство на ЗГУ „Тракийска низина” попадат в южната част на България. На север района граничи със Склоновете на Стара планина, на юг със Рило-родопския масив и Странджа планина, на запад до Долината на Струма включително и на изток до Черно море. Надморската височина, която се намират насажденията е между 100 и 500 m. Релефа е равнинен и равнинно-хълмист. Климата е преходно-континентален, като в Югозападната част – Долината на Струма преминава в континентално средиземноморски, а на изток до Черно море в континентално средиземноморски със черноморско климатично влияние. В южните части на очертания район се усеща и Средиземноморското влияние, което нахлува по долините на реките Марица, Тунджа, Струма и Арда. На север планините Средна гора и Стара планина оказват съществено влияние за формирането на климата, като спират нахлуването на студени въздушни маси от север. Зимата е сравнително мека и топла, като средната януарска температура е около 0 °С, а лятото горещо и сухо. Средно -дневната температура на най-топлия месец е 21.5 до 24,5 ºC. Средната годишна сума на валежите е от 500 до 650 mm. Разпространените почвени типове са канелено-горски почви, хумусно карбонати почви, излужени чернозем смолници и алувиално делувиално ливадните почви. Данни за продукта Белите вина са с жив наситен златист цвят с зеленикави оттенъци. Ароматът е интензивен, многопластов, развива се в чашата и придобива сладък характер, комбиниран с цветисти нюанси. Вкусът е обемен, балансиран, хармоничен, плътен и с изразен плодов характер. Розето е с елегантен аромат на червени горски плодове, с акценти на горска ягода и череша. Тялото е със силен плодов аромат, комплексно, сочно, с приятна свежест и послевкус. Червените вина се характеризират с жив, искрящ, тъмно рубинен цвят с гранатови отблясъци. Ароматът е с характерни силно плодови нюанси на червени и черни плодове – череши, вишни, къпини, сини сливи, с дискретни акценти на червени чушки, подправки и шоколад. Плътен вкус с добре балансирани танини, със зряла закръгленост и мекота, сочен, плодов, елегантен финал. Причинна взаимовръзка Преходно-континенталния мек и топъл климат с Черноморско и Средиземноморско влияние, благоприятните почви, като най-разпространени са канелено-горските, както и традициите и ограниченията, наложени от човешкия фактор създават условия за производство на вина със специфични характеристики. Вината са силно екстрактивни и богати на алкохол. Във вкусово отношение преобладава количеството на благородните танини. …",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-BG-A1552",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-BG-A1552_sd0.txt. Translated for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-BG-A1552",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-BG-A1552_sd0.txt."
+   }
+  ],
+  "principal": [
+   "aligote",
+   "trebbiano-toscano",
+   "mavrud",
+   "siroka-melniska",
+   "kadarka-kek",
+   "chardonnay-blanc",
+   "muscat-ottonel",
+   "dimyat",
+   "misket-cherven",
+   "rkatsiteli",
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "pamid"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-BG-A1552",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-BG-A1552_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Траминер",
+   "Ризлинг"
+  ],
+  "spec_names": {
+   "aligote": "Алиготе",
+   "trebbiano-toscano": "Юни блан",
+   "mavrud": "Мавруд",
+   "siroka-melniska": "Широка мелнишка лоза",
+   "kadarka-kek": "Гъмза",
+   "chardonnay-blanc": "Шардоне",
+   "muscat-ottonel": "Мускат отонел",
+   "dimyat": "Димят",
+   "misket-cherven": "Мискет червен",
+   "rkatsiteli": "Ркацители",
+   "merlot-noir": "Мерло",
+   "cabernet-sauvignon": "Каберне совиньон",
+   "pamid": "Памид"
+  },
+  "note": "The main grapes that the official document lists. The full permitted list is not in the sources read."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Траминер",
+     "Ризлинг"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Бели вина: Пино ноар"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "People have probably made wine in Bulgaria for about 6,000 years, and Homer wrote about the wine of ancient Thrace. In 1947 the state took over the vineyards and wineries. In the 1970s and 1980s most of the wine went to the Soviet Union. When democracy came back, many of these policies were reversed. Two wide regional names came in 2005, the Thracian Lowlands and the Danubian Plain. In 2007 Bulgaria joined the European Union.",
+  "key_dates": [
+   {
+    "year": 1947,
+    "event": "The state takes over the wine trade"
+   },
+   {
+    "year": 2005,
+    "event": "The two regional names begin"
+   },
+   {
+    "year": 2007,
+    "event": "Bulgaria joins the European Union"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.falstaff.com/nordics/regions/bulgaria-upper-thracian-plain",
+    "title": "Upper Thracian Plain",
+    "publisher": "Falstaff",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bulgarian_wine",
+    "title": "Bulgarian wine",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://jancisrobinson.com/articles/bulgarian-wine-today",
+    "title": "Bulgarian wine today",
+    "publisher": "JancisRobinson.com",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.atlasobscura.com/foods/mavrud-wine-bulgaria",
+    "title": "Mavrud",
+    "publisher": "Atlas Obscura",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "note": "The document shown gives no yield limit or planting density."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11830",
+    "title": "Trakiyska nizina: official single document (in Bulgarian)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

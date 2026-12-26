@@ -1,0 +1,185 @@
+{
+ "id": "fr-muscat-de-rivesaltes",
+ "name": {
+  "local": "Muscat de Rivesaltes"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A1102",
+  "status": "registered",
+  "year_created": {
+   "value": 1956,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4732",
+     "title": "Cahier des charges (PDO-FR-A1102, eAmbrosia attachment 4732)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 29 août 1956 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-20",
+  "status_note": "INAO categories: Vin doux naturel",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1720 of 30 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4732",
+     "title": "Cahier des charges (PDO-FR-A1102, eAmbrosia attachment 4732)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A1102 — Muscat de Rivesaltes",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 661"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-muscat-de-rivesaltes.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   2.6895,
+   42.83448
+  ],
+  "bbox": [
+   2.44164,
+   42.43537,
+   3.17322,
+   42.99966
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-blancs",
+   "muscat-of-alexandria"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "muscat-of-alexandria": "Muscat D'Alexandrie",
+   "muscat-a-petits-grains-blancs": "Muscat À Petits Grains Blancs"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A1102",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A1102_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 40.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Muscat de Rivesaltes covers white fortified sweet wines (vins doux naturels). They have at least 100 g/L of sugar (glucose and fructose). Actual alcohol is at least 15%, after neutral wine spirit at 96% has been added, and total alcohol is 21.5%. Limits for total acidity, volatile acidity and total sulphur dioxide are those of EU law.\n\nThe wines come from Muscat Blanc à Petits Grains and Muscat of Alexandria, which ripens later. Young wines are usually pale gold, often with white-fleshed fruit, fresh citrus, tropical fruit, mint, dried fruit or rose. In bottle they take on amber glints and turn to honey, fruit and candied citrus.",
+   "original": "Caractéristiques analytiques -Les vins sont des vins doux naturels blancs. -Ils présentent une teneur minimale en sucres fermentescibles (glucose plus fructose) de 100 grammes par litre, un titre alcoométrique volumique acquis minimum de 15 % après mutage à l’alcool neutre d’origine vinique à 96 % vol., et un titre alcoométrique volumique total de 21,5%. -Les teneurs en acidité volatile, en acidité totale, et en anhydride sulfureux total, sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins sont issus du cépage muscat à petits grains B et du cépage muscat d'Alexandrie B, cépage plus tardif. Les deux cépages développent des notes caractéristiques muscatées liées aux terpènes. Les vins jeunes ont généralement une couleur or pâle et des arômes évoquant souvent les fruits à chair blanche, les agrumes frais, les fruits exotiques, la menthe, les fruits secs ou la rose. Conservés en bouteille, avec le temps, la robe prend des reflets ambrés et les arômes évoluent notamment vers des notes de miel, de fruits et d'agrumes confits.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1102",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1102_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The area is a huge amphitheatre open to the Mediterranean in the east. Mountains ring it: the Canigou, 2780 m, to the west, the Albères, 1450 m, to the south, and the Corbières, 878 m, to the north. It covers 89 communes of the Pyrénées-Orientales and 9 of the Aude.\n\nThree short rivers cross it from west to east, with streams that often run dry. Over the ages they carried rock down from the mountains and built many terraces. Every geological era is found here.\n\nThe plots share thin, very dry soils, poor in organic matter, very stony and well drained. They are on pebble terraces, clay and limestone, broken-down schist or Pliocene sand. The vineyard stops in the west at 300 m, or at the line where the yearly average is 13°C.\n\nSunshine is above 2500 hours a year. Rain is 500 to 650 mm, often in storms, mainly in spring and autumn. The Tramontana blows from the north-west one day in three. It is violent, and very cold in winter. The sea eases the summer heat and keeps the nights a little cool.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique se situe au sein d'un vaste amphithéâtre l ouvert à l’est vers la mer Méditerranée et délimité par un ensemble de hauts reliefs: -à l'ouest, le massif du Canigou (Pic du Canigou d’une altitude de 2780 mètres); -au sud, le massif des Albères (Roc de France d’une altitude de 1450 mètres); -au nord, le massif des Corbières (Mont Tauch d’une altitude de 878 mètres). Elle s’étend sur le territoire de 89 communes du département des Pyrénées-Orientales et 9 communes de l’Aude. La zone géographique est traversée, d’ouest en est, par 3 fleuves au trajet court et des rivières souvent asséchées qui ont au cours des âges, transporté les éléments arrachés aux formations montagneuses pour constituer de nombreuses terrasses Le paysage est façonné par l’érosion, modelé par des dépôts successifs consécutifs à des intrusions marines et complété par un ensemble de formations anciennes repositionnées en surface suite au soulèvement Pyrénéen. Toutes les ères géologiques sont représentées et donnent naissance à des sols variés qui sont issus de formations sur roche-mère, de transport ou de dépôts lacustres et marins. Les parcelles précisément délimitées pour la récolte des raisins présentent des sols qui ont pour caractéristiques communes d'être peu épais, très secs, pauvres en matières organiques, toujours très caillouteux et bien drainés. Ces parcelles, plantées avec les cépages muscat d’Alexandrie B et muscat à petits grains B, sont situées sur des terrasses de cailloux roulés, ou présentent des sols argilo-calcaires, des sols nés de dégradation de schistes, des sols issus des sables du pliocène et d’autres formations plus marginales. Limité à l'ouest par la courbe de niveau d’une altitude de 300 mètres ou par l’isotherme de 13°C, le vignoble bénéficie d'un ensoleillement annuel supérieur à 2500 heures et d'une pluviométrie comprise entre 500 millimètres et 650 millimètres, à caractère souvent orageux et répartie principalement au printemps et à l'automne. Mais, le climat du Roussillon est surtout caractérisé par la fréquence (1 jour sur 3) et la violence de la « Tramontane », vent de nord-ouest, très froid l’hiver après son passage sur les sommets enneigés des Pyrénées. La zone géographique bénéficie cependant de l’effet modérateur lié à la proximité de la mer qui tempère les ardeurs solaires estivales et maintient une légère fraîcheur nocturne. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1102",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1102_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ }
+}

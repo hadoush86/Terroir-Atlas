@@ -1,0 +1,244 @@
+{
+ "id": "cy-vouni-panagias-ampelitis",
+ "name": {
+  "local": "Βουνί Παναγιάς – Αμπελίτης",
+  "translit": "Vouni Panagias – Ampelitis"
+ },
+ "country": "CY",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-CY-A1625",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-CY-A1625 — Βουνί Παναγιάς – Αμπελίτης",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6761"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cy/cy-vouni-panagias-ampelitis.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   32.64174,
+   34.92629
+  ],
+  "bbox": [
+   32.56616,
+   34.8465,
+   32.68276,
+   35.00531
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "flouriko",
+   "kanella",
+   "kypreiko-kokkino",
+   "maratheftico",
+   "merlot-noir",
+   "morocanella",
+   "omio",
+   "ophtalmo",
+   "promara",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "semillon",
+   "spourtico",
+   "welschriesling",
+   "xynisteri",
+   "yiannoudhi",
+   "monastrell",
+   "mauro",
+   "syrah"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: ΛΕΥΚΑΔΑ.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-CY-A1625",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-CY-A1625_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "kanella": "Canella",
+   "chardonnay-blanc": "Chardonnay",
+   "yiannoudhi": "Giannoudhi",
+   "kypreiko-kokkino": "Kypreiko Kokkino",
+   "maratheftico": "Maratheftiko",
+   "merlot-noir": "Merlot",
+   "morocanella": "Morocanella",
+   "ophtalmo": "Ofthalmo",
+   "omio": "Omio",
+   "promara": "Promara",
+   "welschriesling": "Riesling Italian",
+   "riesling-weiss": "Riesling Rhine",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "spourtico": "Spourtiko",
+   "flouriko": "Vlouriko",
+   "xynisteri": "Xinisteri",
+   "monastrell": "Mataro",
+   "mauro": "Mavro",
+   "syrah": "Shiraz"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "ophtalmo",
+   "xynisteri",
+   "sauvignon-blanc",
+   "semillon",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "maratheftico",
+   "monastrell",
+   "syrah",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "mauro"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-CY-A1625",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-CY-A1625_sd0.txt."
+  },
+  "principal_unresolved": [
+   "ΛΕΥΚΑΔΑ"
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 2200.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Vouni Panagias, also labelled Ampelitis, is a protected designation of origin (PDO) for still wine from the mountains of north-east Paphos. The rules set at least 12% natural alcohol for reds and 11% for whites and rosés, and the wine must be made inside the area.\n\nThe official text describes only the reds: medium in colour, complex in aroma, with balanced acidity and soft tannins. Every red must rest 6 months in bottle.\n\nMaratheftiko reds average 14.0% alcohol, 2.5 g/l sugar, 55 mg/l total sulphur dioxide, 8.5 meq/l volatile acidity and 70 meq/l total acidity, and must first spend at least 6 months in oak barrels.\n\nMavro reds average 13% alcohol, 3.5 g/l sugar, 80 mg/l total sulphur dioxide, 8 meq/l volatile acidity and 60 meq/l total acidity.\n\nChardonnay, Riesling, Sauvignon Blanc and Sémillon may yield 8,500 kg/ha and other whites 10,000 kg/ha. Cabernet Franc, Cabernet Sauvignon, Merlot, Shiraz and Lefkada may yield 6,000 kg/ha and other reds 7,500 kg/ha.",
+   "original": "Αναλυτικά χαρακτηριστικά: 1. Σε ερυθρούς οίνους της ποικιλίας Μαραθεύτικο: -κτηθείς αλκοολικός τίτλος: Μέσος όρος 14,0% vol -ανάγοντα σάκχαρα: Μέσος όρος 2,5 g/l -ολικό θειώδες οξύ: Μέσος όρος 55 mg/l -πτητική οξύτητα: Μέσος όρος 8,5 meq/l -ολική οξύτητα: Μέσος όρος 70 meq/l 2.Σε ερυθρούς οίνους της ποικιλίας Ντόπιο Μαύρο: -κτηθείς αλκοολικός τίτλος: Μέσος όρος 13% vol -ανάγοντα σάκχαρα: Μέσος όρος 3,5 g/l -ολικό θειώδες οξύ: Μέσος όρος 80 mg/l -πτητική οξύτητα: Μέσος όρος 8 meq/l -ολική οξύτητα: Μέσος όρος 60 meq/l Οργανοληπτικά χαρακτηριστικά: Οι ερυθροί οίνοι χαρακτηρίζονται από: -μέτριας χρωματικής έντασης, -πολύπλοκο αρωματικό χαρακτήρα, -ισορροπημένη οξύτητα, -μαλακές τανίνες,",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-CY-A1625",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-CY-A1625_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The area is made up of plots in Galataria, Koilinia, Panagia and Statos Agios Fotios. Most vineyards stand between 800 and 1,150 m, on moderate slopes that average 10 to 25°, in rugged, stony limestone.\n\nSummers are mild and winters mild to cold. The estimated mean is 15 °C, with 22 to 25 °C in summer and 6 to 8 °C in winter, about 7.5 hours of sun a day and about 700 mm of rain a year, most of it from December to March.\n\nXynisteri does extremely well here, because its strong, deep roots let it survive where watering is impossible. Growers have tried replanting with other grapes, but the vines were weak, with yellowish leaves and small or even failed crops, mainly because of the ground. Mavro and Maratheftiko are the other grapes of special interest.\n\nMost vines are trained as bushes. Machines are little used, since few weeds grow, and some mountain slopes are worked by hand. Vines must be at least 5 years old, with at least 220 plants per 1,000 m².",
+   "original": "Λεπτομέρειες της γεωγραφικής περιοχής: 1. Φυσικοί παράγοντες: Το «Βουνί Παναγιάς» βρίσκεται στα βορειοανατολικά της επαρχίας Πάφου, οι αμπελώνες της οποίας βρίσκονται στην πλειοψηφία τους σε υψόμετρο μεταξύ 800 μ και 1150 μ. Ανάγλυφο/ εδαφολογικά χαρακτηριστικά: ορεινό εδαφικό ανάγλυφο, μέτριας ο ο φυσικής κλίσης κατά κύριο λόγο με μέση κλίση από 10 έως 25 και με κακοτράχηλο πετρώδες ασβεστολιθικό έδαφος. Κλιματολογικά χαρακτηριστικά: Το καλοκαίρι είναι ήπιο ενώ το χειμώνα από ήπιο μέχρι ψυχρό. Η μέση ημερήσια θερμοκρασία εκτιμάται ότι κυμαίνεται στους 15 βαθμούς Κελσίου. Η μέση ημερήσια θερμοκρασία κατά τη διάρκεια του καλοκαιριού κυμαίνεται μεταξύ 22 και 25 βαθμών Κελσίου, ενώ το χειμώνα κυμαίνεται μεταξύ 6 και 8 βαθμών Κελσίου. Η μέση ημερήσια διάρκεια ηλιοφάνειας ανέρχεται περίπου στις 7,5 ώρες την ημέρα. Εκτιμάται ότι η μέση ετήσια βροχόπτωση κυμαίνεται στα 700 mm. Οι μήνες Δεκέμβριος, Ιανουάριος, Φεβρουάριος και Μάρτιος παρουσιάζουν την πιο ψηλή βροχόπτωση ενώ οι υπόλοιποι μήνες παρουσιάζουν ελάχιστη βροχόπτωση. 2. Ανθρωπογενείς παράγοντες: Η καλλιέργεια της ποικιλίας Ξυνιστέρι ευδοκιμεί με εξαιρετικά αποτελέσματα. Κατά καιρούς οι καλλιεργητές, έχουν δοκιμάσει να επαναφυτεύσουν άλλες οινοποιήσιμες ποικιλίες όμως τα αποτελέσματα ήταν αποτρεπτικά (αδύνατα πρέμνα με κιτρινωπό φύλλωμα, μειωμένη παραγωγή σταφυλιών, ενίοτε και ακαρπία). Για τα αποτελέσματα αυτά πρωτεύων ρόλο έχει η μορφολογία του εδάφους και δευτερεύων οι καιρικές συνθήκες. Η άρδευση στην περιοχή είναι αδύνατη. Η ποικιλία Ξυνιστέρι εκ φύσεως της, έχει δυνατό ρίζωμα και βαθύ, γι’ αυτό και μπορεί να επιβιώνει. Πέραν της ποικιλίας Ξυνιστέρι, ιδιαίτερο ενδιαφέρον παρουσιάζουν οι ποικιλίες Μαύρο και Μαραθεύτικο. Η διαμόρφωση των πρεμνών γίνεται κατά πλειοψηφία σε κυπελλοειδής μορφή. Η καλλιέργεια με μηχανικά μέσα είναι πολύ περιορισμένη λόγω της αδυναμίας ανάπτυξης άγρια βλάστησης. Χειρονακτικά μέσα χρησιμοποιούνται σε περιορισμένο βαθμό σε αμπελώνες στις πλαγιές του βουνού. Οι μέγιστες αποδόσεις καθορίστηκαν από τους ιδίους τους παραγωγούς (αμπελοκαλλιεργητές και οινοποιούς) στη βάση εμπειρικών στοιχείων που συλλέχθηκαν διαχρονικά και θεσμοθετήθηκαν το 2004 μέσω εθνικών διαταγμάτων. Οι επιτρεπόμενες οινολογικές πρακτικές ορίζονται στην κοινοτική νομοθεσία, όμως παραδοσιακά εφαρμόζονται κατά κύριο λόγο οι πρακτικές που αφορούν την αυξομείωση της οξύτητας, την προσθήκη θειώδους και τη διαύγαση και σταθεροποίηση των οίνων. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-CY-A1625",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-CY-A1625_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "ΛΕΥΚΑΔΑ"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

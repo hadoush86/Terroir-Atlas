@@ -1,0 +1,284 @@
+{
+ "id": "fr-coteaux-du-pont-du-gard",
+ "name": {
+  "local": "Coteaux du Pont du Gard"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1131",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1131 — Coteaux du Pont du Gard",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2966"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "villard-noir",
+   "muscat-a-petits-grains-rouges",
+   "danlas",
+   "cot",
+   "vermentino",
+   "villard-blanc",
+   "bourboulenc",
+   "couderc-noir",
+   "counoise",
+   "monastrell",
+   "negrette",
+   "sangiovese",
+   "viognier",
+   "muscat-hamburg",
+   "muscat-a-petits-grains-roses",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "sciaccarello",
+   "aramon-blanc",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chasan",
+   "altesse",
+   "garnacha-tinta",
+   "alphonse-lavallee",
+   "chenanson",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "chasselas-blanc",
+   "carmenere",
+   "terret-blanc",
+   "servant",
+   "terret-gris",
+   "aramon-gris",
+   "terret-noir",
+   "aranel",
+   "aramon-noir",
+   "garnacha-roja",
+   "sauvignon-gris",
+   "gamay-noir",
+   "gewuerztraminer",
+   "sauvignon-blanc",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "roussanne",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "semillon",
+   "cabernet-franc",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "piquepoul-noir",
+   "marselan",
+   "marsanne",
+   "egiodola",
+   "verdot-petit",
+   "graciano",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mauzac-blanc",
+   "brun-argente",
+   "caladoc",
+   "tempranillo-tinto",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "viura",
+   "garnacha-peluda",
+   "marechal-foch",
+   "carignan-noir",
+   "portan",
+   "alvarinho",
+   "aspiran-noir",
+   "gamay-teinturier-de-chaudenay",
+   "cardinal",
+   "verdelho-branco",
+   "arvine-petite"
+  ],
+  "unresolved": [
+   {
+    "name": "Lival",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1131",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1131_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1131",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1131_sd0.txt."
+  },
+  "spec_names": {
+   "arvine-petite": "Arvine"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-coteaux-du-pont-du-gard.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   4.2972,
+   43.95904
+  ],
+  "bbox": [
+   3.26311,
+   43.46019,
+   4.84333,
+   44.4598
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR812 Gard). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1131",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1131_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Coteaux du Pont du Gard covers red, rosé and white still wines, quality sparkling wines and wines from overripe grapes. Still wines have at least 9% actual alcohol. All other limits, for the three kinds of wine, are those of EU law.\n\nVery good ripening and well-suited grapes give the wines a strong Mediterranean character.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Coteaux du Pont du Gard » est réservée aux vins tranquilles, vins mousseux de qualité, vins de raisins surmûris, rouges, rosés, blancs. Les vins tranquilles bénéficiant de l’indication géographique protégée « Coteaux du Pont du Gard » présentent un TAV acquis minimum de 9%. Pour les vins tranquilles, les teneurs (minimum ou maximum) en titre alcoométrique volumique total, acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Pour les vins mousseux de qualité, les teneurs (minimum ou maximum) en titre alcoométrique volumique acquis, en titre alcoométrique volumique total, acidité totale, acidité volatile, anhydride sulfureux total et anhydride carbonique sont celles fixées par la réglementation communautaire. Pour les vins de raisins surmûris, les teneurs (minimum ou maximum) en titre alcoométrique volumique acquis, titre alcoométrique volumique total, titre alcoométrique volumique naturel et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les très bonnes conditions de maturation et l’adaptation des cépages permettent d’obtenir des vins au caractère méditerranéen affirmé. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1131",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1131_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The name comes from the Pont du Gard, the Roman aqueduct in the heart of the area. Most vines are on limestone hills and plateaus, typical of the Gard. Others are on the sand, pebbles and river soils of the plains to the east and south, near the Camargue.\n\nFar from sea and mountains, the climate is strictly Mediterranean, with very hot, dry summers. The Mistral is often strong. Sea winds sometimes bring violent autumn storms, the “épisodes cévenols”, which have shaped the land. Rain is 600 to 750 mm a year but varies a lot.\n\nThe first large works were Roman. The aqueduct, now a UNESCO World Heritage site, brought water to Nîmes through 50 km of channels, and the first big vineyard came at the same time. The vineyard took its present form in the 19th century. It was recognised in 1981, and in 2010 growers added 5 neighbouring areas.\n\nMediterranean grapes take the driest soils. Cabernet Sauvignon, Merlot, Chardonnay and Sauvignon Blanc take the deeper ones. Reds are usually fairly deep, powerful and warm. Rosés and whites are fine, broad and fruity, mostly for drinking young. Sparkling wines are fresh and elegant.",
+   "original": "Informations détaillées sur la zone géographique: C’est le pont du Gard, situé au cœur de la zone géographique qui a donné son nom à l’IGP. Ce vignoble du Languedoc est essentiellement installé dans une vaste zone de collines et plateaux calcaires, très caractéristiques de cette région gardoise, ainsi que sur les sables, cailloux et alluvions des plaines bordières à l’est et au sud en limite de la Camargue. De par son éloignement de la mer et des montagnes, le climat est méditerranéen strict avec des étés très chauds et secs ; le vent du nord appelé mistral est souvent puissant et alterne avec des épisodes de vents marins parfois responsables de pluies violentes à l’automne (épisode cévenol) qui ont façonné le paysage au cours des temps et conduit l’homme à domestiquer l’eau. La pluviométrie annuelle est de 600 à 750mm avec toutefois des variations importantes liées au caractère orageux des précipitations. Informations détaillées sur le produit: C’est à l’époque romaine que seront entrepris les premiers grands travaux d’aménagement de ce territoire, avec notamment l’aqueduc du Pont du Gard, monument classé au patrimoine mondial de l’UNESCO, qui permis par 50 kilomètres de canalisations d’amener l’eau à Nîmes, et c’est à cette période que s’installera le premier vignoble important. Après diverses vicissitudes, le vignoble prendra sa forme actuelle au cours du XIXème siècle. Reconnu en vin de pays par le décret du 16 novembre 1981, les vignerons ont décidé en 2010 une extension de l’aire à 5 vins de pays limitrophes afin d’amplifier la cohérence et la dynamique du territoire de l’IGP Coteaux du pont du Gard et de bénéficier du savoir-faire de tous les vignerons de cette région. L’encépagement qui a considérablement évolué se partage entre des cépages méditerranéens très bien adaptés aux sols les plus secs, et d’autres cépages tels que les cabernets sauvignon et merlots pour les vins rouges et chardonnays, sauvignons pour les vins blancs, dans les sols plus profonds. Les très bonnes conditions de maturation, l’adaptation des cépages et l’investissement œnologique permettent d’obtenir des vins au caractère méditerranéen affirmé. Les vins rouges sont en général d’une couleur assez soutenue, puissants et chaleureux avec des aromes fruités et des structures tanniques variables en fonction des technologies de vinification utilisées. Les vins rosés et blancs sont fins et élégants, amples et fruités, généralement vinifiés pour être consommés jeunes. Les vins mousseux de qualité s’expriment avec beaucoup de fraîcheur et d’élégance. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1131",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1131_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Lival"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Coteaux du Pont du Gard mousseux de qualité",
+     "Coteaux du Pont du Gard vin de raisins surmûris"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1978-03-17; that is the register's date, often later than the name's own history."
+   },
+   {
+    "what": "Wine basin",
+    "why": "In Gard, Lot-et-Garonne and Isère the official annex names whole 2008 cantons rather than communes, so areas mostly in those cantons have no basin listed."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Quality sparkling wine",
+   "Wine of overripe grapes"
+  ],
+  "colours_words": "est réservée aux vins tranquilles, vins mousseux de qualité, vins de raisins surmûris, rouges, rosés, blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1131",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "id": "fr-haut-poitou",
+ "name": {
+  "local": "Haut-Poitou"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0726",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1162 of 22 septembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2887",
+     "title": "Cahier des charges (PDO-FR-A0726, eAmbrosia attachment 2887)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0726 — Haut-Poitou",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1001"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-haut-poitou.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   0.08248,
+   46.70981
+  ],
+  "bbox": [
+   0.00706,
+   46.64704,
+   0.45351,
+   46.82839
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "gamay-noir",
+   "gamay-teinturier-de-bouze",
+   "gamay-teinturier-de-chaudenay",
+   "merlot-noir",
+   "pinot-noir",
+   "sauvignon-blanc",
+   "sauvignon-gris"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "gamay-teinturier-de-bouze": "Gamay de Bouze",
+   "gamay-teinturier-de-chaudenay": "Gamay de Chaudenay",
+   "gamay-noir": "Gamay",
+   "merlot-noir": "Merlot",
+   "pinot-noir": "Pinot Noir",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Gamay de"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "gamay-teinturier-de-bouze",
+   "gamay-teinturier-de-chaudenay",
+   "merlot-noir",
+   "pinot-noir",
+   "sauvignon-blanc",
+   "sauvignon-gris"
+  ],
+  "roles_version": "22 septembre 2011",
+  "proportion_rules": {
+   "text": "White wines: Sauvignon Blanc makes up at least 60% of the vineyard. Red wines: the main grape makes up at least 60%.\n\nRosé wines: all three grapes must be planted, with Cabernet Franc at least 40%, and Gamay and Pinot Noir at least 20% each.",
+   "lang": "fr",
+   "original": "[table of figures left out]",
+   "translated_by": "editorial"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2887",
+   "title": "Cahier des charges (PDO-FR-A0726, eAmbrosia attachment 2887)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0726",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0726_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 72.0,
+   "min_planting_density_vines_ha": 4200.0,
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2887",
+    "title": "Cahier des charges (PDO-FR-A0726, eAmbrosia attachment 2887)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Haut-Poitou covers dry still white, red and rosé wines. Natural alcohol is at least 10.5%. If the must is enriched, total alcohol is at most 12% for whites and rosés and 12.50% for reds. Reds must finish malolactic fermentation and hold at most 0.4 g/L of malic acid.\n\nSugar (glucose and fructose) is at most 3 g/L in whites and rosés and 2.5 g/L in reds. After bottling, total acidity is at most 112.25 milliequivalents per litre in whites and rosés and 91.84 in reds. Limits for volatile acidity and total sulphur dioxide are those of EU law.",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles secs blancs, rouges et rosés dont les principales caractéristiques analytiques sont les suivantes : Les vins blancs, rosés et rouges présentent un titre alcoométrique volumique naturel minimum de 10,5 % La fermentation malo-lactique est obligatoirement achevée pour les vins rouges. Les vins prêts à être mis en marché en vrac ou au stade du conditionnement présentent une teneur en acide malique inférieure ou égale à 0.4 gramme par litre. Les vins blancs et rosés présentent, après fermentation, une teneur maximale en sucres fermentescibles (glucose + fructose) de 3 grammes par litre Les vins rouges présentent, après fermentation, une teneur maximale en sucres fermentescibles (glucose + fructose) de 2,5 grammes par litre. La teneur maximale en acidité totale pour les vins blancs et rosés après conditionnement est de 112,25 milliéquivalents par litre La teneur maximale en acidité totale pour les vins rouges après conditionnement est de 91,84 milliéquivalents par litre Les vins blancs et rosés ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12% ; Les vins rouges ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,50 %. Les teneurs en acidité volatile et en anhydride sulfureux total sont celles fixées par la réglementation communautaire. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0726",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0726_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is the southern end of the Loire vineyard, near the Seuil du Poitou, where the Paris basin gives way to the Aquitaine basin. It covers 30 communes in the north of the Vienne, north and north-west of Poitiers, and one in the Deux-Sèvres.\n\nIt is a rolling plateau at 80 to 120 m, with rises of about 150 m. Vines stand in small islands among large fields of crops, mostly on hilltops and high south-facing slopes.\n\nSoils come from Jurassic and Cretaceous rock. “Groies” are brown clay and limestone, thin and very stony or deeper and heavier. “Varennes” are sandy or clayey and hold a green mineral, glauconite. “Aubues” lie on soft tuffeau chalk. On the hilltops, sandy clay with flint warms early and is moderately fertile.\n\nThe ocean keeps the climate mild, and the continent keeps rain moderate. The heights of the Gâtinais to the west slow the sea air and catch part of the rain.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien Située à proximité du \" Seuil du Poitou \", qui marque la transition entre le Bassin Parisien et le Bassin Aquitain, la zone géographique constitue le prolongement le plus méridional de la région viticole du « Val de Loire ». La zone géographique repose sur un plateau ondulé dont l’altitude oscille entre 80 mètres et 120 mètres, parsemé de buttes qui culminent à 150 mètres environ. Quelques cours d’eau entrecoupent ce plateau et façonnent le relief. La zone géographique s’étend ainsi sur le territoire de 30 communes du nord du département de la Vienne, au nord et au nord-ouest de la ville de Poitiers, ainsi que sur une commune de l’Est du département des Deux-Sèvres. Les vignes sont majoritairement implantées sur les hauteurs, sommets de buttes et hauts de coteaux exposés au sud, regroupées en îlots, trait caractéristique du vignoble, dans un contexte agricole orienté très majoritairement vers les grandes cultures. Les principaux sols des parcelles délimitées pour la récolte des raisins se sont développés sur les formations sédimentaires de l’ère Secondaire de la bordure sud-ouest du Bassin Parisien, principalement le Jurassique moyen et supérieur, au sud-ouest de la zone géographique (Callovien, Oxfordien, Kimméridgien) et le Crétacé supérieur, au nord-est (Cénomanien, Turonien, Sénonien). On trouve : -Dans le Jurassique, les « terres de groies » qui sont des sols bruns argilo-calcaires, soit peu profonds et très caillouteux, dénommés « petites groies », soit un peu plus profonds et argileux et dénommés « grosses groies »; -Dans le bas du Crétacé, les « varennes » sont des sols chargés en glauconie, formés dans les niveaux sableux, gréseux ou argileux du Cénomanien ; -Dans le Turonien inférieur et moyen, les « terres d’aubues », sont des rendzines évoluées sur la craie tuffeau tendre ; -Dans le Turonien supérieur et le Sénonien, qui se rencontrent généralement au sommet des buttes, des sols sablo-argileux, souvent riches en silex, naturellement précoces et modérément fertiles. Le climat est soumis conjointement aux influences océaniques, qui contribuent à la tempérance du climat, et à des caractéristiques continentales, qui se traduisent par une pluviométrie modérée. Les hauteurs du « Gâtinais », à l’ouest, ralentissent les entrées maritimes et captent en partie les précipitations venues de l’océan. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0726",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0726_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

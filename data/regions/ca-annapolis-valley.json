@@ -1,0 +1,171 @@
+{
+ "id": "ca-annapolis-valley",
+ "name": {
+  "local": "Annapolis Valley"
+ },
+ "country": "CA",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "Wine region named by the Nova Scotia wine growers",
+  "level": "Wine-growing area",
+  "eu_type": null,
+  "status": "unregulated",
+  "status_note": "The Annapolis Valley is not a protected wine name. The name “Tidal Bay”, for one style of white wine, covers the whole province of Nova Scotia.",
+  "governing_body": "Wine Growers Nova Scotia"
+ },
+ "identity_sources": [
+  {
+   "url": "https://winesofnovascotia.ca/nova-scotia-wine-regions/",
+   "title": "Nova Scotia wine regions",
+   "publisher": "Wine Growers Nova Scotia",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -64.91549,
+   45.00015
+  ],
+  "bbox": [
+   -65.21549,
+   44.70015,
+   -64.61549,
+   45.30015
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/5885423",
+    "title": "Annapolis Valley",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the place the area is named after (GeoNames: Annapolis Valley); position approximate, no outline in the data."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "No official grape list exists for this area alone."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "French settlers planted vines in Nova Scotia in the early 1600s. The modern story began much later. Roger Dial set up Grand Pré, the first commercial winery of the province, in 1979. He gave a new local grape the name L’Acadie Blanc, after the Acadians who once settled here. In 2012 the wineries launched Tidal Bay, a fresh white wine that shows the style of the province.",
+  "key_dates": [
+   {
+    "year": 1979,
+    "event": "Grand Pré, the first commercial winery of Nova Scotia, is founded"
+   },
+   {
+    "year": 2012,
+    "event": "The first Tidal Bay wines are launched"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://winesofnovascotia.ca/nova-scotia-wine-story/",
+    "title": "Nova Scotia wine story",
+    "publisher": "Wine Growers Nova Scotia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.decanter.com/premium/regional-profile-nova-scotia-wines-426262/",
+    "title": "Regional profile: Nova Scotia",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://winesofnovascotia.ca/discover-nova-scotia-wine/tidal-bay/",
+    "title": "Tidal Bay",
+    "publisher": "Wine Growers Nova Scotia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "The valley lies between two ridges, the North Mountain and the South Mountain, which keep out the cold sea wind. The Bay of Fundy, with the highest tides in the world, makes the air milder. Grapes can ripen until the end of October.\n\nStill, winters are hard and late spring frost is a serious danger. In 2018 it destroyed 40% of the crop of Nova Scotia. That is why strong hybrid vines matter here.\n\nMost wineries of the province are in this valley and in the small Gaspereau Valley beside it.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.decanter.com/premium/regional-profile-nova-scotia-wines-426262/",
+     "title": "Regional profile: Nova Scotia",
+     "publisher": "Decanter",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    },
+    {
+     "url": "https://winesofnovascotia.ca/nova-scotia-wine-regions/",
+     "title": "Nova Scotia wine regions",
+     "publisher": "Wine Growers Nova Scotia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://winesofnovascotia.ca/nova-scotia-wine-story/",
+     "title": "Nova Scotia wine story",
+     "publisher": "Wine Growers Nova Scotia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "Tidal Bay: grapes",
+     "rule": "All from Nova Scotia; the blend is led by L’Acadie Blanc, Seyval Blanc, Vidal Blanc or Geisenheim 318"
+    },
+    {
+     "term": "Tidal Bay: strength",
+     "rule": "9% to 11% alcohol, and at most 20 g of sugar per litre"
+    },
+    {
+     "term": "Tidal Bay: check",
+     "rule": "A blind tasting every year"
+    }
+   ],
+   "note": "There are no rules for the name Annapolis Valley itself. These rules are for Tidal Bay, a white wine that any winery in Nova Scotia may make."
+  },
+  "sources": [
+   {
+    "url": "https://winesofnovascotia.ca/discover-nova-scotia-wine/tidal-bay/",
+    "title": "Tidal Bay",
+    "publisher": "Wine Growers Nova Scotia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.decanter.com/premium/regional-profile-nova-scotia-wines-426262/",
+    "title": "Regional profile: Nova Scotia",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ }
+}

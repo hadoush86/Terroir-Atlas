@@ -1,0 +1,224 @@
+{
+ "id": "gr-koilada-atalantis",
+ "name": {
+  "local": "Κοιλάδα Αταλάντης",
+  "translit": "Koilada Atalantis"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1521",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1521 — Κοιλάδα Αταλάντης",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7221"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "aglianico",
+   "sauvignon-blanc",
+   "verdicchio-bianco",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "robola",
+   "limnio",
+   "syrah",
+   "carignan-noir",
+   "athiri-lefko-kotinis",
+   "trebbiano-toscano",
+   "malagouzia",
+   "semillon",
+   "garnacha-tinta",
+   "schioppettino"
+  ],
+  "unresolved": [
+   {
+    "name": "Vradyano",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Mavroudi",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Refosco",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1521",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1521_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1521",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1521_sd0.txt."
+  },
+  "spec_names": {
+   "garnacha-tinta": "Grenache Rouge",
+   "schioppettino": "Scioppettino"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-koilada-atalantis.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   23.0,
+   38.65
+  ],
+  "bbox": [
+   22.86145,
+   38.54179,
+   23.13855,
+   38.75821
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR244 Fthiotida). The demarcated area lies within them and can be smaller. The pin stands on Atalanti, the town the valley is named after.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Atalanti",
+    "title": "Atalanti",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1521",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1521_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry, medium sweet and sweet white and red wines; dry, medium dry and medium sweet rosé wine.\n\nThe white wines must hold at least 11% alcohol. Sugar by style: dry up to 9 g/L; medium dry 4.5 to 17.5 g/L; medium sweet 12.5 to 45 g/L.\n\nThe grapes must give a natural alcohol of at least 10.5%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος, γλυκός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος:10.5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g /l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/ l ): Ελάχιστη 12,5 -Μέγιστη 45 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250mg/L 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1521",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1521_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Atalanti stands in ancient Opuntian Locris. Its valley is the old Kalliaron Pedion, the well-tilled plain. In myth Deucalion, father of the Greeks, settled here after the Flood.\n\nDrinking cups, coins, kilns for wine jars, inscriptions and a temple of Dionysus at Larymna all speak of wine. Under Ottoman rule vineyards were taxed as a crop of their own, and deeds of 1710 and 1797 record a sale and a gift of vines set among other vineyards.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Στην αρχαιοελληνική Οπούντια Λοκρίδα είναι χτισμένη σήμερα η Αταλάντη. Η κοιλάδα της δεν είναι άλλη από το τότε «Καλλίαρον Πεδίον», που σημαίνει, καλόργωτη πεδιάδα. Η βαθιά αμπελοοινική της παράδοση χάνεται πρώτα στο μύθο: στον Λοκρό και το γιο του Οπούντα, απογόνους του γενάρχη των Ελλήνων Δευκαλίωνα που εδώ, στο Καλλίαρον Πεδίον, εγκαταστάθηκε μετά τον Κατακλυσμό˙ στον Διόνυσο και στον Βάκχο που ενδιέτριβαν στις απέναντι πλαγιές του Παρνασσού. Η ίδια παράδοση επιβεβαιώνεται από τα ευρήματα και τις ιστορικές μαρτυρίες: τα αγγεία του πότου, τα νομίσματα, τους κεραμικούς κλίβανους αμφορέων κρασιού, τις επιγραφές και τα αναθήματα, το ναό του Διονύσου στη Λάρυμνα και τις γιορτές των χοοποτών. Ύστερα διασχίζοντας το χρόνο, υπογραμμίζει εντυπωσιακά την παρουσία της στα χρόνια της Τουρκοκρατίας και στους σημερινούς καιρούς. Ανάμεσα στους φόρους που υπενοικίαζαν οι κοτζαμπάσηδες της περιοχής από τον Τούρκο βοεβόδα, αναφέρονται και εισφορές για αμπέλια που κατελάμβαναν αρκετές εκτάσεις. Αλλά και τους οθωμανικούς αμπελώνες συχνά τους φύτευαν Έλληνες, με αντάλλαγμα χρήματα ή μέρος των χωραφιών ή δικαίωμα νομής. Σε δικαιοπρακτικά έγγραφα του 1710 και του 1797 αναφέρονται πώληση και δωρεά αμπελιών που βρίσκονται, αντίστοιχα, «μεταξύ των αμπέλων του χωριού» ή συνορεύουν ολοτρίγυρα με άλλα αμπέλια, πράγμα που δηλώνει την ύπαρξη συγκεντρωμένων αμπελώνων με διαφορετικούς ιδιοκτήτες. Στα χρόνια της Ελληνικής επανάστασης σημαντική παρέμεινε πάντοτε η αξία των αμπελιών, όπως προκύπτει από επιστολή του 1829 προς τον προσωρινό διοικητή της Λιβαδειάς, ενώ ενδεικτικό είναι ότι το 1836 ο νομάρχης προτείνει προς τη Βασιλική Γραμματεία των Εσωτερικών να παραχωρηθούν στους εποίκους Μακεδόνες της Αταλάντης «από 3 έως 5 στρέμματα κατά ψυχήν εις εκάστην οικογένειαν προς αμπελοφυτείαν». Η ο καλλιέργεια του αμπελιού παρέμεινε σημαντική στην περιοχή, μαζί μ’ εκείνες του σταριού και της ελιάς, σ’ ολόκληρο το 19 ου αιώνα, για να φτάσει στις αρχές του 20 τα 2000 περίπου στρέμματα στην Αταλάντη και να συνεχιστεί με αμείωτο ρυθμό ως το 1962. Τότε η φυλλοξήρα, που κατεβαίνει όλο και νοτιότερα, μοιάζει να θέτει τέρμα σε μια παράδοση αιώνων. Τ’ αμπέλια ξεραίνονται, τ’ αμπελοτόπια ξεχερσώνονται και τη θέση τους παίρνουν ελαιώνες και σταροχώραφα. Το 1971 δεν απομένουν παρά 367 στρέμματα σε 233 ιδιοκτήτες, με σκοπό κυρίως αυτοκαταναλωτικό. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1521",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1521_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Vradyano"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Mavroudi",
+     "Refosco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος ερυθρός ξηρός, ημίξηρος, ημίγλυκος, γλυκός | Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος, γλυκός | Οίνος ερυθρωπός ξηρός, ημίξηρος, ημίγλυκος",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10391",
+   "title": "Single document PGI-GR-A1521",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

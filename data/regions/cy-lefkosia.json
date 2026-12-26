@@ -1,0 +1,256 @@
+{
+ "id": "cy-lefkosia",
+ "name": {
+  "local": "Λευκωσία",
+  "translit": "Lefkosia"
+ },
+ "country": "CY",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-CY-A1621",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-CY-A1621 — Λευκωσία",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5962"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "xynisteri",
+   "ophtalmo",
+   "yiannoudhi",
+   "welschriesling",
+   "chardonnay-blanc",
+   "agiorgitiko",
+   "riesling-weiss",
+   "vertzami",
+   "cabernet-sauvignon",
+   "muscat-of-alexandria",
+   "maratheftico",
+   "pinot-blanc",
+   "flouriko",
+   "cabernet-franc",
+   "semillon",
+   "merlot-noir",
+   "morocanella",
+   "spourtico",
+   "kanella",
+   "promara",
+   "monastrell",
+   "syrah",
+   "mauro",
+   "assyrtiko"
+  ],
+  "unresolved": [
+   {
+    "name": "ΛΕΥΚΑΔΑ",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "ΟΦΘΑΛΜΟ",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "ΜΑΛΑΓΑ",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-CY-A1621",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-CY-A1621_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-CY-A1621",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-CY-A1621_sd0.txt."
+   }
+  ],
+  "principal": [
+   "ophtalmo",
+   "xynisteri",
+   "sauvignon-blanc",
+   "semillon",
+   "merlot-noir",
+   "vertzami",
+   "chardonnay-blanc",
+   "maratheftico",
+   "monastrell",
+   "syrah",
+   "muscat-of-alexandria",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "mauro"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-CY-A1621",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-CY-A1621_sd0.txt."
+  },
+  "spec_names": {
+   "ophtalmo": "ΟΦΘΑΛΜΟ",
+   "xynisteri": "ΞΥΝΙΣΤΕΡΙ",
+   "sauvignon-blanc": "ΣΟΒΙΝΙΟΝ",
+   "semillon": "ΣΕΜΙΓΙΟΝ",
+   "merlot-noir": "ΜΕΡΛΟ ΝΟΥΑΡ",
+   "chardonnay-blanc": "ΣΙΑΡΤΟΝΕΥ",
+   "maratheftico": "ΜΑΡΑΘΕΥΤΙΚΟ",
+   "monastrell": "ΜΑΤΑΡΟ",
+   "syrah": "ΣΙΗΡΑΖ",
+   "cabernet-sauvignon": "ΚΑΠΕΡΝΕ ΣΩΒΙΝΙΟ",
+   "cabernet-franc": "ΚΑΠΕΡΝΕ ΦΡΑΝ",
+   "mauro": "ΝΤΟΠΙΟ ΜΑΥΡΟ",
+   "assyrtiko": "Asyrtiko",
+   "vertzami": "ΛΕΥΚΑΔΑ",
+   "muscat-of-alexandria": "ΜΑΛΑΓΑ"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/cy/cy-lefkosia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   33.23212,
+   35.12009
+  ],
+  "bbox": [
+   32.27422,
+   34.56908,
+   34.56859,
+   35.67811
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (CY Kýpros). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-CY-A1621",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-CY-A1621_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Lefkosia is the regional wine (PGI, topikos oinos) of the Nicosia district, for still wine. Reds need at least 11% natural alcohol, whites and rosés 10%, and the wine may be made in the district or one next to it.\n\nThe official text describes only the reds: clean in aroma, with good structure and soft tannins. The 2006 and 2007 vintages averaged 13.7% alcohol, 2.4 g/l sugar, 47.5 mg/l total sulphur dioxide, 12.9 meq/l volatile acidity and 65 meq/l total acidity.\n\nChardonnay, Riesling, Sauvignon Blanc and Sémillon may yield 11,000 kg/ha and other whites 14,000 kg/ha. Cabernet Franc, Cabernet Sauvignon, Merlot and Shiraz may yield 8,500 kg/ha and other reds 10,500 kg/ha. A vineyard may exceed its limit by up to 15%.",
+   "original": "Αναλυτικά χαρακτηριστικά: Σε ερυθρούς οίνους εσοδείας 2006 -2007: -κτηθείς αλκοολικός τίτλος: Μέσος όρος 13,7 %vol -ανάγοντα σάκχαρα: Μέσος όρος 2,4 g/l -ολικό θειώδες οξύ: Μέσος όρος 47,5 mg/l -πτητική οξύτητα: Μέσος όρος 12,9 meq/l -ολική οξύτητα: Μέσος όρος 65 meq/l Οργανοληπτικά χαρακτηριστικά: Οι οίνοι χαρακτηρίζονται από: -αρωματική καθαρότητα -καλή δομή -μαλακές τανίνες",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-CY-A1621",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-CY-A1621_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The Nicosia district covers 2,717 km², 30% of Cyprus. Its vineyards are mainly on the northern slopes of the Troodos mountains, so most face north and get less sun.\n\nThey lie from 500 to 1,300 m on steep slopes that average 20 to 40°, with many ravines. The soils are volcanic, stony and barren, and are usually terraced for planting, which makes the vineyards very hard to look after.\n\nSummers are fairly mild and winters cold. From 1991 to 2005 the mean was 15.1 °C, with 22 to 24.8 °C in summer and 6 to 7.6 °C in winter, 7.4 hours of sun a day and 721.7 mm of rain a year, most of it from December to March.\n\nThe vineyards are almost entirely Mavro and Xynisteri, with a little Maratheftiko. Most are planted unevenly as bush vines. Vines must be at least 4 years old, with at least 168 plants per 1,000 m². The harvest usually goes into wooden crates.",
+   "original": "Λεπτομέρειες της γεωγραφικής περιοχής: 1. Φυσικοί παράγοντες: Η επαρχία Λευκωσίας βρίσκεται στο βόρειο τμήμα των περιοχών της Κύπρου που ασκεί αποτελεσματικό έλεγχο η Κυπριακή Δημοκρατία και συνορεύει με την επαρχία Πάφου στα νοτιοδυτικά, με την επαρχία Κερύνειας στα βόρεια, με την επαρχία Λάρνακας στα νοτιοανατολικά, με την επαρχία Αμμοχώστου στα ανατολικά και με την επαρχία Λεμεσού στα νότια. 2 Η περιοχή Λευκωσίας καταλαμβάνει 2.717 km και καλύπτει το 30% ολόκληρης της Κύπρου. Κλιματολογικά χαρακτηριστικά: Οι αμπελουργικές περιοχές τοποθετούνται κυρίως στις βόρειες πλαγιές της οροσειράς του Τροόδους με σχετικά ήπιο κλίμα κατά τους καλοκαιρινούς μήνες και ψυχρό τη χειμερινή περίοδο. Με βάση καταμετρήσεις την περίοδο 1991 – 2005, η μέση ημερήσια θερμοκρασία κυμαίνεται στους 15.1 βαθμούς Κελσίου. Ημέση ημερήσια θερμοκρασία κατά τη διάρκεια του καλοκαιριού κυμαίνεται μεταξύ 22 και 24.8 βαθμών Κελσίου, ενώ το χειμώνα κυμαίνεται μεταξύ 6 και 7.6 βαθμών Κελσίου. Ανάγλυφο/ εδαφολογικά χαρακτηριστικά: ορεινό εδαφικό ανάγλυφο, έντονης φυσικής κλίσης σε υψόμετρα που κυμαίνονται από 500μ μέχρι 1300μ., με μέση ο ο κλίση από 20 έως 40 , με πολλές χαράδρες και πολλαπλές οροσειρές, με ηφαιστειογενή και πετρώδη και άγονα εδάφη. Το έδαφος συνήθως διαμορφώνεται σε αναβαθμίδες προκειμένου να είναι εφικτή η εγκατάσταση αμπελώνων. Η μέση ημερήσια διάρκεια ηλιοφάνειας ανέρχεται στις 7.4 ώρες την ημέρα. Η μέση ετήσια βροχόπτωση κυμαίνεται στα 721,7mm. Οι μήνες Δεκέμβριος, Ιανουάριος, Φεβρουάριος και Μάρτιος παρουσιάζουν την πιο ψηλή βροχόπτωση ενώ οι υπόλοιποι μήνες παρουσιάζουν ελάχιστη βροχόπτωση. 2. Ανθρωπογενείς παράγοντες: Οι αμπελώνες καταλαμβάνουν τις άγονες και επικλινείς περιοχές με αποτέλεσμα η συντήρηση τους να είναι εξαιρετικά δύσκολη. Σε αυτή την περιοχή συναντιούνται στην πλειοψηφία αμπελώνες με ακανόνιστη φύτευση. Στοιχειώδη μέτρα λαμβάνονται για καταπολέμηση των ζιζανίων. Η διαμόρφωση των αμπελώνων γίνεται σε κυπελλοειδές σχήμα και η ποικιλιακή δομή αποτελείται σχεδόν αποκλειστικά από Ντόπιο Μαύρο και Ξυνιστέρι και σε μικρότερο βαθμό από Μαραθεύτικο. Οι μέγιστες αποδόσεις καθορίστηκαν από τους ιδίους τους παραγωγούς (αμπελοκαλλιεργητές και οινοποιούς) στη βάση εμπειρικών στοιχείων που συλλέχθηκαν διαχρονικά και θεσμοθετήθηκαν το 2004 μέσω εθνικών διαταγμάτων. Οι επιτρεπόμενες οινολογικές πρακτικές ορίζονται στην κοινοτική νομοθεσία, όμως παραδοσιακά εφαρμόζονται κατά κύριο λόγο οι πρακτικές που αφορούν την αυξομείωση της οξύτητας, την προσθήκη θειώδους και τη διαύγαση και σταθεροποίηση των οίνων. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-CY-A1621",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-CY-A1621_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "ΛΕΥΚΑΔΑ",
+     "ΟΦΘΑΛΜΟ",
+     "ΜΑΛΑΓΑ"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-01-26; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "11% vol. για ερυθρούς και 10% vol. για λευκούς και ερυθρωπούς",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10380",
+   "title": "Technical file PGI-CY-A1621",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

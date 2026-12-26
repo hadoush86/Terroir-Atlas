@@ -1,0 +1,97 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Fresno",
+   "Madera"
+  ],
+  "label": "Fresno and Madera counties"
+ },
+ "year": 2025,
+ "total_ha": 22887,
+ "grapes": [
+  {
+   "name": "French Colombard",
+   "colour": "white",
+   "pct": 20.4,
+   "ha": 4678,
+   "id": "colombard"
+  },
+  {
+   "name": "Rubired",
+   "colour": "red",
+   "pct": 11.7,
+   "ha": 2687,
+   "id": "rubired"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 10.7,
+   "ha": 2439,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Zinfandel",
+   "colour": "red",
+   "pct": 7.4,
+   "ha": 1685,
+   "id": "primitivo"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 6.5,
+   "ha": 1487,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Pinot Gris",
+   "colour": "white",
+   "pct": 5.3,
+   "ha": 1216,
+   "id": "pinot-gris"
+  },
+  {
+   "name": "Barbera",
+   "colour": "red",
+   "pct": 5.1,
+   "ha": 1161,
+   "id": "barbera-nera"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 4.7,
+   "ha": 1079,
+   "id": "merlot-noir"
+  }
+ ],
+ "other_pct": 28.2,
+ "colours": {
+  "red": 50.4,
+  "white": 49.6
+ },
+ "note": "Share of wine-grape area planted in Fresno and Madera counties in 2025. Published per county, so this describes these counties as a whole, not only Madera. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-madera"
+}

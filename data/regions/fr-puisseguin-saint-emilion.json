@@ -1,0 +1,266 @@
+{
+ "id": "fr-puisseguin-saint-emilion",
+ "name": {
+  "local": "Puisseguin Saint-Emilion"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0992",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5207",
+     "title": "Cahier des charges (PDO-FR-A0992, eAmbrosia attachment 5207)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 14 novembre 1936 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1763 of 2 décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5207",
+     "title": "Cahier des charges (PDO-FR-A0992, eAmbrosia attachment 5207)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0992 — Puisseguin Saint-Emilion",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1862"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-puisseguin-saint-emilion.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.07095,
+   44.92973
+  ],
+  "bbox": [
+   -0.09805,
+   44.90682,
+   -0.04736,
+   44.9529
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "cot",
+   "merlot-noir",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "verdot-petit": "Petit Verdot"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carmenère",
+      "id": "carmenere"
+     },
+     {
+      "name": "Petit verdot",
+      "id": "verdot-petit"
+     }
+    ]
+   }
+  ],
+  "roles_version": "2 décembre 2011",
+  "proportion_rules": {
+   "text": "The accessory grapes make up at most 10% of the vineyard. The shares are checked over all the plots of the estate that make this wine.",
+   "lang": "fr",
+   "original": "La proportion des cépages accessoires est inférieure ou égale à 10 % de l'encépagement. La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée.",
+   "translated_by": "editorial"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5207",
+   "title": "Cahier des charges (PDO-FR-A0992, eAmbrosia attachment 5207)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0992",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0992_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 65.0,
+   "min_planting_density_vines_ha": 5500.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 53.0,
+     "ceiling_hl_ha": 65.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5207",
+    "title": "Cahier des charges (PDO-FR-A0992, eAmbrosia attachment 5207)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 2 décembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5207",
+    "title": "Cahier des charges (PDO-FR-A0992, eAmbrosia attachment 5207)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Puisseguin-Saint-Émilion covers still red wines. Natural alcohol is at least 11%, and total alcohol at most 13.5% if the must is enriched. Every lot sold holds at most 0.30 g/L of malic acid and 3 g/L of sugar (glucose and fructose).\n\nIn wine sold in bulk, volatile acidity is at most 13.26 milliequivalents per litre and total sulphur dioxide at most 140 mg/L. The limit for total acidity is that of EU law.\n\nThe wines come mainly from Merlot. They are powerful and round, deep in colour, with intense red fruit and a bouquet that grows complex with age.",
+   "original": "Caractéristiques analytiques Les vins sont des vins rouges tranquilles. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 % et ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. Tout lot de vin commercialisé (en vrac) ou conditionné présente une teneur en acide malique inférieure ou égale à 0,30 gramme par litre. Tout lot de vin commercialisé (en vrac) ou conditionné présente une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale à 3 grammes par litre. Tout lot de vin commercialisé (en vrac) présente une teneur en acidité volatile inférieure ou égale à 13,26 milliéquivalents par litre, soit 0,79 gramme par litre exprimé en acide acétique (0,65 gramme par litre exprimé en H SO ). 2 4 Tout lot de vin commercialisé (en vrac) présente une teneur en anhydride sulfureux total inférieure ou égale à 140 milligrammes par litre. La teneur en acidité totale est celle fixée par la règlementation communautaire Caractéristiques organoleptiques Les vins sont , issus majoritairement du cépage merlot N. Ils sont puissants et ronds, à la couleur soutenue, aux arômes de fruits rouges intenses développant un bouquet complexe au vieillissement. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0992",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0992_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is the part of the commune of Puisseguin that existed before it joined with Monbadon in 1989. It is 48 km north-east of Bordeaux and 10 km north-east of Saint-Émilion.\n\nThe centre is a limestone plateau that reaches 100 m, worn away in part by streams. Its soils are red clay and limestone, and thin. The slope below is soft, fine-grained limestone with more clay. To the north and at the edges lie sand and gravel with layers of silty clay. Those soils are often leached and not very fertile.\n\nThe country is hilly, a mosaic of vines dotted with small woods and château parks. Old stone quarries make superb cellars, at a steady 12 to 16°C.\n\nThe climate is mild and oceanic, with moderate swings of temperature.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique de l’appellation d’origine contrôlée « Puisseguin Saint-Emilion » est limitée à une partie de la commune de Puisseguin, correspondant à cette commune telle qu’elle était définie avant sa fusion avec celle de Monbadon en 1989. Cette zone est située au nord-est du département de la Gironde, à 48 kilomètres au nord-est de Bordeaux et à 10 kilomètres au nord-est de Saint-Emilion, en pays libournais. Le substrat géologique est caractérisé, dans la partie centrale de la zone géographique, par les terrains tertiaires aquitains d’origine marine représentés par un plateau calcaire à « astéries », dont l’altitude atteint 100 mètres. Le relief est le résultat de la destruction partielle de ces formations par les rivières (ruisseau de La Barbanne en particulier). Le coteau, au pied de la table calcaire, laisse apparaître la molasse du « fronsadais », formation lacustre constituée d’une roche calcaire tendre à texture fine. Au nord et sur une frange à l’est et à l’ouest, cette assise disparaît, au profit d’un système détritique dénommé « Sables et graviers du Périgord », dépôts lenticulaires caractérisés par une alternance de sables grossiers ou de graviers avec des intercalations d’argiles silteuses. Sur le plateau calcaire, les sols sont argilo-calcaires de couleur rouge, peu épais, avec des faciès plus argileux sur la molasse du « fronsadais ». Sur les formations détritiques, les sols présentent des textures sablo-argileuses ou sablo-limoneuses avec quelques graviers épars. Ce sont des sols souvent lessivés de fertilité faible. Le paysage au relief tourmenté est constitué de collines où l’on trouve une mosaïque de parcelles de vignes couvrant les pentes et le plateau, ponctuées de bosquets ou des parcs de châteaux. Les fonds de vallons, souvent boisés et frais rompent la monotonie et soulignent le vignoble. L’extraction de la pierre a laissé de superbes caves monolithes exploitées comme chais car la température constante, entre 12°C et 16°C, et l’hygrométrie conviennent parfaitement à la conservation des vins. Au cours du temps, l’homme a façonné le paysage pour faciliter le travail de la vigne. Le climat, comme l’ensemble de la Gironde, en bordure de l’Océan Atlantique, est un climat tempéré océanique, avec des écarts de températures modérés favorisant la culture de la vigne. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0992",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0992_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ }
+}

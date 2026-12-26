@@ -1,0 +1,172 @@
+{
+ "id": "ar-salta",
+ "name": {
+  "local": "Salta"
+ },
+ "country": "AR",
+ "parent": null,
+ "children": [
+  "ar-cachi",
+  "ar-cafayate",
+  "ar-molinos",
+  "ar-san-carlos-salta"
+ ],
+ "classification": {
+  "scheme": "Ley 25.163 (Argentina): Indicación Geográfica / Denominación de Origen Controlada",
+  "level": "I.G.",
+  "eu_type": null,
+  "register_id": "INV Res. C.32/2002",
+  "status": "registered",
+  "year_created": {
+   "value": 2002,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+     "title": "Indicaciones Geográficas y Denominaciones de Origen reconocidas y protegidas de la República Argentina (listado completo, actualizado a septiembre 2025)",
+     "publisher": "Instituto Nacional de Vitivinicultura (INV), Departamento de Protección del Origen",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Linked from https://www.argentina.gob.ar/inv/proteccion-del-origen-ig-y-doc"
+    }
+   ],
+   "note": "Year of the first INV recognition resolution listed"
+  },
+  "governing_body": "Instituto Nacional de Vitivinicultura (INV)",
+  "status_note": "Location per INV: Salta. Norm: Resolución INV Nº C.32/2002"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+   "title": "Indicaciones Geográficas y Denominaciones de Origen reconocidas y protegidas de la República Argentina (listado completo, actualizado a septiembre 2025)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Departamento de Protección del Origen",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Linked from https://www.argentina.gob.ar/inv/proteccion-del-origen-ig-y-doc"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ar/ar-salta.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -63.25771,
+   -24.2078
+  ],
+  "bbox": [
+   -68.56876,
+   -26.4168,
+   -62.34141,
+   -21.99877
+  ],
+  "sources": [
+   {
+    "url": "https://wms.ign.gob.ar/geoserver/ows",
+    "title": "IGN WFS: ign:departamento, ign:localidad_bahra, ign:sublocalidad_entidad_bahra",
+    "publisher": "Instituto Geográfico Nacional de la República Argentina (IGN); BAHRA",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Drawn as the whole province of Salta (IGN); the INV resolution's legal limit was not transcribed."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An Argentine geographical indication (I.G.) certifies where the grapes were grown; it sets no grape list of its own."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Vines have been grown in the Calchaquí valleys, the heart of Salta’s wine country, since the 18th century. The Diaguita-Calchaquí people had lived there for some 2,000 years. Growth has been quick: across the valleys, which also reach into Tucumán and Catamarca, the vineyard grew from 2,303 ha in 2000 to 4,182 ha.",
+  "key_dates": [
+   {
+    "year": 2002,
+    "event": "Salta is registered as a geographical indication (I.G.)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://api.winesofargentina.org/uploads/web/regiones/norte/pdf/pdf-viejos/-NORTH-REGION-ENG.pdf",
+    "title": "North Region (INV figures, end of 2021)",
+    "publisher": "Wines of Argentina",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://blog.winesofargentina.com/destacadas/the-calchaqui-valleys/",
+    "title": "The Calchaquí Valleys",
+    "publisher": "Wines of Argentina",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the descriptions by Wines of Argentina.\n\nThe vineyards lie in deep, high valleys. Around Cafayate they start at 1,650 m; at Payogasta, in Cachi, they reach 3,111 m, among the highest in the world. Days are sunny and nights are cool. The soils are mostly sand or sandy loam over stones, so water drains fast. Rivers and springs feed the irrigation. Spring storms and hail are a risk.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://api.winesofargentina.org/uploads/web/regiones/norte/pdf/pdf-viejos/-NORTH-REGION-ENG.pdf",
+     "title": "North Region (INV figures, end of 2021)",
+     "publisher": "Wines of Argentina",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://blog.winesofargentina.com/destacadas/the-calchaqui-valleys/",
+     "title": "The Calchaquí Valleys",
+     "publisher": "Wines of Argentina",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Salta” on the label",
+     "rule": "A place name may be used only if it is registered, for example as an I.G. (geographical indication), and the winery has been given the right to use it for that wine."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. Two or three grapes may be named in order of their share if together they reach 85%; any below 10% needs its percentage."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    },
+    {
+     "term": "“Gran Reserva”",
+     "rule": "For a red, at least 18 months of ageing once the wine is stable, and at least 140 kg of listed grapes for every 100 litres of wine."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.argentina.gob.ar/inv/consultas-inv/etiquetado-de-productos-vitivinicolas",
+    "title": "Etiquetado de productos vitivinícolas: Resolución 37/2025, Anexo D (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

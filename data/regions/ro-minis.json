@@ -1,0 +1,250 @@
+{
+ "id": "ro-minis",
+ "name": {
+  "local": "Miniş"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A0029",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A0029 — Miniş",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4987"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-minis.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   21.68941,
+   46.2422
+  ],
+  "bbox": [
+   21.46035,
+   45.97469,
+   21.9953,
+   46.50917
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "feteasca-regala",
+   "furmint",
+   "kadarka-kek",
+   "merlot-noir",
+   "muscat-ottonel",
+   "mustoasa-de-maderat",
+   "novac",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "syrah",
+   "welschriesling",
+   "blaufraenkisch",
+   "feteasca-neagra"
+  ],
+  "unresolved": [
+   {
+    "name": "Traminer Roz",
+    "why": "ambiguous: [10797, 12609]"
+   },
+   {
+    "name": "Tămâioasă Românească",
+    "why": "ambiguous: [12246, 25546]"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "kadarka-kek": "Cadarcă",
+   "chardonnay-blanc": "Chardonnay",
+   "feteasca-regala": "Fetească Regală",
+   "furmint": "Furmint",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muscat Ottonel",
+   "mustoasa-de-maderat": "Mustoasă de Măderat",
+   "novac": "Novac",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling de Rhin",
+   "welschriesling": "Riesling Italian",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "blaufraenkisch": "Burgund Mare",
+   "feteasca-neagra": "Fetească Neagră"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-RO-A0029",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-RO-A0029_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 112.5,
+   "max_yield_kg_ha": 15000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Miniș makes white, rosé and red wines. They need at least 11% alcohol. Total acidity is at least 5.5 g/L in whites and 4.5 g/L in reds, and extract without sugar 17 g/L in whites and rosés and 19 g/L in reds.\n\nVolatile acidity is at most 18 meq/L (1.08 g/L) in whites and rosés and 20 meq/L (1.2 g/L) in reds. Total sulphur dioxide is at most 150 mg/L in dry reds and 200 mg/L in dry whites and rosés. From 5 g/L of sugar upwards the ceilings are 200 and 250 mg/L.\n\nFree sulphur dioxide should be 10 to 20 mg/L in dry reds, 20 to 30 mg/L in dry whites and rosés and 50 to 60 mg/L in wines with sugar.\n\nReds need a full malolactic fermentation, which softens their acidity, and too much free sulphur dioxide would hold it back. Sulphates are at most 1 g/L, with higher limits for some aged or enriched wines, and sodium at most 60 mg/L unless the vines grow on salty soil.\n\nMuscat Ottonel: Straw yellow or intense yellow, depending on how ripe the grapes were. Delicate floral hints and a typical muscat aroma, soon turning into a gentle, complex honey bouquet. Full and harmonious, with a pleasant roundness and a velvety touch, but low in acidity.\n\nTraminer roz: Brilliant yellowish green, with a fresh rose-petal aroma. Fine and harmonious, with a touch of freshly cut hay. It gains character in bottle.\n\nSauvignon: Brilliant pale yellow with greenish reflections. An intense aroma of vine flower, replaced by a very complex bouquet after short ageing. Fruity, fresh and pleasantly acidic. Older wines recall melon and are ample and long.\n\nPinot gris: Greenish white, slightly yellowish if the grapes were overripe. A slightly rustic aroma of freshly cut summer apples. Supple, with a hint of rye-bread crust. Slight ageing brings dried apples, acacia flowers and a touch of bitterness.\n\nFurmint: Greenish white with pale yellow reflections. An aroma of exotic fruit. Imposing and original, like biting into a juicy exotic fruit, with a clean finish.\n\nFetească regală: Greenish yellow, reaching golden yellow when ready to drink. A discreet aroma of tart summer apples and wild flowers, moving to cut hay and honey. Savoury, well defined, full-bodied and balanced.\n\nRiesling: Brilliant greenish white. No particular aroma when young, then mineral, stony notes. Fruity, very fresh, clean and sober, with pleasant acidity.\n\nMustoasă de Măderat: Greenish yellow like an unripe lemon, turning pale yellow in bottle but keeping its green tint. Crisp green apple and vine flower on the nose. Fresh and lively from its high acidity, yet long-lasting. It is drunk young and does not need ageing.\n\nChardonnay: Golden yellow. A discreet acacia flower aroma with hints of cut hay, gaining fresh butter and honey with slight ageing. Floral and balanced, with soft, velvety acidity.\n\nTămâioasă românească: Yellow to intense yellow, depending on how ripe the grapes were. Delicate floral hints and the fine aroma typical of the grape. Full and harmonious, with a velvety touch.\n\nCabernet Sauvignon: Dark ruby red with bluish reflections when young, brick red with age. Wild leaves, grass and stalks at first, then blackberries, ripe plums, sour cherries and coffee. Young wines are too harsh and tannic to enjoy and need at least 2 years of maturing, with discreet vanilla if in barrique. They then turn round and velvety, at their best after 4 to 5 years in bottle.\n\nMerlot: Brilliant ruby red, faintly bluish when young, with terracotta tints after ageing. Forest fruit and fresh raspberry, with oak and vanilla after 1 to 2 years in barrique. Less astringent than Cabernet Sauvignon, velvety, recalling bitter cherries, cocoa and chocolate. Ageing brings an attractive bouquet and a round, long taste.\n\nPinot noir: Dark cherry red, faintly bluish when young. Cherries and strawberries, then raisins, hay, black pepper and even cinnamon and sweet almonds with age. Fine, delicate and complex, \"like liquid silk\". It is best 5 to 8 years after the harvest, when it shows a note of overripe sour cherries.\n\nFetească neagră: Garnet red, intense and brilliant. Complex, original aroma with a true floral note, moving to blackcurrants and dried plums with age. Well built, full-bodied and savoury, growing more harmonious and supple, with fitting acidity.\n\nBurgund mare: Garnet red with violet tints, deep enough to stain the glass. Ripe forest fruit: redcurrant, lingonberry, blackberry and blueberry, with discreet vanilla after ageing. Balanced and long, with astringent but well-judged tannins and a pleasant velvety feel.\n\nCadarcă: Bright to dark red, lightly coloured unless the grapes are picked in several passes. Distinctive fresh-fruit aroma, turning into a complex bouquet of ripe forest fruit after 2 to 3 years. Rich in extract, full and velvety, sometimes acidic. Shrivelled grapes give oxidative wines with a clove aroma. The noble-rot version can taste slightly caramelised and recall Tokaj.\n\nSyrah: Bright red. Floral bouquet with very intense aromas of pepper and bay leaf and some leafy notes. Tannic and full, with hints of dates and figs and an astringent finish.\n\nNovac: Intense ruby red with violet reflections, brick red at maturity. Blueberries, cloves, juniper and black pepper. Well-integrated tannin, wild in character but with fine acidity.",
+   "original": "Caracteristici analitice si organoleptice Caracteristici analitice: -tărie alcoolică dobândită: minim 11 % în volume -aciditate totală (acid tartric): minim 5,5 g/l la soiurile albe şi minim 4,5 g/l la soiurile roşii -aciditate volatilă (acid acetic): * 18 miliechivalenti pe litru sau 1,08 g/l, pentru vinurile albe şi roze; * 20 miliechivalenti pe litru sau 1,2 g/l, pentru vinurile roşii. -extract sec nereducător: minim 17 g/l la vinurile albe şi roze D.O.C.-C.M.D. şi minim 19 g/l la vinurile roşii D.O.C.-C.M.D. -dioxid de sulf total, maxim : * 150 mg/l pentru vinuri roşii seci; * 200 mg/l pentru vinuri albe şi roze seci; * 200 mg/l pentru vinuri roşii, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; * 250 mg/l pentru vinuri albe şi roze, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; -dioxid de sulf liber : 10-60 mg/l, în funcţie de tipul de vin, astfel : -la vinurile roşii seci, 10-20 mg/l -la vinurile albe şi roze seci, 20-30 mg/l -la vinurile cu rest de zahăr, 50-60 mg/l Cantităţi prea mari de dioxid de sulf liber, în vinurile roşii, împiedică fermentaţia malolactică. Vinurile cu D.O.C. ”MINIŞ”, au nevoie de o fermentaţie malolactică lentă şi îndestulătoare. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0029",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0029_sd0.txt. Summed up in English for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Miniș lies in Arad county, where the Zarand hills end, on stony, iron-rich soils. Over ten years the average was 11.2°C, with 644 mm of rain, 365 mm of it in the growing season. The season brings 3,291°C of warmth and 1,490 hours of sun.\n\nSlopes make a clear difference. Cadarcă has 60% more pigment there than on the flat, and Cabernet Sauvignon reaches 1,647 mg per kilo. Sugar is 11% higher on slopes and 8% higher on plateaus and terraces.\n\nFor late and noble-rot harvests the grapes are picked selectively. The wines are very rich in extract, and the reds need longer ageing.",
+   "original": "Legatura cu aria delimitata Detalii privind zona geografică: Calitatea şi caracteristicile vinurilor produse în arealul delimitat pentru denumirea de origine controlată “MINIŞ” se datorează în mod esenţial mediului geografic, cu factorii săi naturali şi umani şi strugurii din care sunt produse provin exclusiv din această arie geografică, cu condiţia respectării tuturor prevederilor din prezentul caiet de sarcini. Factorul natural caracteristic este zona colinară, terminaţiile Dealurilor Zărandului, cu soluri scheletice, bogate în fier şi microelemente. Factorul uman aduce tradiţia recoltării pe ales sau în mai multe treceri, cu precădere la soiurile care se pretează la culesul târziu sau la înnobilarea boabelor. Vinurile obţinute în acest areal sunt foarte extractive, cele roşii necesitând o perioadă mai mare de maturare şi învechire decât în alte regiuni viticole din arealul românesc Plantaţiile viticole beneficiază de expoziţie predominant sudică, cu excepţii sud-vest sau sud-est. Rezultă o varietate distinctă de situaţii topoclimatice, specifice plaiurilor viticole din acest areal, în aceleaşi condiţii de latutidine, longitudine şi soi cultivat. Microclimatul cu influenţe mediteraneene aduce în zonă toamne lungi, o călduroase şi uscate. Date ecoclimatice: temperatura medie anuală 11,2 C, suma o precipitaţiilor anuale 644 mm, suma temperaturilor active 3.291 C, suma orelor de insolaţie 1.490 şi suma precipitaţiilor active 365 mm. Umiditatea relativă a aerului este de circa 75 %, media pe 10 ani. Aptitudinea oenoclimatică a regiunii viticole (indicele termoheliohidric cuprins între 4.600 – 5.100) în care se încadrează arealul delimitat pentru D.O.C. ”MINIŞ” cu 4.666, este pregnant favorabilă pentru producerea vinurilor roşii de înaltă calitate. Pantele abrupte, terasate pentru cultivarea viţei de vie fragmentează şi frânează forţa vânturilor şi curenţilor reci. Pe timp calm, prin încălzirea versanţilor, se asigură o circulaţie domoală a aerului, favorabilă desfăşurării proceselor fiziologice ale plantelor şi acumulărilor calitative în boabele de struguri. Pantele previn stagnarea excesului de apă, înlesnind încălzirea solului şi prevenind instalarea putregaiului cenuşiu al strugurilor. Cantitatea de pigmenţi antocianici la soiul Cadarcă este cu 60 % mai mare pe pantă, decât pe amplasamentul de la baza pantei. Conţinutul de antociani poate ajunge la 1.647 mg/kg struguri, la Cabernet Sauvignon. Sporul de zaharuri este mai mare cu 11 % pe pantă si cu 8 % pe platou sau terasă, decât pe amplasamentele joase. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0029",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0029_sd0.txt. Summed up in English for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Traminer Roz",
+     "Tămâioasă Românească"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "D.O.C.-C.T.",
+     "D.O.C.-C.I.B."
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "vinuri albe: Traminer roz",
+     "D.O.C.-C.T.: Traminer roz",
+     "D.O.C.-C.I.B.: Traminer roz"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "vinuri albe: Tămâioasă românească",
+     "D.O.C.-C.T.: Tămâioasă românească"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

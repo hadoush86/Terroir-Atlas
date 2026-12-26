@@ -1,0 +1,146 @@
+{
+ "id": "us-verde-valley",
+ "name": {
+  "local": "Verde Valley",
+  "en": "Verde Valley"
+ },
+ "country": "US",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.280",
+  "status": "registered",
+  "year_created": {
+   "value": 2021,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.280",
+     "title": "27 CFR § 9.280 Verde Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2021-12-10."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "AZ"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.280",
+   "title": "27 CFR § 9.280 Verde Valley",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-verde-valley.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -111.93234,
+   34.68188
+  ],
+  "bbox": [
+   -112.13402,
+   34.51036,
+   -111.75689,
+   34.86077
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(c) Boundary. The Verde Valley viticultural area is located in Yavapai County, Arizona. The boundary of the Verde Valley viticultural area is as described as follows:\n\n(1) The beginning point of the boundary is at the intersection of the 3,800-foot elevation contour and the northern boundary of Section 32, T17N/R3E, on the Clarkdale Quadrangle. From the beginning point, proceed east along the northern boundary of Section 32 until its intersection with the Verde River; then\n\n(2) Proceed north along the Verde River to its intersection with the western boundary of Section 21, T17N/R3E; then\n\n(3) Proceed north along the western boundaries of Sections 21 and 16 to the intersection with the 3,800-foot elevation contour; then\n\n(4) Proceed southerly then easterly along the 3,800-foot elevation contour, crossing onto the Page Springs Quadrangle, to its intersection with Bill Gray Road in Section 18, T16N/R4E; then\n\n(5) Proceed north along Bill Gray Road to its intersection with an unnamed, unimproved road known locally as Forest 761B Road in Section 32, T17N/R4E; then\n\n(6) Proceed east, then northeast, along Forest 761B Road to its intersection with Red Canyon Road in Section 26, T17N/R4E; then\n\n(7) Proceed south along Red Canyon Road to its intersection with U.S. Highway 89 Alt. in Section 35, T17N/R4E; then\n\n(8) Proceed east over U.S. Highway 89 Alt. in a straight line to and unnamed, unimproved road known locally as Angel Valley Road, and proceed southeasterly along Angel Valley Road as it becomes a light-duty road, crossing over Oak Creek, and continuing along the southernmost segment of Angel Valley Road to its terminus at a structure on Deer Pass Ranch in Section 12, T16N/R4E; then\n\n(9) Proceed south in a straight line to the 3,800-foot elevation contour in Section 12, T16/NR4E; then\n\n(10) Proceed south-southeasterly along the 3,800-foot elevation contour, crossing over the southwestern corner of the Sedona Quadrangle and onto the Lake Montezuma Quadrangle, to the intersection of the contour line with an unnamed creek in Section 6, T15N/R5E; then\n\n(11) Proceed southwesterly along the unnamed creek until its intersection with the 3,600-foot elevation contour in Section 1, T15N/R4E; then\n\n(12) Proceed southerly along the 3,600-foor elevation contour, crossing briefly onto the Cornville Quadrangle and then back onto the Lake Montezuma Quadrangle, to the intersection of the elevation contour with an unnamed secondary highway known locally as Cornville Road in Section 7, T15N/R5E; then\n\n(13) Proceed southeast along Cornville Road to its intersection with the 3,600-foot elevation contour in Section 20, T15N/R5 E; then\n\n(14) Proceed easterly, then southerly, along the elevation contour to its intersection with the boundary of the Montezuma Castle National Monument in Section 36, T15N/R5E; then\n\n(15) Proceed west, southeast, southwest, and then east along the boundary of the Montezuma Castle National Monument to its intersection with range line separating R5E and R6E; then\n\n(16) Proceed south along the R5E/R6E range line, crossing onto the Camp Verde Quadrangle, to the intersection of the range line and the southeastern corner of Section 12, T14N/R5E; then\n\n(17) Proceed west along the southern boundaries of Sections 12, 11, 10, and 9 to the intersection of the southern boundary of Section 9 and the Montezuma Castle National Monument; then\n\n(18) Proceed along the boundary of the Montezuma Castle National Monument in a counterclockwise direction to the intersection of the monument boundary and the 3,300-foot elevation contour in Section 16, T14N/R5E; then\n(19) Proceed southerly, then southeasterly, along the 3,300-foot elevation contour to its intersection with the eastern boundary of Section 18, T13N/R6E; then\n\n(20) Proceed south along the eastern boundary of Section 18 to its intersection with the southern boundary of Section 18; then\n\n(21) Proceed west along the southern boundaries of Sections 19, 13, 14, 15, 16, 17, and 18, T13N/R53, and Section 13, T13N/R4E, to the intersection with the 3,800-foot elevation contour in Section 13, T13N/R4E; then\n\n(22) Proceed northwesterly along the 3,800-foot elevation contour, crossing over the Middle Verde and Cornville Quadrangles and onto the Cottonwood Quadrangle, to the intersection of the elevation contour with an unnamed creek in Del Monte Gulch in Section 5, T15N/R3E; then\n\n(23) Proceed westerly along the unnamed creek to its intersection with the 5,000-foot elevation contour in Section 26, T16N/R2E; then\n\n(24) Proceed northerly along the 5,000-foot elevation contour, crossing over the Clarkdale Quadrangle and onto the Munds Draw Quadrangle, to the intersection of the elevation contour with a pipeline in Section 4, T16N/R2E; then\n\n(25) Proceed southeasterly along the pipeline, crossing onto the Clarkdale Quadrangle, and continuing northeasterly along the pipeline to its intersection with the 3,800-foot elevation contour in Section 32, T17N/R3E; then\n\n(26) Proceed northerly along the 3,800-foot contour, returning to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.280",
+     "title": "27 CFR § 9.280 Verde Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

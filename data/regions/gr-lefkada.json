@@ -1,0 +1,175 @@
+{
+ "id": "gr-lefkada",
+ "name": {
+  "local": "Λευκάδα",
+  "translit": "Lefkada"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0866",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0866 — Λευκάδα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6402"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "merlot-noir",
+   "vertzami",
+   "verdea"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0866",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0866_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0866",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0866_sd0.txt."
+  },
+  "spec_names": {
+   "verdea": "Vardea"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-lefkada.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   20.64959,
+   38.71051
+  ],
+  "bbox": [
+   20.55065,
+   38.54067,
+   20.96134,
+   38.85271
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR224 Lefkada). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0866",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0866_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry white wine; dry, medium dry and medium sweet red wine; dry, medium dry, medium sweet and sweet rosé wine.\n\nDry white: at least 11.5% alcohol and up to 9 g/L of sugar. Dry red: at least 12% alcohol and up to 9 g/L of sugar.\n\nTotal acidity is 3.5 to 7.5 g/L or 3.5 to 7 g/L, volatile acidity at most 1.08 or 1.2 g/L and total sulphur dioxide at most 150 or 200 mg/L, depending on the wine.\n\nThe white is pale yellow with green glints. Its complex nose has a strong floral scent, typical of the Vardea grape of the area. The taste is balanced and rich, with a long, aromatic finish.",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11,5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5% Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l ): Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L *όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Χρώμα υποκίτρινο με πράσινες ανταύγειες. Σύνθετη μύτη με έντονο άρωμα λουλουδιών χαρακτηριστικό της ποικιλίας Βαρδέα που καλλιεργείται στην περιοχής. Ισορροπημένη γεύση, πλούσιο σώμα και επίγευση αρωματική μακράς διάρκειας. Οίνος Ερυθρός ξηρός, ημίξηρος, ημίγλυκος Αναλυτικά χαρακτηριστικά: 1. Οίνος Ερυθρός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 12,0 % Vol -Ολικός αλκοολικός τίτλος: Ελάχιστος 12,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3,5 -Μέγιστη 7,0 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1,2 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 150 mg/L 2. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0866",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0866_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Lefkada is mountainous: 72.6% of the land is upland. Limestone shapes rocky slopes, outcrops and natural plateaus, where vineyards were once a main occupation. The plains lie around the town and Vasiliki.\n\nWinters are mild and wet, sunshine is long and summers almost rainless. The mean temperature is 17 to 18°C. Rain averages 1,100 mm a year, 1,000 mm on the coast and up to 1,400 mm in the mountains. North-west winds blow in the dry months, May to October.\n\nVertzami is a rare red grape of Italian origin, brought here by the Venetians between the 14th and 17th centuries, and grown almost only on Lefkada. From the last 30 years of the 19th century its deep red wine was much sought after in Europe, above all in France.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. ο ο Η ποικιλία Βερτζαμί είναι μια σπάνια ερυθρή ποικιλία, ιταλικής προέλευσης, που εισήχθη στη Λευκάδα γύρω στο 14 – 17 αιώνα κατά την διάρκεια της κυριαρχίας των Ενετών. ου Καλλιεργείται στο νομό Λευκάδος σχεδόν κατ’ αποκλειστικότητα. Από την τελευταία 30ετία του 19 αιώνα ο οίνος που παράγεται από την εκλεκτή Λευκαδίτικη ποικιλία Βερτζαμί με το βαθύ κόκκινο χρώμα γίνεται περιζήτητος στην Ευρώπη και ειδικότερα στη Γαλλία, όπου το χρησιμοποιούν για επιτύχουν τον ιδανικό χρωματισμό στα δικά τους προϊόντα. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Το εισόδημα από την αμπελοκαλλιέργεια αποτελούσε και αποτελεί τη δεύτερη μετά το ελαιόλαδο πηγή εισοδήματος από τη φυτική παραγωγή στη Λευκάδα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Ο Νομός Λευκάδας πρόκειται για ένα αρκετά ορεινό νησί, του οποίου το 72,6% του εδάφους του είναι ορεινό. Οι πεδινές εκτάσεις συγκεντρώνονται γύρω από την πόλη της Λευκάδας και της Βασιλικής . Στην περιοχή κυριαρχούν τα ασβεστολιθικά πετρώματα τα οποία έχουν δημιουργήσει μια ενδιαφέρουσα γεωμορφολογία που περιλαμβάνει βραχώδεις πλαγιές, οροπέδια, βραχώδεις εξάρσεις κ.α. Στα φυσικά οροπέδια διαφόρων μεγεθών κυριαρχούσαν παλαιότερα αμπελώνες, η καλλιέργεια των οποίων ήταν από τις κύριες αγροτικές δραστηριότητες των κατοίκων της περιοχής . Το κλίμα της Λευκάδας χαρακτηρίζεται από πολλές χειμερινές βροχοπτώσεις, ήπιους χειμώνες, μεγάλη ετήσια ηλιοφάνεια και σχεδόν άνυδρο θέρος. Με βάση έρευνα που πραγματοποιήθηκε από το Υπουργείο Ανάπτυξης ( Διεύθυνση Υδατικού Δυναμικού και Φυσικών ο ο Πόρων), η μέση θερμοκρασία κυμαίνεται από 17 C έως 18 C. Οι πιο θερμοί μήνες είναι Ιούλιος και Αύγουστος και οι πιο ψυχροί Ιανουάριος και Φεβρουάριος. Το μέσο ετήσιο ύψος βροχής ανέρχεται σε 1100 mm ( 1000 mm στα παράκτια και πεδινά και φτάνει έως 1400 mm στα ορεινά). Η πιο βροχερή περίοδος είναι από Νοέμβριο έως Φεβρουάριο και η πιο ξηρή από Ιούλιο έως Αύγουστο. Η ξηρή περίοδος φτάνει τους 5-6 μήνες (Μάιο έως Οκτώβριο) όπου επικρατούν βορειοδυτικοί άνεμοι με μεγαλύτερη ένταση από τα μέσα Ιουλίου έως τα μέσα Σεπτεμβρίου (Μαϊστρος). Τους υπόλοιπους μήνες επικρατούν νοτιοανατολικοί άνεμοι. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0866",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0866_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός, ημίξηρος, ημίγλυκος | Οίνος λευκός ξηρός | Οίνος Ερυθρωπός ξηρός, ημίξηρος, ημίγλυκος και γλυκός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11835",
+   "title": "Single document PGI-GR-A0866",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

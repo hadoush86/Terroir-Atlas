@@ -1,0 +1,179 @@
+{
+ "id": "gr-kerkyra",
+ "name": {
+  "local": "Κέρκυρα",
+  "translit": "Kerkyra"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0141",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0141 — Κέρκυρα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5162"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-kerkyra.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   19.85665,
+   39.60464
+  ],
+  "bbox": [
+   19.37491,
+   39.13824,
+   20.25044,
+   39.89928
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR222 Kerkyra). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0141",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0141_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry white wine.\n\nDry white: at least 11% alcohol and up to 9 g/L of sugar.\n\nThe grapes must give a natural alcohol of at least 10%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 mg/L.\n\nThe dry white is pale yellow with bright lemon glints. It smells of citrus blossom, pear and apple. The taste is rich, with balanced acidity and a long finish.",
+   "original": "Οίνος Λευκός ξηρός Αναλυτικά χαρακτηριστικά: Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11,0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0% Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l):Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου: 200 mg/L *όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Oίνος Λευκός ξηρός Χρώμα υποκίτρινο με έντονες λεμονοκίτρινες ανταύγειες. Αρώματα ανθών εσπεριδοειδών, αχλαδιού και μήλου. Στόμα πλούσιο με ισορροπημένη οξύτητα και μακρά επίγευση.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0141",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0141_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The island has three parts. The south is fairly flat with clay soils, the middle has low hills and valleys with mixed clay and limestone, and the north is hillier and more limestone. Wines from the south usually have more alcohol and are picked earlier.\n\nAll vineyards lie within four kilometres of the sea, so extremes of heat and cold are rare. Winters are mild, well above freezing, and summers not too hot. Winter rain is very heavy, 1,100 mm a year on average, and humidity is high most of the year.\n\nIn Homer, the Phaeacians of Corfu pour wine at every meeting. Wine was the main export until Venetian times. Venice paid people to plant olives and fined new vineyards, yet in 1760 there were still 6,450 tonnes of wine for sale.",
+   "original": "Ιστορικός,πολιτιστικός,κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Ο Όμηρος με το στόμα του Αλκίνοου και άλλων Φαιάκων παρουσιάζει άφθονη χρήση του κρασιού σε κάθε συνάντηση και στοιχείο αναπόσπαστο της φιλοξενίας. Αλλά και στην κλασσική εποχή υπάρχουν μαρτυρίες ότι η Κέρκυρα ήταν οινοπαραγωγός με ονομαστά καλά κρασιά. Μέχρι την Ενετοκρατία το κρασί ήταν το κύριο εξαγωγικό προϊόν της Κέρκυρας. Πάντως για να χρειαστεί οι Βενετσιάνοι να καταφύγουν στην επιδότηση για να προωθήσουν την ελαιοκαλλιέργεια, αλλά και σε ποινές για το Φατίμα νέων αμπελώνων σαφώς οι κάτοικοι προτιμούσαν την παραγωγή κρασιού. Παρ όλες τις προσπάθειες των Ενετών το 1760 η εμπορεύσιμη παραγωγή ήταν 6.450 τόνοι (δηλαδή εκτός από την σημαντική υποκατανάλωση που πρέπει να ήταν περίπου διπλάσια). Το 1885 εξήχθηκαν από το νησί 5.200 τόνοι κρασιού. Το 1892 η παραγωγή ήταν 17.000 τόνοι και η εξαγωγή 6.500. Ακόμη το 1917 στην καταγραφή της κερκυραϊκής παράγωγης τροφίμων που έκανε ο Γάλλος αξιωματικός του επισιτισμού Decors δίνονται τα ακόλουθα στοιχειά. Πληθυσμός αμπελοκαλλιέργεια παραγωγή 98.000 49.000 στρ 5.700 τόνοι Για σύγκριση η παραγωγή λαδιού ήταν 13.700 δηλαδή η παραγωγή κρασιού έφτανε το 41% αυτής του λαδιού. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Το νησί της Κέρκυρας αποτελείται από τρείς ζώνες από άποψη γεωμορφολογίας και εδάφους. Η Νότια Κέρκυρα είναι σχετικά πεδινή και με αργιλώδη εδάφη, η Μέση Κέρκυρα αποτελείται από χαμηλούς λόφους και κοιλάδες και έχει ανάμικτα αργιλικά και ασβεστολιθικά εδάφη και η Βόρεια είναι πιο ορεινή και περισσότερο ασβεστολιθική. Τα κρασιά της Νότιας Κέρκυρας έχουν συνήθως μεγαλύτερο αλκοολικό βαθμό και ο τρύγος γίνεται ενωρίτερα. Λόγω του σχήματος του νησιού όλοι οι αμπελώνες είναι σε σχετικά μικρή απόσταση από την θάλασσα μέχρι τέσσερα χιλιόμετρα σε ευθεία και γι αυτό το κλίμα δεν έχει τις ακραίες θερμοκρασίες άλλων περιοχών. Τα κύρια χαρακτηριστικά του κλίματος της είναι ήπιοι χειμώνες με θερμοκρασίες αρκετά πάνω από το όριο παγετού, αλλά και καλοκαίρια με όχι πολύ υψηλές θερμοκρασίες, πολύ υψηλές βροχοπτώσεις τον χειμώνα (μέσο ετήσιο ύψος βροχής 1100 χιλιοστά), και αρκετά υψηλή υγρασία τους περισσότερους μήνες τον χρόνο. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0141",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0141_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [
+   {
+    "name": "Petrokoritho Lefko",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Kakotrygis",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   }
+  ],
+  "spec_names": {},
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0141",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0141_sd0.txt."
+   }
+  ],
+  "note": "Every variety the single document names in its grape section; it singles out no main variety. 2 names in that list could not be matched to a single variety in the atlas."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "The official document names grape varieties, but none of them could be matched to one variety in the atlas grape list; their names are listed below."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Petrokoritho Lefko",
+     "Kakotrygis"
+    ],
+    "why": "The official document names it, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος Λευκός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10984",
+   "title": "Single document PGI-GR-A0141",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

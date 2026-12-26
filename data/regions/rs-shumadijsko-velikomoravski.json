@@ -1,0 +1,109 @@
+{
+ "id": "rs-shumadijsko-velikomoravski",
+ "name": {
+  "local": "Шумадијско- великоморавски",
+  "alt": [
+   "Sumadija-Velika Morava"
+  ]
+ },
+ "country": "RS",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "As protected in the UK GI register",
+  "level": "PGI",
+  "eu_type": null,
+  "register_id": "UK shumadijsko-vielikomoravski-slash-sumadija-velika-morava",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The national creation date is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "status_note": "UK registration 2021-05-20"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.gov.uk/protected-food-drink-names/shumadijsko-vielikomoravski-slash-sumadija-velika-morava",
+   "title": "UK GI register: Шумадијско- великоморавски / Sumadija-Velika Morava",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national register cross-check",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   20.93169,
+   44.31669
+  ],
+  "bbox": [
+   20.68169,
+   44.06669,
+   21.18169,
+   44.56669
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/789128",
+    "title": "Kragujevac (PPLA2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.geonames.org/789019",
+    "title": "Krnjevo (PPL)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.geonames.org/785756",
+    "title": "Smederevo (PPLA2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.geonames.org/789923",
+    "title": "Jagodina (PPLA2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.geonames.org/789237",
+    "title": "Kosmaj (RGN)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Middle of the points of Крагујевачко/Kragujevac, Крњевачко/Krnjevo, Смедеревско, Јагодински/Jagodina and Космајско/Kosmaj. Position approximate, no defined boundary in the data."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "This name is listed here from the UK register of protected names, which records the name only, without grape rules."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

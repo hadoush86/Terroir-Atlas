@@ -1,0 +1,198 @@
+{
+ "id": "gr-ikaria",
+ "name": {
+  "local": "Ικαρία",
+  "translit": "Ikaria"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0836",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-04-28"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0836 — Ικαρία",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6525"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "athiri-lefko-kotinis",
+   "mandilaria"
+  ],
+  "unresolved": [
+   {
+    "name": "Begleri",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Fokiano",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0836",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0836_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0836",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0836_sd0.txt."
+  },
+  "spec_names": {
+   "mandilaria": "Vaftra"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-ikaria.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   26.167,
+   37.583
+  ],
+  "bbox": [
+   25.89967,
+   37.40162,
+   26.40033,
+   37.79838
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR41 Voreio Aigaio). The demarcated area lies within them and can be smaller. The pin stands on the island of Ikaria.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Ikaria",
+    "title": "Ikaria",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0836",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0836_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry and medium sweet white, red and rosé wines.\n\nDry white: at least 11% alcohol and up to 9 g/L of sugar. Medium dry white: at least 11% alcohol and 4.5 to 17.5 g/L of sugar. Medium sweet white: at least 11% alcohol.\n\nThe grapes must give a natural alcohol of at least 10%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος και ημίγλυκος Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11,0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l ): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g /l): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0 % Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0836",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0836_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The vineyard spreads over the island of Ikaria, from 50 m up to 800 m.\n\nIkaria has been tied to Dionysus and the vine since antiquity. Many place names go back to the story of the god, and one old name of the island, Makris, was the name of one of his nurses. The wine made here, Pramnian wine, is named by many ancient writers and in both the Iliad and the Odyssey. Some, among them Galen and Hippocrates, also mention it as a medicine.\n\nLater travellers praised the wine, and at the end of the 19th century Hauttecoeur wrote of 200,000 vines, a large number for the island. Growers soon replaced the vines lost to phylloxera. The Great War, hard times and the emigration of the 1950s did more harm, and many vineyards were abandoned. Things have improved again since the end of the 20th century.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Ήδη από την αρχαιότητα, η Ικαρία είχε συνδεθεί με τον Διόνυσο και την καλλιέργεια της αμπέλου. Πολλά τοπωνύμια, τα περισσότερα από αυτά σώζονται ακόμα και σήμερα, είχαν άμεση σχέση με την ιστορία του θεού. Μάλιστα, ένα από τα ονόματα του νησιού ήταν «Μάκρις», η οποία ήταν μία από τις τροφούς του. Ο οίνος που παραγόταν, ο «Πράμνιος οίνος» μνημονεύεται σε πολλά κείμενα αρχαίων συγγραφέων, συμπεριλαμβανομένων της Ιλιάδας (Λ’, 638) και της Οδύσσειας (Κ’, 233). Είναι ενδιαφέρον δε, πως ορισμένοι όπως ο Γαλήνος ο Αθηναίος, ακόμα και ο Ιπποκράτης αναφέρονται και σε ιατρική χρήση ειδικά του συγκεκριμένου οίνου. Η ποιότητα του παραγομένου οίνου μνημονεύεται και τους κατοπινούς χρόνους, από διάφορους περιηγητές, όπως οι ου Buondelmonti, Bordone, Boschini, Thevenot και πολλούς άλλους. Ειδικά ο Hauttecoeur, στα τέλη του 19 αιώνα, αναφέρεται στην μεγάλη έκταση (για τα δεδομένα του νησιού) που καταλάμβαναν οι αμπελώνες (200.000 κλήματα). Μάλιστα, ακόμα και η προσβολή από φυλλοξήρα, επέφερε μόνο για μικρό χρονικό διάστημα τη μείωση των αμπελώνων, αφού πολύ γρήγορα έγιναν οι αντικαταστάσεις με τα εμβολιασμένα, σε αμερικάνικο υποκείμενα, κλήματα. Αυτό που δεν κατάφερε η φυλλοξήρα, το κατάφερε ο Μεγάλος Πόλεμος και τα οικονομικά και κοινωνικά προβλήματα που τον ακολούθησαν. Τα τελευταία, σε συνδυασμό με το κύμα μετανάστευσης που υπήρχε σε όλη την Ελληνική επικράτεια τη δεκαετία του ’50 είχαν ως αποτέλεσμα την εγκατάλειψη σε ένα βαθμό της αμπελοκαλλιέργειας (και όχι μόνο). Ωστόσο, η εικόνα αυτή δεν διατηρήθηκε για πολύ. ου Ήδη από τα τέλη του 20 αιώνα η κατάσταση έχει αλλάξει, αφ’ ενός λόγω της γενικότερης βελτίωσης της οικονομίας και των υποδομών στο νησί, αφ’ ετέρου λόγω των συνδυασμένων προσπαθειών καλλιεργητών, κράτους και ιδιωτών -οινοποιείων, για την προστασία και βελτίωση της αμπελουργικής παραγωγής και την παρουσίαση, στο ευρύτερο καταναλωτικό κοινό, υψηλής ποιότητας εμφιαλωμένων οίνων. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Ο αμπελώνας της ζώνης παραγωγής οίνων Π.Γ.Ε. Ικαρία απλώνεται στην περιοχή της νήσου Ικαρίας και σε υψόμετρο από 50 έως 800 μέτρα. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0836",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0836_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Begleri",
+     "Fokiano"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-04-28; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός, ημίξηρος, και ημίγλυκος | Οίνος λευκός ξηρός, ημίξηρος και ημίγλυκος | Οίνος Ερυθρωπός ξηρός, ημίξηρος και ημίγλυκος",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11540",
+   "title": "Single document PGI-GR-A0836",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

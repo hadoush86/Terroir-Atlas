@@ -1,0 +1,252 @@
+{
+ "id": "ro-dealurile-zarandului",
+ "name": {
+  "local": "Dealurile Zarandului"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-RO-A0031",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-04-28"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-RO-A0031 — Dealurile Zarandului",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5487"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-dealurile-zarandului.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.89388,
+   46.28964
+  ],
+  "bbox": [
+   20.7053,
+   45.90394,
+   22.74872,
+   46.67803
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (RO421 Arad). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-RO-A0031",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-RO-A0031_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wines need at least 10% alcohol, 4.5 g/L of total acidity and 17 g/L of extract without sugar.\n\nVolatile acidity is at most 1.2 g/L and total sulphur dioxide at most 300 mg/L, with no more than 60 mg/L of it free.\n\nMuscat Ottonel: straw yellow or intense yellow depending on how good the grapes were at harvest. Delicate floral hints, with the typical muscat aroma in crops from the north of the area. Pleasantly velvety. The document says its acidity needs correcting.\n\nTraminer roz: yellowish green. Rose-petal aroma, found above all in crops from around Păuliș. Its taste recalls freshly cut hay.\n\nSauvignon: pale yellow with greenish reflections. It smells of vine flower. Fruity, pleasantly acidic and harmonious.\n\nPinot gris: greenish white with slightly yellowish reflections. Summer apple on the nose. Full, with a hint of baked bread crust.\n\nFetească regală: greenish yellow. Aroma of tart summer apple, reflecting the rich minerals of the stony soil. Savoury and well defined, most consistently so in the north of the area.\n\nFetească albă: greenish yellow, with aromas of apple and vine flower. Pleasant, well defined and typical.\n\nRiesling italian: greenish white, with no particular primary aroma. Savoury and winy, very fresh, with pleasant acidity.\n\nRhine Riesling: greenish white and typical, with no strong primary aroma. Vinous, fresh and pleasantly acidic.\n\nChardonnay: translucent golden yellow. Acacia flowers and cut hay. Pleasant and floral, with soft acidity.\n\nMustoasă de Măderat: greenish yellow like a slice of lemon. Raw green apple and vine flower, above all where yields are lower than usual for the variety. Fresh, cool and lively from high acidity.\n\nFurmint: greenish white with pale yellow reflections. Primary aroma of exotic fruit. Pleasant and original, like a juicy exotic fruit.\n\nFurmint de Miniș: greenish white with lemon-yellow reflections. Aroma of exotic fruit. Pleasant and fresh, tasting of juicy tropical fruit.\n\nCabernet Sauvignon: intense ruby red, with strongly bluish reflections in grapes from the best red-wine stretch, from Covăsânț towards Lipova. Distinct aroma of wild vegetation and grass. Too harsh, tannic and weedy when young, even undrinkable, so it needs at least 2 years of maturing in vessel. It then becomes velvety, rounder and softer. Higher acidity than in other vineyards and generous extract help it last and stay fresh.\n\nMerlot: brilliant ruby red, with terracotta tints after ageing. Forest fruits and wild raspberry, with notes of oak and vanilla after maturing. Milder in astringency than Cabernet Sauvignon and velvety, it gains an attractive bouquet with age.\n\nPinot noir: brilliant dark sour-cherry red. The aroma starts with cherries and strawberries and changes with age. Velvety, delicate, complex and precious, most consistently in the south of the area.\n\nFetească neagră: intense garnet red. Complex, original aroma with an authentic floral note. Well built, pleasant and full-bodied enough, savoury and attractive.\n\nBurgund mare: clear and deeply coloured, garnet red with violet tints, at its best from Covăsânț towards Lipova. Ripe blackberry and blueberry. Balanced and substantial, with no aggressiveness.\n\nSyrah: bright red. Floral bouquet with very intense spice. Substantial, with hints of fig and fine astringency.\n\nNovac: transparent, intense ruby red with violet reflections. Bouquet of blueberries with spicy black pepper. Well-integrated tannin, substantial, with fine acidity.\n\nPortugais bleu: intense brick red. Red fruit, gooseberries and currants. Smooth and only lightly tannic, with fine acidity. It is the first to be picked, and is most typical in the red-wine zone.\n\nSangiovese: sour-cherry red. Forest fruits and grape, well defined in crops from the north of the area. Tannic, with fine acidity, lively and light.\n\nCadarcă: bright red, with an aroma of forest fruit. Velvety, slightly acidic and finely astringent.",
+   "original": "Caracteristici analitice si organoleptice Caracteristici analitice: -tărie alcoolică totală şi dobândită: minimum 10,0 % în volume -aciditate totală (acid tartric): minim 4,5 g/l -aciditate volatilă (acid acetic): maximum 1,2 g/l -extract sec nereducator: minimum 17 g/l -dioxid de sulf total: maximum 300 mg/l -dioxid de sulf liber : maximum 60 mg/l Caracteristici organoleptice: 1. Muscat Ottonel: * Aspect: limpede, lucios * Culoare: galben-pai sau galben intens, în funcţie de calitatea strugurilor la recoltare * Miros: nuanţe florale, delicate, aroma tipică de muscat, la recoltele din nordul podgoriei * Gust: tipic de muscat, cu o plăcută nuanţă de catifelare. Necesită corectarea acidităţii. 2. Traminer roz: * Aspect: limpede * Culoare: verde-gălbui * Miros: aroma petalelor de trandafir, dobândită mai ales la recoltele din zona localităţii Păuliş * Gust: specific, de fân proaspăt cosit 3. Sauvignon: * Aspect: limpede, plăcut * Culoare: galben-pal cu reflexe verzui * Miros: de floare de viţă de vie * Gust: fructuos, plăcut acid, armonios 4. Pinot Gris: * Aspect: limpede * Culoare: alb-verzui, cu reflexe uşor gălbui * Miros: de măr de vară * Gust: plin, cu nuanţă de coajă de pâine coaptă 5. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-RO-A0031",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-RO-A0031_sd0.txt. Summed up in English for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The vineyards lie where the Zarand hills end, on stony, iron-rich soils facing mainly south. The slopes are steep and terraced. This breaks cold winds and keeps the ground from getting waterlogged, which holds back grey rot.\n\nSome Mediterranean air reaches the area: springs are early and wet, autumns long, warm and dry. Over ten years the average was 11.2°C, with 644 mm of rain, 365 mm of it in the growing season. The season brings 3,291°C of warmth and 1,490 hours of sun.\n\nReds are bright, dark ruby and generous. Young ones have a bluish tint and harsh tannins. With age the colour turns to brick and the taste becomes balanced and velvety.",
+   "original": "Legatura cu aria delimitata Detalii privind zona geografică: Caracteristicile vinurilor produse în arealul delimitat pentru indicaţia geografică ”Dealurile Zarandului” se datorează în mod esenţial sunt influenţate în mod constant şi particular de mediului geografic, cu factorii săi naturali şi umani şi strugurii din care sunt produse provin exclusiv din această arie geografică, cu condiţia respectării tuturor prevederilor din prezentul caiet de sarcini. Factorul natural caracteristic este zona colinară, terminaţiile Dealurilor Zarandului, cu soluri scheletice, bogate în fier şi microelemente. Aceste intrânduri între dealuri determină o varietate de situaţii topoclimatice, specifice plaiurilor viticole din acest areal, în condiţii similare de poziţionare geoclimatică şi soi cultivat. Plantaţiile viticole beneficiază de expoziţie predominant sudică, cu excepţii sud-vest sau sud-est. Rezultă o varietate distinctă de situaţii topoclimatice, specifice plaiurilor viticole din acest areal, în aceleaşi condiţii de latutidine, longitudine şi soi cultivat. Pantele abrupte, terasate pentru cultivarea viţei de vie fragmentează şi frânează forţa vânturilor şi curenţilor reci. Pe timp calm, prin încălzirea versanţilor, se asigură o circulaţie domoală a aerului, favorabilă desfăşurării proceselor fiziologice ale plantelor şi acumulărilor calitative în boabele de struguri. Pantele previn stagnarea excesului de apă, înlesnind încălzirea solului şi prevenind instalarea putregaiului cenuşiu al strugurilor. Microclimatul cu influenţe mediteraneene aduce în zonă primăveri timpurii şi umede şi toamne lungi, călduroase şi uscate. Date ecoclimatice: temperatura o medie anuală 11,2 C, suma precipitaţiilor anuale 644 mm, suma temperaturilor o active 3.291 C, suma orelor de insolaţie 1.490 şi suma precipitaţiilor active 365 mm. Umiditatea relativă a aerului este de circa 75 %, media ultimilor 10 ani. Detalii privind produsul: Vinurile obţinute pe solurile scheletice, feruginoase, au o culoare roşie strălucitoare, cu reflexe rubiniu-închis şi sunt foarte generoase, expresive. Aprecierea organoleptică a vinurilor de pe Dealurile Zarandului scoate în evidenţă o bogată intensitate colorantă la soiurile roşii, cu puternice reflexe albăstrui ca vinuri tinere, trecând spre nuanţe cărămizii pe măsura maturării. De la gustul aspru, taninos, ca vin tânăr, se ajunge la un vin echilibrat, viguros, plăcut, corpolent şi catifelat, pe măsura învechirii. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-RO-A0031",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-RO-A0031_sd0.txt. Summed up in English for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "feteasca-neagra",
+   "muscat-ottonel",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "feteasca-regala",
+   "feteasca-alba",
+   "pinot-gris",
+   "sangiovese",
+   "furmint",
+   "portugieser-blau",
+   "chardonnay-blanc",
+   "syrah",
+   "kadarka-kek",
+   "riesling-weiss",
+   "welschriesling",
+   "pinot-noir",
+   "novac",
+   "mustoasa-de-maderat"
+  ],
+  "unresolved": [
+   {
+    "name": "Sauvignon",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Traminer Roz",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Burgund Mare",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   }
+  ],
+  "spec_names": {
+   "feteasca-neagra": "Fetească neagră",
+   "muscat-ottonel": "Muscat Ottonel",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "merlot-noir": "Merlot",
+   "feteasca-regala": "Fetească regală",
+   "feteasca-alba": "Fetească albă",
+   "pinot-gris": "Pinot Gris",
+   "sangiovese": "Sangiovese",
+   "furmint": "Furmint",
+   "portugieser-blau": "Portugais Bleu",
+   "chardonnay-blanc": "Chardonnay",
+   "syrah": "Syrah",
+   "kadarka-kek": "Cadarca",
+   "riesling-weiss": "Riesling de Rhin",
+   "welschriesling": "Riesling Italian",
+   "pinot-noir": "Pinot Noir",
+   "novac": "Novac",
+   "mustoasa-de-maderat": "Mustoasa de Maderat"
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-RO-A0031",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-RO-A0031_sd0.txt."
+   }
+  ],
+  "principal": [
+   "feteasca-neagra",
+   "muscat-ottonel",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "feteasca-regala",
+   "feteasca-alba"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-RO-A0031",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-15",
+   "tier": "official",
+   "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-RO-A0031_sd0.txt."
+  },
+  "note": "Every variety the single document names in its grape section, with its main varieties shown first. 3 names in that list could not be matched to a single variety in the atlas."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Sauvignon",
+     "Traminer Roz",
+     "Burgund Mare"
+    ],
+    "why": "The official document names it, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Vin alb (Dealurile Zarandului): Traminer roz"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-04-28; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Vin alb (Dealurile Zarandului): Sauvignon",
+     "Vin roşu (Dealurile Zarandului): Burgund mare"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "85 hl / ha pentru vinurile roşii, roze şi aromate",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/7514",
+   "title": "Product specification PGI-RO-A0031",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

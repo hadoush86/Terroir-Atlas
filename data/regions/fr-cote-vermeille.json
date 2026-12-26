@@ -1,0 +1,258 @@
+{
+ "id": "fr-cote-vermeille",
+ "name": {
+  "local": "Côte Vermeille"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1155",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1155 — Côte Vermeille",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3081"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "villard-noir",
+   "muscat-a-petits-grains-rouges",
+   "muscadelle",
+   "cot",
+   "vermentino",
+   "villard-blanc",
+   "bourboulenc",
+   "counoise",
+   "monastrell",
+   "negrette",
+   "sangiovese",
+   "viognier",
+   "muscat-hamburg",
+   "muscat-a-petits-grains-roses",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "sciaccarello",
+   "ribol",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chasan",
+   "altesse",
+   "garnacha-tinta",
+   "alphonse-lavallee",
+   "chenanson",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "carmenere",
+   "terret-blanc",
+   "terret-gris",
+   "terret-noir",
+   "aramon-noir",
+   "garnacha-roja",
+   "sauvignon-gris",
+   "fer",
+   "gewuerztraminer",
+   "sauvignon-blanc",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "savagnin-rose",
+   "clairette-rose",
+   "savagnin-blanc",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "roussanne",
+   "colombard",
+   "tourbat",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "semillon",
+   "cabernet-franc",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "piquepoul-noir",
+   "marselan",
+   "marsanne",
+   "egiodola",
+   "verdot-petit",
+   "graciano",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mauzac-blanc",
+   "pinot-blanc",
+   "caladoc",
+   "tempranillo-tinto",
+   "poulsard-noir",
+   "carignan-blanc",
+   "tannat",
+   "viura",
+   "garnacha-peluda",
+   "carignan-noir",
+   "portan",
+   "raffiat-de-moncade",
+   "alvarinho",
+   "verdelho-branco",
+   "aspiran-noir",
+   "parellada",
+   "palomino-fino",
+   "arvine-petite"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1155",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1155_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1155",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1155_sd0.txt."
+  },
+  "spec_names": {
+   "palomino-fino": "Listán",
+   "arvine-petite": "Arvine"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cote-vermeille.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   2.50946,
+   42.63092
+  ],
+  "bbox": [
+   1.72133,
+   42.33339,
+   3.17783,
+   42.91834
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR815 Pyrénées-Orientales). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1155",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1155_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Côte Vermeille covers red, rosé and white still wines and wines from overripe grapes. Still wines have at least 10.5% actual alcohol.\n\nFor wines marked “rancio”, the grapes must hold at least 238 g/L of sugar. The wine has at least 14% actual alcohol and at most 12 g/L of sugar (glucose and fructose). White rancio follows a special limit for volatile acidity, set by ministerial order. So do unenriched whites with at least 45 g/L of sugar, from overripe grapes or grapes with noble rot.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Côte Vermeille » est réservée aux vins tranquilles et aux vins de raisins surmûris rouges, rosés et blancs. Les vins tranquilles bénéficiant de l’indication géographique protégée « Côte Vermeille » présentent un titre alcoométrique volumique acquis minimum de 10,5 % vol. Les raisins destinés à produire des vins bénéficiant de l’indication géographique protégée « Côte Vermeille» suivi de la mention « rancio » doivent présenter une richesse en sucre minimum de 238 g/l. Les vins bénéficiant de l’indication géographique protégée « Côte Vermeille » suivie de la mention « rancio » présentent : • un titre alcoométrique volumique acquis minimum de 14 % vol., • une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 12 grammes par litre, • pour les vins blancs, à titre dérogatoire une teneur en acidité volatile fixée par arrêté conjoint du ministre chargé de la consommation et du ministre chargé de l’agriculture. Les vins blancs, obtenus sans enrichissement, issus de raisins récoltés à surmaturité ou atteints de pourriture noble ayant une teneur en sucres fermentescibles (glucose + fructose) supérieure ou égale à 45 grammes par litre, présentent à titre dérogatoire une teneur en acidité volatile fixée par arrêté conjoint du ministre chargé de la consommation et du ministre chargé de l’agriculture. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1155",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1155_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The southernmost vineyard in France lies between sea and mountain, in the 4 communes of Banyuls-sur-Mer, Collioure, Cerbère and Port-Vendres, in the Pyrénées-Orientales. The ground is very broken, a maze of small amphitheatres and lookouts above the sea.\n\nThe rock is nearly all brown Cambrian schist, set upright and full of cracks. Its soils are poor and hold little water. Vines grow on terraces up to 400 m, and a very few on stony river soils in the valley floors.\n\nThere are 2600 hours of sun a year. The climate is Mediterranean, mild in winter and hot and dry in summer. Rain averages 650 mm, irregular and violent, with long summer drought and short downpours in spring and autumn. Those storms wash the soil away, which is why the vines are on terraces. Wind blows almost 200 days a year, mainly the Tramontane from the north-west and the sea wind from the south-east.\n\nVines have grown here for nearly 2000 years. After the Treaty of the Pyrenees in 1659 brought Roussillon into France, wine was taxed, and Banyuls merchants turned to smuggling with Spain. The royal governor found a way out: he paid smugglers to plant vines.",
+   "original": "Informations détaillées sur la zone géographique: Entre mer et montagne, ce site très accidenté, entrecoupé de cols et de vallées, se compartimente en une multitude de mini-amphithéâtres et de belvédères qui surplombent la mer. C’est sur ces coteaux à forte déclivité qu’est situé le vignoble français le plus méridional sur les 4 communes de la Côte Vermeille que sont Banyuls-sur-Mer, Collioure, Cerbère et Port-Vendres, situées dans le sud de la France dans le département des Pyrénées-Orientales. Du point de vue géologique, la roche-mère est relativement homogène, constituée essentiellement de bancs de schistes bruns du Cambrien. Structurées verticalement, ces roches très fissurées, donnent en général des sols pauvres avec de faibles capacités de rétention en eau et une certaine variabilité en épaisseur selon la situation topographique. Les parcelles plantées en vignes sont cultivées en terrasses jusqu’à 400 m d’altitude et pour une part minime dans les bas de vallées constituées par les rubans alluviaux, caillouteux et filtrants des cours d’eau comme la Baillaury, le Cosprons, le Douy ou le Ravaner qui drainent la région. Le vignoble bénéficie d’un ensoleillement annuel de 2600 heures et d’un climat de type méditerranéen, doux en hiver, chaud et sec l’été. La pluviométrie moyenne de 650 mm varie selon le gradient altitudinal. Elle se caractérise par un régime violent et irrégulier alternant longues périodes de sécheresse estivale et courts paroxysmes pluvieux au printemps et à l’automne qui entrainent le lessivage, le ravinement des sols ce qui justifie la culture en terrasses. Le vent souffle quasiment 200 jours par an avec deux composantes principales : la Tramontane, vent dominant de nord-ouest et le vent marin venant du sud-est. Cet ensemble pédoclimatique est particulièrement propice au développement de la vigne. Informations détaillées sur le produit: La vigne s’est implantée autour de la Côte Vermeille il y a prés de 2000 ans. L’entretien de terrasses façonnées par des murettes ainsi que la pratique du bail à complant ont permis le maintien d’un vignoble ancestral et traditionnel qui s’est structuré en une architecture singulière. Après le traité des Pyrénées en 1659, qui annexe le Roussillon au royaume de France, le commerce des vins est soumis à des droits d’Etat. Pour s’en détourner, les marchands de la ville de Banyuls développent la contrebande avec l’Espagne. L’intendant du Roussillon, pour remédier à cette situation, trouve un compromis en octroyant des primes de plantation aux contrebandiers pour les inciter à devenir vignerons. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1155",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1155_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Wine of overripe grapes"
+  ],
+  "colours_words": "est réservée aux vins tranquilles et aux vins de raisins surmûris rouges, rosés et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1155",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

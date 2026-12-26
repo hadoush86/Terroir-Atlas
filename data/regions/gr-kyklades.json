@@ -1,0 +1,246 @@
+{
+ "id": "gr-kyklades",
+ "name": {
+  "local": "Κυκλάδες",
+  "translit": "Kyklades"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1343",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1343 — Κυκλάδες",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7104"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-blancs",
+   "mavrotragano",
+   "gaidouria",
+   "aidani-mavro",
+   "aidani-aspro",
+   "limnio",
+   "kotsifali",
+   "athiri-lefko-kotinis",
+   "katsano",
+   "platania",
+   "mandilaria",
+   "malagouzia",
+   "monemvassia"
+  ],
+  "unresolved": [
+   {
+    "name": "Voidomatis",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Fokiano",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Athiri Mavro",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Mandilaria Aspri",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Asprouda Santorinis",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Kritiko",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Avgoustiatis",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Potamisi",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Maloukato",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1343",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1343_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1343",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1343_sd0.txt."
+  },
+  "spec_names": {
+   "monemvassia": "Monemvasia",
+   "mandilaria": "Vaftra"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-kyklades.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   25.47225,
+   37.06216
+  ],
+  "bbox": [
+   24.10216,
+   36.24285,
+   26.07108,
+   37.99416
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR422 Andros, Thira, Kea, Milos, Mykonos, Naxos, Paros,  Syros, Tinos). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1343",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1343_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry, medium sweet and sweet white, red and rosé wines. There are also liqueur white and red wines.\n\nThe white wines must hold at least 11% alcohol. Sugar by style: dry up to 9 g/L; medium dry 4.5 to 17.5 g/L; medium sweet 12.5 to 45 g/L.\n\nThe grapes must give a natural alcohol of at least 10%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος Λευκός ξηρός, ημίξηρος, ημίγλυκος, γλυκός, λικέρ Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( gr/l ): Μέγιστη 9,0* -Ολική οξύτητα έκφραση σε τρυγικό οξύ ( gr/l ): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ ( gr/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος:10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( gr/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα έκφραση σε τρυγικό οξύ ( gr/l ): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ ( gr /l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό):250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( gr/ l ): Ελάχιστη 12,5 -Μέγιστη 45 -Ολική οξύτητα έκφραση σε τρυγικό οξύ ( gr/l ): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ ( gr/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1343",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1343_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The Cyclades have grown vines since antiquity on almost every island, thanks to long sunshine and a subtropical Mediterranean climate.\n\nThe text sees an ancient forerunner of today's protected names here, with very strict penalties for anyone who mistreated, adulterated or misused a wine sold under its place name.\n\nBy the 7th century BC vine growing had spread across Greece, and with it methods such as drying the grapes in the sun and adding herbs, honey or resin to keep or flavour the wine. Naxos was one of the great centres.\n\nVenice ruled the islands from the 12th to the 17th century. Europeans valued Greek wines for their quality and because they survived long sea voyages.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός των Οίνων (Κατηγορία 1) και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Τα νησιά των Κυκλάδων απαρτίζουν ένα νομό με μεγάλη παράδοση και ιστορία από αρχαιοτάτων χρόνων. Το κρασί, αναπόσπαστο κομμάτι των καθημερινών διατροφικών συνηθειών αποτέλεσε ένα πρωταγωνιστικό ρόλο στη ζωή των Κυκλαδιτών. Λόγω του υψηλού δείκτη ηλιοφάνειας και γενικότερα του υποτροπικού – μεσογειακού κλίματος σχεδόν σε όλα τα νησιά των Κυκλάδων είχαμε και έχουμε αμπελοκαλλιέργεια και κατά συνεπεία παραγωγή οίνων. Από την αρχαιότητα δε, στοιχεία που έρχονται κατά καιρούς στο φως, αποδεικνύουν ότι όχι μόνο είχαμε παραγωγή οίνου αλλά λόγω της υψηλής ποιότητάς των, διαπιστώνουμε την ύπαρξη συστήματος προστασίας της προέλευσης αντίστοιχο με το σημερινό σύστημα Ονομασιών Προέλευσης για την διασφάλιση της ποιότητας με αυστηρότατες συνέπειες για όσους θα προσπαθούσαν να κακομεταχειριστούν, να νοθεύσουν ή να σφετεριστούν τους οίνους με Γεωγραφική ένδειξη. Η καλλιέργεια του αμπελιού στην Αρχαϊκή περίοδο και πιο συγκεκριμένα κατά τον ο 7 αι. π.Χ., έχει διαδοθεί πλέον σε όλο τον ελλαδικό χώρο, αφού το κλίμα και το έδαφός τους προσφέρονται για αμπελοκαλλιέργεια. Η διονυσιακή λατρεία εξαπλώνεται, δημιουργώντας, μέσα από τις διονυσιακές γιορτές τη δραματική ποίηση, το θέατρο και την τραγωδία. Ταυτόχρονα, διαδίδονται παλαιές και νέες οινοποιητικές τεχνικές, όπως το λιάσιμο σταφυλιών και η προσθήκη διαφόρων φυτών, βοτάνων, μελιού, καθώς και ρητίνης, για συντήρηση ή τον αρωματισμό του κρασιού. Στα μεγάλα αμπελουργικά κέντρα περιλαμβάνεται και η Νάξος. ος ος Στην Ενετοκρατία (12 -17 αι.), οι Βενετοί κυριάρχησαν στα νησιά των Κυκλάδων. Ανέκαθεν, οι Ευρωπαίοι εκτιμούσαν τους ελληνικούς οίνους, όχι μόνο για την ποιότητά τους, αλλά και γιατί άντεχαν στα μακρινά θαλάσσια ταξίδια. Έτσι, τα φράγκικα και τα βενετσιάνικα πλοία αρχίζουν να φορτώνουν όλο και πιο πολλά κρασιά, των Κυκλάδων. Η χρυσή εποχή των Κυκλαδικών κρασιών στην Ενετοκρατία, θα λήξει με την οριστική κυριαρχία των Τούρκων, μετά από εξαιρετική πορεία, με ένδοξες στιγμές, όπως αυτή της φήμης των σαντορινιών κρασιών στο Παρίσι Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των Κυκλαδιτών από την αρχαιότητα μέχρι και σήμερα. Στις Κυκλάδες, παντού σχεδόν συναντώνται οι ιστορικοί αμπελώνες. Ο αμπελώνας στην Πάρο, αλλά και στη Νάξο, την Αμοργό, την Κέα (Τζια) και τη Σύρο, είχαν φήμη από την αρχαιότητα. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1343",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1343_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Voidomatis",
+     "Fokiano",
+     "Athiri Mavro",
+     "Mandilaria Aspri",
+     "Asprouda Santorinis",
+     "Kritiko",
+     "Avgoustiatis",
+     "Potamisi",
+     "Maloukato"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Οίνος από λιαστά σταφύλια"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-08; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Liqueur wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός, ημίξηρος, ημίγλυκος, γλυκός, λικέρ | Οίνος Λευκός ξηρός, ημίξηρος, ημίγλυκος, γλυκός, λικέρ | Οίνος Ερυθρωπός ξηρός, ημίξηρος, ημίγλυκος, γλυκός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11297",
+   "title": "Single document PGI-GR-A1343",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

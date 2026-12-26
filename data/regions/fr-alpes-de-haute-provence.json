@@ -1,0 +1,312 @@
+{
+ "id": "fr-alpes-de-haute-provence",
+ "name": {
+  "local": "Alpes-de-Haute-Provence"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1115",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1115 — Alpes-de-Haute-Provence",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 501"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-rouges",
+   "muscadelle",
+   "cot",
+   "mueller-thurgau-weiss",
+   "vermentino",
+   "bourboulenc",
+   "counoise",
+   "monastrell",
+   "negrette",
+   "pascal-blanc",
+   "sangiovese",
+   "viognier",
+   "courbu-petit",
+   "muscat-hamburg",
+   "mourvaison",
+   "muscat-a-petits-grains-roses",
+   "muscat-ottonel",
+   "muscardin",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "sciaccarello",
+   "aramon-blanc",
+   "chardonnay-blanc",
+   "chasan",
+   "valdiguie",
+   "altesse",
+   "garnacha-tinta",
+   "aligote",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "grolleau-noir",
+   "grolleau-gris",
+   "gringet",
+   "teoulier-noir",
+   "carmenere",
+   "terret-blanc",
+   "terret-gris",
+   "aramon-gris",
+   "terret-noir",
+   "tibouren",
+   "aramon-noir",
+   "jurancon-noir",
+   "jurancon-blanc",
+   "garnacha-roja",
+   "sauvignon-gris",
+   "gamay-noir",
+   "gamay-teinturier-de-chaudenay",
+   "gewuerztraminer",
+   "sauvignon-blanc",
+   "gamay-teinturier-de-bouze",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "savagnin-rose",
+   "clairette-rose",
+   "gramon",
+   "genovese",
+   "savagnin-blanc",
+   "trebbiano-toscano",
+   "roussanne",
+   "colombard",
+   "goldriesling",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "merlot-blanc",
+   "merille",
+   "semillon",
+   "cabernet-franc",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "piquepoul-noir",
+   "marselan",
+   "marsanne",
+   "melon",
+   "biancu-gentile",
+   "meslier-petit",
+   "verdot-petit",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mauzac-blanc",
+   "mondeuse-blanche",
+   "mollard",
+   "pinot-blanc",
+   "brun-argente",
+   "pinot-meunier",
+   "caladoc",
+   "auxerrois",
+   "tempranillo-tinto",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "viura",
+   "mauzac-rose",
+   "garnacha-peluda",
+   "carignan-noir",
+   "manseng-noir",
+   "mancin",
+   "corbeau",
+   "plant-de-couston",
+   "gamaret",
+   "plant-de-brunel",
+   "aspiran-gris",
+   "braquet-noir",
+   "planta-fina"
+  ],
+  "unresolved": [
+   {
+    "name": "Muscat Cendré",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Bouteillan",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Rosé du Var",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Grassen",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1115",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1115_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1115",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1115_sd0.txt."
+  },
+  "spec_names": {
+   "braquet-noir": "Brachet",
+   "planta-fina": "Mayorquin"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-alpes-de-haute-provence.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   6.18025,
+   44.16553
+  ],
+  "bbox": [
+   5.49879,
+   43.66828,
+   6.96809,
+   44.66
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR821 Alpes-de-Haute-Provence). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1115",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1115_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Alpes-de-Haute-Provence covers still red, rosé and white wines. Actual alcohol is at least 9%. Limits for total alcohol, total acidity, volatile acidity and total sulphur dioxide are those of EU law.\n\nStrong sun and a wide gap between day and night temperatures in summer give the wines good natural acidity. Whites have strong, complex aromas and freshness. Rosés are very fruity. Reds can be round and easy to drink, or built to keep for a while, depending on the vintage and the maker.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Alpes-de-Haute-Provence » est réservée aux vins tranquilles rouges, rosés et blancs. Les vins présentent un titre alcoométrique volumique acquis au moins égal à 9%. Les teneurs (seuil ou limite) en titre alcoométrique total, acidité totale, acidité volatile, anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques En raison d'un ensoleillement exceptionnel et d’une amplitude thermique importante, entre températures diurnes et nocturnes en période estivale, élément caractéristique de ce territoire, on observe une bonne acidité structurelle des vins qui y sont produits. •les vins blancs présentent une intensité aromatique forte et complexe assortie d’une fraîcheur en bouche, •les vins rosés sont caractérisés par leurs profils aromatiques très fruités, •les vins rouges peuvent être ronds et gouleyants, mais aussi, en fonction de la vendange, du savoir-faire et de l’objectif de l’opérateur, être caractérisés par une structure et un équilibre leur conférant un potentiel de moyenne garde.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1115",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1115_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The area is the department of the same name, in the south-east. Its broken relief runs from Provençal to alpine: from the dry, sunny Durance valley and southern plateaus to the high peaks of Ubaye. The Alps keep off the violent north winds, and mild air comes from the south, so this is one of the least windy parts of Provence.\n\nSoils vary widely: soft sandstone, sandy limestone, clay and silt, stony conglomerate. All of them drain well. Vines grow on the sunny valley sides, or “adrets”, and on the plain of the Durance. Farming here also gives cereals, fruit, sheep, lavender, honey and truffles.\n\nIn Roman times Manosque, now the heart of the vineyard, was a Ligurian town where coopers made dark wine from wild vines, as Strabo wrote. In the Middle Ages the Templars and then the Hospitallers of Saint John spread the vine, until the Revolution. Wine is not the department's main crop, but the tradition has lasted.\n\nReds are mainly blends of Grenache, Syrah and Cinsaut. Single-grape wines are growing, above all Cabernet Sauvignon, Merlot, Syrah and Pinot Noir. The reds are rich in colour with fine tannins and go very well with Banon cheese or Sisteron lamb. Rosés come mostly from Cinsaut and Syrah, bled from the vat or, more and more, pressed directly.",
+   "original": "Informations détaillées sur la zone géographique: La zone géographique s’étend sur le département des Alpes-de-Haute-Provence situé au Sud-Est de la France en région Provence-Alpes-Côte d’Azur. Ce département au relief très tourmenté, présente une gamme complète de paysages et de climats, allant du type provençal au type alpin, de la vallée de la Durance (sillon durancien) et des plateaux du sud, secs et ensoleillés, jusqu'à la haute montagne des massifs de l'Ubaye. Protégé, au nord, des vents froids et violents par le massif alpin, et bénéficiant, par effet de foehn, d’une ventilation douce venant du sud, ce département est un des moins ventés de Provence. Les sols sont d’une grande diversité (mollasses sableuses, calcaires gréseux, sols argilo limoneux, poudingue calcaire et caillouteux, …). Ils présentent tous la particularité d’être naturellement bien drainés. Dans ce contexte certes montagneux, l'agriculture demeure une ressource importante (céréales, arboriculture) avec des productions spécifiques de qualité (vin, élevage ovin, lavande, lavandin, miel, truffes). La vigne est installée sur les versants ensoleillés (adrets) des vallées ou en plaine dans le sillon durancien. Informations détaillées sur le produit: A l’époque romaine, Manosque située au cœur du vignoble était une citée ligure où vivaient des artisans tonneliers qui vinifiaient du vin noir à partir de Lambrusques (Strabon, Géographie). Au Moyen Âge, la culture de la vigne s’est développée sous l’impulsion des Templiers puis des Hospitaliers de Saint-Jean-de-Jérusalem et ce jusqu’à la révolution. Cette tradition viticole a su perdurer jusqu’à l’époque moderne même si la viticulture n’est pas la production agricole dominante du département. Il en résulte des usages, des savoir-faire qui, associés à la dynamique vigneronne et à la volonté de passer d’une culture vivrière à une culture adaptée aux marchés, ont posé les bases de la production actuelle. Les vins rouges sont principalement issus, en assemblage, des cépages Grenache N, Syrah N, Cinsault N. Mais les vins de cépage se développent avec une déclinaison majoritairement portée sur les mentions des cépages Cabernet Sauvignon N, Merlot N, Syrah N et Pinot N. Ces vins rouges se distinguent par leur richesse anthocyanique, la finesse de leur structure tannique et se marient à la perfection aux produits locaux, comme le fromage de Banon ou l’agneau de Sisteron. Les vins rosés, obtenus par saignée ou de plus en plus souvent par pressurage direct, sont essentiellement issus des cépages Cinsault N et Syrah N. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1115",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1115_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Muscat Cendré",
+     "Rosé du Var",
+     "Grassen"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Bouteillan"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles rouges, rosés et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1115",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

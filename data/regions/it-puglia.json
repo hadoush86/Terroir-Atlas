@@ -1,0 +1,438 @@
+{
+ "id": "it-puglia",
+ "name": {
+  "local": "Puglia"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0601",
+  "status": "registered",
+  "year_created": {
+   "value": 1995,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://italianwinecentral.com/denomination/igp-puglia/",
+     "title": "IGP Puglia",
+     "publisher": "Italian Wine Central",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ],
+   "note": "Established as an IGT in 1995, says Italian Wine Central. The EU document does not give the year."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0601 — Puglia",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4924"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino",
+   "verdicchio-bianco",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-nero",
+   "bombino-bianco",
+   "biancolella",
+   "bianco-d-alessano",
+   "barbera-nera",
+   "ragusano",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "garganega",
+   "zlatarica-vrgorska",
+   "fiano",
+   "impigno",
+   "grillo",
+   "greco-nero",
+   "greco",
+   "cococciola",
+   "chardonnay-blanc",
+   "lagorthi",
+   "cinsaut",
+   "notardomenico",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "moscatello-selvatico",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "manzoni-bianco",
+   "malvasia-nera-di-brindisi",
+   "malvasia-nera-di-basilicata",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca",
+   "cot",
+   "lambrusco-maestri",
+   "lacrima",
+   "syrah",
+   "silvaner-gruen",
+   "susumaniello",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "uva-di-troia",
+   "trebbiano-toscano",
+   "trebbiano-giallo",
+   "gewuerztraminer",
+   "welschriesling",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "piedirosso",
+   "verdot-petit",
+   "calabrese",
+   "negro-amaro",
+   "coda-di-volpe-bianca"
+  ],
+  "unresolved": [
+   {
+    "name": "Negroamaro Precoce",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the EU document names for this wine. The rules do not say which of them must lead. 1 name in that list could not be matched to a variety in the atlas: Negroamaro Precoce.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0601",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0601_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0601",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0601_sd0.txt."
+   }
+  ],
+  "principal": [
+   "vermentino",
+   "verdicchio-bianco",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-nero",
+   "bombino-bianco",
+   "biancolella",
+   "bianco-d-alessano",
+   "barbera-nera",
+   "ragusano",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "garganega",
+   "zlatarica-vrgorska",
+   "fiano",
+   "falanghina-flegrea",
+   "manzoni-bianco",
+   "impigno",
+   "grillo",
+   "greco-nero",
+   "trebbiano-toscano",
+   "greco",
+   "coda-di-volpe-bianca",
+   "cococciola",
+   "chardonnay-blanc",
+   "lagorthi",
+   "cinsaut",
+   "notardomenico",
+   "negro-amaro",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "moscatello-selvatico",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "malvasia-nera-di-brindisi",
+   "malvasia-nera-di-basilicata",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca",
+   "cot",
+   "lambrusco-maestri",
+   "lacrima",
+   "syrah",
+   "silvaner-gruen",
+   "susumaniello",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "uva-di-troia",
+   "trebbiano-giallo",
+   "gewuerztraminer",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "piedirosso",
+   "verdot-petit",
+   "calabrese",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0601",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0601_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Negroamaro Precoce"
+  ],
+  "spec_names": {
+   "vermentino": "Vermentino",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "bombino-nero": "Bombino Nero",
+   "bombino-bianco": "Bombino Bianco",
+   "biancolella": "Biancolella",
+   "bianco-d-alessano": "Bianco d'Alessano",
+   "barbera-nera": "Barbera",
+   "ragusano": "Asprinio Bianco",
+   "aleatico": "Aleatico",
+   "aglianicone": "Aglianicone",
+   "aglianico": "Aglianico",
+   "garganega": "Garganega",
+   "zlatarica-vrgorska": "Francavidda",
+   "fiano": "Fiano",
+   "falanghina-flegrea": "Falanghina",
+   "manzoni-bianco": "Incrocio Manzoni 6.0.13",
+   "impigno": "Impigno",
+   "grillo": "Grillo",
+   "greco-nero": "Greco Nero",
+   "trebbiano-toscano": "Greco Bianco",
+   "greco": "Greco",
+   "coda-di-volpe-bianca": "Coda di Volpe",
+   "cococciola": "Cococciola",
+   "chardonnay-blanc": "Chardonnay",
+   "lagorthi": "Pampanuto",
+   "cinsaut": "Ottavianello",
+   "notardomenico": "Notardomenico",
+   "negro-amaro": "Negroamaro",
+   "mostosa": "Mostosa",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscatello-selvatico": "Moscatello Selvatico",
+   "montonico-bianco": "Montonico Bianco",
+   "montepulciano": "Montepulciano",
+   "merlot-noir": "Merlot",
+   "malvasia-nera-di-brindisi": "Malvasia Nera di Lecce",
+   "malvasia-nera-di-basilicata": "Malvasia Nera di Basilicata",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-bianca-di-candia": "Malvasia Bianca di Candia",
+   "malvasia-bianca": "Malvasia Bianca",
+   "cot": "Malbech",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "lacrima": "Lacrima",
+   "syrah": "Syrah",
+   "silvaner-gruen": "Sylvaner Verde",
+   "susumaniello": "Susumaniello",
+   "semillon": "Semillon",
+   "sauvignon-blanc": "Sauvignon",
+   "sangiovese": "Sangiovese",
+   "uva-di-troia": "Uva di Troia",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "gewuerztraminer": "Traminer Aromatico",
+   "riesling-weiss": "Riesling",
+   "refosco-dal-peduncolo-rosso": "Refosco dal Peduncolo Rosso",
+   "primitivo": "Primitivo",
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "piedirosso": "Piedirosso",
+   "verdot-petit": "Petit Verdot",
+   "calabrese": "Calabrese",
+   "welschriesling": "Riesling Italico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-puglia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   16.82413,
+   40.87045
+  ],
+  "bbox": [
+   14.93455,
+   39.79316,
+   18.51658,
+   42.12579
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF45 Lecce, ITF44 Brindisi, ITF43 Taranto, ITF42 Bari, ITF41 Foggia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0601",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0601_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006, 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine is straw yellow, delicate and fresh.\n\nRosé smells of fruit and is well balanced.\n\nRed wine is ruby to garnet, with a pleasant scent.\n\nAll three can be dry, sweet or anything between. The rules also allow fully and lightly sparkling wine, young wine (novello), and sweet or strong wine from very ripe or dried grapes.",
+   "original": "IGT “Puglia”, Bianco: Colore: giallo paglierino più o meno intenso; Odore: gradevole, delicato; Sapore: fresco, da secco a dolce; Rosato: Odore: caratteristico, fruttato; Sapore: da secco a dolce, armonico; Rosso: Colore: dal rosso rubino al granato; Odore: gradevole, caratteristico; Sapore: da secco a dolce, armonico;",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/24816",
+     "title": "Puglia: single document (in Italian)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The name covers the whole region of Puglia. It has six provinces: Bari, Barletta-Andria-Trani, Brindisi, Foggia, Lecce and Taranto.\n\nVines and olive trees have grown here since very old times. Old papers and finds of wine jars prove it.\n\nOver the centuries, people have passed on how to grow vines and make wine.",
+   "original": "Il vino, con la vite, ha origini antichissime, un legame che da sempre ha caratterizzato unitamente all’olio e all’olivo la cultura e la tradizione di questa regione, documenti, reperti storici, il ritrovamento di anfore vinarie",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/24816",
+     "title": "Puglia: single document (in Italian)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Negroamaro Precoce"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Negroamaro Precoce"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Wine and olive oil have marked this land since ancient times, and old wine jars prove it. For a long time, Puglia made huge amounts of simple wine, and most was sold in bulk. The winemaker Severino Garofano helped to change that with fine wine in bottle. At the end of the 20th century, small growers began to make good wine from local grapes, and big names from Tuscany came to plant vines.",
+  "key_dates": [
+   {
+    "year": 1995,
+    "event": "Puglia becomes an IGT"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/24816",
+    "title": "Puglia: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.decanter.com/magazine/italy-southern-stars-wine-revolution-249760/",
+    "title": "Italy: southern stars of the wine revolution",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://italianwinecentral.com/denomination/igp-puglia/",
+    "title": "IGP Puglia",
+    "publisher": "Italian Wine Central",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine",
+   "Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine Of Overripe Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 208,
+   "max_yield_kg_ha": 26000,
+   "ageing": [
+    {
+     "term": "Grape named on the label",
+     "rule": "At least 85% of that grape"
+    },
+    {
+     "term": "Primitivo and Aleatico",
+     "rule": "At most 22,000 kg of grapes (176 hl) per hectare"
+    }
+   ],
+   "note": "The rules set no minimum ageing, says Italian Wine Central."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/24816",
+    "title": "Puglia: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

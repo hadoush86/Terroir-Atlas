@@ -1,0 +1,247 @@
+{
+ "id": "fr-gros-plant-du-pays-nantais",
+ "name": {
+  "local": "Gros Plant du Pays nantais"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0275",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin sur lie, Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1568 of 16 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3648",
+     "title": "Cahier des charges (PDO-FR-A0275, eAmbrosia attachment 3648)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0275 — Gros Plant du Pays nantais",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1966"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-gros-plant-du-pays-nantais.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -1.2933,
+   47.17632
+  ],
+  "bbox": [
+   -2.0236,
+   46.87483,
+   -1.03475,
+   47.41664
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "colombard",
+   "folle-blanche",
+   "montils"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "colombard": "Colombard",
+   "folle-blanche": "Folle Blanche",
+   "montils": "Montils"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Folle blanche",
+      "id": "folle-blanche"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Colombard",
+      "id": "colombard"
+     },
+     {
+      "name": "Montils",
+      "id": "montils"
+     }
+    ]
+   }
+  ],
+  "roles_version": "16 novembre 2011",
+  "proportion_rules": {
+   "text": "The main grape makes up at least 70% of the vineyard, and Colombard at most 10%. The shares are checked over all the plots of the estate that make this wine.",
+   "lang": "fr",
+   "original": "a) - La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. b) - La proportion du cépage principal est supérieure ou égale à 70 % de l'encépagement. La proportion du cépage colombard B est inférieure ou égale à 10 % de l'encépagement.",
+   "translated_by": "editorial"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3648",
+   "title": "Cahier des charges (PDO-FR-A0275, eAmbrosia attachment 3648)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0275",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0275_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 75.0,
+   "min_planting_density_vines_ha": 6500.0,
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 70.0,
+     "ceiling_hl_ha": 75.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3648",
+    "title": "Cahier des charges (PDO-FR-A0275, eAmbrosia attachment 3648)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 16 novembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3648",
+    "title": "Cahier des charges (PDO-FR-A0275, eAmbrosia attachment 3648)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Gros Plant du Pays Nantais covers dry still white wines. Natural alcohol is at least 9%, and total alcohol at most 11% if the must is enriched. Sugar (glucose and fructose) is at most 4 g/L, and volatile acidity at most 10 milliequivalents per litre. Limits for total acidity and total sulphur dioxide are those of EU law.\n\nThe colour is very pale yellow, sometimes with green glints in youth. The wine is sharp, fresh and light above all. The subtle nose is mostly of fruit or flowers, often with a scent of the sea.",
+   "original": "Caractéristiques analytiques Les vins sont blancs, secs et tranquilles. Les vins présentent : -un titre alcoométrique volumique naturel minimum de 9 % ; -une teneur maximale en sucres fermentescibles (glucose et fructose) de 4 grammes par litre ; -une teneur maximale en acidité volatile de 10 milliéquivalents par litre ; -un titre alcoométrique volumique total maximal, après enrichissement, de 11 %. Les teneurs en acidité totale, en anhydride sulfureux total des vins et le titre alcoomatrique total acquis respectent les seuils fixés par la réglementation communautaire. Caractéristiques organoleptiques Les vins sont blancs, secs et tranquilles. Ils présentent une robe jaune très pâle, parfois teintée de reflets verts dans leur jeunesse. Leur équilibre gustatif est acidulé, dominé globalement par la fraîcheur et la légèreté. Au nez, ils développent des arômes subtils à dominante fruitée ou florale, fréquemment accompagnés d’une senteur iodée.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0275",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0275_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The area is the most western part of the Loire vineyard: 92 communes in Loire-Atlantique, Maine-et-Loire and the Vendée, from the foot of the Mauges hills to the Atlantic. Many rivers cut the land south and east of Nantes. Vines take the rises, and cattle the valleys. Most are around the lake of Grandlieu, above the marsh of Goulaine and along the Loire.\n\nThe rock is old and mixed: granite, gabbro, gneiss, mica schist, amphibolite and eclogite, under Tertiary sand and gravel in places. Soils are often acid, full of sand, stones and gravel, airy, well drained and not very fertile. Only the steepest slopes with shallow sandy soil are kept for the appellation.\n\nThe Loire estuary lets the ocean air in, so temperatures change little over the year. Winters are very mild and the soil warms early. Sea breezes keep summers cool. Rain is spread over the year, with a clear drop in summer, and there is a lot of sun for this latitude.\n\nIn the Middle Ages this was one of the largest vineyards in France. From the 16th century, Dutch traders turned it towards distilling.",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique présente un relief ciselé par les cours d’eau qui forment un réseau dense au sud et à l’est de la ville de Nantes. L’alternance des coteaux viticoles et des vallées dédiées à l’élevage modèle le paysage du Pays nantais, qui s’étend des contreforts des Mauges à l’est jusqu’au littoral de l’océan Atlantique à l’ouest, des rives de la Loire au nord jusqu’aux plaines vendéennes au sud. Le vignoble est implanté préférentiellement sur les buttes et les coteaux situés autour du lac de Grandlieu et de ses affluents, ainsi que sur les versants du marais de Goulaine et de la vallée de la Loire. Cette zone géographique constitue l’extension la plus occidentale du grand vignoble du Val de Loire et englobe 92 communes des départements de la Loire-Atlantique, de Maine-et-Loire et de la Vendée. La zone géographique repose sur un socle géologique ancien et complexe, où se trouvent entremêlées des formations plutoniques (granites, gabbros) et des roches métamorphiques (gneiss, micaschiste, amphibolite, éclogite), parfois recouvertes de sédiments sablo-graveleux d’âge tertiaire. Ces différentes roches, lorsqu’elles se trouvent en situation érosive, sont souvent à l’origine de sols acides, riches en éléments grossiers (sables, cailloux, graviers), sains et aérés, naturellement bien drainés, peu fertiles et dotés d’une réserve en eau modérée. Traduisant les usages, l’aire parcellaire pour la récolte des raisins délimite strictement les coteaux les plus pentus dotés de sols sableux peu profonds. Le climat du Pays nantais est lié à l’influence océanique, dont la pénétration est largement facilitée par l’estuaire de la Loire. Il est caractérisé par la faible variation des températures au cours de l’année. Les hivers sont particulièrement doux, ce qui favorise un réchauffement précoce des sols au printemps. L’été, les températures restent fraîches grâce aux brises marines, réduisant la fréquence et l’intensité des épisodes caniculaires. Les pluies sont relativement bien réparties tout au long de l’année, avec cependant un déficit de précipitations marqué en été. L’ensoleillement est élevé pour cette latitude. Description des facteurs humains contribuant au lien Héritier d’une tradition viticole très ancienne, le vignoble nantais est l’un des plus grands de France au Moyen-Âge. Il s’oriente vers des activités de distillation à ème partir du XVI siècle, sous l’impulsion du négoce hollandais. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0275",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0275_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

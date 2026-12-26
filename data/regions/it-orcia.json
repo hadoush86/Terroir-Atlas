@@ -1,0 +1,243 @@
+{
+ "id": "it-orcia",
+ "name": {
+  "local": "Orcia"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1442",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1442 — Orcia",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6902"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-orcia.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.63147,
+   43.01088
+  ],
+  "bbox": [
+   11.35042,
+   42.79484,
+   11.96007,
+   43.22644
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "abrusco",
+   "canaiolo-nero",
+   "ciliegiolo",
+   "foglia-tonda",
+   "malvasia-bianca-lunga",
+   "malvasia-nera-di-brindisi",
+   "montepulciano",
+   "sangiovese",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [
+   {
+    "name": "Malvasia Nera",
+    "why": "ambiguous: [7264, 7271, 7272, 7273, 9557, 41789]"
+   }
+  ],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Malvasia nera without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1442",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1442_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "canaiolo-nero": "Canaiolo Nero",
+   "ciliegiolo": "Ciliegiolo",
+   "abrusco": "Colorino",
+   "foglia-tonda": "Foglia Tonda",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-nera-di-brindisi": "Malvasia Nera di Brindisi",
+   "montepulciano": "Montepulciano",
+   "sangiovese": "Prugnolo Gentile",
+   "trebbiano-toscano": "Trebbiano Toscano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "malvasia-bianca-lunga",
+   "sangiovese",
+   "trebbiano-toscano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1442",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1442_sd0.txt."
+  },
+  "named_as": {
+   "malvasia-nera-di-brindisi": "Malvasia nera"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 (Base ampelografia) 2.1 La denominazione «Orcia» senza altra indicazione è riservata al vino rosso, anche con la menzione «riserva», ottenuto da uve provenienti da vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: Sangiovese: minimo 60%; possono concorrere alla produzione di detto vino, fino a un massimo del 40%, le uve non aromatiche provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Toscana, a condizione che le uve a bacca bianca non superino il 10%. 2.2 La denominazione «Orcia» seguita dalle specificazioni rosato, bianco, Sangiovese, Sangiovese riserva e Vinsanto è riservata ai vini ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: 1 «Orcia» rosato: Sangiovese: minimo 60%; possono concorrere alla produzione di detto vino, fino a un massimo del 40%, le uve non aromatiche provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Toscana, a condizione che le uve a bacca bianca non superino il 10%; «Orcia» bianco: Trebbiano toscano: minimo 50%; possono concorrere alla produzione di detto vino, fino a un massimo del 50%, le uve a bacca bianca, non aromatiche, provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Toscana; «Orcia» Sangiovese e «Orcia» Sangiovese riserva: Sangiovese: minimo 90%; possono concorrere alla produzione di detto vino, da sole o congiuntamente, fino ad un massimo del 10%, le uve provenienti dalle varietà Canaiolo nero, Colorino, Ciliegiolo, Foglia tonda, Pugnitello e Malvasia nera; «Orcia» Vinsanto o Vin Santo: Trebbiano toscano e Malvasia bianca lunga: da soli o congiuntamente minimo 50%; possono concorrere alla produzione di detto vino, fino a un massimo del 50%, le uve a bacca bianca provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Toscana. Si riportano nell’allegato 1 i vitigni complementari che possono essere utilizzati per la produzione dei vini a DOC Orcia iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 pubblicato nella Gazzetta Ufficiale n. 242 del 14 ottobre 2004, e successivi aggiornamenti.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 56.0,
+   "max_yield_kg_ha": 8000.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Orcia Rosso and Orcia Sangiovese, both also as Riserva, are ruby, turning towards garnet if aged. The nose is winy, sometimes with cherry and violet. The taste is dry, savoury and harmonious, and full-bodied in the Sangiovese.\n\nTotal alcohol is at least 12%, or 12.5% for Riserva. Dry extract without sugar is at least 20 g/L for Rosso, 22 g/L for Rosso Riserva and Sangiovese, and 24 g/L for Sangiovese Riserva. Total acidity is at least 4.5 g/L. Volatile acidity is at most 20 milliequivalents per litre.\n\nOrcia Bianco is pale straw, sometimes with greenish glints. The nose is fine and fruity, and the taste dry and harmonious. Total alcohol is at least 11% and dry extract without sugar at least 16 g/L.",
+   "original": "\"Orcia\" Rosso (anche con la menzione Riserva) e Sangiovese (anche con la menzione Riserva) Breve descrizione testuale Colore: rosso rubino, tendente al granato se invecchiato. Odore: vinoso talvolta con note fruttate di ciliegia e viola. Sapore: secco, sapido, armonico; asciutto e corposo per il Sangiovese. Titolo alcolometrico volumico totale minimo: 12,00% vol. 12,50 %vol. menzione Riserva. Estratto non riduttore minimo: Rosso 20,0 g/l ; Rosso Riserva 22g/l; Sangiovese 22 g/l; Sangiovese Riserva 24 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico 20,00 Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): \"Orcia\" Bianco Breve descrizione testuale Colore: bianco paglierino, talvolta con riflessi verdognoli. Odore: fine, fruttato. Sapore: asciutto, armonico. Titolo alcolometrico volumico totale minimo: 11,00% vol. Estratto non riduttore minimo: 16,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1442",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1442_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area covers the hills in the south-west of the province of Siena, within the basin of the river Orcia. The climate is continental Mediterranean. The soils are mostly clay loam and silty loam.\n\nThe area has been known for vines and quality wine since Roman times. Many images record it. The best known is the medieval fresco by Ambrogio Lorenzetti in the Palazzo Pubblico of Siena. Local place names such as Vignoni and Bagno Vignoni do so too.",
+   "original": "\"Orcia\" Il territorio di produzione comprende le zone collinari a sud-ovest della provincia di Siena che si trovano all’interno del bacino del fiume Orcia. Il clima è quello continentale mediterraneo. I suoli sono generalmente con tessitura franco-argillosa e franco-limosa. Storicamente la zona è sempre stata considerata un area molto vocata per la coltivazione della vite e la produzione di vino di qualità, fin dai tempi dei romani. A testimonianza di ciò esistono molti reperti iconografici (il più famoso è l’affresco medievale di Ambrogio Lorenzetti visibile nel Palazzo Pubblico del Comune di Siena), e numerosi toponimi locali (“Vignoni”, “Bagno Vignoni”).",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1442",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1442_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Malvasia Nera"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "\"Orcia\" Vin Santo"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

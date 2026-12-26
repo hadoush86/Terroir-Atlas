@@ -1,0 +1,154 @@
+{
+ "id": "us-red-hill-douglas-county-oregon",
+ "name": {
+  "local": "Red Hill Douglas County, Oregon",
+  "en": "Red Hill Douglas County, Oregon"
+ },
+ "country": "US",
+ "parent": "us-southern-oregon",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.190",
+  "status": "registered",
+  "year_created": {
+   "value": 2005,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.190",
+     "title": "27 CFR § 9.190 Red Hill Douglas County, Oregon",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2005-11-14."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "also_within": [
+   "us-umpqua-valley"
+  ],
+  "us_states": [
+   "OR"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.190",
+   "title": "27 CFR § 9.190 Red Hill Douglas County, Oregon",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-red-hill-douglas-county-oregon.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -123.27291,
+   43.53313
+  ],
+  "bbox": [
+   -123.31571,
+   43.48687,
+   -123.22462,
+   43.6017
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) Beginning on the Yoncalla map along the southern boundary of section 35, T23S/R5W, at the point where a pipeline crosses the T23S/T24S township line, proceed due west 0.8 mile along the T23S/T24S township line to its intersection with the 800-foot contour line just west of Pollock Creek in section 34, T23S/R5W (Yoncalla Quadrangle); then (2) Proceed southerly along the meandering 800-foot contour line, cross onto the Sutherlin map in section 10, T24S/R5W, and continue westerly along the 800-foot contour line to its first intersection with the eastern boundary of section 8, T24S/R5W (Sutherlin Quadrangle); then (3) Proceed northerly along the meandering 800-foot contour line, return to the Yoncalla map in section 9, T23S/R5W, and continue northerly along the 800-foot contour line to its intersection with the T23S/T24S township line very near the northwest corner of section 4, T24S/R5W (Yoncalla Quadrangle); then (4) Proceed northeasterly along the 800-foot contour line, cross Wilson Creek in the northern portion of section 23, T23S/R5W, pass onto the Scotts Valley map at Section 14, T23S/R5W, and continue northeasterly along the 800-foot contour line to its intersection with the R4W/R5W range line, which at that point is also the eastern boundary of section 1, T23S/R5W (Scotts Valley Quadrangle); then (5) Proceed southwesterly along the 800-foot contour line, re-cross the R4W/R5W range line, and continue to the second intersection of the 800-foot contour line and the pipeline in section 1, T23/R5W (Scotts Valley Quadrangle); then (6) Proceed 5.75 miles southwesterly along the pipeline, cross Wilson Creek in section 24, T23S/R5W, return to the Yoncalla map in section 26, T23S/R5W, and continue southwesterly along the pipeline to the point of beginning at the intersection of the pipeline intersection and the T23S/T24S township line in section 35, T23S/R5W (Yoncalla Quadrangle).",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.190",
+     "title": "27 CFR § 9.190 Red Hill Douglas County, Oregon",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Boundary against Southern Oregon",
+    "why": "About 78% of this area's mapped boundary lies inside Southern Oregon, which is listed as its parent. Areas drawn under separate official rules can cross each other's lines, so this need not be an error."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

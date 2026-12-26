@@ -1,0 +1,220 @@
+{
+ "id": "bg-vidin",
+ "name": {
+  "local": "Видин",
+  "translit": "Vidin"
+ },
+ "country": "BG",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BG-A1346",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BG-A1346 — Видин",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6260"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/bg/bg-vidin.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   22.6217,
+   43.6062
+  ],
+  "bbox": [
+   22.43541,
+   43.46165,
+   23.0459,
+   44.18849
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "buket",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "kadarka-kek",
+   "merlot-noir",
+   "muscat-ottonel",
+   "riesling-weiss",
+   "rkatsiteli",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-BG-A1346",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BG-A1346_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "kadarka-kek": "Gamza",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muscat Ottonel",
+   "riesling-weiss": "Riesling",
+   "rkatsiteli": "Rkatsiteli",
+   "trebbiano-toscano": "Ugni Blanc",
+   "buket": "Bouquet"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "aligote",
+   "riesling-weiss",
+   "trebbiano-toscano",
+   "kadarka-kek",
+   "chardonnay-blanc",
+   "muscat-ottonel",
+   "rkatsiteli",
+   "merlot-noir",
+   "cabernet-sauvignon"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-BG-A1346",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BG-A1346_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 1112.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Whites have fruit and flowers and are fresh and balanced. Reds have red forest fruit and blue plum, fresh, full, soft and very fruity, and the fruit stays in the taste.\n\nWhites and rosés need at least 10.5% alcohol, 4 g/L of total acidity and 16 g/L of extract without sugar. Volatile acidity is at most 13.3 meq/L and total sulphur dioxide at most 200 mg/L.\n\nReds need at least 11.5% alcohol, 4 g/L of total acidity and 20 g/L of extract without sugar. Volatile acidity is at most 15 meq/L and total sulphur dioxide at most 150 mg/L.\n\nThe wines are dry: residual sugar is at most 4 g/L, or 9 g/L if total acidity is no more than 2 g/L below it.\n\nAligoté: straw yellow with green tints. Fruit with spring flowers and acacia, fresh and soft, with a nutty finish.\n\nUgni Blanc: gold with a green tint. Flowers, apple, citrus and cut grass, light, gentle and balanced.\n\nMuscat Ottonel: pale gold with green tints. Acacia, orange and geranium, full, slightly warm and soft.\n\nRkatsiteli: light straw. Apple, fruity and fresh.\n\nRiesling: greenish gold. Yellow fruit, citrus and flowers with minerals and spice, fresh and juicy.\n\nChardonnay: light straw with a green tint. Apple, pear, citrus and vanilla, tasting strongly of apple and pineapple.\n\nRosé: lively pink. Juicy red fruit and spice, with raspberry and dried plum and a light, cool finish.\n\nCabernet Sauvignon: red to dark red. Blueberry, blackcurrant, blackberry and cherry, soft, with light vanilla and a strong taste of blackcurrant.\n\nMerlot: dark red to ruby. Ripe plum, sour cherry and blackberry with vanilla, full and warm, with oak.\n\nGamza: dark red to ruby. Strawberry and raspberry, fresh, full, soft and very fruity.\n\nBuket: ruby red with violet tints. Fresh red fruit, juicy, with soft tannins, freshness and spice.",
+   "original": "Алиготе Аналитични характеристики: •действително алкохолно съдържание: минимум 10,5 об. %; •общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина: не повече от 13.3 meq; •общ серен диоксид: не повече от 200 mg/l; •беззахарен екстракт: минимум 16 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. Допуска се незначителна утайка от багрилна материя, възникнала в следствие продължително стареене в бутилки; •Цвят: сламено жълт със зеленикави оттенъци; •Аромат и вкус: плодов аромат, съчетан с цветисти нюанси на пролетни цветя и акация, вкусът е свеж, мек с нюанси на ядки във финала. Юни блан Аналитични характеристики: •действително алкохолно съдържание: минимум 10,5 об. %; •общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина: не повече от 13.3 meq; •общ серен диоксид: не повече от 200 mg/l; •беззахарен екстракт: минимум 16 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. …",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A1346",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A1346_sd0.txt. Summed up in English for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The vineyards of the places listed below are in the north-west of the hilly Danube plain, with the Danube very close to the north. To the west the area reaches the ridges of the Balkan Mountains. The land is low hills, at 150 to 250 m on average. The climate is moderate continental, that of the lowlands along the Danube.\n\nOver the growing season, days above 10°C add up to 3,600°C of warmth. The hottest month averages 22.9°C. About 580 mm of rain falls a year. The soils are limey black earth and leached black earth, heavy sandy clay.\n\nThe slopes of the Balkan Mountains bring the coolness the grapes need to build up aroma. With the lime-rich black earth, this gives wines rich in scent.\n\nThe area covers land in Novo Selo, Negovanovtsi, Florentin, Byala Rada, Vinarovo, Gradets, Ruptsi, Rayanovtsi, Rabisha and Borovitsa.",
+   "original": "Видин Данни за географския район Лозовите насаждения в землищата на с. Ново село, с. Неговановци, с. Флорентин, с. Бяла Рада, с. Винарово, с. Градец, с. Рупци, с. Раяновци, с. Рабиша и с. Боровица, попадат в северозападната част на Дунавската хълмиста равнина, като в непосредствена близост от север е река Дунав. На запад районът опира в ридовете на Стара планина. Релефът е ниско хълмист със средна надморска височина 150-250 m. В климатично отношение лозята попадат в климатичния район на Крайдунавските низини от Севернобългарската умерено-континентална климатична област. Общата температурна сума за периода със средни дневни температури над 10 ºС (април-октомври ) е около 3600 ºC. Средно -дневната температура на най-топлия месец е 22,9 ºC. Средната годишна сума на валежите е около 580 mm. Почвените типове са представени от карбонатни черноземи, тежко песъчливо-глинести и слабо и средно излужени черноземи, тежко песъчливо глинести. Данни за продукта Белите вина са с плодови и цветисти аромати, с плодов свеж и хармоничен вкус. Червените вина са с аромати на червени горски плодове и синя слива, вкусът е свеж, плътен, мек и наситено плодов, като е характерно че плодовият аромат се запазва и във вкуса. Причинна взаимовръзка Умерено-континенталният климат на района, повлиян от склоновете на Стара планината, която осигурява нужната прохлада за натупването на аромати в гроздето, характерните почвени условия – черноземни почви, богати на карбонати, съчетани с ограниченията на човешкия фактор благоприятстват производството на вина, богати на аромати.",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A1346",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A1346_sd0.txt. Summed up in English for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Букет"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Ризлинг: Ризлинг"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

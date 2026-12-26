@@ -1,0 +1,146 @@
+{
+ "id": "ch-valais-wallis",
+ "name": {
+  "local": "Valais / Wallis"
+ },
+ "country": "CH",
+ "parent": null,
+ "children": [
+  "ch-dole",
+  "ch-goron",
+  "ch-johannisberg-du-valais",
+  "ch-paien",
+  "ch-ermitage-du-valais",
+  "ch-malvoisie-du-valais",
+  "ch-fendant"
+ ],
+ "classification": {
+  "scheme": "Switzerland: AOC (Ordonnance sur le vin, RS 916.140; cantonal registers, federal directory)",
+  "level": "AOC cantonale",
+  "eu_type": null,
+  "register_id": "OFAG/BLW AOC VS",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "Creation date is in the cantonal register; not in the federal directory."
+  },
+  "governing_body": "Canton Valais / Wallis (cantonal AOC register); OFAG/BLW keeps the federal directory",
+  "status_note": "Canton: Valais / Wallis. Also protected in the UK as \"Valais/Wallis\"."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.blw.admin.ch/dam/it/sd-web/bQQd5jj01Ivw/AOC_KUB-AOC_DOC_1er%20janvier%202026.pdf",
+   "title": "Répertoire suisse des appellations d'origine contrôlée (AOC) / Schweizerisches Verzeichnis der KUB/AOC, situation au 1er janvier 2026",
+   "publisher": "Office fédéral de l'agriculture OFAG / Bundesamt für Landwirtschaft BLW",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Art. 25 Ordonnance sur le vin (RS 916.140); cantonal, regional and local AOCs by canton."
+  },
+  {
+   "url": "https://www.gov.uk/protected-food-drink-names/valais-slash-wallis",
+   "title": "UK GI register: Valais/Wallis",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Protected in the UK under the UK-Switzerland agreement."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "grape list set by law (there is none)",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ch/ch-valais-wallis.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   7.62467,
+   46.25596
+  ],
+  "bbox": [
+   6.77058,
+   45.85819,
+   8.47852,
+   46.65405
+  ],
+  "sources": [
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissboundaries3d/swissboundaries3d_2026-01/",
+    "title": "swissBOUNDARIES3D, release 2026-01 (cantons, municipalities)",
+    "publisher": "Federal Office of Topography swisstopo",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Drawn as the canton of Valais / Wallis: the cantonal AOC covers the canton's registered vineyard land, which is much smaller than this outline."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "Swiss grape lists are set in each canton's wine rules, which are not in the sources loaded so far."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Valais keeps very old local grapes. Rèze and Humagne Blanc are named in a document of 1313, Heida in 1586 and Petite Arvine in 1602. In 1848 Chasselas and Pinot Noir arrived from the neighbouring canton of Vaud. Chasselas became Fendant, the best-known white wine here, and the red blend Dôle followed in the 1850s. The protected name, or AOC, was brought in from 1990.",
+  "key_dates": [
+   {
+    "year": 1313,
+    "event": "Rèze and Humagne Blanc are named"
+   },
+   {
+    "year": 1602,
+    "event": "Petite Arvine is named"
+   },
+   {
+    "year": 1848,
+    "event": "Chasselas and Pinot Noir arrive from Vaud"
+   },
+   {
+    "year": 1990,
+    "event": "The AOC rules begin"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://swisswinevalais.ch/media/kzlhowem/ivv-brochure-2023-fr-web.pdf",
+    "title": "Valais wines, brochure 2023 (in French)",
+    "publisher": "Interprofession de la vigne et du vin du Valais",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the pages and brochure of the Swiss and Valais wine bodies.\n\nValais is the upper valley of the Rhône, high in the Alps. It is the largest wine canton of Switzerland, with 4,636 hectares, about a third of all Swiss vines. The mountains keep rain away: only about 650 mm falls each year, with around 2,500 hours of sun. A warm, dry wind called the foehn helps the grapes ripen. At Visperterminen vines climb to 1,100 metres.\n\nSoils change along the valley. Lower down, from Martigny to Saillon, there is granite under fine wind-blown dust. From Sion to Sierre the ground is very chalky. There are also slate, old glacier stones, and fans of gravel such as the one at Chamoson.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.swisswine.com/en/swiss-wine-regions/valais-wine-region",
+     "title": "Valais wine region",
+     "publisher": "Swiss Wine",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://swisswinevalais.ch/media/kzlhowem/ivv-brochure-2023-fr-web.pdf",
+     "title": "Valais wines, brochure 2023 (in French)",
+     "publisher": "Interprofession de la vigne et du vin du Valais",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ }
+}

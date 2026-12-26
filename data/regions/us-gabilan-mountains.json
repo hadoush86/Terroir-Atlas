@@ -1,0 +1,149 @@
+{
+ "id": "us-gabilan-mountains",
+ "name": {
+  "local": "Gabilan Mountains",
+  "en": "Gabilan Mountains"
+ },
+ "country": "US",
+ "parent": null,
+ "children": [
+  "us-chalone",
+  "us-mt-harlan"
+ ],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.288",
+  "status": "registered",
+  "year_created": {
+   "value": 2022,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.288",
+     "title": "27 CFR § 9.288 Gabilan Mountains",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2022-09-14."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.288",
+   "title": "27 CFR § 9.288 Gabilan Mountains",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-gabilan-mountains.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -121.31225,
+   36.5936
+  ],
+  "bbox": [
+   -121.55292,
+   36.40849,
+   -121.10153,
+   36.80551
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "Boundary.  The Gabilan Mountains viticultural area is located in Monterey and San Benito Counties in California. The boundary of the Gabilan Mountains viticultural area is as described as follows: \n\n(1) The beginning point is on the Hollister map at the intersection of the 1,520-foot elevation contour and an unnamed local road known locally as San Juan Canyon Road, southeast of the southernmost intersection of San Juan Canyon Road and Hillside Road. From the beginning point, proceed south, then southeasterly along the meandering 1,520-foot elevation contour to its intersection with a west-east flowing tributary of Bird Creek in Azalea Canyon; then \n\n(2) Proceed southeast in a straight line, crossing Azalea Canyon and the main channel of Bird Creek, to the intersection of the 1,520-foot elevation contour and a southeast-northwest flowing tributary of Bird Creek; then \n\n(3) Proceed generally southeasterly along the 1,520-foot elevation contour to its intersection with the eastern fork of an unnamed stream; then \n\n(4) Proceed southeast in a straight line, crossing onto the Mount Harlan map, to the intersection of the 1,600-ft elevation contour and the northernmost unnamed creek; then \n\n(5) Proceed generally south, then north along the 1,600-foot elevation contour to its intersection with a north-south trending tributary of Pescadero Creek; then \n\n(6) Proceed south in a straight line, crossing Pescadero Creek, to the 1,520-foot elevation contour; then \n\n(7) Proceed easterly along the meandering 1,520-foot elevation contour, crossing onto the Paicines map, and continuing along the 1,520-foot elevation contour as it meanders back and forth between the Mount Harlan map and the Paicines map, crossing Thompson Creek and continuing along the 1,520-foot elevation contour to its intersection with the eastern fork of an unnamed intermittent stream on the Paicines map north of Three Troughs Canyon; then \n\n(8) Proceed southeast in a straight line to a fork in a tributary of Stone Creek east of Three Troughs Canyon; then \n\n(9) Proceed east-southeast in a straight line, crossing onto the Bickmore Canyon map, to the intersection of an unnamed tributary of the San Benito River and the 1,520-foot elevation contour; then \n\n(10) Proceed southeasterly along the 1,520-foot elevation contour to a point north of the confluence of Willow Creek and the South Fork of Willow Creek; then \n\n(11) Proceed south in a straight line to the confluence of Willow Creek and the South Fork of Willow Creek; then \n\n(12) Proceed east in a straight line to State Route 25; then \n\n(13) Proceed southeasterly along State Route 25 to its intersection with the boundary of Pinnacles National Park; then \n\n(14) Proceed south, then east, then generally south along the boundary of Pinnacles National Park, crossing onto the North Chalone Peak map, to the intersection of the National Park boundary and the 1,520-foot elevation contour northeast of Mann Canyon; then \n\n(15) Proceed westerly along the 1,520-foot elevation contour to its intersection with CA-146; then \n\n(16) Proceed southwest in a straight line, crossing onto the Soledad map, to the fork in an unnamed intermittent creek running parallel to Fabry Road; then \n\n(17) Proceed northwest in a straight line, crossing over Stonewall Creek, the unnamed intermittent creek and its tributaries in Bryant Canyon, and a second unnamed intermittent creek, to the intersection of the 1,480-foot elevation contour and the northern terminus of a third unnamed intermittent stream; then \n\n(18) Proceed north in a straight line to the 1,520-foot elevation contour; then \n\n(19) Proceed southwest, then generally northwest along the meandering 1,520-foot elevation contour, crossing over the Mount Johnson map and back and forth between the Gonzales map and the Mount Johnson map to the intersection of the 1,520-foot elevation contour and an unnamed tributary of Chular Creek southeast of Espinosa Canyon on the Gonzales map; then \n\n(20) Proceed northwest in a straight line, crossing Chular Creek and Espinosa Canyon, to the 1,520-foot elevation contour; then \n\n(21) Proceed generally northwesterly, then northeasterly along the 1,520-foot elevation contour, crossing over the Mount Harlan, Natividad, San Juan Bautista, and Hollister maps, returning to the beginning point on the Hollister map.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.288",
+     "title": "27 CFR § 9.288 Gabilan Mountains",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

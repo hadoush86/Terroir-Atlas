@@ -1,0 +1,176 @@
+{
+ "id": "gr-ilion",
+ "name": {
+  "local": "Ίλιον",
+  "translit": "Ilion"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0204",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0204 — Ίλιον",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5513"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "chardonnay-blanc",
+   "malagouzia"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0204",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0204_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0204",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0204_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-ilion.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   23.7,
+   38.033
+  ],
+  "bbox": [
+   23.59697,
+   37.95185,
+   23.80303,
+   38.11415
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR300 Attiki). The demarcated area lies within them and can be smaller. The pin stands on Ilion, the town on the edge of Athens the area is named after.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Ilion,_Greece",
+    "title": "Ilion, Greece",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0204",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0204_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry white wine.\n\nDry white: at least 11.5% alcohol and up to 9 g/L of sugar.\n\nTotal acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 mg/L.\n\nThe wine smells of exotic and summer fruit, apricot, peach and grapefruit.",
+   "original": "Οίνος Λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5 % Vol -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου: 200 mg/L * όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Λαμπερό κιτρινόξανθο χρώμα με πρασινωπές ανταύγειες. Αρώματα εξωτικών και καλοκαιρινών φρούτων, βερίκοκου, ροδάκινου και γκρέιπφρουτ. Ευγενικό και πλούσιο στόμα με αρμονικά ισορροπημένη γεύση, ευχάριστη οξύτητα και έντονα αρωματική και μακρά επίγευση",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0204",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0204_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The climate is mild Mediterranean, with 2.400 hours of sun on average and a growing season of 275 days. Winters are mild, the growing season long, dry and hot, and frost very rare.\n\nThe wine comes from the estate Eptalofos, or Pyrgos Vasilissis, put together by Queen Amalia between 1848 and 1861, on about 2.000 stremmata at first. A stremma is a tenth of a hectare. It was a model farm with 180 stremmata of vines, a winery, underground cellars and a tower in Gothic style.\n\nIts wines won prizes at the first Olympia fair in 1859. Under later owners, the Pachy-Serpieri family, they became known at home and abroad as Tour La Reine. Production stopped in the Second World War. The vineyard has been replanted and the winery modernised in the last 25 years.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Το αγρόκτημα, με την ονομασία ΕΠΤΑΛΟΦΟΣ – ΠΥΡΓΟΣ ΒΑΣΙΛΙΣΣΗΣ αρχικής έκτασης 2.000 περίπου στρεμμάτων, που συγκρότησε η Βασίλισσα Αμαλία στο διάστημα μεταξύ των ετών 1848–1861. Στο αγρόκτημα περιλαμβάνονται, σε έκταση 20 περίπου στρεμμάτων, το αγροτικό συγκρότημα με τον Πύργο (οικοδόμημα γοτθικού ρυθμού με σχέδια του Γάλλου αρχιτέκτονα Fl. Boulanger), τις αποθήκες , στάβλους, οινοποιείο, υπόγειες στοές παλαίωσης οίνων, καθώς και τις δεντροστοιχίες με κυπαρίσσια που έχουν χαρακτηρισθεί διατηρητέα με την υπ. Αριθ. 75154/4275/23-6-1993 απόφαση ΥΠΕΧΩΔΕ. Η Βασίλισσα Αμαλία δημιούργησε στον ΕΠΤΑΛΟΦΟ ένα πρότυπο αγρόκτημα. Στο αγρόκτημα φυτεύτηκαν χιλιάδες οπωροφόρα δέντρα, μουριές, φυστικιές, ελαιόδενδρα, ποικιλίες καλλωπιστικών φυτών και 180 στρέμματα συστηματικών αμπελώνων. Δόθηκε ιδιαίτερη έμφαση στην αμπελοκαλλιέργεια και φυτεύτηκαν νέες ποικιλίες κλημάτων και έγιναν πρότυπες καλλιέργειες. Στην πρώτη γεωργική έκθεση ΟΛΥΜΠΙΑ που έγινε το 1859 στο Ζάππειο τα προϊόντα του κτήματος και ιδιαίτερα οι οίνοι απέσπασαν σημαντικά βραβεία. Η πρότυπη καλλιέργεια των αμπελώνων συνεχίστηκε ιδιαίτερα από τους μετέπειτα ιδιοκτήτες του κτήματος, της οικογένειας Παχύ – Σερπιέρη, ώστε οι οίνοι του αγροκτήματος αυτού έγιναν γνωστοί με το όνομα ΠΥΡΓΟΣ ΒΑΣΙΛΙΣΣΗΣ και TOUR LA REINE,όχι μόνο στην Ελληνική αγορά αλλά και στη διεθνή, ως πρότυποι εμφιαλωμένοι και τυποποιημένοι Ελληνικοί οίνοι. Η παραγωγή των οίνων διεκόπη κατά τον δεύτερο Παγκόσμιο πόλεμο. Τα τελευταία 25 χρόνια έγινε πρότυπη αναμπέλωση και εκσυγχρονισμός του οινοποιείου και παράγονται οίνοι με σύγχρονο προφίλ και αντάξιοι της ιστορίας του κτήματος και χαίρουν της εκτίμησης των καταναλωτών. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Το κλίμα είναι ήπιο μεσογειακό και ιδανικό για την αμπελοκαλλιέργεια καθώς έχει άφθονη ηλιοφάνεια 2.400 ώρες κατά μέσο όρο και μεγάλη διάρκεια ευνοϊκής περιόδου βλαστήσεως 275 ημέρες. Χαρακτηρίζεται από ήπιο χειμώνα και μακρά ξηρή και θερμή βλαστική περίοδο. Οι παγετοί είναι πολύ σπάνιοι και εκτός βλαστικής περιόδου της αμπέλου. Η ημερήσια διακύμανση των θερμοκρασιών είναι ομαλή. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0204",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0204_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος Λευκός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11009",
+   "title": "Single document PGI-GR-A0204",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

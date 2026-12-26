@@ -1,0 +1,245 @@
+{
+ "id": "it-paestum",
+ "name": {
+  "local": "Paestum"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0261",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0261 — Paestum",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5351"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "bombino-bianco",
+   "biancolella",
+   "ragusano",
+   "forastera",
+   "fiano",
+   "greco",
+   "coda-di-volpe-bianca",
+   "cesanese-comune",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "malvasia-22968",
+   "malvasia-bianca",
+   "sciascinoso",
+   "trebbiano-toscano",
+   "piedirosso",
+   "lagorthi",
+   "sangiovese",
+   "primitivo",
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "barbera-nera",
+   "aleatico",
+   "aglianicone",
+   "aglianico"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0261",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0261_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0261",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0261_sd0.txt."
+   }
+  ],
+  "principal": [
+   "bombino-bianco",
+   "biancolella",
+   "ragusano",
+   "forastera",
+   "fiano",
+   "falanghina-flegrea",
+   "greco",
+   "coda-di-volpe-bianca",
+   "cesanese-comune",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "malvasia-22968",
+   "malvasia-bianca",
+   "sciascinoso",
+   "trebbiano-toscano",
+   "piedirosso",
+   "lagorthi",
+   "sangiovese",
+   "primitivo",
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "barbera-nera",
+   "aleatico",
+   "aglianicone",
+   "aglianico"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0261",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0261_sd0.txt."
+  },
+  "spec_names": {
+   "bombino-bianco": "Bombino Bianco",
+   "biancolella": "Biancolella",
+   "ragusano": "Asprinio Bianco",
+   "forastera": "Forastera",
+   "fiano": "Fiano",
+   "falanghina-flegrea": "Falanghina",
+   "greco": "Greco",
+   "coda-di-volpe-bianca": "Coda di Volpe Bianca",
+   "cesanese-comune": "Cesanese Comune",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "montonico-bianco": "Montonico Bianco",
+   "montepulciano": "Montepulciano",
+   "malvasia-22968": "Malvasia",
+   "malvasia-bianca": "Malvasia Bianca",
+   "sciascinoso": "Sciascinoso",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "piedirosso": "Piedirosso",
+   "lagorthi": "Verdeca",
+   "sangiovese": "Sangiovese",
+   "primitivo": "Primitivo",
+   "merlot-noir": "Merlot",
+   "cabernet-sauvignon": "Cabernet sauvignon",
+   "barbera-nera": "Barbera",
+   "aleatico": "Aleatico",
+   "aglianicone": "Aglianicone",
+   "aglianico": "Aglianico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-paestum.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   15.29749,
+   40.42911
+  ],
+  "bbox": [
+   14.4662,
+   39.99319,
+   15.80339,
+   40.84757
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF35 Salerno). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0261",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0261_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The types are Bianco, Rosato, Rosso, Aglianico, Barbera, Coda di Volpe, Fiano, Greco, Moscato Bianco, Piedirosso, Primitivo and Sciascinoso. Whites, reds and rosés may be lightly sparkling or medium-sweet. Whites and reds may be Passito, and reds may be Novello.\n\nThe whites are straw yellow, the rosés soft pink and the reds ruby, each light to deep. The nose is fruity, floral, pleasant and characteristic. The taste runs from dry to sweet, fresh and lightly fruity.\n\nTotal alcohol is at least 10% for the white and up to 15% for the Passito. Total acidity is at least 4.5 g/L for the white and 5 g/L for the red and rosé. Dry extract without sugar runs from 14 g/L for the white to 20 g/L for the red Passito. For the Rosso the limits are these. Total alcohol is at least 10.5%, dry extract without sugar at least 18 g/L and total acidity at least 5 g/L.",
+   "original": "Bianco Rosato Rosso Aglianico, Barbera, Coda di Volpe, Fiano, Greco, Moscato b., Piedirosso, Primitivo, Sciascinoso Breve descrizione testuale I vini bianchi rossi e rosati possono essere prodotti anche nella versione frizzante e amabile; i bianchi e i rossi anche nella versione passito ed i rossi anche novello. Colore: giallo paglierino più o meno intenso; rosa tenue più o meno intenso; rosso rubino più o meno intenso. Odore: fruttato, floreale gradevole, caratteristico. Sapore: dal secco al dolce , fresco, di gusto leggermente fruttato. Titolo alcolometrico volumico totale minimo: da 10% vol per il bianco a 15% vol per il passito. Acidità totale minima: da 4,5 g/l per il bianco a 5 g/l per il rosso e il rosato. Estratto non riduttore minimo:da 14,0 g/l per il bianco a 20 g/l per il passito a bacca rossa. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Paestum rosso Breve descrizione testuale Titolo alcoli metrico volume totale minimo: 10,50% vol; Acidità totale minima: 5,0 g/l; Estratto non riduttore minimo: 18,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0261",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0261_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area has an old wine tradition. It spreads over many communes of the large and varied province, with mountains, hills, plains and coast. Each part has its own soil and small climate, which favoured certain native grapes that make the wines typical.\n\nPaestum already made wine in Greek and Roman times and still does, alongside local foods known around the world.",
+   "original": "Paestum L’areale viticola dei vini “Paestum” vanta un patrimonio viticolo di antica tradizione. Tali vini rientrano in areali di produzione che si estendono a molti dei comuni del vasto e multiforme territorio provinciale che comprende aree montuose, collinari, pianure e coste. Ogni area è caratterizzata da terreno e microclima specifici che hanno favorito la selezione di alcune cultivar autoctone conferenti caratteristiche di tipicità ai vini ivi prodotti. Paestum ha una tradizione viticola ed enologica già ai tempi dei greci e romani e continua fino ad oggi con un connubio dei prodotti tipici locali famosi in tutto il mondo.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0261",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0261_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Paestum con specificazione di vitigno"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "id": "it-orta-nova",
+ "name": {
+  "local": "Orta Nova"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0558",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0558 — Orta Nova",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5026"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-orta-nova.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   15.64557,
+   41.39233
+  ],
+  "bbox": [
+   15.42951,
+   41.08317,
+   15.93805,
+   41.70149
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "lambrusco-maestri",
+   "montepulciano",
+   "sangiovese",
+   "trebbiano-toscano",
+   "uva-di-troia"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0558",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0558_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "montepulciano": "Montepulciano",
+   "sangiovese": "Sangiovese",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "uva-di-troia": "Uva di Troia"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "montepulciano",
+   "lambrusco-maestri",
+   "sangiovese",
+   "uva-di-troia",
+   "trebbiano-toscano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0558",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0558_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografia I vini “Orta Nova” Rosso e Rosato devono essere ottenuti dalle uve provenienti dai vigneti composti dalla varietà di vitigno Sangiovese. Possono concorrere alla produzione di detti vini le uve provenienti dalle varietà di vitigni Uva di Troia, Montepulciano, Lambrusco Maestri e Trebbiano Toscano presenti nei vigneti, da soli o congiuntamente, fino ad un massimo del 40% del totale. La presenza nei vigneti delle varietà di vitigni Lambrusco Maestri e Trebbiano Toscano disgiuntamente non dovrà superare il 10% del totale delle viti.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 105.0,
+   "max_yield_kg_ha": 15000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Orta Nova Rosso is red, from ruby to garnet, with orange glints when aged. The nose is winy and pleasant, and the taste dry, harmonious, full-bodied and rightly tannic. Total alcohol is at least 12%, dry extract without sugar at least 22 g/L and total acidity at least 4.5 g/L.\n\nOrta Nova Rosato is pink, light to deep. The nose is lightly winy and pleasant, and fruity when young. The taste is dry and harmonious, and fresh when young. Total alcohol is at least 11.5%, dry extract without sugar at least 17 g/L and total acidity at least 4.5 g/L.",
+   "original": "(1) DOC “ORTA NOVA” Rosso Breve descrizione testuale Colore: rosso, dal rubino al granato con riflessi arancione se invecchiato. Odore: vinoso, gradevole. Sapore: asciutto, armonico, di corpo, giustamente tannico. Titolo alcolometrico volumico totale minimo:12,00% vol. Estratto non riduttore minimo:22,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Orta Nova” Rosato Breve descrizione testuale titolo alcolometrico volumico totale minimo: 11,50% vol; estratto non riduttore minimo: 17,0 g/l; colore: rosato più o meno intenso; odore: leggermente vinoso, gradevole, trattato se giovane; sapore: asciutto armonico, fresco se giovane. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in milliequivalenti per litro Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0558",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0558_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The vineyards stand on shallow, very stony soils over compact limestone. The text places them on the central plateau of the Murge, on the eastern side of the peninsula. The Apennines shield the area from cold, damp winds. All this gives the wine its own qualities.\n\nOver the centuries experience and technical research have improved growing and winemaking. The climate is sub-Mediterranean, with very hot summers and cold winters. Average rainfall is 560 mm a year, and water is scarce, partly because the limestone lets it drain away.",
+   "original": "DOC \"Orta Nova\" Pregevole è l’ubicazione dei vigneti, posti nella più diffusa tipologia di suoli, di modesta profondità ed elevate pietrosità e “calcari compatti” dell’altopiano centrale delle Murge sul versante orientale della penisola, il territorio, è protetto dalla catena appenninica dai venti freddi ed umidi, conferiscono al vino le peculiari qualità. Il fattore umano nei secoli ha contribuito, con l’esperienza e la ricerca tecnologica ad ottimizzare la produzione vitivinicole. Il clima, di tipo sub-mediterraneo, estati molto caldi ed inverni freddi; la piovosità annuale media è di 560mm., la scarsità di acqua generata anche dal fenomeno carsico.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0558",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0558_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

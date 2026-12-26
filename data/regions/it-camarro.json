@@ -1,0 +1,350 @@
+{
+ "id": "it-camarro",
+ "name": {
+  "local": "Camarro"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0805",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0805 — Camarro",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5791"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-of-alexandria",
+   "vermentino",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "ansonica",
+   "ancellotta",
+   "alicante-42205",
+   "alicante-henri-bouschet",
+   "albanello",
+   "aglianico",
+   "garganega",
+   "gaglioppo",
+   "frappato-di-vittoria",
+   "fiano",
+   "grillo",
+   "planta-fina",
+   "chardonnay-blanc",
+   "catarratto-bianco-lucido",
+   "catarratto-bianco-comune",
+   "catanese-nero",
+   "carricante",
+   "carignan-noir",
+   "nocera",
+   "nerello-mascalese",
+   "magliocco-dolce",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "merlot-noir",
+   "manzoni-bianco",
+   "malvasia-dubrovacka",
+   "malvasia-bianca",
+   "cot",
+   "tannat",
+   "syrah",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "tempranillo-tinto",
+   "riesling-weiss",
+   "glera",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "perricone",
+   "viognier",
+   "korinthiaki-mavro",
+   "vernaccia-di-san-gimignano"
+  ],
+  "unresolved": [
+   {
+    "name": "Minnella Bianca",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Vernaccia di San Gimignano, Minnella Bianca.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0805",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0805_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0805",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0805_sd0.txt."
+   }
+  ],
+  "principal": [
+   "muscat-of-alexandria",
+   "vermentino",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "ansonica",
+   "ancellotta",
+   "alicante-42205",
+   "alicante-henri-bouschet",
+   "albanello",
+   "aglianico",
+   "garganega",
+   "gaglioppo",
+   "frappato-di-vittoria",
+   "fiano",
+   "grillo",
+   "planta-fina",
+   "sangiovese",
+   "chardonnay-blanc",
+   "catarratto-bianco-lucido",
+   "catarratto-bianco-comune",
+   "catanese-nero",
+   "carricante",
+   "carignan-noir",
+   "nocera",
+   "nerello-mascalese",
+   "magliocco-dolce",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "montepulciano",
+   "merlot-noir",
+   "manzoni-bianco",
+   "malvasia-dubrovacka",
+   "malvasia-bianca",
+   "cot",
+   "tannat",
+   "syrah",
+   "semillon",
+   "sauvignon-blanc",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "tempranillo-tinto",
+   "riesling-weiss",
+   "glera",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "perricone",
+   "viognier",
+   "muscat-a-petits-grains-blancs"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0805",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0805_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Vernaccia di San Gimignano",
+   "Minnella Bianca"
+  ],
+  "spec_names": {
+   "muscat-of-alexandria": "Zibibbo",
+   "vermentino": "Vermentino",
+   "calabrese": "Calabrese",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "barbera-nera": "Barbera",
+   "ansonica": "Ansonica",
+   "ancellotta": "Ancellotta",
+   "alicante-42205": "Alicante",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "albanello": "Albanello",
+   "aglianico": "Aglianico",
+   "garganega": "Grecanico Dorato",
+   "gaglioppo": "Gaglioppo",
+   "frappato-di-vittoria": "Frappato",
+   "fiano": "Fiano",
+   "grillo": "Grillo",
+   "planta-fina": "Damaschino",
+   "sangiovese": "Corinto Nero (black)",
+   "chardonnay-blanc": "Chardonnay",
+   "catarratto-bianco-lucido": "Catarratto Bianco Lucido",
+   "catarratto-bianco-comune": "Catarratto Bianco Comune",
+   "catanese-nero": "Catanese Nero",
+   "carricante": "Carricante",
+   "carignan-noir": "Carignano",
+   "nocera": "Nocera",
+   "nerello-mascalese": "Nerello Mascalese",
+   "magliocco-dolce": "Nerello Cappuccio",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "moscato-giallo": "Moscato Giallo",
+   "montepulciano": "Montepulciano",
+   "merlot-noir": "Merlot",
+   "manzoni-bianco": "Manzoni Bianco",
+   "malvasia-dubrovacka": "Malvasia di Lipari",
+   "malvasia-bianca": "Malvasia Bianca",
+   "cot": "Malbech",
+   "tannat": "Tannat",
+   "syrah": "Syrah",
+   "semillon": "Semillon",
+   "sauvignon-blanc": "Sauvignon",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "gewuerztraminer": "Traminer Aromatico",
+   "tempranillo-tinto": "Tempranillo",
+   "riesling-weiss": "Riesling",
+   "glera": "Prosecco",
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "verdot-petit": "Petit Verdot",
+   "perricone": "Perricone",
+   "viognier": "Viogner",
+   "korinthiaki-mavro": "Corinto Nero",
+   "vernaccia-di-san-gimignano": "Vernaccia di San Gimignano",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco"
+  },
+  "lead": [
+   "Ansonica",
+   "Sangiovese"
+  ],
+  "order_basis": "the only two grapes its wines may name, 85% each"
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-camarro.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   12.7083,
+   37.87699
+  ],
+  "bbox": [
+   11.92641,
+   36.73525,
+   13.09455,
+   38.18138
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITG11 Trapani). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0805",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0805_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Camarro Bianco, also lightly sparkling, is straw yellow. The nose is intense and fruity. The taste runs from dry to sweet, typical and savoury. Total alcohol is at least 9%, dry extract without sugar at least 13 g/L and total acidity at least 3.5 g/L.\n\nCamarro Rosso, also lightly sparkling or Novello, is ruby. The nose is complex and fruity. The taste runs from dry to sweet, harmonious and typical. Total alcohol is at least 9% and dry extract without sugar at least 17 g/L.",
+   "original": "“Camarro” bianco anche nella tipologia frizzante Breve descrizione testuale Colore: giallo paglierino; odore: intenso, fruttato; sapore: da secco a dolce, tipico, sapido. Titolo alcolometrico volumico totale minimo: 9,00% vol. Estratto non riduttore minimo: 13,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Camarro” rosso anche nella tipologia frizzante e novello Breve descrizione testuale Colore: rosso rubino; odore: complesso, fruttato; sapore: da secco a dolce, armonico, tipico. Titolo alcolometrico volumico totale minimo: 9,00% vol. Estratto non riduttore minimo: 17,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0805",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0805_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The land is hilly. The mild climate, the good exposure of the vineyards and the texture and make-up of the soils all act strongly on the vine. They help give the wines their own character.\n\nWine history here goes back thousands of years. The text sees in it the proof of the close link between people, who handed down the ways of growing vines and making wine, and the quality of the wines.",
+   "original": "Camarro L’orografia collinare, il clima mite dell’areale di produzione, l’esposizione favorevole dei vigneti, la tessitura e la struttura chimico-fisica dei terreni interagiscono in maniera determinante con la coltura della vite, contribuendo all’ottenimento delle peculiari caratteristiche fisico-chimiche ed organolettiche dei vini della IGT “Camarro”. La millenaria storia vitivinicola di questo territorio è la prova della stretta connessione ed interazione esistente tra i fattori umani (tramandando le tradizionali tecniche di coltivazione della vite ed enologiche) e la qualità e le peculiari caratteristiche dei vini in argomento.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0805",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0805_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Minnella Bianca"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Vernaccia di San Gimignano",
+     "Minnella Bianca"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

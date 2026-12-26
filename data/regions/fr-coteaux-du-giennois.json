@@ -1,0 +1,216 @@
+{
+ "id": "fr-coteaux-du-giennois",
+ "name": {
+  "local": "Coteaux du Giennois"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0394",
+  "status": "registered",
+  "year_created": {
+   "value": 1998,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4387",
+     "title": "Cahier des charges (PDO-FR-A0394, eAmbrosia attachment 4387)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 15 mai 1998 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1362 of 24 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4387",
+     "title": "Cahier des charges (PDO-FR-A0394, eAmbrosia attachment 4387)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0394 — Coteaux du Giennois",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1181"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-coteaux-du-giennois.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   2.97104,
+   47.40265
+  ],
+  "bbox": [
+   2.65847,
+   47.36644,
+   3.03083,
+   47.67959
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "gamay-noir",
+   "pinot-noir",
+   "sauvignon-blanc"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "gamay-noir": "Gamay",
+   "pinot-noir": "Pinot Noir",
+   "sauvignon-blanc": "Sauvignon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0394",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0394_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 75.0,
+   "min_planting_density_vines_ha": 5700.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "Vins blancs",
+     "wine_en": "white wines",
+     "base_hl_ha": 65.0,
+     "ceiling_hl_ha": 75.0
+    },
+    {
+     "wine": "Vins rosés",
+     "wine_en": "rosé wines",
+     "base_hl_ha": 63.0,
+     "ceiling_hl_ha": 69.0
+    },
+    {
+     "wine": "Vins rouges",
+     "wine_en": "red wines",
+     "base_hl_ha": 59.0,
+     "ceiling_hl_ha": 69.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4387",
+    "title": "Cahier des charges (PDO-FR-A0394, eAmbrosia attachment 4387)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 24 octobre 2011; later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Coteaux du Giennois covers still white, red and rosé wines. Natural alcohol is at least 10%, and total alcohol at most 12.5% if the must is enriched. Sugar is at most 4 g/L in whites and rosés and 2.5 g/L in reds. Reds hold at most 0.3 g/L of malic acid. Limits for total acidity, volatile acidity and total sulphur dioxide are those of EU law.\n\nWhites are dry, mineral and fresh, most often with quince and white flowers. Rosés are fine and delicate, often lightly peppery at first and fruity at the end, with ripe fruit and vineyard peach. Reds join finesse and fruit.",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles blancs, rouges et rosés dont les principales caractéristiques analytiques sont les suivantes : -titre alcoométrique volumique naturel minimum : 10 %. -les lots prêts à être commercialisés en vrac ou au stade du conditionnement présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 4 grammes par litre pour les vins blancs et rosés et inférieure ou égale à 2,5 grammes par litre pour les vins rouges. -les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5 %. -les lots de vin rouge prêts à être commercialisés en vrac ou au stade du conditionnement, présentent une teneur en acide malique inférieure ou égale à 0,3 gramme par litre. Les teneurs en acidité volatile, en acidité totale et en anhydride sulfureux total sont celles fixées par la règlementation communautaire. Caractéristiques organoleptiques Les vins blancs sont secs et expriment minéralité et fraîcheur. Ils se caractérisent le plus souvent par des arômes de coings et de fleurs blanches. Les vins rosés sont fins et délicats, avec fréquemment des notes légèrement poivrées en attaque de bouche et fruitées au final avec alors des arômes rappelant les fruits mûrs et la pêche de vigne. Les vins rouges, allient finesse et fruité. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0394",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0394_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The Morvan foothills and the Puisaye hills lie to the east, and the Sancerre hills to the west and south-west. The area runs for about 45 km, from Gien down a narrow strip of south-west slopes along the Loire to Cosne-Cours-sur-Loire. East of there it follows south and south-east slopes above small tributaries.\n\nThe soils, very stony in places, lie on Upper Jurassic limestone, on Cretaceous chalk or on lake limestone.\n\nThe climate is oceanic turning continental. The Loire evens out the temperature, and the valleys drain cold air. Rain is only about 650 mm, because the Sancerre hills, up to 434 m, shelter the vines from damp west winds. Vines stand at 180 to 250 m.\n\nGrape pips from the 2nd century were found at Cosne-Cours-sur-Loire. In the Middle Ages wine from here was bought for the court of King Charles VI. The Cistercian abbey of La Roche at Myennes and the Templars did much for the vineyard.",
+   "original": "Informations détaillées sur la zone géographique: a. Description des facteurs naturels contribuant au lien Bordée à l’est par les contreforts du Morvan et les collines de la Puisaye et à l’ouest et sud-ouest par les collines du Sancerrois, la zone géographique s’étend du nord au sud sur quelques 45 km à partir de Gien sur une étroite bande de coteaux exposés sud-ouest longeant la Loire jusqu’à Cosne-Cours-sur-Loire, puis sur des coteaux exposés sud et sud-est sur quelques affluents de la Loire situés à l’est de Cosne-Cours-sur-Loire. Les parcelles précisément délimitées pour la production des raisins se concentrent sur les coteaux et rebords de plateaux bordant localement la Loire et ses affluents. Les sols, pouvant localement présenter une charge importante en éléments grossiers en fonction de leur situation topographique, sont développés sur des assises calcaires du Jurassique supérieur (Kimméridgien et Portlandien) ou sur des formations crayeuses du Cénomanien et du Turonien, ou sur des formations calcaires d’origine lacustre de l’Eocène. Le climat est un climat océanique dégradé, au carrefour des influences océaniques et continentales. La Loire exerce un rôle de régulateur thermique, ainsi que les vallées qui drainent l’air froid des coteaux. Les faibles précipitations d’environ 650 millimètres par an sont dues à l’effet de foehn provoqué par la proximité des collines du Sancerrois qui culminent à 434 mètres. Les vignes situées à une altitude variant de 180 à 250 mètres sont ainsi abritées des vents d’ouest chargés d’humidité. b. Description des facteurs humains contribuant au lien Des pépins de raisins datant du IIème siècle retrouvés à Cosne-Cours-sur-Loire attestent de la présence ancienne de la vigne sur ce secteur de la vallée de la Loire où se concentrent d’autres vignobles renommés. Plus tard, des écrits du moyen-âge confirment également une production de qualité au travers d’achats de vins du Giennois destinés à la cour du roi Charles VI. Le château de Cosne-Cours-sur-Loire, bâti au XIIIème siècle par le comte d’Auxerre, exploitait un vignoble conséquent dont la production était vinifiée dans de vastes caves. De la même façon, la construction de nombreuses abbayes dans la région a largement contribué à l’émergence de ce vignoble. L’abbaye cistercienne de la Roche à Myennes et la Commanderie des Templiers ont plus particulièrement joué un rôle déterminant dans cette évolution. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0394",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0394_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ }
+}

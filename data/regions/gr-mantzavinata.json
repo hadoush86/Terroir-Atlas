@@ -1,0 +1,392 @@
+{
+ "id": "gr-mantzavinata",
+ "name": {
+  "local": "Μαντζαβινάτα",
+  "translit": "Mantzavinata"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0998",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0998 — Μαντζαβινάτα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6822"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "mavrodaphni",
+   "muscat-a-petits-grains-blancs",
+   "moschofilero",
+   "sauvignon-blanc",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "robola",
+   "asproudes",
+   "korinthiaki-mavro",
+   "lagorthi",
+   "kozanitis",
+   "vertzami",
+   "malagouzia",
+   "verdea",
+   "sakiz-kara",
+   "roditis",
+   "kotsifali",
+   "malvasia-bianca-lunga"
+  ],
+  "unresolved": [
+   {
+    "name": "Voidomatis",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Petrokoritho Lefko",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Petrokoritho Mavro",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Agoumastos",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Moschatela",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Vossos",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Tsaousi",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Skopelitiko",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Araklinos",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Mygdali",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Skylopnichtis",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Kakotrygis",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Skyloklima",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Asprovertzamo",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Skiadopoulo",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Amfioni",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Korithi",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Kontokladi",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Kokinovostitsa",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Papadiko",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Thiako",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Katsakoulias",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Zakynthino",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Koutsoubeli",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Areti",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Avgoustiatis",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Glykopati",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Goustolidi",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Violento",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Patrino",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Chlores",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Robola Kokkini",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0998",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0998_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0998",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0998_sd0.txt."
+  },
+  "spec_names": {
+   "verdea": "Vardea",
+   "sakiz-kara": "Fidia",
+   "roditis": "Tourkopoula",
+   "kotsifali": "Korfiatis",
+   "malvasia-bianca-lunga": "Pavlos"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-mantzavinata.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   20.4083,
+   38.1783
+  ],
+  "bbox": [
+   20.30529,
+   38.09983,
+   20.53471,
+   38.28017
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR223 Kefallinia). The demarcated area lies within them and can be smaller. The pin stands on Mantzavinata, the village on Kefalonia the area is named after.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mantzavinata",
+    "title": "Mantzavinata",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0998",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0998_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry and medium sweet white, red and rosé wines.\n\nThe white wines must hold at least 11.5% alcohol. Sugar by style: dry up to 9 g/L; medium dry 4.5 to 17.5 g/L.\n\nTotal acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος και ημίγλυκος Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11,5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5% Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g /l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L*** 3. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0998",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0998_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is flat, with deep sandy clay or sandy loam soils, and its grapes are fairly productive. It faces south and west, so rain is high, above 810 mm a year, but sunshine is strong until the harvest.\n\nLocal writers of the 19th century linked the village name to the Italian for eat and wine. The south of the Palliki peninsula is the centre of growing here.\n\nIts grapes have been named since Venetian times, above all Goustolidi and Moschatela. Nearly all the Moschatela vines stand in this area. Araklino is an old native, probably named after the island's south-western plain, once called Arakli.\n\nBlending different grapes or wines is part of local practice, handed down from Frankish and Venetian times.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η περιοχή του νότιου τμήματος της χερσονήσου της Παλλικής αποτελεί το κέντρο της αμπελοκαλλιέργειας στην περιοχή. Οι αναφορές στην καλλιέργεια του αμπελιού και των ποικιλιών που απαρτίζουν την συγκεκριμένη ΠΓΕ είναι πολύ παλιές και αναφέρονται ήδη από την εποχή της ενετοκρατίας(ιδιαίτερα για τις ποικιλίες γουστολίδι και μοσχατέλα). Όσον αφορά το αρακλινό, είναι παλιά γηγενής ποικιλία που από το όνομα μπορούμε να συνάγουμε ότι έχει ως αναφορά της το νοτιοδυτικό πεδινό τμήμα του νησιού που παλαιότερα ονομαζόταν Αράκλι, πιθανότατα εκ παραφθοράς του ονόματος Ηράκλειο Πεδίο. Σχετικά με την μοσχατέλα, αποτελεί μια από τις ιδιαίτερες ποικιλίες της περιοχής, αφού σε αυτήν βρίσκεται και το σύνολο σχεδόν των καλλιεργουμένων αμπελώνων της ποικιλίας. Η δυνατότητα συνοινοποιήσης ή ανάμειξης οίνων διαφορετικών ποικιλιών αποτελεί συστατικό στοιχείο των ιδιαίτερων τοπικών οινικών πρακτικών, σε μια περιοχή όπου ακόμη υπάρχει η λεγόμενη οινουργική παράδοση, που και αυτή ήρθε στην περιοχή με τους διάφορους κατακτητές, ιδιαίτερα με τους Φράγκους και τους Ενετούς. Ακόμη και σήμερα τα κρασιά της περιοχής, ακόμη και εκείνα της χωρικής οινοποίησης που διακινούνται στο σύνολο του νησιού, χαρακτηρίζονται από τις αναμείξεις των συγκεκριμένων ποικιλιών και ιδιαίτερα της μοσχατέλας και της μαυροδάφνης. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Η ευρύτερη περιοχή που έχει ως επίκεντρο τον οικισμό των Μαντζαβινάτων, διαθέτει σημαντικούς αμπελώνες και όπως μαρτυρά το όνομα του οικισμού (manggia e vino) παραπέμπει άμεσα στον συνδυασμό φαγητού και κρασιού, όπως αναφέρεται και από τοπικούς ιστοριοδίφες ή σατυρικούς συγγραφείς του 19 ου αιώνα. Η περιοχή είναι πεδινή, με βαθιά εδάφη αμμοαργιλώδη ή/και αμμοπηλώδη και οι καλλιεργούμενες ποικιλίες είναι σχετικά παραγωγικές. Λόγω της νότιας και δυτικής έκθεσης της περιοχής, οι βροχοπτώσεις είναι υψηλές και υπερβαίνουν τα 810 mm σε ετήσια βάση, ενώ η ηλιοφάνεια είναι έντονη κατά τους μήνες της βλάστησης και καρποφορίας μέχρι τον τρύγο. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0998",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0998_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Voidomatis",
+     "Petrokoritho Lefko",
+     "Petrokoritho Mavro",
+     "Agoumastos",
+     "Moschatela",
+     "Vossos",
+     "Tsaousi",
+     "Skopelitiko",
+     "Araklinos",
+     "Mygdali",
+     "Skylopnichtis",
+     "Kakotrygis",
+     "Skyloklima",
+     "Asprovertzamo",
+     "Skiadopoulo",
+     "Amfioni",
+     "Korithi",
+     "Kontokladi",
+     "Kokinovostitsa",
+     "Papadiko",
+     "Thiako",
+     "Katsakoulias",
+     "Zakynthino",
+     "Koutsoubeli",
+     "Areti",
+     "Avgoustiatis",
+     "Glykopati",
+     "Goustolidi",
+     "Violento",
+     "Patrino"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Οίνος λευκός ξηρός: Τσαούσι",
+     "Οίνος λευκός ξηρός: Γουστολίδι",
+     "Οίνος λευκός ξηρός: Μοσχατέλλα",
+     "Οίνος λευκός ημίξηρος: Τσαούσι",
+     "Οίνος λευκός ημίξηρος: Γουστολίδι",
+     "Οίνος λευκός ημίξηρος: Μοσχατέλλα",
+     "Οίνος λευκός ημίγλυκος: Τσαούσι",
+     "Οίνος λευκός ημίγλυκος: Γουστολίδι",
+     "Οίνος λευκός ημίγλυκος: Μοσχατέλλα",
+     "Οίνος Ερυθρωπός ξηρός: Θειακό",
+     "Οίνος Ερυθρωπός ξηρός: Γουστολίδι",
+     "Οίνος Ερυθρωπός ξηρός: Τσαούσι",
+     "Οίνος Ερυθρωπός ημίξηρος: Θειακό",
+     "Οίνος Ερυθρωπός ημίξηρος: Γουστολίδι",
+     "Οίνος Ερυθρωπός ημίξηρος: Τσαούσι",
+     "Οίνος Ερυθρωπός ημίγλυκος: Θειακό",
+     "Οίνος Ερυθρωπός ημίγλυκος: Γουστολίδι",
+     "Οίνος Ερυθρωπός ημίγλυκος: Τσαούσι",
+     "Οίνος Ερυθρός ξηρός: Θειακό",
+     "Οίνος Ερυθρός ξηρός: Αρακλινό"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός, ημίξηρος και ημίγλυκος | Οίνος λευκός ξηρός, ημίξηρος και ημίγλυκος | Οίνος Ερυθρωπός ξηρός, ημίξηρος και ημίγλυκος",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11798",
+   "title": "Single document PGI-GR-A0998",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

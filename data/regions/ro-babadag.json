@@ -1,0 +1,232 @@
+{
+ "id": "ro-babadag",
+ "name": {
+  "local": "Babadag"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A1424",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10",
+  "other_register_ids": [
+   "PDO-RO-A1424-AM02"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A1424 — Babadag",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7116"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A1424-AM02 — Babadag",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 22585"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-babadag.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   28.80161,
+   44.77946
+  ],
+  "bbox": [
+   28.07412,
+   44.45123,
+   29.02932,
+   45.16959
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "columna",
+   "feteasca-alba",
+   "feteasca-regala",
+   "merlot-noir",
+   "muscat-ottonel",
+   "pinot-gris",
+   "pinot-noir",
+   "sauvignon-blanc",
+   "welschriesling",
+   "feteasca-neagra"
+  ],
+  "unresolved": [
+   {
+    "name": "Băbească Neagră",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "columna": "Columna",
+   "feteasca-alba": "Fetească Albă",
+   "feteasca-regala": "Fetească Regală",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muscat Ottonel",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "welschriesling": "Riesling Italian",
+   "sauvignon-blanc": "Sauvignon",
+   "feteasca-neagra": "Fetească Neagră"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-RO-A1424",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-RO-A1424_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 82.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Babadag makes white, rosé and red wines. The wines need at least 11% alcohol, 4.5 g/L of total acidity and extract without sugar of 18 g/L in whites and 22 g/L in reds.\n\nVolatile acidity is held low: at most 0.6 g/L in whites and rosés and 0.8 g/L in reds. Total sulphur dioxide is at most 150 mg/L in dry reds and 200 mg/L in dry whites and rosés. From 5 g/L of sugar upwards the ceilings are 200 and 250 mg/L.\n\nMuscat Ottonel: Greenish white to straw yellow, with the floral muscat aroma typical of the grape and the area. Attractive and pleasant.\n\nChardonnay: Greenish yellow to straw yellow. Hay and fresh butter on the nose, and fresh butter again in a savoury, lasting taste.\n\nSauvignon: Greenish white to straw yellow, smelling of elderflower and vine flowers. Fine and complex.\n\nPinot gris: Greenish yellow to golden yellow, with no colour from the grape skins. An aroma of wild flowers. Full and smooth, from dry to sweet, supported by its acidity.\n\nFetească albă: Greenish white to golden yellow, smelling of ripe grapes. Round, velvety and full-bodied, with an excellent balance of sugar, alcohol and acidity.\n\nFetească regală: Greenish white to greenish yellow. Fresh and floral, with aromas of wild flowers. Fruity and savoury.\n\nColumna: Greenish yellow. Neutral on the nose and in taste, and full-bodied.\n\nRiesling italian: Greenish white to straw yellow. Neutral on the nose, sometimes with a fermentation aroma, and neutral or with a taste of green fruit.\n\nAligoté: Greenish yellow to straw yellow. Neutral on the nose, sometimes with a fermentation aroma, and neutral or with a taste of green apricots.\n\nCabernet Sauvignon: Deep red with violet tints when young, intense ruby after two years, then brick tints with age. Aromas range from herbaceous to hot pepper. Full-bodied and rich in extract, sometimes astringent and herbaceous.\n\nMerlot: Deep red with violet tints when young, intense ruby after two years, then brick tints with age. An aroma of overripe fruit. Full-bodied and velvety, recalling overripe sour cherries.\n\nPinot noir: Ruby red and neutral in aroma. Fine, ample, round and soft.\n\nFetească neagră: Ruby to intense red, with brick tints in older wines. A discreet aroma of dried plums, with light hints of cinnamon as it ages. Velvety and harmonious.\n\nBăbească neagră: Ruby red. Neutral on the nose, with a slight floral hint. Balanced, easy to drink and not too alcoholic, with modest extract.",
+   "original": "Caracteristici analitice si organoleptice Caracteristici analitice: -tărie alcoolică dobândită: minim 11 % vol.; -aciditate totală (acid tartric): minim 4,5 g/l; -aciditate volatilă (acid acetic): 0,6 g/l pentru vinurile albe si roze si 0,8 g/l pentru vinurile roșii, -extract sec nereducător: minim 18 g/l pentru vinuri albe şi 22 g/l pentru vinuri roşii -zaharuri totale g/l , exprimate ca glucoză şi fructoză, în funcţie de tipul vinului; -dioxid de sulf total, maxim : -150 mg/l pentru vinuri roşii seci; -200 mg/l pentru vinuri albe şi roze seci; -250 mg/l pentru vinurile albe al căror conţinut în zaharuri totale exprimate prin suma glucoză + fructoză este mai mare sau egal cu 5 g/l; -200 mg/l pentru vinurile rosii al caror continut in zaharuri totale exprimate ca glucoză şi fructoză este mai mare sau egal cu 5 g/l; Caracteristici organoleptice: 1. Muscat Ottonel Aspect : Limpede cristal, Culoare : de la alb-verzui pană la galben-pai, Mirosul si aroma sunt imprimate mai ales de alcoolul terpenic denumit linalol, sunt specifice soiului şi arealului de provenienţă, fără miros străin, Gust : atragător, plăcut, în corelare cu aroma specifică, de vin sănătos, specific soiului, ariei de provenienţă, fără gust străin. 2. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A1424",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A1424_sd0.txt. Summed up in English for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Babadag lies in central Dobrogea, in Tulcea county near Lake Razelm, around Jurilovca, Sarichioi and Valea Nucarilor. The vines grow on deep loess, over 20 m thick in places, under black-earth soils (chernozems) with a medium sandy-loam texture and a pH of 8.0 to 8.2. Groundwater is about 10 m down.\n\nThe yearly average is just over 11°C, with 400 to 445 mm of rain. The nearby lakes and the Danube Delta soften the climate, which gives wines with balanced alcohol and acidity and plenty of extract.\n\nThin, stony limestone soils (rendzinas) at Enisala, Sarichioi and Zebil suit Cabernet Sauvignon. Wine has a long past here: amphorae from the 5th and 4th centuries BC were found at Histria.",
+   "original": "Legătura cu aria delimitată Detalii privind zona geografică: Arealul aferent D.O.C. BABADAG se află în unitatea morfostructurală Dobrogea Centrală, unde roca principală pe seama căreia s-au format solurile din zonă este loesul, cu peste 20 m grosime. Solul are însuşiri fizico-chimice foarte bune, cu permeabilitate, porozitate, textură medie, lutonisipoasă. Solurile predominante sunt din clasa Cernisoluri, cu caracteristici de sol slab tasat, cu reactie alcalină, pH = 8,0 – 8,2, cu carbonat de calciu moderat, mediu aprovizionat cu NPK, cu o clasă de pretabilitate III, ce indică condiţii bune pentru cultura viţei de vie. Adâncimea medie a apei freatice este de aproximativ 10 m. Temperatura medie anuală este cu puţin peste 11 grade Celsius iar precipitaţiile anuale sunt de 400 -445 mm. Detalii privind produsul: Arealul delimitat pentru denumirea de origine Babadag localizat în judeţul Tulcea, nu foarte departe de Lacul Razelm reuneşte plantaţii situate pe zone deluroase precum Jurilovca, Sarichioi, Valea Nucarilor. Zona este bogată în mărturii arheologice datate încă din sec. V-IV î.Chr, care dovedesc existenţa culturii viţei de vie. Este vorba de descoperirile arheologice din cetatea Histria, unde sub pardoseala unui templu sau într-un mormânt funerar au fost descoperite amfore în care era păstrat vinul ca ofrandă. Din perioada evului mediu ne-au rămas scrierile sirianului Paul de Alep care, însoţindu-l pe patriarhul Macarie al Antiohiei, au găsit în zona Babadagului ,,vii nemaivăzute, din care se face un vin nemipomenit,, Interacţiune cauzală: Pe Podişul Babadag , pe partea dinspre Marea Neagră pe plaiurile Enisala, Sarichioi, Zebil sunt soluri rendzine scheletice, favorabile Cabernet-ului ca si pe partea sud-vestică a podişului în plaiuri precum Dăeni, Agighiol sau Valea Nucarilor unde sunt condiţii favorabile pentru calitatatea deoseobită a unor soiuri precum Riesling italian si Merlot. În Podişul Casimcea al Dobrogei de Nord, pe partea dinspre complexul de lacuri Razelm-Sinoe se produc vinuri roşii seci de Cabernet Sauvignon care ating niveluri dintre cele mai înalte de calitate, iar pe partea dinspre Dunare pe lângă excelente vinuri de Cabernet Sauvignon si Merlot, se obţin şi vinuri albe seci şi demiseci de Riesling italian. Toate acestea, împreună cu vecinătatea a mari lacuri şi a Deltei Dunării imprimă particularităti aparte strugurilor şi vinurilor obţinute în acest areal, caracterizate prin tării alcoolice şi acidităţi echilibrate, extract ridicat şi însuşiri senzoriale apreciate.",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A1424",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A1424_sd0.txt. Summed up in English for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Băbească Neagră"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "D.O.C.-C.T."
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Vin roşu: Băbească neagră"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

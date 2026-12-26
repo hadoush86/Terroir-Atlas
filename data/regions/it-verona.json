@@ -1,0 +1,368 @@
+{
+ "id": "it-verona",
+ "name": {
+  "local": "Verona",
+  "alt": [
+   "Veronese",
+   "Provincia di Verona"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0524",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0524 — Verona / Veronese / Provincia di Verona",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5448"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bianchetta-trevigiana",
+   "ancellotta",
+   "grapariol",
+   "gosen",
+   "goldtraminer",
+   "garganega",
+   "forsellina",
+   "lambrusco-a-foglia-frastagliata",
+   "durella",
+   "dindarella",
+   "croatina",
+   "corvinone-veronese",
+   "corvina-veronese",
+   "corbina",
+   "chardonnay-blanc",
+   "lambrusco-del-casetta",
+   "carmenere",
+   "oseleta",
+   "nosiola",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "muscat-a-petits-grains-blancs",
+   "molinara",
+   "merlot-noir",
+   "marzemino",
+   "marzemina-nera-bastarda",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "malvasia-bianca-lunga",
+   "lagrein",
+   "syrah",
+   "silvaner-gruen",
+   "sennen",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "rossignola",
+   "veltliner-gruen",
+   "turchetta",
+   "cavrara",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "trebbiano-giallo",
+   "verdicchio-bianco",
+   "gewuerztraminer",
+   "friulano",
+   "teroldego",
+   "rondinella",
+   "riesling-weiss",
+   "rebo",
+   "raboso-veronese",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "sangiovese",
+   "cortese",
+   "barbera-nera"
+  ],
+  "unresolved": [
+   {
+    "name": "Negrara",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Negrara.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0524",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0524_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0524",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0524_sd0.txt."
+   }
+  ],
+  "principal": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bianchetta-trevigiana",
+   "ancellotta",
+   "grapariol",
+   "gosen",
+   "goldtraminer",
+   "garganega",
+   "forsellina",
+   "lambrusco-a-foglia-frastagliata",
+   "durella",
+   "dindarella",
+   "croatina",
+   "corvinone-veronese",
+   "corvina-veronese",
+   "corbina",
+   "chardonnay-blanc",
+   "lambrusco-del-casetta",
+   "carmenere",
+   "oseleta",
+   "nosiola",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "molinara",
+   "merlot-noir",
+   "marzemino",
+   "marzemina-nera-bastarda",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "malvasia-bianca-lunga",
+   "lagrein",
+   "syrah",
+   "silvaner-gruen",
+   "sennen",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "rossignola",
+   "veltliner-gruen",
+   "turchetta",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "trebbiano-giallo",
+   "verdicchio-bianco",
+   "gewuerztraminer",
+   "friulano",
+   "teroldego",
+   "rondinella",
+   "riesling-weiss",
+   "rebo",
+   "raboso-veronese",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "sangiovese",
+   "cortese",
+   "barbera-nera",
+   "muscat-a-petits-grains-blancs"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0524",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0524_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Negrara"
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "bianchetta-trevigiana": "Bianchetta Trevigiana",
+   "ancellotta": "Ancellotta",
+   "grapariol": "Grapariol",
+   "gosen": "Gosen",
+   "goldtraminer": "Goldtraminer",
+   "garganega": "Garganega",
+   "forsellina": "Forsellina",
+   "lambrusco-a-foglia-frastagliata": "Enantio",
+   "durella": "Durella",
+   "dindarella": "Dindarella",
+   "croatina": "Croatina",
+   "corvinone-veronese": "Corvinone",
+   "corvina-veronese": "Corvina",
+   "corbina": "Corbina",
+   "chardonnay-blanc": "Chardonnay",
+   "lambrusco-del-casetta": "Casetta",
+   "carmenere": "Carmenere",
+   "oseleta": "Oseleta",
+   "nosiola": "Nosiola",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "moscato-giallo": "Moscato Giallo",
+   "molinara": "Molinara",
+   "merlot-noir": "Merlot",
+   "marzemino": "Marzemino",
+   "marzemina-nera-bastarda": "Marzemina Grossa",
+   "manzoni-bianco": "Manzoni Bianco",
+   "malvasia-istriana": "Malvasia Istriana",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "lagrein": "Lagrein",
+   "syrah": "Syrah",
+   "silvaner-gruen": "Sylvaner Verde",
+   "sennen": "Sennen",
+   "schiava-grossa": "Schiava Grossa",
+   "schiava-grigia": "Schiava Grigia",
+   "schiava-gentile": "Schiava Gentile",
+   "sauvignon-blanc": "Sauvignon",
+   "rossignola": "Rossignola",
+   "veltliner-gruen": "Veltliner",
+   "turchetta": "Turchetta N, Cavrara N, Corbina",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "verdicchio-bianco": "Trebbiano di Soave",
+   "gewuerztraminer": "Traminer Aromatico",
+   "friulano": "Tocai Friulano",
+   "teroldego": "Teroldego",
+   "rondinella": "Rondinella",
+   "riesling-weiss": "Riesling",
+   "rebo": "Rebo",
+   "raboso-veronese": "Raboso Veronese",
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "verdot-petit": "Petit Verdot",
+   "sangiovese": "Sangiovese",
+   "cortese": "Cortese",
+   "barbera-nera": "Barbera",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-verona.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.97552,
+   45.4422
+  ],
+  "bbox": [
+   10.62334,
+   45.0528,
+   11.4911,
+   45.83276
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD31 Verona). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0524",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0524_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Rosé, still or lightly sparkling, may name its grape. The pink colour is light to deep and the nose fruity. The taste tends to off-dry or dry, savoury and well balanced. Natural alcohol is at least 9%, dry extract without sugar at least 14 g/L and total acidity at least 3.5 g/L.\n\nWhite, still or lightly sparkling, runs from straw yellow, sometimes with greenish glints, to deep yellow, depending on the grape. The nose may be delicate to intense. The taste is dry and harmonious, with good structure, good savouriness and a fresh, lively finish. Natural alcohol is at least 9% and dry extract without sugar at least 13 g/L.",
+   "original": "Rosato, Rosato frizzante, anche con specificazione del vitigno Breve descrizione testuale Essi si caratterizzano per un colore rosato più o meno intenso; presentano profumi fruttati, nell’insieme hanno un sapore tendenzialmente amabile o asciutto, sapido e con un buon equilibrio. Titolo alcolometrico volumico naturale minimo 9,00 % vol.; estratto non riduttore minimo 14,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Bianco, Bianco frizzante, anche con specificazione del vitigno Breve descrizione testuale I vini bianchi sono caratterizzati da un colore che, a seconda dei vitigni, può essere da giallo paglierino talvolta con riflessi verdognoli, a giallo intenso. All’olfatto presentano un profumo che può essere dal delicato all’intenso, derivante dal vitigno. Al sapore risultano asciutti e armonici, presentano una buona struttura accompagnata da una buona sapidità con un finale fresco e vivace. Titolo alcolometrico volumico naturale minimo 9,00 % vol. ; estratto non riduttore minimo 13,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0524",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0524_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area covers the foothills from Lake Garda to the hills of Vicenza. The climate is mild and not too rainy. The soils are limestone and dolomite, basalt, moraine and river deposits, some of volcanic origin.\n\nWhite wines from here have good structure, are very savoury and finish fresh and lively. The young reds have a fine, winy nose with fruity tones and are pleasantly tannic. The names Verona, Veronese and Provincia di Verona draw on the fame of the city for its wines and for the beauty of its vineyards.",
+   "original": "Verona / Veronese / Provincia di Verona L’area di produzione -che copre la fascia pedemontana dal lago di Garda fino alla zona collinare di Vicenza, dal clima mite e non troppo piovoso e suoli calcareo-dolomitici, basaltici, morenici e fluviali anche di origine vulcanica -determinano vini bianchi di buona struttura accompagnata da eccellente sapidità e un finale fresco e vivace e vini rossi giovani, dal profumo vinoso, sottile, toni fruttati, piacevolmente tannici. Il legame dei vini della Indicazione Geografica «Verona» o «Provincia di Verona» o «Veronese» con il territorio è dato dalla rinomanza del nome Verona, famoso in tutto il mondo per la qualità dei vini e la bellezza delle aree vitivinicole.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0524",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0524_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Negrara"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Negrara"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

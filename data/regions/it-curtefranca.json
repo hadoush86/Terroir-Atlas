@@ -1,0 +1,221 @@
+{
+ "id": "it-curtefranca",
+ "name": {
+  "local": "Curtefranca"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1042",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1042 — Curtefranca",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4123"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-curtefranca.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   10.04895,
+   45.60206
+  ],
+  "bbox": [
+   9.89106,
+   45.51533,
+   10.19867,
+   45.68927
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "pinot-blanc",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lombardia in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1042",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1042_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "merlot-noir": "Merlot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "carmenere": "Carmenere"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "chardonnay-blanc",
+   "carmenere",
+   "merlot-noir",
+   "pinot-noir",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1042",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1042_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini di cui all'art. 1 devono essere ottenuti da uve prodotte da vigneti aventi nell'ambito aziendale la seguente composizione ampelografica: 1. «Curtefranca» bianco: Chardonnay per un minimo del 50%. Possono inoltre concorrere fino a un massimo del 50% le uve Pinot bianco e/o Pinot nero; 2. «Curtefranca» rosso: Cabernet franc e/o Carmenere per un minimo del 20%; Merlot per un minimo del 25%; Cabernet Sauvignon da un minimo del 10% ad un massimo del 35%. Possono inoltre concorrere alla produzione del «Curtefranca» rosso anche le uve a bacca rossa provenienti da vitigni idonei alla coltivazione nella Regione Lombardia, fino ad un massimo del 15%, con esclusione dei vitigni aromatici.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 74.8,
+   "max_yield_kg_ha": 11000.0,
+   "min_planting_density_vines_ha": 4500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Curtefranca red is bright red with shining ruby glints. The version that names a vineyard (“vigna”) is deep red with garnet glints. The nose is fruity and may be herbaceous. The taste is medium-bodied, dry, winy, harmonious and velvety. Ageing in wood and in bottle gives the “vigna” wine more structure and complexity.\n\nTotal alcohol is at least 11%, or 12% with a vineyard name. Dry extract without sugar is at least 18 g/L, or 20 g/L with a vineyard name. Total acidity is at least 4.5 g/L.\n\nCurtefranca white is straw yellow with greenish glints, deeper in the “vigna”. The nose is delicate and floral. The taste is dry, soft, savoury and harmonious. The “vigna” is again more intense and complex, thanks to ageing in wood and in bottle.",
+   "original": "Curtefranca rosso e Curtefranca rosso con menzione vigna Breve descrizione testuale Colore rosso vivo con riflessi rubino brillanti. Nella versione “vigna”, rosso intenso con riflessi granati. Odore: fruttato caratteristico, eventualmente erbaceo, sapore: di medio corpo, asciutto, vinoso, armonico, vellutato. Di maggiore struttura e complessità nel “Vigna” grazie all’affinamento in legno e in bottiglia. Titolo alcolometrico volumico totale minimo: 11% vol (12% vol se con menzione vigna); Estratto non riduttore minimo: 18 g/l (20 g/l se con menzione vigna). Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Curtefranca bianco e Curtefranca bianco con menzione vigna Breve descrizione testuale Colore paglierino con riflessi verdognoli, di maggiore intensità nel “Vigna”. Odore: delicato, floreale, caratteristico. Sapore: asciutto e morbido, sapido, armonico. Di maggiore intensità e complessità nel “Vigna”, grazie all’affinamento in legno e in bottiglia. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1042",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1042_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Franciacorta lies near Lake Iseo and benefits from it. In summer, air currents that blow along the Val Camonica and the lake ease the heat. In winter the lake gives back the heat that it has stored and softens the temperatures.",
+   "original": "Curtefranca La Franciacorta è situata in prossimità del lago di Iseo godendone i benefici effetti. D’estate il caldo è mitigato dalle correnti che spirano lungo il corridoio della val Camonica e del lago e d’inverno il lago stesso riemette il calore accumulato mitigando le temperature. Dal punto di vista pedologico la Franciacorta è eterogenea, con sei unità vocazionali. La vite è presente in forma spontanea sin dalla preistoria. Documenti del IX, e del X e XI sec., come risulta dalle carte di importanti enti monastici, testimoniano la diffusione colturale della vite sparsa un po’ dappertutto, facilitata dalle favorevoli condizioni climatiche e pedologiche. Nel 1967 nasce la Doc, tra le prime in Italia.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1042",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1042_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-08; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

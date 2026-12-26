@@ -1,0 +1,169 @@
+{
+ "id": "gr-rompola-kefallinias",
+ "name": {
+  "local": "Ρομπόλα Κεφαλληνίας",
+  "translit": "Rompola Kefallinias"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GR-A1240",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GR-A1240 — Ρομπόλα Κεφαλληνίας",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7021"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-rompola-kefallinias.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   20.57785,
+   38.17939
+  ],
+  "bbox": [
+   20.47764,
+   38.09377,
+   20.69503,
+   38.26535
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "robola"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "robola": "Robola"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-GR-A1240",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-GR-A1240_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 56.0,
+   "max_yield_kg_ha": 8000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Dry white: at most 12.5% alcohol and up to 4 g/L of sugar. The grapes must give a natural alcohol of 11 to 12.6%.\n\nTotal acidity is at least 4 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 mg/L.\n\nThe wine is green-white with golden glints, depending on how it was made and when it was bottled. The nose is of medium strength, with citrus blossom, peach, citron and apple, and a mineral note typical of the grape on this island.\n\nThe mouth is full, with a typical refreshing acidity, a light prickle of carbon dioxide and a lasting finish.",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Φυσικός αλκοολικός τίτλος: 11,0 -12,6 % vol. -Μέγιστος ολικός αλκοολικός τίτλος :12,5 % vol. -Μέγιστος αποκτημένος αλκοολικός τίτλος: 12,5 % vol. -Περιεκτικότητα σε ολικά σάκχαρα : Μέγιστη 4,0 g/l -Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l) : Ελάχιστη 4,0 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/l Οργανοληπτικά χαρακτηριστικά: 1. Όψη: Λευκοπράσινο χρώμα με χρυσοκίτρινες ανταύγειες, ανάλογα με την μέθοδο οινοποίησης και τον χρόνο εμφιάλωσης. 2. Οσμή: αρώματα από άνθη εσπεριδοειδών και φρούτα ροδάκινου, κίτρου και μήλουμε μέση ένταση αρώματος. Χαρακτηρίζεται από μια ορυκτώδη παρουσία (μεταλλικότητα) η οποία είναι τυπική έκφραση της ποικιλίας στο terroir του νησιού 3. Γεύση: γεμάτο στόμα με χαρακτηριστικά δροσιστική οξύτητα (παρουσία φυσαλίδων λόγω διοξειδίου του άνθρακα) με διάρκεια επίγευσης.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1240",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1240_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "This is the only Greek protected-origin wine named after both its place and its grape. Robola is the most widespread variety on the island and does well in poor soils, some so poor that the Italians called its wine Vino di Sasso, wine of the stone.\n\nMany very old, ungrafted vines still stand on the mountain slopes of Ainos.\n\nThe first written record of growing Robola dates from 1520, in a list of church property, and an Italian traveller praised its grapes and wine in 1557. Some see links to white Italian grapes, but the text finds it safer to call it native.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: A. Ιστορικός δεσμός Η αμπελοκαλλιέργεια στην Κεφαλονιά έχει βαθιές ρίζες που χάνονται στον μύθο. Ο Κέφαλος ήρθε να εγκατασταθεί στην αποικία της πατρίδας του στην Αθηναίαν γην. Μόλις πάτησε το πόδι στο νησί κάρφωσε το κλήμα που είχε μαζί του για να του θυμίζει τον τόπο του. Η Αθηναία γη έγινε με τον χρόνο Θηναία γη, Θηνιά και το νησί πήρε το όνομά του. Στους νεώτερους χρόνους η πρώτη γραπτή μαρτυρία για την καλλιέργεια της ρομπόλας βρίσκεται σε έγγραφο του 1520 και αφορά απογραφή εκκλησιαστικής περιουσίας. Λίγο αργότερα αναφέρεται και πάλι σε επιστολή ενός Γουλιέλμου Δεφαράνα προς τον Λατίνο Επίσκοπο του νησιού στις 25 Ιανουαρίου 1544. Το 1557 ο ιταλός περιηγητής Pellegrino Brocardi μνημονεύει και πάλι την ρομπόλα, αναφερόμενος στο σταφύλι αλλά και στο κρασί που παράγεται από αυτό, το οποίο και εκθειάζει. Παρότι ορισμένοι πιθανολογούν συγγένειες με λευκές ιταλικές ποικιλίες, είναι πιο σίγουρο να υποθέσουμε ότι πρόκειται για γηγενή ποικιλία, αφού μάλιστα και οι πρόσφατες αρχαιολογικέ έρευνες έχουν αποδείξει ότι η αμπελοκαλλιέργεια ήταν γνωστή στην Ελλάδα από την Νεολιθική Εποχή και ότι η πρώιμη ελληνική αποίκηση σε όλα τα μέρη της Μεσογείου, έθεσε τα θεμέλια για την μετέπειτα ανάπτυξη της αμπελοκαλλιέργειας. Η καλλιέργεια της ρομπόλας ακολουθεί την εξέλιξη και τις περιπέτειες του νησιού συνεχώς μέχρι σήμερα. Το 1836 ο Ανδρέας Λασκαράτος, εμβληματική φιγούρα των γραμμάτων για την Κεφαλονιά του 19ου αιώνα, αναφέρει στο έμμετρο έργο του «Το Ληξούρι εις το 1836» στην Ραψωδία Β΄ στροφή 54 το εξής: Τάξτε και πέτε πως εγώ τα’ πα όλα και συμπάθειο γιατί ειμ’ από Ρομπόλα. Είναι χαρακτηριστικό ότι η καλλιέργεια της ποικιλίας αυτής αποτελεί δομικό στοιχείο του τοπικού αγροτικού πολιτισμού, από πολύ μακριά μέχρι σήμερα. B. Πολιτιστικός, κοινωνικός & οικονομικός δεσμός Ο ΠΟΠ Ρομπόλα Κεφαλληνίας είναι ο μόνος ελληνικός οίνος ΠΟΠ που παίρνει το όνομά του όχι μόνο από την περιοχή, αλλά και από την ποικιλία. Στην Κεφαλονιά, η ρομπόλα είναι η πλέον διαδεδομένη ποικιλία, η οποία ευδοκιμεί σε γενικώς φτωχά εδάφη (άγονα), ενίοτε τόσο φτωχά που οι Ιταλοί ονόμαζαν το κρασί της «Vino di Sasso», δηλαδή «κρασί της πέτρας». Στις ορεινές πλαγιές του Αίνου υπάρχουν ακόμα πολλά αυτόριζα αμπέλια ιδιαίτερα μεγάλης ηλικίας. Ο οίνος «Ρομπόλα Κεφαλληνίας» είναι βαθιά συνυφασμένος με τον πολιτισμό , την τοπική κουζίνα, την καθημερινή ζωή των κατοίκων και τον τουρισμό στο νησί. Γ. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1240",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1240_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1981-06-11; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

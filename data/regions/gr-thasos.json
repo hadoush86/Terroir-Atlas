@@ -1,0 +1,183 @@
+{
+ "id": "gr-thasos",
+ "name": {
+  "local": "Θάσος",
+  "translit": "Thasos"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0121",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-11-21"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0121 — Θάσος",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8102"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "merlot-noir",
+   "chardonnay-blanc",
+   "limnio",
+   "muscat-of-alexandria"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0121",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0121_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0121",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0121_sd0.txt."
+  },
+  "spec_names": {
+   "muscat-of-alexandria": "Moschato Alexandrias"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-thasos.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   24.65,
+   40.683
+  ],
+  "bbox": [
+   24.48975,
+   40.54573,
+   24.87025,
+   40.83427
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR115 Kavala). The demarcated area lies within them and can be smaller. The pin stands on the island of Thasos.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Thasos",
+    "title": "Thasos",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0121",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0121_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry white, red and rosé wines.\n\nDry white: at least 11% alcohol and up to 9 g/L of sugar. Dry red: at least 11.5% alcohol.\n\nThe grapes must give a natural alcohol of 10.5 to 11%, depending on the wine. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 mg/L.",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l ): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l ): Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l):200 *όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Χρώμα χρυσοκίτρινο λαμπερό και αρώματα τυπικά των ποικιλιών. Οίνος Ερυθρός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0121",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0121_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The oldest wine law found in Greece, from the 5th century BC, comes from Thasos. Stamped jars used to ship its wine point to the first wines sold by origin, and hollows in the ancient market were used to check that the buyer got the right measure.\n\nVirgil and Theophrastus write of a Thasian vine. Pliny lists Greek grapes, most of which came to Italy from Chios and Thasos. It is not known whether the old varieties match those of today, apart perhaps from Limnio.\n\nThasian wine was not one wine but many, probably mostly red. Ancient writers called it noble, above all when aged.",
+   "original": "Ιστορικός, πολιτιστικός κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός Δεσμός Η αμπελουργική και η οινική ιστορία του νησιού είναι μακραίωνη και συνεχίζεται έως σήμερα. Ιστορικά το πιστοποιεί, η ος παλαιότερη στην ελληνική επικράτεια οινική νομοθεσία (5 π.Χ αιώνας) που έχει βρεθεί στο νησί. Παράλληλα οι ενσφράγιστοι αμφορείς για την διακίνηση του κρασιού παραπέμπουν στα πρώτα ονομασίας προέλευσης κρασιά. Η καθημερινή χρήση τεκμηριώνεται από τις κοίλες θέσεις που υπήρχαν στην αρχαία αγορά για την διαπίστωση της σωστής ποσότητας που αγόραζε ο καταναλωτής. Οι αρχαίες ποικιλίες που καλλιεργήθηκαν στη Θάσο δεν είναι ακόμα γνωστές εάν ταυτίζονται με τις σημερινές εκτός μιας πιθανώς ,της ‘λημνίας’. Ο Βιργίλιος (70-19 π.Χ) μεταξύ πολλών ελληνικών ποικιλιών αναφέρεται και στην ‘θασία άμπελο’ όπως και ο Θεόφραστος. Επίσης ο Κολούμελας (ρωμαίος γεωργικός συγγραφέας) συμπληρώνει τον Πλίνιο (23-79 π.Χ) ο οποίος και αυτός προσπαθεί να απαριθμίσει τις ελληνικές ποικιλίες. Από αυτές μεταφέρουμε τις aegia,aethal, alexandrina, orthampelos, streptos, stefanites, alopecis, graecula, leptoraga, aminea nigra. Κατά τον Πλίνιο οι περισσότεροι από αυτές εισήχθησαν στην Ιταλία από την Χίο και την Θάσο. Ο ‘θάσιος οίνος’ δεν είναι ένα κρασί. Είναι πολλά και διαφορετικά μάλλον ερυθρά κρασιά. Ο Αρχέστρατος και ο Αθήναιος τον χαρακτηρίζουν γενναίο και ιδιαίτερα όταν είναι παλαιομένος. Ο Κλαύδιος Αιμιλιανός, ο Ηρόδοτος, ο Διόνυσος Περσεύς, ο Αριστοφάνης, ο Θεόφραστος αναφέρουν και δύο είδη κρασιού. Ο Πολυδεύκης χαρακτηρίζει τον ‘θάσιο οίνο’ ο γλυκό, αυστηρό, ανθοσμία. Τον 12 αιώνα συναντάμε το κρασί της Θάσου να χαρακτηρίζεται ως ευώδης. Και η διαδρομή του φθάνει μέχρι το 1950-60 που καταστρέφεται όλος ο Θασίτικος αμπελώνας από την φυλλοξήρα. Μετά την καταστροφή αυτή έγιναν σημαντικές προσπάθειες εγκατάστασης νέων αμπελώνων σε όλο το νησί και ήδη έχουν ξεκινήσει προσπάθειες με επαγγελματική κατεύθυνση με θετικά αποτελέσματα. Β. Πολιτιστικός κοινωνικός και οικονομικός δεσμός. Οι ζώνες των αμπελιών γύρω από κάθε χωριό είναι καταφανείς από τους τοίχους που κατασκεύαζαν στα αμπέλια στο παρελθόν. Σχεδόν σε κάθε παλιό σπίτι συναντά κανείς πατητήρι (ληνό). Διαφαίνεται επομένως ότι το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0121",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0121_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-11-21; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός | Οίνος λευκός ξηρός | Οίνος Ερυθρωπός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/16033",
+   "title": "Single document PGI-GR-A0121",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

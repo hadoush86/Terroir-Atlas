@@ -1,0 +1,267 @@
+{
+ "id": "fr-banyuls-grand-cru",
+ "name": {
+  "local": "Banyuls grand cru"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0673",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-14",
+  "status_note": "INAO categories: Vin doux naturel"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0673 — Banyuls grand cru",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2985"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-banyuls-grand-cru.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   3.09271,
+   42.49115
+  ],
+  "bbox": [
+   3.04983,
+   42.43537,
+   3.17322,
+   42.53296
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "carignan-noir",
+   "cinsaut",
+   "counoise",
+   "garnacha-blanca",
+   "garnacha-roja",
+   "garnacha-tinta",
+   "monastrell",
+   "muscat-a-petits-grains-blancs",
+   "muscat-of-alexandria",
+   "syrah",
+   "tourbat",
+   "viura"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "counoise": "Counoise",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-roja": "Grenache Gris",
+   "garnacha-tinta": "Grenache",
+   "viura": "Macabeu",
+   "monastrell": "Mourvèdre",
+   "muscat-of-alexandria": "Muscat D'Alexandrie",
+   "muscat-a-petits-grains-blancs": "Muscat À Petits Grains Blancs",
+   "syrah": "Syrah",
+   "tourbat": "Tourbat"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Macabeu",
+      "id": "viura"
+     },
+     {
+      "name": "Muscat à petits grains"
+     },
+     {
+      "name": "Muscat d'Alexandrie",
+      "id": "muscat-of-alexandria"
+     },
+     {
+      "name": "Tourbat",
+      "id": "tourbat"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "muscat-a-petits-grains-blancs"
+  ],
+  "roles_version": "7 décembre 2011",
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5670",
+   "title": "Cahier des charges (PDO-FR-A0673, eAmbrosia attachment 5670)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0673",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0673_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 40.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5670",
+    "title": "Cahier des charges (PDO-FR-A0673, eAmbrosia attachment 5670)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Banyuls Grand Cru covers red vins doux naturels. They have at least 45 g/L of sugar (glucose and fructose), 21.5% total alcohol and 15% actual alcohol, after fortification with wine spirit of 96%. Limits for total acidity, volatile acidity and total sulphur dioxide are those of EU law.\n\nThey are made mostly from Grenache, at least 75% of both the vineyard and the blend. At the end of fermentation the colour is deep, with the tannins needed for long ageing. After ageing, the wine is brick to mahogany. Its complex nose often recalls cocoa, candied fruit and spice. Depending on how and how long it ages, it can take on “rancio”: roasted notes, dried fruit and above all walnut.",
+   "original": "Caractéristiques analytiques a) -Les vins sont des vins doux naturels rouges. Ils présentent une teneur minimale en sucres fermentescibles (glucose plus fructose) de 45 grammes par litre, un titre alcoométrique volumique acquis minimum de 15 % après mutage à l’alcool neutre d’origine vinique à 96 % vol., et un titre alcoométrique volumique total de 21,5%. b) -Les teneurs en acidité volatile, en acidité totale et en anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins sont élaborés essentiellement à partir du cépage grenache N qui est présent dans une proportion d’au moins 75 % dans l’encépagement de l’exploitation et dans l’assemblage. En fin de fermentation, la couleur est soutenue et la structure tannique est gage d’un produit de qualité apte à l’élevage et à la conservation. Au terme de l’élevage, la robe tuilée, de couleur acajou, s’accompagne d’un bouquet complexe dans lequel se mêlent des notes rappelant souvent, le cacao, les fruits confits et les épices. En fonction des conditions d'élevage et de sa durée, les vins peuvent acquérir le « goût de rancio » qui rappelle alors la torréfaction, les fruits secs et notamment la noix.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0673",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0673_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The southernmost vineyard in France lies near the Spanish border. The ground is very broken and drops fast from 917 m at the Pic de Sailfort to the shore. The area is 4 port communes of the Côte Vermeille: Banyuls-sur-Mer, Collioure, Cerbère and Port-Vendres.\n\nThe rise of the Pyrenees made a maze of hollows, small amphitheatres and lookouts above the sea. The rock is nearly all brown schist, set upright and full of cracks, with poor soils that hold little water.\n\nThere are more than 2,600 hours of sun a year. Winters are mild and summers hot and dry. The average is 15°C, and changes with height. Rain averages less than 650 mm. It is irregular and often violent, with long summer drought and short downpours in spring and autumn. Those storms can wash the soil away, which is why the vines are grown on terraces.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien Le vignoble le plus méridional de France est implanté, prés de la frontière avec l’Espagne, dans un site très accidenté, sur des coteaux pentus où l’altitude passe très rapidement de 917 mètres au Pic de Sailfort, à 0 mètre en bord de mer. La zone géographique s’étend sur le territoire de 4 communes de la région du département des Pyrénées-Orientales baptisée « Côte Vermeille » et qui sont autant de ports : Banyuls-sur-Mer, Collioure, Cerbère et, Port-Vendres. Autour de ces ports, elle est limitée : -à l’est, par la Mer Méditerranée ; -au sud, par les crêtes pyrénéennes, constituant la frontière avec l’Espagne ; -au nord, par le piémont des Albères et la plaine du Roussillon ; -à l’ouest, par les sommets pyrénéens. La surrection des Pyrénées a créé un paysage très tourmenté, compartimenté en une multitude d’alvéoles, de petits amphithéâtres et de belvédères qui surplombent la mer. Le substratum géologique est homogène, constitué essentiellement de bancs de schistes bruns du Cambrien. Structurées verticalement, ces roches très fissurées, sont à l’origine de sols pauvres disposant de faibles capacités de rétention en eau et présentant, selon la situation topographique, une certaine variabilité en épaisseur. Les parcelles délimitées pour la récolte des raisins sont cultivées en terrasses, jusqu’à 400 mètres d’altitude, très localement dans les bas de vallées constituées par les rubans alluviaux, caillouteux et filtrants des cours d’eau comme la Baillaury, le Cosprons, le Douy ou le Ravaner qui drainent la zone géographique. La zone géographique bénéficie d’un très fort ensoleillement annuel supérieur à 2600 heures et d’un climat méditerranéen, doux en hiver, chaud et sec l’été. La température moyenne annuelle est de 15°C. Elle varie cependant avec l’altitude. Le régime thermique est marqué par des écarts de température annuels de faible amplitude mais connaît des écarts quotidiens souvent importants. La pluviométrie annuelle moyenne, inférieure à 650 millimètres, varie également selon le gradient altitudinal. Elle se caractérise par un régime trop souvent violent et irrégulier, alternant longues périodes de sécheresse estivale et courts paroxysmes pluvieux au printemps et à l’automne. Ces derniers peuvent être à l’origine de phénomène d’érosion et de ravinement des sols qui ont imposé la culture en terrasses. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0673",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0673_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

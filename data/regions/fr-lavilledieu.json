@@ -1,0 +1,174 @@
+{
+ "id": "fr-lavilledieu",
+ "name": {
+  "local": "Lavilledieu"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1136",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1136 — Lavilledieu",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8018"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "negrette",
+   "gamay-noir",
+   "fer",
+   "syrah",
+   "cabernet-franc",
+   "milgranet",
+   "tannat"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1136",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1136_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1136",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1136_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-lavilledieu.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   1.20448,
+   44.08236
+  ],
+  "bbox": [
+   0.73836,
+   43.76801,
+   2.00062,
+   44.39387
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR628 Tarn-et-Garonne). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1136",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1136_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Lavilledieu covers still red and rosé wines. The grapes must hold more than 180 g/L of sugar in the must. Actual alcohol is at least 10.5%. Volatile acidity is at most 15.30 milliequivalents per litre in reds and 12.24 in rosés.\n\nSugar (glucose and fructose) in reds is at most 3 g/L, or 4 g/L where alcohol is above 14%. In rosés it is at most 4 g/L. Reds must go through malolactic fermentation and hold at most 0.3 g/L of malic acid.",
+   "original": "Caractéristiques analytiques Les vins bénéficiant de l'indication géographique protégée \"Lavilledieu\" sont des vins tranquilles rouges et rosés. Les raisins destinés à produire des vins bénéficiant de l’indication géographique protégée « Lavilledieu » doivent présenter une richesse en sucre supérieure à 180 grammes par litre de moût. Les vins bénéficiant de l'indication géographique protégée \"Lavilledieu\" présentent les caractéristiques suivantes : -un titre alcoométrique volumique acquis minimum de 10,5 % vol. -une acidité volatile inférieure ou égale à 15,30 meq pour les vins rouges et à 12,24 meq pour les vins rosés. -pour les vins rouges, une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre si le titre alcoométrique volumique est inférieur ou égal à 14%. -pour les vins rouges, une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 4 grammes par litre si le titre alcoométrique volumique est supérieur à 14%. -pour les vins rosés, une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 4 grammes par litre. Pour les vins rouges, la teneur maximale en acide malique est inférieure ou égale à 0,3 grammes par litre. Pour les vins rouges, la fermentation malo-lactique est obligatoire. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1136",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1136_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is 13 communes of the Tarn-et-Garonne, between the valleys of the Garonne and the Tarn. It is a flat plateau at about 85 m, on the low terrace of the Tarn, with only slight mounds, banks and stream valleys.\n\nSoils formed on old deposits that the Tarn and the Aveyron brought from the Massif Central. They are acid and uneven, a mix of silt, clay and finer or coarser sand.\n\nThe climate is oceanic with a Mediterranean influence. Winters are fairly mild, spring warms quickly, and summers are hot and very sunny. Rain averages 650 to 700 mm a year, spread evenly but for a strong peak in spring. West winds bring cloud and rain. The Autan, less frequent, is a warm, dry wind from the south-east.\n\nThe Knights Templar founded La Ville-Dieu-du-Temple in the middle of the 12th century, in the great forest of Agre. They cleared land for farming, vines above all, since these did well on the poor ground. During the Hundred Years' War the wines went to England by river, through Bordeaux.",
+   "original": "Informations détaillées sur la zone géographique: La zone géographique de l’indication géographique protégée « Lavilledieu » se situe entre les vallées de la Garonne et du Tarn, sur un plateau alluvial de la basse terrasse du Tarn situé aux alentours de 85 mètres d’altitude. Les sols sont développés sur les alluvions anciennes transportées par le Tarn et l’Aveyron en provenance du Massif Central. Ce sont des sols acides, présentant une texture hétérogène, où se mêlent limons, sables plus ou moins grossiers et argiles, irrégulièrement répartis. Ainsi la zone géographique s’étend sur 13 communes du département du Tarn-et-Garonne. Le paysage présente une topographie globalement plane. Les variations de paysage sont le fait de buttes peu marquées, des talus entre les terrasses et des versants peu accentués créés par les ruisseaux affluents du Tarn. Le climat est de type océanique à influence méditerranéenne. Les hivers sont relativement doux. Le printemps marque une nette élévation des températures et l’été est caractérisé par un ensoleillement important et des températures élevées. La pluviométrie annuelle oscille en moyenne entre 650 millimètres et 700 millimètres. Elle est régulièrement répartie le long de l’année, excepté au printemps, caractérisé par un pic de pluviométrie important. Les vents dominants sont les vents d'ouest. Océaniques, ils apportent des formations nuageuses et des précipitations. Un peu moins fréquent, le vent d'Autan est un vent chaud et sec venant du sud-est. Informations détaillées sur le produit: La commune de La-Ville-Dieu-du-Temple est fondée au milieu du XIIème siècle par les Chevaliers du Temple, au sein de la vaste forêt d'Agre. Après avoir créé une commanderie, les templiers déboisent les environs pour offrir de nouvelles terres à la culture, notamment à la culture de la vigne, celle-ci s’adaptant bien à ces terres peu fertiles. La viticulture prend un grand essor et devient une des principales ressources du secteur. Durant la guerre de 100 ans, les vins de «Lavilledieu» sont acheminés en Angleterre, via Bordeaux, par voie fluviale. Cette notoriété est mentionnée dans des textes officiels, dont on peut citer un arrêté du Conseil du Roi relatif à la protection des « Vins de Lavilledieu » datant du 10 mai 1857, un autre datant de 1860, étendant le privilège de l’Appellation à la commune de Castelsarrasin. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1136",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1136_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "sont des vins tranquilles rouges et rosés",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1136",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

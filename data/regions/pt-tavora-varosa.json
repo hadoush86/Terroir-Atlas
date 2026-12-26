@@ -1,0 +1,247 @@
+{
+ "id": "pt-tavora-varosa",
+ "name": {
+  "local": "Távora-Varosa"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1541",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1541 — Távora-Varosa",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6445"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-tavora-varosa.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -7.76104,
+   41.04496
+  ],
+  "bbox": [
+   -7.85991,
+   40.83385,
+   -7.32601,
+   41.12289
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alvarelhao",
+   "arinto",
+   "barca",
+   "bical",
+   "cabernet-sauvignon",
+   "castelao",
+   "cercial",
+   "chardonnay-blanc",
+   "fernao-pires",
+   "folgasao",
+   "folha-de-figueira",
+   "gouveio",
+   "jaen-tinto",
+   "malvasia-fina",
+   "malvasia-preta",
+   "marufo",
+   "pinot-blanc",
+   "pinot-noir",
+   "rabo-de-ovelha",
+   "rufete",
+   "siria",
+   "tempranillo-tinto",
+   "tinta-barroca",
+   "touriga-franca",
+   "touriga-nacional",
+   "trincadeira",
+   "verdelho-branco",
+   "vinhao",
+   "viosinho",
+   "trousseau-noir",
+   "palomino-fino",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alvarelhao": "Alvarelhão",
+   "tempranillo-tinto": "Aragonez",
+   "arinto": "Arinto",
+   "bical": "Bical",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "castelao": "Castelão",
+   "cercial": "Cercial",
+   "chardonnay-blanc": "Chardonnay",
+   "fernao-pires": "Fernão Pires",
+   "folgasao": "Folgasão",
+   "folha-de-figueira": "Folha de Figueira",
+   "gouveio": "Gouveio",
+   "jaen-tinto": "Jaen",
+   "malvasia-fina": "Malvasia Fina",
+   "malvasia-preta": "Malvasia Preta",
+   "marufo": "Marufo",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "rabo-de-ovelha": "Rabo de Ovelha",
+   "rufete": "Rufete",
+   "siria": "Síria",
+   "tinta-barroca": "Tinta Barocca",
+   "touriga-franca": "Touriga Franca",
+   "touriga-nacional": "Touriga Nacional",
+   "trincadeira": "Trincadeira",
+   "verdelho-branco": "Verdelho",
+   "vinhao": "Vinhão",
+   "viosinho": "Viosinho",
+   "barca": "Barca",
+   "trousseau-noir": "Bastardo",
+   "palomino-fino": "Malvasia Rei",
+   "trebbiano-toscano": "Tália"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-PT-A1541",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-PT-A1541_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Reds must hold at least 11.5% alcohol, and whites and rosés 11%. The wines must be clear or only slightly hazy.\n\nWhites are light lemon to light yellow, soft, very fresh and fruity, with citrus. Reds are light ruby and turn brownish with age. They are fresh, lighter in body and low in acidity. Sparkling wines are easy to drink, develop very well and keep long.\n\nWines from the Távora side are fresher than those from the Varosa side.",
+   "original": "Vinhos e vinhos espumantes com DO Távora-Varosa Características analíticas: Os vinhos e vinhos espumantes com DO Távora-Varosa devem ter um Título Alcoométrico Adquirido Mínimo de: a) Vinho tinto – 11,5%vol b) Vinho branco e rosado – 11,0%vol Características organolépticas: Do ponto de vista organoléptico, os vinhos Távora-Varosa devem satisfazer os requisitos apropriados quanto à cor, à limpidez, ao aroma e ao sabor. Os vinhos brancos e tintos devem apresentar-se límpidos ou ligeiramente opalinos. O vinho branco deve apresentar uma cor citrino clara e o amarelo claro. O vinho tinto apresenta geralmente a cor rubi aberta, que com o envelhecimento evolui para um tom acastanhado. Os vinhos da zona de Távora são mais frescos que os da zona de Varosa mas naturalmente ácidos. Os brancos são normalmente suaves, muito frescos, frutados com aroma e sabor citrinos. Os vinhos tintos são abertos, frescos, menos encorpados e pouco acídulos. Os vinhos espumantes são fáceis de beber, evoluem muito bem e têm boa longevidade",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1541",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1541_sd0.txt. Summed up in English for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The area is small but matters greatly for sparkling wine. It lies at the foot of the Serra da Nave, between the rivers Paiva and Távora, and borders the Douro in places. Vines grow high, at 500 to 800 metres, and face south.\n\nThe soils are mostly granite, in places schist, poor in lime and acid. The climate is continental and dry, with very cold, damp winters.\n\nCistercian monks built São João de Tarouca here in the 12th century, the first house of their order on the Iberian Peninsula.\n\nIn the parishes furthest north, near the Douro, the reds gain a special character and structure.",
+   "original": "Vinhos e vinhos espumantes Távora-Varosa Elementos relativos à área geográfica: Confinando nalgumas zonas com as terras Durienses, destaca-se, pela qualidade superior dos seus vinhos, a região que deu origem ao reconhecimento da DO Távora-Varosa que embora seja uma região de pequena dimensão, e todavia muito relevante na produção de espumantes, embora também nela se produzam vinhos brancos frescos e tintos suaves. A região que fica situada no sopé das encostas da Serra da Nave, entre os rios Paiva e Távora, apresenta vestígios de ocupação humana desde a proto-história e por ela passaram Romanos, Suevos e Visigodos, tendo sido escolhida pelos Monges de Cister para aí construírem alguns dos mais belos exemplares arquitectónicos cistercienses como e o caso do Mosteiro de S. João de Tarouca, o primeiro da Península Ibérica, construído no século XII. Com condições edafo-climáticas únicas, nesta região, os solos são predominantemente graníticos primários e pobres em calcário, por vezes xistosos com erosão acentuada e ácidos e bastante pobres em matéria orgânica. O clima é temperado continental e seco, com Invernos rigorosos (muito frios e húmidos), fazendo com que esta região seja privilegiada na produção de vinho. As vinhas destinadas à produção dos vinhos e vinhos espumantes de qualidade com a DO Távora-Varosa encontram-se geralmente instaladas a grande altitude (entre os 500 e os 800 metros) e expostas a sul e devem estar, ou ser instaladas, nos seguintes tipos de solo e com exposição adaptada à produção destes vinhos: Solos litólicos não húmicos de granitos e de migmatitos; Solos de transição e solos mediterrânicos pardos ou vermelhos de xistos metamorfizados ou gneisses, apresentando no geral elevada acidez. Dados sobre o produto: O binómio clima/solo fazem desta região um das mais apropriadas, a nível nacional, para a produção de vinhos e em particular dos vinhos espumantes. Os vinhos brancos, apresentam-se com uma natural acidez e aroma intenso, com um carácter citrino, brilhante e fresco, que permitem realçar a sua qualidade, tratando-se de uma região por excelência onde o vinho branco encontra condições únicas para se elevar ao mais alto patamar de qualidade. De igual modo, os vinhos tintos, vêm buscar essa delicadeza no aroma e nobreza do corpo, alcançando excelentes aromas com o tempo. Nas freguesias mais a norte da região Távora-Varosa, devido à sua proximidade com a região do Douro, os vinhos tintos adquirem um especial carácter, estrutura e singularidade, que impressionam o consumidor mais exigente. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1541",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1541_sd0.txt. Summed up in English for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vinho espumante"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

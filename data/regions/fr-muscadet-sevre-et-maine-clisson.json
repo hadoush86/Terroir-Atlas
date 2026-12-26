@@ -1,0 +1,164 @@
+{
+ "id": "fr-muscadet-sevre-et-maine-clisson",
+ "name": {
+  "local": "Muscadet Sèvre et Maine Clisson"
+ },
+ "country": "FR",
+ "parent": "fr-muscadet-sevre-et-maine",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Muscadet Sèvre et Maine Clisson",
+  "status": "national_only",
+  "year_created": {
+   "value": null,
+   "note": "The current specification (November 2025) names this area but does not say when the name was first recognised."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Muscadet Sèvre et Maine",
+  "spec_version": {
+   "text": "Cahier des charges approved by the arrêté of 26 November 2025 (JORF 29 November 2025)",
+   "year": 2025,
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-55d03fa0-d4a5-4687-81e0-55c6353e73e2/telechargement",
+     "title": "Cahier des charges: Muscadet Sèvre et Maine (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-muscadet-sevre-et-maine-clisson.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -1.44657,
+   47.11515
+  ],
+  "bbox": [
+   -1.45647,
+   47.07228,
+   -1.21663,
+   47.12362
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "melon"
+  ],
+  "unresolved": [],
+  "note": "As permitted for Muscadet Sèvre et Maine: this complementary geographical name is governed by that appellation's product specification, which can restrict a named unit further (for example to one colour).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "styles": {
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-55d03fa0-d4a5-4687-81e0-55c6353e73e2/telechargement",
+    "title": "Cahier des charges: Muscadet Sèvre et Maine (arrêté of 26 November 2025)",
+    "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ],
+  "rules": {
+   "max_yield_hl_ha": 50.0,
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 45.0,
+     "ceiling_hl_ha": 50.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-55d03fa0-d4a5-4687-81e0-55c6353e73e2/telechargement",
+    "title": "Cahier des charges: Muscadet Sèvre et Maine (arrêté of 26 November 2025)",
+    "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-22",
+    "tier": "official",
+    "note": "Version of 2025; later amendments may change these figures."
+   },
+   "note": "The wine stays on its fine lees until at least 1 October of the second year after the harvest, and is bottled at the winery where it was made. Vines count from their fifth year after planting. A plot may carry at most 7,000 kg of grapes per hectare, against 10,000 for Sèvre et Maine as a whole.",
+   "min_planting_density_vines_ha": 5000.0
+  }
+ },
+ "official_texts": {
+  "wine": {
+   "text": "These are still, dry white wines. Wines from Clisson are generally very concentrated on the palate, with intense and mostly fruity aromas of ripe and cooked fruit. Long ageing on the lees can help them keep well.\n\nAnalysis: fermentable sugar (glucose and fructose) is at most 3 g/L, and total alcohol after enrichment at most 12% vol.",
+   "original": "Les vins de l’appellation d’origine contrôlée « Muscadet Sèvre et Maine » sont blancs, secs et tranquilles. […] Un élevage prolongé confère parfois aux vins une bonne aptitude au vieillissement, comme pour les vins bénéficiant d’une dénomination géographique complémentaire : […] « Clisson », dont les vins sont caractérisés généralement par une bouche très concentrée et par des arômes intenses, surtout fruités (fruits mûrs, fruits cuits) […]\n\nLes vins présentent, après fermentation, une teneur maximale en sucres fermentescibles (glucose et fructose) de 3 grammes par litre. […] Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12 %.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-55d03fa0-d4a5-4687-81e0-55c6353e73e2/telechargement",
+     "title": "Cahier des charges: Muscadet Sèvre et Maine (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Published in the Bulletin officiel on 11 December 2025. Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "In the south of Sèvre et Maine, a fault marks off a block of coarse-grained granite: this is the land of Clisson.\n\nGrapes ripen fairly late here. The soils are sandy and shallow, formed from the granite, and the slopes along the Sèvre and the Maine are marked. Growers look for very ripe grapes and age the wines for a long time on their fine lees. Together this gives the wines their rich palate and typical fruity aromas.",
+   "original": "au sud, une faille isole un massif de granite à gros grains caractéristique de la zone géographique de la dénomination géographique complémentaire « Clisson ». […]\n\n« Clisson », où les interactions entre un climat relativement tardif, des sols sableux peu profonds hérités du granite, des pentes marquées sur les versants de la Sèvre ou de la Maine et des pratiques orientées vers la recherche de fortes maturités et d’élevages longs sur les lies fines de vinification, apportent aux vins leur richesse en bouche et leurs arômes fruités caractéristiques",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-55d03fa0-d4a5-4687-81e0-55c6353e73e2/telechargement",
+     "title": "Cahier des charges: Muscadet Sèvre et Maine (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Published in the Bulletin officiel on 11 December 2025. Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

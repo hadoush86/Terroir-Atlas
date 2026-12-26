@@ -1,0 +1,254 @@
+{
+ "id": "bg-dolinata-na-struma",
+ "name": {
+  "local": "Долината на Струма",
+  "translit": "Dolinata na Struma"
+ },
+ "country": "BG",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BG-A1473",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BG-A1473 — Долината на Струма",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6262"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/bg/bg-dolinata-na-struma.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   23.05844,
+   42.08705
+  ],
+  "bbox": [
+   22.35981,
+   41.3174,
+   24.01734,
+   42.85827
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "dimyat",
+   "keratuda",
+   "melnik-82",
+   "melnishka-ranna",
+   "melnishki-rubin",
+   "merlot-noir",
+   "misket-cherven",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "pamid",
+   "pinot-noir",
+   "rkatsiteli",
+   "rubin",
+   "sauvignon-blanc",
+   "siroka-melniska",
+   "syrah",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [
+   {
+    "name": "Misket Sandanski",
+    "why": "colour mismatch"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-BG-A1473",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BG-A1473_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "dimyat": "Dimiat",
+   "keratuda": "Keratsuda",
+   "melnik-82": "Melnik 82",
+   "melnishki-rubin": "Melnishki Rubin",
+   "merlot-noir": "Merlot",
+   "misket-cherven": "Misket Cherven",
+   "muscat-ottonel": "Muscat Ottonel",
+   "pamid": "Pamid",
+   "pinot-noir": "Pinot Noir",
+   "melnishka-ranna": "Ranna Melnishka Loza",
+   "rkatsiteli": "Rkatsiteli",
+   "rubin": "Rubin",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "siroka-melniska": "Shiroka Melnishka Loza",
+   "syrah": "Syrah",
+   "muscat-a-petits-grains-blancs": "Tamyanka",
+   "trebbiano-toscano": "Ugni Blanc"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "trebbiano-toscano",
+   "siroka-melniska",
+   "chardonnay-blanc",
+   "muscat-ottonel",
+   "dimyat",
+   "misket-cherven",
+   "rkatsiteli",
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "pamid"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-BG-A1473",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BG-A1473_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 1112.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Whites are fruity, full and strong, with sweet fruit. Reds have a southern character: deep colour, strong fruit, tobacco, dried fruit, cherry and ground pepper, plenty of tannin and good ageing potential.\n\nWhites and rosés need at least 10.5% alcohol, 4 g/L of total acidity and 16 g/L of extract without sugar. Volatile acidity is at most 13.3 meq/L and total sulphur dioxide at most 200 mg/L.\n\nReds need at least 11.5% alcohol, 4 g/L of total acidity and 20 g/L of extract without sugar. Volatile acidity is at most 15 meq/L and total sulphur dioxide at most 150 mg/L. For Pamid, a light red, 10.5% alcohol is enough.\n\nThe wines are dry: residual sugar is at most 4 g/L, or 9 g/L if total acidity is no more than 2 g/L below it.\n\nRkatsiteli: pale yellow with green tints. Yellow fruit, peach and melon, full and fresh.\n\nBroad-leaved Melnik (Shiroka Melnishka): ruby red with garnet tints. Ripe cherry, spice, small forest fruit, leather, tobacco and vanilla, soft and full, with a spicy finish.\n\nMelnik 82: deep ruby red. Ripe forest fruit, black mulberry, sour cherry, plum, almond and tobacco, powerful, with soft tannins.\n\nMelnik Yubileen: ruby red with garnet notes. Cherry and raspberry, full and rich in tannin, yet soft.\n\nEarly Melnik (Ranna Melnishka Loza): deep ruby red with light garnet glints. Ripe black cherry, sour cherry and plum, spice, tobacco and cigar box, very soft, with a vanilla and chocolate finish.\n\nMelnishki Rubin: dark ruby. Black forest fruit, dried fig, plum, raisin and mulberry with chocolate and spice, large and velvety, with a long finish.\n\nRubin: dark ruby. Black forest fruit, dried fig, plum, raisin and mulberry with chocolate and spice, and a long fruity finish.\n\nPamid: light red. Ripe red fruit, soft, fresh and light.\n\nPinot Noir: red with violet tints. Red stone fruit and autumn leaves, sweet tannins, dark chocolate and cocoa.\n\nSyrah: dark ruby with violet tints. Black forest fruit, blackberry and ripe mulberry with spice, full.\n\nMerlot: bright deep ruby. Ripe red fruit, soft and balanced.\n\nCabernet Sauvignon: bright ruby red. Blackcurrant, blueberry, blackberry, vanilla and spice, full, with a long finish of blueberry and dried plum.\n\nRosé: pale pink. Ripe strawberry and raspberry with mineral and citrus notes, and a long fruity finish.\n\nSandanski Misket: straw yellow with pale green tints. Citrus, grapefruit, melon, small white flowers and geranium, with a slight spicy bitterness typical of the grape.\n\nKeratsuda: straw yellow with amber tints. Muscat-like scent with honey, quince, wormwood and a trace of resin, light and spicy.\n\nTamyanka: bright straw yellow. Flowers, ripe orchard fruit and acacia honey, fresh, with a long finish.\n\nUgni Blanc: gold. Citrus and flowers, full, with sweet fruit.\n\nRed Misket: pale yellow with gold tints. Muscat scent with peach, apricot and tropical fruit, fresh.\n\nSauvignon Blanc: pale yellow with green tints. Tropical fruit, fresh butter, light citrus and pear.\n\nDimyat: yellow with green tints. Ripe white fruit, honey and vanilla, fresh and soft, with light oak.\n\nMuscat Ottonel: straw yellow with green tints. Geranium, quince, rose and acacia honey, rich, with a long fruity finish.\n\nChardonnay: straw yellow with gold tints. Citrus, acacia honey, ripe exotic fruit and vanilla, rich, with a long finish.",
+   "original": "Ркацители Аналитични характеристики: •действително алкохолно съдържание: минимум 10,5 об. %; •общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина: не повече от 13.3 meq; •общ серен диоксид: не повече от 200 mg/l; •беззахарен екстракт: минимум 16 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. Допуска се незначителна утайка от багрилна материя, възникнала в следствие продължително стареене в бутилки; •Цвят: светложълт със зеленикави оттенъци; •Аромат и вкус: в аромата доминират плодови нюанси на жълти плодове с акценти на праскова и пъпеш, вкусът е плътен, свеж и плодов. Широка мелнишка лоза Аналитични характеристики: •действително алкохолно съдържание -минимум 11,5 об. %; •общо съдържание на захари-до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина -не повече от 15 meq; •общ серен диоксид– не повече от 150 mg/l; •беззахарен екстракт – минимум 20 g/l. …",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A1473",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A1473_sd0.txt. Summed up in English for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "This district follows the Struma valley in south-west Bulgaria. The Osogovo, Maleshevo and Belasitsa mountains stand to the west, and parts of Rila, Pirin and the Rhodopes to the east. The land is low and hilly. The climate is continental Mediterranean, warmed by air that comes up the river from the Aegean Sea. It is the warmest part of Bulgaria, with a warm winter almost without snow and a hot, dry summer. Days above 10°C add up to 3,600 to 4,400°C of warmth over the growing season.\n\nHills, fairly poor soils, high temperatures and dry air give deeply coloured, strong and full wines with typical fruit.",
+   "original": "Данни за географския район Лозовите насаждения в очертания район попадат в долината на река Струма в Югозападна България. На запад са планините Осоговска, Малашевска и Беласица, а на изток дяловете на планините Рила, Пирин и Родопи. Релефът е низинно-хълмист. Климатът е континентално средиземноморски, силно повлиян от Беломорските въздушни маси, нахлуващи по поречието на река Струма. Това е най-топлият район на България, като зимата е топла, почти безснежна, а лятото горещо и сухо. Общата температурна сума за периода със средни дневни температури над 10 ºС (април-октомври ) е от 3600 до 4400 ºC. Данни за продукта Белите вина са с плодов характер в ароматите, вкусово са плътни, силни и с усещане за плодова сладост. Червените вина от този район са с южен характер -наситен цвят, интензивен плодов аромат, съчетан с характерните за района нюанси на тютюн, сушени плодове и череша, преплетени с нюанси на млян пипер. Вкусово те са плътни, богати на танини и със значителен потенциал за многогодишно отлежаване. Причинна взаимовръзка Това е най-топлият и специфичен лозаро-винарски район на България. Той е разположен в най-южната част на страната и е значително повлиян от топлите въздушни течения по долината на река Струма. Хълмистите терени, сравнително бедните почви, високите годишни температури и сухият климат, благоприятстват получаването интензивно обагрени вина, с типични плодови аромати, хармонични, силни и с висока плътност.",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A1473",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A1473_sd0.txt. Summed up in English for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Misket Sandanski"
+    ],
+    "why": "The name fits a variety in VIVC, but its berry colour differs from the colour the rules give."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Пино ноар",
+     "Сира",
+     "Мерло"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Широка мелнишка лоза: Широка мелнишка лоза",
+     "Мелник юбилеен: Мелник юбилеен"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

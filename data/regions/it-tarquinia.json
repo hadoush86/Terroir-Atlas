@@ -1,0 +1,227 @@
+{
+ "id": "it-tarquinia",
+ "name": {
+  "local": "Tarquinia"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0760",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0760 — Tarquinia",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6392"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-tarquinia.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.12295,
+   42.07518
+  ],
+  "bbox": [
+   11.44939,
+   41.65572,
+   12.85586,
+   42.49515
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cesanese-comune",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-del-lazio",
+   "montepulciano",
+   "sangiovese",
+   "trebbiano-giallo",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lazio in a minor share, which are not listed here. It names Malvasia without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0760",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0760_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "cesanese-comune": "Cesanese Comune",
+   "malvasia-bianca-di-candia": "Malvasia Bianca di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-del-lazio": "Malvasia del Lazio",
+   "montepulciano": "Montepulciano",
+   "sangiovese": "Sangiovese",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-toscano": "Trebbiano Toscano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "cesanese-comune",
+   "montepulciano",
+   "malvasia-del-lazio",
+   "malvasia-bianca-di-candia",
+   "sangiovese",
+   "trebbiano-toscano",
+   "trebbiano-giallo"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0760",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0760_sd0.txt."
+  },
+  "named_as": {
+   "malvasia-bianca-di-candia": "Malvasia",
+   "malvasia-bianca-lunga": "Malvasia"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata «Tarquinia» devono essere ottenuti esclusivamente mediante la vinificazione delle uve prodotte da vigneti situati nella zona indicata nel successivo art. 3 e che, nell’ambito aziendale, abbiano la seguente composizione ampelografica: «Tarquinia» bianco: Trebbiano toscano (localmente detto Procanico) e Trebbiano giallo, da soli e congiuntamente, almeno per il 50%; Malvasia di Candia e Malvasia del Lazio, da soli o congiuntamente, fino ad un massimo del 35%. Possono concorrere alla produzione di detto vino anche le uve a bacca bianca provenienti da vitigni - ad eccezione del Pinot grigio - idonei alla coltivazione per la Regione Lazio, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare fino ad un massimo del 30%. 1 «Tarquinia» rosso: Sangiovese e Montepulciano congiuntamente in misura non inferiore al 60%, con un minimo di presenza dell’uno o dell’altro vitigno non inferiore al 25%. Cesanese comune fino al 25%. Possono concorrere alla produzione di detto vino anche le uve a bacca rossa provenienti da vitigni, idonei alla coltivazione per la Regione Lazio, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare, da soli o congiuntamente, fino ad un massimo del 30%.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 15000.0,
+   "min_planting_density_vines_ha": 2500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The white, also medium-sweet or lightly sparkling, is straw yellow, light to deep. The nose is winy, pleasant and delicate, and fruity in the medium-sweet wine. The taste runs from dry, full and harmonious to medium-sweet. The lightly sparkling wine is lively, winy, soft and at times off-dry. Total alcohol is at least 10.5%, dry extract without sugar at least 14 g/L and total acidity at least 4.5 g/L.\n\nThe red, also medium-sweet or Novello, is ruby, light to deep. The nose is winy and pleasant, and lightly fruity in the Novello. The taste runs from dry, savoury, harmonious and of fair body to medium-sweet, winy and velvety. The Novello is lively. Total alcohol is at least 10.5% and dry extract without sugar at least 18 g/L.",
+   "original": "Vino bianco, anche amabile e frizzante Breve descrizione testuale Il vino presenta: Colore: giallo paglierino più o meno intenso Odore: vinoso, gradevole, delicato; fruttato nella tipologia “amabile”; Sapore: da secco pieno, armonico ad amabile; vivace, vinoso, morbido, talvolta abboccato nella tipologia “frizzante” Titolo alcolometrico volumico totale minimo: 10,50% vol. Estratto non riduttore minimo: 14 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino rosso, anche amabile e novello Breve descrizione testuale Il vino presenta: Colore: rosso rubino più o meno intenso Odore: vinoso, gradevole; vinoso, lievemente fruttato nella tipologia “novello” Sapore: da secco, sapido, armonico di giusto corpo ad amabile, vinoso, vellutato; vivace nella tipologia “novello” Titolo alcolometrico volumico totale minimo: 10,50% vol. Estratto non riduttore minimo: 18 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0760",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0760_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Flat and hilly land, often softened by wide plateaus of tuff left by eruptions of the Sabatino volcano, faces west. Together these make an airy, bright place where the soil drains naturally, very well suited to vines.\n\nThe Etruscans began making wine here. The history runs on through the Romans and the Middle Ages to today, as many documents show; the text calls this the main proof of the close link between people and the quality and character of the wine.",
+   "original": "DOC \"Tarquinia\" L’orografia pianeggiante collinare dell’areale di produzione, spesso addolcito da grandi pianori tufacei dovuti all’attività eruttiva del vulcano sabatino, e l’esposizione ad ovest, concorrono a determinare un ambiente arioso, luminoso che con un suolo naturalmente sgrondante dalle acque reflue è particolarmente vocato per la coltivazione dei vigneti. La millenaria storia vitivinicola iniziata dagli Etruschi passando per i Romani al medioevo, fino ai giorni nostri, attestata da numerosi documenti, è la generale e fondamentale prova della stretta connessione ed interazione esistente tra i fattori umani e la qualità e le peculiari caratteristiche del vino DOC “Tarquinia”.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0760",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0760_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

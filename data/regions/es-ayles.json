@@ -1,0 +1,187 @@
+{
+ "id": "es-ayles",
+ "name": {
+  "local": "Aylés"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A1522",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-23"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A1522 — Aylés",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7264"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rosés and reds are clear and bright, with deep colour, from pink to violet and from red to violet. The nose is intense to very intense, with fruit and flowers. Wines with wood smell of red fruit. Aged ones add toast and smoke, which do not cover the fruit. The taste is intense and complex, with balanced tannin and a long, elegant, round finish.\n\nAged red (crianza) is clear and bright, deep in colour, with red tones. The nose is of medium to high intensity, with red fruit, spice, minerals, toast and smoke. The taste is intense and balanced, with marked fine tannin and a long, elegant, subtle finish. For the rosé and the younger reds, total acidity is at least 4 g/L and volatile acidity at most 14.17 milliequivalents per litre.",
+   "original": "Vino rosado, Vino tinto joven y Vino tinto barrica\n\nBreve descripción textual Fase visual: Vinos límpidos, brillantes con alta intensidad de color y tonalidad entre rosa y violácea (rosados), y entre roja y violácea (tintos). Fase olfativa: intensidad alta-muy alta, con presencia de aromas primarios frutales y florales. Los vinos con madera tienen aromas de frutos rojos y los de crianza, con tostados y ahumados, sin predominar sobre los primeros. Fase gustativa: intensidad alta, complejidad en boca, estructura tánica equilibrada. Postgusto largo y final elegante, amplio y redondo.\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\nAcidez total mínima:\n\n4 en gramos por litro expresado en ácido tartárico\n\nAcidez volátil máxima (en 14,17 miliequivalentes por litro): Contenido máximo total\n\nEXPEDIENTE TÉCNICO\n\nde anhídrido sulfuroso (en miligramos por litro): Vino tinto crianza\n\nBreve descripción textual Fase visual: límpido, brillante, intensidad de color alta, con tonos rojos. Fase olfativa: intensidad media-alta, con presencia de aromas de fruta roja, especiados, minerales y de crianza con tostados y ahumados. Fase gustativa: intensidad alta, equilibrado en la relación azúcar/acidez, con notable presencia de taninos finos. Postgusto largo, elegante y sutil. …",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A1522",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A1522_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Aylés is a farm estate in the basin of the river Huerva, where vines have grown since the early 20th century. Its soils differ from those around. They are rich in calcium carbonate, balanced in lime, poor in organic matter and nitrogen, and hold less than 45% clay.\n\nThis gives wines with good alcohol, rich in extract, well coloured and aromatic, with the right acidity. Compared with wines from around, they hold less acetoin and more esters. They are balanced without being acid. Young wines show intense fruit and flowers, and in aged wines the fruit stands out more clearly.",
+   "original": "Breve descripción Aylés es una finca agraria en la cuenca del río Huerva con existencia de vid desde principios del siglo XX. Los suelos distintos a los del entorno son ricos en carbonato cálcico, equilibrados en caliza, pobres en materia orgánica y nitrógeno y con arcilla inferior al 45%, lo que se traduce en vinos alcohólicos, ricos en extractos, bien coloreados,aromáticos y de acidez correcta, es decir,vinos de calidad excelente.La composición química (menor contenido en acetoína y mayor en ésteres que los vinos de su entorno) origina vinos equilibrados sin ser ácidos e intensa expresión de aromas frutales y florales en los vinos jóvenes, así como una mayor identificación de la fruta en los crianzas.\n\nEXPEDIENTE TÉCNICO",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A1522",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A1522_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "garnacha-tinta",
+   "merlot-noir",
+   "tempranillo-tinto"
+  ],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A1522",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/30708; text saved as pipeline/raw/specs/PDO-ES-A1522_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "garnacha-tinta": "Garnacha Tinta",
+   "merlot-noir": "Merlot",
+   "tempranillo-tinto": "Tempranillo"
+  },
+  "principal": [
+   "tempranillo-tinto",
+   "merlot-noir",
+   "garnacha-tinta"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 56.0,
+   "max_yield_kg_ha": 8000.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -1.08324,
+   41.42603
+  ],
+  "bbox": [
+   -1.11324,
+   41.39603,
+   -1.05324,
+   41.45603
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 1 municipalities placed from the product specification's list. This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-23; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "id": "ro-dealurile-moldovei",
+ "name": {
+  "local": "Dealurile Moldovei"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-RO-A1591",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-04-28"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-RO-A1591 — Dealurile Moldovei",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7565"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-dealurile-moldovei.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   26.95324,
+   46.83132
+  ],
+  "bbox": [
+   25.66158,
+   45.3935,
+   28.25856,
+   48.25975
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (RO224 Galaţi, RO216 Vaslui, RO214 Neamţ, RO213 Iaşi, RO212 Botoşani, RO211 Bacău). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-RO-A1591",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-RO-A1591_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wines need at least 10.5% alcohol and 17 g/L of extract without sugar. Total acidity is at least 4.5 g/L in whites and 4 g/L in reds.\n\nVolatile acidity is at most 18 meq/L (1.08 g/L) in whites and rosés and 20 meq/L (1.2 g/L) in reds, with 25 or 30 meq/L allowed for some traditional terms. Total sulphur dioxide is at most 150 mg/L in dry reds and 200 mg/L in dry whites and rosés. From 5 g/L of sugar upwards the ceilings are 200 and 250 mg/L.\n\nFree sulphur dioxide should be 10 to 20 mg/L in dry reds, 20 to 30 mg/L in dry whites and rosés and 50 to 60 mg/L in wines with sugar.\n\nMuscat Ottonel: an aromatic white, golden with greenish reflections when young and amber after a few years. Expressive nose, above all if the wine keeps some sugar. Elegant, smooth and distinct.\n\nSauvignon: usually a lasting greenish yellow. Semi-aromatic, like freshly cut sweet pepper, full of freshness and fruit.\n\nPinot gris: the colour of old gold with greenish tints. Balanced and rich in extract, with acacia flower. Very fine and supple, with a pleasant, persistent finish.\n\nFetească regală: very fresh and lively, with intense summer fruit and a refreshing finish. Moderate alcohol but enough extract, so usually balanced.\n\nFetească albă: greenish yellow to golden yellow, very refined and elegant. Its fine, delicate aroma recalls the scent of flowering vines. Harmonious and balanced.\n\nRiesling italian: a lasting greenish yellow, very fresh and usually more acidic than the area's other wines. Tart, slightly sharp and very fruity.\n\nChardonnay: lemon yellow, or golden when old. Rich in extract, with a complex aroma of hay, bread crust and fresh butter. Generous, rich and very well balanced.\n\nTămâioasă românească: an aromatic white scented with basil, fresh hay and muscat pears. It tastes of rose-petal jam and wild strawberries. Full-bodied yet balanced.\n\nZghihară de Huși: yellowish green, very fruity and fresh, not too alcoholic nor very rich in extract. It smells of green apples, and its tartness recalls sorrel.\n\nAligoté: greenish yellow, with a strong mineral streak and a smell of damp earth or fresh mushrooms. Balanced, fruity, very fresh, inviting and invigorating.\n\nFrâncușă: greenish tints and the aroma of well-ripened grapes. Very fruity, and easy to recognise by the freshness its high acidity brings.\n\nGrasă de Cotnari: a white wine, usually medium sweet or sweet, yellow with greenish reflections when young and straw yellow later. Balanced and rich in extract, with beeswax or dried apricot on the nose and a complex taste of walnut and sweet almond.\n\nTraminer roz: greenish yellow to amber, with a pleasant aroma and a light touch of rose petals. Full, vigorous, very balanced and rich in extract.\n\nBăbească gri: greenish, light, not very alcoholic and low in extract. Usually very fresh, but without personality.\n\nCrâmpoșie selecționată: greenish yellow with golden tints. Strongly fruity, fresh and refreshing, acidic and strongly mineral.\n\nRkatsiteli: greenish yellow. Scent, aroma and taste are generally neutral. High acidity, very fresh and fruity.\n\nȘarba: greenish yellow and light, held up by good acidity. Its discreet, unmistakable aroma recalls basil. Not very rich in extract, but balanced and fresh.\n\nAromat de Iași: greenish and light, low in alcohol and extract, with a slight aroma and fruit notes. Best drunk young.\n\nGolia: greenish yellow, lively, very fruity and fresh. It smells lightly of sweet pepper and green fruit, with citrus notes.\n\nOzana: greenish yellow, light and not very alcoholic, without a strong personality. It ripens early, so it can be grown well in the northern areas.\n\nRaluca: greenish yellow, with alcohol, acidity and extract in balance. No strong character of its own, but a light touch of cut hay.\n\nUnirea: light and not very alcoholic, because of its large crops, but full of fruit and freshness.\n\nBusuioacă de Bohotin: notably full-bodied, with an unmistakable scent of rose and basil. Honeysuckle and ripe, juicy peaches, with sugar, alcohol and acidity in perfect harmony. The sweet taste sometimes has a slightly bitter almond note.\n\nCabernet Sauvignon: intense red, vigorous and rich in extract, slightly aggressive when young, with red forest fruit. Over time its black-raisin aroma can develop cedar, violets, leather or tobacco, and the strong tannin softens considerably.\n\nMerlot: ruby red and rich in extract, smelling of raspberry and wild strawberry. Less astringent than Cabernet, it turns velvety with time.\n\nPinot noir: pleasantly brownish red and transparent. Young wines show simple cherry, plum and strawberry. Mature ones turn more complex, with raisins, hay, tobacco, leather, mushrooms or black pepper.\n\nFetească neagră: ruby red, usually dry or medium dry, with dried plum leading the nose. Velvety and fruity, with dried plum and blackberry, and light vanilla with age. It can be drunk soon after bottling, but also ages well.\n\nBăbească neagră: bright red, not very deep, with brilliant tints. Light and fruity with balanced acidity, and an aroma of well-ripened grapes that is strongest in young wine.\n\nArcaș: red, not very deep. Usually balanced and not very alcoholic, without a strong personality. It is recommended for the northern areas because it resists frost.\n\nBurgund mare: usually dry, with a taste close to ripe raspberry.\n\nBalada: red, not very deep, balanced, but without an obvious personality.\n\nPortugais bleu: moderate red, with a delicate blueberry aroma. Harmonious and pleasant.",
+   "original": "Caracteristici analitice si organoleptice Caracteristici analitice: -tărie alcoolică dobândită: minim 10,5 % în vol -aciditate totală (acid tartric): minim 4,5 g/l la soiurile albe şi minim 4,0 g/l la soiurile roşii -aciditate volatilă (acid acetic): * 18 miliechivalenti pe litru sau 1,08 g/l, pentru vinurile albe şi roze; * 20 miliechivalenti pe litru sau 1,2 g/l, pentru vinurile roşii; * 25, respectiv 30 miliechivalenti pe litru, în funcţie de utilizarea menţiunilor tradiţionale -extract sec nereducător: minim 17 g/l -dioxid de sulf total, maxim : * 150 mg/l pentru vinuri roşii seci; * 200 mg/l pentru vinuri albe şi roze seci; * 200 mg/l pentru vinuri roşii, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; * 250 mg/l pentru vinuri albe şi roze, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l -dioxid de sulf liber : 10-60 mg/l, în funcţie de tipul de vin, astfel : -la vinurile roşii seci, 10-20 mg/l -la vinurile albe şi roze seci, 20-30 mg/l Caracteristici organoleptice: 1. Muscat Ottonel. Vin alb, aromat, cu robă aurie cu reflexe verzui când este tânăr şi chihlimbarii după câţiva ani de păstrare. Miros expresiv şi aromă specifică mai ales dacă are zahăr rezidual. În general este un vin elegant , onctuos şi distinct în gama vinurilor aromate. 2. Sauvignon. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-RO-A1591",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-RO-A1591_sd0.txt. Summed up in English for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "This is Romania's largest wine region. It takes in nine vineyards (Cotnari, Iași, Huși, Colinele Tutovei, Dealu Bujorului, Nicorești, Ivești, Covurlui and Zeletin) and eight smaller centres. The average height is 179 m.\n\nIt has warmth but little water. July averages 21.4°C and the August high 26.7°C, with 214 frost-free days a year. Winters bite: the lowest temperatures average -29.1°C, and Răcăciuni has seen -32.5°C.\n\nMost of the wine is white, from everyday bottles to naturally sweet wines.",
+   "original": "Legătura cu aria delimitată Detalii privind zona geografică: Este cea mai mare regiune viticolă din România. Ea inglobează numeroasele plantaţii din spaţiul predominant deluros-colinar, cuprins între Subcarpaţii Moldovei, Carpaţii de curbură, valea Prutului şi valea Siretului inferior. Arealul delimitat pentru indicaţia geografică “DEALURILE MOLDOVEI” cuprinde un număr de 9 podgorii şi anume: Cotnari, Iaşi, Huşi, Colinele Tutovei, Dealu Bujorului, Nicoreşti, Iveşti, Covurlui şi Zeletin. Încadrate în aceste podgorii sunt şi 8 centre viticole independente: Hlipiceni, Plugari şi Probota în nord, Vaslui în centru, Griviţa şi Nămoloasa în sud, Bozieni şi Răcăciuni in vestul regiunii. Regiunea este profilată pe producerea vinurilor şi în mai mică masură a strugurilor de masă. Vinurile obtinuţe, în cea mai mare parte albe, sunt într-o paletă largă, începând de la cele de consum curent, până la cele de calitate superioară în mod natural dulci, care pot sta alături de cele mai bune vinuri ale lumii (Sauternes, Lacrima Cristi s.a.). Producţia de vinuri roşii are un caracter insular. Arealul delimitat pentru producerea vinurilor cu indicaţie geografică a Dealurilor Moldovei include plantaţiile de pe plaiurile moldave, începând de la Hlipiceni (jud.Botoşani) până la Smârdan (jud. Galaţi). Ca urmare, între ecoclimatul din partea de nord şi partea de sud există diferenţe apreciabile care se reflectă în cantitatea şi calitatea producţiei viti-vinicole obţinute. În ansamblul său, ecoclimatul, cu puternice influenţe est-europene, este caracterizat prin resurse heliotermice cu valori relativ mari, in timp ce resursele hidrice sunt evident mici. Resursele heliotermice superioare se conjugă, de asemenea, cu nivelurile mai mari pentru mediile multianuale privind temperaturile de la înflorit (18.5 -19,5°C), temperatura medie a lunii iulie (21,4°C), media maximelor din luna august (26,7°C) etc. Numărul zilelor fără îngheţ este în medie de 214 zile, a celor ce definesc intervalul cu temperaturi medii diurne active este de 183 zile, perioada de vegetaţie fiind de 171 zile. Iarna se înregistrează o medie a temperaturilor extreme minime de -29,1°C ajungând până la -32,5°C, la Răcăciuni. Altitudinea medie a versantilor ocupaţi de către plantaţiile viticole este de 179m. Podişul Moldovei ,pe care este amplasat în mare măsura arealul delimitat pentru indicaţia geografică “ DEALURILE MOLDOVEI”, s-a format ca urmare a prăbuşirii unei zone din vest a Podișului Podolic, în care au pătruns apele unei mări. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-RO-A1591",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-RO-A1591_sd0.txt. Summed up in English for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "tamaioasa-bucuresti",
+   "pinot-gris",
+   "feteasca-neagra",
+   "babeasca-neagra",
+   "muscat-ottonel",
+   "cabernet-sauvignon",
+   "aligote",
+   "merlot-noir",
+   "feteasca-regala",
+   "feteasca-alba",
+   "plavaie",
+   "grasa-de-cotnari",
+   "furmint",
+   "codana",
+   "donaris",
+   "francuse",
+   "portugieser-blau",
+   "arcas",
+   "babeasca-gris",
+   "chardonnay-blanc",
+   "aromat-de-iasi",
+   "rkatsiteli",
+   "kadarka-kek",
+   "riesling-weiss",
+   "welschriesling",
+   "galbena-de-odobesti",
+   "crimposie",
+   "crimposie-selectionata",
+   "golia-23549",
+   "negru-aromat",
+   "sarba"
+  ],
+  "unresolved": [
+   {
+    "name": "Sauvignon",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Traminer aromat",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Ozana",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Traminer Roz",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Unirea",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Balada",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Raluca",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Burgund Mare",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Busuioaca de Bohotin",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   }
+  ],
+  "spec_names": {
+   "tamaioasa-bucuresti": "Tamâioasă românească",
+   "pinot-gris": "Pinot gris",
+   "feteasca-neagra": "Fetească neagră",
+   "babeasca-neagra": "Băbească neagră",
+   "muscat-ottonel": "Muscat Ottonel",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "aligote": "Aligoté",
+   "merlot-noir": "Merlot",
+   "feteasca-regala": "Fetească regală",
+   "feteasca-alba": "Fetească albă",
+   "plavaie": "Plavaie",
+   "grasa-de-cotnari": "Grasa de Cotnari",
+   "furmint": "Furmint",
+   "codana": "Codana",
+   "donaris": "Donaris",
+   "francuse": "Francusa",
+   "portugieser-blau": "Portugais Bleu",
+   "arcas": "Arcas",
+   "babeasca-gris": "Babeasca Gri",
+   "chardonnay-blanc": "Chardonnay",
+   "aromat-de-iasi": "Aromat de Iasi",
+   "rkatsiteli": "Rkatiteli",
+   "kadarka-kek": "Cadarca",
+   "riesling-weiss": "Riesling de Rhin",
+   "welschriesling": "Riesling Italian",
+   "galbena-de-odobesti": "Zghihara de Husi",
+   "crimposie": "Crâmposie",
+   "crimposie-selectionata": "Crâmposie selectionata",
+   "golia-23549": "Golia",
+   "negru-aromat": "Negru Aromat",
+   "sarba": "Şarba"
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-RO-A1591",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-RO-A1591_sd0.txt."
+   }
+  ],
+  "principal": [
+   "tamaioasa-bucuresti",
+   "pinot-gris",
+   "feteasca-neagra",
+   "babeasca-neagra",
+   "muscat-ottonel",
+   "cabernet-sauvignon",
+   "aligote",
+   "merlot-noir",
+   "feteasca-regala",
+   "feteasca-alba"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-RO-A1591",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-15",
+   "tier": "official",
+   "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-RO-A1591_sd0.txt."
+  },
+  "note": "Every variety the single document names in its grape section, with its main varieties shown first. 9 names in that list could not be matched to a single variety in the atlas."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Sauvignon",
+     "Traminer aromat",
+     "Ozana",
+     "Traminer Roz",
+     "Unirea",
+     "Balada",
+     "Raluca",
+     "Burgund Mare",
+     "Busuioaca de Bohotin"
+    ],
+    "why": "The official document names it, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Vin alb: Traminer roz",
+     "Vin alb: Ozana",
+     "Vin alb: Raluca",
+     "Vin alb: Unirea",
+     "Vin roşu: Balada"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-04-28; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Vin alb: Sauvignon",
+     "Vin roşu: Pinot noir",
+     "Vin roşu: Burgund mare"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "albe, roze sau roşii",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/9604",
+   "title": "Product specification PGI-RO-A1591",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

@@ -1,0 +1,320 @@
+{
+ "id": "de-regensburger-landwein",
+ "name": {
+  "local": "Regensburger Landwein"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-DE-A1296",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1983-12-09"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-DE-A1296 — Regensburger Landwein",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4700"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "regent",
+   "blaufraenkisch",
+   "schiava-grossa",
+   "kerner",
+   "pinot-blanc",
+   "portugieser-blau",
+   "pinot-gris",
+   "silvaner-gruen",
+   "dornfelder",
+   "pinot-noir",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "domina",
+   "osteiner",
+   "hoelder",
+   "cabernet-dorsa",
+   "hibernal",
+   "chasselas-blanc",
+   "heroldrebe",
+   "helfensteiner",
+   "scheurebe",
+   "helios",
+   "hegel",
+   "neronet",
+   "bronner-17129",
+   "elbling-rot",
+   "rotberger",
+   "merlot-noir",
+   "ortega",
+   "merzling",
+   "rondo",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "sirius",
+   "cabernet-mitos",
+   "cabernet-dorio",
+   "prinzipal",
+   "kernling",
+   "muscat-ottonel",
+   "arnsburger",
+   "kanzler",
+   "deckrot",
+   "prior",
+   "palas",
+   "wuerzer",
+   "tauberschwarz",
+   "solaris",
+   "cabernet-carol",
+   "huxelrebe",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "schoenburger",
+   "auxerrois",
+   "rieslaner",
+   "dakapo",
+   "johanniter",
+   "reichensteiner",
+   "bacchus-weiss",
+   "regner",
+   "juwel",
+   "mariensteiner",
+   "zweigeltrebe-blau",
+   "ehrenbreitsteiner",
+   "morio-muskat",
+   "phoenix",
+   "acolon",
+   "elbling-weiss",
+   "muscat-a-petits-grains-blancs",
+   "saphira",
+   "ehrenfelser",
+   "staufer",
+   "faberrebe",
+   "pinot-precoce-noir",
+   "albalonga",
+   "perle",
+   "nobling",
+   "freisamer",
+   "silvaner-blau",
+   "siegerrebe",
+   "monarch",
+   "fontanara",
+   "sauvignon-blanc",
+   "orion",
+   "dunkelfelder",
+   "saint-laurent",
+   "silcher",
+   "bouvier",
+   "pinot-meunier",
+   "goldriesling",
+   "accent",
+   "allegro",
+   "blauburger",
+   "bolero",
+   "muscat-hamburg",
+   "rubinet",
+   "piroso",
+   "muscat-a-petits-grains-rouges",
+   "chasselas-rose",
+   "savagnin-rose",
+   "veltliner-fruehrot"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1296",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1296_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1296",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1296_sd0.txt."
+   }
+  ],
+  "principal": [
+   "riesling-weiss",
+   "mueller-thurgau-weiss",
+   "pinot-noir",
+   "dornfelder",
+   "silvaner-gruen",
+   "pinot-gris",
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "schiava-grossa",
+   "pinot-meunier",
+   "blaufraenkisch",
+   "regent",
+   "chasselas-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1296",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1296_sd0.txt."
+  },
+  "spec_names": {
+   "chasselas-blanc": "Gutedel",
+   "regent": "Regent",
+   "blaufraenkisch": "Blauer Limberger",
+   "pinot-meunier": "Schwarzriesling",
+   "schiava-grossa": "Blauer Trollinger",
+   "kerner": "Kerner",
+   "portugieser-blau": "Blauer Portugieser",
+   "dornfelder": "Dornfelder",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "riesling-weiss": "Weißer Riesling",
+   "muscat-a-petits-grains-rouges": "Roter Muskateller",
+   "chasselas-rose": "Roter Gutedel",
+   "savagnin-rose": "Roter Traminer",
+   "veltliner-fruehrot": "Früher Roter Malvasier",
+   "pinot-blanc": "Weißer Burgunder",
+   "pinot-gris": "Ruländer",
+   "silvaner-gruen": "Grüner Silvaner",
+   "pinot-noir": "Blauer Spätburgunder"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-regensburger-landwein.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   12.04403,
+   48.91149
+  ],
+  "bbox": [
+   8.98016,
+   47.27011,
+   13.83951,
+   50.56292
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (DE2 Bayern). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1296",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1296_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wine must hold at least 8.5% alcohol. Natural alcohol must be at least 5.9%, which is 50° Oechsle in the must. If the wine is enriched, total alcohol may reach 11.5% in whites and 12% in reds. Without enrichment the limit is 15% for all wines.\n\nThe sugar may not go above the limit for medium dry. Total acidity is at least 3.5 g/L. Volatile acidity is at most 18 milliequivalents per litre in whites and rosés, and 20 in reds.",
+   "original": "Analysemerkmale: 2.1 Analytisch Nachfolgend aufgeführte Analysewerte sind verbindlich vorgegebene Werte, die bei den angegebenen Weinsorten erreicht werden müssen bzw. dürfen, um die Bezeichnung Regensburger Landwein verwenden zu dürfen: 2.1.1 Vorhandener Alkoholgehalt mind. 8,5 % vol 2.1.2 Natürlicher Alkoholgehalt mind. 5,9 % vol / 50 °Oe 2.1.3 Gesamtalkoholgehalt weiße Weine, nach Anreicherung max. 11,5 % vol rote Weine, nach Anreicherung max. 12 % vol alle Weine, ohne Anreicherung max. 15 % vol 2.1.4 Gesamtzuckergehalt Der Zuckergehalt darf bei einem unter der Bezeichnung „Regensburger Landwein“ in Verkehr gebrachten Wein nicht den für die Angabe „halbtrocken“ (gemäß Anhang XIV Teil B der VO (EG) Nr. 607/2009) höchstzulässigen Wert übersteigen. 2.1.5 Gesamtsäure mindestens 3,5 g/l 2.1.6 Gehalte an flüchtiger Säure: Weißwein und Roséwein ≤ 18 Milliäquivalent je Liter Rotwein ≤ 20 Milliäquivalent je Liter 2.1.7 Gesamtschwefeldioxidgehalt Rotwein max. 150 mg/l Weißwein und Roséwein max. 200 mg/l Bei Weinen, die einen als Summe aus Glucose und Fructose berechneten Zuckergehalt von 5 g/l oder mehr haben: Rotwein max. 200 mg/l Weißwein und Roséwein max. 250 mg/l Die angegebenen Höchstwerte können entsprechend Anhang I B Abschnitt A Nr. 4 VO (EG) 607/2009 für Jahrgänge mit ungünstigen Witterungsverhältnissen um höchstens 50 mg/l erhöht werden. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1296",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1296_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The vineyards lie in and around the city of Regensburg, almost all on slopes above the Danube, with gradients of up to 60%.\n\nThe area falls into two parts, which meet at the Tegernheim gorge. A third of the vineyards is west of it, on Jura limestone. The soils there are rather heavy, rich in lime and hold water well. Two thirds are east of it, at Tegernheim, Bach, Kruckenberg and Wörth. There, coarse soils from granite and gneiss are poor in lime and nutrients and hold little water.\n\nThe land warms up fast in spring. Regensburg lies at 339 metres and averages 8 °C. Many days of Föhn wind bring a fairly high 1,646 hours of sun a year. Influence from Bohemia and the Pannonian plain brings runs of fine days, but also cool nights and hard winter frost.\n\nOver the last 25 years, warmer weather has moved flowering and harvest clearly forward and raised the sugar in the grapes. Late grapes now ripen here too.\n\nMost wines are fermented dry. The Jura tends to give fuller wines with moderate acidity. Granite and gneiss give fine, mineral wines with good acidity. The whites are clearly fruity.",
+   "original": "Angaben zum geografischen Gebiet Der Regensburger Landwein wächst innerhalb der bayerischen Weinbaugebiete im Raum der Stadt und des Landkreises Regensburg. 7.1: Geologie: Das Gebiet ist hinsichtlich der geologischen Verhältnisse zweigeteilt. Bei der Tegernheimer Schlucht (östlich von Regensburg) treffen Jura und Urgestein aufeinander. Ein Drittel der Rebflächen liegt westlich der Tegernheimer Schlucht (zum Großteil in der Stadt Regensburg, Ortsteil Winzer) im Gebiet des Oberpfälzer Jura. Auf sehr durchlässigem Kalkgestein finden sich hier eher schwere Böden (Rendzinen) mit guter Kalkversorgung, die meist nährstoffreich und gut wasserhaltend sind. Östlich der Tegernheimer Schlucht (zwei Drittel des Gebietes, Weinbaugemeinden Tegernheim, Bach a.d. Donau, Kruckenberg und Stadt Wörth a.d. Donau) sind dagegen grobkörnige, grusige Bodenbildungen aus Urgestein (Granit-und Gneisverwitterung) vorherrschend, meist Braunerden mit geringer natürlicher Kalk-und Nährstoffversorgung sowie niedriger Wasserkapazität. 7.2: Topografie: Die Rebflächen liegen nahezu ausschließlich an den Hängen des Jura bzw. des Vorderen Bayerischen Waldes zur Donau hin. Die Hangneigung beträgt bis zu 60 %. 7.3: Klima: Typisch für Regensburg ist die rasche Frühjahrserwärmung. Bedingt durch die Höhenlage (Regensburg 339 m ü.M.) liegt die Jahresdurchschnittstemperatur bei 8°C, die zahlreichen Föhntage sorgen dafür, dass die Zahl der Sonnenscheinstunden mit durchschnittlich 1.646 pro Jahr recht hoch ist. Die Niederschläge liegen im moderaten Bereich. Das örtliche Kleinklima wird durch die Steillagen begünstigt. Böhmische und pannonische Klimaeinflüsse bringen eine Serie von schönen Tagen, aber auch kühle Nächte und kräftige Winterfröste. Die Klimaerwärmung der letzten 25 Jahre brachte (messbar) eine deutliche Vorverlagerung der Rebenblüte und der Erntetermine bei gleichzeitiger Erhöhung der Mostgewichte. Damit sind auch spätreifende Rebsorten im Gebiet anbauwürdig. Angaben zum Erzeugnis: a) Beschreibung der Kategorie Im Gebiet des Regensburger Landweins „Wein“ werden Weißweine, Rotweine, Blanc de noirs, Rotling sowie Roséweine erzeugt. Charakteristische Eigenschaften des Regensburger Landweins: Die Weine aus dem Landweingebiet Regensburg sind in der Regel durchgegorene Weine mit kleinen regionalen Unterschieden. In der Tendenz wachsen im Jura eher gehaltvolle Weine mit moderater Säure, während das Gebiet des Urgesteins feingliedrige, mineralisch geprägte Weine mit guter Säurestruktur hervor bringt. Die Weißweine zeichnen sich durch deutliche Fruchtausprägung aus. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1296",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1296_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Regensburger Federweißer"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1983-12-09; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Weißwein und Roséwein | Rotwein",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1296",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

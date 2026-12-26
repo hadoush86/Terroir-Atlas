@@ -1,0 +1,306 @@
+{
+ "id": "fr-vicomte-d-aumelas",
+ "name": {
+  "local": "Vicomté d'Aumelas"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1107",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1107 — Vicomté d'Aumelas",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3043"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "villard-noir",
+   "muscat-a-petits-grains-rouges",
+   "danlas",
+   "muscadelle",
+   "cot",
+   "mueller-thurgau-weiss",
+   "vermentino",
+   "villard-blanc",
+   "bourboulenc",
+   "couderc-noir",
+   "counoise",
+   "monastrell",
+   "negrette",
+   "sangiovese",
+   "viognier",
+   "muscat-hamburg",
+   "muscat-a-petits-grains-roses",
+   "muscardin",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "chasselas-rose",
+   "sciaccarello",
+   "aramon-blanc",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chasan",
+   "altesse",
+   "garnacha-tinta",
+   "alphonse-lavallee",
+   "chambourcin",
+   "chenanson",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "chasselas-blanc",
+   "rayon-d-or",
+   "carmenere",
+   "landal",
+   "ravat-blanc",
+   "terret-blanc",
+   "servant",
+   "terret-gris",
+   "aramon-gris",
+   "terret-noir",
+   "aranel",
+   "aramon-noir",
+   "jurancon-blanc",
+   "garnacha-roja",
+   "sauvignon-gris",
+   "gamay-noir",
+   "fer",
+   "gewuerztraminer",
+   "rubilande",
+   "sauvignon-blanc",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "savagnin-rose",
+   "clairette-rose",
+   "clarin",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "roussanne",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "semillon",
+   "cabernet-franc",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "piquepoul-noir",
+   "marselan",
+   "marsanne",
+   "egiodola",
+   "verdot-petit",
+   "graciano",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mauzac-blanc",
+   "pinot-meunier",
+   "caladoc",
+   "auxerrois",
+   "tempranillo-tinto",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "viura",
+   "garnacha-peluda",
+   "marechal-foch",
+   "baco-blanc",
+   "carignan-noir",
+   "portan",
+   "alvarinho",
+   "verdelho-branco",
+   "aspiran-blanc",
+   "aspiran-noir",
+   "parellada",
+   "gamay-teinturier-de-chaudenay",
+   "cardinal",
+   "seyval-blanc",
+   "palomino-fino",
+   "arvine-petite"
+  ],
+  "unresolved": [
+   {
+    "name": "Valerien",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Lival",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Picardan",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1107",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1107_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1107",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1107_sd0.txt."
+  },
+  "spec_names": {
+   "seyval-blanc": "Seyval",
+   "palomino-fino": "Listan",
+   "arvine-petite": "Arvine"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-vicomte-d-aumelas.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   3.38915,
+   43.59094
+  ],
+  "bbox": [
+   2.53992,
+   43.2128,
+   4.19445,
+   43.97157
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR813 Hérault). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1107",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1107_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Vicomté d'Aumelas covers still red, rosé and white wines, with at least 9% actual alcohol. Limits for total alcohol, total acidity, volatile acidity and sulphur dioxide are those of EU law.\n\nThe wines reflect the middle valley of the Hérault, where the river evens out the temperature. Reds are generally built on fruit and elegance, with very fine tannins. Whites and rosés are pleasantly fresh, with floral or fruity notes.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Vicomté d’Aumelas» est réservée aux vins tranquilles, rouges, rosés, blancs. Les vins bénéficiant de l’indication géographique protégée « Vicomté d’Aumelas» présentent un titre alcoométrique volumique acquis minimum de 9%. Les teneurs (minimum ou maximum) en titre alcoométrique volumique total, acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins sont le reflet de l’environnement particulier de la moyenne vallée de l’Hérault ou le fleuve joue un rôle important de régulateur thermique. Les vins rouges sont généralement construits sur le fruit et l’élégance avec des tanins d’une grande finesse. Les vins blancs et rosés sont accompagnés par une agréable fraicheur et des notes florales ou fruitées.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1107",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1107_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The area is in the heart of Languedoc, between Montpellier and Béziers and north of Sète, on small hills against the north side of the Aumelas plateau. Vines come down in steps to the west from limestone scrubland.\n\nSoils are on limestone rubble and marl. Lower down they are on the varied deposits of the Hérault valley. They run from fertile river soils to the sand and pebbles of old terraces and the limestone slopes. With the local climates, they suit many grapes.\n\nThe climate is strictly Mediterranean, with a very dry summer. The whole area is within the middle valley of the Hérault, which gives it one landscape.\n\nVines have grown here since Roman times. In the Middle Ages wine was on the tables of nobles and townspeople and in the taverns. The abbeys of Aniane and Saint-Guilhem-le-Désert kept up the vineyard and enlarged it.\n\nIn the 10th century the Guilhem family of Montpellier took the Vicomté. They had ties to the crowns of England and Holland, and sent its wines all over northern Europe. Nobles took a quarter of the harvest from their land. A record of 4 November 1121 shows Guillaume d'Aumelas granting lands with vines and fields as far as the Hérault.",
+   "original": "Informations détaillées sur la zone géographique: Au cœur du Languedoc, entre Montpellier et Béziers et au nord de Sète, le vignoble de la Vicomté d’Aumelas s’étend sur une petite région de collines adossées au flanc nord du plateau d’Aumelas. Descendant des garrigues calcaires d’Aumelas, le vignoble est installé en gradins décroissants vers l’ouest, sur des sols formés sur cailloutis calcaires et marno calcaires des ères secondaires et tertiaires, et pour la partie basse, sur les dépôts variés apportés dans la vallée de l’Hérault. L’ensemble de ces groupes de sols couvre un large domaine d’aptitudes viticoles, des sols fertiles d’alluvions et colluvions récentes aux sols sablo-caillouteux des terrasses alluviales anciennes et aux coteaux calcaires. Les différents types de sols, associés aux bioclimats locaux, constituent autant de potentialités viticoles aptes à favoriser l’implantation de nombreux cépages. Le climat est de type méditerranéen strict, avec un creux pluviométrique estival très marqué. Cette « unité » dans la diversité du territoire de la Vicomté d’Aumelas est renforcée par l’aspect paysager de l’aire de production, intégralement incluse dans la zone dite de la Moyenne Vallée de l’Hérault. Informations détaillées sur le produit: Les vins de l’IGP Vicomté d’Aumelas sont issus d’une aire de production qui s’inscrit depuis des siècles dans la tradition viticole. La vocation viticole de ce territoire, reconnue dès l’époque romaine, se trouve confirmée au Moyen Age. Le vin est sur la table des nobles et bourgeois, il atteint le peuple dans les tavernes et est célébré par les trouvères. Au Moyen Age, les communautés religieuses voisines, abbayes d’Aniane et de Saint Guilhem le Désert, préservent et développent le vignoble. Au 10ème siècle, la dynastie des Guilhem de Montpellier s’empare de la Vicomté d’Aumelas ; les Guilhem, liés aux couronnes d’Angleterre et de Hollande, exportent alors les vins de la Vicomté dans toute l’Europe du nord. Comme le précise le professeur Galtier, La Vicomté d’Aumelas possède à cette époque des vignes. Les nobles prélèvent sur leur fief le quart de la récolte, l’article 547 du Folio 178v° est significatif de cette tendance : il nous indique que le 4 Novembre 1121 Guillaume d’AUMELAS confirme l’inféodation à Bertrand de L’ESTANG des terres qu’il possède avec vignes et champs jusqu’à l’Hérault. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1107",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1107_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Valerien",
+     "Lival"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Picardan"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1978-03-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles, rouges, rosés, blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1107",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

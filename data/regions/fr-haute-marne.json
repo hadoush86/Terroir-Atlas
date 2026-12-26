@@ -1,0 +1,206 @@
+{
+ "id": "fr-haute-marne",
+ "name": {
+  "local": "Haute-Marne"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1150",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1150 — Haute-Marne",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1802"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "viognier",
+   "muscat-a-petits-grains-roses",
+   "muscat-ottonel",
+   "muscat-a-petits-grains-blancs",
+   "chardonnay-blanc",
+   "aligote",
+   "arbane",
+   "gamay-noir",
+   "gewuerztraminer",
+   "syrah",
+   "merlot-noir",
+   "pinot-noir",
+   "meslier-petit",
+   "pinot-gris",
+   "pinot-blanc",
+   "pinot-meunier",
+   "auxerrois",
+   "gamaret"
+  ],
+  "unresolved": [
+   {
+    "name": "Muscat Cendré",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1150",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1150_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1150",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1150_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-haute-marne.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   5.25723,
+   48.13591
+  ],
+  "bbox": [
+   4.62683,
+   47.57695,
+   5.89058,
+   48.6893
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR214 Haute-Marne). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1150",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1150_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Haute-Marne covers still and quality sparkling wines, red, rosé or white. Still wines have at least 9% actual alcohol for reds and rosés and 9.5% for whites. All other limits, for still and for sparkling wines, are those of EU law.\n\nReds are garnet. The nose shows sour cherry and light spice, and, by grape and ageing, cooked fruit, liquorice and vanilla. Firm, silky tannins are balanced by liveliness. Rosés are salmon-coloured, full of fresh fruit and very easy to enjoy. Whites are pale gold with green glints.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Haute-Marne » est réservée aux vins tranquilles rouges, rosés ou blancs, et aux vins mousseux de qualité, rouges, rosés ou blancs. Les vins tranquilles présentent un titre alcoométrique volumique acquis minimum de 9 % vol. pour les vins rouges et rosés et de 9,5 % vol. pour les vins blancs. Pour les vins tranquilles, les teneurs (minimum ou maximum) en acidité totale, acidité volatile, anhydride sulfureux total, le titre alcoométrique volumique total, sont fixés par la règlementation communautaire. Pour les vins mousseux de qualité, les teneurs (minimum ou maximum) en acidité totale, acidité volatile, anhydride sulfureux total, anhydride carbonique, les titres alcoométriques volumiques acquis et total, sont fixés par la règlementation communautaire. Caractéristiques organoleptiques Les vins rouges sont caractérisés par une robe rouge grenat. Le nez développe des notes griottées à légèrement épicées. Selon les cépages et les périodes d’élevage, des arômes de fruits cuits et macérés, de réglisse et de vanille pourront s’exprimer. Les tanins fermes et soyeux s’équilibrent avec une vivacité contribuant à une bonne persistance aromatique. Les vins rosés offrent une robe saumonée et des arômes de fruits frais. Ils sont très friands en bouche. Les vins blancs sont caractérisés par une robe d’or pâle à reflets verts. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1150",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1150_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is the whole department, in the east of the Paris basin. The watershed between the Channel, the North Sea and the Mediterranean crosses it. The Aube and the Marne rise on the plateau of Langres, and the Meuse in the south-east.\n\nThe land is a set of curved ridges called “cuestas”. The oldest rock, Triassic clay, sandstone and dolomite, is in the south-east, then comes Lower Jurassic clay in the Bassigny. The limestone plateau of Langres stands above, over 500 m. North-west of it, hard limestone ridges and softer clay, marl and sand take turns. Most of the region is hilly limestone country, with wetter, gentler land in the north and acid soils in the far south-east.\n\nRain is spread over the year, and the average is 10.5°C. Swings over the year are fairly wide, and summers are warm, damp and often stormy. The best-known vineyards are where rain is a little lower, at most 800 mm. Vines grow on limestone or marl slopes, sometimes clay, that mostly face south.",
+   "original": "Informations détaillées sur la zone géographique: La zone géographique est située à l’est du Bassin parisien et correspond à l’ensemble du département de la Haute-Marne. Elle est traversée par la ligne de partage des eaux entre Manche, mer du Nord et méditerranée. L’Aube et la Marne, affluentes de la Seine, prennent leur source sur le plateau de Langres au sud de la zone et coulent vers la Manche. La Meuse prend sa source au sud-est de la zone et s’écoule vers le nord en direction de la mer du Nord. Seule l’extrémité sud de la zone est tournée vers le sud et le bassin de la Saône. Les substrats sont de nature sédimentaire. La zone géographique est traversée par plusieurs reliefs concentriques typiques du bassin parisien, les « cuestas ». Les terrains les plus anciens se trouvent au sud-est, à proximité du massif vosgien. Ce sont des formations argilo-gréseuses et dolomitiques du Trias. Ces formations sont bordées au nord-ouest par les formations argileuses du Lias, dans la région du Bassigny. L’ensemble est dominé par le plateau de Langres, important massif calcaire formant la ligne de partage des eaux entre manche et méditerranée, d’altitude dépassant les 500 mètres. En remontant en direction du nord-ouest, l’on traverse successivement les diverses cuestas du Jurassique et de la base du Crétacé, formées par l’alternance de couches dures calcaires, restées en relief, et de niveau plus tendres et érodés, argiles, marnes (calcaires argileux), sables. L’ensemble de la région est fortement vallonné, sur des substrats à dominante calcaire du Jurassique, à l’exception du nord, où les argiles et sables crétacés génèrent une topographie plus douce et des milieux humides, et de l’extrême sud-est, où les formations liasiques et triasiques argilo-gréseuses donnent des terrains acides, avec un relief vigoureux. La région, septentrionale, bénéficie d’un climat océanique frais, marqué par des influences continentales. Les précipitations annuelles sont bien réparties sur l'année. La température moyenne annuelle est de 10,5 °C. La nuance continentale se marque par une assez forte amplitude des températures annuelles et des étés chauds et humides, souvent orageux. Les vignobles les plus réputés sont situés dans des secteurs où les précipitations annuelles sont un peu plus faibles que dans le reste du département et ne dépassent pas les 800 millimètres. Les vignes sont situées sur des coteaux calcaires ou marneux, parfois argileux orientés en général au Sud. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1150",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1150_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Muscat Cendré"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Haute-Marne vin mousseux de qualité"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Quality sparkling wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles rouges, rosés ou blancs, et aux vins mousseux de qualité, rouges, rosés ou blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1150",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

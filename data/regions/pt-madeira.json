@@ -1,0 +1,312 @@
+{
+ "id": "pt-madeira",
+ "name": {
+  "local": "Madeira",
+  "alt": [
+   "Vinho da Madeira",
+   "Madère",
+   "Vin de Madère",
+   "Madera",
+   "Madeira Wein",
+   "Madeira Wine",
+   "Vino di Madera",
+   "Madeira Wijn"
+  ]
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A0038",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Madeira.pdf",
+     "title": "Caderno de Especificações DO “Madeira” (rule book, file of February 2026)",
+     "publisher": "Instituto da Vinha e do Vinho (IVV)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The rule book lists laws on Madeira wine from 1913 onwards, but does not say which one first protected the name."
+  },
+  "governing_body": "Instituto do Vinho, do Bordado e do Artesanato da Madeira (IVBAM)",
+  "eu_protection_date": "1991-12-24",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A0038 — Madeira / Vinho da Madeira / Madère / Vin de Madère / Madera / Madeira Wein / Madeira Wine / Vino di Madera / Madeira Wijn",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7659"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-madeira.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -16.98168,
+   32.7517
+  ],
+  "bbox": [
+   -17.26579,
+   30.02949,
+   -15.85512,
+   33.12803
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "caracol",
+   "complexa",
+   "deliciosa",
+   "folgasao",
+   "malvasia-branca-de-sao-jorge",
+   "malvasia-candida",
+   "malvasia-di-sardegna-rosada",
+   "malvasia-fina",
+   "muscat-of-alexandria",
+   "rio-grande",
+   "sercial",
+   "triunfo",
+   "valveirinho",
+   "verdelho-branco",
+   "verdelho-tinto",
+   "trousseau-noir",
+   "mollar-cano"
+  ],
+  "unresolved": [
+   {
+    "name": "Listrão R",
+    "why": "ambiguous homonym in VIVC: LISTAN PRIETO (6860); LISTRAO ROXO (17248)"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "caracol": "Caracol",
+   "complexa": "Complexa",
+   "deliciosa": "Deliciosa",
+   "folgasao": "Folgasão",
+   "malvasia-candida": "Malvasia Cândida",
+   "malvasia-di-sardegna-rosada": "Malvasia Cândida Roxa",
+   "malvasia-branca-de-sao-jorge": "Malvasia de São Jorge",
+   "malvasia-fina": "Malvasia Fina",
+   "muscat-of-alexandria": "Moscatel Graúdo",
+   "rio-grande": "Rio Grande",
+   "sercial": "Sercial",
+   "triunfo": "Triunfo",
+   "valveirinho": "Valveirinho",
+   "verdelho-branco": "Verdelho",
+   "verdelho-tinto": "Verdelho Tinto",
+   "trousseau-noir": "Bastardo",
+   "mollar-cano": "Tinta Negra"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-PT-A0038",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-PT-A0038_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80,
+   "ageing": [
+    {
+     "term": "Canteiro",
+     "rule": "Fortified, then at least 2 years in wood; on sale 36 months after the last fortification at the earliest"
+    },
+    {
+     "term": "Estufagem",
+     "rule": "Fortified, then heated to no more than 50 °C for at least 90 days; on sale 12 months later at the earliest, and never before 31 October of the second year after the harvest"
+    }
+   ],
+   "note": "Grape spirit of at least 96% vol is added during or after fermentation. The juice needs at least 9% natural alcohol."
+  },
+  "sources": [
+   {
+    "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Madeira.pdf",
+    "title": "Caderno de Especificações DO “Madeira” (rule book, file of February 2026)",
+    "publisher": "Instituto da Vinha e do Vinho (IVV)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Madeira is a fortified wine. The label tells how sweet it is, measured in degrees Baumé: extra dry up to 0.5; dry (Sercial) under 1.5; medium dry (Verdelho) and Rainwater 1 to 2.5; medium sweet (Boal) 2.5 to 3.5; sweet (Malvasia) above 3.5. Actual alcohol lies between 17 and 22% vol and total alcohol is at least 17.5%. With special permission a wine may be shipped with 15.5% vol.\n\nWines under five years old may be extra dry, dry, medium dry, medium sweet or sweet. The drier ones are clear and bright, from very pale to topaz and golden. The sweeter ones run from topaz to dark amber. They typically smell of nuts and dried fruit, and of wood.",
+   "original": "O «Vinho da Madeira» é um vinho licoroso […]. Baumé: Extra-seco até 0,5; Seco/Sercial inferior a 1,5; Meio-seco/Verdelho e Rainwater 1 a 2,5; Meio-doce/Boal 2,5 a 3,5; Doce/Malvasia superior a 3,5. Título alcoométrico volúmico adquirido (% vol.): 17 a 22; total: 17,5. […] A título excepcional, mediante autorização do IVBAM, I.P., poderá admitir-se a expedição/exportação do Vinho da Madeira com um título alcoométrico volúmico adquirido mínimo de 15,5 % vol. […] VINHO COM IDADE INFERIOR A CINCO ANOS: Pode apresentar-se nos seguintes tipos: extra-seco; seco; meio-seco; meio-doce e doce. Fase visual: enquanto os vinhos extra-seco, seco e meio-seco apresentam-se límpidos e brilhantes, com uma cor entre o muito pálido, pálido, topázio e dourado, os vinhos meio-doce e doce apresentam-se límpidos e com uma cor entre o topázio, dourado, meio escuro e escuro ou âmbar. Fase olfactiva: possuem notas típicas a frutos secos e madeira.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Madeira.pdf",
+     "title": "Caderno de Especificações DO “Madeira” (rule book, file of February 2026)",
+     "publisher": "Instituto da Vinha e do Vinho (IVV)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Small terraces called “poios” mark the landscape. People built them against the steep slopes so that the land could be farmed. The soils come mostly from basalt and are acid. This gives grapes and wines the high acidity that is typical of Madeira and explains its famous long life. Temperatures vary little during the growing season and are usually mild while the grapes ripen.\n\nMadeira is a unique fortified wine known all over the world. It comes from the mix of grapes, soil, climate and a way of making wine that rests on fortifying and ageing. There are many kinds: they differ in the way they are aged (canteiro or estufagem), in age and in sweetness.\n\nFarmland is scarce, so growers often add organic matter to the soil. The plots are tiny and steep, and almost all work is done by hand. Height and direction give each plot a climate of its own. Vines are trained on pergolas (latada), on wires or close to the ground.",
+   "original": "Vinho Madeira Elementos relativos à área geográfica: Um dos factores humanos que mais marca a paisagem vitícola e os vinhos aí produzidos são os “poios” (socalcos construídos de forma a contrariar o declive acentuado das nossas encostas e a permitir a sua utilização agrícola). Os solos predominantemente de origem basáltica com pH baixo estão na origem de mostos e vinhos com elevada acidez, que tão caracteristicamente marcam os «Madeira» e lhes proporcionam a sua tão conhecida longevidade. As amplitudes térmicas são baixas durante todo o ciclo vegetativo e as temperaturas durante a maturação são normalmente amenas. Dados sobre o produto: O Vinho da Madeira é um vinho que se enquadra na categoria de vinhos licorosos, possuidor de uma qualidade mundialmente reconhecida, único, ancestral e com características muito especiais resultantes de uma perfeita combinação entre algumas variedades de uvas, o solo onde são cultivadas, o clima e o processo de produção que tem na fortificação e no envelhecimento, as suas pedras chave. Estas particularidades traduzem-se numa grande diversidade de vinhos, nomeadamente quanto ao processo de produção – Canteiro ou Estufagem –, período de envelhecimento, grau de doçura e idades, o que justifica a riqueza de menções tradicionais que podem ser utilizadas na rotulagem do Vinho da Madeira Nexo causal: Numa área agrícola escassa, a pressão sobre a terra é grande sendo comum a introdução de matéria orgânica aos solos, pelo que estes apresentam, normalmente, valores elevados deste parâmetro. A pequena dimensão das parcelas aliada à orografia dos terrenos resulta na impossibilidade, quase generalizada, de recurso à mecanização, pelo que a maioria das práticas agrícolas se efectuam com recurso à mão-de-obra (vindimas, podas, intervenções em verde, controlo fitossanitário, etc.). A altitude e a exposição das parcelas dão origem à formação de microclimas que marcam fortemente a produção das uvas que dão origem ao Vinho da Madeira. A forma de condução da videira é uma escolha do Homem que tenta adaptar a vinha ao meio ambiente em que está inserida e ao tipo de produção que pretende. Neste âmbito, os sistemas de condução mais utilizados para a produção de «Vinho da Madeira» são a latada (pérgola), espaldeira e vinha no chão. Os factores naturais aliados aos factores humanos promovem características únicas e uma maior produtividade das vinhas sem perda de qualidade dos mostos para «Vinho da Madeira».",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A0038",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A0038_sd0.txt. Translated for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Listrão R"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vinho com idade inferior a cinco anos",
+     "Rainwater",
+     "Solera",
+     "Cinco anos",
+     "Dez anos",
+     "Quinze anos",
+     "Vinte, trinta ou mais de quarenta anos",
+     "Malvasia",
+     "Garrafeira ou Frasqueira",
+     "Colheita"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Malvasia: Malvasia"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Boal: Boal",
+     "Terrantez: Terrantez"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Madeira was long exported to England, France, Flanders and the United States, where leading families in Boston, New York and Philadelphia competed for the best lots. In England it rivalled Port at court. The island set up its own wine institute in 1979; since 2006 it has been part of IVBAM, which also looks after embroidery and crafts.",
+  "key_dates": [
+   {
+    "year": 1979,
+    "event": "The Madeira Wine Institute is created"
+   },
+   {
+    "year": 2006,
+    "event": "It becomes part of IVBAM"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.winesofportugal.com/en/discover-portugal/wine-regions/madeira/",
+    "title": "Madeira (wine region)",
+    "publisher": "Wines of Portugal (ViniPortugal)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://ivbam.madeira.gov.pt/historico",
+    "title": "Histórico",
+    "publisher": "Instituto do Vinho, do Bordado e do Artesanato da Madeira (IVBAM)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

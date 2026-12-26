@@ -1,0 +1,244 @@
+{
+ "id": "it-pompeiano",
+ "name": {
+  "local": "Pompeiano"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0262",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0262 — Pompeiano",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5381"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "bombino-bianco",
+   "biancolella",
+   "barbera-nera",
+   "ragusano",
+   "ancellotta",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "forastera",
+   "fiano",
+   "guarnaccia",
+   "greco-nero",
+   "catalanesca",
+   "sciascinoso",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "sangiovese",
+   "san-lunardo",
+   "lagorthi",
+   "trebbiano-toscano",
+   "primitivo",
+   "pinot-noir",
+   "piedirosso",
+   "coda-di-volpe-bianca"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0262",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0262_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0262",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0262_sd0.txt."
+   }
+  ],
+  "principal": [
+   "cabernet-sauvignon",
+   "bombino-bianco",
+   "biancolella",
+   "barbera-nera",
+   "ragusano",
+   "ancellotta",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "forastera",
+   "fiano",
+   "falanghina-flegrea",
+   "guarnaccia",
+   "greco-nero",
+   "trebbiano-toscano",
+   "coda-di-volpe-bianca",
+   "catalanesca",
+   "sciascinoso",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "sangiovese",
+   "san-lunardo",
+   "lagorthi",
+   "primitivo",
+   "pinot-noir",
+   "piedirosso"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0262",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0262_sd0.txt."
+  },
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "bombino-bianco": "Bombino Bianco",
+   "biancolella": "Biancolella",
+   "barbera-nera": "Barbera",
+   "ragusano": "Asprinio Bianco",
+   "ancellotta": "Ancellotta",
+   "aleatico": "Aleatico",
+   "aglianicone": "Aglianicone",
+   "aglianico": "Aglianico",
+   "forastera": "Forastera",
+   "fiano": "Fiano",
+   "falanghina-flegrea": "Falanghina",
+   "guarnaccia": "Guarnaccia",
+   "greco-nero": "Greco Nero",
+   "trebbiano-toscano": "Greco Bianco",
+   "coda-di-volpe-bianca": "Coda di Volpe",
+   "catalanesca": "Catalanesca",
+   "sciascinoso": "Olivella Nera",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "montonico-bianco": "Montonico Bianco",
+   "montepulciano": "Montepulciano",
+   "merlot-noir": "Merlot",
+   "sangiovese": "Sangiovese",
+   "san-lunardo": "S. Lunardo",
+   "lagorthi": "Verdeca",
+   "primitivo": "Primitivo",
+   "pinot-noir": "Pinot Nero",
+   "piedirosso": "Piedirosso"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-pompeiano.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   14.46505,
+   40.79553
+  ],
+  "bbox": [
+   13.85252,
+   40.5377,
+   14.67229,
+   41.01746
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF33 Napoli). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0262",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0262_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The white, also with a named grape, lightly sparkling, medium-sweet or Passito, is straw yellow, light to deep. The nose is floral and fruity, and the taste dry and balanced. The Passito has the colour of its grape, an intense, fruity, floral nose and a medium-sweet or sweet, harmonious taste. Total alcohol is at least 10%, or 15% for the Passito. Total acidity is at least 4.5 g/L. Dry extract without sugar is at least 14 g/L, or 18 g/L for the Passito.\n\nThe red, also with a named grape, lightly sparkling, medium-sweet, Passito or Novello, is ruby, light to deep. The nose is floral and fruity, and the taste dry and balanced. The red Passito has the colour of its grape, an intense, fruity, floral nose and a medium-sweet or sweet, harmonious taste. Total alcohol is at least 10.5%, 15% for the Passito and 11% for the Novello. Total acidity is at least 5 g/L, or 4.5 g/L for the Passito. Dry extract without sugar is at least 18 g/L.",
+   "original": "\"Pompeiano\" Bianco, Bianco (con vitigno), Frizzante, Amabile, Passito Breve descrizione testuale colore: giallo paglierino più o meno intenso;odore: floreale, fruttato; sapore: secco, equilibrato.Per il passito: colore caratteristico del vitigno di provenienza, odore intenso, fruttato, floreale;sapore amabile o dolce armonico. Titolo alcolometrico volume totale minimo: 10,00% vol; Per il passito 15% vol. Acidità totale minima: 4,5 g/l; Estratto non riduttore minimo: 14,0 g/l. Per il passito 18g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): \"Pompeiano\" Rosso, Rosso (con vitigno), Frizzante, Amabile, Passito, Novello Breve descrizione testuale colore: rosso rubino più o meno intenso;odore: floreale, fruttato; sapore: secco, equilibrato. Per il passito rosso colore: caratteristico del vitigno di provenienza;odore: intenso, fruttato, floreale; sapore: amabile o dolce armonico Titolo alcolometrico volumico totale minimo: 10,50% vol; Passito 15% vol. Novello 11% vol. Acidità totale minima: 5,0 g/l; Passito 4,5 g/l. Estratto non riduttore minimo: 18,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0262",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0262_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "At the time of the historic eruption of Vesuvius, the text says, Martial wrote that Bacchus loved these hills more than his native hills of Nysa.\n\nCurzio Malaparte, in “La Pelle”, invites readers to taste the wines of Naples, with the mysterious colour of hellfire and the taste of lava and of the ash that buried Pompeii and Herculaneum. Fragments of ash and rock from the volcano covered the land from Sorrento to the north of Naples.",
+   "original": "Pompeiano Durante l’eruzione storica del Vesuvio già Marziale scriveva “ Bacco amò queste colline più native colline di Nasa”. Anche Curzio Malaparte ne “La Pelle”invita a degustare i vini napoletani dal colore misterioso del fuoco infernale, il sapore della lava, della cenere che seppellirono Pompei ed Ercolano e i suoi lapilli invasarono i terreni sorrentino fino a nord di Napoli.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0262",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0262_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

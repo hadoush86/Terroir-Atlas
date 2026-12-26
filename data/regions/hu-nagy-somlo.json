@@ -1,0 +1,302 @@
+{
+ "id": "hu-nagy-somlo",
+ "name": {
+  "local": "Nagy-Somló",
+  "alt": [
+   "Nagy-Somlói"
+  ]
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HU-A1501",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1501 — Nagy-Somló / Nagy-Somlói",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5798"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-nagy-somlo.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   17.14167,
+   47.23818
+  ],
+  "bbox": [
+   17.05891,
+   47.07968,
+   17.46942,
+   47.281
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "cserszegi-fueszeres",
+   "feteasca-regala",
+   "harslevelue",
+   "irsai-oliver",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "pinot-blanc",
+   "pinot-gris",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "welschriesling",
+   "zenit"
+  ],
+  "unresolved": [
+   {
+    "name": "Leányka",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 3 names in that list could not be matched to a variety in the atlas: Cabernet sauv., Korona, Rozália.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-HU-A1501",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1501_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "cserszegi-fueszeres": "Cserszegi Füszeres",
+   "harslevelue": "Hárslevelü",
+   "irsai-oliver": "Irsai Oliver",
+   "feteasca-regala": "Királyleányka",
+   "welschriesling": "Olasz Rizling",
+   "muscat-ottonel": "Ottonel Muskotály",
+   "pinot-blanc": "Pinot Blanc",
+   "riesling-weiss": "Rajnai Rizling",
+   "sauvignon-blanc": "Sauvignon",
+   "pinot-gris": "Szürkebarát",
+   "muscat-a-petits-grains-blancs": "Sárga Muskotály",
+   "savagnin-blanc": "Tramini",
+   "zenit": "Zenit",
+   "zweigeltrebe-blau": "Zweigelt",
+   "veltliner-gruen": "Zöld veltelini",
+   "zeusz": "Zeus",
+   "zeta": "Zéta",
+   "zengoe": "Zengő",
+   "cabernet-franc": "Cabernet franc",
+   "budai-zoeld": "Budai",
+   "kreaca": "Bánáti rizling",
+   "furmint": "Furmint",
+   "ezerjo": "Ezerjó",
+   "portugieser-blau": "Kékoportó",
+   "blaufraenkisch": "Kékfrankos",
+   "bakator-kek": "Kék Bakator",
+   "kadarka-kek": "Kadarka",
+   "kabar": "Kabar",
+   "juhfark": "Juhfark",
+   "csomorika": "Csomorika",
+   "patria": "Pátria",
+   "merlot-noir": "Merlot",
+   "grasa-de-cotnari": "Kövérszőlő",
+   "syrah": "Syrah",
+   "semillon": "Semillon",
+   "sarfeher": "Sárfehér",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "pozsonyi": "Pozsonyi fehér",
+   "bakator-roz": "Piros bakator",
+   "pinot-noir": "Pinot noir"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "zweigeltrebe-blau",
+   "veltliner-gruen",
+   "zeusz",
+   "zeta",
+   "zenit",
+   "zengoe",
+   "cabernet-franc",
+   "budai-zoeld",
+   "kreaca",
+   "furmint",
+   "ezerjo",
+   "feteasca-regala",
+   "portugieser-blau",
+   "blaufraenkisch",
+   "bakator-kek",
+   "kadarka-kek",
+   "kabar",
+   "juhfark",
+   "irsai-oliver",
+   "harslevelue",
+   "csomorika",
+   "chardonnay-blanc",
+   "patria",
+   "muscat-ottonel",
+   "welschriesling",
+   "merlot-noir",
+   "grasa-de-cotnari",
+   "pinot-gris",
+   "syrah",
+   "semillon",
+   "sauvignon-blanc",
+   "muscat-a-petits-grains-blancs",
+   "sarfeher",
+   "savagnin-blanc",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "pozsonyi",
+   "bakator-roz",
+   "pinot-noir",
+   "pinot-blanc",
+   "cserszegi-fueszeres"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-HU-A1501",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1501_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Cabernet sauv.",
+   "Korona",
+   "Rozália"
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 100.0,
+   "max_yield_kg_ha": 13100.0,
+   "min_planting_density_vines_ha": 3700.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Nagy-Somló makes white, rosé and red wines, single-vineyard whites, and white and rosé quality sparkling wine. Still wines need at least 9% total alcohol and sparkling wines 10%. All need 4.6 g/L of total acidity. Volatile acidity may reach 20 meq/L in reds and 18 meq/L in all the others.\n\nWhite: pale straw to straw yellow. Mignonette and mineral notes stand out, with light floral scents beside them. High glycerol gives a faintly sweet impression, set against a light saltiness from the basalt and the bitter edge typical of the local grapes.\n\nRosé: pale red, with medium-strong blueberry and raspberry and fresh, rounded acidity.\n\nRed: ruby, with a slight deep red tone. Spices such as paprika, green pepper and allspice lead, with lighter blackberry, raspberry and animal notes. Rounded acidity, medium tannin, sour cherry and raspberry fruit, and good body.\n\nSingle-vineyard white: a bright golden yellow. Citrus (lemon, grapefruit) and mignonette join overripe and dried fruit (dried apricot, prune) and the toasted hazelnut and walnut of ageing. The taste is fiery, full-bodied and complex, with rounded acidity and a salty, bitter finish.\n\nQuality sparkling: pale yellow for white, pale pink to pink for rosé. Restrained fruity and mineral scents, lively acidity and very distinctive flavours, often salty and mineral, sometimes with a slightly bitter aftertaste. Medium-strong, lasting bubbles.",
+   "original": "bor -fehér Rövid szöveges leírás A Nagy-Somlói fehérbor színe a halvány szalmasárgától a szalmasárga színig változik. Illatában karakteresen a rezeda és ásványi illatjegyek jelennek meg, melyek mellett enyhe florális illatokat fedezhetünk fel. Ízükben a magas glicerintartalomból adódó édeskés ízérzet egészül ki a bazalt alapkőzetből levezethető enyhén sós ízjegyekkel és a helyi fajtákra jellemző kesernyés íz világgal. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9 alkoholtartalom (tömegszázalék): Minimális teljes 4,6 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): bor -rozé Rövid szöveges leírás A halványpiros színű Nagy-Somlói rozéborokban a piros húsú bogyós gyümölcsök (áfonya, málna) illatai közepes intenzitással jelennek meg. Ízében e gyümölcsök mellett a lekerekedett savak üdesége jellemzi. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1501",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1501_sd0.txt. Summed up in English for this atlas from the official Hungarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The surrounding hills and the Marcal river make the climate more even, with sub-Mediterranean influence. The basalt caps of the lone hills store extra heat, and the sun strikes their slopes at a steeper angle. Sugar levels are high and the wines have full body and rich flavour. Cool northerly winds give complex aromas and marked acidity.\n\nBasalt weathers easily and makes the wines mineral, with a salty taste. The sandy, clayey subsoil keeps the acidity rounded, smooth and elegant.\n\nThe quality of the sparkling wine rests above all on ageing time. Long ageing needs base wines with a backbone of acidity, and the native and long-established grapes give it every year. Even when picked early they keep their character without green, unripe notes. The basalt's salty, mineral side shows in the sparkling wine too.",
+   "original": "bor A Nagy-Somlót körülölelő hegyvonulatok és a Marcal-folyó hatására klíma kiegyensúlyozottabb, szubmediterrán hatásokat hordoz magán. A „tanú hegyek” bazaltsapkájának pótlólagos hőtárolása, a hegyoldalra nagyobb beesési szögben érkező napsugarak együttesen garantálják a magas mustfokot, a borok testes jellegét, íz-és zamatgazdagságát. A hűvös északi szelek hatására komplex aromájú, savkarakteres borokat kóstolhatunk. A bázikus jellegű, könnyen málló vulkanikus kőzetből (bazalt) elemeknek köszönhetően a borok minerális jellegűek és az ásványi anyagok magas koncentrációja a borok sós ízérzetében köszön vissza. A homokos, agyagos altalajnak köszönhetően a savak lekerekedettek, simák, elegánsak. minőségi pezsgő A minőségi pezsgők minősége elsősorban az érlelési időben rejlik. A hosszú érlelés érdekében olyan savgerinces alapborokra van szükség, amelyet az őshonos és évtizedek óta termelésben lévő szőlőfajták itt minden évben biztosítanak. A hagyományos fajták még korai szüreti időpont esetében is megőrzik a szőlőfajta karakterét anélkül, hogy megjelennének a zöld, éretlen szőlőre jellemző illat és ízjegyek. A bazalt talajból felszabaduló elemeknek köszönhetően az alapborok minerális jellegűek és az ásványi anyagok magas koncentrációja a minőségi pezsgőben is fellelhető sós ízérzetében köszön vissza.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1501",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1501_sd0.txt. Summed up in English for this atlas from the official Hungarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Leányka"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Cabernet sauv.",
+     "Korona",
+     "Rozália"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

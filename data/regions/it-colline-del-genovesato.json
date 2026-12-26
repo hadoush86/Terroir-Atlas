@@ -1,0 +1,273 @@
+{
+ "id": "it-colline-del-genovesato",
+ "name": {
+  "local": "Colline del Genovesato"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0361",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0361 — Colline del Genovesato",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5301"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino",
+   "canaiolo-nero",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bosco",
+   "barsaglina",
+   "barbera-bianca",
+   "alicante-42205",
+   "albarossa",
+   "albarola",
+   "albana-bianca",
+   "dolcetto",
+   "greco",
+   "ciliegiolo",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "malvasia-bianca-lunga",
+   "lumassina",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "rossese-bianco",
+   "trebbiano-toscano",
+   "rollo",
+   "pollera-nera"
+  ],
+  "unresolved": [
+   {
+    "name": "Greco Bianco",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Scimicià",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Greco Bianco, Scimicià.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0361",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0361_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0361",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0361_sd0.txt."
+   }
+  ],
+  "principal": [
+   "vermentino",
+   "canaiolo-nero",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bosco",
+   "genovese",
+   "barsaglina",
+   "barbera-bianca",
+   "alicante-42205",
+   "albarossa",
+   "albarola",
+   "albana-bianca",
+   "dolcetto",
+   "greco",
+   "ciliegiolo",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "malvasia-bianca-lunga",
+   "lumassina",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "rossese-bianco",
+   "trebbiano-toscano",
+   "rollo",
+   "pollera-nera"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0361",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0361_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Greco Bianco",
+   "Scimicià"
+  ],
+  "spec_names": {
+   "vermentino": "Vermentino",
+   "canaiolo-nero": "Canaiolo nero",
+   "cabernet-sauvignon": "Cabernet-Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "bosco": "Bosco",
+   "genovese": "Bianchetta Genovese",
+   "barsaglina": "Barsaglina",
+   "barbera-bianca": "Barbera Bianca",
+   "alicante-42205": "Alicante",
+   "albarossa": "Albarossa",
+   "albarola": "Albarola",
+   "albana-bianca": "Albana",
+   "dolcetto": "Dolcetto",
+   "greco": "Greco",
+   "ciliegiolo": "Ciliegiolo",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "merlot-noir": "Merlot",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "lumassina": "Lumassina",
+   "syrah": "Syrah",
+   "sauvignon-blanc": "Sauvignon",
+   "sangiovese": "Sangiovese",
+   "rossese-bianco": "Rossese Bianco",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "rollo": "Rollo",
+   "pollera-nera": "Pollera Nera"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colline-del-genovesato.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   9.03843,
+   44.43956
+  ],
+  "bbox": [
+   8.57618,
+   44.21668,
+   9.57224,
+   44.67537
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITC33 Genova). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0361",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0361_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Colline del Genovesato Bianco is yellow, light to deep, with a delicate nose and a fresh taste. The lightly sparkling version tastes fresh and balanced. Total alcohol is at least 10%, dry extract without sugar at least 13 g/L and total acidity at least 3.5 g/L.\n\nColline del Genovesato Rosato is pink, with a delicate nose and a fresh taste. Total alcohol is at least 10.5% and dry extract without sugar at least 14 g/L.",
+   "original": "Colline del Genovesato Bianco Breve descrizione testuale Colore: giallo più o meno intenso profumo: delicato sapore: fresco titolo alcolometrico volumico totale: minimo 10,00% vol estratto non riduttore minimo: 13,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Colline del Genovesato Bianco frizzante Breve descrizione testuale Colore: giallo più o meno intenso profumo: delicato sapore: fresco ed equilibrato titolo alcolometrico volumico totale: minimo 10,00% vol estratto non riduttore minimo: 13,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Colline del Genovesato Rosato Breve descrizione testuale Colore: rosato profumo: delicato sapore: fresco titolo alcolometrico volumico totale: minimo 10,50%vol estratto non riduttore minimo: 14,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0361",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0361_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The hills east of Genoa are mostly clay rock, with some limestone and marl. Vines grow between 0 and 1200 m.\n\nThe average temperature is about 14°C. April is the wettest month, with about 210 mm of rain on average, and July the driest, with 21 mm. The spread of vines is credited to Benedictine monks. They turned it into a profitable trade that grew over time, with the city of Genoa as its market.",
+   "original": "Colline del Genovesato Aspetti pedologici:substrati litologici collinari del levante ligure genovese rappresentati in gran parte da torbiditi a composizione argillosa in misura minore da torbiditi a composizione calcareo marnosa Aspetti topografici:altitudine terreni coltivati a vite compresa tra lo 0 e i 1200 m s.l.m.Aspetti climatici:temperatura media circa 14°C.Max piovosità ad aprile con una media di circa 210 mm, min piovosità a luglio con 21 mm medi. Fattori umani rilevanti per il legame diffusione della coltivazione vite storicamente attribuita a monaci benedettini che la trasformarono in redditizia produzione economica che nel tempo si consolidò avendo come sbocco commerciale la città di Genova.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0361",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0361_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Scimicià"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco",
+     "Scimicià"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-01-26; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

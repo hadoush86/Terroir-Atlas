@@ -1,0 +1,221 @@
+{
+ "id": "gr-thraki",
+ "name": {
+  "local": "Θράκη",
+  "translit": "Thraki"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1611",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1611 — Θράκη",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8117"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "merlot-noir",
+   "monastrell",
+   "chardonnay-blanc",
+   "limnio",
+   "syrah",
+   "carignan-noir",
+   "athiri-lefko-kotinis",
+   "cinsaut",
+   "trebbiano-toscano",
+   "malagouzia",
+   "dimyat",
+   "muscat-of-alexandria",
+   "pamid",
+   "sevka",
+   "garnacha-tinta",
+   "keratuda",
+   "prokupac"
+  ],
+  "unresolved": [
+   {
+    "name": "Moschomavro",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Bogialamades",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1611",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1611_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1611",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1611_sd0.txt."
+  },
+  "spec_names": {
+   "dimyat": "Zoumiatiko",
+   "muscat-of-alexandria": "Moschato Alexandrias",
+   "pamid": "Pamidi",
+   "sevka": "Sefka",
+   "garnacha-tinta": "Grenache Rouge",
+   "keratuda": "Keratsouda",
+   "prokupac": "Karnachalades"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-thraki.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   25.01453,
+   41.21441
+  ],
+  "bbox": [
+   23.62459,
+   40.39564,
+   26.62996,
+   41.7485
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR11 Anatoliki Makedonia, Thraki). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1611",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1611_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry, medium sweet and sweet white, red and rosé wines. There are also liqueur white and red wines.\n\nThe white wines must hold at least 10.5% alcohol. Sugar by style: dry up to 9 g/L; medium dry 4.5 to 17.5 g/L; medium sweet 12.5 to 45 g/L.\n\nThe grapes must give a natural alcohol of at least 10%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 10,5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 10,5 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 10,5 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος:10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g /l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L *** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 10,5 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/ l ): Ελάχιστη 12,5 -Μέγιστη 45 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1611",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1611_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "In the Iliad and the Odyssey, Greeks look to Thrace for wine, long swords and precious vessels, a sign of trade between the two peoples.\n\nThe text gives a picture of old Thracian homes. Each had its own wine store, with barrels on wooden racks and vats of planks where half-crushed grapes were kept before pressing.\n\nAt harvest, strings of grapes were hung on nails around the walls, mostly a hardy variety called morloukia. The spoiled ones went to make tsipouro, a grape spirit, and the rest were served to guests.\n\nOn 21 May, at Langadas near Thessaloniki, descendants of refugees from Eastern Thrace still walk on fire in the Anastenaria, a custom linked to the ancient rites of Dionysus.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η καλλιέργεια της αμπέλου στην αρχαία Ελλάδα ήταν ιδιαίτερα διαδεδομένη, όχι μόνον στην Αθήνα και την Πελοπόννησο, αλλά και στα νησιά, στη Μακεδονία και τη Θράκη. Ειδικότερα στην περιοχή της Μακεδονίας το κρασί έχει μεγάλη ιστορία. Σύμφωνα με τον Κλέαρχο τον Σολέα, ο πρώτος που ανακάλυψε την τέχνη της οινοποιίας ήταν ο Μάρων, ο γιος του Ευάνθη, που τον τιμούσαν στη Μαρώνεια της Θράκης. Στην Ιλιάδα, οι Θράκες αναφέρονται ως σύμμαχοι των Τρώων. Επίσης στην Ιλιάδα και την Οδύσσεια, οι Έλληνες παρουσιάζονται να αναζητούν στη Θράκη κρασί, μακριά ξίφη, πολύτιμα αγγεία, γεγονός που μαρτυρά επικοινωνία και εμπορικές σχέσεις ανάμεσα στους Έλληνες και τους Θράκες. Στη κωμωδία ο Οδρύσης βασιλιάς Μηδόκης αποκηρύσσεται για την ακόρεστη δίψα του, ο Πλάτωνας δε «ζωγραφίζει» μια απωθητική εικόνα των Θρακών και των δύο φύλων όταν πίνουν κρασί και αυτό στάζει πάνω στα ρούχα τους. Στο Λαγκαδά, λίγα χιλιόμετρα έξω από τη Θεσσαλονίκη, ακόμη και σήμερα οι πρόσφυγες από τις παράκτιες περιοχές της ανατολικής Θράκης και της Μαύρης θάλασσας στις 21 Μάιου, γιορτή του Κωνσταντίνου και Ελένης τελούν τα αναστενάρια, ένα έθιμο που συνδέεται με τα βακχικά όργια της αρχαιότητας. Ανάμεσα στις άλλες εκδηλώσεις περιλαμβάνονται η άμετρη οινοποσία και η πυροβασία, δυο στοιχεία που συνδέονται άμεσα με τη λατρεία του θεού Διονύσου στη Θράκη. Στη Θράκη τέλος κάθε σπίτι είχε το δικό του κρασομάγαζο, δηλαδή μια αποθήκη όπου σε ξύλινα ικριώματα ήταν τοποθετημένα τα βαρέλια αλλά και άλλα μεγάλα δοχεία από σανίδες που λέγονταν τίνες, μέσα στα οποία έβαζαν τα μισοσπασμένα σταφύλια όταν τα μετέφεραν από τον αμπελώνα μέσα στο ληνό. Την ώρα του τρύγου κρεμούσαν αρμαθιές από σταφύλια γύρω στους τοίχους του κρασομάγαζου. Κάρφωναν καρφιά σε απόσταση περίπου μιας πιθαμής και σε κάθε καρφί έβαζαν μια αρμαθιά. Κυρίως χρησιμοποιούσαν τα μορλούκια, ποικιλία με αντοχή. Η μέθοδος ήταν απλοϊκή και έτσι αρκετά σάπιζαν και τα έριχναν στα τσίπουρα. Τα κερνούσαν συνήθως μαζί με σταφυλοτουρσή. Στη χριστιανική θρησκεία ο Θεός παρουσιάζεται ως αμπελουργός, και η Εκκλησία ως άμπελος. Οι χριστιανοί στη Θεία Κοινωνία χρησιμοποιούν το κρασί ως αίμα του Θεού. Μάλιστα η Ορθόδοξη Εκκλησία έχει καθιερώσει και προστάτη των αμπελιών και των αμπελουργών, τον Άγιο Τρύφωνα, ενσωματώνοντας με αυτό τον τρόπο πανάρχαιες αντιλήψεις για τη βλάστηση και τη γονιμότητα. Ο Άγιος αυτός ήταν ιδιαίτερα γνωστός και σεβαστός στις αμπελουργικές ζώνες της Μακεδονίας από τους προηγούμενους αιώνες. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1611",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1611_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Moschomavro",
+     "Bogialamades"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Οίνος λικέρ"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Liqueur wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός, ημίξηρος, ημίγλυκος και γλυκός | Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός | Οίνος Ερυθρωπός ξηρός, ημίξηρος, ημίγλυκος και γλυκός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/16190",
+   "title": "Single document PGI-GR-A1611",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

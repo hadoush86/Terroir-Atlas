@@ -1,0 +1,235 @@
+{
+ "id": "it-velletri",
+ "name": {
+  "local": "Velletri"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0762",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0762 — Velletri",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6401"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-velletri.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.78966,
+   41.61489
+  ],
+  "bbox": [
+   12.69751,
+   41.47427,
+   12.95743,
+   41.75503
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cesanese-comune",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-del-lazio",
+   "montepulciano",
+   "sangiovese",
+   "trebbiano-giallo",
+   "trebbiano-modenese",
+   "trebbiano-toscano",
+   "verdicchio-bianco"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lazio in a minor share, which are not listed here. It names Malvasia and Trebbiano without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0762",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0762_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "cesanese-comune": "Cesanese Comune",
+   "malvasia-bianca-di-candia": "Malvasia Bianca di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-del-lazio": "Malvasia del Lazio",
+   "montepulciano": "Montepulciano",
+   "sangiovese": "Sangiovese",
+   "verdicchio-bianco": "Trebbiano di Soave",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-modenese": "Trebbiano Modenese",
+   "trebbiano-toscano": "Trebbiano Toscano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "verdicchio-bianco",
+   "cesanese-d-affile",
+   "cesanese-comune",
+   "montepulciano",
+   "malvasia-del-lazio",
+   "malvasia-bianca-di-candia",
+   "sangiovese",
+   "trebbiano-toscano",
+   "trebbiano-modenese"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0762",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0762_sd0.txt."
+  },
+  "named_as": {
+   "malvasia-bianca-lunga": "Malvasia",
+   "malvasia-del-lazio": "Malvasia",
+   "trebbiano-modenese": "Trebbiano",
+   "verdicchio-bianco": "Trebbiano"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini della denominazione di origine controllata «Velletri» devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: «Velletri» bianco: Malvasia (Malvasia bianca di candia e puntinata, da soli o congiuntamente): massimo 70%; Trebbiano toscano e i vitigni definiti localmente Trebbiano verde e Trebbiano giallo: minimo 30%. Possono concorrere alla produzione di detto vino, da sole o congiuntamente altri vitigni a bacca bianca idonei alla coltivazione per la Regione Lazio, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare per un massimo del 20%. 1 «Velletri» rosso: Sangiovese: dal 10% al 45%; Montepulciano: dal 30% al 50%; Cesanese comune e/o d’Affile: minimo 10%. Possono concorrere alla produzione di detto vino, da sole o congiuntamente altri vitigni a bacca nera idonei alla coltivazione per la Regione Lazio, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti riportati nell’allegato 1 del presente disciplinare, per un massimo del 30%.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 112.0,
+   "max_yield_kg_ha": 16000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The white, also Superiore, and the sparkling wine are straw yellow, light to deep. The basic white and the Superiore have a winy, pleasant, delicate, fruity nose and a dry to medium-sweet or sweet taste, of fair body, harmonious and velvety. The sparkling wine has a clean, elegant nose with notes of brewer’s yeast and ripe fruit. It tastes dry, of good body and lasting, and its foam is lasting, dense and steady. Total alcohol is at least 11%, dry extract without sugar at least 16 g/L and total acidity at least 4.5 g/L.\n\nThe red, also Riserva, is ruby, light to deep, turning garnet in the Riserva. The nose is intensely winy, and ethereal in the aged wine. The taste runs from dry to medium-sweet, velvety, harmonious and rightly tannic. Total alcohol is at least 11.5% and dry extract without sugar at least 20 g/L.",
+   "original": "Vino bianco (anche superiore) e spumante Breve descrizione testuale Il vino presenta: Colore: paglierino più o meno intenso Odore: vinoso, gradevole, delicato, fruttato nella tipologia “base” e “superiore”; di bouquet pulito elegante con note di lievito di birra, frutta matura nella tipologia “spumante” Sapore: da secco ad amabile a dolce, di giusto corpo, armonico e vellutato nella tipologia “base” e “superiore”; secco di buon corpo e persistenza nella tipologia “spumante” Spuma: persistente, fitta e continua nella tipologia “spumante” Titolo alcolometrico volumico totale minimo: 11,00% vol Estratto non riduttore minimo: 16,0 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino rosso (anche riserva) Breve descrizione testuale Il vino presenta: Colore: rubino più o meno intenso, tendente al granato per la tipologia “riserva”; Odore: vinoso intenso, profumo etereo per il tipo invecchiato; Sapore: da secco ad amabile, vellutato, armonico, giustamente tannico Titolo alcolometrico volumico totale minimo: 11,50% vol Estratto non riduttore minimo: 20,0 g/l Caratteristiche analitiche generali Ti …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0762",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0762_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is mostly hills on the south-western side of the Colli Albani, facing west and south-west. The volcanic soil drains naturally, and the place is airy and bright, very well suited to vines.\n\nPliny and Livy praised the wines. The history runs on through the Middle Ages and is set down in the statutes of the city of Velletri of 1477; the text calls this the main proof of the close link between nature, people and the character of the wines.",
+   "original": "DOC \"Velletri\" L’orografia principalmente collinare dell’areale di produzione del versante sud occidentale dei Colli albani, e l’esposizione ad ovest e sudovest, concorrono a determinare un ambiente arioso, luminoso che con un suolo vulcanico naturalmente sgrondante dalle acque reflue è particolarmente vocato per la coltivazione dei vigneti. La millenaria storia vitivinicola, celebrata da Plinio e da Livio, passando per il medioevo, sancita dagli Statuta civitatis velitrarum del 1477, fino ai giorni nostri, è la generale e fondamentale prova della stretta connessione ed interazione esistente tra i fattori naturali ed umani e le peculiari caratteristiche dei vini della DOC “Velletri”.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0762",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0762_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

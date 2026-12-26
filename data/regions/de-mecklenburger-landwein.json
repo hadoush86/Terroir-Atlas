@@ -1,0 +1,192 @@
+{
+ "id": "de-mecklenburger-landwein",
+ "name": {
+  "local": "Mecklenburger Landwein"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-DE-A1290",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-DE-A1290 — Mecklenburger Landwein",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4694"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "regent",
+   "mueller-thurgau-weiss",
+   "ortega",
+   "huxelrebe",
+   "phoenix",
+   "elbling-weiss",
+   "pinot-noir",
+   "portugieser-blau"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1290",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1290_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1290",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1290_sd0.txt."
+   }
+  ],
+  "principal": [
+   "regent",
+   "mueller-thurgau-weiss"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1290",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1290_sd0.txt."
+  },
+  "spec_names": {
+   "regent": "Regent",
+   "mueller-thurgau-weiss": "Müller Thurgau"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-mecklenburger-landwein.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   12.32163,
+   53.81825
+  ],
+  "bbox": [
+   10.59505,
+   53.11317,
+   14.41216,
+   54.6824
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (DE8 Mecklenburg-Vorpommern). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1290",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1290_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wine must hold at least 6% alcohol. Without enrichment, total alcohol may reach 15%.\n\nDry means at most 4 g/L of sugar, or 9 g/L when total acidity is no more than 2 g/L below the sugar. Medium dry goes up to 12 g/L, or 18 g/L when total acidity is no more than 10 g/L below the sugar.",
+   "original": "Analysemerkmale: 1.1. Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Werte, die bei den angegebenen Weinsorten erreicht werden müssen bzw. dürfen, um die Bezeichnung verwenden zu dürfen: •· Vorhandener Alkoholgehalt von mind. 6,0%vol •· Gesamtalkoholgehalt ohne Anreicherung max. 15%vol •· Gesamtzuckergehalt gemäß Anhang XIV Teil A +B der VO (EG) Nr. 607/2009 Geschmacksangabe Zuckergehalt: trocken Wenn der Zuckergehalt folgende Werte nicht überschreitet: -4g/l oder 9g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 2 g/l niedriger ist als der Restzuckergehalt halbtrocken Wenn der Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte aber nicht überschreitet: -12g/l oder -18g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Restzuckergehalt. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1290",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1290_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The last ice age shaped the land of Mecklenburg-Vorpommern and left its moraines. The vineyards lie at the edge of the Brohm Hills and in the Linde valley, in rolling country with sandy loam. Most stand on flat to medium slopes that face the sun.\n\nWine here was once tied to single estates of the church or of nobles. Sites are often known only by word of mouth or from old field names. When growing was taken up again, growers went back to these old sites first.\n\nThe soils are sand, loamy sand and sandy loam, with varying amounts of stone. Many small lakes and branching rivers break up the hills and create mild pockets for vines.\n\nSummers are warm to hot and dry, with much sun into autumn. The growing season is a little shorter, so growers choose early grapes that stand frost. The soils warm up well. The wines have fairly high acidity and medium to higher alcohol.\n\nWhites, rosés and reds are made, mostly dry but also medium dry. Whites and rosés are clear with fine fruit, and the reds have light tannin.",
+   "original": "Angaben zum geografischen Gebiet 8.1. Geografische Verhältnisse 8.1.1. Landschaft und Morphologie Die Landschaft von Mecklenburg Vorpommern ist durch die eiszeitlichen Einflüsse gekennzeichnet, die sich in Grund-und Endmoränen als Ergebnis der letzen Eiszeit manifestieren. Die Besonderheit der Weinbaugebiete in Mecklenburg wird geprägt durch das hüglige Bodenrelief am Rand der Brohmer Berge und im Lindetal, den sandigen Lehmboden und das typische Klima im östlichen Landesteil. Der mecklenburger Weinbau war historisch an einzelne Güter in kirchlichem oder weltlichem Besitz gebunden. Die verstreut liegenden Flächen sind oft durch mündliche Überlieferung oder Flurnamen bezeichnet. Bei der Wiederbelebung der Weinbautradition wurde vorrangig auf traditionelle Standorte zurückgegriffen. Heute stehen die Rebanlagen überwiegend auf den sonnenzugewandten flachen und mittleren Hanglagen. 8.1.2. Geologie Die Geologie ist eiszeitlich geprägt. Dies gilt insbesondere für das Relief der Moränenlandschaft, aber auch für die stark verschießenden Böden mit Punktzahlen von 15 bis zu 50 mit den Bodenarten Sand, lehmiger Sand und sandiger Lehm mit wechselndem Steingehalt. Charakteristisch ist die Hügeligkeit, die durch zahlreiche eingesprengte Seen und verzweigte Flussläufe aufgelockert wird. 8.2. Natürliche Einflüsse Besonderheiten des Klimas sind die warmen bis heißen und trockenen Sommer als Ausdruck der kontinentalen Lage, geprägt durch eine hohe Sonnenscheindauer im Sommer und Herbst. Die etwas kürzere Vegetationsperiode wird durch gezielte Sortenwahl früher und frostharter Sorten sowie die meist sichere Sommerwitterung ausgeglichen. Durch die starke Gliederung der Landschaft entstehen für den Weinanbau günstige Mikroklimate. Während der Reifephase kommt die lange Sonnenscheindauer der Traubenqualität und dem Zuckeraufbau zugute. Die eiszeitlich geprägten Böden sind gut erwärmbar, so dass Weine erzeugt werden, die bei höheren Säuregehalten über die intensive Zuckereinlagerung während des Sommers mittlere bis höhere Alkoholgehalte aufweisen. Angaben zum Erzeugnis: In Mecklenburg-Vorpommern werden rote und weiße Landweine sowie Roséweine hergestellt. Die Weine zeigen eine gebietstypische Note aus Alkoholgehalt, Säure und Gerbstoffen. Der Mecklenburger Landwein wird als Weißwein, Rotwein oder Rosé und meist trocken, aber auch halbtrocken ausgebaut. Die charakteristischen Eigenschaften werden durch die vorherrschenden Böden und natürlichen Voraussetzungen geprägt. Weißweine und Roséweine sind klar und feinfruchtig, Rotweine durch ein leichtes Tanningerüst gekennzeichnet. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1290",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1290_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-01-26; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "rote und weiße Landweine sowie Roséweine",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1290",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

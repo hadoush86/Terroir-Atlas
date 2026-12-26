@@ -1,0 +1,191 @@
+{
+ "id": "gr-plagies-kithairona",
+ "name": {
+  "local": "Πλαγιές Κιθαιρώνα",
+  "translit": "Plagies Kithairona"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1603",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1603 — Πλαγιές Κιθαιρώνα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7327"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "agiorgitiko",
+   "sauvignon-blanc",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "syrah",
+   "assyrtiko",
+   "carignan-noir",
+   "athiri-lefko-kotinis",
+   "savvatiano",
+   "cabernet-sauvignon",
+   "malagouzia",
+   "roditis",
+   "garnacha-tinta"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1603",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1603_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1603",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1603_sd0.txt."
+  },
+  "spec_names": {
+   "garnacha-tinta": "Grenache Rouge"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-plagies-kithairona.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   23.317,
+   38.217
+  ],
+  "bbox": [
+   23.17928,
+   38.10879,
+   23.45472,
+   38.32521
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR24 Sterea Ellada). The demarcated area lies within them and can be smaller. The pin stands on Erythres, the town below Mount Kithaironas that the official text names; it is just outside the rough outline drawn here.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Erythres",
+    "title": "Erythres",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1603",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1603_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry and medium sweet white and red wines; dry and medium dry rosé wine.\n\nDry white: at least 11% alcohol and up to 9 g/L of sugar. Medium dry white: at least 11% alcohol and 4.5 to 17.5 g/L of sugar. Medium sweet white: at least 11% alcohol.\n\nThe grapes must give a natural alcohol of at least 10.5%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος Λευκός ξηρός, ημίξηρος, ημίγλυκος Αναλυτικά χαρακτηριστικά: 1. 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11.0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 1. 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5% Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g /l): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1603",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1603_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area lies in western Attica, around Plataies and Erythres, with vineyards up to 340 m, mostly on the slopes of Mount Kithairon. Summers are warm and humid and winters cold.\n\nSoils are mostly clay, low in organic matter and moderately alkaline. The best vines stand on the edges of the mountain, unirrigated and low in yield.\n\nThe rule book puts the quality down to this mix of soil, climate and summer winds, together with the grapes grown and the way they are farmed and made into wine.\n\nHistorical texts say that wine was made around Erythres from at least 2500 BC. The oracle of Kithairon and the cave of the Nymphs lie in the area.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η αμπελοκαλλιέργεια ήταν ανεπτυγμένη στην περιοχή των Ερυθρών από τους αρχαιοτάτους χρόνους όπου, όπως αναφέρουν τα ιστορικά κείμενα, παράγονταν οίνος τουλάχιστον από το 2500 π.Χ. Στην περιοχή βρίσκεται το Σφραγιδιο Άνδρο και το Μαντείο του Κιθαιρώνα άνδρο των Νυμφών του Διονύσου και οι Υσιες οι οποίες βρίσκονταν στους πρόποδες του Κιθαιρώνα εκει που είναι Η Τρύπα του Λουκισθι οι σημερινές Ερυθρές. Στο κρατητήριο των νυμφοληπτών .Ένα δωμάτιο διαστάσεων 3χ12 μέτρα χτισμένο από κατακρημνισμένες πέτρες χωρίς ακουστική και κρατούντο εκεί έως ότου αποκτήσουν το χάρισμα του νυμφόληπτου από τις Νύμφες που κυνηγούσε ο Μέγας Παν ( Διόνυσος-Βάκχος). Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Η αμπελουργική περιοχή της ΠΓΕ Κιθαιρώνας βρίσκεται στη δυτική πλευρά της Αττικής και περιλαμβάνει τις περιοχές Πλαταιές και Ερυθρές. Το υψόμετρο το οποίο εκτείνονται οι αμπελώνες φτάνει μέχρι τα 340 μέτρα. Οι περισσότεροι αμπελώνες της περιοχής βρίσκονται στις πλαγιές του όρους Κιθαιρώνα. Το κλίμα της περιοχής είναι εύκρατο, με ζεστά και υγρά καλοκαίρια και κρύους χειμώνες. Τα εδάφη των αμπελώνων είναι χαμηλής περιεκτικότητας σε οργανική ουσία, με μέτρια αλκαλικά pH, και είναι ως επί το πλείστων αργιλώδη & αργιλοπορώδη .Οι καλύτερες καλλιέργειες επιτυγχάνονται στις παρυφές του Κιθαιρώνα όπου τα αμπέλια είναι ξερικά και έχουν χαμηλή στρεμματική απόδοση. Περιοχές ΑΤΖΕΛΙ βόρεια προς Αγία Άννα ,ΚΑΤΣΟΥΛΑ, ΟΥΡΙ, ΗΡΑ. Λεπτομέρειες του προϊόντος: Ο συνδυασμός αυτών των κλιματικών συνθηκών, με την ποικιλία των εδαφών της περιοχής, τις καλλιεργούμενες ποικιλίες αμπέλου, τις εφαρμοζόμενες καλλιεργητικές φροντίδες της αμπέλου και τις οινοποιητικές τεχνικές, συμβάλουν στα ποιοτικά χαρακτηριστικά των οίνων Π.Γ.Ε. Πλαγιές Κιθαιρώνα. Αιτιώδης αλληλεπίδραση: Η μοναδικότητα των οίνων ΠΓΕ Πλαγιές Κιθαιρώνα οφείλεται στα ιδιαίτερα χαρακτηριστικά της περιοχής (έδαφος , κλίμα, επίδραση των ανέμων κατά τη διάρκεια του καλοκαιριού) σε συνδυασμό με τις καλλιεργούμενες ποικιλίες και τις εφαρμοζόμενες καλλιεργητικές τεχνικές.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1603",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1603_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός, ημίξηρος, ημίγλυκος | Οίνος Λευκός ξηρός, ημίξηρος, ημίγλυκος | Οίνος Ερυθρωπός ξηρός, ημίξηρος",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11866",
+   "title": "Single document PGI-GR-A1603",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

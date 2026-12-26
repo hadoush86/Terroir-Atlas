@@ -1,0 +1,247 @@
+{
+ "id": "it-benevento",
+ "name": {
+  "local": "Benevento",
+  "alt": [
+   "Beneventano"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0283",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0283 — Benevento / Beneventano",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5064"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "biancolella",
+   "ragusano",
+   "forastera",
+   "fiano",
+   "greco",
+   "coda-di-volpe-bianca",
+   "chardonnay-blanc",
+   "muscat-a-petits-grains-blancs",
+   "malvasia-bianca-di-candia",
+   "lambrusco-maestri",
+   "sciascinoso",
+   "uva-di-troia",
+   "trebbiano-toscano",
+   "piedirosso",
+   "lagorthi",
+   "sangiovese",
+   "primitivo",
+   "montepulciano",
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "barbera-nera",
+   "aleatico",
+   "aglianicone",
+   "aglianico"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0283",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0283_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0283",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0283_sd0.txt."
+   }
+  ],
+  "principal": [
+   "biancolella",
+   "ragusano",
+   "forastera",
+   "fiano",
+   "falanghina-flegrea",
+   "greco",
+   "coda-di-volpe-bianca",
+   "chardonnay-blanc",
+   "muscat-a-petits-grains-blancs",
+   "malvasia-bianca-di-candia",
+   "lambrusco-maestri",
+   "sciascinoso",
+   "uva-di-troia",
+   "trebbiano-toscano",
+   "piedirosso",
+   "lagorthi",
+   "sangiovese",
+   "primitivo",
+   "montepulciano",
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "barbera-nera",
+   "aleatico",
+   "aglianicone",
+   "aglianico"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0283",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0283_sd0.txt."
+  },
+  "spec_names": {
+   "biancolella": "Biancolella",
+   "ragusano": "Asprinio Bianco",
+   "forastera": "Forastera",
+   "fiano": "Fiano",
+   "falanghina-flegrea": "Falanghina",
+   "greco": "Greco",
+   "coda-di-volpe-bianca": "Coda di Volpe Bianca",
+   "chardonnay-blanc": "Chardonnay",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "malvasia-bianca-di-candia": "Malvasia Bianca di Candia",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "sciascinoso": "Sciascinoso",
+   "uva-di-troia": "Uva di Troia",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "piedirosso": "Piedirosso",
+   "lagorthi": "Verdeca",
+   "sangiovese": "Sangiovese",
+   "primitivo": "Primitivo",
+   "montepulciano": "Montepulciano",
+   "merlot-noir": "Merlot",
+   "cabernet-sauvignon": "Cabernet sauvignon",
+   "barbera-nera": "Barbera",
+   "aleatico": "Aleatico",
+   "aglianicone": "Aglianicone",
+   "aglianico": "Aglianico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-benevento.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   14.70397,
+   41.24264
+  ],
+  "bbox": [
+   14.35523,
+   40.97552,
+   15.1492,
+   41.48636
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF32 Benevento). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0283",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0283_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Benevento, or Beneventano, Bianco is straw yellow, light to deep, and golden as Passito. The nose is fruity and floral, and intense in the Passito. The taste is dry, fresh and balanced, and sweet in the Passito. Wines kept in wood may have a light hint of it.\n\nThe white may be lightly sparkling or Passito and may name a grape: Chardonnay, Coda di Volpe, Falanghina, Fiano, Greco, Malvasia Bianca di Candia or Moscato. Minimum total alcohol runs from 10% to 16% and dry extract from 14 to 18 g/L. Total acidity is at least 4.5 g/L.\n\nThe Rosato, also lightly sparkling, is pink, light to deep. The nose is delicate, floral and fruity, and the taste dry or off-dry, fresh and soft. Total alcohol is at least 10.5%.",
+   "original": "Benevento o Beneventano Bianco anche nella categoria frizzante e passito Breve descrizione testuale Anche con la specificazione dei seguenti vitigni: Chardonnay, Coda di Volpe, Falanghina, Fiano, Greco, Malvasia (Bianca di Candia), Moscato Colore: giallo paglierino più o meno intenso, dorato nei passiti; odore: fruttato, floreale, intenso nei passiti; sapore: secco, fresco, equilibrato, dolce nei passiti. In relazione alla eventuale conservazione in recipienti di legno il sapore dei vini può rilevare lieve sentore di legno. Titolo alcolometrico volumico totale minimo: da 10,00 % vol a 16,00 % vol. Estratto non riduttore minimo: da 14,0 g/l a 18 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Benevento o Beneventano Rosato anche nella categoria frizzante Breve descrizione testuale Anche con la specificazione dei seguenti vitigni: Aglianico, Barbera, Cabernet Sauvignon, Merlot, Piedirosso, Sangiovese, Sciascinoso. Colore: rosa più o meno intenso; odore: delicato, floreale, fruttato; sapore: secco o abboccato, fresco e morbido. Titolo alcolometrico volumico totale minimo: 10,50%. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0283",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0283_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The land is hills and mountains, and most vineyards face south and south-east. This helps the vines in every stage of growth and bearing.\n\nMany documents record the history of wine in the province of Benevento, thousands of years long. The text sees in this the close link between people, land and grapes. All the wines are balanced, and their taste and scent show above all the typical aromas of the grapes.",
+   "original": "IGT \"Benevento\" o \"Beneventano\" L’orografia collinare e montuosa del territorio di produzione e l'esposizione prevalente dei vigneti orientati a sud, sud-est, concorrono a determinare un ambiente favorevole all'espletamento di tutte le funzioni vegeto-produttive della pianta. La millenaria storia vitivinicola della provincia di Benevento, attestata da numerosi documenti, è la prova della stretta connessione e interazione esistente tra i fattori umani e le qualità peculiari del territorio e dei vitigni dai quali si ottiene il vino, che presenta caratteristiche chimico-fisiche equilibrate in tutte le tipologie, mentre al sapore e all'odore si riscontrano aromi prevalenti tipici dei vitigni.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0283",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0283_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Benevento Bianco: Malvasia (Bianca di Candia)",
+     "Benevento Bianco Frizzante: Malvasia (Bianca di Candia)",
+     "Benevento Bianco Passito: Malvasia (Bianca di Candia)"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-01-26; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

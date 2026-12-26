@@ -1,0 +1,229 @@
+{
+ "id": "fr-alpilles",
+ "name": {
+  "local": "Alpilles"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1197",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2008-03-12"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1197 — Alpilles",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1382"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-rouges",
+   "cot",
+   "vermentino",
+   "bourboulenc",
+   "counoise",
+   "monastrell",
+   "sangiovese",
+   "viognier",
+   "muscat-hamburg",
+   "muscardin",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "sciaccarello",
+   "chardonnay-blanc",
+   "chasan",
+   "garnacha-tinta",
+   "chenanson",
+   "chenin-blanc",
+   "tibouren",
+   "aramon-noir",
+   "garnacha-roja",
+   "sauvignon-gris",
+   "sauvignon-blanc",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "roussanne",
+   "syrah",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir",
+   "semillon",
+   "cabernet-franc",
+   "barbaroux",
+   "marselan",
+   "marsanne",
+   "egiodola",
+   "verdot-petit",
+   "pinot-gris",
+   "caladoc",
+   "tempranillo-tinto",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "viura",
+   "carignan-noir"
+  ],
+  "unresolved": [
+   {
+    "name": "Rosé du Var",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1197",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1197_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1197",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1197_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-alpilles.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   5.03233,
+   43.54152
+  ],
+  "bbox": [
+   4.23028,
+   43.16018,
+   5.81325,
+   43.92406
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR824 Bouches-du-Rhône). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1197",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1197_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Alpilles covers still red, rosé and white wines. Actual alcohol is at least 9%. Limits for total alcohol, total acidity, volatile acidity and total sulphur dioxide are those of EU law.\n\nReds are balanced and scented, with a generous, fleshy frame. Whites and rosés are aromatic, fine and supple, with moderate acidity.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Alpilles » est réservée aux vins tranquilles rouges, rosés et blancs. Les vins tranquilles bénéficiant de l’indication géographique protégée « Alpilles » présentent un titre alcoométrique volumique acquis au moins égal à 9 %. Les teneurs (seuil ou limite) en titre alcoométrique total, acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges, toujours très harmonieux, sont parfumés, avec une structure généreuse et charnue. Les vins blancs et les vins rosés sont aromatiques, fins et offrent beaucoup de souplesse avec une acidité modérée favorisant un bel équilibre.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1197",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1197_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The area takes in 19 communes in the north and north-west of the Bouches-du-Rhône, about 20 km south of Avignon, with Saint-Rémy-de-Provence at the centre. It lies on both sides of the Alpilles, a wall of limestone and marl that runs for about 30 km from east to west.\n\nStony rubble has built up in fans at the foot of the hills. Around them are river deposits, some from old beds of the Rhône and the Durance. Most vines grow on the slope rubble: limestone soils, very stony, that let water straight through.\n\nThe climate is Mediterranean, with dry summers and wet springs and autumns. Temperatures are mild on average but can swing widely. Rain falls on only 70 to 80 days a year, mainly in autumn, and the sun shines for more than 2,800 hours. The Mistral blows strongly 100 days a year, and only 83 days have little or no wind. The hills turn it slightly but hardly slow it, so the south side is almost as windy as the north.",
+   "original": "Informations détaillées sur la zone géographique: Située au nord / nord-ouest du département des Bouches du Rhône, à une vingtaine de km au sud d’Avignon, la zone bénéficiant de l’indication géographique protégée Alpilles regroupe 19 communes, avec en son centre la commune de Saint-Rémy-de-Provence, à la renommée internationale. Cette zone présente une unité géographique évidente de part et d’autre du massif des Alpilles. Caractéristiques des Alpilles : Les Alpilles forment une barrière de roches calcaires ou calco-marneuses qui s’étend sur une trentaine de kilomètres d’est en ouest au nord du département des Bouches-du-Rhône. Au pied du massif ont été déposés des éboulis, concentrés en cônes de déjection caillouteux très caractéristiques du site. On trouve en périphérie du massif des Alpilles des terrains d’origine alluvionnaire dont certains sont parfois issus des anciens lits du Rhône et de son affluent, la Durance (zone entre Saint-Rémy-de-Provence et Châteaurenard). Le vignoble est implanté sur des terrains le plus souvent calcaires, très caillouteux et très filtrants issus de ces dépôts de versants. Climat : Les dénivelés des Alpilles ne sont pas suffisamment marqués pour induire un étagement bioclimatique et le climat est donc comparable à celui des plaines alentours : climat méditerranéen aux étés secs et aux intersaisons humides. Les températures moyennes caractérisent une certaine douceur malgré les fortes amplitudes thermiques parfois enregistrées. Les précipitations ne sont réparties que sur 70 à 80 jours dans l’année, principalement à l’automne et dans une moindre mesure au printemps. Dans le massif, l’ensoleillement est remarquable : plus de 2800 heures par an. Le massif des Alpilles est soumis aux influences maritimes au sud et aux influences plus continentales de la vallée du Rhône au nord. Le Mistral, vent frais de nord à nord-ouest canalisé par la Vallée du Rhône frappe les Alpilles de plein fouet lorsqu’il déferle en Provence. Il est dominant et explique les 100 jours de vent fort par an et les seulement 83 jours de vent faible ou nul. Les Alpilles le dévient, il prend une direction plus nord-ouest vers Salon mais le ralentissent à peine : le versant sud est presque aussi venté que le versant nord. Milieu géographique : Entre Rhône et Durance, les Alpilles forment un paysage exceptionnel de renommée internationale et constituent l’un des sites touristiques et patrimoniaux majeurs de la Provence. Elles sont un des témoins majeurs de l’implantation de la civilisation méditerranéenne. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1197",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1197_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Rosé du Var"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2008-03-12; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles rouges, rosés et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1197",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

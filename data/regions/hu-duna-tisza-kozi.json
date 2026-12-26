@@ -1,0 +1,343 @@
+{
+ "id": "hu-duna-tisza-kozi",
+ "name": {
+  "local": "Duna-Tisza-közi"
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-HU-A1342",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-HU-A1342 — Duna-Tisza-közi",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6082"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "zweigeltrebe-blau",
+   "veltliner-gruen",
+   "zenit",
+   "cabernet-franc",
+   "bianca",
+   "generosa",
+   "ezerjo",
+   "ezerfuertue",
+   "feteasca-regala",
+   "portugieser-blau",
+   "blaufraenkisch",
+   "karat",
+   "kadarka-kek",
+   "irsai-oliver",
+   "harslevelue",
+   "cserszegi-fueszeres",
+   "chardonnay-blanc",
+   "welschriesling",
+   "nero",
+   "nektar",
+   "muscat-ottonel",
+   "merlot-noir",
+   "medina",
+   "koevidinka",
+   "pinot-gris",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "pozsonyi",
+   "pinot-noir",
+   "pinot-blanc",
+   "zala-gyoengye",
+   "cabernet-sauvignon",
+   "poeloeske-muskotaly"
+  ],
+  "unresolved": [
+   {
+    "name": "Aletta",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Csillám",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Orpheus",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Odüsszeusz",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Kunleány",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 5 names in that list could not be matched to a variety in the atlas: Aletta, Csillám, Orpheus, Odüsszeusz, Kunleány.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1342",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-HU-A1342_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1342",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-HU-A1342_sd0.txt."
+   }
+  ],
+  "principal": [
+   "zweigeltrebe-blau",
+   "veltliner-gruen",
+   "zenit",
+   "zala-gyoengye",
+   "cabernet-franc",
+   "bianca",
+   "generosa",
+   "ezerjo",
+   "feteasca-regala",
+   "portugieser-blau",
+   "blaufraenkisch",
+   "karat",
+   "kadarka-kek",
+   "jubileum-75",
+   "irsai-oliver",
+   "harslevelue",
+   "chardonnay-blanc",
+   "welschriesling",
+   "nero",
+   "nektar",
+   "muscat-ottonel",
+   "merlot-noir",
+   "medina",
+   "koevidinka",
+   "pinot-gris",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "pozsonyi",
+   "poeloeske-muskotaly",
+   "pinot-noir",
+   "pinot-blanc",
+   "cabernet-sauvignon",
+   "ezerfuertue",
+   "cserszegi-fueszeres"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-HU-A1342",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-HU-A1342_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Aletta",
+   "Csillám",
+   "Orpheus",
+   "Odüsszeusz",
+   "Kunleány"
+  ],
+  "spec_names": {
+   "zweigeltrebe-blau": "Zweigelt",
+   "veltliner-gruen": "Zöld veltelini",
+   "zenit": "Zenit",
+   "zala-gyoengye": "Zala gyöngye",
+   "cabernet-franc": "Cabernet franc",
+   "bianca": "Bianca",
+   "generosa": "Generosa",
+   "ezerjo": "Ezerjó",
+   "feteasca-regala": "Királyleányka",
+   "portugieser-blau": "Kékoportó",
+   "blaufraenkisch": "Kékfrankos",
+   "karat": "Karát",
+   "kadarka-kek": "Kadarka",
+   "jubileum-75": "Jubileum 75",
+   "irsai-oliver": "Irsai Olivér",
+   "harslevelue": "Hárslevelű",
+   "chardonnay-blanc": "Chardonnay",
+   "welschriesling": "Olasz rizling",
+   "nero": "Néró",
+   "nektar": "Nektár",
+   "muscat-ottonel": "Muscat ottonel",
+   "merlot-noir": "Merlot",
+   "medina": "Medina",
+   "koevidinka": "Kövidinka",
+   "pinot-gris": "Szürkebarát",
+   "sauvignon-blanc": "Sauvignon blanc",
+   "savagnin-blanc": "Tramini",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "riesling-weiss": "Rajnai rizling",
+   "pozsonyi": "Pozsonyi fehér",
+   "poeloeske-muskotaly": "Pölöskei muskotály",
+   "pinot-noir": "Pinot noir",
+   "pinot-blanc": "Pinot blanc",
+   "cabernet-sauvignon": "Cabernet sauv",
+   "ezerfuertue": "Ezerfürtű",
+   "cserszegi-fueszeres": "Cserszegi fűszeres"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-duna-tisza-kozi.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   19.40864,
+   46.97844
+  ],
+  "bbox": [
+   18.68843,
+   45.90521,
+   21.02832,
+   48.05825
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (HU333 Csongrád, HU331 Bács-Kiskun, HU322 Jász-Nagykun-Szolnok, HU102 Pest). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1342",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-HU-A1342_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013, 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Duna-Tisza-közi makes white, rosé, siller and red wines, each dry, medium-dry, medium-sweet or sweet. All need at least 8% total alcohol and 3.5 g/L of total acidity. Volatile acidity may reach 13.33 meq/L in rosés, 16.67 meq/L in whites and 20 meq/L in sillers and reds.\n\nWhite: fresh, of medium length, with the fruit and flower aromas of the grape in single-variety wines.\n\nRosé: made from black grapes. Light and fresh, with lively acidity, fruit such as raspberry, peach, sour cherry, redcurrant and wild strawberry, and sometimes floral notes.\n\nSiller: rounded acidity with moderate tannin and body. Single-variety wines show the grape, and blends vary with their proportions.\n\nRed: velvety and full-bodied, with rounded acidity and tannin that depends on the blend. Fruit and nut notes such as sour cherry, raspberry, walnut and redcurrant, with cinnamon, vanilla, chocolate and tobacco.",
+   "original": "Fehérborok Rövid szöveges leírás Friss, üde jellegű, közepesen hosszú ízű, fajtabor esetében a fajtára jellemző gyümölcs és virág illatokkal, ízekkel. Száraz, félszáraz, félédes vagy édes bor. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 8 alkoholtartalom (tömegszázalék): Minimális teljes 3,5 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 16,67 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Roséborok Rövid szöveges leírás Kékszőlőből készült friss, üde gyümölcs illatokkal, gyümölcs ízekkel (málna, őszibarack, meggy, ribizli, szamóca stb.), esetleg virág aromákkal rendelkező könnyed, élénk savakkal bíró friss bor. Száraz, félszáraz, félédes vagy édes bor. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 8 alkoholtartalom (tömegszázalék): Minimális teljes 3,5 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 13,33 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Sillerborok Rövid szöveges leírás Fajtaborok esetében a fajtára jellemző illatok, ízek, lekerekedett savakkal, házasított borok esetében a fajták házasítási arányától függő jelleggel, mérsékelt tannintartalommal, testességgel rendelkező borok. Száraz, félszáraz, félédes vagy édes bor. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-HU-A1342",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-HU-A1342_sd0.txt. Summed up in English for this atlas from the official Hungarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "This is Great Plain country, mostly less than 150 m above sea level. Most of the area has lime-rich sandy soils and the climate is continental.\n\nThe area is large and has a long tradition of growing vines and making wine.\n\nThe sandy soil shapes the wines. They suit shorter ageing and are generally light and low in acidity, though rich in alcohol in some years.",
+   "original": "Bor A termőhely környezeti jellemzőit alapvetően az alföldi jelleg határozza meg. A tengerszintfeletti magasság a területek többségén 150 m-nél kisebb. A terület zömén mésztartalmú homoktalajok találhatók. A termőhely klimatikus viszonyait a kontinentális éghajlat határozza meg. A termőhely nagy földrajzi kiterjedése miatt nagy hagyományokkal rendelkezik a szőlő és borkultúra területén. Az ökológiai környezet -elsősorban a homoktalajnak köszönhetően -jelentős hatással van a borok jellemzőire. A termőhely borai elsősorban rövidebb érlelésre alkalmasak, egyes évjáratokban alkoholban gazdagok, általában könnyűek, alacsony savtartalmuk.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-HU-A1342",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-HU-A1342_sd0.txt. Summed up in English for this atlas from the official Hungarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Aletta",
+     "Csillám",
+     "Orpheus",
+     "Odüsszeusz",
+     "Kunleány"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Aletta",
+     "Csillám",
+     "Orpheus",
+     "Odüsszeusz",
+     "Kunleány"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Sillerborok"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-01-26; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Fehérborok | Roséborok | Vörösborok",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/23191",
+   "title": "Technical file PGI-HU-A1342-AM01",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

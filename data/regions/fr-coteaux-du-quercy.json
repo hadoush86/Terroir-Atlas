@@ -1,0 +1,262 @@
+{
+ "id": "fr-coteaux-du-quercy",
+ "name": {
+  "local": "Coteaux du Quercy"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0499",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1400 of 26 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4311",
+     "title": "Cahier des charges (PDO-FR-A0499, eAmbrosia attachment 4311)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0499 — Coteaux du Quercy",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2142"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-coteaux-du-quercy.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   1.51643,
+   44.20971
+  ],
+  "bbox": [
+   1.04531,
+   44.01242,
+   1.66636,
+   44.40171
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cot",
+   "gamay-noir",
+   "merlot-noir",
+   "tannat"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cot": "Cot",
+   "gamay-noir": "Gamay",
+   "merlot-noir": "Merlot",
+   "tannat": "Tannat"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     },
+     {
+      "name": "Tannat",
+      "id": "tannat"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ]
+   }
+  ],
+  "roles_version": "26 octobre 2011",
+  "proportion_rules": {
+   "text": "The shares are checked over all the plots of the estate that make this wine. The main grape makes up 40% to 60% of the vineyard, each complementary grape at most 25% and the accessory grape at most 10%.",
+   "lang": "fr",
+   "original": "a) - La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée ; b) - La proportion du cépage principal est supérieure ou égale à 40 % de l'encépagement et inférieure ou égale à 60 % de l'encépagement ; - La proportion de chacun des cépages complémentaires est inférieure ou égale à 25 % de l'encépagement ; - La proportion du cépage accessoire est inférieure ou égale à 10 % de l'encépagement.",
+   "translated_by": "editorial"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4311",
+   "title": "Cahier des charges (PDO-FR-A0499, eAmbrosia attachment 4311)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0499",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0499_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 63.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 63.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4311",
+    "title": "Cahier des charges (PDO-FR-A0499, eAmbrosia attachment 4311)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 26 octobre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4311",
+    "title": "Cahier des charges (PDO-FR-A0499, eAmbrosia attachment 4311)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Coteaux du Quercy covers still red and rosé wines. Natural alcohol is at least 11%, and total alcohol at most 13% if the must is enriched. Reds ready for sale hold at most 0.3 g/L of malic acid.\n\nBottled wines hold at most 3 g/L of sugar and at least 46.51 milliequivalents per litre of total acidity. Volatile acidity is at most 15.30 milliequivalents per litre in reds and 12.24 in rosés. Total sulphur dioxide is at most 125 mg/L in reds and 150 mg/L in rosés.\n\nReds are deep in colour, with complex, powerful aromas: mostly red fruit, with vegetal and even floral notes.",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles rouges et rosés Les vins présentent un titre alcoométrique volumique naturel minimum de 11 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13%. La teneur maximale en acide malique des vins rouges est fixée à 0,3 gramme par litre, pour les lots prêts à être commercialisés en vrac ou conditionnés. Au stade du conditionnement, les vins présentent : -une teneur en acidité volatile inférieure ou égale à 15,30 milliéquivalents par litre (0,75 gramme par litre exprimé en H SO ) pour les vins rouges et à 12,24 2 4 milliéquivalents par litre (0,60 gramme par litre exprimée en H SO ) pour les vins 2 4 rosés ; -une teneur maximale en sucres fermentescibles (glucose + fructose) de 3 grammes par litre ; -une teneur maximale en anhydride sulfureux total de 125 milligrammes par litre pour les vins rouges et de 150 milligrammes par litre pour les vins rosés ; -une teneur minimale en acidité totale de 46,51 milliéquivalents par litre (2,28 grammes par litre exprimé en H SO ). 2 4 Caractéristiques organoleptiques Les vins rouges présentent une couleur profonde et soutenue et sont caractérisés, au nez, par des arômes complexes et puissants avec une dominante de fruits rouges associée à des notes végétales, voire florales. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0499",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0499_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is the “Bas-Quercy”, south of the Lot valley, where limestone plateaus and soft hills mix. It has 3 parts.\n\nThe centre is rolling hills at 150 to 280 m, on brown clay and limestone. Cereals, sunflowers, orchards and table grapes share the land, which is also in the Chasselas de Moissac area. Wine vines are in many small islands, high on the best slopes.\n\nThe north is limestone plateaus at 250 to 300 m, deeply cut by valleys that run south-west towards the Garonne. Part of it is the “Quercy blanc”, named for its white soils. Vines are scattered over the plateaus.\n\nThe south is 3 communes beyond the wide valley of the Aveyron, on river terraces of silt, sand, gravel and clay.",
+   "original": "Informations détaillées sur la zone géographique: a) – Description des facteurs naturels contribuant au lien La zone géographique s’étend sur la région naturelle du « Bas-Quercy », région du Quercy située au sud de la vallée du Lot. Située sur un substrat géologique tertiaire, où s’entremêlent plateaux calcaires lacustres et coteaux molassiques, le relief et le paysage y sont très contrastés. 3 ensembles composent cette zone géographique. Au centre de la zone géographique, un premier ensemble est caractérisé par des coteaux molassiques moyennement accidentés qui dessinent un paysage vallonné dont l’altitude varie entre 150 mètres et 280 mètres. Les sols développés sur ces coteaux sont des sols bruns calcaires ou calciques argileux. Le paysage est assez ouvert, parsemé de nombreux bosquets et petits bois. Le paysage agricole est très diversifié, caractérisé par la présence de grandes cultures, essentiellement céréales et tournesol, parcelles herbagères, vergers et vignes à raisin de table, cet ensemble étant également inclus dans la zone géographique de l’appellation d’origine protégée « Chasselas de Moissac ». Le vignoble est dispersé en de nombreux îlots situés sur les parties hautes des coteaux les mieux exposés. Au nord de la zone géographique, les coteaux sont dominés par des plateaux calcaires aux replats sommitaux étroits, s’élargissant en allant vers le Nord, et dont l’altitude moyenne se situe entre 250 mètres et 300 mètres. Les sols développés sont des rendzines plus ou moins évoluées. Les plateaux sont fortement entaillés par le réseau hydrographique secondaire très dense et diversifié, les vallées principales étant orientées nord-est/sud-ouest vers l’axe garonnais. La partie nord de cet ensemble appartient à la région du « Quercy blanc », petite région naturelle dont le nom fait référence à la couleur des sols. Le paysage agricole est caractérisé par des grandes cultures, essentiellement céréales, colza, tournesol et des parcelles herbagères. Le vignoble est implanté en îlots dispersés sur les plateaux. Au sud de la zone géographique, le troisième ensemble repose sur le territoire de 3 communes situées au sud de la large vallée de l'Aveyron, sur les terrasses alluviales de ce cours d’eau. Ces terrasses recouvrent les coteaux molassiques tertiaires qui apparaissent cependant à l’extrémité méridionale de cet ensemble. Les sols développés plus ou moins lessivés mêlent limons, sables plus ou moins grossiers, graves et argiles. Le paysage agricole est caractérisé par les grandes cultures et l’élevage. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0499",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0499_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

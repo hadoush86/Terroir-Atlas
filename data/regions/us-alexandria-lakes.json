@@ -1,0 +1,146 @@
+{
+ "id": "us-alexandria-lakes",
+ "name": {
+  "local": "Alexandria Lakes",
+  "en": "Alexandria Lakes"
+ },
+ "country": "US",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.177",
+  "status": "registered",
+  "year_created": {
+   "value": 2003,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.177",
+     "title": "27 CFR § 9.177 Alexandria Lakes",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2003-01-14."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "MN"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.177",
+   "title": "27 CFR § 9.177 Alexandria Lakes",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-alexandria-lakes.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -95.37712,
+   45.98644
+  ],
+  "bbox": [
+   -95.41586,
+   45.93191,
+   -95.33259,
+   46.03059
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The beginning point is on the Alexandria West, Minn. map between Lake Carlos and Lake Darling at benchmark (BM) 1366, which is an unmarked bridge on County Road 11, known as the Carlos-Darling Bridge. From this point the boundary line continues— (2) Along the Carlos-Darling bridge and then northeasterly along the western shore of Lake Carlos on to the Alexandria East, Minn. map; then (3) Along the shoreline until the point where the Lake Carlos shoreline parallels an unlabeled road known as County Road 38; then (4) North along County Road 38 until it intersects with an unlabeled road known as County Road 62; then (5) North along County Road 62 on to the Lake Miltona, East, Minn. map and then on to an unlabeled road known as Buckskin Road; then (6) North on Buckskin Road to the point at BM 1411; then (7) North from BM 1411 in a straight line to the south shoreline of Lake Miltona; then (8) Generally west along the south shoreline of Lake Miltona onto the Lake Miltona West, Minn. map until the southern shoreline parallels an unlabeled road known as Krohnfeldt Drive; then (9) South and then west along Krohnfeldt Drive until it intersects with an unlabeled road known as County Road 34; then (10) South along County Road 34 until the point where County Road 34 runs parallel to Lake Ida's eastern shoreline; then (11) South along Lake Ida's eastern shoreline, then onto the Alexandria West, Minn. map to the point where two unlabeled roads known as Burkey's Lane and Sunset Strip Road intersect; then (12) South along Sunset Strip Road to the point where it intersects with an unlabeled road known as County Road 104; then (13) Generally east along County Road 104 until it intersects with an unlabeled road known as County Road 34; then (14) East along County Road 34 until it intersects with an unlabeled road known as County Road 11; then (15) East along County Road 11 to the beginning point for the area at BM 1366, at the Carlos-Darling Bridge.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.177",
+     "title": "27 CFR § 9.177 Alexandria Lakes",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

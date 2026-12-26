@@ -1,0 +1,359 @@
+{
+ "id": "de-landwein-rhein",
+ "name": {
+  "local": "Landwein Rhein"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-DE-A1286",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-DE-A1286 — Landwein Rhein",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8170"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "regent",
+   "blaufraenkisch",
+   "schiava-grossa",
+   "kerner",
+   "pinot-blanc",
+   "portugieser-blau",
+   "pinot-gris",
+   "silvaner-gruen",
+   "dornfelder",
+   "pinot-noir",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "domina",
+   "osteiner",
+   "hoelder",
+   "cabernet-dorsa",
+   "hibernal",
+   "veltliner-gruen",
+   "chasselas-blanc",
+   "heroldrebe",
+   "helfensteiner",
+   "scheurebe",
+   "helios",
+   "heunisch-weiss",
+   "neronet",
+   "bronner-17129",
+   "elbling-rot",
+   "rotberger",
+   "merlot-noir",
+   "ortega",
+   "merzling",
+   "rondo",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "sirius",
+   "cabernet-mitos",
+   "cabernet-dorio",
+   "prinzipal",
+   "kernling",
+   "wildmuskat",
+   "muscat-ottonel",
+   "arnsburger",
+   "kanzler",
+   "deckrot",
+   "prior",
+   "palas",
+   "wuerzer",
+   "cantaro-2065",
+   "tauberschwarz",
+   "welschriesling",
+   "solaris",
+   "cabernet-carol",
+   "huxelrebe",
+   "cabernet-sauvignon",
+   "irsai-oliver",
+   "andre",
+   "chardonnay-blanc",
+   "schoenburger",
+   "auxerrois",
+   "rieslaner",
+   "riesling-rot",
+   "dakapo",
+   "johanniter",
+   "reichensteiner",
+   "bacchus-weiss",
+   "regner",
+   "juwel",
+   "mariensteiner",
+   "zweigeltrebe-blau",
+   "ehrenbreitsteiner",
+   "serena",
+   "sulmer",
+   "morio-muskat",
+   "villaris",
+   "phoenix",
+   "acolon",
+   "elbling-weiss",
+   "muscat-a-petits-grains-blancs",
+   "saphira",
+   "ehrenfelser",
+   "staufer",
+   "sibera",
+   "faberrebe",
+   "pinot-precoce-noir",
+   "albalonga",
+   "perle",
+   "nobling",
+   "freisamer",
+   "septimer",
+   "silvaner-blau",
+   "siegerrebe",
+   "fontanara",
+   "sauvignon-blanc",
+   "orion",
+   "malingre-precoce",
+   "dunkelfelder",
+   "gutenborner",
+   "saint-laurent",
+   "silcher",
+   "bouvier",
+   "pinot-meunier",
+   "goldriesling",
+   "accent",
+   "allegro",
+   "bolero",
+   "cabernet-franc",
+   "syrah",
+   "chardonnay-rose",
+   "raeuschling-weiss",
+   "sauvignon-gris",
+   "affenthaler",
+   "blauburger",
+   "piroso",
+   "primitivo",
+   "rubinet",
+   "gewuerztraminer",
+   "muscat-a-petits-grains-rouges",
+   "chasselas-rose",
+   "muscat-hamburg",
+   "savagnin-rose",
+   "veltliner-fruehrot",
+   "orleans-gelb"
+  ],
+  "unresolved": [
+   {
+    "name": "Färbertraube",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Roter Räuschling",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Blauer Elbling",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1286",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1286_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1286",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1286_sd0.txt."
+   }
+  ],
+  "principal": [
+   "riesling-weiss",
+   "mueller-thurgau-weiss",
+   "pinot-noir",
+   "dornfelder",
+   "silvaner-gruen",
+   "pinot-gris",
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "schiava-grossa",
+   "pinot-meunier",
+   "blaufraenkisch",
+   "regent",
+   "chasselas-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1286",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1286_sd0.txt."
+  },
+  "spec_names": {
+   "chasselas-blanc": "Gutedel",
+   "regent": "Regent",
+   "blaufraenkisch": "Blauer Limberger",
+   "pinot-meunier": "Schwarzriesling",
+   "schiava-grossa": "Blauer Trollinger",
+   "kerner": "Kerner",
+   "portugieser-blau": "Blauer Portugieser",
+   "dornfelder": "Dornfelder",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "muscat-a-petits-grains-rouges": "Roter Muskateller",
+   "chasselas-rose": "Roter Gutedel",
+   "muscat-hamburg": "Muskat Hamburg",
+   "savagnin-rose": "Roter Traminer",
+   "veltliner-fruehrot": "Früher Roter Malvasier",
+   "orleans-gelb": "Orleans",
+   "pinot-blanc": "Weißer Burgunder",
+   "pinot-gris": "Ruländer",
+   "silvaner-gruen": "Grüner Silvaner",
+   "pinot-noir": "Blauer Spätburgunder",
+   "riesling-weiss": "Weißer Riesling"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-landwein-rhein.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   7.98545,
+   50.74803
+  ],
+  "bbox": [
+   5.87142,
+   48.96657,
+   10.23286,
+   52.52902
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (DEB Rheinland-Pfalz, DEA Nordrhein-Westfalen, DE7 Hessen). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1286",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1286_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wine must hold at least 4.5% alcohol. If it is enriched, which means its natural alcohol is raised in the cellar, total alcohol may reach 11.5% in whites and rosés and 12% in reds.\n\nDry means at most 4 g/L of sugar, or 9 g/L when total acidity is no more than 2 g/L below the sugar. Medium dry goes up to 12 g/L, or 18 g/L when total acidity is no more than 10 g/L below the sugar. Sweeter wines up to 45 g/L are called lieblich, and those from 45 g/L up are sweet (süß). Total acidity is at least 3.5 g/L.",
+   "original": "Analysemerkmale: 2.1. Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der Verordnung (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Mindest-und Höchstwerte, die bei Landwein eingehalten werden müssen, um die Bezeichnung verwenden zu dürfen: • · Vorhandener Alkoholgehalt von mindestens 4,5 % vol. •· Gesamtalkoholgehalt nach Anreicherung max. 11,5 % vol bei Weiß-und Roséwein sowie max. 12 %vol bei Rotwein. •· Entsprechend dem Gesamtzuckergehalt dürfen folgende Geschmacksangaben verwendet werden: Geschmacksangabe Zuckergehalt: trocken Wenn der Zuckergehalt folgende Werte nicht überschreitet: -4 g/l oder -9 g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 2 g/l niedriger ist als der Restzuckergehalt. halbtrocken Wenn der Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte aber nicht überschreitet: -12 g/l oder -18 g/l, sofern der in g/Liter Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Restzuckergehalt. lieblich Wenn sein Zuckergehalt den vorgenannten Höchstwert überschreitet, aber nicht mehr als 45 g/l beträgt. süß Wenn sein Zuckergehalt mindestens 45 g/l beträgt. • · Gesamtsäure muss mindestens 3,5 g/l betragen. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1286",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1286_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area takes in the vineyards on the right bank of the Rhine from Frankfurt am Main to Bonn, those south of Darmstadt down to the border with Baden, and those around Groß-Umstadt and Roßdorf. In Rhineland-Palatinate it covers the Haardt edge and the plain in front of it, Rheinhessen, and the Nahe, Mosel, Ahr and Middle Rhine valleys. The Siebengebirge in North Rhine-Westphalia belongs to it too.\n\nVines grow from about 50 to 410 metres, at about 175 metres on average. More than half of the vineyards face south-east to south-south-west.\n\nSuch a wide area has many soils. Loess and river deposits are common, and so are limestone and marl. In places there is Rotliegend rock. The north is mostly Devonian: slate, sandstone and claystone, with some islands of loess.\n\nThe vineyards average about 9.9 °C over the year. The coolest are in the far west of the Nahe valley. The warmest are on the lower Mosel, near the Neuwied basin, and in the Upper Rhine valley. About 620 mm of rain falls in a year.",
+   "original": "Angaben zum geografischen Gebiet 8.1. Geografische Verhältnisse 8.1.1. Landschaft und Morphologie Das Landweingebiet Rhein umfasst rechtsrheinisch die Rebflächen von Frankfurt am Main bis Bonn mit den angrenzenden Gemeinden Königswinter, und Bad Honnef. Darüber hinaus die südlich von Darmstadt gelegen Rebflächen von Seeheim-Jugenheim bis zur hessisch-badischen Landesgrenze sowie den Rebflächen um Groß-Umstadt und Roßdorf. In Rheinland-Pfalz erstreckt sich das Landweingebiet Rhein auf den Haardtrand und das Vorderpfälzische Tiefland, auf das Rheinhessische Tafel-und Hügelland, das Naheland und Saar-Nahe-Bergland, das Moseltal, das Ahrtal (Ahr) und das Mittelrheintal. Daran angrenzend liegt der Bereich Siebengebirge in Nordrhein-Westfalen. Im Landweingebiet Rhein erstreckt sich Weinbau von Höhen um 50 m bis zu Höhen von 410 m. Berechnet man einen Durchschnittswert, so liegen die Rebflächen im Schnitt in ca. 175 m Höhe über NN. Die Weinberge im Landweingebiet Rhein sind hauptsächlich (zu über 50 %) SE-SSW exponiert, bezogen auf das gesamte Anbaugebiet zeigen die Rebflächen eine durchschnittliche Exposition von 163° (SSE). 8.1.2. Geologie Da sich die Rebflächen des Landweingebietes Rhein über unterschiedliche Naturräume erstrecken, liegen auch entsprechend heterogene geologisch-boden-kundliche Ausgangsbedingungen vor. Dabei treten quartäre Ablagerungen äolischer und fluviatiler Art (Löss, Flussablagerungen) auf. Man findet aber auch tertiäre Gesteine (Kalksteine, Mergel). Teilweise treten Gesteine des Rotliegend sowie pleistozäner Löss in Erscheinung. Untergeordnet sind aber auch hier tertiäre Gesteine zu finden. Der nördliche Bereich ist überwiegen von devonischen Gesteinen geprägt. Es herrschen Schiefer sowie Sand-und Tonsteine vor. Stellenweise sind auch Lössinseln oder Flussablagerungen vorhanden. 8.2. Natürliche Einflüsse Bezogen auf die Rebflächen des gesamten Landweingebietes Rhein beträgt die Jahresdurchschnittstemperatur im Mittel ca. 9,9 °C. Die geringsten Werte sind im westlichsten Teil des Nahetals zu lokalisieren, die höchsten Temperaturwerte findet man an der Untermosel im Übergang zum Neuwieder Becken und im Oberrheingraben. Betrachtet man nur die Vegetationsperiode, so ergibt sich eine Durchschnittstemperatur von minimal 12,5 °C und maximal 15,3 °C. Die Rebfläche im Landweingebiet Rhein erhält im Mittel ein Niederschlag in der Höhe von 620 mm. In der Vegetationsperiode fallen durchschnittlich Niederschläge von 320 bis 540 mm. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1286",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1286_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Färbertraube",
+     "Roter Räuschling",
+     "Blauer Elbling"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Weiß-und Roséwein | Rotwein",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1286",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

@@ -1,0 +1,415 @@
+{
+ "id": "it-provincia-di-pavia",
+ "name": {
+  "local": "Provincia di Pavia"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A1015",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A1015 — Provincia di Pavia",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5641"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vespolina",
+   "verdese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bussanello",
+   "barbera-nera",
+   "ancellotta",
+   "garganega",
+   "freisa",
+   "blaufraenkisch",
+   "fortana-nera",
+   "erbaluce-bianca",
+   "dolcetto",
+   "kerner",
+   "invernenga",
+   "terzi-1",
+   "groppello-gentile",
+   "groppello-di-mocasina",
+   "croatina",
+   "corvina-veronese",
+   "cortese",
+   "chardonnay-blanc",
+   "carmenere",
+   "nebbiolo",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "moscato-di-scanzo",
+   "muscat-a-petits-grains-blancs",
+   "mornasca",
+   "montepulciano",
+   "molinara",
+   "pinot-meunier",
+   "merlot-noir",
+   "marzemino",
+   "malvasia-di-candia-aromatica",
+   "malvasia-bianca-di-candia",
+   "lambrusco-viadanese",
+   "lambrusco-salamino",
+   "lambrusco-marani",
+   "lambrusco-maestri",
+   "lambrusco-grasparossa",
+   "lambrusco-di-sorbara",
+   "lagrein",
+   "syrah",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "sangiovese",
+   "rossola-nera",
+   "verdea",
+   "veltliner-gruen",
+   "uva-rara",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "trebbiano-giallo",
+   "verdicchio-bianco",
+   "gewuerztraminer",
+   "friulano",
+   "timorasso",
+   "teroldego",
+   "rondinella",
+   "welschriesling",
+   "riesling-weiss",
+   "rebo",
+   "raboso-veronese",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pignola-valtellinese",
+   "verdot-petit"
+  ],
+  "unresolved": [
+   {
+    "name": "Bonarda",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Negrara",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 3 names in that list could not be matched to a variety in the atlas: Bonarda, Negrara, Pignola.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1015",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1015_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1015",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A1015_sd0.txt."
+   }
+  ],
+  "principal": [
+   "vespolina",
+   "verdese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bussanello",
+   "barbera-nera",
+   "ancellotta",
+   "garganega",
+   "freisa",
+   "blaufraenkisch",
+   "fortana-nera",
+   "erbaluce-bianca",
+   "dolcetto",
+   "kerner",
+   "invernenga",
+   "terzi-1",
+   "manzoni-bianco",
+   "groppello-gentile",
+   "groppello-di-mocasina",
+   "croatina",
+   "corvina-veronese",
+   "cortese",
+   "chardonnay-blanc",
+   "carmenere",
+   "nebbiolo",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-roses",
+   "moscato-giallo",
+   "moscato-di-scanzo",
+   "mornasca",
+   "montepulciano",
+   "molinara",
+   "pinot-meunier",
+   "merlot-noir",
+   "marzemino",
+   "malvasia-di-candia-aromatica",
+   "malvasia-bianca-di-candia",
+   "lambrusco-viadanese",
+   "lambrusco-salamino",
+   "lambrusco-marani",
+   "lambrusco-maestri",
+   "lambrusco-grasparossa",
+   "lambrusco-di-sorbara",
+   "lagrein",
+   "syrah",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "sangiovese",
+   "rossola-nera",
+   "verdea",
+   "veltliner-gruen",
+   "uva-rara",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "trebbiano-giallo",
+   "verdicchio-bianco",
+   "gewuerztraminer",
+   "friulano",
+   "timorasso",
+   "teroldego",
+   "rondinella",
+   "riesling-weiss",
+   "rebo",
+   "raboso-veronese",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "muscat-a-petits-grains-blancs",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A1015",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A1015_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Bonarda",
+   "Negrara",
+   "Pignola"
+  ],
+  "spec_names": {
+   "vespolina": "Vespolina",
+   "verdese": "Verdese",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "bussanello": "Bussanello",
+   "barbera-nera": "Barbera",
+   "ancellotta": "Ancellotta",
+   "garganega": "Garganega",
+   "freisa": "Freisa",
+   "blaufraenkisch": "Franconia",
+   "fortana-nera": "Fortana",
+   "erbaluce-bianca": "Erbaluce",
+   "dolcetto": "Dolcetto",
+   "kerner": "Kerner",
+   "invernenga": "Invernenga",
+   "terzi-1": "Incrocio Terzi n. 1",
+   "manzoni-bianco": "Incrocio Manzoni 6.0.13",
+   "groppello-gentile": "Groppello Gentile",
+   "groppello-di-mocasina": "Groppello di S. Stefano",
+   "croatina": "Croatina",
+   "corvina-veronese": "Corvina",
+   "cortese": "Cortese",
+   "chardonnay-blanc": "Chardonnay",
+   "carmenere": "Carmenere",
+   "nebbiolo": "Nebbiolo",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "muscat-a-petits-grains-roses": "Moscato Rosa",
+   "moscato-giallo": "Moscato Giallo",
+   "moscato-di-scanzo": "Moscato di Scanzo",
+   "mornasca": "Mornasca",
+   "montepulciano": "Montepulciano",
+   "molinara": "Molinara",
+   "pinot-meunier": "Meunier",
+   "merlot-noir": "Merlot",
+   "marzemino": "Marzemino",
+   "malvasia-di-candia-aromatica": "Malvasia di Candia Aromatica",
+   "malvasia-bianca-di-candia": "Malvasia Bianca di Candia",
+   "lambrusco-viadanese": "Lambrusco Viadanese",
+   "lambrusco-salamino": "Lambrusco Salamino",
+   "lambrusco-marani": "Lambrusco Marani",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "lambrusco-grasparossa": "Lambrusco Grasparossa",
+   "lambrusco-di-sorbara": "Lambrusco di Sorbara",
+   "lagrein": "Lagrein",
+   "syrah": "Syrah",
+   "schiava-grossa": "Schiava Grossa",
+   "schiava-grigia": "Schiava Grigia",
+   "schiava-gentile": "Schiava Gentile",
+   "sauvignon-blanc": "Sauvignon",
+   "sangiovese": "Sangiovese",
+   "rossola-nera": "Rossola Nera",
+   "verdea": "Verdea",
+   "veltliner-gruen": "Veltliner",
+   "uva-rara": "Uva Rara",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "verdicchio-bianco": "Trebbiano di Soave",
+   "gewuerztraminer": "Traminer Aromatico",
+   "friulano": "Tocai Friulano",
+   "timorasso": "Timorasso",
+   "teroldego": "Teroldego",
+   "rondinella": "Rondinella",
+   "riesling-weiss": "Riesling",
+   "rebo": "Rebo",
+   "raboso-veronese": "Raboso Veronese",
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "verdot-petit": "Petit Verdot",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "welschriesling": "Riesling Italico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-provincia-di-pavia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   9.13658,
+   45.03804
+  ],
+  "bbox": [
+   8.50487,
+   44.68401,
+   9.54868,
+   45.39384
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITC48 Pavia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1015",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A1015_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The Bianco and the whites with a named grape, also lightly sparkling, are straw yellow. The nose is intense and fruity. The taste is typical and fresh, from dry to sweet, and at times lively. Total alcohol is at least 9%, dry extract without sugar at least 14 g/L and total acidity at least 4.5 g/L.\n\nThe Rosso and the reds with a named grape, also lightly sparkling, are ruby. The nose is complex and fruity. The taste is harmonious and typical, from dry to sweet, and at times lively. Total alcohol is at least 9% and dry extract without sugar at least 18 g/L.",
+   "original": "Provincia di Pavia Bianco, Bianco frizzante, varietali bianchi, varietali bianchi frizzanti. Breve descrizione testuale Vino di colore giallo paglierino; profumo intenso, fruttato; sapore tipico, fresco, da secco a dolce, talvolta vivace. Titolo alcolometrico volumico totale minimo: 9% vol; Estratto non riduttore minimo: 14 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Provincia di Pavia Rosso, Rosso frizzante, varietali rossi, varietali rossi frizzanti. Breve descrizione testuale Vino di colore rosso rubino; profumo complesso, fruttato; sapore armonico, tipico, da secco a dolce, talvolta vivace. Titolo alcolometrico volumico totale minimo: 9% vol; Estratto non riduttore minimo: 18 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1015",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1015_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The province of Pavia is dry in winter and breezy in summer, with wide temperature swings. This suits it to grapes and wine. Training, spacing and pruning are the traditional ones, and the yields give the wine particular complexity.\n\nMany documents record the wine history. The text sees in it the proof of the link between people and the quality of the wine. The IGT was recognised in 1995.",
+   "original": "IGT Provincia di Pavia La provincia di Pavia è un territorio, con clima asciutto d’inverno e ventilato in estate e grandi escursioni termiche: queste caratteristiche lo rendono una zona vocata alla produzione di uva e di vino. Le forme di allevamento, i sesti d’impianto e i sistemi di potatura sono quelli tradizionali. Le rese produttive danno al vino particolare complessità. Dal punto di vista analitico e organolettico il vino ha caratteristiche che permettono l’individuazione del legame con l’ambiente. La storia vitivinicola, attestata da molti documenti, è la prova della connessione ed interazione esistente tra i fattori umani e la qualità del vino. L’IGT «Provincia di Pavia» è stata riconosciuta nel 95.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A1015",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1015_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Bonarda",
+     "Negrara"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Bonarda",
+     "Negrara",
+     "Pignola"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Provincia di Pavia Malvasia passito: Malvasia",
+     "Provincia di Pavia Moscato passito: Moscato"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

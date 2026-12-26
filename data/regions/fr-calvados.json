@@ -1,0 +1,229 @@
+{
+ "id": "fr-calvados",
+ "name": {
+  "local": "Calvados"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1222",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1222 — Calvados",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2381"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-rouges",
+   "cot",
+   "mueller-thurgau-weiss",
+   "negrette",
+   "muscat-a-petits-grains-roses",
+   "muscat-ottonel",
+   "muscat-a-petits-grains-blancs",
+   "chasselas-rose",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chenin-blanc",
+   "grolleau-noir",
+   "grolleau-gris",
+   "chasselas-blanc",
+   "sauvignon-gris",
+   "gamay-noir",
+   "sacy",
+   "gewuerztraminer",
+   "abouriou",
+   "folle-blanche",
+   "sauvignon-blanc",
+   "gamay-teinturier-de-bouze",
+   "savagnin-rose",
+   "savagnin-blanc",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir",
+   "cabernet-franc",
+   "melon",
+   "egiodola",
+   "pinot-gris",
+   "pinot-blanc",
+   "pinot-meunier",
+   "pineau-d-aunis",
+   "auxerrois",
+   "poulsard-noir",
+   "portugieser-blau",
+   "gamaret",
+   "gamay-teinturier-de-chaudenay",
+   "arbois-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "Muscat Cendré",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1222",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1222_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1222",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1222_sd0.txt."
+  },
+  "spec_names": {
+   "arbois-blanc": "Orbois"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-calvados.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -0.23673,
+   49.09291
+  ],
+  "bbox": [
+   -1.15957,
+   48.75222,
+   0.44606,
+   49.42986
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR251 Calvados). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1222",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1222_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Calvados, as a wine name, covers still red, rosé, gris and white wines. Actual alcohol is at least 8.5%. Limits for volatile acidity, total acidity, total sulphur dioxide and total alcohol are those of EU law.\n\nThe wines are often fruity, more or less so depending on the grape and the winemaking. Whites, rosés and gris show fruit and flowers and keep some finesse. Reds are made for a supple frame.",
+   "original": "Caractéristiques analytiques Les vins bénéficiant de l'indication géographique protégée \"Calvados\" sont des vins tranquilles rouges, rosés, gris et blancs. Les vins indication géographique protégée « Calvados » présentent un titre alcoométrique volumique acquis minimum de 8,5 %. Les teneurs (minimum et maximum) en acidité volatile, en acidité totale, en anhydride sulfureux total et le titre alcoométrique volumique total sont fixés par la règlementation communautaire. Caractéristiques organoleptiques les vins produits sont marqués par des arômes fruités souvent présents même si leur intensité et leur nature varient selon les cépages et les technologies utilisés. Pour les vins blancs, rosés et gris, les méthodes de vinification permettent l'expression de notes fruitées et florales, tout en conservant une certaine finesse. Pour les vins rouges, les extractions sont conduites pour obtenir des structures souples.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1222",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1222_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "This small area lies in the middle valley of the Dives, a river that crosses the department of Calvados from south to north. Vines grow only in the former commune of Grisy, now part of Vendeuvre.\n\nThey stand low, at 30 to 70 m, on slopes facing south to south-east. The soils are shallow, very stony clay and limestone that drain well. Rain is about 600 mm a year, a thirty-year average. The local climate is oceanic with a southern touch, unusually dry for Normandy.\n\nA vineyard stood on this exact spot until the end of the 18th century, as deeds and the Cassini map show. It was replanted in 1995.\n\nThe soils supply water evenly and warm up fast. Pinot Noir, Pinot Gris, Auxerrois, Sauvignon Blanc, Chardonnay, Melon and Müller-Thurgau have adapted, and are mostly made on their own. The wines are usually dry and very fine. A few whites and rosés are softer, and there are light “primeur” or “nouveau” wines.",
+   "original": "Informations détaillées sur la zone géographique: Au nord-ouest de la France et au sein du département du Calvados se distingue par ses sols et son climat une zone de la moyenne vallée de la Dives, fleuve côtier traversant celui-ci du Sud au Nord. Le vignoble s’y développe sur des sols argilo-calcaires superficiels, filtrants, et très pierreux, sur formations bathoniennes, en pente sud à sud-est, et à faible altitude (30 à 70m). Il est sous l’influence climatique directe de la vallée de la Dives. Les précipitations y sont de l’ordre de 600 mm par an sur une moyenne trentenaire. Son microclimat est à tendance océanique avec des nuances méridionales. Ainsi, ces caractéristiques sont propices au développement de la vigne. Aujourd’hui, les vignes sont implantées uniquement sur le territoire de l’ancienne commune de Grisy (rattachée depuis à celle de Vendeuvre). Informations détaillées sur le produit: ème Un vignoble existait déjà jusqu’à la fin du 18 siècle, à l’emplacement exact de l’actuel. Cet antécédent historique est attesté par des actes notariés, et la carte dite « de Cassini » géographe officiel du roi Louis XV. Grâce à un milieu géographique particulièrement bien adapté, ce vignoble a pu être réimplanté et sa renaissance remonte à 1995. Les sols assurent à la vigne une parfaite régularité de l’alimentation en eau tout au long du cycle végétatif, et ont la capacité de se réchauffer rapidement. C’est grâce à cela, que quelques cépages ont su s’adapter, comme le pinot noir N, le pinot gris G, l’auxerrois B, le sauvignon B, le chardonnay B, le melon B et le müller-Thurgau B. Ces cépages sont principalement vinifiés en mono-cépages ce qui permet l’expression maximale du terroir dont ils sont issus. Les vins sont généralement secs et d’une grande finesse. De plus petites productions en vins blancs et rosés peuvent présenter des notes moelleuses. L’IGP Calvados se décline également avec la mention « primeur » ou « nouveau ». Ce sont des vins friands, aromatiques et légers. Lien causal: La conjonction de facteurs naturels associant un sol mince calcaire en situation de pente exposée sud-est et soumis à un microclimat sec, exceptionnel en Normandie, a permis de révéler des vins d’une grande finesse. La réputation du vignoble est déjà bien établie, notamment grâce à différents concours, et à sa diffusion extraterritoriale. Les vins répondent à une demande locale forte, et ils contribuent au maintien d’une activité économique, touristique et folklorique dans ce petit coin de Normandie. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1222",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1222_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Muscat Cendré"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Calvados primeur / nouveau"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "sont des vins tranquilles rouges, rosés, gris et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1222",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

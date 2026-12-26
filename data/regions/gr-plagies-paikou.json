@@ -1,0 +1,183 @@
+{
+ "id": "gr-plagies-paikou",
+ "name": {
+  "local": "Πλαγιές Πάικου",
+  "translit": "Plagies Paikou"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1088",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1088 — Πλαγιές Πάικου",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7004"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "limnio",
+   "syrah",
+   "negoska",
+   "malagouzia"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1088",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1088_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1088",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1088_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-plagies-paikou.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.45,
+   40.933
+  ],
+  "bbox": [
+   22.27096,
+   40.79774,
+   22.62904,
+   41.06826
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR123 Kilkis). The demarcated area lies within them and can be smaller. The pin stands on Goumenissa, the town on the slopes of Mount Paiko.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Goumenissa",
+    "title": "Goumenissa",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1088",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1088_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry, medium sweet and sweet white and red wines; dry, medium dry and medium sweet rosé wine.\n\nThe white wines must hold at least 11.5% alcohol. Sugar by style: dry up to 9 g/L; medium dry 4.5 to 17.5 g/L; medium sweet 12.5 to 45 g/L.\n\nThe grapes must give a natural alcohol of at least 11%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος : 11.0 % Vol -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.5 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος : 11.0 % Vol -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ( g/l ):Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g /l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.5 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος : 11.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/ l ): Ελάχιστη 12,5 -Μέγιστη 45 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1088",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1088_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The climate is between dry and moist. From April to October there are 1980 degree days above 10°C and 1818 hours of sun. The ripening month has a mean of 19.8°C and 65 mm of rain, out of 650 mm a year. The north wind Vardaris rules the winter, and mild southerly breezes and north-easterly winds cool the summer.\n\nThe rocks around Goumenissa are granite, sandstone, schist, ophiolite and limestone, with deposits of red earth, marl and marly limestone. Soils are mostly neutral to alkaline, rich in calcium carbonate except in a few places, and feed the vines well.\n\nThe name grew out of the success of the Goumenissa appellation, which led growers to plant more grape varieties across a wider area.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η φήμη που έχει αποκτήσει η περιοχή από την εδραίωση του ΠΟΠ ΓΟΥΜΕΝΙΣΣΑ οδήγησε στην εξάπλωση της σύγχρονης αμπελοκαλλιέργειας στην ευρύτερη περιοχή του ΠΓΕ ΠΛΑΓΙΕΣ ΠΑΪΚΟΥ με την καλλιέργεια μεγαλύτερου αριθμού ποικιλιών αμπέλου των οποίων οι σταφυλές δίνουν προϊόντα με απήχηση στην αγορά. Έτσι η αναγνώριση του ΠΓΕ ΠΛΑΓΙΕΣ ΠΑΪΚΟΥ είναι ουσιαστικά αποτέλεσμα της μακρόχρονης αναπτυξιακής πορείας της αμπελοοινικής παραγωγής στην περιοχή καθώς βασίστηκε στην παράδοση που υπάρχει και στην σύγχρονη υποδομή που αναπτύχτηκε τα τελευταία χρόνια. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Κλίμα ο Το κλίμα κατατάσσεται ( κατά LANG) στην κατηγορία του υπόξηρου ως ύφυγρου αντίστοιχα. Θερμικό άθροισμα (βάση 10 ο C) : 1980 βαθμοημέρες από τον Απρίλιο ως τον Οκτώβριο. Ηπειρωτικότητα : 20.93 C. Ώρες ηλιοφάνειας : 1818 από τον ο Απρίλιο ως τον Οκτώβριο. Μέση θερμοκρασία του μήνα ωρίμανσης: 19.8 C. Υετός : 650 mm κατά το έτος, 65 mm κατά τον μήνα ωρίμανσης. Άνεμοι : Τη χειμερινή περίοδο επικρατεί ο Βόρειος άνεμος Βαρδάρης. Το καλοκαίρι επικρατούν ήπιοι τοπικοί άνεμοι( αύρες) κυρίως νότιας διευθύνσεως αλλά και Βορειοανατολικοί ( μελτέμια) που μειώνουν την επίδραση των θερμοκρασιών του θέρους. Έδαφος Η Ευρύτερη περιοχή της Γουμένισσας αποτελείται από γρανιτικού τύπου πετρώματα, ψαμμίτες, σχιστόλιθους, οφιόλιθους, ασβεστόλιθους, ενώ το μητρικό υλικό της από αποθέσεις με κοκκινοχώματα, μάργγες και μαργαικούς ασβεστόλιθους σε σκληρές και μαλακές στρώσεις. Τα εδάφη της ζώνης είναι στην πλειονότητα τους ουδέτερης ως αλκαλικής αντίδρασης. Η περιοχή διαθέτει ικανές έως μεγάλες ποσότητες τόσο ισοδύναμου όσο και ενεργού ανθρακικού ασβεστίου εκτός από ορισμένες θέσεις που απουσιάζει το ανθρακικό ασβέστιο. Γενικά η εναλλακτική ικανότητα των εδαφών της περιοχής βρίσκεται σε πολύ ικανοποιητικά επίπεδα και εφοδιάζει επαρκώς τα φυτά σε θρεπτικά στοιχεί, λόγω της παρουσίας μεγάλου ποσοστού σμεκτικών στα ορυκτά της αργίλου, ενώ η παρουσία τόσο του εναλλακτικού ασβεστίου όσο και του εναλλακτικού μαγνησίου είναι υψηλή. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1088",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1088_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός, ημίξηρος , ημίγλυκος και γλυκός | Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός | Οίνος Ερυθρωπός ξηρός, ημίξηρος και ημίγλυκος",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11556",
+   "title": "Single document PGI-GR-A1088",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "id": "lambrusco-di-sorbara",
+ "prime_name": "LAMBRUSCO DI SORBARA",
+ "display_name": "Lambrusco Di Sorbara",
+ "vivc": 6690,
+ "wikidata": "Q1474221",
+ "berry_colour": "noir",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "AMBROSTINE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CILIEGIA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "LAMBRUSCA DI SORBARA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "LAMBRUSCA DI SORBARA A FOGLIA VERDE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "LAMBRUSCCHETTA DI SORBARA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "LAMBRUSCO DI SORBARA A FOGLIA ROSSA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "LAMBRUSCO DI SORBARA A FOGLIA VERDE",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 24853",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "LAMBRUSCO SORBARESE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SORBARA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "ITALY",
+  "parents": [],
+  "pedigree_confirmed_by_markers": null,
+  "pedigree_as_given": null,
+  "breeder": null,
+  "year_crossed": null,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=6690",
+    "title": "VIVC passport 6690 — LAMBRUSCO DI SORBARA",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=6690",
+   "title": "VIVC passport 6690 — LAMBRUSCO DI SORBARA",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q1474221",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [
+  "it-alpi-retiche",
+  "it-alto-livenza",
+  "it-alto-mincio",
+  "it-colli-trevigiani",
+  "it-collina-del-milanese",
+  "it-dell-emilia",
+  "it-lambrusco-di-sorbara",
+  "it-lambrusco-mantovano",
+  "it-modena",
+  "it-provincia-di-mantova",
+  "it-provincia-di-pavia",
+  "it-quistello",
+  "it-reggiano",
+  "it-sabbioneta",
+  "it-sebino",
+  "it-terre-lariane",
+  "it-trevenezie",
+  "it-veneto",
+  "it-veneto-orientale"
+ ],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

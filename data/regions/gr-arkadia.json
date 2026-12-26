@@ -1,0 +1,201 @@
+{
+ "id": "gr-arkadia",
+ "name": {
+  "local": "Αρκαδία",
+  "translit": "Arkadia"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1331",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1331 — Αρκαδία",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8112"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "moschofilero",
+   "sauvignon-blanc",
+   "merlot-noir",
+   "riesling-weiss",
+   "chardonnay-blanc",
+   "robola",
+   "syrah",
+   "asproudes"
+  ],
+  "unresolved": [
+   {
+    "name": "Mavroudia",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Skylopnichtis",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Koliniatiko",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1331",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1331_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1331",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1331_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-arkadia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.369,
+   37.43779
+  ],
+  "bbox": [
+   21.79453,
+   36.99344,
+   22.98248,
+   37.8658
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR252 Arkadia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1331",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1331_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry and sweet white wine; dry red wine; dry and medium dry rosé wine. There are also semi-sparkling white and rosé wines.\n\nThe white wines must hold at least 11.5% alcohol. Sugar by style: dry up to 4 g/L; sweet at least 45 g/L.\n\nThe grapes must give a natural alcohol of at least 11%. Total acidity is 4.5 to 7 g/L or 4.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.\n\nThe dry white is soft, clear yellow-green. It smells strongly of apricot with a hint of vanilla, and has balanced acidity, good body and mint in the finish. The sweet white is clear golden yellow, with intense lemon, melon and rose, and a balanced taste with good body.",
+   "original": "Οίνος λευκός ξηρός και γλυκός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 4,0 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 4,5 -Μέγιστη 7,0 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός γλυκός -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.5 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/ l ): Ελάχιστη 45 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 4,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1,08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L Οργανοληπτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός Απαλό, διαυγές κιτρινοπράσινο χρώμα. Μύτη έντονη με αρώματα βερίκοκου και μια νότα βανίλιας. Ισορροπημένη οξύτητα, ικανοποιητικό σώμα και αρώματα μέντας στην επίγευση. 2. Οίνος λευκός γλυκός Διαυγές, χρυσοκίτρινο χρώμα. Μύτη έντονη, με ιδιαίτερα αρώματα λεμονιού, πεπονιού και τριαντάφυλλου. Στο στόμα ισορροπημένο, με ικανοποιητικό σώμα. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1331",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1331_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Most vineyards stand above 600 m. Winters bring heavy rain and snow. In summer days are hot and nights cool, with frequent showers and storms.\n\nArcadia has long been known for fine wine. Moschofilero from Mantineia is famous for its aroma and taste, and has been a protected-origin wine since 1971.\n\nGood wines also come from other native grapes, such as the Asproudes and Kollyniatiko, and from Cabernet Sauvignon, Chardonnay, Syrah and others.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η αμπελοκαλλιέργεια στην Πελοπόννησο , όπως και σε όλη την Ελλάδα, ήταν γνωστή από την αρχαιότητα. Στα έπη του Ομήρου υπάρχουν αναφορές για διάφορες περιοχές της Πελοποννήσου, οι οποίες μαρτυρούν παράδοση στην παραγωγή κρασιού. Ο Παυσανίας στα \"Μεσσηνιακά\" αναφέρει ότι το βουνό Εύα πήρε το όνομά του από το Βακχικό επιφώνημα \"ευοί\", που πρώτος εδώ είπε ο Διόνυσος και οι γυναίκες, που τον ακολουθούσαν. ης Η διονυσιακή λατρεία ήταν γνωστή στον ελλαδικό χώρο τουλάχιστον από τα τέλη της 2 χιλιετίας π.Χ. Στο γεγονός αυτό συνηγορεί και η ανακάλυψη ότι το όνομα του θεού μαρτυρείται σε πινακίδες της Γραμμικής Β΄ από την Πελοπόνησσο ίσως ο μάλιστα σε σύνδεση με τον οίνο κι αποδεικνύει ότι ο Διόνυσος ήταν γνωστός ήδη από το 13 αιώνα π.Χ. (Otto 1969, σελ. ος 152). Το όνομα του (Di-wo-nu-so-jo) μαρτυρείται και σε πινακίδες της Γραμμικής Β΄ (13 αι. π.Χ.) από τους Chadwick και Ventri. Η Αρκαδία είναι γνωστή από παλιά για τα εξαιρετικής ποιότητας κρασιά της. Ιδιαίτερα το Μοσχοφίλερο της Μαντινείας είναι ξακουστό για το εκλεκτό άρωμα και τη γεύση του και για το λόγο αυτό από το 1971 αναγνωρίστηκε ως Ο.Π.Α.Π. (πλέον Π.Ο.Π.). Εξαιρετικοί οίνοι παράγονται επίσης, τόσο από γηγενείς ποικιλίες όπως π.χ. Ασπρούδες, Κολλινιάτικο κλπ, όσο και από τις διεθνείς Cabernet Sauvignon, Chardonnay, Syrah και άλλες. Οι κάτοικοι σε μεγάλο ποσοστό, δραστηριοποιούνται στη γεωργία, την αμπελουργία, την οινοποιία και την κτηνοτροφία. Όπως είναι προφανές, το αμπέλι και ο οίνος αποτελούν μια από τις βασικές πηγές οικονομικής δραστηριοποίησης και ανάπτυξης. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Η Αρκαδία ως επί το πλείστον είναι ορεινή-ημιορεινή, περιλαμβάνοντας εντός των γεωγραφικών της ορίων τους ορεινούς όγκους του Μαινάλου, του Αρτεμισίου και του Πάρνωνα. Ως εκ τούτου και η πλειοψηφία των αμπελώνων βρίσκονται σε υψόμετρο άνω των 600 μέτρων. Το κλίμα χαρακτηρίζεται από έντονες βροχές και χιόνια το χειμώνα, ενώ το καλοκαίρι επικρατούν χαμηλές θερμοκρασίες τη νύχτα και υψηλές την ημέρα, με συχνές μπόρες και καταιγίδες. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1331",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1331_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Mavroudia",
+     "Skylopnichtis",
+     "Koliniatiko"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Semi-sparkling wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός | Οίνος λευκός ξηρός και γλυκός | Οίνος Ερυθρωπός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/16132",
+   "title": "Single document PGI-GR-A1331",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

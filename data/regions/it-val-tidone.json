@@ -1,0 +1,204 @@
+{
+ "id": "it-val-tidone",
+ "name": {
+  "local": "Val Tidone"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0532",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0532 — Val Tidone",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4743"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-blancs",
+   "malvasia-bianca",
+   "trebbiano-romagnolo",
+   "barbera-nera"
+  ],
+  "unresolved": [
+   {
+    "name": "Bonarda",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Bonarda.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0532",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0532_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0532",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0532_sd0.txt."
+   }
+  ],
+  "principal": [
+   "muscat-a-petits-grains-blancs",
+   "malvasia-bianca",
+   "trebbiano-romagnolo",
+   "barbera-nera"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0532",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0532_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Bonarda"
+  ],
+  "spec_names": {
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "malvasia-bianca": "Malvasia Bianca",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "barbera-nera": "Barbera"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-val-tidone.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   9.66538,
+   44.85157
+  ],
+  "bbox": [
+   9.19791,
+   44.55608,
+   10.08348,
+   45.13913
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD51 Piacenza). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0532",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0532_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Val Tidone is straw yellow or red. The nose is delicate, characteristic and winy. The taste is dry, off-dry, medium-sweet or sweet. The wines are made by traditional, fair and constant methods, and also by newer ones that follow technology and research. Total alcohol is at least 10%, dry extract without sugar at least 15 g/L and total acidity at least 4.5 g/L.\n\nThe lightly sparkling wine is made in the same ways.",
+   "original": "“Val Tidone” Breve descrizione testuale I vini a indicazione geografica protetta “Val Tidone” sono prodotti con pratiche enologiche tradizionali, leali e costanti, ed anche con pratiche enologiche che tengono conto degli adeguamenti tecnologici e della ricerca atte a conferire ai vini derivati le peculiari caratteristiche. Le caratteristiche organolettiche richieste al consumo sono: colore giallo paglierino o rosso; odore delicato, caratteristico, vinoso; sapore secco o abboccato o amabile o dolce. titolo alcolometrico volumico totale minimo 10,00 %vol estratto non riduttore minimo: 15 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido Acidità totale minima: tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Val Tidone” frizzante Breve descrizione testuale I vini a indicazione geografica protetta “Val Tidone” frizzante sono prodotti con pratiche enologiche tradizionali, leali e costanti, ed anche con pratiche enologiche che tengono conto degli adeguamenti tecnologici e della ricerca atte a conferire ai vini derivati le peculiari caratteristiche. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0532",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0532_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Wine is very important to the economy and society of Piacenza. The hills vary a good deal in setting and in the way that they are farmed. The text rates the soils as fertile and right for wine growing of quality.\n\nThe text traces the lasting fragrance and scents of the wines to the local wine tradition, which every winery in the area carries on. It says the same of the still, lightly sparkling and partly fermented types.",
+   "original": "“Val Tidone” A Piacenza la vitivinicoltura ha un valore socio-economico molto importante ed è legata alla produzione del vino e ad indicazione geografica tipica “Val Tidone”. Pur nella loro variabilità collinare di ambienti ed interventi agronomici, i terreni agrari piacentini sono da considerarsi di buona fertilità e possiedono le caratteristiche specifiche della viticoltura di qualità. La tradizione vitivinicola locale, interpretata da tutte le aziende vitivinicole della zona di produzione, costituisce una permanente fragranza e i profumi dei vini ad indicazione geografica tipica “Val Tidone”. “Val Tidone” frizzante A Piacenza la vitivinicoltura ha un valore socio-economico molto importante ed è legata alla produzione del vino e ad indicazione geografica tipica “Val Tidone” frizzante. Pur nella loro variabilità collinare di ambienti ed interventi agronomici, i terreni agrari piacentini sono da considerarsi di buona fertilità e possiedono le caratteristiche specifiche della viticoltura di qualità. La tradizione vitivinicola locale, interpretata da tutte le aziende vitivinicole della zona di produzione, costituisce una permanente fragranza e i profumi dei vini ad indicazione geografica tipica “Val Tidone” frizzante. “Val Tidone” mosto parzialmente fermentato A Piacenza la vitivinicoltura ha un valore socio-economico molto importante ed è legata alla produzione del mosto parzialmente fermentato indicazione geografica tipica “Val Tidone”. Pur nella loro variabilità collinare di ambienti ed interventi agronomici, i terreni agrari piacentini sono da considerarsi di buona fertilità e possiedono le caratteristiche specifiche della viticoltura di qualità. La tradizione vitivinicola locale, interpretata da tutte le aziende vitivinicole della zona di produzione, costituisce una permanente fragranza e i profumi dei mosti parzialmente fermentato indicazione geografica tipica “Val Tidone”.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0532",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0532_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Bonarda"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Bonarda"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Val Tidone",
+     "Val Tidone frizzante",
+     "Val Tidone mosto parzialmente fermentato"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

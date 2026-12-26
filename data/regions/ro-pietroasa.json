@@ -1,0 +1,237 @@
+{
+ "id": "ro-pietroasa",
+ "name": {
+  "local": "Pietroasa"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A0134",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A0134 — Pietroasa",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3082"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-pietroasa.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   26.58928,
+   45.09966
+  ],
+  "bbox": [
+   26.54951,
+   45.01713,
+   26.6687,
+   45.18262
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "feteasca-alba",
+   "feteasca-regala",
+   "grasa-de-cotnari",
+   "merlot-noir",
+   "muscat-a-petits-grains-rouges",
+   "pinot-gris",
+   "pinot-noir",
+   "sauvignon-blanc",
+   "welschriesling",
+   "blaufraenkisch",
+   "feteasca-neagra"
+  ],
+  "unresolved": [
+   {
+    "name": "Băbească Neagră",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Tămâioasă Românească",
+    "why": "ambiguous: [12246, 25546]"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "muscat-a-petits-grains-rouges": "Busuioacă de Bohotin",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "feteasca-alba": "Fetească Albă",
+   "feteasca-regala": "Fetească Regală",
+   "grasa-de-cotnari": "Grasă de Cotnari",
+   "merlot-noir": "Merlot",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "welschriesling": "Riesling Italian",
+   "sauvignon-blanc": "Sauvignon",
+   "blaufraenkisch": "Burgund Mare",
+   "feteasca-neagra": "Fetească Neagră"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-RO-A0134",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-RO-A0134_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 98.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 3330.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Pietroasa makes white, rosé and red wines, dry to sweet. The rules follow three harvest classes: full ripeness (CMD), late harvest (CT) and noble-rot harvest (CIB).\n\nWhites need at least 11% alcohol at full ripeness, 12% for late harvest and 11% for noble rot. Total acidity is at least 6, 5.5 and 5 g/L, and extract without sugar 19, 21 and 21 g/L. Volatile acidity is at most 1.08 g/L.\n\nRosés and reds need at least 11%, 12% and 12% alcohol, 5.5, 5 and 5 g/L of total acidity and 21, 23 and 23 g/L of extract. Volatile acidity is at most 1.2 g/L.\n\nTotal sulphur dioxide is at most 150 mg/L in dry reds, 200 mg/L in dry whites and rosés and in medium-dry reds, 225 mg/L in medium-dry whites and rosés and 300 mg/L in sweeter wines. Sweet Tămâioasă românească and Grasă de Cotnari from overripe grapes may reach 350 mg/L.\n\nTămâioasă românească (natural sweet): Turns golden as it matures in wood, then takes on the colour of old gold over the years. Young wines have a complex, lasting aroma of linden, wild flowers, basil, rose and freshly cut hay. Ageing brings honey, raisins and almonds.\n\nBusuioacă de Bohotin: Brilliant pink of medium depth when young. After 1 to 2 years of maturing it is paler, with rusty amber, autumnal tints. Rose, basil and incense on the nose. Complex, balancing sweet and tart, with more noticeable tannins than other aromatic wines.\n\nGrasă de Cotnari (natural medium-sweet): Turns golden yellow or amber with age. A bouquet of honey and overripe fruit. Full-bodied, ample and smooth, but fine.\n\nRiesling italian: Greenish white when young, and neutral in character. A little maturing brings a pleasant bouquet with mineral notes. Refreshing, with balanced acidity. Extract and a \"stony character\" give it distinction.\n\nFetească albă: Careful fermentation at low temperature can bring out fermentation aromas. Remarkably savoury, fine, lasting and harmonious.\n\nFetească regală: A slightly rustic aroma of summer apples when young, then notes of the hive and of beeswax with keeping. It has body and balance, yet stays light and pleasant.\n\nFetească neagră: Intense purple when young, turning ruby in the barrel. Young wines smell of violets, red fruit, blackberries and dried plums. Barrel ageing adds vanilla, chocolate and cloves. Balanced and slightly astringent, becoming rounder and more velvety.\n\nCabernet Sauvignon: Intense ruby red, evolving to garnet with age. Young wines are robust and rustic, with a tannic taste of crushed grapes and stalks. Older ones are balanced and powerful, rich in extract and tannin, with a more discreet, complex and slightly spicy nose.\n\nMerlot: Brilliant ruby red. A complex aroma of ripe forest fruit. Dry, and good to drink young, though wood makes it friendlier: warm, generous, full and velvety.\n\nBăbească neagră: Raspberry purple with a violet tint when young, lighter and more brilliant with warm amber tints when mature. Young wines are powerful and slightly spicy, with red forest fruit. Mature ones are more complex. Supple, fruity, tart and refreshing.",
+   "original": "Caracteristici analitice şi organoleptice Caracteristici analitice: a) Caracteristicile analitice: A. VINURI ALBE : Categoria D.O.C.-C.M.D.: -tăria alcoolică dobândită min. 11,0% vol. alcool; -aciditatea totală min. 6,0 g/l acid tartric; -aciditate volatilă max. 1,08 g/l acid acetic; -extractul sec nereducător min. 19,0 g/l. Categoria D.O.C.-C.T.: -tăria alcoolică dobândită min. 12,0% vol. alcool; -aciditatea totală min. 5,5 g/l acid tartric; -aciditate volatilă max. 1,08 g/l acid acetic; -extractul sec nereducător min. 21,0 g/l. Categoria D.O.C.-C.I.B.: -tăria alcoolică dobândită min. 11,0% vol alcool; -aciditatea totală min. 5,0 g/l acid tartric; -aciditate volatilă max. 1,08 g/l acid acetic; -extractul sec nereducător min. 21,0 g/l. 1.B. VINURI ROŞII/ROZÉ Categoria D.O.C.-C.M.D.: -tăria alcoolică dobândită min. 11,0% vol. alcool; -aciditatea totală min. 5,5 g/l acid tartric; -aciditate volatilă max. 1,2 g/l acid acetic -extractul sec nereducător min. 21,0 g/l, Categoria D.O.C.-C.T.: -tăria alcoolică dobândită min. 12,0% vol. alcool; -aciditatea totală min. 5,0 g/l acid tartric; -aciditate volatilă max. 1,2 g/l acid acetic -extractul sec nereducător min. 23,0 g/l, Categoria D.O.C.-C.I.B.: -tăria alcoolică dobândită min. 12,0 % vol. alcool; -aciditatea totală min. 5,0 g/l acid tartric; -aciditate volatilă max. 1,2 g/l acid acetic -extractul sec nereducător min. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0134",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0134_sd0.txt. Summed up in English for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Vines grow on slopes of up to 25%, facing south, from 130 to 450 m, on soils over shelly limestone.\n\nThe yearly average is 11.4°C, and only January falls below zero, at -1.9°C. Damaging frosts come every 5 or 6 years at the foot of the slope and rarely higher up. Out of 2,100 hours of sun a year, 1,622 fall in the growing season, which lasts about 210 days.\n\nThe final ripening months are generous. July to September bring over 1,800°C of warmth, 778 hours of sun and 157 mm of rain.",
+   "original": "Legatura cu aria delimitata Detalii privind zona geografică: a) Condiţii de climă. Clima are o nuanţă continental temperată, prezentând anumite particularităţi faţă de climatul general al podgoriei. Temperatura medie anuală a aerului este de 11,4°C, iar media lunară înregistrează valori negative numai în luna ianuarie (-1,9°C). Temperaturile critice pentru viţa de vie se înregistrează la un interval de 5-6 ani la baza pantei, în timp ce în partea de mijloc şi superioară a versantului asemenea temperaturi sunt rare şi cu totul excepţionale. Suma totală a gradelor de temperatură în perioada de vegetaţie (1 aprilie – 31 octombrie) este de 3748°C, iar suma temperaturilor eficace din aceeaşi perioadă este de 1651°C. In anii normali, via îşi începe ciclul vegetativ în prima decadă a lunii aprilie şi îl încheie la sfărşitul lunii octombrie, având o perioadă de vegetaţie de circa 210 de zile. Beneficiind de o perioadă de vegetaţie lungă, strugurii au posibilitatea să acumuleze mari cantităţi de zaharuri, iar coardele se maturează în bune condiţii. Datorită acestor particularităţi ale climei, conducerea în forme înalte şi semiînalte poate fi practicată fără riscuri, mai ales în partea de mijloc şi superioară a versantului. Regimul heliotermic este deosebit de favorabil pentru viţa de vie, durata de strălucire a soarelui totalizând anual 2100 ore, din care 1622 ore în cursul perioadei de vegetaţie. Acumularea de zaharuri este favorizată de condiţiile de temperatură, insolaţie şi precipitaţii din lunile iulie, august, septembrie. În acest interval, la Pietroasa s-a înregistrat o sumă medie a temperaturilor de peste 1800°C, un număr mare al orelor de strălucire a soarelui, 778 şi un regim de precipitaţii moderat, 157 mm. b) Orografia terenurilor reprezintă un factor important în viticultură. Cele mai favorabile pentru cultura viţei de vie sunt pantele cu înclinaţie moderată, de până la 25%. Terenul are o expoziţie predominant sudică. Altitudinea sa variază de la 130 m la baza pantei, până la 450 m la limita sa superioară (satul Bădeni). c) Solurile sunt formate pe calcare cochilifere. Roca mamă se găseşte la mică adâncime, iar în unele porţiuni apare la suprafaţă. Între solurile cu însuşiri distincte pot fi enumerate: solurile scheleto-calcaroase, care ocupă porţiunea superioară a versantului, solurile coluviale cu schelet în partea de mijloc şi solurile coluviale cernoziomice şi cernoziomurile propriu-zise la baza pantei, unde este amplasată plantaţia de portaltoi şi pepiniera viticolă. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-RO-A0134",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0134_sd0.txt. Summed up in English for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Băbească Neagră"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Tămâioasă Românească"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "D.O.C.-C.T.",
+     "D.O.C.-C.I.B."
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "VINURI ALBE: Tămâioasă românească",
+     "VINURI ROŞII: Băbească neagră",
+     "D.O.C.-C.T.: Tămâioasă românească",
+     "D.O.C.-C.I.B.: Tămâioasă românească"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,284 @@
+{
+ "id": "de-landwein-der-mosel",
+ "name": {
+  "local": "Landwein der Mosel"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-DE-A1283",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1983-12-09",
+  "other_register_ids": [
+   "PGI-DE-A1283-AM02"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-DE-A1283 — Landwein der Mosel",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4687"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-DE-A1283-AM02 — Landwein der Mosel",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 22706"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "regent",
+   "blaufraenkisch",
+   "kerner",
+   "pinot-blanc",
+   "portugieser-blau",
+   "pinot-gris",
+   "dornfelder",
+   "pinot-noir",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "domina",
+   "cabernet-dorsa",
+   "veltliner-gruen",
+   "scheurebe",
+   "bronner-17129",
+   "elbling-rot",
+   "merlot-noir",
+   "ortega",
+   "merzling",
+   "rondo",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "cabernet-mitos",
+   "cabernet-dorio",
+   "prinzipal",
+   "kernling",
+   "muscat-ottonel",
+   "arnsburger",
+   "prior",
+   "solaris",
+   "huxelrebe",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "schoenburger",
+   "auxerrois",
+   "rieslaner",
+   "dakapo",
+   "johanniter",
+   "reichensteiner",
+   "bacchus-weiss",
+   "regner",
+   "juwel",
+   "ehrenbreitsteiner",
+   "morio-muskat",
+   "phoenix",
+   "acolon",
+   "elbling-weiss",
+   "muscat-a-petits-grains-blancs",
+   "saphira",
+   "ehrenfelser",
+   "faberrebe",
+   "pinot-precoce-noir",
+   "perle",
+   "sauvignon-blanc",
+   "dunkelfelder",
+   "saint-laurent",
+   "bouvier",
+   "pinot-meunier",
+   "goldriesling",
+   "cabernet-blanc",
+   "accent",
+   "bolero",
+   "rubinet",
+   "syrah",
+   "chasselas-blanc",
+   "muscat-a-petits-grains-rouges",
+   "savagnin-rose"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1283",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1283_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1283",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1283_sd0.txt."
+   }
+  ],
+  "principal": [
+   "riesling-weiss",
+   "mueller-thurgau-weiss",
+   "pinot-noir",
+   "dornfelder",
+   "pinot-gris",
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "pinot-meunier",
+   "blaufraenkisch",
+   "regent",
+   "chasselas-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1283",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1283_sd0.txt."
+  },
+  "spec_names": {
+   "regent": "Regent",
+   "blaufraenkisch": "Blauer Limberger",
+   "pinot-meunier": "Schwarzriesling",
+   "kerner": "Kerner",
+   "portugieser-blau": "Blauer Portugieser",
+   "dornfelder": "Dornfelder",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "riesling-weiss": "Weißer Riesling",
+   "chasselas-blanc": "Gutedel",
+   "muscat-a-petits-grains-rouges": "Roter Muskateller",
+   "savagnin-rose": "Roter Traminer",
+   "pinot-blanc": "Weißer Burgunder",
+   "pinot-gris": "Ruländer",
+   "pinot-noir": "Blauer Spätburgunder"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-landwein-der-mosel.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   7.26565,
+   49.95425
+  ],
+  "bbox": [
+   6.11689,
+   48.96657,
+   8.50334,
+   50.93991
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (DEC Saarland, DEB Rheinland-Pfalz). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1283",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1283_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wine must hold at least 4.5% alcohol. If it is enriched, which means its natural alcohol is raised in the cellar, total alcohol may reach 11.5% in whites and rosés and 12% in reds.\n\nDry means at most 4 g/L of sugar, or 9 g/L when total acidity is no more than 2 g/L below the sugar. Medium dry goes up to 12 g/L, or 18 g/L when total acidity is no more than 10 g/L below the sugar. The sugar may differ from the label by at most 1 g/L.",
+   "original": "Analysemerkmale: 2.1. Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Mindestwerte, die bei den angegebenen Weinsorten erreicht werden müssen, um die Bezeichnung verwenden zu dürfen: •· Vorhandener Alkoholgehalt von mindestens 4,5%vol •· Gesamtalkoholgehalt nach Anreicherung max. 11,5%vol bei Weiß-und Roséwein sowie 12 %vol bei Rotwein •· Gesamtzuckergehalt gemäß Anhang XIV Teil B der VO (EG) Nr. 607/2009 Unbeschadet der u. g. Verwendungsbedingungen in Anhang XIV Teil B darf der Zuckergehalt um nicht mehr als 1g/l von der Angabe auf dem Etikett des Erzeugnis-ses abweichen. Geschmacksangabe Zuckergehalt: Wenn der Zuckergehalt folgende Werte nicht überschreitet: trocken -4g/l oder 9g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 2 g/l niedriger ist als der Restzuckergehalt Wenn der Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte aber nicht überschreitet: halbtrocken -12g/l oder -18g/l, sofern der in g je Liter Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Restzuckergehalt. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1283",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1283_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area follows the Mosel from Perl to Koblenz. The upper valley runs from Perl to Konz, the Trier valley from Konz to Schweich, the middle valley from Schweich to Moselkern and the lower valley from there to Koblenz.\n\nIn the first two, the river winds through the soft rocks of the Trier basin. After that it bends through a narrow V-shaped valley cut into Devonian rock. Vines grow from about 65 to 375 metres, at 180 metres on average, and mostly face south-east to south-west.\n\nMost of the rock is from the Devonian age. Sand settled near the coast of an ancient sea, and silt and clay further out. In the Carboniferous they were folded up into the Rhenish Slate Mountains. Today they are quartzite, quartzitic sandstone and slate. The Trier basin has sandstone too, laid down by rivers and wind. River terraces and loess loam lie on it in places. Only the upper Mosel has Keuper and shell limestone.\n\nThe year averages 9.7 °C, and the growing season 14.1 °C. About 760 mm of rain falls in a year, 60% of it in the growing season. The steep and very steep sites get the most sun.",
+   "original": "Angaben zum geografischen Gebiet 8.1. Geografische Verhältnisse 8.1.1. Landschaft und Morphologie Das Weinbaugebiet erstreckt sich über mehrere naturräumliche Einheiten. Von Südwest nach Nordost sind zu unterscheiden: das obere Moseltal (Perl bis Konz), die Trierer Talweitung (Konz bis Schweich), das mittlere Moseltal (Schweich bis Moselkern) und das untere Moseltal (Moselkern bis Koblenz). Morphologisch kann man die Mosel grob in zwei Abschnitte untergliedern. In den naturräumlichen Einheiten Obermosel und Trierer Talweitung windet sich die Mosel in den recht weichen mesozoischen Gesteinen (Buntsandstein, Muschelkalk und Keuper) der Trierer Bucht. Dagegen mäandriert der Fluss in den naturräumlichen Einheiten Mittel-und Untermosel in einem in devonische Gesteine des Rheinischen Schiefergebirges eingeschnittenen engen Kerbtal. Im Weinbaugebiet findet man weinbaulich genutzte Flächen in Höhen von etwa 65 bis 375 m über NN. Im Durchschnitt befinden sich die Rebflächen in einer Höhe von 180 m über NN. Die Weinberge sind hauptsächlich SE-S-SW exponiert. 8.1.2. Geologie Im Weinbaugebiet dominieren bei Weitem devonische Gesteine. Zur Zeit des Devons lagerten sich in einem Meeresbecken Sedimente ab. In Küstennähe waren dies Sande, in Küstenferne Silte und Tone. Im Karbon wurden diese mittlerweile verfestigten Ablagerungen zu einem Gebirge („Rheinisches Schiefergebirge“) aufgefaltet. Heute finden wir in den Bereichen in denen devonische Gesteine anstehen hauptsächlich quarzitische Sandsteine, Quarzite und (Ton-) Schiefer. Im Buntsandstein lagerten sich im Bereich der heutigen Trierer Bucht Fluss-und Windablagerungen ab, die heute als Sandsteine in Erscheinung treten. In den folgenden Zeitabschnitten – Muschelkalk und Keuper – bildeten sich im Bereich der Trierer Bucht kalkhaltige Meeresablagerungen. Stellenweise sind sie mit Terrassenablagerungen und/oder Lösslehm vergesellschaftet. Nur im Bereich der oberen Mosel sind Gesteine aus Keuper und Muschelkalk zu finden 8.2. Natürliche Einflüsse Die Wetterdaten stellen sich im Jahresmittel mit Tagesdurchschnittstemperaturen von 9,7° C, in der Vegetationsperiode selbst beträgt die Durchschnittstemperatur 14,1 ° C. Die Jahresniederschlagsmenge liegt durchschnittlich bei 760 mm, wobei 60 % der Niederschläge in der Vegetationsperiode fallen. Im Schnitt erhalten die Reben während der 2 Vegetationsperiode eine direkte solare Einstrahlung von 652.000 WH/m . Die höchsten Einstrahlungswerte sind hierbei in den Steil-und Steilstlagen zu verzeichnen. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1283",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1283_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1983-12-09; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Weiß-und Roséwein | Rotwein",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1283",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

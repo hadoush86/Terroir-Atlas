@@ -1,0 +1,170 @@
+{
+ "id": "gr-moschatos-limnou",
+ "name": {
+  "local": "Μοσχάτος Λήμνου",
+  "translit": "Moschatos Limnou"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GR-A1432",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GR-A1432 — Μοσχάτος Λήμνου",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7136"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-moschatos-limnou.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   25.15083,
+   39.90943
+  ],
+  "bbox": [
+   25.03447,
+   39.78206,
+   25.44815,
+   40.03694
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-of-alexandria"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-GR-A1432",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-GR-A1432_sd0.txt."
+  },
+  "spec_names": {
+   "muscat-of-alexandria": "Moschato Alexandreias"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 12000.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected. The dataset's hl/ha figure (114.4) is left out because its hl/ha and kg/ha cannot both be right"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules set out a naturally sweet fortified wine (vin doux naturel), the same from selected vineyards, and a sweet wine. Each holds 15% to 22% alcohol, with a total alcohol of at least 17.5%.\n\nThe must needs at least 238 g/L of sugar for the first, 252 g/L for the second and 221 g/L for the sweet wine.\n\nTotal acidity is at least 3.5 g/L, volatile acidity at most 18 meq/L and total sulphur dioxide at most 200 mg/L.\n\nThe naturally sweet wine is bright golden yellow and smells of grapes, with some very ripe fruit.",
+   "original": "Οίνοι Λικέρ της Κατηγορίας 3 Αναλυτικά χαρακτηριστικά: 1. Οίνος Γλυκύς Φυσικός -Ελάχιστη αρχική περιεκτικότητα του γλεύκους σε σάκχαρα (g/l): 238 -Ολικός αλκοολικός τίτλος: Ελάχιστος 17,5 % vol. -Αποκτημένος αλκοολικός τίτλος: 15,0-22,0 % vol. -Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Πτητική οξύτητα έκφραση σε χιλιοστό-ισοδύναμα ανά λίτρο (meq/l) : Μέγιστη 18 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/l 2. Οίνος Γλυκύς Φυσικός από διαλεκτούς αμπελώνες -Ελάχιστη αρχική περιεκτικότητα του γλεύκους σε σάκχαρα (g/l): 252 -Ολικός αλκοολικός τίτλος: Ελάχιστος 17,5 % vol. -Αποκτημένος αλκοολικός τίτλος: 15,0-22,0 % vol. -Ολική οξύτητα έκφραση σε τρυγικό οξύ(g/l): Ελάχιστη 3.5 -Πτητική οξύτητα έκφραση σε χιλιοστό-ισοδύναμα ανά λίτρο (meq/l): Μέγιστη 18 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/l 3. Οίνος Γλυκός -Ελάχιστη αρχική περιεκτικότητα του γλεύκους σε σάκχαρα (g/l): 221 -Ολικός αλκοολικός τίτλος: Ελάχιστος 17.5 % vol. -Aποκτημένος αλκοολικός τίτλος: 15.0 – 22.0 %vol. -Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l): Ελάχιστη 3,5 -Πτητική οξύτητα έκφραση σε χιλιοστό-ισοδύναμα ανά λίτρο (meq/l): Μέγιστη 18 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200mg/l Οργανοληπτικά χαρακτηριστικά: 1. Οίνος Γλυκύς Φυσικός Όψη: Χρυσοκίτρινο και φωτεινό χρώμα. Οσμή: Άρωμα σταφυλιού με δόσεις υπερώριμων φρούτων. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1432",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1432_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Vines stand about 350 to 400 to the stremma, the Greek land measure. They are trained as low cups 40 to 45 cm from the ground, so that the island's strong winds do not harm them but still air them.\n\nPruning is short, to 1 or 2 buds, and yields average about 1,000 kg a stremma, or 3 kg a vine. Growers thin shoots or leaves to prevent disease, without baring the vine to the strong summer sun. The vineyards are not irrigated.\n\nFew sprays are needed, 3 to 4 a year, and 25% to 30% of the crop is certified organic. Picking runs from late August to early or mid September.\n\nLemnos has been known for its wines since ancient times. Until Muscat arrived they came almost only from the red Limnio, called Kalambaki locally.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός του Οίνου Λικέρ (Κατηγορία 3) και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Ποιότητα Οι καλλιεργητικές πρακτικές προσανατολίζονται στην προσαρμογή του αμπελιού στο περιβάλλον. Τα φυτά φυτεύονται με πυκνότητα περίπου 350-400 φυτών/στρέμμα, και καλλιεργούνται σε κυπελλοειδές σχήμα, σε απόσταση 40-45 cm από το έδαφος, για να μην επηρεάζονται από τους δυνατούς ανέμους που επικρατούν στο νησί αλλά παράλληλα να αερίζονται σωστά. Το κλάδεμα είναι βραχύ (1-2 οφθαλμοί) και η μέση παραγωγικότητα κυμαίνεται περίπου στα 1000 kg/στρέμμα ή 3 kg/πρέμνο. Οι καλλιεργητές επιδεικνύουν μεγάλη μέριμνα στη διαχείριση του φυλλώματος κατά τη διάρκεια του βλαστικού κύκλου του αμπελιού, εκμεταλλευόμενοι τους βόρειους ανέμους που επικρατούν στην περιοχή, αραιώνοντας τις κληματίδες ή τα φύλλα όπου αυτό απαιτείται ώστε να μη δημιουργούνται ευνοϊκές συνθήκες για την ανάπτυξη ασθενειών (ιδιαίτερα αρχές Ιούνη και πριν τον τρυγητό), χωρίς να απογυμνώνουν το φυτό για το φόβο εγκαυμάτων από τον δυνατό καλοκαιρινό ήλιο. Άρδευση των αμπελώνων δεν πραγματοποιείται. Η χρήση παρασκευασμάτων είναι περιορισμένη (3-4 ψεκασμοί το χρόνο), ενώ ιδιαίτερης αναφοράς χρήζει το γεγονός ότι το 25-30% της συνολικής παραγωγής προέρχεται από αμπελώνες που καλλιεργούνται με πιστοποιημένες μεθόδους βιολογικής γεωργίας. Ο τρύγος ξεκινά τέλος Αυγούστου και ολοκληρώνεται αρχές με μέσα Σεπτεμβρίου. Ιστορικός, πολιτιστικός, κοινωνικός και οικονομικός δεσμός Η Λήμνος ήταν γνωστή από αρχαιοτάτων χρόνων για τα εκλεκτά κρασιά της. Ο Όμηρος αναφέρει στην Ιλιάδα, ότι κατά τη διάρκεια του Τρωϊκού πολέμου οι Αχαιοί αντάλλασαν πολύτιμα αγαθά με το περίφημο κρασί της Λήμνου. Σε πολλές πηγές δε και αρχαία κείμενα αναφέρεται η Λήμνος ως τόπος παραγωγής ποιοτικών οίνων. Αργότερα τόσο κατά τους ρωμαϊκούς ,αλλά κυρίως κατά τους βυζαντινούς χρόνους υπάρχουν στοιχεία από τους μοναχούς που εργάζονταν στα μετόχια της Λήμνου και μία από τις κυριότερες τους δραστηριότητες, ήταν η καλλιέργεια των αμπελιών του νησιού και η παραγωγή κρασιών. Κατά τους νεότερους χρόνους έχουμε πλήθος αναφορών από διάφορους ιστορικούς, περιηγητές κλπ, οι οποίοι επισκέπτονταν τη Λήμνο και έγραφαν ότι από τα σπουδαιότερα προϊόντα που παράγονταν στο νησί, ήταν το σταφύλι, ο μούστος και το κρασί. Βέβαια οι μέχρι τότε αναφορές γίνονταν για την ερυθρή ποικιλία Λημνία ή Λημνιό(Καλαμπάκι στην τοπική διάλεκτο), η οποία ήταν η αποκλειστική σχεδόν ποκιλία του νησιού. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GR-A1432",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1432_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1981-06-11; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

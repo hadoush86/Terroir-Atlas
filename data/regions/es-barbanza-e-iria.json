@@ -1,0 +1,171 @@
+{
+ "id": "es-barbanza-e-iria",
+ "name": {
+  "local": "Barbanza e Iria"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-ES-A1255",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2008-03-12"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-ES-A1255 — Barbanza e Iria",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7008"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The whites, reds and wines from a single grape are light, clean, bright and well coloured. The nose is clean, with flowers and fruit, and shows the grapes used. Alcohol is moderate. The taste is soft, fresh, savoury and balanced, with small touches of acidity.\n\nAlcohol is at least 10%, or 11% in wines from a single grape. Total acidity is at least 5 g/L. Sulphur dioxide is at most 150 mg/L, or 125 mg/L in wines from a single grape.",
+   "original": "VINO -Vinos Blancos y Tintos y Vinos monovarietales\n\nBreve descripción textual Vinos ligeros, limpios, brillantes y bien cubiertos de color en fase visual; con aromas francos en los que se aprecien las características propias de la materia prima de la que proceden, con graduaciones alcohólicas moderadas, con aromas florales y de frutas; en boca serán suaves, frescos, sabrosos y equilibrados y, finalmente, con pequeños toques de acidez. Graduación alcohólica adquirida mínima 10% vol.; monovarietales 11%. Contenido máximo en sulfuroso: 150 mg/l; monovarietales 125.\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\nAcidez total mínima:\n\n5 en gramos por litro expresado en ácido tartárico\n\nFICHA TÉCNICA\n\nAcidez volátil máxima (en 0,8 miliequivalentes por litro): Contenido máximo total 150 de anhídrido sulfuroso (en miligramos por litro):",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-ES-A1255",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-ES-A1255_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The wines reflect heat, rain and farming, and the work of people. Growers use mostly native grapes and choose the best soils, which are deep loams that let water through, typical of the area. Vines are pruned and trained by hand and with great skill, to keep the crop under control.\n\nAll this gives the wines balance and harmony, excellent aroma and good keeping qualities.",
+   "original": "Los vinos son reflejo de las condiciones termopluviométricas y agronómicas, y del factor humano, que se concreta en el adecuado ajuste varietal (se utilizan mayoritariamente variedades autóctonas), la elección de los mejores suelos (francos, profundos y permeables, característicos de esta área geográfica) y las correctas prácticas culturales, entre las que destaca la poda y conducción de las viñas, que se realiza manualmente y con maestría para hacer un adecuado control del potencial vitivinícola. Todas estas condiciones tienden a conferir a los vinos producidos en esta comarca equilibrio y armonía, excelentes expresiones aromáticas y buenas características de conservación.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-ES-A1255",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-ES-A1255_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-ES-A1255",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28173; text saved as pipeline/raw/specs/PGI-ES-A1255_sd0.txt."
+   }
+  ],
+  "principal": [
+   "alvarinho"
+  ],
+  "spec_names": {
+   "alvarinho": "Albariño"
+  },
+  "note": "Main grapes as the single document lists them; the full permitted list is not in the sources loaded so far."
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -8.76751,
+   42.667
+  ],
+  "bbox": [
+   -9.02221,
+   42.52648,
+   -8.61813,
+   42.76875
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-ES-A1255, section 5 (demarcated area)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Municipality list read from pipeline/raw/specs/PGI-ES-A1255_sd0.txt"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 8 municipalities placed from the single document's list of municipalities (2 names could not be placed). This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vinos monovarietales"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2008-03-12; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "-Vinos Blancos y Tintos | -Vinos Blancos",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-ES-A1255",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

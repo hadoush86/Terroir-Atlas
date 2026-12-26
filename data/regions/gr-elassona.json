@@ -1,0 +1,186 @@
+{
+ "id": "gr-elassona",
+ "name": {
+  "local": "Ελασσόνα",
+  "translit": "Elassona"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0868",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0868 — Ελασσόνα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6250"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "debina",
+   "syrah",
+   "trebbiano-toscano",
+   "muscat-hamburg"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0868",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0868_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0868",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0868_sd0.txt."
+  },
+  "spec_names": {
+   "muscat-hamburg": "Moschato Amvourgou"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-elassona.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.183,
+   39.883
+  ],
+  "bbox": [
+   22.00674,
+   39.74774,
+   22.35926,
+   40.01826
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR142 Larisa). The demarcated area lies within them and can be smaller. The pin stands on Elassona, the town the area is named after.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Elassona",
+    "title": "Elassona",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0868",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0868_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry, medium sweet and sweet white, red and rosé wines.\n\nThe white wines must hold at least 11% alcohol. Sugar by style: dry up to 9 g/L; medium dry 4.5 to 17.5 g/L; medium sweet 12.5 to 45 g/L.\n\nThe grapes must give a natural alcohol of at least 10.5%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος, γλυκός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0 %Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου: 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g /l): Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου: 250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/ l): Ελάχιστη 12,5 -Μέγιστη 45 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου: 250 mg/L 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0868",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0868_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area lies at the foot of Mount Olympus, which shapes its climate. In myth Dionysus set out from Olympus to escape the anger of Hera and sowed vines across Greece as he went.\n\nUnder Ottoman rule there were large vineyards at Tsaritsani that gave wine and tsipouro, as the tithe on wine in texts of the time shows. Climate and soil also gave good sweets made from must.\n\nThe joint vineyard of Tsaritsani and Aetorrachi started in 1975, with 3,000 stremmata, 2,600 of them under crop, and about 360 members. A stremma is a tenth of a hectare. After a short decline the area is now returning to the vine with better wines.",
+   "original": "Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η αμπελοκαλλιέργεια ήταν αναπτυγμένη στην περιοχή του Δήμου Ελασσόνας από πολύ παλιά. Η Θεσσαλία, µέσω της καταγωγής του θεού ∆ιόνυσου, θα μπορούσε άνετα να διεκδικήσει την πατρότητα του αμπελιού στην Ελλάδα, αφού από τον Όλυμπο, την κατοικία των θεών, ο Διόνυσος, προκειμένου να αποφύγει τις κατάρες της Ήρας –ως καρπός παρανόμου δεσμού του ∆ία και της Σεμέλης– ξεκίνησε την περιπλάνησή του στον ελλαδικό χώρο, σπέρνοντας αμπέλια στο πέρασμα του. Δεν θα μπορούσε λοιπόν να εξαιρεθεί η περιοχή του Δήμου Ελασσόνας που είναι στις παρυφές του Ολύμπου και να μην έχει αναπτυχθεί η αμπελοκαλλιέργεια. Ακόμα όμως και εάν αµφισβητούµε τους μύθους, ιστορικά αναμφισβήτητη πλέον είναι η ανάπτυξη της αμπελοκαλλιέργειας στα χρόνια της Τουρκοκρατίας στην περιοχή της Τσαριτσάνης, όπου υπήρχαν εκτεταμένοι αμπελώνες από τους οποίους παράγονταν κρασί και τσίπουρο. Αυτό αποδεικνύεται από την ύπαρξη του αντίστοιχου φόρου της δεκάτης για τα κρασιά που αναφέρεται σε ιστορικά κείμενα της εποχής και είχε επιβληθεί στην περιοχή από τους κατακτητές. Οι κατάλληλες κλιματολογικές συνθήκες και το είδος του εδάφους οδήγησαν στην παρασκευή κρασιού, τσίπουρου και νόστιμων μουστοπαρασκευασμάτων.Οι θέσεις καλλιέργειας ήταν κυρίως οι: Τσούκα (Παλιάμπελα), Βαρκά, Βελετσικιότικα, Βλάχα και Αγ. Μαρίνα. Τα μέσα που χρησιμοποιούνταν ήταν καζάνια, προβιές, κάδοι, στέρνες , βαρέλια κ.α. Το 1975 άρχισε να δραστηριοποιείται στην περιοχή και ο Ομαδικός Αμπελώνας Τσαριτσάνης –Αετοράχης. Πρόκειται για συνεταιριστική γεωργική εκμετάλλευση αμπελιών συνολικής έκτασης 3.000 στρ. από την οποία η καλλιεργήσιμη είναι 2.600στρ., με 360 περίπου συνεταίρους. Τα τελευταία χρόνια η περιοχή του Δήμου Ελασσόνας, έπειτα από µια βραχεία περίοδο αδιαφορίας, επανακάμπτει στην αµπελοκαλλιέργεια. Επαναξιοποιώντας τα πλεονεκτήματα και τις ιδιαιτερότητες της περιοχής, το µικροκλίµα που δημιουργείται λόγω του Ολύμπου,την ποικιλοµορφία του ανάγλυφου της γης και την σύσταση των εδαφών, τη συστηµατική παρατήρηση και τη µελέτη όλων των παραμέτρων παραγωγής , η περιοχή επιστρέφει δυναμικά και με αναβαθμισμένα ποιοτικά προιόντα στην αγορά. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0868",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0868_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος ερυθρός ξηρός, ημίξηρος, ημίγλυκος, γλυκός | Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος, γλυκός | Οίνος ερυθρωπός ξηρός, ημίξηρος, ημίγλυκος, γλυκός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11033",
+   "title": "Single document PGI-GR-A0868",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

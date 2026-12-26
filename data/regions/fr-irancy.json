@@ -1,0 +1,247 @@
+{
+ "id": "fr-irancy",
+ "name": {
+  "local": "Irancy"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0591",
+  "status": "registered",
+  "year_created": {
+   "value": 1999,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4603",
+     "title": "Cahier des charges (PDO-FR-A0591, eAmbrosia attachment 4603)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 26 février 1999 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1982-12-31",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1758 of 2 décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4603",
+     "title": "Cahier des charges (PDO-FR-A0591, eAmbrosia attachment 4603)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0591 — Irancy",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1208"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-irancy.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   3.67439,
+   47.71222
+  ],
+  "bbox": [
+   3.64133,
+   47.69863,
+   3.68728,
+   47.72058
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cesar",
+   "pinot-gris",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cesar": "César",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "César",
+      "id": "cesar"
+     },
+     {
+      "name": "Pinot gris",
+      "id": "pinot-gris"
+     }
+    ]
+   }
+  ],
+  "roles_version": "2 décembre 2011",
+  "proportion_rules": {
+   "text": "The accessory grapes, alone or together, make up at most 10% of the vineyard. They may also be planted among the main grape, up to 10% of the vines in each plot. The shares are checked over all the plots of the estate that make this wine.",
+   "lang": "fr",
+   "original": "a) - La conformité de l'encépagement est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée ; b) - La proportion des cépages accessoires, ensemble ou séparément, est inférieure ou égale à 10 % de l'encépagement ; - Les cépages accessoires sont également autorisés en mélange de plants dans les vignes ; leur proportion totale est limitée à 10 % au sein de chaque parcelle.",
+   "translated_by": "editorial"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4603",
+   "title": "Cahier des charges (PDO-FR-A0591, eAmbrosia attachment 4603)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0591",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0591_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 56.0,
+   "min_planting_density_vines_ha": 7000.0,
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 52.0,
+     "ceiling_hl_ha": 56.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4603",
+    "title": "Cahier des charges (PDO-FR-A0591, eAmbrosia attachment 4603)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 2 décembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4603",
+    "title": "Cahier des charges (PDO-FR-A0591, eAmbrosia attachment 4603)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Irancy covers dry still red wines. Natural alcohol is at least 10.5%, and total alcohol at most 13.5% if the must is enriched. Bottled wines hold at most 0.4 g/L of malic acid. Sugar (glucose and fructose) is at most 2 g/L. Limits for total acidity, volatile acidity and sulphur dioxide are those of EU law.\n\nThe wines are a fine ruby with intense fruit, often sour cherry, sometimes with violet. A clear liveliness keeps them fresh. César in the blend can make the colour and the tannins much stronger. They keep for more than 10 years.",
+   "original": "Caractéristiques analytiques Les vins sont des vins rouges tranquilles secs. a) -Les vins ont un titre alcoométrique volumique naturel minimum de 10,5%. b) -Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5%. c) -Les vins présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. d) -Les vins finis, prêts à être mis à la consommation présentent une teneur maximale en sucres fermentescibles (glucose + fructose) de 2 grammes par litre. e) -Les teneurs en acidité totale, acidité volatile et anhydride sulfureux sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins se caractérisent par une belle robe rubis et un fruité intense où se retrouvent souvent des arômes de griotte, parfois associées à des notes florales de violette. Une vivacité bien présente apporte de la fraîcheur à l’ensemble. L’intensité de la robe et la structure tannique peuvent être notablement renforcées par la présence du cépage césar N dans l’assemblage. Les vins ont une capacité de garde importante, au-delà de 10 ans.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0591",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0591_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The area is a small dry valley on the right bank of the Yonne, 15 km upstream from Auxerre: 3 communes. It belongs to the Côte des Bars, a ridge of Upper Jurassic rock. Hard Barrois limestone forms the crest, above a long slope of compact marl full of small comma-shaped oysters.\n\nThe village nestles in an amphitheatre of vines on the marl, crowned by a partly wooded cliff. The ridge rises 120 to 130 m, from a valley floor at about 120 m to a plateau of at most 300 m. Vines grow at 150 to 300 m, mostly on marl and here and there up to the Barrois limestone. They face south or west, and even north where the slope is gentle. Deep hollows and steep, unstable or damp gullies are left out.\n\nThe climate is cool and oceanic with a continental touch. Rain is moderate and steady, only 650 mm a year at Auxerre, with no real summer drought. The average is 10.8°C. Spring frost is a risk, and the broken land and wooded gullies make it worse in places.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique occupe une petite vallée sèche, sur la rive droite de la vallée de l'Yonne, à 15 kilomètres en amont de la ville d'Auxerre, dans le Département de l'Yonne. Elle s'insère au sein de la cuesta de la « Côte des Bars », grande structure géomorphologique du Bassin de Paris. Elle s’étend ainsi sur le territoire de 3 communes. La « Côte des Bars » est un relief au cœur duquel affleurent des sédiments datés du Jurassique supérieur. Un niveau de calcaire dur, le « Calcaire du Barrois », forme une corniche au dessus d’un long versant au sous-sol de marnes (calcaires argileux) compactes et imperméables, les « Marnes à Exogyra virgula », riches en petites huîtres en forme de virgule qui ont donné leur nom à la formation. Sous les marnes, un niveau calcaire forme un petit ressaut topographique près du fond de la vallée (« Calcaire à Astartes »). Les marnes constituant le versant sont le plus souvent masquées par un manteau d'éboulis mêlant matériaux fins et éléments calcaires plus grossiers. Le dénivelé du front de « Côte » atteint 120 mètres à 130 mètres, les altitudes restant modérées. Le point le plus haut du plateau ne dépasse pas 300 mètres. Le fond de la vallée est à 120 mètres environ. Le paysage d’« Irancy »est très original. Le village est niché au cœur d’un amphithéâtre couvert de vignes implantées sur les marnes et couronné par une corniche, en partie boisée, bordant le plateau calcaire. Les versants sud, qui présentent des pentes plus fortes que les versants nord, sont entrecoupés de petits vallons boisés. Les parcelles délimitées pour la récolte des raisins s’étagent entre 150 mètres et 300 mètres d’altitude. Elles sont principalement situées sur les versants marneux, mais peuvent atteindre localement le « Calcaire du Barrois ». Elles évitent les vallons aux pentes fortes et instables, parfois humides. Les expositions sont variées, vers le sud ou vers l’ouest, et même en direction du nord, sur les versants à pentes faibles. L’aire parcellaire délimitée exclue les situations encaissées. Le climat est un climat océanique frais, modifié par des influences continentales. Ce climat est marqué par un régime de précipitations modéré et régulier (650 millimètres annuels seulement à Auxerre), sans sécheresse estivale affirmée et des températures plutôt fraîches avec une moyenne annuelle de 10,8°C. Il est caractérisé par un risque de gelées printanières, que le relief tourmenté et les vallons boisés accentuent localement. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0591",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0591_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "id": "si-cvicek",
+ "name": {
+  "local": "Cviček"
+ },
+ "country": "SI",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-SI-A1561",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-SI-A1561 — Cviček",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8093"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/si/si-cvicek.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   15.18409,
+   45.57148
+  ],
+  "bbox": [
+   15.0271,
+   45.42189,
+   15.40646,
+   45.72603
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blaufraenkisch",
+   "bouvier",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "chasselas-rose",
+   "furmint",
+   "gamay-noir",
+   "gewuerztraminer",
+   "kerner",
+   "kraljevina",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "neuburger",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "plavec-zuti",
+   "portugieser-blau",
+   "ranfol-beli",
+   "riesling-weiss",
+   "saint-laurent",
+   "sauvignon-blanc",
+   "silvaner-gruen",
+   "welschriesling",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Zametovka",
+    "why": "ambiguous homonym in VIVC: KOELNER BLAU (6344); KAVCINA CRNA (6047)"
+   }
+  ],
+  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chasselas-blanc": "Bela Zlahtnina",
+   "pinot-blanc": "Beli Pinot",
+   "chardonnay-blanc": "Chardonnay",
+   "gewuerztraminer": "Dišeci Traminec",
+   "gamay-noir": "Gamay",
+   "kerner": "Kerner",
+   "kraljevina": "Kraljevina",
+   "welschriesling": "Laški Rizling",
+   "blaufraenkisch": "Modra Frankinja",
+   "pinot-noir": "Modri Pinot",
+   "portugieser-blau": "Portugalka",
+   "bouvier": "Radgonska Ranina",
+   "ranfol-beli": "Ranfol",
+   "chasselas-rose": "Rdeca Zlahtnina",
+   "riesling-weiss": "Renski Rizling",
+   "mueller-thurgau-weiss": "Rizvanec",
+   "muscat-a-petits-grains-blancs": "Rumeni Muškat",
+   "plavec-zuti": "Rumeni Plavec",
+   "sauvignon-blanc": "Sauvignon",
+   "pinot-gris": "Sivi Pinot",
+   "silvaner-gruen": "Zeleni Silvanec",
+   "zweigeltrebe-blau": "Zweigelt",
+   "saint-laurent": "Šentlovrenka",
+   "furmint": "Šipon",
+   "neuburger": "Neuburger"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Cviček is a dry, still wine with 8.5 to 10% alcohol, light ruby red, with a berry scent and mild tannin. No single grape should stand out. Natural alcohol must reach at least 8%, acidity runs from 6 to 9.5 g/L and residual sugar is at most 2.5 g/L.\n\nOther limits: at least 17 g/L of sugar-free dry extract and 1.4 g/L of ash. Volatile acidity may reach 1 g/L, total sulphur dioxide 120 mg/L and free sulphur dioxide 25 mg/L.\n\nBlend: it has the character of a red wine, yet mixes red and white grapes. At least 65% must be red and at least 25% white. Žametovka makes up 40 to 50%, or up to 60% in exceptional cases. Blaufränkisch (modra frankinja) makes up 15 to 20%, or up to 30% in exceptional cases. Kraljevina makes up 10 to 15%, Welschriesling up to 10% and other grapes up to 15%.",
+   "original": "Analitične značilnosti: Vsebnost snovi v vinu cviček je naslednja: – dejanski alkohol: 8,5 do 10,0%; – naravni alkohol: najmanj 8%; – titracijske kisline: 6,0 do 9,5 g/l; – ekstrakt brez sladkorja: najmanj 17 g/l; – reducirajoči sladkor: do 2,5 g/l; – pepel: najmanj 1,4 g/l; – hlapne kisline: do 1,0 g/l; – SO(2) skupni: do 120 mg/l; – SO(2) prosti: do 25 mg/l. Organoleptične značilnosti: Vino cviček PTP se prideluje v vinorodnem okolišu Dolenjska. Vino cviček ima značaj rdečega vina, delež rdečih sort mora biti najmanj 65%, delež belih sort pa najmanj 25%. Vino cviček je suho, mirno vino svetlo rdeče rubinaste barve, z aromo po jagodičju in blagim taninskim okusom, brez izraženih sortnih značilnosti. Sortni sestav vina cviček PTP je naslednji: – od 40% do 50% žametovke (izjemoma do 60%); – od 10 do 15% kraljevine; – od 15 do 20% modre frankinje (izjemoma do 30%); – do 10% laškega rizlinga; – do 15% ostalih sort",
+   "lang": "sl",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-SI-A1561",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-SI-A1561_sd0.txt. Summed up in English for this atlas from the official Slovenian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "Cviček comes from the Dolenjska district, which has a moderate continental climate with cold winters and warm summers. The east has sharper extremes and frequent summer storms. The west feels some Atlantic influence, with milder extremes and a little more rain. Vineyards lie above 200 m, as a rule on the sunniest sites.\n\nThe climate, an even spread of rain through the year and the local geology shape its typical character: light ruby colour, a scent of small berries, lightness, freshness and ease of drinking.\n\nSkin contact is limited to four days at below 22 °C. The grapes are picked 7 to 10 days earlier than those for other wines of the area. Both keep the wine fresh and its alcohol low.",
+   "original": "Podrobnosti o geografskem območju Količina padavin, temperaturne razmere, osončenje in drugi podnebni dejavniki, pomembno vplivajo na rast in rodnost vinske trte. Predvsem zaradi razgibanosti reliefa, nadmorske višine, ekspozicije in nagiba tal, bližine voda, gozdov itn., se mikroklimatske značilnosti vinogradniških leg med seboj lahko zelo razlikujejo. Na območju vinorodnega okoliša Dolenjska prevladuje zmerno kontinentalno podnebje z mrzlimi zimami in toplimi poletji. V vzhodnem delu okoliša je vpliv kontinentalnega podnebja večji, zato so zanj značilni izrazitejši temperaturni ekstremi in pogoste poletne nevihte. Za zahodni del okoliša so značilni občasni vplivi atlantskega podnebja, ekstremne temperature so manjše, nekoliko večja pa je skupna letna količina padavin. Vplivi submediteranske klime v okolišu so redki in se čutijo predvsem pozimi, ko občasno pihajo topli južni vetrovi. Vsota efektivnih o o temperatur med rastno dobo se giblje med 1.100 C v zahodnem in 1.300 C v vzhodnem delu okoliša. Glede na to, da ležijo vinogradniške lege nad 200 m nadmorske višine in so praviloma najbolj izpostavljene soncu lahko sklepamo, da so vsote efektivnih temperatur na vinogradniških legah vinorodnega okoliša o Dolenjska za 10-15 % večje, in se gibljejo med 1.250 ter 1490 C. Podatki o proizvodu: Vino cviček je suho, mirno vino svetlo rdeče rubinaste barve, z aromo po jagodičju in blagim taninskim okusom, brez izraženih sortnih značilnosti. Vzročna medsebojna povezava: Zmerno kontinentalno podnebje, ugoden letni razpored padavin in specifične geološke razmere v vinorodnem okolišu Dolenjska oblikujejo poseben in tipičen karakter vina cviček PTP, katerega bistvene organoleptične lastnosti so svetlo rdeča rubinasta barva, sadna aroma po drobnem jagodičevju, lahkotnost in svežina okusa ter pitnost. Izbor sort, ki se uporabljajo za pridelavo cvička ter maceracija drozge, ki je omejena na največ 4 dni pri temperaturi pod 22 °C daje vinu tipičen svež karakter in značilno nizko alkoholno stopnjo od 8,5 do 10 % dejanskega alkohola. Trgatev grozdja za pridelavo zvrsti cviček PTP poteka 7 do 10 dni prej kot trgatev grozdja za pridelavo sortnih vin in drugih vin na tem območju, saj je grozdje za pridelavo vina cviček PTP tehnološko zrelo že prej kot pa grozdje za pridelavo sortnih vin in drugih vin znotraj območja Dolenjska. Na ta način se doseže tipičen svež karakter vina in nizka alkoholna stopnja.",
+   "lang": "sl",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-SI-A1561",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-SI-A1561_sd0.txt. Summed up in English for this atlas from the official Slovenian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Zametovka"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Cviček: žametovka"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

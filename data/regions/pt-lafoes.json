@@ -1,0 +1,191 @@
+{
+ "id": "pt-lafoes",
+ "name": {
+  "local": "Lafões"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1455",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1991-12-24",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1455 — Lafões",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8208"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-lafoes.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -8.16183,
+   40.75027
+  ],
+  "bbox": [
+   -8.33359,
+   40.56367,
+   -7.92751,
+   40.9365
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "amaral",
+   "arinto",
+   "cercial",
+   "folha-de-figueira",
+   "jaen-tinto",
+   "rabo-de-ovelha",
+   "touriga-franca",
+   "touriga-nacional"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "amaral": "Amaral",
+   "arinto": "Arinto",
+   "cercial": "Cercial",
+   "touriga-franca": "Esgana Cão Tinto",
+   "folha-de-figueira": "Folha de Figueira",
+   "jaen-tinto": "Jaen",
+   "rabo-de-ovelha": "Rabo de Ovelha",
+   "touriga-nacional": "Touriga Nacional"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-PT-A1455",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-PT-A1455_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 65.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wines must hold at least 9.5% alcohol and 5 g/L of fixed acidity.\n\nWhites are clear, lemon to light gold, very aromatic, sharp and fruity. Reds are clear, ruby to violet, aromatic, sharp and somewhat rough. Both may show a little gas.",
+   "original": "Vinho com DO Lafões Características analíticas: Os vinhos com direito à D.O.P. Lafões devem ter um título alcoométrico volúmico mínimo de 9,5 % sendo a acidez fixa mínima, expressa em ácido tartárico, de 5,0g/l. Características organolépticas: Vinho Branco: Límpido, podendo ocorrer desprendimento de gás, cor citrina a ligeiramente dourada, muito aromáticos, sabor acídulo e frutados. Vinho Tinto: Límpido, podendo ocorrer desprendimento de gás, cor rubi a violeta, aromáticos, sabor acídulo e alguma adstringência.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1455",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1455_sd0.txt. Summed up in English for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "Lafões follows the Vouga valley in the west of central Beira, between the Gralheira hills and the Caramulo. The rivers Sul and Ribamá join the Vouga near São Pedro do Sul.\n\nThe vines stand on the terraces of small farms and mark the edges of the plots. Some are trained on overhead trellises. The soils come from schist, gneiss and granite.\n\nThe land recalls the terraced Douro in some places and the green Minho in others. People have lived here since the Stone Age.",
+   "original": "Vinhos brancos e tintos com DO Lafões Elementos relativos à área geográfica: A região desenvolve-se ao longo do Vale do Vouga e a vinha ocupa os socalcos das pequenas explorações, delimitando as parcelas e em algumas situações é conduzida em ramadas. As vinhas destinadas a vinhos brancos e tintos com DO Lafões devem estar, ou ser instaladas, em solos litólicos húmicos de xistos sedimentares e metamorfizados, gneisses, granitos e migmatitos, com exposição aconselhável para a produção de vinho de qualidade. Situada na parte mais ocidental da Beira Central, a Região de Lafões é uma sub-região natural, constituída pelas terras tributárias do curso médio do Vouga e dos seus afluentes Sul e Ribamá que, vindos de margens opostas, confluem junto de S. Pedro do Sul. Possui esta região características próprias que a distinguem das regiões vizinhas que se denotam nos vinhos brancos e tintos ali produzidos. O geógrafo Amorim Girão Leite de Vasconcelos considera que ela constitui \"um todo homogéneo, correspondendo a uma verdadeira região natural\". Também diz que \"existe uma unidade territorial ou sub-região denominada Lafões\". Servindo-nos do estilo lapidar de Raul Proença, diríamos que \"Lafões é uma formosa região que se esconde entre o Maciço da Gralheira e o Caramulo, cortada pelo rasgão do Vouga\", que, aproveitando fracturas naturais ou furando rochas, lá vai a caminho da Beira-Mar. Sem quebra da sua unidade geográfica, Lafões é uma região diversificada, a lembrar umas vezes o Douro, com culturas em socalco, outras vezes o verdejante Minho, não faltando até, nalguns lugares, a \"vinha de enforcado\". De grande beleza natural, Lafões possui uma unidade geográfica e uma notável unidade histórica lhe corresponde. Remontam a recuadas épocas pré-históricas os primeiros sinais de povoamento. Por toda a Região de Lafões, restam vestígios de populações neolíticas, que, sobretudo em pontos elevados de terras graníticas, construíam as suas habitações, inumavam os seus mortos em dólmens e mamoas e, nas pedras das encostas dos montes, gravavam sinais, provavelmente relacionados com os monumentos funerários. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1455",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1455_sd0.txt. Summed up in English for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1991-12-24; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "id": "gr-meteora",
+ "name": {
+  "local": "Μετέωρα",
+  "translit": "Meteora"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1530",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-04-28"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1530 — Μετέωρα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7242"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "merlot-noir",
+   "chardonnay-blanc",
+   "debina",
+   "syrah",
+   "limniona",
+   "cinsaut",
+   "malagouzia",
+   "vlachiko"
+  ],
+  "unresolved": [
+   {
+    "name": "Αναλυτικά χαρακτηριστικά",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Οργανοληπτικά χαρακτηριστικά",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Batiki",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Zalovitiko",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1530",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1530_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1530",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1530_sd0.txt."
+  },
+  "spec_names": {
+   "vlachiko": "Vlahiko"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-meteora.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.63111,
+   39.71417
+  ],
+  "bbox": [
+   21.49044,
+   39.60596,
+   21.77178,
+   39.82238
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR144 Trikala). The demarcated area lies within them and can be smaller. The pin stands on Meteora, the rocks and monasteries the area is named after.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Meteora",
+    "title": "Meteora",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1530",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1530_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry, medium sweet and sweet white and rosé wines; dry, medium dry and medium sweet red wine. There are also sparkling white and rosé wines.\n\nThe white wines must hold at least 11.5% alcohol. Sugar by style: dry up to 9 g/L; medium dry 4.5 to 17.5 g/L; medium sweet 12.5 to 45 g/L.\n\nThe grapes must give a natural alcohol of at least 10%. Total acidity is 4.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11,5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Ελάχιστη 4.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,5 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Ελάχιστη 4.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g /l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.5 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/ l ): Ελάχιστη 12,5 -Μέγιστη 45,0 -Ολική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Ελάχιστη 4.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1530",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1530_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The land is hilly to mountainous, from 150 to 800 m. Soils are mainly sandy clay, clay with limestone, or schist, and stony in places. Around the Meteora rocks and the Theopetra cave they resemble the rocks themselves, sediment with marine fossils, and drain very well.\n\nThe climate is continental, with a good deal of rain and snow in winter, a dry summer and strong sun. The Kalambaka weather station gives a mean high of 26.01°C, a mean low of 5.45°C and humidity of 68.47%. It counts 39.30 days of rain and 3.92 of snow a year, for the period 1958-2010.\n\nGrape seeds from the Palaeolithic age were found in the Theopetra cave. From the 11th century the monks of Meteora tended rich vineyards at Kastraki, the village below the rocks. An Ottoman register of 1454/55 records the tax relief they had been given for their vines. Until recent decades the area was the main supplier of bulk wine to Trikala and its neighbours.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Πολλά στοιχεία συνηγορούν στην μακραίωνη σχέση της περιοχής γύρω από τα Μετέωρα, με την αμπελοκαλλιέργεια και την παραγωγή οίνων. Στο προϊστορικό σπήλαιο της Θεόπετρας ανακαλύφθηκαν κουκούτσια σταφυλιών που χρονολογούνται απο την παλαιολιθική εποχή. Επίσης το Καστράκι, το χωριό κάτω από τους βράχους των Μετεώρων, συνδέθηκε στενά με την ιστορία του μετεωρικού ο μοναχισμού, αφού στην περιοχή αυτή, οι μοναχοί καλλιεργούσαν από τον 11 αιώνα τους πλουσίους αμπελώνες τους, όπως αναφέρεται (με το όνομα Qastiro) στο επίσημο τουρκικό απογραφικό κατάστιχο των ετών 1454/55. Στο ίδιο κατάστιχο μνημονεύονται οι φορολογικές ατέλειες και άλλα οικονομικά προνόμια που όπως φαίνεται, είχαν παραχωρηθεί στους μετεωρίτες μοναχούς για την αμπελοκαλλιέργεια ήδη από τον Βογιαζίζ Α΄ στα χρόνια της Τουρκικής κατάκτησης (1393/94). Έως τις τελευταίες δεκαετίες, η περιοχή γύρω από τα Μετέωρα είχε ως μια από τις κύριες ασχολίες της την αμπελοκαλλιέργεια και ουσιαστικά αποτελούσε τον βασικό τροφοδότη του νομού Τρικάλων και των γύρω νομών σε χύμα κρασιά. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Το ανάγλυφο του εδάφους της ζώνης του ΠΓΕ ΜΕΤΕΩΡΑ, παρουσιάζει έντονη ποικιλομορφία και καλύπτει εκτάσεις, ημιορεινές και ορεινές. Το υψόμετρο κυμαίνεται από 150-800 μέτρα. Η σύσταση του εδάφους ποικίλει και εμφανίζεται κυρίως ως αμμοαργιλώδης, αργιλοασβεστώδης, σχιστολιθική και κατά θέσεις πετρώδης. Στην περιοχή πέριξ των Μετεώρων και του σπηλαίου της Θεόπετρας, η σύσταση του εδάφους εμφανίζει ομοιότητες με αυτή της σύστασης των βράχων των Μετεώρων (αποθετικό υλικό και θαλάσσια απολιθώματα), γεγονός στο οποίο οφείλεται η πολύ καλή αποστράγγιση. Το κλίμα της περιοχής είναι ηπειρωτικό με αρκετές βροχές και χιόνια τον χειμώνα, ξηρό καλοκαίρι και έντονη ηλιοφάνεια. Με βάση στοιχειά της ΕΜΥ που αφορούν τον Μετεωρολογικό Σταθμό Καλαμπάκας, η μέση απολύτως μέγιστη θερμοκρασία είναι 26,01oC και η απολύτως ελαχίστη θερμοκρασία είναι 5,45oC. Η μέση σχετική υγρασία % είναι 68,47. Μέσος αριθμός ημερών ανά χρόνο που σημειώθηκε βροχή είναι 39,30 και χιόνι 3,92. Τα στοιχεία αφορούν την περίοδο 1958-2010. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1530",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1530_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Αναλυτικά χαρακτηριστικά",
+     "Οργανοληπτικά χαρακτηριστικά",
+     "Batiki",
+     "Zalovitiko"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-04-28; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Sparkling wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός, ημίξηρος και ημίγλυκος | Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός | Οίνος Ερυθρωπός ξηρός και ημίξηρος, ημίγλυκος και γλυκός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10694",
+   "title": "Single document PGI-GR-A1530",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

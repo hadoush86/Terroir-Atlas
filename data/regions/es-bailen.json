@@ -1,0 +1,167 @@
+{
+ "id": "es-bailen",
+ "name": {
+  "local": "Bailén"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-ES-A1404",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-ES-A1404 — Bailén",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6243"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The whites are pale yellow with greenish or golden tones. The scents are clean, fresh, intense and fruity, with light notes of fermentation or oak where they apply. The taste is soft, light and fruity. The rosés are violet in colour. The nose is of medium intensity, clean and fresh, and recalls red fruit. So does the taste, with balanced acidity.\n\nFor the whites, total acidity is at least 4 g/L and volatile acidity at most 10.8 milliequivalents per litre, or 14.2 in wines over 1 year old. Sulphur dioxide is at most 190 mg/L, or 240 mg/L from 5 g/L of sugar up.",
+   "original": "Vino Blanco\n\nBreve descripción textual Color amarillo pálido con tonalidades verdosas o doradas. Aromas primarios limpios afrutados ,frescos afrutado e intensos, y en su caso aromas ligeros propios de la fermentación y/o crianza en roble. Sabor suave, ligero y afrutado. * Volátil: 14,2 meq/l en vinso con más de 1 año. * Sulfuroso 240 mg/l si el azúcar ≥5 g/l\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\nAcidez total mínima:\n\n4 en gramos por litro expresado en ácido tartárico\n\nFICHA TÉCNICA\n\nAcidez volátil máxima (en 10,8 miliequivalentes por litro): Contenido máximo total 190 de anhídrido sulfuroso (en miligramos por litro): Vino Rosado\n\nBreve descripción textual Color violaceo. Aroma de intensidad media, limpio, fresco y afrutado, con recuerdo a frutos rojos. Sabor franco en paso de boca que recuerda a frutas rojas, acidez equilibrada. * Volátil: 14,2 meq/l en vinso con más de 1 año. …",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-ES-A1404",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-ES-A1404_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The wines of Bailén gained notice from 1990 on. Sales grew as quality rose, thanks to closer control of the grapes and modern cellars.\n\nWhat sets the wines apart is their main grape, Molinera de Bailén, which every wine with this name must contain. It is a native red grape, a local form of Molinera, and it fills most of the vineyards. It is used for reds together with other grapes, and also for whites made from red grapes.",
+   "original": "A partir del año 1990 los vinos de Bailén fueron adquiriendo notoriedad, experimentándose un avance comercial debido a un incremento de su calidad, debido a un mayor control de la uva y a la modernización de las instalaciones enológicas. Una característica propia de estos vinos es su variedad principal “Molinera de Bailén”, que esta presente obligatoriamente en todos los vinos de esta IGP, siendo una uva tinta autóctona que constituye un ecotipo de la variedad “Molinera”, la cual ocupa en la zona la mayor parte de la superficie de viñedo, y que se emplea tanto para elaborar los vinos blancos (vino blanco de uvas tintas), como en la elaboración de vinos tintos, junto con las otras variedades",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-ES-A1404",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-ES-A1404_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-ES-A1404",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/22252; text saved as pipeline/raw/specs/PGI-ES-A1404_sd0.txt."
+   }
+  ],
+  "principal": [
+   "molinera"
+  ],
+  "spec_names": {
+   "molinera": "Molinera"
+  },
+  "note": "Main grapes as the single document lists them; the full permitted list is not in the sources loaded so far."
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -3.781,
+   38.10498
+  ],
+  "bbox": [
+   -4.081,
+   37.80498,
+   -3.481,
+   38.40498
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q4848504",
+    "title": "Wikidata Q4848504: Bailén",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Coordinate that Wikidata gives for this geographical indication. This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Vino Blanco: Molinera de Bailén",
+     "Vino Rosado: Molinera de Bailén",
+     "Vino Tinto: Molinera de Bailén",
+     "Vino Tinto tradicional: Molinera de Bailén"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "«Blanco», «Rosado», «Tinto» y «Tinto tradicional»",
+  "colours_source": {
+   "url": "https://www.juntadeandalucia.es/boja/2011/249/34",
+   "title": "Pliego de condiciones, Bailén",
+   "publisher": "Junta de Andalucía",
+   "accessed": "2026-12-23",
+   "tier": "A"
+  }
+ }
+}

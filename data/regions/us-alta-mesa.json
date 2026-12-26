@@ -1,0 +1,146 @@
+{
+ "id": "us-alta-mesa",
+ "name": {
+  "local": "Alta Mesa",
+  "en": "Alta Mesa"
+ },
+ "country": "US",
+ "parent": "us-lodi",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.195",
+  "status": "registered",
+  "year_created": {
+   "value": 2006,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.195",
+     "title": "27 CFR § 9.195 Alta Mesa",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2006-08-16."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.195",
+   "title": "27 CFR § 9.195 Alta Mesa",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-alta-mesa.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -121.28662,
+   38.3475
+  ],
+  "bbox": [
+   -121.40182,
+   38.23904,
+   -121.17136,
+   38.43828
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The beginning point is on the Lodi North map at the intersection of Kost Road and the Southern Pacific railway, section 34, T5N, R6E. From the beginning point, proceed north-northwest 8.7 miles along the Southern Pacific railway to its intersection with State Route 99 at McConnel, section 20, T6N, R6E (Galt Quadrangle); then (2) Proceed northwest 4.7 miles on State Route 99 to its intersection with Sheldon Road at the northern boundary of section 26, T7N, R5E (Florin Quadrangle); then (3) Proceed east 5.2 miles on Sheldon Road to its intersection with the Central California Traction railroad at the northern boundary of section 27, T7N, R6E (Elk Grove Quadrangle); then (4) Proceed southeast 3.85 miles along the Central California Traction railroad to Grant Line Road, then southwest on Grant Line Road to Wilton Road at the hamlet of Sheldon, and then continue southeast on Wilton Road to its intersection with Dillard Road, section 6, T6N, R7E (Elk Grove Quadrangle); then (5) Proceed northeast 2.6 miles on Dillard Road to its intersection with Lee Shorthorn Road, T7N, R7E (Sloughhouse Quadrangle); then (6) Proceed southeast 0.9 mile on Lee Shorthorn Road to its intersection with Tavernor Road, T7N, R7E (Sloughhouse Quadrangle); then (7) Proceed south 0.95 mile on Tavernor Road to its first 90 degree turn to the west (where two unimproved roads join Tavernor Road from the east and south), section 4, T6N, R7E (Sloughhouse Quadrangle); then (8) Continue due south 1 mile in a straight line to the line's intersection with the 105-foot contour line and an unimproved extension of Blake Road, section 9, T6N, R7E (Sloughhouse Quadrangle); then (9) Proceed west 0.3 mile on the unimproved extension of Blake Road to its intersection with Tavernor Road, section 9, T6N, R7E (Sloughhouse Quadrangle); then (10) Proceed south 0.7 mile on Tavernor Road to the center of the loop at the end of the road, section 16, T6N, R7E (Sloughhouse Quadrangle); then (11) Proceed southwest in a straight line for 0.1 mile to the line's intersection with the east end of the landing strip shown in the northwest quadrant of section 16, T6N, R7E (Sloughhouse Quadrangle); then (12) Proceed west along the landing strip and a line extending from its western end to the line's intersection with Alta Mesa Road on the eastern boundary of section 17, T6N, R7E (Sloughhouse Quadrangle); then (13) Proceed south 6.1 miles on Alta Mesa Road, crossing State Route 104, to Alta Mesa Road's intersection with Borden Road at the southwest corner of section 9, T5N, R7E (Clay Quadrangle); then (14) Proceed east 1 mile on Borden Road to its intersection with Alabama Road at the southeast corner of section 9, T5N, R7E (Clay Quadrangle); then (15) Proceed south 2 miles on Alabama Road to its intersection with Simmerhorn Road at the southeast corner of section 21, T5N, R7E (Clay Quadrangle); then (16) Proceed east 2 miles on Simmerhorn Road to its intersection with Clay Station Road at the northeast corner of section 26, T5N, R7E (Clay Quadrangle); then (17) Proceed south 0.5 mile on Clay Station Road to its intersection with Dry Creek, section 26, T5N, R7E (Clay Quadrangle); then (18) Proceed west-southwest (downstream) 7.8 miles along Dry Creek, crossing over the northwest corner of the Lockeford map, and twice crossing over the southeast corner of the Galt map, to Dry Creek's intersection with Lincoln Way, section 35, T5N, R6E (Lodi North Quadrangle); then (19) Proceed northwest 0.1 mile on Lincoln Way to its intersection with Kost Road, section 35, T5N, R6E (Lodi North Quadrangle); and (20) Proceed west 0.3 mile on Kost Road, returning to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.195",
+     "title": "27 CFR § 9.195 Alta Mesa",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

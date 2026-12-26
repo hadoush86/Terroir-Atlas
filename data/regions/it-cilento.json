@@ -1,0 +1,233 @@
+{
+ "id": "it-cilento",
+ "name": {
+  "local": "Cilento"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0243",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0243 — Cilento",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4824"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-cilento.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   15.14052,
+   40.24969
+  ],
+  "bbox": [
+   14.90471,
+   39.99055,
+   15.71658,
+   40.50863
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "fiano",
+   "malvasia-bianca",
+   "piedirosso",
+   "primitivo",
+   "sangiovese",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [
+   {
+    "name": "Malvasia",
+    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
+   }
+  ],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Salerno in a minor share, which are not listed here. It names Malvasia bianca without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0243",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0243_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "fiano": "Fiano",
+   "malvasia-bianca": "Malvasia Bianca",
+   "piedirosso": "Piedirosso",
+   "primitivo": "Primitivo",
+   "sangiovese": "Sangiovese",
+   "trebbiano-toscano": "Trebbiano Toscano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "aglianico",
+   "fiano",
+   "sangiovese",
+   "trebbiano-toscano",
+   "primitivo",
+   "piedirosso"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0243",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0243_sd0.txt."
+  },
+  "named_as": {
+   "malvasia-bianca": "Malvasia bianca"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica Il vino DOC “Cilento” rosso deve essere ottenuto dalle uve provenienti dai seguenti vitigni: Aglianico: 60-75%; Piedirosso e/o Primitivo: 15-20%; Possono concorrere alla produzione di detto vino le uve delle varietà di vitigni idonei alla coltivazione in provincia di Salerno presenti fino a un massimo del 25%. Il vino DOC “Cilento” rosato deve essere ottenuto dalle uve provenienti dai seguenti vitigni: Sangiovese: 70-80%; Aglianico: 10-15%; Primitivo e/o Piedirosso: 10-15%. Possono concorrere alla produzione di detto vino anche le uve delle varietà di vitigni idonei alla coltivazione in provincia di Salerno da soli o congiuntamente presenti nei vigneti fino a un massimo del 10%. 1 Il vino DOC “Cilento” bianco deve essere ottenuto dalle uve provenienti dai seguenti vitigni: Fiano: 60-65%; Trebbiano toscano: 20-30%; Greco bianco e/o Malvasia bianca: 10-15%. Possono concorrere alla produzione di detto vino le uve delle varietà di vitigni idonei alla coltivazione in provincia di Salerno da soli o congiuntamente presenti nei vigneti fino a un massimo del 10%. Il vino DOC “Cilento” Aglianico deve essere ottenuto dalle uve provenienti dai vigneti costituiti dal vitigno Aglianico per almeno l’85%. Possono concorrere alla produzione di detto vino le uve delle varietà di vitigni a bacca nera idonei alla coltivazione in provincia di Salerno da soli o congiuntamente presenti nei vigneti fino a un massimo del 15%. Il vino DOC “Cilento” Fiano deve essere ottenuto dalle uve provenienti dai vigneti costituiti dal vitigno Fiano per almeno l’85%. Possono concorrere alla produzione di detto vino le uve delle varietà di vitigni a bacca bianca non aromatici idonei alla coltivazione in provincia di Salerno da soli o congiuntamente presenti nei vigneti fino a un massimo del 15%. Per le varietà complementari si intendono quelle iscritte nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n° 242 del 14 ottobre 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 70.0,
+   "max_yield_kg_ha": 10000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Cilento Rosato is pink, light to deep. The nose is delicate and characteristic, and the taste harmonious, fresh and dry. Total alcohol is at least 11%, dry extract without sugar at least 17 g/L and total acidity at least 5 g/L.\n\nThe Bianco and the Fiano are straw yellow, light to deep. The nose is intense, pleasant and characteristic, and the taste dry and harmonious. Total alcohol starts at 11%. Dry extract is at least 15 g/L and total acidity at least 5 g/L.",
+   "original": "Cilento Rosato Breve descrizione testuale colore: rosa più o meno intenso; odore: delicato, caratteristico; sapore: armonico, fresco, asciutto, secco; titolo alcolometrico volumico totale minimo: 11,00% vol; acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 17,0 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Cilento Biano e Fiano Breve descrizione testuale colore: giallo paglierino più o meno intenso; odore: intenso, gradevole, caratteristico; sapore:secco, armonico; titolo alcolometrico volumico totale minimo: da 11,00% vol; acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 15,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0243",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0243_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Cilento takes in many villages of the coast and inland, from Agropoli to Sapri and on to the border with Basilicata. Here are the Cilento and Vallo di Diano National Park, Monte Gelbison, the rivers Alento and Calore and the Persano oasis.\n\nThere are also important remains, from the digs at Paestum and Novi Velia to the Museum of the Sea at Pollica, the Sanctuary of Capaccio and the water mills of Vibonati.\n\nThe soils are poor by nature, with clay below, a lot of marly stone and schist, and no organic matter.",
+   "original": "Cilento Il Cilento attraversa numerosi comuni della costa e dell'entroterra, da Agropoli a Sapri e poi ancora verso l'interno, al confine con la Basilicata. Oltre a tanti luoghi di interesse paesaggistico, come il Parco Nazionale del Cilento e Vallo di Diano, il monte Gelbison, i fiumi Alento e Calore e l'oasi di Persano, si trovano anche testimonianze archeologiche, artistiche e culturali di rilievo. Dagli scavi di Paestum e di Novi Velia, al Museo del mare di Pollica, dai luoghi di culto come il Santuario di Capaccio ai mulini ad acqua di Vibonati. I terreni sono costituzionalmente poveri, a fondo argilloso, ricco di scheletro marnoso e di scisti, sforniti di materia organica.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0243",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0243_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Malvasia"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

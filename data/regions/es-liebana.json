@@ -1,0 +1,174 @@
+{
+ "id": "es-liebana",
+ "name": {
+  "local": "Liébana"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-ES-A0130",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-ES-A0130 — Liébana",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5105"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The whites and reds show the qualities of the traditional wines of the area. They have good alcohol, some sugar and lower acidity. Total acidity is at least 5 g/L. Sulphur dioxide is at most 150 mg/L in whites and 120 mg/L in reds. Alcohol in the whites is at least 9.5%.",
+   "original": "VINO -Vinos Blancos\n\nBreve descripción textual Los vinos presentarán las cualidades organolépticas propias de los vinos tradicionales de la zona, con buena graduación alcohólica, contenido en azúcares y menor acidez.\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\n9,5\n\n5 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 0,8 miliequivalentes por litro):\n\nAcidez total mínima:\n\nContenido máximo total 150 de anhídrido sulfuroso (en\n\nFICHA TÉCNICA\n\nmiligramos por litro): VINO -Vinos Tintos\n\nBreve descripción textual Los vinos presentarán las cualidades organolépticas propias de los vinos tradicionales de la zona, con buena graduación alcohólica, contenido en azúcares y menor acidez.\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\n5 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 0,8 miliequivalentes por litro):\n\nAcidez total mínima:\n\nContenido máximo total 120 de anhídrido sulfuroso (en miligramos por litro):",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-ES-A0130",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-ES-A0130_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The link rests on the difference in temperature between day and night. It helps the grapes build up the colour and tannin that give these wines their colour and structure.",
+   "original": "El vínculo se basa en la diferencia de temperatura entre el día y la noche, estim¡ulando la acumulación de antocianos y taninos responsables del color y estructura de estos vinos.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-ES-A0130",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-ES-A0130_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-ES-A0130",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28105; text saved as pipeline/raw/specs/PGI-ES-A0130_sd0.txt."
+   }
+  ],
+  "principal": [
+   "cabernet-sauvignon",
+   "tempranillo-tinto",
+   "syrah",
+   "mencia",
+   "graciano",
+   "garnacha-tinta"
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "tempranillo-tinto": "Tempranillo, Cencibel, Tinto de Toro",
+   "syrah": "Syrah",
+   "mencia": "Mencia",
+   "graciano": "Graciano",
+   "garnacha-tinta": "Garnacha Tinta"
+  },
+  "note": "Main grapes as the single document lists them; the full permitted list is not in the sources loaded so far."
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -4.61153,
+   43.1277
+  ],
+  "bbox": [
+   -4.72222,
+   43.04631,
+   -4.51408,
+   43.20725
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-ES-A0130, section 5 (demarcated area)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Municipality list read from pipeline/raw/specs/PGI-ES-A0130_sd0.txt"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 5 municipalities placed from the single document's list of municipalities (1 names could not be placed). This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-01-26; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "-Vinos Tintos | -Vinos Blancos",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-ES-A0130",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

@@ -1,0 +1,368 @@
+{
+ "id": "fr-collioure",
+ "name": {
+  "local": "Collioure"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A1049",
+  "status": "registered",
+  "year_created": {
+   "value": 1971,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5647",
+     "title": "Cahier des charges (PDO-FR-A1049, eAmbrosia attachment 5647)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 3 décembre 1971 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1826 of 7 décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5647",
+     "title": "Cahier des charges (PDO-FR-A1049, eAmbrosia attachment 5647)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A1049 — Collioure",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1167"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-collioure.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   3.09271,
+   42.49115
+  ],
+  "bbox": [
+   3.04983,
+   42.43537,
+   3.17322,
+   42.53296
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "carignan-blanc",
+   "carignan-noir",
+   "cinsaut",
+   "counoise",
+   "garnacha-blanca",
+   "garnacha-roja",
+   "garnacha-tinta",
+   "marsanne",
+   "monastrell",
+   "muscat-a-petits-grains-blancs",
+   "muscat-of-alexandria",
+   "roussanne",
+   "syrah",
+   "tourbat",
+   "vermentino",
+   "viura"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "carignan-blanc": "Carignan Blanc",
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "counoise": "Counoise",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-roja": "Grenache Gris",
+   "garnacha-tinta": "Grenache",
+   "viura": "Macabeu",
+   "marsanne": "Marsanne",
+   "monastrell": "Mourvèdre",
+   "muscat-of-alexandria": "Muscat D'Alexandrie",
+   "muscat-a-petits-grains-blancs": "Muscat À Petits Grains Blancs",
+   "roussanne": "Roussanne",
+   "syrah": "Syrah",
+   "tourbat": "Tourbat",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "vins rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     }
+    ]
+   },
+   {
+    "wine": "vins rosés",
+    "wine_en": "rosé wines",
+    "principal": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     }
+    ]
+   },
+   {
+    "wine": "vins blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Macabeu",
+      "id": "viura"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Tourbat",
+      "id": "tourbat"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carignan blanc",
+      "id": "carignan-blanc"
+     },
+     {
+      "name": "Muscat petits grains",
+      "id": "muscat-a-petits-grains-blancs"
+     },
+     {
+      "name": "Muscat d'Alexandrie",
+      "id": "muscat-of-alexandria"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [
+   "monastrell",
+   "muscat-a-petits-grains-blancs",
+   "roussanne",
+   "syrah",
+   "tourbat",
+   "vermentino"
+  ],
+  "roles_version": "7 décembre 2011",
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5647",
+   "title": "Cahier des charges (PDO-FR-A1049, eAmbrosia attachment 5647)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A1049",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A1049_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 48.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 40.0,
+     "ceiling_hl_ha": 48.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5647",
+    "title": "Cahier des charges (PDO-FR-A1049, eAmbrosia attachment 5647)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 7 décembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5647",
+    "title": "Cahier des charges (PDO-FR-A1049, eAmbrosia attachment 5647)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Collioure: dry still white, rosé and red wines. Natural alcohol is at least 12% for whites and reds and 11.5% for rosés. Reds hold at most 0.4 g/L of malic acid when ready for sale.\n\nFermentable sugar (glucose and fructose), maximum when ready for sale: 3 g/L in reds with up to 14% natural alcohol, and 4 g/L in stronger reds, rosés and whites. Limits for total acidity, volatile acidity and sulphur dioxide are those of EU law.\n\nThe reds are deep in colour, with intense aromas that often recall ripe fruit and spices. They are generous and rich, with good tannins that let them keep well.\n\nOur copy of the text stops there.",
+   "original": "Caractéristiques analytiques Les vins de l'appellation \"Collioure\" sont des vins secs tranquilles blanc, rosé et rouge. Les titres alcoométriques volumiques naturels répondent aux caractéristiques suivantes : [table of figures left out] La teneur en acide malique des lots de vins rouges prêts à être commercialisés en vrac ou conditionnés est inférieure ou égale à 0,4 gramme par litre. Les lots de vins, prêts à être commercialisés en vrac ou conditionnés, présentent une teneur en sucres fermentescibles (glucose et fructose) répondant aux valeurs suivantes : [table of figures left out] Les teneurs en acidité volatile, acidité totale et anhydride sulfureux sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges sont des vins colorés, aux arômes intenses rappelant souvent les fruits mûrs et les épices. Ils sont généreux, riches en bouche avec une belle présence tannique qui autorise leur bonne conservation. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1049",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1049_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "This is the southernmost vineyard in France, set “mar i mont”, Catalan for “sea and mountain”. The Pyrenees drop straight into the Mediterranean here: the land falls from 917 metres at the Pic de Sailfort to sea level over a very short distance.\n\nThe area covers the four port communes of the Côte Vermeille: Banyuls-sur-Mer, Collioure, Cerbère and Port-Vendres. The mountain ridge to the south is the border with Spain.\n\nThe rock is almost all brown schist, tilted upright and full of cracks. It gives poor soils that hold little water. Vines grow on terraces up to 400 metres, and in a few places on stony ground at the bottom of the valleys.\n\nThere are more than 2,600 hours of sun a year. Winters are mild and summers hot and dry; the yearly average is 15°C. Rain is below 650 mm a year on average and irregular: long summer droughts, then short, violent downpours in spring and autumn.",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien Le vignoble le plus méridional de France est implanté entre « mar i mont » (« mer et montagne » en langue catalane), dans un site très accidenté, sur des coteaux pentus où l’altitude passe très rapidement de 917 mètres au Pic de Sailfort, à 0 mètre, en bord de mer. La zone géographique s’étend à l’extrémité orientale du massif des Albères, où les Pyrénées plongent brutalement dans la Mer Méditerranée. Elle s’étend sur le territoire de 4 communes de la région du département des Pyrénées-Orientales baptisée « Côte Vermeille » et qui sont autant de ports : Banyuls-sur-Mer, Collioure, Cerbère et, Port-Vendres. Autour de ces ports, elle est limitée : -à l’est, par la Mer Méditerranée ; -au sud, par les crêtes pyrénéennes, constituant la frontière avec l’Espagne ; -au nord, par le piémont des Albères et la plaine du Roussillon ; -à l’ouest, par les sommets pyrénéens. La surrection des Pyrénées a créé un paysage très tourmenté, compartimenté en une multitude d’alvéoles, de petits amphithéâtres et de belvédères qui surplombent la mer. Le substratum géologique est homogène, constitué essentiellement de bancs de schistes bruns du Cambrien. Structurées verticalement, ces roches très fissurées, sont à l’origine de sols pauvres disposant de faibles capacités de rétention en eau et présentant, selon la situation topographique, une certaine variabilité en épaisseur. Les parcelles précisément délimitées pour la récolte des raisins sont cultivées en terrasses, jusqu’à 400 mètres d’altitude, très localement dans les bas de vallées constituées par les rubans alluviaux, caillouteux et filtrants des cours d’eau comme la Baillaury, le Cosprons, le Douy ou le Ravaner qui drainent la zone géographique. La zone géographique bénéficie d’un très fort ensoleillement annuel, supérieur à 2600 heures et d’un climat méditerranéen, doux en hiver, chaud et sec l’été. La température moyenne annuelle est de 15°C. Elle varie cependant avec l’altitude. Le régime thermique est marqué par des écarts de température annuels de faible amplitude mais connaît des écarts quotidiens souvent importants. La pluviométrie annuelle moyenne, inférieure à 650 millimètres, varie également selon le gradient altitudinal. Elle se caractérise par un régime trop souvent violent et irrégulier, alternant longues périodes de sécheresse estivale et courts paroxysmes pluvieux au printemps et à l’automne. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1049",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1049_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ }
+}

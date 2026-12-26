@@ -1,0 +1,205 @@
+{
+ "id": "pt-portimao",
+ "name": {
+  "local": "Portimão"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1452",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1991-12-24",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1452 — Portimão",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5188"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-portimao.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -8.58551,
+   37.1942
+  ],
+  "bbox": [
+   -8.68466,
+   37.10842,
+   -8.48528,
+   37.27985
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-henri-bouschet",
+   "arinto",
+   "cabernet-sauvignon",
+   "castelao",
+   "manteudo",
+   "monvedro",
+   "muscat-of-alexandria",
+   "rabo-de-ovelha",
+   "siria",
+   "syrah",
+   "tempranillo-tinto",
+   "touriga-nacional",
+   "trincadeira",
+   "mollar-cano",
+   "palomino-fino"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "tempranillo-tinto": "Aragonez",
+   "arinto": "Arinto",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "castelao": "Castelão",
+   "manteudo": "Manteúdo",
+   "monvedro": "Monvedro",
+   "muscat-of-alexandria": "Moscatel Graúdo",
+   "rabo-de-ovelha": "Rabo de Ovelha",
+   "syrah": "Syrah",
+   "siria": "Síria",
+   "touriga-nacional": "Touriga Nacional",
+   "trincadeira": "Trincadeira",
+   "mollar-cano": "Negra Mole",
+   "palomino-fino": "Perrum"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-PT-A1452",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-PT-A1452_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Reds must hold at least 12% alcohol and whites 11.5%.\n\nThe wines must be clear or only slightly hazy. Slight haze is allowed only in wine still in tank or similar, never in bottled or packaged wine. Whites are pale straw, balanced, delicate and soft, with some floral notes. Reds are ruby and turn topaz with age. They are velvety, full and very fruity, with some floral notes too.",
+   "original": "Vinhos com DO Portimão Características analíticas: Os vinhos com DO Portimão devem ter um Título Alcoométrico Adquirido Mínimo de 12% vol. para os vinhos tintos e 11,5% vol. para os vinhos brancos. Características organolépticas: Do ponto de vista organoléptico, os vinhos com DO Portimão devem satisfazer os requisitos apropriados quanto à cor, à limpidez, ao aroma e ao sabor, definidos nos Procedimentos Técnicos. Os vinhos brancos e tintos, devem apresentar-se límpidos ou ligeiramente opalinos. Apenas é admitido que o vinho se apresente ligeiramente opalino quando este se encontrar em depósito ou em outro tipo de acondicionamento, exceptuando-se o vinho engarrafado ou embalado. Quanto à cor, o vinho branco apresenta geralmente uma cor palha aberta e o vinho tinto uma cor rubi que com o envelhecimento evolui para um tom topázio. Relativamente ao seu aroma e sabor, os vinhos brancos são normalmente equilibrados, delicados e suaves, com algum floral e os tintos aveludados, encorpados, muito frutados e também com algum floral",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1452",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1452_sd0.txt. Summed up in English for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "Mountains keep out the cold north winds and the land opens to the south like an amphitheatre. The climate is therefore clearly Mediterranean: hot, dry, with little wind, small swings in temperature and more than 3,000 hours of sun a year.\n\nThe vineyards lie in the Barrocal and feel the sea, from both the Atlantic and the Alvor lagoon. The vines are trained rather high, and the harvest usually starts 8 to 10 days later than in Lagoa. The vines grow on sandstone soils, including Silves sandstone, on sandy soils and on red or yellow Mediterranean soils.\n\nMany native grapes give a strong regional character. Well-adapted newer varieties of known worth are grown beside them.",
+   "original": "Vinho DO Portimão Elementos relativos à área geográfica: A localização meridional desta região e a protecção assegurada pela barreira montanhosa contra os ventos frios do Norte e a exposição em anfiteatro virado ao Sul fazem com que o clima seja acentuadamente mediterrânico: quente, seco, pouco ventoso, amplitudes térmicas muito reduzidas e com uma média de insolação acima das 3000 horas de sol por ano. Os solos nos quais podem estar instaladas as vinhas destinadas à produção de produtos vínicos com direito à DO Portimão contribuem em grande parte para a sua diferenciação, qualidade e as suas características intrínsecas. Solos litólicos, não húmicos, de arenitos, grés de Silves ou afins, regossolos psamíticos normais e para-hidromórficos, solos mediterrânicos vermelhos ou amarelos de arenitos e de raña, ou depósitos afins e solos podzolizados de areias e arenitos grosseiros. As vinhas aptas à produção da DO Portimão estão instaladas no Barrocal, apresentam a exposição aconselhável e são sujeitas à influência marítima quer do oceano atlântico quer da ria do alvor; geralmente instaladas em bardo mais alto (0,50 cm a 1 m) a vindima inicia-se geralmente 8 a 10 dias mais tarde que em Lagoa. As castas contribuem igualmente para a especificidade dos produtos vínicos com direito à DO «Portimão» em conjugação com outros factores naturais e humanos. Para além das muitas castas autóctones que imprimem um forte carácter regional, existem no Algarve variedades perfeitamente adaptadas à geografia e às condicionantes da paisagem, existem outras variedades de introdução relativamente recente, castas de valor reconhecido que reforçam a importância vitivinívola da região. As castas específicas para os vinhos com DO Portimão encontram-se definidas em regulamento próprio tanto no que respeita à sua combinação como à sua percentagem. Dados sobre o produto: Do ponto de vista organoléptico, os vinhos com DO Portimão devem satisfazer os requisitos apropriados quanto à cor, à limpidez, ao aroma e ao sabor, definidos nos Procedimentos Técnicos. Apresentam-se límpidos ou ligeiramente opalinos, de cor palha aberta quando se trata de vinhos brancos e de cor rubi que evolui para um tom topázio com o envelhecimento, caso se trate de vinhos tintos. No que concerne ao aroma e sabor, os vinhos brancos são normalmente equilibrados, delicados e suaves, com algum floral; os vinhos tintos são aveludados, encorpados, muito frutados e por vezes também com algum floral, pouco acídulos, notando-se o álcool. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1452",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1452_sd0.txt. Summed up in English for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1991-12-24; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

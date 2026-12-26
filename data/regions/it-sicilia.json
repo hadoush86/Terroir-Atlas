@@ -1,0 +1,340 @@
+{
+ "id": "it-sicilia",
+ "name": {
+  "local": "Sicilia"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0801",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0801 — Sicilia",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6004"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-sicilia.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   14.13887,
+   37.47243
+  ],
+  "bbox": [
+   11.92623,
+   35.49305,
+   15.65293,
+   38.812
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-42205",
+   "ansonica",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "calabrese",
+   "carignan-noir",
+   "carricante",
+   "catarratto-bianco-comune",
+   "catarratto-bianco-lucido",
+   "chardonnay-blanc",
+   "fiano",
+   "frappato-di-vittoria",
+   "garganega",
+   "grillo",
+   "magliocco-dolce",
+   "merlot-noir",
+   "mondeuse-noire",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-of-alexandria",
+   "nerello-mascalese",
+   "nocera",
+   "perricone",
+   "pinot-gris",
+   "pinot-noir",
+   "planta-fina",
+   "sangiovese",
+   "sauvignon-blanc",
+   "syrah",
+   "verdot-petit",
+   "vermentino",
+   "viognier",
+   "peurion"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sicilia in a minor share, which are not listed here. It names Catarratto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0801",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0801_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "alicante-42205": "Alicante",
+   "ansonica": "Ansonica",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "carignan-noir": "Carignano",
+   "carricante": "Carricante",
+   "catarratto-bianco-comune": "Catarratto Bianco Comune",
+   "catarratto-bianco-lucido": "Catarratto Bianco Lucido",
+   "chardonnay-blanc": "Chardonnay",
+   "planta-fina": "Damaschino",
+   "fiano": "Fiano",
+   "frappato-di-vittoria": "Frappato",
+   "garganega": "Grecanico Dorato",
+   "grillo": "Grillo",
+   "merlot-noir": "Merlot",
+   "mondeuse-noire": "Mondeuse",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "magliocco-dolce": "Nerello Cappuccio",
+   "nerello-mascalese": "Nerello Mascalese",
+   "nocera": "Nocera",
+   "perricone": "Perricone",
+   "verdot-petit": "Petit Verdot",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "vermentino": "Vermentino",
+   "viognier": "Viognier",
+   "muscat-of-alexandria": "Zibibbo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "muscat-of-alexandria",
+   "viognier",
+   "cabernet-sauvignon",
+   "frappato-di-vittoria",
+   "fiano",
+   "grillo",
+   "planta-fina",
+   "catarratto-bianco-lucido",
+   "catarratto-bianco-comune",
+   "carricante",
+   "carignan-noir",
+   "nocera",
+   "nerello-mascalese",
+   "magliocco-dolce",
+   "mueller-thurgau-weiss",
+   "mondeuse-noire",
+   "syrah",
+   "sauvignon-blanc",
+   "pinot-noir",
+   "pinot-gris",
+   "perricone",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "cabernet-franc",
+   "alicante-42205",
+   "calabrese",
+   "ansonica",
+   "muscat-a-petits-grains-blancs"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0801",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0801_sd0.txt."
+  },
+  "named_as": {
+   "catarratto-bianco-comune": "Catarratto",
+   "catarratto-bianco-lucido": "Catarratto"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografia 1. I vini della denominazione di origine controllata «Sicilia» devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: bianco, anche passito, vendemmia tardiva, superiore e riserva: - Insolia, Catarratto, Grillo, Grecanico, Chardonnay, Viognier e Sauvignon da soli o congiuntamente, per almeno il 50%; - Possono concorrere per la restante parte altri vitigni a bacca bianca, idonei alla coltivazione nella regione Sicilia; rosso, anche vendemmia tardiva, passito e riserva: - Nero d’Avola, Frappato, Nerello mascalese Perricone, Syrah, Merlot, Cabernet Sauvignon e Nerello Cappuccio, da soli o congiuntamente, per almeno il 50%; - Possono concorrere per la restante parte altri vitigni a bacca nera, idonei alla coltivazione nella regione Sicilia; rosato: - Nero d’Avola, Frappato, Nerello mascalese, Perricone, Syrah, Merlot, Cabernet Sauvignon, Nerello Cappuccio e Nocera da soli o congiuntamente, per almeno il 50%; - Possono concorrere per la restante parte altri vitigni a bacca nera, idonei alla coltivazione nella regione Sicilia; - Possono altresì concorrere alla produzione di detto vino per un massimo del 15%, le uve provenienti dai vitigni a bacca bianca non aromatici, idonei alla coltivazione nella regione Sicilia. Spumante bianco: - Catarratto, Inzolia, Chardonnay, Grecanico, Grillo, Carricante, Pinot nero, Nerello Mascalese, Moscato bianco e Zibibbo, da soli o congiuntamente, per almeno il 50%; - Possono concorrere per la restante parte altri vitigni a bacca bianca idonei alla coltivazione nella regione Sicilia; Spumante rosato: - Nerello Mascalese, Nero d’Avola, Pinot nero, Frappato, Merlot, Cabernet Sauvignon, Nerello Cappuccio e Nocera da soli o congiuntamente, per almeno il 50%; - Possono concorrere per la restante parte altri vitigni a bacca nera, idonei alla coltivazione nella regione Sicilia; - Possono altresì concorrere alla produzione di detto vino per un massimo del 15%, le uve provenienti dai vitigni a bacca bianca non aromatici, idonei alla coltivazione nella regione Sicilia. 2. La denominazione di origine controllata «Sicilia» con le seguenti specificazioni di vitigno: -Inzolia, Grillo, Chardonnay, Catarratto, Carricante, Grecanico, Fiano, Damaschino, Viogner, Muller Thurgau, Sauvignon blanc, Pinot grigio, Moscato bianco, Vermentino, Zibibbo, Nero d’Avola, Perricone, Nerello cappuccio, Frappato, Nerello mascalese, Cabernet franc, Merlot, Cabernet sauvignon, Syrah, Pinot nero, Nocera, Mondeuse, Carignano, Alicante, Petit Verdot e Sangiovese, è riservata ai vini ottenuti da uve di vigneti composti dai corrispondenti vitigni per almeno l’85%. - Possono concorrere, per la restante parte altri vitigni, a bacca di colore analogo, idonei alla coltivazione nella regione Sicilia. 3 3. La denominazione di origine controllata «Sicilia» con la specificazione di due vitigni a bacca di colore analogo compresi fra quelli di cui all’articolo 1, comma 2, ivi compreso il vitigno Zibibbo, e con l’esclusione degli altri vitigni aromatici, è consentita a condizione che: - il vino derivi esclusivamente da uve prodotte dai vitigni ai quali si vuole fare riferimento; - l’indicazione dei vitigni deve avvenire in ordine decrescente rispetto all’effettivo apporto delle uve da essi ottenute e in caratteri della stessa dimensione e colore; - il quantitativo di uva prodotta per il vitigno presente nella misura minore deve essere comunque superiore al 15% del totale.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Aromatic Sparkling Wine",
+   "Quality Sparkling Wine",
+   "Sparkling Wine",
+   "Wine",
+   "Wine From Raisined Grapes",
+   "Wine Of Overripe Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 91.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 3200.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The whites are Bianco and wines from Inzolia, Grillo, Chardonnay, Catarratto, Carricante, Grecanico, Fiano, Damaschino, Viognier, Müller-Thurgau and Sauvignon. The colour is straw yellow, light to deep, sometimes with golden or greenish glints.\n\nThe nose is fine, elegant, delicate, pleasant and fruity, sometimes lightly floral. The taste is dry, balanced, savoury, harmonious and fresh, with medium body. Total alcohol is at least 11.5%, dry extract without sugar at least 16 g/L and total acidity at least 4.5 g/L.\n\nLate-harvest white (vendemmia tardiva) runs from straw yellow to golden. The nose is delicate and lasting, and the taste goes from dry to sweet, typical and harmonious. Total alcohol is at least 15% and dry extract without sugar at least 22 g/L.",
+   "original": "\"Sicilia\" bianco, Inzolia, Grillo, Chardonnay, Catarratto, Carricante, Grecanico, Fiano, Damaschino, Viogner, Muller Thurgau, Sauv Breve descrizione testuale colore: giallo paglierino più o meno intenso, talvolta con riflessi dorati o eventuali riflessi verdolini; odore: fine, elegante, delicato, gradevole, intenso, caratteristico, fruttato, talvolta con lieve sentore floreale; sapore: secco, equilibrato, caratteristico. asciutto, sapido, armonico, pieno, gradevole, fresco, di media struttura, intenso,di medio corpo. Titolo alcolometrico volumico totale minimo:11,50% vol. Estratto non riduttore minimo:16,0 grammi/litro. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): \"Sicilia\" bianco vendemmia tardiva Breve descrizione testuale colore: dal giallo paglierino al dorato; odore: caratteristico, delicato, persistente; sapore: dal secco al dolce, tipico, armonico. Titolo alcolometrico volumico totale minimo:15,00% vol. Estratto non riduttore minimo:22,0 grammi/litro. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0801",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0801_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The land varies: plains mostly along the coasts, then hills and mountains, and a volcanic zone in the east. Every people that came to Sicily left its mark on the range of grapes grown today.\n\nThe text sees the wine history of this land as the main proof that people’s work and the quality and character of Sicilia wines are closely tied. The wines fully reflect that tie.",
+   "original": "Sicilia Il legame con la zona geografica delimitata della DOC “Sicilia” è caratterizzato dal connubio delle caratteristiche orografiche dove si alternano zone pianeggianti, principalmente lungo le coste, a zone montuose e collinari, a zona vulcanica nella parte orientale. La Sicilia è una delle regioni dove ogni popolo ha lasciato importanti peculiarità nell’attuale panoramica varietale Siciliana. La storia vitivinicola di questo territorio, è la fondamentale prova della stretta connessione ed interazione esistente tra i fattori umani e la qualità e le peculiari caratteristiche dei vini della DOC “Sicilia” ed i vini riflettono pienamente tale connessione.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0801",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0801_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Sicilia Catarratto: Catarratto"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "rule_updates": [
+  {
+   "status": "in_force",
+   "checked": "2026-12-24",
+   "title": "United States: “Nero d’Avola” as a “priority term”",
+   "text": "The US Farm Bill of 2026 (H.R. 11270) was signed into law on 23 December 2026. Its section 3202 is about keeping foreign markets open to American goods sold under “priority terms”. For wine, these include the grape names approved for American wine labels, and Nero d’Avola is on that official list. The law tells the US agriculture secretary to support efforts to win the right to use such terms abroad through trade agreements, and it counts a foreign ban on them as an unfair trade practice. The section gives no date for such agreements. It does not change the rules of this area.",
+   "sources": [
+    {
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/",
+     "title": "Congressional Bill H.R. 11270 Signed into Law (23 December 2026)",
+     "publisher": "The White House",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/xhtml/BILLS-119hr11270enr.html",
+     "title": "H.R. 11270, Farm, Food, and National Security Act of 2026, text as passed by both houses, section 3202",
+     "publisher": "U.S. Government Publishing Office, govinfo",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-J/section-4.91",
+     "title": "27 CFR 4.91, List of approved names (grape names for American wines)",
+     "publisher": "Electronic Code of Federal Regulations",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "id": "hu-zemplen",
+ "name": {
+  "local": "Zemplén",
+  "alt": [
+   "Zempléni"
+  ]
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-HU-A1375",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-HU-A1375 — Zemplén / Zempléni",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5788"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "welschriesling",
+   "harslevelue",
+   "furmint",
+   "cserszegi-fueszeres",
+   "chardonnay-blanc",
+   "kabar",
+   "grasa-de-cotnari",
+   "muscat-ottonel",
+   "sauvignon-blanc",
+   "muscat-a-petits-grains-blancs",
+   "pinot-gris",
+   "savagnin-blanc",
+   "zengoe",
+   "zenit",
+   "zeta"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1375",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-HU-A1375_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1375",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-HU-A1375_sd0.txt."
+   }
+  ],
+  "principal": [
+   "welschriesling",
+   "harslevelue",
+   "furmint",
+   "chardonnay-blanc",
+   "cserszegi-fueszeres"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-HU-A1375",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-HU-A1375_sd0.txt."
+  },
+  "spec_names": {
+   "welschriesling": "Olasz rizling",
+   "harslevelue": "Hárslevelű",
+   "furmint": "Furmint",
+   "chardonnay-blanc": "Chardonnay",
+   "grasa-de-cotnari": "Gohér",
+   "cserszegi-fueszeres": "Cserszegi fűszeres"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-zemplen.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   20.95592,
+   48.10914
+  ],
+  "bbox": [
+   20.05188,
+   47.64987,
+   22.12108,
+   48.58263
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (HU311 Borsod-Abaúj-Zemplén). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1375",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-HU-A1375_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Zemplén makes white wine and ice wine. Both need at least 4.5 g/L of total acidity and 9% actual alcohol. Total alcohol must reach 9% for white and 16.66% for ice wine, and sugar-free extract 19 g/L and 22 g/L. A fine, powdery deposit from ageing in bottle is allowed in both.\n\nWhite: pale to dark straw yellow. Depending on age, the scent runs from fresh, medium-strong fruit to spice, flowers and vegetal notes. Lively in acidity and low, sometimes medium, in alcohol, with aromas from the grape itself and a bitter edge. Aged wines can show a mineral side and a little oak.\n\nIce wine: light to amber yellow, with the typical scent of ice wine, not always with botrytis, and notes of citrus and honey. Harmonious, with concentrated fruit, lively acidity, medium alcohol, a silky texture and a very long finish.",
+   "original": "Analitikai jellemzők: Minimális Tényleges Cukormentes Összes összes alkoholtartaloextrakttartalo Bortípus savtartalom alkoholtartalo m m [g/l] [g/l] m [%vol] [%vol] 1. fehér 9,0 min. 4,5 min. 9,0 min. 19,0 2. jégbor 16,66 min. 4,5 min. 9,0 min. 22,0 Érzékszervi jellemzők: bortípus érzékszervi jellemzők 1. fehér Színe: halvány szalmasárgától a sötét szalmasárga színig Tisztasága: tiszta, a palackban való érlelésből származó esetleges finom perszerű kiválás megengedett. Illata: az érlelési időtől függően változó: az üde, közepes intenzitású gyümölcsös illat aromától a fűszeres, virágos, vegetális jellegig. Íze: Élénk savtartalmú, alacsony, esetenként közepes alkoholtartalommal prímér aroma hangsúllyal és kesernyés jelleggel. Érleléskor esetenként mineralitás érezhető, melyet részleges, vagy kevés fahordós érlelésből származó ízvilág egészít ki. 2. jégbor színe: világossárgától a borostyán sárgáig tisztasága: tiszta, a palackban való érlelésből származó esetleges finom, porszerű kiválás megengedett illata: jellegzetes jégborra jellemző, de nem feltétlenül botrytises. Citrusos-mézes illatú. íze, zamata: harmonikus, a késői szüretelésű szőlőre jellemző íz és zamat, ízben koncentrált gyümölcsaromák, élénk savtartalom, közepes alkoholtartalom érezhető, selymes struktúrával, rendkívül hosszú utóízzel rendelkezik.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-HU-A1375",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-HU-A1375_sd0.txt. Summed up in English for this atlas from the official Hungarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "Zemplén lies in northern Hungary, on the slopes of the hills of Borsod-Abaúj-Zemplén county. The yearly average temperature is 10.8°C and rainfall 525 mm. There are about 2,009 hours of sunshine a year, of which 1,400 to 1,500 fall in the growing season.\n\nThe bedrock is sedimentary rock and rhyolite tuff, formed from hardened volcanic ash and very rich in rare trace elements, with rhyolite and andesite. The soils are mostly loess and red clay, with brown forest soil in places. The rivers reflect sunlight and create mist.\n\nWritten records of vines, wine and underground cellars go back to the 13th century. Vine growing grew fast in the 16th century and flourished in the 17th, until phylloxera stopped it. When the vineyards were rebuilt in the early 20th century, other white grapes joined the traditional Furmint, Hárslevelű, Sárga muskotály and Kövérszőlő. The Zemplén name was brought in after the change of political system to tell these wines apart from those of Tokaj quality, since the two areas overlap.\n\nMost vineyards face south-east, south and south-west. Sunshine, warmth and well-spread rain let late white grapes ripen safely. The whites are fresh, with fruit, flowers and spice and rounded acidity, and the fuller ones show lively acidity and mineral flavours from the bedrock. Cold, frosty late autumns and winters allow ice wine.",
+   "original": "A földrajzi terület részletei: 1. A körülhatárolt terület bemutatása A termőhely Magyarország északi részén, a 21°10’ és 21°40’ szélességi fokok és a 48°7’ és 48°30’ hosszúsági fokok között helyezkedik el. A termőhely éves hőmérsékleti átlaga 10,8 C°, az éves csapadék mennyisége 525 mm. A napfényes órák száma viszonylag magas, 2 009 óra évente, ebből 1 400 – 1 500 a tenyészidőszakra eső napfényes órák száma. Az aktív hőösszeg 1 600-1 800 C°. Az átlagos évi legmagasabb hőmérséklet 33 C°, az átlagos évi legalacsonyabb hőmérséklet pedig -19 C°. A termőhelyen uralkodó szélirány északkeleti. A termőhely Borsod-Abaúj-Zemplén megye hegy-és dombvidékeinek lejtőin terül el, melynek alapkőzete üledékes kőzet és vulkáni tevékenységet kísérő hamu megszilárdulásából keletkezett riolittufa. Összetételét tekintve nagyobbrészt szilikát ásványok kapnak szerepet az alapkőzetben. A riolittufa rendkívül gazdag ritka nyomelemekben. Jelentős mennyiségben fordulnak elő további magmás kőzetek, mint a riolit és az andezit, amelyek a riolittufához hasonló hatással vannak a szőlőnövényre. Borsod-Abaúj-Zemplén megyében számos folyó található, melyek mind vízfelületről visszaverődő napfénnyel, mind ködképző hatásukkal befolyásolják a termőhely klimatikus adottságait. A termőhely talajára alapvetően a lösz alapú váztalajok, nyirok talajok, néhol tipikus barna erdőtalajok jellemzőek. Helyenként a vulkanikus alapkőzetekre rátelepedett különböző szerkezetű talaj található. A termék részletei: 2. A borok leírása A szőlőtermesztés a Zempléni termőhelyen ősidők óta jellemző tevékenység, mivel a szőlő ezen a termőhelyen a miocén kortól előfordul. A termőhelyen már a XIII. századtól írásos emlékek utalnak a szőlő és bortermelés jelentőségére, földalatti pincék építésére. A Zempléni termőhelyen folytatott szőlőtermesztés a XVI. században indul ugrásszerű fejlődésnek és a XVII. században éli virágkorát. A dinamikus fejlődés a filoxéra vész idején torpan meg, majd a XX. század elején a szőlőrekonstrukciók következtében újabb lendületet vesz. A termőhelyen hagyományosan megtalálható Furmint, Hárslevelű, Sárga muskotály és Kövérszőlő mellé ekkor kezdenek kiegészítő jelleggel más fehérborszőlőt adó fajtákat is telepíteni (pl Zéta, Kabar, Olasz rizling, Szürkebarát, Tramini). művelése a. Ezen fajták köre még néhány újabb fajtával, illetve új nemesítésű fajtákkal bővül (pl. Chardonnayval, Cserszegi fűszeressel, Sauvignonnal, Zenittel, Zengővel stb.). Ezeket a fajtákat eredetileg kísérleti céllal telepítették a termőhelyen, amelyekből később árutermelő méretű ültetvényeket is létrehoztak. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-HU-A1375",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-HU-A1375_sd0.txt. Summed up in English for this atlas from the official Hungarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-01-26; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "fehér",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11219",
+   "title": "Technical file PGI-HU-A1375",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

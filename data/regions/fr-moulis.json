@@ -1,0 +1,221 @@
+{
+ "id": "fr-moulis",
+ "name": {
+  "local": "Moulis",
+  "alt": [
+   "Moulis-en-Médoc"
+  ]
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0731",
+  "status": "registered",
+  "year_created": {
+   "value": 1938,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5679",
+     "title": "Cahier des charges (PDO-FR-A0731, eAmbrosia attachment 5679)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 14 mai 1938 (cahier des charges, chapter I)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1743 of 1er décembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5679",
+     "title": "Cahier des charges (PDO-FR-A0731, eAmbrosia attachment 5679)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0731 — Moulis / Moulis-en-Médoc",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1761"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-moulis.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.8037,
+   45.04551
+  ],
+  "bbox": [
+   -0.8308,
+   45.02956,
+   -0.73328,
+   45.09236
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "cot",
+   "merlot-noir",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "verdot-petit": "Petit Verdot"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0731",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0731_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 63.0,
+   "min_planting_density_vines_ha": 7000.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 57.0,
+     "ceiling_hl_ha": 63.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5679",
+    "title": "Cahier des charges (PDO-FR-A0731, eAmbrosia attachment 5679)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 1er décembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5679",
+    "title": "Cahier des charges (PDO-FR-A0731, eAmbrosia attachment 5679)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Moulis covers still red wines. Natural alcohol is at least 11%, and total alcohol at most 13.5% if the must is enriched. Every lot sold holds at most 0.30 g/L of malic acid and 2 g/L of sugar (glucose and fructose).\n\nIn wine sold in bulk, volatile acidity is at most 13.26 milliequivalents per litre until 31 July of the year after the harvest, and 16.33 after that date. Limits for total acidity and total sulphur dioxide are those of EU law.\n\nThe wines are both fine and round, as they often come from Merlot, joined mainly by Cabernet Sauvignon. Petit Verdot and Cabernet Franc, more rarely Malbec and Carmenère, add complexity.",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles rouges. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 % et ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. Tout lot de vin commercialisé présente une teneur en acide malique inférieure ou égale à 0,30 gramme par litre. Tout lot de vin commercialisé présente une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale à 2 grammes par litre. Tout lot de vin commercialisé en vrac présente une teneur en acidité volatile inférieure ou égale à 13,26 milliéquivalents par litre, soit 0,79 gramme par litre exprimé en acide acétique (0,65 gramme par litre exprimé en H SO ) jusqu’au 31 2 4 juillet de l’année qui suit celle de la récolte, et inférieure ou égale à 16,33 milliéquivalents par litre, soit 0,98 gramme par litre exprimé en acide acétique (0,80 gramme par litre exprimé en H SO ) après cette date. 2 4 Les teneurs en acidité totale et en anhydride sulfureux total sont celles fixées par la règlementation communautaire. Caractéristiques organoleptiques Les vins sont à la fois fins et ronds car souvent issus du merlot N associé principalement au cabernet-sauvignon N. Le petit verdot N et le cabernet franc N, plus rarement le cot N et la carmenère N, apportent de la complexité. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0731",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0731_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is in the middle of the Médoc, halfway between Margaux and Saint-Julien. It is a narrow ribbon twelve kilometres long, at a right angle to the Gironde. It is the most western of the communal appellations, and the estuary does not touch it. Listrac-Médoc lies to the north, and the hollow of two streams parts it from Avensan to the south.\n\nThe ocean and the estuary even out the temperature, and rain is moderate and well spread. The end of summer changes from year to year, wet or warm and very sunny, so vintages differ markedly.\n\nIn the Tertiary, the sea left thick beds of clay and limestone. In the ice ages, rivers brought gravel, sand and silt, and erosion later left it as mounds in steps, with stones from the size of a sweet to large pebbles.\n\nIn the north-east, the gravel mounds are joined by sandy gravel over clay and limestone. To the west and south of the village, clay with marl takes over, then clay with limestone. Gravel shows again near Bouqueyran. Beyond that the land flattens into sand.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien Située dans la partie centrale de la presqu’île du Médoc, à mi-chemin entre Margaux et Saint-Julien, l’appellation « Moulis » prend la forme d’un étroit ruban de douze kilomètres de long, perpendiculaire à l’estuaire de la Gironde. C’est l’appellation la plus à l’ouest des « communales » du Médoc, sans façade sur l’estuaire. Malgré son climat à dominante atlantique, cette région bénéficie d’un nivellement relatif des fluctuations saisonnières ainsi que d’une pluviosité modérée. Ces facteurs climatiques favorables sont dus à l’effet thermique régulateur engendré par la présence des eaux de l’Océan Atlantique et de la Gironde. Les précipitations sont bien réparties dans l’année. Toutefois, en fin d’été, les perturbations océaniques venues de l’ouest sont variables d’une année à l’autre : les dépressions automnales pluvieuses ou, au contraire les arrière-saisons chaudes et très ensoleillées, sont à l’origine d’un effet millésime marqué. Le territoire de la commune de Moulis-en-Médoc présente de légers coteaux qui s’étirent en une bande d’axe est-ouest d’une douzaine de kilomètres. Bordée au nord par la commune de Listrac-Médoc, la commune est séparée d’Avensan au sud par la dépression des ruisseaux d’Ayguebelle et de Tiquetorte. Au gré des évolutions marines de l’ère Tertiaire une succession de couches argilo-calcaires, en bancs massifs se constituent. Durant le Quaternaire avec les alternances de périodes glaciaires et d’interstades tempérés, les apports des fleuves sont constitués de moraines, graviers, sables et limons. Après un phénomène d’inversion de relief dû à l’érosion, les vestiges de ces épandages sont devenus des buttes témoins de graves, ou graves glaciaires, dont la taille peut aller de la petite dragée au gros galet, étagées en terrasses successives. Ainsi, dans la partie nord-est de la commune, les croupes de graves du Günz sont reliées entre-elles par des terrains de nature sablo-graveleuse, reposant sur le socle argilo-calcaire. Ces croupes jouxtent à l’ouest des terrains argilo-marneux qui se prolongent jusqu’au sud du bourg. Au sud de la commune, les sols deviennent à dominante argilo-calcaire. A l’ouest du village de Bouqueyran apparaissent localement les graves de la haute terrasse. Au-delà, les terrains sont de moins en moins accidentés et se caractérisent par la présence de sables colluvionnés puis de sables des Landes. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0731",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0731_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ }
+}

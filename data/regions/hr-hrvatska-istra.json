@@ -1,0 +1,333 @@
+{
+ "id": "hr-hrvatska-istra",
+ "name": {
+  "local": "Hrvatska Istra"
+ },
+ "country": "HR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HR-A1652",
+  "status": "registered",
+  "year_created": {
+   "value": 2011,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2011_03_31_699.html",
+     "title": "Regulation changing the list of protected wine names, NN 31/2011 (in Croatian)",
+     "publisher": "Narodne novine (official gazette of Croatia)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/40080",
+     "title": "Hrvatska Istra: product specification PDO-HR-A1652 (in Croatian)",
+     "publisher": "Ministry of Agriculture of Croatia, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "A regulation of March 2011 put “Hrvatska Istra” on Croatia’s list of protected wine names. The EU register dates its protection from 2013, when Croatia joined the EU."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2013-07-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HR-A1652 — Hrvatska Istra",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 15253"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hr/hr-hrvatska-istra.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   13.91226,
+   45.14336
+  ],
+  "bbox": [
+   13.48972,
+   44.76613,
+   14.22846,
+   45.52006
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-henri-bouschet",
+   "ancellotta",
+   "barbera-nera",
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "chardonnay-blanc",
+   "hrvatica",
+   "malvasia-istriana",
+   "manzoni-bianco",
+   "merlot-noir",
+   "moscato-giallo",
+   "muscat-a-petits-grains-blancs",
+   "muscat-noir",
+   "muscat-ottonel",
+   "nebbiolo",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "semillon",
+   "syrah",
+   "tamjanika-crna",
+   "tempranillo-tinto",
+   "terrano",
+   "trebbiano-toscano",
+   "verdot-petit",
+   "verduzzo-friulano",
+   "viognier",
+   "zlahtina",
+   "croatina",
+   "sauvignon-blanc",
+   "friulano"
+  ],
+  "unresolved": [
+   {
+    "name": "Gamay Teinturier",
+    "why": "ambiguous: [4380, 4382]"
+   },
+   {
+    "name": "Refosco",
+    "why": "ambiguous: [3626, 7921, 9987, 9989, 12374, 25285]"
+   }
+  ],
+  "note": "The rule book names Malvazija istarska as the most important white grape, and Merlot, Teran, Cabernet Sauvignon, Refošk and Frankovka as the most important reds. Refošk has no link here, because the vine catalogue uses that name for more than one grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "blaufraenkisch": "Blaufrankisch",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "chardonnay-blanc": "Chardonnay",
+   "hrvatica": "Hrvatica",
+   "malvasia-istriana": "Malvazija Istarska",
+   "manzoni-bianco": "Manzoni Bijeli",
+   "merlot-noir": "Merlot",
+   "moscato-giallo": "Moscato Giallo",
+   "muscat-a-petits-grains-blancs": "Muscat Blanc",
+   "muscat-noir": "Muscat Noir",
+   "muscat-ottonel": "Muscat Ottonel",
+   "tamjanika-crna": "Muškat Ruža Crni",
+   "nebbiolo": "Nebbiolo",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "terrano": "Teran",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verduzzo-friulano": "Verduzzo Friulano",
+   "viognier": "Viognier",
+   "zlahtina": "Žlahtina",
+   "tempranillo-tinto": "Tempranillo",
+   "croatina": "Croatina Crna",
+   "sauvignon-blanc": "Sauvignon",
+   "friulano": "Sauvignonasse"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "malvasia-istriana",
+   "merlot-noir",
+   "terrano",
+   "cabernet-sauvignon",
+   "blaufraenkisch"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/40080",
+   "title": "Hrvatska Istra: product specification PDO-HR-A1652 (in Croatian)",
+   "publisher": "Ministry of Agriculture of Croatia, via European Commission eAmbrosia",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84,
+   "max_yield_kg_ha": 12000,
+   "ageing": [
+    {
+     "term": "Archive wine (Arhivsko vino)",
+     "rule": "At least 5 years in the cellar, 3 of them in bottle"
+    }
+   ],
+   "note": "The yield limits are for quality wine. For top-quality wine: 11,000 kg of grapes and 66 hl per hectare. The rule book sets no planting density."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/40080",
+    "title": "Hrvatska Istra: product specification PDO-HR-A1652 (in Croatian)",
+    "publisher": "Ministry of Agriculture of Croatia, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Istria makes mostly white wine, above all from the Malvazija grape.\n\nThe whites are greenish to golden yellow, medium to strong in alcohol, with balanced acidity and scents of fruit, flowers and spice.\n\nThe reds have clear fruit and medium to high acidity. The local red is Teran: ruby with violet tints, with raspberry, blueberry, forest fruit and violet. It is sharp and a little rough, but full.\n\nThere are also sweet wines from dried grapes, fortified wines and sparkling wines.",
+   "original": "bijela vina […] kristalno bistra, zelenkasto žute do zlatno žute boje, srednje su do jako alkoholna, uravnoteženih kiselina, ekstraktna, izraženih aroma (voćnih, cvjetnih, začinskih). […] Vina proizvedena od sorte Teran su karakteristične rubin crvene boje […] (crno voće, malina, borovnica, prezrela višnja, šumsko voće te cvjetnim primjesama ljubičica).",
+   "lang": "hr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/40080",
+     "title": "Hrvatska Istra: product specification PDO-HR-A1652 (in Croatian)",
+     "publisher": "Ministry of Agriculture of Croatia, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Croatian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Istria is a peninsula in the north of the Adriatic. The sea lies on three sides, so winters are mild and summers are hot and dry. The average temperature is 13.9 °C, with 907 mm of rain and about 2,400 hours of sun a year.\n\nPeople speak of three Istrias. “Red Istria”, by the west and south coast, has red clay over limestone. Most vines grow there. “Grey Istria”, in the middle, has hills of marl and sandstone. “White Istria”, in the north-east, is mountain country with few vines.",
+   "original": "od niske vapnenačke zaravni zapadnog i južnog dijela poluotoka koja je na mnogim mjestima prekrivena crvenicom (tzv. „crvena Istra“) uzdiže se područje flišnoga pobrđa bogatog vodom (tzv. „siva Istra“) te dalje prema sjeveroistoku brdsko planinsko područje Ćićarije (tzv. „bijela Istra“). […] Srednja godišnja temperatura u Istri je 13,9 °C",
+   "lang": "hr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/40080",
+     "title": "Hrvatska Istra: product specification PDO-HR-A1652 (in Croatian)",
+     "publisher": "Ministry of Agriculture of Croatia, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Croatian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Gamay Teinturier",
+     "Refosco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "In the 1st century, the Roman writer Pliny praised a wine called Pucinum, which is thought to come from Istria. He says that the empress Livia owed her 82 years to it. Vineyards are named at an assembly of 804. By 1880 the red grape Teran covered most of the land under vine. Then diseases and phylloxera, a pest that kills vines, did great harm. A wine institute opened in Poreč in 1875 and still works today. In the 20th century, white Malvazija took the lead from Teran.",
+  "key_dates": [
+   {
+    "year": 804,
+    "event": "Istrian vineyards are named at the assembly of Rižana"
+   },
+   {
+    "year": 1875,
+    "event": "The wine institute opens in Poreč"
+   },
+   {
+    "year": 1891,
+    "event": "Istrian wines at the exhibition in Zagreb, with Malvazija among them"
+   },
+   {
+    "year": 1994,
+    "event": "First yearly Vinistra wine fair"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/40080",
+    "title": "Hrvatska Istra: product specification PDO-HR-A1652 (in Croatian)",
+    "publisher": "Ministry of Agriculture of Croatia, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://vinistra.hr/hr/povijest-vinarstva",
+    "title": "History of winemaking in Istria (in Croatian)",
+    "publisher": "Vinistra (association of Istrian winegrowers and winemakers)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://vinistra.hr/hr/malvazija-istarska",
+    "title": "Malvazija istarska (in Croatian)",
+    "publisher": "Vinistra (association of Istrian winegrowers and winemakers)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://vinistra.hr/hr/teran",
+    "title": "Teran (in Croatian)",
+    "publisher": "Vinistra (association of Istrian winegrowers and winemakers)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "id": "bussanello",
+ "prime_name": "BUSSANELLO",
+ "display_name": "Bussanello",
+ "vivc": 1914,
+ "berry_colour": "blanc",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "BUSSANA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "DALMASSO 12-37",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "INCROCIO DALMASSO 12/37",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "INCROCIO DALMASSO XII/37",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "ITALY",
+  "parents": [
+   "WELSCHRIESLING",
+   "FURMINT"
+  ],
+  "pedigree_confirmed_by_markers": true,
+  "pedigree_as_given": "WELSCHRIESLING X FURMINT",
+  "breeder": "Dalmasso, Giovanni",
+  "year_crossed": 1938,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=1914",
+    "title": "VIVC passport 1914 — BUSSANELLO",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-11",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=1914",
+   "title": "VIVC passport 1914 — BUSSANELLO",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-11",
+   "tier": "scholarly"
+  }
+ ],
+ "regions": [
+  "it-alpi-retiche",
+  "it-alto-mincio",
+  "it-collina-del-milanese",
+  "it-langhe",
+  "it-monferrato",
+  "it-piemonte",
+  "it-provincia-di-mantova",
+  "it-provincia-di-pavia",
+  "it-quistello",
+  "it-ronchi-varesini",
+  "it-sabbioneta",
+  "it-sebino",
+  "it-terre-lariane"
+ ],
+ "inclusion": {
+  "reasons": [
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "es-murcia",
+ "name": {
+  "local": "Murcia"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-ES-A0608",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-ES-A0608 — Murcia",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6242"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The whites and rosés are clean and bright, with clean scents. They taste fresh, savoury and balanced. They show no sign of oxidation, except what comes from proper ageing. In that case the scents and flavours of ageing lead. Total acidity is at least 3.5 g/L and sulphur dioxide at most 200 mg/L.\n\nThe reds are clean, bright and deeply coloured, with clean scents, and taste fresh, savoury and balanced.",
+   "original": "VINO -Vinos Blancos y rosados\n\nBreve descripción textual Los vinos dispuestos para el consumo son vinos limpios, brillantes, con aromas francos y en boca son frescos, sabrosos y equilibrados. No presentan sensaciones de oxidación en ninguno de sus caracteres, excepto las derivadas de su correcto envejecimiento, en cuyo caso predominan las características aromáticas y gustativas propias de dicha maduración.\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\nAcidez total mínima:\n\n3,5 en gramos por litro expresado en ácido\n\nFICHA TÉCNICA\n\ntartárico Acidez volátil máxima (en 0,8 miliequivalentes por litro):\n\nContenido máximo total 200 de anhídrido sulfuroso (en miligramos por litro): VINO -Vinos Tintos\n\nBreve descripción textual Los vinos dispuestos para el consumo serán limpios, brillantes y bien cubiertos de color en fase visual, con aromas francos y en boca son frescos, sabrosos y equilibrados. …",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-ES-A0608",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-ES-A0608_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The link rests on the setting, the dry climate and the low rain. Most vines in the Region of Murcia are the red Monastrell, which suits the area perfectly. It gives broad, fleshy wines with much colour and high alcohol.\n\nThe different parts of the Murcia area share a special climate, limestone soils and Monastrell. Together these give the wines their own character. They are rich in colour and tannin, round and structured, in a way that is hard to find in other parts of Europe.",
+   "original": "El vínculo de estos vinos con su zona geográfica se basa en el entorno geográfico, el clima seco y escasa pluviometría. La mayor parte del viñedo de la Región de Murcia lo constituye la variedad tinta Monastrell que se adapta perfectamente a la zona, produciendo vinos amplios, carnosos, de mucho color y elevado grado alcohólico. El punto de unión entre las distintas zonas que componen la IGP\n\nFICHA TÉCNICA\n\n“Murcia”, son las particulares condiciones climáticas, los suelos calizos y la variedad Monastrell, que otorgan un carácter muy particular a los vinos, con contenidos altos en materia colorante y taninos, redondos y estructurados, con características difíciles de encontrar en otras zonas europeas.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-ES-A0608",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-ES-A0608_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-ES-A0608",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29902; text saved as pipeline/raw/specs/PGI-ES-A0608_sd0.txt."
+   }
+  ],
+  "principal": [
+   "cabernet-sauvignon",
+   "trepat",
+   "airen",
+   "verdil",
+   "tempranillo-tinto",
+   "syrah",
+   "sauvignon-blanc",
+   "verdot-petit",
+   "pedro-ximenez",
+   "muscat-a-petits-grains-blancs",
+   "muscat-of-alexandria",
+   "monastrell",
+   "merseguera",
+   "malvasia-dubrovacka",
+   "viura",
+   "alicante-henri-bouschet",
+   "garnacha-tinta",
+   "forcallat-tinta"
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "trepat": "Bonicaire",
+   "airen": "Airen",
+   "verdil": "Verdil",
+   "tempranillo-tinto": "Tempranillo, Cencibel, Tinto de Toro",
+   "syrah": "Syrah",
+   "sauvignon-blanc": "Sauvignon Blanco",
+   "verdot-petit": "Petit Verdot",
+   "pedro-ximenez": "Pedro Ximenez",
+   "muscat-a-petits-grains-blancs": "Moscatel Grano Menudo",
+   "muscat-of-alexandria": "Moscatel de Alejandria",
+   "monastrell": "Monastrell",
+   "merseguera": "Merseguera",
+   "malvasia-dubrovacka": "Malvasia Aromatica, Malvasia de Sitges",
+   "viura": "Macabeo, Viura",
+   "alicante-henri-bouschet": "Garnacha Tintorera",
+   "garnacha-tinta": "Garnacha Tinta",
+   "forcallat-tinta": "Forcallat Tinta"
+  },
+  "note": "Main grapes as the single document lists them; the full permitted list is not in the sources loaded so far."
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -1.50397,
+   38.0471
+  ],
+  "bbox": [
+   -2.0884,
+   37.57194,
+   -0.84675,
+   38.64
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-ES-A0608, section 5 (demarcated area)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Municipality list read from pipeline/raw/specs/PGI-ES-A0608_sd0.txt"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 21 municipalities placed from the single document's list of municipalities (22 names could not be placed). This is a marker, not the boundary.",
+  "photo_note": "The photo shows the land around one point in this area, not all of it."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "VINO - Vinos Blancos y rosados",
+     "VINO DE LICOR",
+     "VINO DE AGUJA",
+     "VINO DE UVAS SOBREMADURADAS - Vinos Blancos y Rosados"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "-Vinos Tintos | -Vinos Blancos | -Vinos Blancos y rosados",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-ES-A0608",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

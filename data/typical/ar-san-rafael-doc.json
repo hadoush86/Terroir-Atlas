@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "San Rafael"
+  ],
+  "label": "the department of San Rafael"
+ },
+ "year": 2025,
+ "total_ha": 9573,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 22.5,
+   "ha": 2152,
+   "id": "cot"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 16.0,
+   "ha": 1531,
+   "id": "corbeau"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 9.8,
+   "ha": 941,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 8.9,
+   "ha": 857,
+   "id": "syrah"
+  },
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 8.7,
+   "ha": 830,
+   "id": "cereza"
+  },
+  {
+   "name": "Criolla Grande",
+   "colour": "pink",
+   "pct": 8.1,
+   "ha": 780,
+   "id": "criolla-grande-sanjuanina"
+  },
+  {
+   "name": "Pedro Gimenez",
+   "colour": "white",
+   "pct": 4.4,
+   "ha": 419,
+   "id": "pedro-gimenez"
+  },
+  {
+   "name": "Chenin",
+   "colour": "white",
+   "pct": 4.1,
+   "ha": 397,
+   "id": "chenin-blanc"
+  }
+ ],
+ "other_pct": 17.5,
+ "colours": {
+  "red": 67.2,
+  "pink": 17.3,
+  "white": 15.5
+ },
+ "note": "Share of vineyard area by variety in the department of San Rafael, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 11% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-san-rafael-doc"
+}

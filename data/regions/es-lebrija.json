@@ -1,0 +1,203 @@
+{
+ "id": "es-lebrija",
+ "name": {
+  "local": "Lebrija"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A1478",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A1478 — Lebrija",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7202"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The white is young and very pale, with a fruity scent, and tastes dry or slightly sweet. Alcohol is at least 10.5% and volatile acidity at most 18 milliequivalents per litre. Sulphur dioxide is at most 200 mg/L, or 250 mg/L from 5 g/L of sugar up.\n\nYoung reds are vivid and intense in colour, with a strong fruity scent, balanced and fresh. Young oaked reds are bright ruby with dark violet rims. They smell of ripe fruit, with vanilla, coffee and a slight touch of flowers. Aged reds (crianza, reserva and gran reserva) are intense cherry red and fleshy. They smell of ripe fruit and are very lasting, with great body and vigour.",
+   "original": "Vinos blancos\n\nBreve descripción textual Vino joven, muy pálido, de aroma afrutado, y en boca seco o abocado. * Sulfuroso máximo: 250 mg/l si ázúcares ≥ 5 g/l .\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\n10,5\n\nAcidez total mínima: Acidez volátil máxima (en 18 miliequivalentes por litro): Contenido máximo total 200 de anhídrido sulfuroso (en miligramos por litro):\n\nFICHA TÉCNICA\n\nVinos tintos\n\nBreve descripción textual Según su envejecimiento pueden ser: 1. Tintos jóvenes: Son de intenso y característico aroma afrutado. De color vivo e intenso, equilibrados y frescos en boca. 2. Tinto joven roble: De color rubí brillante con ribetes oscuros y violáceos de aroma característico intenso y complejo a fruta madura con recuerdos a vainilla y café además de un sutil toque floral. 3. Tintos con envejecimiento: Crianza, reserva y gran reserva: De color rojo cereza intensos y carnosos. Aromas característicos de frutos maduros. En boca muy persistentes, con gran cuerpo y vigor. …",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A1478",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A1478_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The district lies in the far south-west of the Iberian peninsula, by the river Guadalquivir. The vineyards stand on farmland next to the marshes, which shapes both climate and soil. Almost all the land is flat.\n\nAutumn and spring are mild. Summer is long and harsh, with highs that can pass 40 °C, and August is the hottest month. People also shape the wines deeply, and give them their “traditional” character.",
+   "original": "La comarca está situada en el extremo Suroeste de la Península Ibérica, en el margen derecho del Río Guadalquivir. Los viñedos de la zona delimitada se encuentran en la campiña adyacente a las marismas, lo que condiciona su mesoclima y suelo de cara a la producción de uva y elaboración de vinos. Tanto en el otoño como en la primavera, las temperaturas son suaves; no así en el verano, el cual es largo y riguroso, con máximas que pueden sobrepasar los 40º, siendo el mes de agosto el más caluroso. La práctica totalidad de los terrenos de la zona considerada son llanos. La “mano del hombre” interviene profundamente en la personalidad de los vinos\n\nFICHA TÉCNICA\n\nque produce y tienen un carácter “tradicional”.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A1478",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A1478_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "graciano",
+   "merlot-noir",
+   "muscat-of-alexandria",
+   "palomino-fino",
+   "sauvignon-blanc",
+   "syrah",
+   "tempranillo-tinto"
+  ],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A1478",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/26913; text saved as pipeline/raw/specs/PDO-ES-A1478_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "merlot-noir": "Merlot",
+   "muscat-of-alexandria": "Moscatel de Alejandria",
+   "palomino-fino": "Palomino Fino",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "graciano": "Tintilla de Rota"
+  },
+  "principal": [
+   "syrah",
+   "palomino-fino"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 15000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -6.05848,
+   36.88594
+  ],
+  "bbox": [
+   -6.10529,
+   36.82111,
+   -6.01167,
+   36.95077
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 2 municipalities placed from the product specification's list. This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Lebrija Old Vino Seco",
+     "Vino generoso de licor (Lebrija Old Dulce)",
+     "Vino dulce natural",
+     "Mistela"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,257 @@
+{
+ "id": "it-dell-emilia",
+ "name": {
+  "local": "dell'Emilia",
+  "alt": [
+   "Emilia"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0509",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0509 — dell'Emilia / Emilia",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4802"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "ancellotta",
+   "alionza",
+   "fortana-nera",
+   "chardonnay-blanc",
+   "montu",
+   "merlot-noir",
+   "marzemino",
+   "malvasia-bianca-di-candia",
+   "malbo-gentile",
+   "lambrusco-viadanese",
+   "lambrusco-oliva",
+   "lambrusco-montericco",
+   "lambrusco-marani",
+   "lambrusco-maestri",
+   "lambrusco-grasparossa",
+   "lambrusco-di-sorbara",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "welschriesling",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pignoletto"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0509",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0509_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0509",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0509_sd0.txt."
+   }
+  ],
+  "principal": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "ancellotta",
+   "alionza",
+   "fortana-nera",
+   "chardonnay-blanc",
+   "montu",
+   "merlot-noir",
+   "marzemino",
+   "malvasia-bianca-di-candia",
+   "malbo-gentile",
+   "lambrusco-viadanese",
+   "lambrusco-oliva",
+   "lambrusco-montericco",
+   "lambrusco-marani",
+   "lambrusco-maestri",
+   "lambrusco-grasparossa",
+   "lambrusco-di-sorbara",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "welschriesling",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pignoletto"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0509",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0509_sd0.txt."
+  },
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "barbera-nera": "Barbera",
+   "ancellotta": "Ancellotta",
+   "alionza": "Alionza",
+   "fortana-nera": "Fortana",
+   "chardonnay-blanc": "Chardonnay",
+   "montu": "Montù",
+   "merlot-noir": "Merlot",
+   "marzemino": "Marzemino",
+   "malvasia-bianca-di-candia": "Malvasia Bianca di Candia",
+   "malbo-gentile": "Malbo Gentile",
+   "lambrusco-viadanese": "Lambrusco Viadanese",
+   "lambrusco-oliva": "Lambrusco Oliva",
+   "lambrusco-montericco": "Lambrusco Montericco",
+   "lambrusco-marani": "Lambrusco Marani",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "lambrusco-grasparossa": "Lambrusco Grasparossa",
+   "lambrusco-di-sorbara": "Lambrusco di Sorbara",
+   "sauvignon-blanc": "Sauvignon",
+   "sangiovese": "Sangiovese",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "welschriesling": "Riesling Italico",
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "pignoletto": "Pignoletto"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-dell-emilia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.81006,
+   44.6005
+  ],
+  "bbox": [
+   9.19791,
+   44.06226,
+   12.39811,
+   45.13913
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD56 Ferrara, ITD55 Bologna, ITD54 Modena, ITD53 Reggio nell'Emilia, ITD52 Parma, ITD51 Piacenza). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0509",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0509_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wines of Emilia, or dell’Emilia, are marked by freshness and a savoury taste, thanks to good acidity. The colour is fairly deep. The body is not especially full, because the grapes hold little tannin, but good acidity carries it. The wines may be as sweet as a sweet type, which brings out aroma and roundness and keeps to a common local taste. Total alcohol is at least 10%, dry extract without sugar at least 13 g/L and total acidity at least 3.5 g/L.\n\nPartly fermented musts of Emilia are kept only at low temperature, followed by a limited, controlled fermentation.",
+   "original": "Vini “Emilia” o “dell’Emilia” Breve descrizione testuale I vini IGP “Emilia” o “dell’Emilia sono dotati di particolari caratteri di freschezza e sapidità conseguenti ad una buona dotazione acida. Il colore è di buona intensità con un corpo non particolarmente pieno in rapporto alla scarsità di componente tannica delle varietà in gioco, un corpo che come detto sarà sorretto da una buona presenza acida che garantirà la sapidità attesa ai vini. Il residuo zuccherino può spingersi fino alle tipologie dolci per esaltare le caratteristiche di aroma e rotondità dei vini e per rispettare una tradizione di consumo assai diffusa. titolo alcolometrico volumico totale minimo 10,00 % vol. estratto non riduttore minimo 13,00 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Mosti di uve parzialmente fermentati “Emilia” o “dell’Emilia” Breve descrizione testuale I mosti di uve parzialmente fermentati IGP “Emilia” o “dell’Emilia” sono ottenuti ricorrendo esclusivamente alla pratica della conservazione dei mosti a bassa temperatura a cui segue una limitata e controllata fermentazione. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0509",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0509_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Vines are on record in Emilia since Roman times. Wild native vines were tamed here, and growing has spread steadily since then.\n\nOver the centuries people selected the grapes, improved the training of the vines and passed on and refined the cellar methods. Private firms and cooperatives drove the technical progress. The wines are sold widely in Italy and abroad and are now important to the economy and society of the area.",
+   "original": "Emilia” o “dell’Emilia” tutte le categorie La diffusione della vite in Emilia è documentata dall’epoca romana, il suo sviluppo è collegato alla domesticazione dei vitigni selvatici autoctoni che ha originato un costante sviluppo della coltivazione a prova della connessione tra attività umane e fattori ambientali. Nei secoli l’uomo ha selezionato i vitigni, migliorato le forme di allevamento, tramandato e affinato le tecniche enologiche grazie al progresso tecnologico promosso da imprese private e cooperative. La combinazione di questi elementi e l’ampia diffusione commerciale dei vini IGT “Emilia” sui mercati nazionali ed esteri hanno creato una importante realtà socio economica nel territorio denominato con la menzione “Emilia”.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0509",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0509_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Emilia",
+     "Emilia frizzante",
+     "Mosto di uve parzialmente fermentato Emilia"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

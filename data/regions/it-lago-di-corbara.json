@@ -1,0 +1,228 @@
+{
+ "id": "it-lago-di-corbara",
+ "name": {
+  "local": "Lago di Corbara"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0844",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0844 — Lago di Corbara",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5226"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-lago-di-corbara.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.18736,
+   42.72195
+  ],
+  "bbox": [
+   11.98209,
+   42.62807,
+   12.37675,
+   42.81566
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "grechetto-bianco",
+   "grechetto-rosso",
+   "merlot-noir",
+   "pinot-noir",
+   "sangiovese",
+   "sauvignon-blanc",
+   "vermentino"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Umbria in a minor share, which are not listed here. It names Grechetto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0844",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0844_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "grechetto-bianco": "Grechetto",
+   "grechetto-rosso": "Grechetto Rosso",
+   "merlot-noir": "Merlot",
+   "pinot-noir": "Pinot Nero",
+   "sangiovese": "Prugnolo Gentile",
+   "sauvignon-blanc": "Sauvignon",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "grechetto-bianco",
+   "pinot-noir",
+   "vermentino",
+   "sangiovese",
+   "chardonnay-blanc",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "sauvignon-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0844",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0844_sd0.txt."
+  },
+  "named_as": {
+   "grechetto-bianco": "Grechetto",
+   "grechetto-rosso": "Grechetto"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata \"Lago di Corbara\" devono essere ottenuti dalle uve provenienti dai vigneti aventi nell'ambito aziendale, le seguenti composizioni ampelografiche: \"Lago di Corbara\" rosso e rosso riserva: Cabernet sauvignon, Merlot, Pinot nero e Sangiovese da soli o congiuntamente per almeno il 70%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 30%, le uve a bacca rossa provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. 1 \"Lago di Corbara\" Cabernet sauvignon e Cabernet sauvignon riserva: Cabernet Sauvignon minimo 85%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 15% le uve a bacca rossa provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria \"Lago di Corbara\" Merlot e Merlot riserva: Merlot minimo 85%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 15% le uve a bacca rossa provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria \"Lago di Corbara\" Pinot nero e Pinot nero riserva: Pinot nero minimo 85%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 15% le uve a bacca rossa provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria \"Lago di Corbara\" Sangiovese e Sangiovese riserva: Sangiovese minimo85%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 15% le uve a bacca rossa provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria \"Lago di Corbara\" bianco e bianco riserva: Grechetto e Sauvignon per almeno il 60%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 40% le uve a bacca bianca provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. \"Lago di Corbara\" Vermentino e Vermentino riserva: Vermentino nella misura minima dell' 85%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 15% le uve a bacca bianca provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria \"Lago di Corbara\" Grechetto e Grechetto riserva: Grechetto nella misura minima dell' 85%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 15% le uve a bacca bianca provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria \"Lago di Corbara\" Chardonnay e Chardonnay riserva: Chardonnay nella misura minima dell' 85%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 15% le uve a bacca bianca provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria \"Lago di Corbara\" Sauvignon e Sauvignon riserva: Sauvignon nella misura minima dell' 85%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 15% le uve a bacca bianca provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria \"Lago di Corbara\" Vendemmia Tardiva: Grechetto e Sauvignon per almeno il 60%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 40% le uve a bacca bianca provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria 2 ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. \"Lago di Corbara\" passito e passito riserva: Grechetto e Sauvignon per almeno il 60%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 40% le uve a bacca bianca provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 4000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Lago di Corbara Bianco, also named after a grape, is straw yellow. The nose is pleasant, characteristic and intense, and the taste dry to off-dry and harmonious. The whites rest on Grechetto and Sauvignon, which give delicate scents of flowers, apple, tropical fruit and pepper. In the mouth they are warm and soft, with mineral notes and a lightly bitter finish. Total alcohol is at least 12%, dry extract without sugar at least 14 g/L and total acidity at least 4.5 g/L.\n\nLago di Corbara Rosso, also named after a grape, is ruby, tending to garnet with age. The nose is characteristic, pleasant and fruity, and the taste savoury, full-bodied, harmonious, soft and mineral.",
+   "original": "\"Lago di Corbara\" Bianco anche con specificazione di vitigno Breve descrizione testuale colore: giallo paglierino; odore: gradevole, caratteristico, intenso; sapore: da secco a abboccato, armonico. I vini bianchi sono incentrati sull’ uso delle uve autoctone Grechetto e Sauvignon che conferiscono al vino un caratteristico colore giallo paglierino, con profumi delicati, floreali, di mela, frutti tropicali e pepe. In bocca è caldo e morbido, con note minerali ed il finale lievemente amarognolo. Titolo alcolometrico volumico totale minimo:: 12,00% vol. Estratto non riduttore minimo:: 14,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): \"Lago di Corbara\" Rosso anche con specificazione di vitigno Breve descrizione testuale colore: rosso rubino, tendente al granato con l'invecchiamento; odore: caratteristico, gradevole, fruttato; sapore: sapido, corposo, armonico, morbido, minerale. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0844",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0844_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The vineyards lie between 190 and 550 m above sea level, all on typical hills that face various ways. The lake makes the climate mild and airy, with a good degree of damp.\n\nVines and wine were widespread here from the time of the Etruscans, through the Romans and all the Middle Ages. The climate brings out the traits and aromas of all the grapes used. Sedimentary soils give the wines a pleasant mineral note. The tradition has its roots in the Classico area of Orvieto.",
+   "original": "Lago di Corbara Doc L’altitudine dei terreni coltivati a vite è compresa tra i 190 e i 550 m s.l.m. totalmente sviluppati in zone tipicamente collinari, ’esposizione generale è varia. Il clima è mitigato e ventilato grazie all'influenza del Lago di Corbara, con buon grado di umidità.La coltivazione della vite e la produzione di vino era qui molto diffusa fin dal tempo degli Etruschi, Romani ed in tutto il medioevo. Il particolare microclima della zona esalta le aratteristiche varietali ed aromatiche di tutte le varietà utilizzate. I suoli di origine sedimentaria conferiscono ai vini una gradevole mineralità. Tradizione millenaria che ha radici nella zona Classica dell' Orvieto, storicamente vocata per la produ",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0844",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0844_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

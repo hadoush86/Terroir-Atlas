@@ -1,0 +1,145 @@
+{
+ "id": "nl-flevoland",
+ "name": {
+  "local": "Flevoland"
+ },
+ "country": "NL",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-NL-A0380",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-NL-A0380 — Flevoland",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5549"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nl/nl-flevoland.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   5.47052,
+   52.53645
+  ],
+  "bbox": [
+   5.06043,
+   52.24963,
+   6.01369,
+   52.84365
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (NL23 Flevoland). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-NL-A0380",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-NL-A0380_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Flevoland is the regional wine (PGI, landwijn) of the Dutch province won from the water. The whites are fresh, fruity and fairly full, with mainly green notes. The reds are fairly full, with red fruit. The minimum alcohol is 6.5%.\n\nThe name is open to still wine, sparkling and quality sparkling wine, and semi-sparkling wine with natural or added gas.\n\nYields may reach 90 hl/ha for white grapes and 75 hl/ha for red. The permitted grapes are those on the national list in the Dutch wine regulation of 2009.",
+   "original": "Analytische kenmerken: De wijnen hebben een minimaal alcohol gehalte van 6,5% Vol Organoleptische kenmerken: De witte wijnen zijn fris fruitig, redelijk vol met vooral groene tonen. De rode wijnen worden gekenmerkt door rood fruit en zijn redelijk vol.",
+   "lang": "nl",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-NL-A0380",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-NL-A0380_sd0.txt. Summed up in English for this atlas from the official Dutch text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "These polders were made in the twentieth century by draining parts of the IJsselmeer. The land is mainly young sea clay over sand or peat. The Noordoostpolder is the same, but in spots peat or boulder clay reaches the topsoil.\n\nThe averages are 850 mm of rain a year, 1,678 hours of sun at Lelystad, 9.8 °C over the year and 16.7 °C in summer. September days are 8.4 °C warmer than the nights.\n\nThe official text says this climate allows the permitted yield and a ripeness that shows in fresh, fruity whites with green notes and in the red fruit of the reds.",
+   "original": "Gegevens over het geografische gebied: Flevoland bestaat vnl. uit holocene zeeklei op zand of veen Noordoostpolder idem, maar pleksgewijs zit er veen of keileem in de bovengrond Deze polders zijn onstaan inde twintigste eeuw na drooglegging van delen van het IJsselmeer. Het klimaat wordt gekenmerkt door: Een gemiddelde neerslag is 850 MM / jaar 1678 Zonne-uren (Lelystad) / jaar Een gemiddelde temperatuur van 9,8 C voor een jaar, en in de zomer 16,7 C Een verschil tussen de dag en nacht temperatuur in september van 8,4 C Gegevens van het product: De witte wijnen zijn fris fruitig, redelijk vol met vooral groene tonen. De rode wijnen worden gekenmerkt door rood fruit en zijn redelijk vol. Causaal verband: Het klimaat maakt het mogelijk om tot de vermelde opbrengst, en een rijpheid te komen, die tot uiting komt in een frisse vol fruitige wijn met groene tonen, en rood fruit voor de rode wijn.",
+   "lang": "nl",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-NL-A0380",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-NL-A0380_sd0.txt. Summed up in English for this atlas from the official Dutch text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "The single document leaves its grape list empty and refers to the Dutch national wine rules for the full list, which are not in the sources loaded so far."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "De witte wijnen zijn fris fruitig, redelijk vol met vooral groene tonen. / De rode wijnen worden gekenmerkt door rood fruit en zijn redelijk vol",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11486",
+   "title": "Technical file PGI-NL-A0380",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

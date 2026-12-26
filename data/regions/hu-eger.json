@@ -1,0 +1,364 @@
+{
+ "id": "hu-eger",
+ "name": {
+  "local": "Eger",
+  "alt": [
+   "Egri"
+  ]
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HU-A1328",
+  "status": "registered",
+  "year_created": {
+   "value": 1970,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://boraszat.kormany.hu/download/d/c7/63000/Eger_OEM_term%C3%A9kle%C3%ADr%C3%A1s_v6.pdf",
+     "title": "Eger: product specification, version 6, from the 2023 harvest (in Hungarian)",
+     "publisher": "Ministry of Agriculture of Hungary",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Entered in the international register of the Lisbon Agreement on 15 September 1970. The EU register dates its protection from 2006."
+  },
+  "governing_body": "Egri Borvidék Hegyközségi Tanácsa (council of the Eger wine district)",
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1328 — Eger / Egri",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5122"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-eger.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   20.36155,
+   47.90526
+  ],
+  "bbox": [
+   20.11662,
+   47.75239,
+   20.53009,
+   48.06066
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "biborkadarka",
+   "blauburger",
+   "blaufraenkisch",
+   "bouvier",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "cserszegi-fueszeres",
+   "csoka-szoeloe",
+   "ezerfuertue",
+   "feteasca-regala",
+   "furmint",
+   "gyoengyrizling",
+   "harslevelue",
+   "honigler",
+   "irsai-oliver",
+   "juhfark",
+   "kabar",
+   "kadarka-kek",
+   "karmin",
+   "kerner",
+   "matrai-muskotaly",
+   "medoc-noir",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-hamburg",
+   "muscat-ottonel",
+   "odesskii-chernyi",
+   "pecsi-szagos",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "silvaner-gruen",
+   "syrah",
+   "veltliner-gruen",
+   "viognier",
+   "welschriesling",
+   "zefir",
+   "zengoe",
+   "zenit",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [],
+  "note": "The rule book allows almost 50 grapes. The main names shown are a selection made for this atlas. 1 name in that list could not be matched to a variety in the atlas: Fűszeres tramini.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-HU-A1328",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1328_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "odesskii-chernyi": "Alibernet",
+   "blauburger": "Blauburger",
+   "bouvier": "Bouvier",
+   "biborkadarka": "Bíbor Kadarka",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "chasselas-blanc": "Chasselas",
+   "cserszegi-fueszeres": "Cserszegi fűszeres",
+   "csoka-szoeloe": "Csókaszőlő",
+   "ezerfuertue": "Ezerfürtű",
+   "furmint": "Furmint",
+   "gyoengyrizling": "Gyöngyrizling",
+   "muscat-hamburg": "Hamburgi Muskotály",
+   "harslevelue": "Hárslevelű",
+   "irsai-oliver": "Irsai Oliver",
+   "juhfark": "Juhfark",
+   "kabar": "Kabar",
+   "kadarka-kek": "Kadarka",
+   "kerner": "Kerner",
+   "feteasca-regala": "Királyleányka",
+   "karmin": "Kármin",
+   "blaufraenkisch": "Kékfrankos",
+   "portugieser-blau": "Kékoportó",
+   "medoc-noir": "Menoire",
+   "merlot-noir": "Merlot",
+   "matrai-muskotaly": "Mátrai Muskotály",
+   "honigler": "Mézes",
+   "welschriesling": "Olasz Rizling",
+   "muscat-ottonel": "Ottonel Muskotály",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Rajnai Rizling",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "pinot-gris": "Szürkebarát",
+   "muscat-a-petits-grains-blancs": "Sárgamuskotály",
+   "savagnin-blanc": "Tramini",
+   "viognier": "Viognier",
+   "zefir": "Zefir",
+   "zengoe": "Zengő",
+   "zenit": "Zenit",
+   "zweigeltrebe-blau": "Zweigelt",
+   "pecsi-szagos": "Zöld Szagos",
+   "silvaner-gruen": "Zöld Szilváni",
+   "veltliner-gruen": "Zöld veltelíni",
+   "karat": "Karát"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "blaufraenkisch",
+   "harslevelue",
+   "kadarka-kek",
+   "cabernet-franc",
+   "merlot-noir",
+   "welschriesling",
+   "chardonnay-blanc",
+   "cabernet-sauvignon",
+   "ezerfuertue",
+   "cserszegi-fueszeres",
+   "sauvignon-blanc"
+  ],
+  "principal_source": {
+   "url": "https://boraszat.kormany.hu/download/d/c7/63000/Eger_OEM_term%C3%A9kle%C3%ADr%C3%A1s_v6.pdf",
+   "title": "Eger: product specification, version 6, from the 2023 harvest (in Hungarian)",
+   "publisher": "Ministry of Agriculture of Hungary",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  "principal_unresolved": [
+   "Fűszeres tramini"
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 100,
+   "max_yield_kg_ha": 13600,
+   "min_planting_density_vines_ha": 3700,
+   "ageing": [
+    {
+     "term": "Grand Superior (white)",
+     "rule": "At least 6 months"
+    },
+    {
+     "term": "Egri Bikavér Classicus",
+     "rule": "At least 6 months in barrel, except for wine from Blauburger, Kadarka, Kékoportó, Turán and Zweigelt; at least 8 days on the skins"
+    },
+    {
+     "term": "Egri Bikavér Superior and Grand Superior",
+     "rule": "At least 12 months in barrel; at least 14 days on the skins"
+    }
+   ],
+   "note": "The yield limits are for Classicus wines. Superior: 60 hl per hectare; Grand Superior: 35 hl. A vineyard name may be shown only on Grand Superior wines, and there it must be. Bikavér and Csillag follow their own rule books of 2023."
+  },
+  "sources": [
+   {
+    "url": "https://boraszat.kormany.hu/download/d/c7/63000/Eger_OEM_term%C3%A9kle%C3%ADr%C3%A1s_v6.pdf",
+    "title": "Eger: product specification, version 6, from the 2023 harvest (in Hungarian)",
+    "publisher": "Ministry of Agriculture of Hungary",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Eger is a cool area that makes both red and white wine.\n\nThe reds have fairly little tannin, long flavour and notes of sour cherry, raspberry, spice and chocolate. The whites are fresh, with more acidity than whites from further south.\n\nThe most famous wine is Egri Bikavér, or “bull’s blood”. It is a dry red blend of at least four grapes, led by Kékfrankos. No single grape may stand out. Its white partner is Egri Csillag, “Star of Eger”.\n\nThere are three quality steps: Classicus, Superior and Grand Superior.",
+   "original": "A vörösborok viszonylag kevés tannintartalommal rendelkeznek, […] hosszú ízekkel, különböző erőteljes gyümölcs és fűszeres aromákkal bíró hosszú idejű érlelésre is alkalmas borok. […] a borvidék a házasított borok, kiemelten az Egri Bikavér hazája.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://boraszat.kormany.hu/download/d/c7/63000/Eger_OEM_term%C3%A9kle%C3%ADr%C3%A1s_v6.pdf",
+     "title": "Eger: product specification, version 6, from the 2023 harvest (in Hungarian)",
+     "publisher": "Ministry of Agriculture of Hungary",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Eger lies in north-east Hungary, at the foot of the Bükk mountains. Most vines grow on flat ridges and on gentle slopes that face south, west or east.\n\nThe mountains protect the vines from winter frost. After hot days, a wind from the hills brings cool nights. This keeps acidity and fresh fruit in the wine.\n\nMost soils lie on volcanic rock called rhyolite tuff. The steep Nagy-Eged hill is different: it is limestone from an old sea. The average temperature is 10.65 °C, with 593 mm of rain a year.",
+   "original": "A borvidék általános klimatikus adottságait a Bükk-hegység közelsége alakítja leginkább. Ebből fakad a téli fagyok elleni védettség, a meleg nyári és őszi napok után pedig a „hegyi szélnek” köszönhető hűvös éjszakák biztosítják szőlőinkben a finom elegáns savak és az elsődleges gyümölcs aromák megmaradását.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://boraszat.kormany.hu/download/d/c7/63000/Eger_OEM_term%C3%A9kle%C3%ADr%C3%A1s_v6.pdf",
+     "title": "Eger: product specification, version 6, from the 2023 harvest (in Hungarian)",
+     "publisher": "Ministry of Agriculture of Hungary",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Késői szüretelésű bor Superior"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "King Stephen gave the wine tithe of the Eger valley to the bishops of Eger, as a charter of 1261 recalls. After the Mongol invasion of 1241, settlers from Wallonia probably brought French ways of growing vines and storing wine in barrels. Serbs who fled the Ottomans brought the Kadarka grape and taught people to make red wine. The name Bikavér, “bull’s blood”, is first found in a document of 1851. The blend as we know it dates from the early 20th century. In 2023 Egri Bikavér and the white Egri Csillag got rule books of their own.",
+  "key_dates": [
+   {
+    "year": 1261,
+    "event": "A royal charter recalls the gift of the wine tithe to the bishops"
+   },
+   {
+    "year": 1851,
+    "event": "Oldest known document that names Bikavér from Eger"
+   },
+   {
+    "year": 1970,
+    "event": "International registration of the name Eger"
+   },
+   {
+    "year": 2023,
+    "event": "Egri Bikavér and Egri Csillag get rule books of their own"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://boraszat.kormany.hu/download/d/c7/63000/Eger_OEM_term%C3%A9kle%C3%ADr%C3%A1s_v6.pdf",
+    "title": "Eger: product specification, version 6, from the 2023 harvest (in Hungarian)",
+    "publisher": "Ministry of Agriculture of Hungary",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.egriborvidek.hu/en/eger-wine-region/",
+    "title": "Eger wine region",
+    "publisher": "Eger wine region (Egri Borvidék)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://bor.hu/en/egri-wine-district/",
+    "title": "Eger wine district",
+    "publisher": "Wines of Hungary (bor.hu, Hungarian wine marketing agency)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

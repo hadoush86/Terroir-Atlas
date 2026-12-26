@@ -1,0 +1,227 @@
+{
+ "id": "bg-plovdiv",
+ "name": {
+  "local": "Пловдив",
+  "translit": "Plovdiv"
+ },
+ "country": "BG",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BG-A1297",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BG-A1297 — Пловдив",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6367"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/bg/bg-plovdiv.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   24.71937,
+   42.10423
+  ],
+  "bbox": [
+   24.42677,
+   41.7876,
+   25.35014,
+   42.54824
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "mavrud",
+   "merlot-noir",
+   "misket-cherven",
+   "muscat-ottonel",
+   "pamid",
+   "pecsi-szagos",
+   "pinot-noir",
+   "rubin",
+   "sauvignon-blanc",
+   "syrah"
+  ],
+  "unresolved": [
+   {
+    "name": "Pamig",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-BG-A1297",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BG-A1297_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "mavrud": "Mavrud",
+   "merlot-noir": "Merlot",
+   "misket-cherven": "Misket Cherven",
+   "pecsi-szagos": "Misket Vrachanski",
+   "muscat-ottonel": "Muscat Ottonel",
+   "pamid": "Pamid",
+   "pinot-noir": "Pinot Noir",
+   "rubin": "Rubin",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "syrah": "Syrah"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "mavrud",
+   "chardonnay-blanc",
+   "muscat-ottonel",
+   "misket-cherven",
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "pamid"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-BG-A1297",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BG-A1297_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 1235.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Whites are fruity, full, high in alcohol and mineral. Reds are deeply coloured, with black and red forest fruit, full, strong and balanced.\n\nWhites and rosés need at least 10.5% alcohol, 4 g/L of total acidity and 16 g/L of extract without sugar. Volatile acidity is at most 13.3 meq/L and total sulphur dioxide at most 200 mg/L.\n\nReds need at least 11.5% alcohol, 4 g/L of total acidity and 20 g/L of extract without sugar. Volatile acidity is at most 15 meq/L and total sulphur dioxide at most 150 mg/L. For Pamid, a light red, 10.5% alcohol is enough.\n\nThe wines are dry: residual sugar is at most 4 g/L, or 9 g/L if total acidity is no more than 2 g/L below it.\n\nVrachanski Misket: pale straw yellow. Muscat scent with white flowers, pineapple, melon, honey and fresh bread, full, with green apple, wax and a slight bitterness typical of the grape.\n\nSyrah: deep red. Blueberry, smoke and spice, with blackberry, tobacco and oak.\n\nRubin: deep ruby red. Cherry and blackberry, balanced, with soft oak and spice.\n\nPamid: light red. Very fruity, with red fruit, light and soft, for early drinking.\n\nMavrud: strong dark ruby. Blueberry, ripe mulberry and forest fruit, full, with red fruit and medium-smoked oak.\n\nMerlot: lively red with violet tints. Plum, red forest fruit, spice and tobacco, velvety, with a full finish.\n\nCabernet Sauvignon: dark ruby red. Forest fruit, raisin, crushed leaf, blackcurrant and spice, full, with chocolate and cinnamon and a long, sweet finish.\n\nChardonnay: straw yellow with green tints. Grass and flowers with exotic fruit and peach, fresh and soft, with gentle oak.\n\nRed Misket: pale gold. Fine Muscat scent, yellow, white and tropical fruit, vanilla, rose and violet, fresh, with crisp acidity.\n\nSauvignon Blanc: bright yellow with green tints. Ripe tropical fruit, spice, ripe apple and grass, with minerals, melon and a spicy finish.\n\nMuscat Ottonel: straw yellow with green tints. Gentle Muscat scent with grapefruit and river stones, full and fresh, with a slightly rough mineral finish.\n\nPinot Noir: ruby. Ripe blackberry, plum and cherry, slightly sweet, full and deep, with soft tannins and a mineral note.\n\nRosé: bright raspberry with coral tints. Strawberry, cherry and honey, soft and fresh, with an elegant finish.",
+   "original": "Врачански мискет Аналитични характеристики: •действително алкохолно съдържание: минимум 10,5 об. %; •общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина: не повече от 13.3 meq; •общ серен диоксид: не повече от 200 mg/l; •беззахарен екстракт: минимум 16 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. Допуска се незначителна утайка от багрилна материя, възникнала в следствие продължително стареене в бутилки; •Цвят: светъл сламено жълт; •Аромат и вкус: интензивен мискетов аромат с акценти на бели цветове, ананас, пъпеш, мед, пресен хляб, вкусът е плътен свеж и хармоничен с акценти на зелена ябълка и восък с дискретна горчивина, характерна за сорта; Сира Аналитични характеристики: •действително алкохолно съдържание -минимум 11,5 об. %; •общо съдържание на захари-до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина -не повече от 15 meq; •общ серен диоксид– не повече от 150 mg/l; •беззахарен екстракт – минимум 20 g/l. …",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A1297",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A1297_sd0.txt. Summed up in English for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The vineyards of the places listed below are in the south of the Upper Thracian lowland, in the Plovdiv plain. Sredna Gora borders it to the north and the northern slopes of the Rhodopes to the south. The land is mostly hilly plain, at 150 to 300 m. The climate is transitional continental, with a mild winter and a hot summer. The Balkan Mountains also protect the area from cold northern air.\n\nOver the growing season, days above 10°C add up to 3,700 to 4,000°C of warmth. The hottest month averages 22.8 to 23.9°C. Some 590 mm of rain falls a year. The soils are leached cinnamon forest soils, rendzina (humus and lime) and river soils.\n\nThe Plovdiv plain was formed by the river Maritsa and its tributaries. With the mountains around it, it makes one large trough. Cold air often settles under warm air here, in 81% of the time measured. This climate and the soils give the wine its typical character.\n\nThe area covers land in Brestnik, Markovo, Perushtitsa, Dragomir, Parvenets, Brestovitsa, the Debar quarter of Parvomay, Muldava, Gornoslav, Plovdiv West, Kuklen, Belashtitsa, Topolovo, Novakovo, Cherven, Asenovgrad, Zlatovrah, Novi Izvor, Brezovo, Choba, Drangovo, Zelenikovo, Streltsi, Varben, Pravoslaven and Pravishte.",
+   "original": "Данни за географския район Лозовите насаждения в землищата с. Брестник, с. Марково, гр. Перущица, с. Драгомир, с. Марково, с. Първенец, с. Брестовица, кв. Дебър – гр. Първомай, с. Мулдава, с. Горнослав, Пловдив -запад, с. Куклен, с. Белащица, с. Тополово, с. Новаково, с. Червен, гр. Асеновград, с. Златовръх, с. Новаково, с. Червен, с. Нови извор, гр. Брезово, с. Чоба, с. Дрангово, с. Зелениково, с. Стрелци, с. Върбен, с. Православен и с. Правище попадат в южната част на Горнотракийската низина и подобластта на Пловдивското поле. На север районът граничи с масивите на Средна гора, а на юг със северните склонове на Родопите. Релефът е предимно равнинно-хълмист. Надморската височина е от 150 до 300 м. Климатът е преходно-континентален с мека зима и горещо лято. От значение е и защитната роля на Стара планина, която предпазва района от нахлуващи студени северни въздушни маси. Общата температурна сума за периода със средни дневни температури над 10 ºС (април-октомври ) е от 3700 до 4000 ºC. Средно-дневната температура на най-топлия месец е от 22.8 до 23.9 ºC. Средната годишна сума на валежите е 590 mm. Почвените типове са излужени канелени горски почви средно до тежко песъчливо-глинести; рендзини (хумусно-карбонатни почви) от леко до тежко песъчливо-глинести; алувиално делувиални почви. Данни за продукта Белите вина са с плодови аромати, плътност, високо алкохолно съдържание и минерални акценти. Червените вина са интензивно обагрени, с плодови аромати на черни и червени горски плодове, вкусово плътни, силни и хармонични. Причинна взаимовръзка Пловдивското поле, където попада очертания район за производство на вино със ЗНП „Пловдив” е алувиална низина, формирана от река Марица и нейните притоци. Характерни са оградните планини – Средна гора на север и Родопите на юг, които с полето формират една голяма коритовидна морфоструктура. Тази структура оформя пловдивския въздушен басейн и обуславя спецификата на физическите процеси и климата, като цяло. Най-характерното следствие са температурните инверсии, наблюдавани през 81% от времето. Тези климатични условия, съчетани с характерните почвени типове и ограничителните условия наложени от човешкия фактор, определят типичния характер на произведеното вино.",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A1297",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A1297_sd0.txt. Summed up in English for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Pamig"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Врачански мискет: Врачански мискет"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

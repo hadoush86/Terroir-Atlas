@@ -1,0 +1,629 @@
+{
+ "id": "vermentino",
+ "prime_name": "VERMENTINO",
+ "display_name": "Vermentino",
+ "vivc": 12989,
+ "wikidata": "Q387147",
+ "berry_colour": "blanc",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "AGOSTENGA",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 107",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "AGOSTENGA BLANC",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ALBANACCIO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BARBINTINA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BARMINTINU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BRUSTIANO DI CORSICA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CARBES",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CARBESSO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CARICA I'ASINO BIANCO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CARICA L'ASINO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CERMENTINU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FAVORITA",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 15483",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "FAVORITA BIANCA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FAVORITA BIANCA DI CONEGLIANO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FAVORITA D'ALBA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FAVORITA DI ALBA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FAVORITA DI CONEGLIANO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FORMENTINO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FOURMENTIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "FURMENTIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GARBESSO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GARBESSU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GROSSE CLARETTE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KARIJA L'OSUE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MALVASIA",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 15675",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "MALVASIA A BONIFACIO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MALVASIA GROSSA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MALVASIE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MALVAZIA GROSSA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MALVOISIE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MALVOISIE A GROS GRAINS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MALVOISIE CORSE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MALVOISIE DE CORSE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MALVOISIE PRECOCE D'ESPAGNE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PARLANO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PICCABON",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PIGA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PIGATO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PIZZAMOSCA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROLLE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ROSSESE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SAPAIOLA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SIBIRKOVSKI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "UVA SAPAIOLA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "UVA VERMENTINO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VALENTIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VANNENTINO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VARLANTIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VARLENTIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VARMINTINA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VARRESANA BIANCA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VENENTINO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VENNENTINO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VERLANTIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VERLENTIN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VERMENTILE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VERMENTINI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VERMENTINO BIANCO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VERMENTINO DI GALLURA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VERMENTINO PIGATO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VERMENTINU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VERNACCIA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "ITALY",
+  "parents": [],
+  "pedigree_confirmed_by_markers": null,
+  "pedigree_as_given": null,
+  "breeder": null,
+  "year_crossed": null,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=12989",
+    "title": "VIVC passport 12989 — VERMENTINO",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=12989",
+   "title": "VIVC passport 12989 — VERMENTINO",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q387147",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [
+  "br-santa-catarina",
+  "es-sierras-de-malaga",
+  "fr-ajaccio",
+  "fr-alpes-de-haute-provence",
+  "fr-alpes-maritimes",
+  "fr-alpilles",
+  "fr-ardeche",
+  "fr-atlantique",
+  "fr-aude",
+  "fr-bandol",
+  "fr-banyuls",
+  "fr-bellet",
+  "fr-cevennes",
+  "fr-collioure",
+  "fr-comtes-rhodaniens",
+  "fr-corbieres",
+  "fr-corse",
+  "fr-costieres-de-nimes",
+  "fr-cote-vermeille",
+  "fr-coteaux-d-aix-en-provence",
+  "fr-coteaux-d-enserune",
+  "fr-coteaux-de-beziers",
+  "fr-coteaux-de-peyriac",
+  "fr-coteaux-du-pont-du-gard",
+  "fr-coteaux-varois-en-provence",
+  "fr-cotes-catalanes",
+  "fr-cotes-de-provence",
+  "fr-cotes-de-provence-la-londe",
+  "fr-cotes-de-provence-sainte-victoire",
+  "fr-cotes-de-thau",
+  "fr-cotes-de-thongue",
+  "fr-cotes-du-lot",
+  "fr-cotes-du-rhone",
+  "fr-cotes-du-rhone-villages",
+  "fr-cotes-du-rhone-villages-chusclan",
+  "fr-cotes-du-rhone-villages-gadagne",
+  "fr-cotes-du-rhone-villages-massif-d-uchaux",
+  "fr-cotes-du-rhone-villages-nyons",
+  "fr-cotes-du-rhone-villages-plan-de-dieu",
+  "fr-cotes-du-rhone-villages-puymeras",
+  "fr-cotes-du-rhone-villages-roaix",
+  "fr-cotes-du-rhone-villages-rochegude",
+  "fr-cotes-du-rhone-villages-rousset-les-vignes",
+  "fr-cotes-du-rhone-villages-sablet",
+  "fr-cotes-du-rhone-villages-saint-andeol",
+  "fr-cotes-du-rhone-villages-saint-gervais",
+  "fr-cotes-du-rhone-villages-saint-maurice",
+  "fr-cotes-du-rhone-villages-saint-pantaleon-les-vignes",
+  "fr-cotes-du-rhone-villages-sainte-cecile",
+  "fr-cotes-du-rhone-villages-seguret",
+  "fr-cotes-du-rhone-villages-signargues",
+  "fr-cotes-du-rhone-villages-suze-la-rousse",
+  "fr-cotes-du-rhone-villages-vaison-la-romaine",
+  "fr-cotes-du-rhone-villages-valreas",
+  "fr-cotes-du-roussillon",
+  "fr-duche-d-uzes",
+  "fr-faugeres",
+  "fr-gard",
+  "fr-gers",
+  "fr-haute-vallee-de-l-orb",
+  "fr-haute-vienne",
+  "fr-hautes-alpes",
+  "fr-ile-de-beaute",
+  "fr-la-clape",
+  "fr-languedoc",
+  "fr-languedoc-blanc",
+  "fr-languedoc-cabrieres",
+  "fr-languedoc-la-mejanelle",
+  "fr-languedoc-quatourze",
+  "fr-languedoc-rouge-et-rose",
+  "fr-languedoc-saint-christol",
+  "fr-languedoc-saint-drezery",
+  "fr-languedoc-saint-georges-d-orques",
+  "fr-languedoc-saint-saturnin",
+  "fr-le-pays-cathare",
+  "fr-les-baux-de-provence",
+  "fr-luberon",
+  "fr-maures",
+  "fr-mediterranee",
+  "fr-minervois",
+  "fr-mont-caume",
+  "fr-patrimonio",
+  "fr-pays-d-herault",
+  "fr-pays-d-oc",
+  "fr-pays-des-bouches-du-rhone",
+  "fr-perigord",
+  "fr-pierrevert",
+  "fr-saint-chinian",
+  "fr-saint-chinian-berlou",
+  "fr-saint-chinian-roquebrun",
+  "fr-saint-guilhem-le-desert",
+  "fr-vallee-du-paradis",
+  "fr-vallee-du-torgan",
+  "fr-var",
+  "fr-vaucluse",
+  "fr-ventoux",
+  "fr-vicomte-d-aumelas",
+  "fr-vin-de-corse-calvi-ou-corse-calvi",
+  "fr-vin-de-corse-coteaux-du-cap-corse-ou-corse-coteaux-du-cap-corse",
+  "fr-vin-de-corse-ou-corse-figari",
+  "fr-vin-de-corse-porto-vecchio-ou-corse-porto-vecchio",
+  "fr-vin-de-corse-sartene-ou-corse-sartene",
+  "it-alghero",
+  "it-allerona",
+  "it-alta-valle-della-greve",
+  "it-avola",
+  "it-barbagia",
+  "it-bettona",
+  "it-bolgheri",
+  "it-cagliari",
+  "it-camarro",
+  "it-candia-dei-colli-apuani",
+  "it-cannara",
+  "it-capalbio",
+  "it-cinque-terre",
+  "it-civitella-d-agliano",
+  "it-colli-cimini",
+  "it-colli-del-limbara",
+  "it-colli-del-trasimeno",
+  "it-colli-della-toscana-centrale",
+  "it-colli-di-luni",
+  "it-colli-perugini",
+  "it-colline-del-genovesato",
+  "it-colline-di-levanto",
+  "it-colline-lucchesi",
+  "it-costa-etrusco-romana",
+  "it-costa-toscana",
+  "it-daunia",
+  "it-elba",
+  "it-frusinate",
+  "it-isola-dei-nuraghi",
+  "it-lago-di-corbara",
+  "it-lazio",
+  "it-leverano",
+  "it-marche",
+  "it-maremma-toscana",
+  "it-marmilla",
+  "it-menfi",
+  "it-montecarlo",
+  "it-montecastelli",
+  "it-montecucco",
+  "it-monteregio-di-massa-marittima",
+  "it-montescudaio",
+  "it-murgia",
+  "it-narni",
+  "it-nurra",
+  "it-ogliastra",
+  "it-parrina",
+  "it-parteolla",
+  "it-planargia",
+  "it-portofino",
+  "it-provincia-di-nuoro",
+  "it-puglia",
+  "it-riviera-ligure-di-ponente",
+  "it-romangia",
+  "it-salento",
+  "it-salina",
+  "it-san-torpe",
+  "it-sant-antimo",
+  "it-sibiola",
+  "it-sicilia",
+  "it-spello",
+  "it-tarantino",
+  "it-terratico-di-bibbona",
+  "it-terrazze-dell-imperiese",
+  "it-terre-aquilane",
+  "it-terre-siciliane",
+  "it-tharros",
+  "it-torgiano",
+  "it-toscano",
+  "it-trexenta",
+  "it-umbria",
+  "it-val-d-arbia",
+  "it-val-di-cornia",
+  "it-val-di-magra",
+  "it-val-polcevera",
+  "it-valle-belice",
+  "it-valle-d-itria",
+  "it-valle-del-tirso",
+  "it-valli-di-porto-pino",
+  "it-vermentino-di-gallura",
+  "it-vermentino-di-sardegna",
+  "mt-gozo",
+  "mt-malta",
+  "mt-maltese-islands",
+  "pt-alentejo"
+ ],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

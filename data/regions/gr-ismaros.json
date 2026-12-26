@@ -1,0 +1,200 @@
+{
+ "id": "gr-ismaros",
+ "name": {
+  "local": "Ίσμαρος",
+  "translit": "Ismaros"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0423",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0423 — Ίσμαρος",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5623"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "merlot-noir",
+   "monastrell",
+   "chardonnay-blanc",
+   "limnio",
+   "syrah",
+   "muscat-of-alexandria",
+   "garnacha-tinta"
+  ],
+  "unresolved": [
+   {
+    "name": "Mavroudi",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0423",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0423_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0423",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0423_sd0.txt."
+  },
+  "spec_names": {
+   "muscat-of-alexandria": "Moschato Alexandrias",
+   "garnacha-tinta": "Grenache Rouge"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-ismaros.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   25.517,
+   40.9
+  ],
+  "bbox": [
+   25.37384,
+   40.79179,
+   25.66016,
+   41.00821
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR113 Rodopi). The demarcated area lies within them and can be smaller. The pin stands on Maroneia, the village on the slope of Mount Ismaros.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Maroneia",
+    "title": "Maroneia",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0423",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0423_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry and medium sweet white, red and rosé wines.\n\nThe white wines must hold at least 11% alcohol. Sugar by style: dry up to 9 g/L; medium dry 4.5 to 17.5 g/L; medium sweet 12.5 to 45 g/L.\n\nThe grapes must give a natural alcohol of at least 10.5%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος και ημίγλυκος Αναλυτικά χαρακτηριστικά: Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0% Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11.0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.5% Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9.0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7.5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l): 200 Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.5% Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Ελάχιστη 4.5 -Μέγιστη 17.5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7.5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g /l): Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l): 250*** Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0% Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.5% Vol -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Ελάχιστη 12,5 -Μέγιστη 45 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7.5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l): 250 *όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0423",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0423_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Maroneia and Ismaros have been famous for wine since antiquity. The Odyssey calls the wine of the area a sweet, pure, divine drink that had to be thinned with twenty parts of water. Its colour then turned from black to red, and a wonderful smell rose from the bowl.\n\nMaron, priest of Apollo at Ismaros, gave Odysseus twelve great jars of it, and Odysseus used it to make the Cyclops Polyphemus drunk. The dark wine came from big-berried grapes that grew here in plenty.\n\nCoins and pots found here show vines and wine. Wine presses cut into the rock can still be seen on the way up Mount Ismaros.",
+   "original": "Ιστορικός,πολιτιστικός,κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η περιοχή της Μαρώνειας και γενικότερα του Ίσμαρου είναι γνωστή για τα φημισμένα κρασιά της από την αρχαιότητα. Οι αρχαίοι συγγραφείς αναφέρονται στα πιο γνωστά κρασιά και σχολιάζουν εκτεταμένα μόνο τα ποιοτικά, δηλαδή αυτά της Μαρώνειας, της Ισμάρου, της Θάσου, της Ακάνθου και της Μένδης. Φημισμένοι οίνοι της αρχαιότητας ήταν αυτός της Θάσου, Χίου, Αριούσιου, Μενδαίο, Μενδήσιο, Ισμαρικό, Λέσβιο, Πεπαρήθιο, Χαλυβώνιο, Πράμνειο και Μαρωνίτη (Πολυδεύκης, Ονομαστικόν, ΣΤ’, σ. 15-16). Από την εποχή του Ομήρου ακόμη υπάρχουν οι πρώτες αναφορές στον οίνο της περιοχής. Στην Οδύσσεια (Ραψ Ι) περιγράφεται σαν “γλυκό, άδολο θείο ποτό” που για να το πιούν έπρεπε να αραιωθεί με είκοσι μέρη νερού. Τότε το χρώμα του από μαύρο γινόταν ερυθρό και μια θεσπέσια οσμή ανέβαινε από τον κρατήρα. Το κοκκινόμαυρο κρασί αυτό προερχόταν από το μεγαλόκαρπο σταφύλι που παραγόταν σε αφθονία στον τόπο αυτό(«Οίνος οινοιστάφυλος», Οδύσσεια, ι, στ. 208, 211, που σημαίνει ο οίνος που παράγεται από μεγάλα και ωραία σταφύλια. «ο μεγαστάφυλος καρπός, όπως τον βρέχει ο Δίας», Οδύσσεια, ι, 358. ο μαρώνιος οίνος λέγονταν και «ακηράσιος», δηλαδή γνήσιος χωρίς παρεμβάσεις και δέχονταν α κράση με νερό (Αθήν., Α 26 ). Όταν λοιπόν ο Οδυσσέας έφτασε στον Ίσμαρο ο Μάρων ο οποίος ήταν γιός του Οινοποίωνα και εγγονός του Διόνυσου (θεού του κρασιού), του έδωσε εκτός από τα υπόλοιπα δώρα δώδεκα μεγάλους αμφορείς γεμάτους με άριστης ποιότητας ερυθρό οίνο τον οποίο και χρησιμοποίησε για να μεθύσει τον κύκλωπα Πολύφημο. Κι είχα ασκόν με μαύρον οίνο Γλυκό που έδωσε ο Μάρων, του Ευάνθου ο γιός, Ιερέας του Απόλλωνα, που την Ίσμαρο προστάτευε. (Οδ, ι, στ. 196-198) Αμέτρητα είναι τα αρχαιολογικά ευρήματα της περιοχής όπου οι παραστάσεις απεικονίζουν τόσο την άμπελο όσο και τον οίνο τόσο σε νομίσματα όσο και σε κεραμικά σκεύη. Σώζονται μέχρι και της μέρες μας τα πέτρινα λαξευτά πατητήρια σκαρφαλώνοντας στο όρος Ίσμορας καθώς και νεότερα που βρίσκονται ενσωματωμένα τα ίχνη της Μαρώνειας αποδεικνύοντας έτσι με έναν ακόμη τρόπο ότι η παραγωγή οίνου είναι άρρηκτα συνδεδεμένη με την περιοχή. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0423",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0423_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Mavroudi"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος ερυθρός ξηρός, ημίξηρος και ημίγλυκος | Οίνος λευκός ξηρός, ημίξηρος και ημίγλυκος | Οίνος ερυθρωπός ξηρός, ημίξηρος και ημίγλυκος",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11744",
+   "title": "Single document PGI-GR-A0423",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

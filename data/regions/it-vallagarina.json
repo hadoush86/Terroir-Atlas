@@ -1,0 +1,337 @@
+{
+ "id": "it-vallagarina",
+ "name": {
+  "local": "Vallagarina"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0756",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0756 — Vallagarina",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4621"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "nosiola",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "molinara",
+   "pinot-meunier",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "malvasia-bianca-lunga",
+   "lambrusco-a-foglia-frastagliata",
+   "lagrein",
+   "kerner",
+   "garganega",
+   "blaufraenkisch",
+   "croatina",
+   "corvina-veronese",
+   "cortese",
+   "chardonnay-blanc",
+   "carmenere",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "veltliner-gruen",
+   "trebbiano-toscano",
+   "verdicchio-bianco",
+   "gewuerztraminer",
+   "teroldego",
+   "syrah",
+   "silvaner-gruen",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "rondinella",
+   "welschriesling",
+   "riesling-weiss",
+   "rebo",
+   "raboso-veronese",
+   "goldtraminer",
+   "gosen",
+   "rossara",
+   "friulano",
+   "corvinone-veronese",
+   "forsellina",
+   "bianchetta-trevigiana",
+   "dindarella",
+   "lambrusco-del-casetta",
+   "sennen",
+   "durella",
+   "pavana",
+   "lagarino-bianco",
+   "maor",
+   "montagna",
+   "saint-laurent",
+   "erbamat",
+   "corbina",
+   "grapariol",
+   "marzemina-nera-bastarda",
+   "turchetta"
+  ],
+  "unresolved": [
+   {
+    "name": "Negrara",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Negrara.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0756",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0756_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0756",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0756_sd0.txt."
+   }
+  ],
+  "principal": [
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "nosiola",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-roses",
+   "moscato-giallo",
+   "molinara",
+   "pinot-meunier",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "malvasia-bianca-lunga",
+   "lambrusco-a-foglia-frastagliata",
+   "lagrein",
+   "kerner",
+   "garganega",
+   "blaufraenkisch",
+   "croatina",
+   "corvina-veronese",
+   "cortese",
+   "chardonnay-blanc",
+   "carmenere",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "veltliner-gruen",
+   "trebbiano-toscano",
+   "verdicchio-bianco",
+   "gewuerztraminer",
+   "teroldego",
+   "syrah",
+   "silvaner-gruen",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "rondinella",
+   "riesling-weiss",
+   "rebo",
+   "raboso-veronese",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0756",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0756_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Negrara"
+  ],
+  "spec_names": {
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "verdot-petit": "Petit Verdot",
+   "nosiola": "Nosiola",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "muscat-a-petits-grains-roses": "Moscato Rosa",
+   "moscato-giallo": "Moscato Giallo",
+   "molinara": "Molinara",
+   "pinot-meunier": "Meunier",
+   "merlot-noir": "Merlot",
+   "marzemino": "Marzemino",
+   "manzoni-bianco": "Manzoni Bianco",
+   "malvasia-istriana": "Malvasia Istriana",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "lambrusco-a-foglia-frastagliata": "Lambrusco a Foglia Frastagliata",
+   "lagrein": "Lagrein",
+   "kerner": "Kerner",
+   "garganega": "Garganega",
+   "blaufraenkisch": "Franconia",
+   "croatina": "Croatina",
+   "corvina-veronese": "Corvina",
+   "cortese": "Cortese",
+   "chardonnay-blanc": "Chardonnay",
+   "carmenere": "Carmenere",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "barbera-nera": "Barbera",
+   "veltliner-gruen": "Veltliner",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdicchio-bianco": "Trebbiano di Soave",
+   "gewuerztraminer": "Traminer Aromatico",
+   "teroldego": "Teroldego",
+   "syrah": "Syrah",
+   "silvaner-gruen": "Silvaner",
+   "schiava-grossa": "Schiava Grossa",
+   "schiava-grigia": "Schiava Grigia",
+   "schiava-gentile": "Schiava Gentile",
+   "sauvignon-blanc": "Sauvignon",
+   "rondinella": "Rondinella",
+   "riesling-weiss": "Riesling",
+   "rebo": "Rebo",
+   "raboso-veronese": "Raboso Veronese",
+   "welschriesling": "Riesling Italico"
+  },
+  "no_lead": true
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-vallagarina.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.99995,
+   45.79365
+  ],
+  "bbox": [
+   10.452,
+   45.0528,
+   11.96269,
+   46.53305
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD31 Verona, ITD20 Trento). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0756",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0756_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Vallagarina Bianco runs from straw to golden yellow, sometimes with greenish or coppery glints. The nose is pleasant and characteristic, sometimes aromatic. The taste is harmonious, from dry to sweet. Total alcohol is at least 9%, dry extract without sugar at least 14 g/L and total acidity at least 3.5 g/L.\n\nVallagarina Rosato is pink, light to deep. The nose is winy, pleasant and characteristic. The taste is fresh and harmonious, from dry to sweet. Total alcohol is at least 9%, dry extract without sugar at least 15 g/L and total acidity at least 3.5 g/L.\n\nFor Vallagarina Rosso, total alcohol is at least 9%.",
+   "original": "Vallagarina bianco Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 9,0% vol.; acidità totale minima: 3,5 g/l; estratto non riduttore minimo: 14,0 g/l; Caratteristiche organolettiche: colore: da giallo paglierino a giallo dorato, talvolta con riflessi verdolini o ramati; odore: gradevole e caratteristico, talvolta aromatico; sapore: armonico, da secco a dolce; Vallagarina rosato Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 9,0% vol.; acidità totale minima: 3,5 g/l; estratto non riduttore minimo: 15,0 g/l; Caratteristiche organolettiche: colore: rosato più o meno intenso; odore: vinoso, gradevole e caratteristico; sapore: fresco e armonico, da secco a dolce; Vallagarina rosso Caratteristiche analitiche: titolo alcolometrico volumico totale minimo: 9,0% vol.; 11,0% vol. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0756",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0756_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area follows the winding Adige across the provinces of Trento and Verona. The climate stands between the Alpine one and the milder one of the Venetian foothills. Summer highs pass 30°, and in winter it drops below zero. Snow is frequent but does not last as long as in northern Trentino.\n\nThe Òra, a breeze from nearby Lake Garda, softens the climate. It blows every day of the year from noon to sunset. Rain averages 850 mm a year and falls mostly in spring and autumn.\n\nVines grow between 100 and 650 to 700 m. About 40% are on the valley floor and 60% on middle and high hills, often on terraces held by dry-stone walls. The soils share a dolomite base but differ a great deal. An exception is the basalt on the right bank in the middle of the valley, around Isera, Mori and Brentonico.\n\nFinds and documents from the Bronze Age to today show that vines and wine have always been part of the culture here. For generations of farming families vines have been an important income, at times the only one. In the province of Trento they shape the landscape and protect the land from neglect.",
+   "original": "Vallagarina Informazioni sulla zona geografica: Fattori naturali rilevanti per il legame: La zona delimitata comprende il territorio che si snoda, a cavallo delle province di Trento e Verona, lungo il tortuoso corso del fiume Adige, geograficamente e storicamente noto come “Vallagarina” e chiaramente delimitato all’art. 3. Dal punto di vista climatico la Vallagarina rappresenta un’area di passaggio fra il clima alpino e quello più temperato delle prealpi venete. Nel periodo estivo la temperatura massima raggiunge valori elevati (superiori ai 30°), mentre in inverno la temperatura scende sotto lo zero; alle quote interessate alla vite la copertura nevosa, seppur frequente, è molto meno duratura rispetto al Trentino settentrionale per via delle temperature diurne più miti. Il clima della Vallagarina è inoltre mitigato dall’”Òra” una brezza di valle che ogni giorno dell’anno spira, dal vicino Lago di Garda, da mezzogiorno al tramonto. Le precipitazioni rilevano il carattere mediterraneo con medie annuali sui 850 mm di pioggia, concentrata in particolare nel periodo primaverile ed autunnale. In Vallagarina la coltura della vite occupa terreni posti ad una fascia altimetrica compresa fra i 100 ed i 650/700 m. s.l.m. posti per circa il 40% in fondovalle ed il 60% in media ed alta collina, questi ultimi sovente ubicati sui caratteristici terrazzamenti sostenuti da muri a secco. I terreni pur presentando una matrice comune di origine dolomitica, risultano estremamente diversi per composizione e struttura in relazione alla loro diversa giacitura. Rappresentano una interessante eccezione i terreni originatisi dai substrati basaltici affioranti sul versante orografico destro della parte centrale della Vallagarina (fascia di Isera, Mori, Brentonico Fattori umani rilevanti per il legame: Coltivazione della vite e produzione di vino fanno da sempre parte del bagaglio culturale della regione; lo testimoniano numerosi ritrovamenti archeologici e documenti storici che coprono un arco temporale che va dall’Età del Bronzo ai giorni nostri. La coltivazione della vite ha rappresentato, e rappresenta tuttora, una importante (quando non unica) fonte di reddito per generazioni di famiglie contadine. La coltivazione della vite rappresenta nella provincia di Trento un elemento caratterizzante del paesaggio ed un importante elemento di tutela del territorio da fenomeni di degrado ambientale e di abbandono. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0756",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0756_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Negrara"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Negrara"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

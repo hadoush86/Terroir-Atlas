@@ -1,0 +1,223 @@
+{
+ "id": "es-arribes",
+ "name": {
+  "local": "Arribes"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A0614",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A0614 — Arribes",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5681"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wines have a very particular scent, which comes from the unusual mix of grapes. The whites are straw yellow and smell of exotic fruit, with citrus and hints of thyme and fennel. They last long in the mouth, with some bitterness. The rosés smell intensely of berries and forest fruit, with good structure and a delicate, lasting finish. Alcohol is at least 11.5%, total acidity at least 4.5 g/L and sulphur dioxide at most 150 mg/L.\n\nThe young reds smell of stewed fruit with a mineral tone. They are broad, with great structure and good acidity, delicate and lasting.",
+   "original": "VINO -Vinos Blancos y rosados\n\nBreve descripción textual Los vinos de DOP Arribes se caracterizan por un perfil aromático muy peculiar, consecuencia del singular mapa varietal. Los blancos presentan color amarillo pajizo, aromas a frutas exóticas con notas cítricas y recuerdos florales (tomillo, hinojo...). En boca destaca la persistencia (amargor). Los rosados presentan aromas intensos frutales (bayas, frutos del bosque). Buena estructura, final delicado y persistente.\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\n11,5\n\n4,5 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 0,6 miliequivalentes por\n\nAcidez total mínima:\n\nFICHA TÉCNICA\n\nlitro): Contenido máximo total 150 de anhídrido sulfuroso (en miligramos por litro): VINO -Vinos Tintos jóvenes\n\nBreve descripción textual Los vinos de DOP Arribes se caracterizan por un perfil aromático muy peculiar, consecuencia del singular mapa varietal. Los tintos presentan aromas a fruta compotada, con un tono mineral. En boca son amplios, con gran estructura, buena acidez, delicados y persistentes. …",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0614",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0614_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The special setting of Arribes brings a climate of its own, Mediterranean with some humidity and warmth. The soils come from granite and slate. They are poor in lime and acid, loamy with silt, and full of stones, cool and fertile. This sets them apart from other wine areas nearby.\n\nThe grapes are unusual too: Juan García, Rufete and Bruñal. All this makes the wines of Arribes unique, with floral, mineral and stewed-fruit scents, good structure, length and delicacy.",
+   "original": "FICHA TÉCNICA\n\nEl enclave especial de Arribes determina un microclima específico (Mediterráneo subhúmedo) que le proporciona humedad y temperaturas cálidas. Los suelos formados por granitos pizarrosos son pobres en cal y de naturaleza ácida, de textura franco-limosa y abundante pedregosidad, frescos y fértiles, características que los diferencian de otras zonas vitivinícolas próximas. Todo esto unido a un mapa varietal muy singular (Juan García, Rufete, Bruñal), confiere a los vinos de Arribes una genuinidad y tipicidad únicas: gama aromática muy particular (floral, mineral, fruta compotada), buena estructura, persistencia y delicadeza.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0614",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0614_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "albillo-mayor",
+   "albillo-real",
+   "alfrocheiro",
+   "garnacha-tinta",
+   "mencia",
+   "mouraton",
+   "rufete",
+   "syrah",
+   "tempranillo-tinto",
+   "verdejo-blanco",
+   "siria"
+  ],
+  "unresolved": [
+   {
+    "name": "Malvasia",
+    "why": "ambiguous: [107, 213, 2473, 2742, 5082, 5648, 7256, 7266, 7269, 9927, 12231, 12628, 12989, 13127, 15162, 15674, 15676, 17676, 17689, 22730, 22968, 23555, 40880]"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A0614",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29341; text saved as pipeline/raw/specs/PDO-ES-A0614_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "albillo-mayor": "Albillo Mayor",
+   "albillo-real": "Albillo Real",
+   "alfrocheiro": "Bruñal",
+   "garnacha-tinta": "Garnacha Tinta",
+   "mouraton": "Juan García",
+   "mencia": "Mencía",
+   "rufete": "Rufete",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "verdejo-blanco": "Verdejo",
+   "siria": "Doña Blanca"
+  },
+  "principal": [
+   "tempranillo-tinto",
+   "rufete",
+   "mouraton"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 72.0,
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 2000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -6.4487,
+   41.24943
+  ],
+  "bbox": [
+   -6.89722,
+   40.68694,
+   -5.88667,
+   41.66555
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 33 municipalities placed from the product specification's list (1 names could not be placed). This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Malvasia"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Crianza",
+     "Reserva",
+     "Gran Reserva",
+     "Roble",
+     "Fermentado en barrica"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

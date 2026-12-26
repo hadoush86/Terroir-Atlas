@@ -1,0 +1,96 @@
+{
+ "id": "ar-cordon-el-cepillo",
+ "name": {
+  "local": "Cordón el Cepillo"
+ },
+ "country": "AR",
+ "parent": "ar-san-carlos-mendoza",
+ "children": [],
+ "classification": {
+  "scheme": "Ley 25.163 (Argentina): Indicación Geográfica / Denominación de Origen Controlada",
+  "level": "I.G.",
+  "eu_type": null,
+  "register_id": "INV RESOL-2022-7-APN-INV#MEC",
+  "status": "registered",
+  "year_created": {
+   "value": 2022,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+     "title": "Indicaciones Geográficas y Denominaciones de Origen reconocidas y protegidas de la República Argentina (listado completo, actualizado a septiembre 2025)",
+     "publisher": "Instituto Nacional de Vitivinicultura (INV), Departamento de Protección del Origen",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Linked from https://www.argentina.gob.ar/inv/proteccion-del-origen-ig-y-doc"
+    }
+   ],
+   "note": "Year of the first INV recognition resolution listed"
+  },
+  "governing_body": "Instituto Nacional de Vitivinicultura (INV)",
+  "status_note": "Location per INV: San Carlos, Mendoza. Norm: RESOL-2022-7-APN-INV#MEC Parent set from the INV list's location column (geographic containment); Argentine law has two categories, I.G. and D.O.C., not nested legal tiers."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+   "title": "Indicaciones Geográficas y Denominaciones de Origen reconocidas y protegidas de la República Argentina (listado completo, actualizado a septiembre 2025)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Departamento de Protección del Origen",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Linked from https://www.argentina.gob.ar/inv/proteccion-del-origen-ig-y-doc"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary (INV resolutions describe limits in text)",
+   "permitted varieties per IG (INV list of varieties suitable for IG/DOC wines, RESOL-2026-3-APN-INV#MEC)",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -69.3492,
+   -33.9047
+  ],
+  "bbox": [
+   -69.46969,
+   -34.0047,
+   -69.22871,
+   -33.8047
+  ],
+  "sources": [
+   {
+    "url": "https://wms.ign.gob.ar/geoserver/ows",
+    "title": "IGN WFS: ign:departamento, ign:localidad_bahra, ign:sublocalidad_entidad_bahra",
+    "publisher": "Instituto Geográfico Nacional de la República Argentina (IGN); BAHRA",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.geonames.org/3862109",
+    "title": "Cordón del Cepillo (coordinates)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-24",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at Cordón del Cepillo, a range of hills inside the department of San Carlos (Mendoza) (coordinates from GeoNames: Cordón del Cepillo). No outline: the legal limit in the INV resolution was not transcribed.",
+  "photo_note": "The photo is centred on the hills this area is named after. No vineyards can be seen in it, and the area's exact limits could not be confirmed."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An Argentine geographical indication (I.G.) certifies where the grapes were grown; it sets no grape list of its own."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

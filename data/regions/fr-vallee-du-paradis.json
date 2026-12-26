@@ -1,0 +1,259 @@
+{
+ "id": "fr-vallee-du-paradis",
+ "name": {
+  "local": "Vallée du Paradis"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1141",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1141 — Vallée du Paradis",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2937"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "villard-noir",
+   "muscat-a-petits-grains-rouges",
+   "danlas",
+   "cot",
+   "vermentino",
+   "villard-blanc",
+   "bourboulenc",
+   "monastrell",
+   "negrette",
+   "sangiovese",
+   "viognier",
+   "muscat-hamburg",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "chasselas-rose",
+   "ribol",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chasan",
+   "altesse",
+   "garnacha-tinta",
+   "alphonse-lavallee",
+   "chenanson",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "chasselas-blanc",
+   "arriloba",
+   "carmenere",
+   "terret-blanc",
+   "servant",
+   "terret-gris",
+   "terret-noir",
+   "aranel",
+   "aramon-noir",
+   "jurancon-noir",
+   "garnacha-roja",
+   "sauvignon-gris",
+   "ganson",
+   "gamay-noir",
+   "fer",
+   "gamay-teinturier-de-chaudenay",
+   "gewuerztraminer",
+   "sauvignon-blanc",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "gramon",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "roussanne",
+   "colombard",
+   "tourbat",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "semillon",
+   "cabernet-franc",
+   "piquepoul-blanc",
+   "piquepoul-noir",
+   "marselan",
+   "marsanne",
+   "egiodola",
+   "verdot-petit",
+   "graciano",
+   "monerac",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mauzac-blanc",
+   "pinot-blanc",
+   "caladoc",
+   "tempranillo-tinto",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "viura",
+   "mauzac-rose",
+   "cardinal",
+   "garnacha-peluda",
+   "carignan-noir",
+   "portan",
+   "alvarinho",
+   "parellada",
+   "verdelho-branco",
+   "palomino-fino"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1141",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1141_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1141",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1141_sd0.txt."
+  },
+  "spec_names": {
+   "palomino-fino": "Listán"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-vallee-du-paradis.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   2.51233,
+   43.05455
+  ],
+  "bbox": [
+   1.68842,
+   42.6489,
+   3.24056,
+   43.46011
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR811 Aude). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1141",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1141_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Vallée du Paradis covers still red, rosé, gris, gris de gris (both very pale rosés) and white wines, with at least 11% actual alcohol. Limits for total alcohol, total acidity, volatile acidity and sulphur dioxide are those of EU law.\n\nStrict rules and very ripe grapes give well-balanced reds. Long time on the skins makes them powerful, and a shorter time makes them fruity. Rosés run from the palest grey, above all in gris de gris, to a deeper pink, depending on the grapes. They are often very fresh, with fruit or flowers. Whites go from very pale green-yellow to golden. They are often very fresh too, sometimes with exotic fruit or flowers, and now and then a mineral note.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Vallée du Paradis » est réservée aux vins tranquilles rouges, rosés, gris, gris de gris et blancs. Les vins bénéficiant de l’indication géographique protégée « Vallée du Paradis » présentent un titre alcoométrique volumique acquis minimum de 11 % vol. Les teneurs (minimum ou maximum) en titre alcoométrique volumique total, acidité totale, acidité volatile et anhydrique sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Conditions de production rigoureuses et très bonne maturité des raisins permettent d’obtenir des vins rouges très équilibrés, qui selon les techniques de vinification s’expriment par leur puissance pour les cuvaisons longues ou par leur caractère fruité pour les cuvaisons plus courtes. Les vins rosés présentent des robes allant du gris le plus clair, et notamment les vins gris de gris, au rosé plus soutenu en fonction des cépages utilisés. Ces vins présentent souvent une grande fraicheur avec des notes fruitées ou fleuries. Les vins blancs présentent des robes allant du jaune vert le plus pale jusqu’au jaune d’or. Ces vins se caractérisent souvent par une grande fraîcheur avec parfois des notes de fruits exotiques ou florales voire dans certain cas, de la minéralité.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1141",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1141_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The area covers 12 communes of Aude, in the heart of the Corbières hills. Limestone mountains divide it from the Mediterranean. The main river, the Berre, cuts through limestone plateaus and then schist.\n\nVines are at 150 to 300 m, mostly in small plots that are nearly always on a slope, among Mediterranean scrub.\n\nThe climate is hot and dry, with about 600 mm of rain a year. It often falls in violent storms, mainly in autumn and spring. The north-west wind, the Cers, blows nearly 200 days a year. It keeps the grapes healthy and lets them ripen slowly.\n\nPeople have lived here since early antiquity, from farming and mining. The hills cut the area off and roads were few, so people made goods of high value: brandy, fortified wine, olive oil and sheep products. At the end of the 19th century roads opened the valley, and vines became the main crop. Wine could travel by rail, and lighter, fruitier styles followed.\n\nVallée du Paradis became a vin de pays on 16 March 1981. The grapes are the traditional ones of the Mediterranean: Carignan, black, grey and white Grenache, Cinsault, Macabeu and the Muscats.",
+   "original": "Informations détaillées sur la zone géographique: L’Indication géographique « Vallée du Paradis » s’étend sur 12 communes de l’Aude, département du Sud de la France situé en Languedoc-Roussillon. La « Vallée du Paradis est implantée en plein cœur viticole du massif des Corbières et séparé de la mer méditerranée par une série de montagnes calcaires. L’histoire géologique de ce secteur donne aux paysages une beauté minérale exceptionnelle. La Berre, rivière principale qui traverse ce vignoble, entaille ainsi successivement plateaux calcaires et schistes. Le vignoble, installé entre 150 et 300m d’altitude, est essentiellement constitué de petites parcelles, pratiquement toujours en pente, dans un environnement de garrigues. Le climat est de type méditerranéen, chaud et sec, avec des précipitations souvent violentes sous forme d’orages qui tombent essentiellement à l’automne et au printemps. La pluviométrie moyenne est de l’ordre de 600 mm. Le vent de nord-ouest, appelé cers, qui souffle près de 200 jours par an, contribue à un très bon état sanitaire des raisins et permet des maturations longues favorables à l’élaboration de vins de qualité. Informations détaillées sur le produit: Cette région qui a été peuplée depuis la plus haute antiquité, est marquée essentiellement par des activités agricoles et minières. L’absence d’un véritable réseau routier de par son enclavement dans le massif des corbières a conduit les habitants à rechercher des productions avec une très forte valeur ajoutée. Ainsi à coté des produits miniers, on produisait des eaux de vie, des vins de liqueur, de l’huile d’olive et tous les produits liés à l’élevage des moutons. A la fin du XIXème siècle, avec l’ouverture de la vallée et la création d’un véritable réseau routier, l’agriculture va considérablement évoluer et la vigne deviendra la culture essentielle ; le vin peut être déplacé facilement et bénéficier des nouveaux modes de transport grâce notamment au chemin de fer. Des vins plus légers et fruités, répondant à la demande des consommateurs sont ainsi élaborés. Ils sont reconnus en vin de pays de la vallée du Paradis le 16 mars 1981, avec des conditions de production bien encadrées. L’encépagement de l’IGP est adapté aux conditions de production du territoire, avec les cépages traditionnels méditerranéens, le carignan noir, les grenaches noirs, gris et blancs, le cinsaut, le maccabeu et les muscats. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1141",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1141_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1978-03-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles rouges, rosés, gris, gris de gris et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1141",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

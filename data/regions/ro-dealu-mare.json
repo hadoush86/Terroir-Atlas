@@ -1,0 +1,331 @@
+{
+ "id": "ro-dealu-mare",
+ "name": {
+  "local": "Dealu Mare"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-RO-A1079",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.onvpv.ro/sites/default/files/caiet_sarcini_doc_dealu_mare_modif_cf_cererii_1996_01.10.2020_toate_categ_cf_notific_945_din_12.05.2022_4.pdf",
+     "title": "Dealu Mare: product specification, version of May 2022 (in Romanian)",
+     "publisher": "ONVPV, Romanian national office of vine and wine products",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The rule book does not say when the name was first protected. It calls a law of 1932 the first in Romania on wines with a name of origin. The EU register dates its protection from 2007."
+  },
+  "governing_body": "Asociaţia Profesională Vitivinicolă Dealu Mare (association of Dealu Mare wine producers)",
+  "eu_protection_date": "2007-05-10",
+  "other_register_ids": [
+   "PDO-RO-A1336",
+   "PDO-RO-A1067",
+   "PDO-RO-A1062"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A1079 — Dealu Mare",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6721"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A1336 — Dealu Mare",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7142"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A1067 — Dealu Mare",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8084"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-RO-A1062 — Dealu Mare",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8111"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ro/ro-dealu-mare.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   26.44007,
+   45.03217
+  ],
+  "bbox": [
+   25.9912,
+   44.88963,
+   26.77454,
+   45.28177
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "babeasca-neagra",
+   "barbera-nera",
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "crimposie-selectionata",
+   "feteasca-alba",
+   "feteasca-neagra",
+   "feteasca-regala",
+   "garnacha-tinta",
+   "grasa-de-cotnari",
+   "merlot-noir",
+   "monastrell",
+   "muscat-a-petits-grains-blancs",
+   "muscat-a-petits-grains-rouges",
+   "muscat-ottonel",
+   "nebbiolo",
+   "negru-aromat",
+   "negru-de-dragasani",
+   "novac",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "sangiovese",
+   "sauvignon-blanc",
+   "syrah",
+   "verdot-petit",
+   "viognier",
+   "welschriesling"
+  ],
+  "unresolved": [
+   {
+    "name": "Traminer Roz",
+    "why": "ambiguous: [10797, 12609]"
+   }
+  ],
+  "note": "The main names shown are a selection. The rule book names Cabernet Sauvignon, Merlot and Fetească neagră as the grapes most used in blends. Moscato Bianco is allowed for sparkling wine only.",
+  "sources": [
+   {
+    "url": "https://www.onvpv.ro/sites/default/files/caiet_sarcini_doc_dealu_mare_modif_cf_cererii_1996_01.10.2020_toate_categ_cf_notific_945_din_12.05.2022_4.pdf",
+    "title": "Dealu Mare: product specification, version of May 2022 (in Romanian)",
+    "publisher": "ONVPV, Romanian national office of vine and wine products",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "feteasca-alba": "Fetească Albă",
+   "feteasca-regala": "Fetească Regală",
+   "merlot-noir": "Merlot",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling de Rhin",
+   "welschriesling": "Riesling Italian",
+   "sauvignon-blanc": "Sauvignon",
+   "blaufraenkisch": "Burgund Mare",
+   "viognier": "Viogner",
+   "feteasca-neagra": "Fetească neagră",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "syrah": "Syrah",
+   "muscat-ottonel": "Muscat Ottonel",
+   "aligote": "Aligoté",
+   "grasa-de-cotnari": "Grasă de Cotnari",
+   "crimposie-selectionata": "Crâmpoșie selecționată",
+   "muscat-a-petits-grains-rouges": "Busuioacă de Bohotin",
+   "novac": "Novac",
+   "negru-de-dragasani": "Negru de Drăgășani",
+   "negru-aromat": "Negru aromat",
+   "sangiovese": "Sangiovese",
+   "garnacha-tinta": "Grenache",
+   "monastrell": "Mourvèdre",
+   "verdot-petit": "Petit Verdot",
+   "nebbiolo": "Nebbiolo",
+   "barbera-nera": "Barbera",
+   "babeasca-neagra": "Băbească neagră",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://www.onvpv.ro/sites/default/files/caiet_sarcini_doc_dealu_mare_modif_cf_cererii_1996_01.10.2020_toate_categ_cf_notific_945_din_12.05.2022_4.pdf",
+   "title": "Dealu Mare: product specification, version of May 2022 (in Romanian)",
+   "publisher": "ONVPV, Romanian national office of vine and wine products",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  "principal": [
+   "feteasca-neagra",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "feteasca-alba",
+   "feteasca-regala"
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine",
+   "Quality Sparkling Wine",
+   "Quality Aromatic Sparkling Wine",
+   "Semi-Sparkling Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 91,
+   "max_yield_kg_ha": 14000,
+   "min_planting_density_vines_ha": 3000,
+   "irrigation": "allowed",
+   "ageing": [
+    {
+     "term": "Still wine",
+     "rule": "The rule book sets no minimum ageing"
+    }
+   ],
+   "note": "The yield limit depends on the grape and the harvest term. The figure shown is the highest for still wine, for Fetească regală and Syrah picked fully ripe (C.M.D.). For Fetească neagră and Cabernet Sauvignon the limit is 59 hl per hectare (C.M.D.), 52 hl (C.T.) or 46 hl (C.I.B.)."
+  },
+  "sources": [
+   {
+    "url": "https://www.onvpv.ro/sites/default/files/caiet_sarcini_doc_dealu_mare_modif_cf_cererii_1996_01.10.2020_toate_categ_cf_notific_945_din_12.05.2022_4.pdf",
+    "title": "Dealu Mare: product specification, version of May 2022 (in Romanian)",
+    "publisher": "ONVPV, Romanian national office of vine and wine products",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Dealu Mare is best known for full, soft red wine.\n\nThe reds taste of ripe red fruit, dried plum and dark forest fruit, sometimes with cinnamon and sweet almond. The tannins are light and velvety. The grapes used most in blends are Cabernet Sauvignon, Merlot and Fetească neagră.\n\nThe whites are fresh and fruity, with apricot, citrus and exotic fruit, and scents of acacia and jasmine. Rosé tastes of raspberry and strawberry.\n\nThere are also sparkling wines, some with the scent of Muscat grapes.",
+   "original": "Vinurile roşii sunt caracterizate prin fineţe, taninuri lejere, catifelare și intensitate colorantă […] Sunt vinuri cu arome delicate de fructe roşii coapte, prune uscate, fructe negre de pădure, uneori de scorțișoară, migdale dulci. […] Vinurile albe au o structură echilibrată, o bună aciditate. […] note de caise, citrice, fructe exotice, discret condimentate.",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://www.onvpv.ro/sites/default/files/caiet_sarcini_doc_dealu_mare_modif_cf_cererii_1996_01.10.2020_toate_categ_cf_notific_945_din_12.05.2022_4.pdf",
+     "title": "Dealu Mare: product specification, version of May 2022 (in Romanian)",
+     "publisher": "ONVPV, Romanian national office of vine and wine products",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Dealu Mare means “big hill”. The vines grow on a chain of hills in the south-east of Romania, about 65 km long, between the rivers Teleajen and Buzău.\n\nMost slopes face south, south-east or south-west. The Carpathian hills behind them keep out the cold north wind. The best sites lie at 280 to 300 metres.\n\nIn the west, red clay rich in iron gives deep, soft reds. In the east, stony soils with a lot of lime suit scented white grapes. The average temperature is about 11 °C, with 508 to 588 mm of rain a year.",
+   "original": "Masivul viticol se întinde pe o lungime de cca 65 km […] Expoziţia predominantă a versanţilor este cea sudică, sud–estică şi sud–vestică. […] Arealul beneficiază de adăpostul pe care îl oferă dealurile subcarpatice […] formând un paravan împotriva curenţilor reci […] Aceste soluri, cu un conţinut ridicat în oxizi de fier, sunt foarte indicate pentru cultura soiurilor pentru vinuri roşii.",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://www.onvpv.ro/sites/default/files/caiet_sarcini_doc_dealu_mare_modif_cf_cererii_1996_01.10.2020_toate_categ_cf_notific_945_din_12.05.2022_4.pdf",
+     "title": "Dealu Mare: product specification, version of May 2022 (in Romanian)",
+     "publisher": "ONVPV, Romanian national office of vine and wine products",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Traminer Roz"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Written records of vines here go back to the 14th and 15th centuries. They name villages such as Ceptura and Valea Călugărească for the quality of their wine. Envoys of Prince Rákóczy of Transylvania came to buy it. In 1884, phylloxera, a pest that kills vines, was found here at Chițorani. The vineyards were planted again, partly with Romanian grapes. In 1892, cellars opened in the mountain town of Azuga to make sparkling wine from Dealu Mare grapes. It was poured at the coronation of King Ferdinand in 1922.",
+  "key_dates": [
+   {
+    "year": 1884,
+    "event": "Phylloxera is first found in Dealu Mare, at Chițorani"
+   },
+   {
+    "year": 1892,
+    "event": "Cellars for sparkling wine open at Azuga"
+   },
+   {
+    "year": 1932,
+    "event": "First Romanian law on wines with a name of origin"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.onvpv.ro/sites/default/files/caiet_sarcini_doc_dealu_mare_modif_cf_cererii_1996_01.10.2020_toate_categ_cf_notific_945_din_12.05.2022_4.pdf",
+    "title": "Dealu Mare: product specification, version of May 2022 (in Romanian)",
+    "publisher": "ONVPV, Romanian national office of vine and wine products",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

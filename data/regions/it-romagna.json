@@ -1,0 +1,253 @@
+{
+ "id": "it-romagna",
+ "name": {
+  "local": "Romagna"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0507",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-13",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0507 — Romagna",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4544"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-romagna.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.87579,
+   44.22569
+  ],
+  "bbox": [
+   11.40222,
+   43.82103,
+   12.75565,
+   44.63001
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "albana-bianca",
+   "bombino-bianco",
+   "famoso",
+   "garganega",
+   "manzoni-bianco",
+   "merlot-noir",
+   "pignoletto",
+   "pinot-blanc",
+   "riesling-weiss",
+   "sangiovese",
+   "trebbiano-romagnolo",
+   "uva-longanesi",
+   "welschriesling",
+   "chardonnay-blanc",
+   "pinot-gris"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Emilia-Romagna in a minor share, which are not listed here. It names Grechetto gentile without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0507",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0507_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana",
+   "bombino-bianco": "Bombino Bianco",
+   "garganega": "Garganega",
+   "manzoni-bianco": "Manzoni Bianco",
+   "merlot-noir": "Merlot",
+   "pignoletto": "Pignoletto",
+   "pinot-blanc": "Pinot Bianco",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sangiovese": "Sangiovese",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "uva-longanesi": "Uva Longanesi",
+   "famoso": "Famoso"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "bombino-bianco",
+   "albana-bianca",
+   "sangiovese",
+   "trebbiano-romagnolo",
+   "terrano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0507",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0507_sd0.txt."
+  },
+  "named_as": {
+   "pignoletto": "Grechetto gentile"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica 2.1. I vini di cui all’art. 1 devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: “Romagna” Albana Spumante: - Albana: minimo 95%; - possono concorrere, fino ad un massimo del 5%, altri vitigni a bacca bianca idonei alla coltivazione per la regione Emilia-Romagna. “Romagna” Bianco anche Frizzante: - Trebbiano romagnolo minimo 70%; - possono concorrere alla produzione di detto vino i vitigni Albana, Chardonnay, Pinot bianco, Pinot grigio, Bombino bianco, Garganega, Grechetto gentile, Riesling renano, Riesling italico, Sangiovese, da soli o congiuntamente, fino ad un massimo del 30%, nonché i vitigni Manzoni bianco, fino ad un massimo del 10%, e Famoso, fino ad un massimo del 5%. “Romagna” Bianco spumante e Bianco spumante di qualità: - Trebbiano romagnolo minimo 70%; - possono concorrere alla produzione di detto vino i vitigni Albana, Chardonnay, Pinot bianco, Pinot grigio, Bombino bianco, Garganega, Grechetto gentile, Riesling renano, Riesling italico, Sangiovese, da soli o congiuntamente, fino ad un massimo del 30%, nonché il vitigno Manzoni bianco fino ad un massimo del 10% e Famoso fino ad un massimo del 5%. “Romagna” Rosato anche Frizzante: - Sangiovese minimo 70%; - possono concorrere alla produzione di detto vino i vitigni Albana, Chardonnay, Pinot bianco, Pinot grigio, Bombino bianco, Garganega, Grechetto gentile, Riesling renano, Riesling italico, Merlot e Uva Longanesi, da soli o congiuntamente, fino ad un massimo del 30%, nonché i vitigni Manzoni bianco, fino ad un massimo del 10%, e Famoso, fino ad un massimo del 5%. 2 “Romagna” Rosato spumante e Rosato spumante di qualità: - Sangiovese minimo 70%; - possono concorrere alla produzione di detto vino i vitigni Albana, Chardonnay, Pinot bianco, Pinot grigio, Bombino bianco, Garganega, Grechetto gentile, Riesling renano, Riesling italico, Merlot e Uva Longanesi, da soli o congiuntamente, fino ad un massimo del 30 %, nonché il vitigno Manzoni bianco fino ad un massimo del 10% e Famoso fino ad un massimo del 5%. “Romagna” Rosso: - Sangiovese minimo 70%; - possono concorrere alla produzione di detto vino tutti i vitigni a bacca di colore analogo non aromatici, idonei alla coltivazione in regione Emilia-Romagna, fino ad un massimo del 30%. “Romagna” Cagnina: - Cagnina: minimo 85%; - possono concorrere, fino ad un massimo del 15%, altri vitigni a bacca nera idonei alla coltivazione per la regione Emilia-Romagna. “Romagna” Pagadebit: - Bombino bianco: minimo 85%; - possono concorrere, fino ad un massimo del 15%, altri vitigni a bacca bianca idonei alla coltivazione per la regione Emilia-Romagna. “Romagna” Sangiovese: - Sangiovese: minimo 85%; - possono concorrere, fino ad un massimo del 15%, altri vitigni a bacca nera idonei alla coltivazione per la regione Emilia-Romagna. “Romagna” Trebbiano: - Trebbiano romagnolo: minimo 85%; - possono concorrere, fino ad un massimo del 15%, altri vitigni a bacca bianca idonei alla coltivazione per la regione Emilia-Romagna.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine",
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Quality Sparkling Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 126.0,
+   "max_yield_kg_ha": 18000.0,
+   "min_planting_density_vines_ha": 2500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "colours_words": "“Romagna” Rosso: | “Romagna” Bianco anche Frizzante | “Romagna” Rosato anche Frizzante",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0507",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Romagna Albana Spumante is made from the must of partly dried grapes, with its second fermentation in the bottle or in a pressure tank. It is golden yellow, with fine foam and lasting bubbles. The nose is delightfully fruity and typical of the grape. The taste is pleasant, velvety and sweet, but never cloying. Total alcohol is at least 16%, dry extract without sugar at least 21 g/L and total acidity at least 6 g/L.\n\nRomagna Cagnina comes from Terrano grapes, usually picked towards the end of September. It is ready to go on sale after the first ten days of October.",
+   "original": "\"Romagna\" Albana Spumante Breve descrizione testuale Il vino a denominazione di origine controllata “Romagna Albana spumante”, ottenuto da mosti di uve parzialmente appassite, bottiglia o in autoclave secondo quanto previsto dalle norme Comunitarie. E’ un vino di colore giallo dorato, con spuma fine e perlage persistente, con un odore caratteristico, deliziosamente fruttato, tipico del vitigno, di buona struttura e piacevole freschezza, con sapore, gradevole, vellutato, dolce ma mai stucchevole. titolo alcolometrico volumico totale minimo: 16% vol estratto non riduttore minimo: 21,0 g/ Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 6,0 in grammi per litro espresso in acido Acidità totale minima: tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): \"Romagna\" Cagnina Breve descrizione testuale Il vino a denominazione di origine controllata “Romagna Cagnina”, ottenuto dalle uve Terrano, raccolte generalmente verso la fine di Settembre,è un vino che è pronto per l’immissione al consumo già dopo la prima decade del mese di Ottobre. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0507",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0507_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Albana Spumante: until 1300 the Baldi family of Faenza owned vineyards in the most fertile parts of Romagna and were among the first to raise the quality of the wine. At the start of the 1900s Francesco Baldi was the first producer of sparkling wine in Romagna, probably from Albana blended with other wines. It was sold in Romagna and Bologna and exported to France and Russia, where it won prizes.\n\nCagnina: Terrano, its main grape, may have spread from Istria to Romagna in Byzantine times, when limestone was shipped in for the great monuments of Ravenna. The wine was already made around Cesena, Forlì and Ravenna in 1200. Writings and poems of the 1800s and 1900s show how well it was liked.\n\nPagadebit is the local name of the Bombino Bianco grape. One explanation is that it “yields enough to pay the debts”, since it crops well even in poor weather. Acerbi was the first to mention a Pagadebit in Romagna in writing, in 1825. In 1876 a grape show at Forlì compared examples from several places. Bertinoro has a special, prized tradition of it.\n\nSangiovese is the leading grape of Romagna. Local tradition traces the name to “Sanguis Jovis”, the blood of Jove. Cosimo Villafranchi wrote of “Sangioveto” around Faenza in the second half of the 1700s, and many poems of the 1700s and 1800s praise it. In 1839 Gallesio travelled from Florence to Forlì and wrote that the vines were all low bushes, and mostly Sangiovese di Romagna.",
+   "original": "Romagna Albana spumante Fin al 1300 la Famiglia Baldi di Faenza ha posseduto terreni vitati nelle zone più fertili della Romagna. Fu tra le prime ad elevare il livello qualitativo della produzione vinicola, tanto che altre famiglie gentilizie, non solo di Faenza e sebbene anch’esse produttrici, servivano i vini Baldi nelle occasioni speciali. All’inizio del ‘900 Francesco Baldi fu il primo produttore di spumante in Romagna, probabilmente Albana tagliata con altri vini; il suo spumante, prodotto in grandi quantità nella villa “Le Fontane” di Sarna di Faenza era venduto, grazie all’alto livello qualitativo in Romagna, a Bologna e veniva esportato in Francia e Russia, dove ricevette ambiti premi e riconoscimenti. Romagna Cagnina La dominazione Bizantina potrebbe essere stata il momento in cui il Terrano d’Istria, vitigno base della Cagnina, si e diffuso in Romagna, quando cioè per la costruzione dei più importanti monumenti di Ravenna, si importavano grandi quantità di pietra calcarea dalla Dalmazia e dall’Istria. Già nel 1200 veniva prodotta il alcune piane del Cesenate, Forlivese e Ravennate. Diversi gli scritti e i componenti poetici tra Ottocento e Novecento che attestano la diffusione e l’apprezzamento della Cagnina in Romagna. Romagna Pagadebit (anche di Bertinoro e amabile e frizzante) Il vitigno Bombino bianco è localmente detto Pagadebit da cui il nome del vino. Secondo Hohnerlein-Buchinger l’etimo sarebbe “produce tanto da pagare i debiti” poiché anche in condizioni climatiche avverse garantisce buona produzione. In particolare in Provincia di Forlì si facevano vigneti misti Albana e Pagadebit per compensare la carenza produttiva del primo. La prima citazione scritta di un Pagadebit in Romagna ( tra le viti “de’ contorni di Rimino”) è dell’Acerbi nel 1825. Nella Mostra ampelografica di Forlì del 1876 si confrontarono Pagadebit provenienti da diversi areali; storicamente è stata riconosciuta una particolare e pregevole tradizione del Pagadebit nell’areale di Bertinoro. Romagna Sangiovese (anche superiore, Riserva e novello) Vitigno principe di Romagna il nome, secondo la tradizione locale, deriva da “Sanguis Jovis”, nei secoli mutò in “Sangue di Giove” e poi Sangiovese. Cosimo Villafranchi nella seconda metà del Settecento parla di “Sangioveto” coltivato in particolare nel Faentino. Tra 1700 e 1800 numerosi poemi e ditirambi lodano il Sangiovese di Romagna. Nel 1839 il Gallesio giunse a Forlì da Firenze e descrisse i vigneti incontrati “le vigne sono tutte a ceppi bassi e sono per la maggior parte di Sangiovese di Romagna”. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0507",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0507_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-13; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,276 @@
+{
+ "id": "fr-saint-guilhem-le-desert",
+ "name": {
+  "local": "Saint-Guilhem-le-Désert"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1143",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1143 — Saint-Guilhem-le-Désert",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3362"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cot",
+   "vermentino",
+   "bourboulenc",
+   "counoise",
+   "monastrell",
+   "negrette",
+   "sangiovese",
+   "viognier",
+   "courbu-petit",
+   "muscat-hamburg",
+   "muscat-a-petits-grains-roses",
+   "duras",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "sciaccarello",
+   "jacquere",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chasan",
+   "altesse",
+   "garnacha-tinta",
+   "chatus",
+   "chenanson",
+   "aligote",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "grolleau-noir",
+   "carmenere",
+   "terret-blanc",
+   "servant",
+   "terret-gris",
+   "terret-noir",
+   "tibouren",
+   "jurancon-noir",
+   "garnacha-roja",
+   "trousseau-noir",
+   "sauvignon-gris",
+   "gamay-noir",
+   "fer",
+   "gewuerztraminer",
+   "abouriou",
+   "folle-blanche",
+   "sauvignon-blanc",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "savagnin-blanc",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "roussanne",
+   "colombard",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "semillon",
+   "baroque",
+   "cabernet-franc",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "piquepoul-noir",
+   "marselan",
+   "marsanne",
+   "melon",
+   "egiodola",
+   "verdot-petit",
+   "graciano",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mauzac-blanc",
+   "pinot-blanc",
+   "pinot-meunier",
+   "pineau-d-aunis",
+   "caladoc",
+   "auxerrois",
+   "tempranillo-tinto",
+   "poulsard-noir",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "viura",
+   "garnacha-peluda",
+   "carignan-noir",
+   "portan",
+   "furmint",
+   "aspiran-noir",
+   "gamaret"
+  ],
+  "unresolved": [
+   {
+    "name": "Rosé du Var",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1143",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1143_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1143",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1143_sd0.txt."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-saint-guilhem-le-desert.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   3.95274,
+   43.83962
+  ],
+  "bbox": [
+   2.53992,
+   43.2128,
+   4.84333,
+   44.4598
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR813 Hérault, FR812 Gard). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1143",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1143_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Saint-Guilhem-le-Désert covers still wines and wines from overripe grapes, in red, rosé and white. Still wines have at least 9% actual alcohol. The other limits for both kinds are those of EU law.\n\nFruit is always there, though its strength and kind change with the grape and the winemaking. Reds are made for a gentle structure with ripe, smooth tannins. Grapes can ripen slowly here, so whites and rosés have a fine balance of freshness and fruit.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Saint-Guilhem-le-Désert » est réservée aux vins tranquilles et vins de raisins surmûris rouges, rosés et blancs. Les vins tranquilles bénéficiant de l’indication géographique protégée « Saint-Guilhem-le-Désert » présentent un titre alcoométrique volumique acquis minimum de 9% vol. Pour les vins tranquilles, les teneurs (minimum ou maximum) en titre alcoométrique volumique total, acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Pour les vins de raisins surmûris, les teneurs (minimum ou maximum) en titre alcoométrique volumique acquis, titre alcoométrique volumique total, titre alcoométrique volumique naturel et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins produits sont marqués par des arômes fruités, toujours présents, même si leur intensité et leur nature varient selon les cépages et les technologies utilisées. Pour les vins rouges, les extractions sont conduites pour obtenir des structures douces aux tannins mûrs et suaves. Les maturations longues permises sur ce terroir permettent d’obtenir des vins blancs et rosés avec un remarquable équilibre conjuguant fraîcheur et fruité. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1143",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1143_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area lies among Mediterranean hills in the north of Hérault, below the Larzac plateau and the Cévennes. It stretches for about fifty kilometres. Soils are mostly limestone, stony rubble and marl, with river terraces along the upper and middle Hérault. Mont Baudile stands to the west and Pic Saint-Loup to the east.\n\nThe sea is far enough away for its damp air to be weak. Rain, 800 to 900 mm a year, softens the Mediterranean climate. The mountains bring a wide gap between day and night temperatures and keep off the north winds. Most vines grow at 100 to 150 m.\n\nVines go back to Roman times. In the Middle Ages the abbeys of Aniane and Saint-Guilhem were at the head of a network of abbeys across the Carolingian empire. Benedictine monks kept wine growing alive and spread it.\n\nThe village that gives its name is a jewel of Romanesque art, a stop on the road to Santiago de Compostela and a UNESCO World Heritage site. Much of the land is holm oak, pine and garrigue, with cereals, olives and grazing. Vines spread strongly in the late 19th century as trade grew.\n\nThe wine was recognised as a vin de pays on 5 April 1982 for only 5 communes. It now covers 71 communes and 10,000 hl of red, rosé and white wine.",
+   "original": "Informations détaillées sur la zone géographique: Dans un paysage exceptionnel de collines méditerranéennes, l’Indication géographique Saint-Guilhem-le-Désert, est située dans la partie nord du département de l’Hérault, au pied du plateau du Larzac et des montagnes cévenoles. L’aire de production s’étend sur une cinquantaine de kilomètres sur des sols essentiellement calcaires, cailloutis et marnes de l’ère secondaire ainsi que des terrasses quaternaires sur les bords de la haute et moyenne vallée de l’Hérault. Deux montagnes calcaires dominent le vignoble, le mont Baudile à l’ouest et le Pic St Loup à l’est de ce territoire. Le climat est caractéristique et influe de façon essentielle sur le vignoble. Eloigné de la mer Méditerranée, les embruns marins sont très atténués. La pluviométrie de l’ordre de 800 à 900 mm limite le caractère excessif du climat méditerranéen et la présence des montagnes conduit à des écarts de température jour/nuit importants et protège le vignoble des vents du nord. Le vignoble, majoritairement installé entre 100 et 150 mètres d’altitude, bénéficie ainsi d’un climat méditerranéen atténué. Informations détaillées sur le produit: Ce territoire recèle des traces d’activités viticoles dès l’époque romaine. Et c’est au Moyen-Age que les abbayes d’Aniane et Saint-Guilhem seront à l’origine et rayonneront sur tout un maillage d’abbayes dans l’empire carolingien. Les moines bénédictins joueront alors un rôle essentiel de préservation et de diffusion des pratiques vigneronnes, le choix d’implantation d’une abbaye tenant compte de la possibilité d’y cultiver la vigne avec succès. Saint-Guilhem-le-Désert, joyau de l’art roman, haut lieu chargé d’histoire, étape du chemin de Saint-Jacques de Compostelle et classé au patrimoine mondial par l’Unesco, mais aussi géographiquement situé au cœur de l’aire de production, a donné son nom à l’IGP. Ce territoire, couvert en grande partie par des espaces naturels boisés de chênes verts et de pins, ou garrigue méditerranéenne, a permis à l’homme d’y pratiquer une agriculture diversifiée, céréales, oliviers, pastoralisme, la vigne connaissant un essor significatif à la fin du 19ème siècle avec le développement des échanges commerciaux. Reconnu en vin de pays par le décret du 5 avril 1982 pour seulement 5 communes, les vignerons proches de la zone, compte tenu des réalités pédoclimatiques communes ont souhaité une extension de la zone de production qui s’étend désormais sur 71 communes pour une production de 10.000 hl de vins rouges, rosés et blancs. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1143",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1143_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Rosé du Var"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   },
+   {
+    "what": "Wine basin",
+    "why": "In Gard, Lot-et-Garonne and Isère the official annex names whole 2008 cantons rather than communes, so areas mostly in those cantons have no basin listed."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Wine of overripe grapes"
+  ],
+  "colours_words": "est réservée aux vins tranquilles et vins de raisins surmûris rouges, rosés et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1143",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

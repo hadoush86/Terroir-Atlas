@@ -1,0 +1,243 @@
+{
+ "id": "it-colli-romagna-centrale",
+ "name": {
+  "local": "Colli Romagna centrale"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0318",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0318 — Colli Romagna centrale",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4461"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colli-romagna-centrale.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.07969,
+   44.08712
+  ],
+  "bbox": [
+   11.68191,
+   43.84506,
+   12.4451,
+   44.33079
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "barbera-nera",
+   "bombino-bianco",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "montepulciano",
+   "pinot-blanc",
+   "sangiovese",
+   "sauvignon-blanc",
+   "trebbiano-modenese",
+   "trebbiano-romagnolo",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Emilia-Romagna in a minor share, which are not listed here. It names Trebbiano without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0318",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0318_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "barbera-nera": "Barbera",
+   "bombino-bianco": "Bombino Bianco",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "pinot-blanc": "Pinot Bianco",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "trebbiano-modenese": "Trebbiano Modenese",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "trebbiano-toscano": "Trebbiano Toscano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "cabernet-sauvignon",
+   "bombino-bianco",
+   "barbera-nera",
+   "chardonnay-blanc",
+   "montepulciano",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-romagnolo",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0318",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0318_sd0.txt."
+  },
+  "named_as": {
+   "trebbiano-modenese": "Trebbiano",
+   "trebbiano-toscano": "Trebbiano"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini di cui all’art. 1 devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: “COLLI ROMAGNA CENTRALE” BIANCO. Vitigno Chardonnay dal 50% al 60%; per il complessivo rimanente concorrono i seguenti vitigni, presenti nell’ambito aziendale, da soli o congiuntamente: Bombino, Sauvignon bianco,Trebbiano e Pinot Bianco dal 50% al 40%. “COLLI ROMAGNA CENTRALE” ROSSO. Vitigno Cabernet Sauvignon dal 50% al 60%; per il complessivo rimanente concorrono i seguenti vitigni, presenti nell’ambito aziendale, da soli o congiuntamente: Sangiovese, Barbera, Merlot, Montepulciano dal 50% al 40%. \"COLLI ROMAGNA CENTRALE” CHARDONNAY. Vitigno Chardonnay 100%. 1 \"COLLI ROMAGNA CENTRALE” CABERNET SAUVIGNON. Vitigno Cabernet Sauvignon 85%. Possono concorrere alla produzione di detto vino altri vitigni a bacca rossa presenti nell’ambito aziendale fino ad un massimo del 15% idonei alla coltivazione nella Regione Emilia-Romagna. \"COLLI ROMAGNA CENTRALE” SANGIOVESE. Vitigno Sangiovese 100%. \"COLLI ROMAGNA CENTRALE” TREBBIANO. Vitigno Trebbiano Romagnolo 85%. Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca non aromatici presenti nell'ambito aziendale fino ad un massimo del 15% idonei alla coltivazione nella Regione Emilia-Romagna.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 11500.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected. The dataset's hl/ha figure (6635) is left out because its hl/ha and kg/ha cannot both be right"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The whites of the Colli Romagna Centrale, also as Riserva or named after a grape, join traditional ways with the latest choices of grapes. They are straw yellow, sometimes with greenish glints. The nose is fresh, delicate and fruity. The taste is dry and savoury, and at the same time fine and delicate. Total alcohol is at least 11%, dry extract without sugar at least 16 g/L and total acidity at least 4.5 g/L.\n\nThe reds, also as Riserva or named after a grape, follow the same approach. They are deep ruby, sometimes with violet shades, turning towards garnet with age. The nose is pleasant and herbaceous, also with hints of violet, and the taste has serious structure.",
+   "original": "Colli Romagna Centrale vino bianco anche riserva e anche con specificazione di vitigno Breve descrizione testuale I vini dei Colli della Romagna Centrale bianchi riassumono le pratiche tradizionali e le più recenti innovazioni in termini di base ampelografica. Ne deriva un prodotto di color giallo paglierino, talvolta con riflessi verdognoli, fresco, delicato e fruttato nell’odore e che si contraddistingue per un sapore asciutto e sapido ed al tempo stesso fine e delicato. titolo alcolometrico volumico totale minimo: 11% vol estratto non riduttore minimo: 16 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Colli Romagna Centrale vino rosso anche riserva e anche con specificazione di vitigno Breve descrizione testuale I vini dei Colli della Romagna Centrale rossi riassumono le pratiche tradizionali e le più recenti innovazioni in termini di base ampelografica; si contraddistinguono per un intenso color rosso rubino, a volte con sfumature violacee, tendente al granato con l’invecchiamento, un odore gradevole, erbaceo, anche con ricordi di viola ed una struttura importante al sapore, che è as …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0318",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0318_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "After phylloxera, vineyards here were replanted mostly with traditional grapes such as Sangiovese, Trebbiano and Bombino Bianco. Beside them came lesser grapes for the area, such as Barbera and Montepulciano. In some cases these could help to make reds that keep longer and have more structure.\n\nThe latest renewal, in the last 30 years, brought in international grapes: Merlot, which had been here longer, Cabernet Sauvignon, Chardonnay, Pinot Bianco and Sauvignon. They suit the area, and with new cellar methods they give very interesting wines.",
+   "original": "Colli Romagna Centrale Nell’areale della DOC il rinnovo post-fillosserico dei vigneti si era concentrato sui vitigni tradizionali come Sangiovese, Trebbiano e Bombino bianco, cui si affiancarono vitigni “marginali” per il territorio come Barbera e Montepulciano, che in alcune situazioni potevano essere di aiuto per creare vini rossi più serbevoli e più strutturati. Il più recente rinnovo dei vigneti (ultimi 30 anni) ha introdotto alcuni vitigni internazionali quali Merlot, presente da più tempo, Cabernet Sauvignon, Chardonnay, Pinot bianco e Savignon, ottenendo, grazie ad una positiva interazione vitigno-ambiente e alle nuove tecnologie di trasformazione delle uve, prodotti molto interessanti.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0318",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0318_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Colli Romagna Centrale Trebbiano: Trebbiano"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

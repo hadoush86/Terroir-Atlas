@@ -1,0 +1,213 @@
+{
+ "id": "cn-yantai-pu-tao-jiu",
+ "name": {
+  "local": "烟台葡萄酒",
+  "translit": "Yantai (Shandong)",
+  "alt": [
+   "Yantai Pu Tao Jiu"
+  ]
+ },
+ "country": "CN",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-CN-2716",
+  "status": "registered",
+  "year_created": {
+   "value": 2002,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65627",
+     "title": "Technical specifications for registration of geographical indication: Yantai Pu Tao Jiu (Yantai Wine)",
+     "publisher": "Yantai Municipal Government / AQSIQ, via European Commission eAmbrosia",
+     "accessed": "2026-12-18",
+     "tier": "official"
+    }
+   ],
+   "note": "Protected as a geographical indication in China on 28 August 2002 (AQSIQ Notice (2002) No. 83); EU PGI protection registered on 1 March 2021 (PGI-CN-2716)."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2021-03-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-CN-2716 — 烟台葡萄酒 / Yantai Pu Tao Jiu",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 17909"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "carmenere",
+   "cabernet-franc",
+   "gamay-noir",
+   "merlot-noir",
+   "verdot-petit",
+   "pinot-noir",
+   "syrah",
+   "chardonnay-blanc",
+   "welschriesling",
+   "manseng-petit-blanc",
+   "chenin-blanc",
+   "gewuerztraminer",
+   "muscat-a-petits-grains-blancs",
+   "pinot-blanc",
+   "pinot-gris",
+   "sauvignon-blanc",
+   "semillon",
+   "riesling-weiss",
+   "muscat-hamburg"
+  ],
+  "unresolved": [
+   {
+    "name": "Grigio",
+    "why": "the summary sheet names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Sauvignon Musque",
+    "why": "the summary sheet names it, but it fits no single variety in the atlas grape list"
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Cabernet Gernischet",
+   "cabernet-franc": "Cabernet Franc",
+   "gamay-noir": "Gamay",
+   "merlot-noir": "Merlot",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Noir",
+   "syrah": "Syrah",
+   "chardonnay-blanc": "Chardonnay",
+   "welschriesling": "Italian Riesling",
+   "manseng-petit-blanc": "Petit Manseng",
+   "chenin-blanc": "Chenin Blanc",
+   "gewuerztraminer": "Gewurtztraminer",
+   "muscat-a-petits-grains-blancs": "Muscat Blanc",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "semillon": "Semillon",
+   "riesling-weiss": "White Riesling",
+   "muscat-hamburg": "Muscat Hamburg"
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia summary sheet PGI-CN-2716",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Grape varieties section; text saved as pipeline/raw/specs/PGI-CN-2716_sd0.txt."
+   }
+  ],
+  "note": "Every variety the summary sheet names in its grape section; it singles out no main variety. 2 names in that list could not be matched to a single variety in the atlas."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Grigio",
+     "Sauvignon Musque"
+    ],
+    "why": "The official document names it, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2021-03-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   120.8153,
+   37.21696
+  ],
+  "bbox": [
+   120.6953,
+   37.09696,
+   120.9353,
+   37.33696
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/1787083",
+    "title": "Yantai Shi (ADM2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Yantai Shi, ADM2); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "Yantai Pu Tao Jiu (Yantai Wine) was protected as a geographical indication in China on 28 August 2002 under AQSIQ Notice (2002) No. 83 and registered as an EU Protected Geographical Indication on 1 March 2021 (PGI-CN-2716). Under its technical specification, grape growing and winemaking take place within Yantai’s 13,700 km² administrative area on the eastern Shandong Peninsula, where 76.3 % of the land is mountains and hills.",
+  "key_dates": [
+   {
+    "year": "2002",
+    "event": "Protected as a geographical indication in China (AQSIQ Notice (2002) No. 83, 28 August 2002)"
+   },
+   {
+    "year": "2021",
+    "event": "Registered as an EU Protected Geographical Indication (PGI-CN-2716, 1 March 2021)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65627",
+    "title": "Technical specifications for registration of geographical indication: Yantai Pu Tao Jiu (Yantai Wine)",
+    "publisher": "Yantai Municipal Government / AQSIQ, via European Commission eAmbrosia",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   }
+  ]
+ },
+ "soil": {
+  "text": "Brunisolic soil covers 80.69 % of Yantai, formed from weathering residues of mica schist. The topsoil is caesious gravelly loam rich in black mica, with strong permeability, high mineral content and rapid heat absorption and release that supports large day–night temperature swings during ripening.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65627",
+    "title": "Technical specifications for registration of geographical indication: Yantai Pu Tao Jiu (Yantai Wine)",
+    "publisher": "Yantai Municipal Government / AQSIQ, via European Commission eAmbrosia",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   }
+  ]
+ },
+ "climate": {
+  "text": "Warm temperate continental monsoon climate moderated by the Yellow Sea and Bohai Sea: annual mean temperature 11.1–12.6 °C, 215 frost-free days, and mild winters so vines do not need soil burial. Annual precipitation averages 735 mm (70.5 % relative humidity) with dry, sunny September–October maturation (150 mm autumn rainfall) and 2,658 sunshine hours per year.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65627",
+    "title": "Technical specifications for registration of geographical indication: Yantai Pu Tao Jiu (Yantai Wine)",
+    "publisher": "Yantai Municipal Government / AQSIQ, via European Commission eAmbrosia",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,337 @@
+{
+ "id": "it-terre-aquilane",
+ "name": {
+  "local": "Terre Aquilane",
+  "alt": [
+   "Terre de L'Aquila"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0898",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0898 — Terre Aquilane / Terre de L'Aquila",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3261"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino",
+   "verdicchio-bianco",
+   "garnacha-tinta",
+   "canaiolo-nero",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "barbera-nera",
+   "barbera-bianca",
+   "aglianico",
+   "grechetto-bianco",
+   "garganega",
+   "gaglioppo",
+   "fiano",
+   "dolcetto",
+   "greco",
+   "cococciola",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "pecorino",
+   "passerina",
+   "nebbiolo",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "malvasia-del-lazio",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "cot",
+   "maiolica",
+   "tannat",
+   "syrah",
+   "silvaner-gruen",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "veltliner-gruen",
+   "trebbiano-toscano",
+   "trebbiano-abruzzese",
+   "gewuerztraminer",
+   "friulano",
+   "terrano",
+   "welschriesling",
+   "riesling-weiss",
+   "refosco-nostrano",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0898",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0898_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0898",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0898_sd0.txt."
+   }
+  ],
+  "principal": [
+   "vermentino",
+   "verdicchio-bianco",
+   "garnacha-tinta",
+   "canaiolo-nero",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "trebbiano-toscano",
+   "barbera-nera",
+   "barbera-bianca",
+   "aglianico",
+   "grechetto-bianco",
+   "garganega",
+   "gaglioppo",
+   "fiano",
+   "falanghina-flegrea",
+   "dolcetto",
+   "greco",
+   "cococciola",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "pecorino",
+   "passerina",
+   "nebbiolo",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "malvasia-del-lazio",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "cot",
+   "maiolica",
+   "tannat",
+   "syrah",
+   "silvaner-gruen",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "veltliner-gruen",
+   "trebbiano-abruzzese",
+   "gewuerztraminer",
+   "friulano",
+   "terrano",
+   "riesling-weiss",
+   "refosco-nostrano",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "viognier",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0898",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0898_sd0.txt."
+  },
+  "spec_names": {
+   "vermentino": "Vermentino",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "garnacha-tinta": "Cannonau",
+   "canaiolo-nero": "Canaiolo nero",
+   "calabrese": "Calabrese",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "bombino-bianco": "Bombino Bianco",
+   "trebbiano-toscano": "Biancame",
+   "barbera-nera": "Barbera",
+   "barbera-bianca": "Barbera Bianca",
+   "aglianico": "Aglianico",
+   "grechetto-bianco": "Grechetto",
+   "garganega": "Garganega",
+   "gaglioppo": "Gaglioppo",
+   "fiano": "Fiano",
+   "falanghina-flegrea": "Falanghina",
+   "dolcetto": "Dolcetto",
+   "greco": "Greco",
+   "cococciola": "Cococciola",
+   "ciliegiolo": "Ciliegiolo",
+   "chardonnay-blanc": "Chardonnay",
+   "pecorino": "Pecorino",
+   "passerina": "Passerina",
+   "nebbiolo": "Nebbiolo",
+   "mostosa": "Mostosa",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "montonico-bianco": "Montonico Bianco",
+   "montepulciano": "Montepulciano",
+   "merlot-noir": "Merlot",
+   "marzemino": "Marzemino",
+   "manzoni-bianco": "Manzoni Bianco",
+   "malvasia-istriana": "Malvasia Istriana",
+   "malvasia-del-lazio": "Malvasia del Lazio",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-bianca-di-candia": "Malvasia Bianca di Candia",
+   "cot": "Malbech",
+   "maiolica": "Maiolica",
+   "tannat": "Tannat",
+   "syrah": "Syrah",
+   "silvaner-gruen": "Silvaner",
+   "semillon": "Sémillon",
+   "sauvignon-blanc": "Sauvignon",
+   "sangiovese": "Sangiovese",
+   "veltliner-gruen": "Veltliner",
+   "trebbiano-abruzzese": "Trebbiano abruzzese",
+   "gewuerztraminer": "Traminer Aromatico",
+   "friulano": "Tocai Friulano",
+   "terrano": "Terrano",
+   "riesling-weiss": "Riesling",
+   "refosco-nostrano": "Refosco Nostrano",
+   "primitivo": "Primitivo",
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "verdot-petit": "Petit Verdot",
+   "viognier": "Viogner",
+   "welschriesling": "Riesling Italico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-terre-aquilane.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   13.61193,
+   42.13852
+  ],
+  "bbox": [
+   13.02142,
+   41.68529,
+   14.22976,
+   42.59123
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF11 L'Aquila). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0898",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0898_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2016)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The white, also lightly sparkling or with a named grape, is straw yellow, light to deep, with glints mostly greenish to golden. The nose is delicate, pleasant, characteristic, floral, fruity and lasting. The taste is typical, dry, harmonious, pleasant, savoury and lasting.\n\nTotal alcohol is at least 11% for the white and the lightly sparkling wine, and 11.5% with a named grape. Dry extract without sugar is at least 14 g/L, or 18 g/L with a named grape. Total acidity is at least 4 g/L, or 4.5 g/L with a named grape.",
+   "original": "Terre Aquilane o Terre de L’Aquila bianco, frizzante e con specifica del nome di vitigno Breve descrizione testuale Colore: giallo paglierino più o meno intenso, con riflessi prevalentemente verdognoli a dorati; Odore: delicato, gradevole, caratteristico, più o meno intenso, tipico, floreale, fruttato, persistente; Sapore: tipico, secco, armonico, piacevole, sapido e persistente; Titolo alcolometrico volumico totale minimo: 11% vol per tipologia bianco, frizzante; 11,5% vol con nome di vitigno; Estratto non riduttore minimo: 14 g/l per tipologia bianco e frizzante; 18 g/l per i vini bianchi con specifica del vitigno; Acidità totale minima: 4 g/l per tipologia bianco e frizzante; 4,5 g/l con specifica di vitigno. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0898",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0898_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The name may also be written Terre de L’Aquila. The area has sunny, breezy basins between the mountains, a dry climate and wide temperature swings caused by the great massifs around it. These are excellent conditions for growing quality grapes.\n\nThe wines are very fresh, with marked acidity and soft, balanced scents. The text says they fully show the character of the land and of their grapes.",
+   "original": "Terre Aquilane o Terre de L’Aquila La specifica conformazione orografica di questo territorio, con le sue conche intermontane assolate e ben ventilate, il clima secco ed asciutto cui si associano notevoli escursioni termiche per la presenza di imponenti massicci montuosi, garantiscono alla vite ottime condizioni per vegetare e produrre uve di qualità. Grazie a queste particolari condizioni climatiche in quest’area si producono vini molto freschi, con spiccata acidità, profumi tenui ed equilibrati, vini che esaltano appieno le peculiarità del territorio e dei vitigni di provenienza.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0898",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0898_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-08; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

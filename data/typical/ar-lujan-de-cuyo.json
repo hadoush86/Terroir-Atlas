@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Luján de Cuyo"
+  ],
+  "label": "the department of Luján de Cuyo"
+ },
+ "year": 2025,
+ "total_ha": 14860,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 59.6,
+   "ha": 8854,
+   "id": "cot"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 13.3,
+   "ha": 1970,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 3.7,
+   "ha": 552,
+   "id": "corbeau"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 3.3,
+   "ha": 497,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 3.0,
+   "ha": 442,
+   "id": "cabernet-franc"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 2.5,
+   "ha": 368,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 1.9,
+   "ha": 278,
+   "id": "syrah"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 1.4,
+   "ha": 210,
+   "id": "sauvignon-blanc"
+  }
+ ],
+ "other_pct": 11.3,
+ "colours": {
+  "red": 88.9,
+  "white": 8.4,
+  "pink": 2.7
+ },
+ "note": "Share of vineyard area by variety in the department of Luján de Cuyo, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 2% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-lujan-de-cuyo"
+}

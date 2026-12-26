@@ -1,0 +1,402 @@
+{
+ "id": "it-bettona",
+ "name": {
+  "local": "Bettona"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0853",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0853 — Bettona",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5701"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vernaccia-nera",
+   "vernaccia-di-oristano",
+   "vermentino",
+   "verdicchio-bianco",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "bellone",
+   "barbera-nera",
+   "alicante-42205",
+   "aleatico",
+   "albana-bianca",
+   "aglianico",
+   "grechetto-bianco",
+   "garganega",
+   "gamay-noir",
+   "gaglioppo",
+   "foglia-tonda",
+   "fiano",
+   "dolcetto",
+   "greco-nero",
+   "greco",
+   "grechetto-rosso",
+   "abrusco",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "cesanese-d-affile",
+   "cesanese-comune",
+   "carignan-noir",
+   "pecorino",
+   "passerina",
+   "mueller-thurgau-weiss",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "manzoni-bianco",
+   "sciaccarello",
+   "malvasia-22968",
+   "malvasia-del-lazio",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "cot",
+   "maiolica",
+   "maceratino",
+   "lacrima",
+   "tannat",
+   "syrah",
+   "silvaner-gruen",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "sagrantino",
+   "trebbiano-toscano",
+   "trebbiano-spoletino",
+   "trebbiano-giallo",
+   "gewuerztraminer",
+   "friulano",
+   "teroldego",
+   "welschriesling",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "rebo",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "viognier"
+  ],
+  "unresolved": [
+   {
+    "name": "Greco Bianco",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Greco Bianco.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0853",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0853_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0853",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0853_sd0.txt."
+   }
+  ],
+  "principal": [
+   "vernaccia-nera",
+   "vernaccia-di-oristano",
+   "vermentino",
+   "verdicchio-bianco",
+   "vernaccia-di-san-gimignano",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "bellone",
+   "barbera-nera",
+   "alicante-42205",
+   "aleatico",
+   "albana-bianca",
+   "aglianico",
+   "grechetto-bianco",
+   "garganega",
+   "gamay-noir",
+   "gaglioppo",
+   "foglia-tonda",
+   "fiano",
+   "falanghina-flegrea",
+   "dolcetto",
+   "bruni-54",
+   "greco-nero",
+   "greco",
+   "grechetto-rosso",
+   "abrusco",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "cesanese-d-affile",
+   "cesanese-comune",
+   "carignan-noir",
+   "pecorino",
+   "passerina",
+   "mueller-thurgau-weiss",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "manzoni-bianco",
+   "sciaccarello",
+   "malvasia-22968",
+   "malvasia-del-lazio",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "cot",
+   "maiolica",
+   "maceratino",
+   "lacrima",
+   "tannat",
+   "syrah",
+   "silvaner-gruen",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "sagrantino",
+   "trebbiano-toscano",
+   "trebbiano-spoletino",
+   "trebbiano-giallo",
+   "gewuerztraminer",
+   "friulano",
+   "teroldego",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "rebo",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "viognier",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0853",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0853_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Greco Bianco"
+  ],
+  "spec_names": {
+   "vernaccia-nera": "Vernaccia Nera",
+   "vernaccia-di-oristano": "Vernaccia di Oristano",
+   "vermentino": "Vermentino",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vernaccia-di-san-gimignano": "Canaiolo Bianco",
+   "calabrese": "Calabrese",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "bombino-bianco": "Bombino Bianco",
+   "bellone": "Bellone",
+   "barbera-nera": "Barbera",
+   "alicante-42205": "Alicante",
+   "aleatico": "Aleatico",
+   "albana-bianca": "Albana",
+   "aglianico": "Aglianico",
+   "grechetto-bianco": "Grechetto",
+   "garganega": "Garganega",
+   "gamay-noir": "Gamay",
+   "gaglioppo": "Gaglioppo",
+   "foglia-tonda": "Foglia Tonda",
+   "fiano": "Fiano",
+   "falanghina-flegrea": "Falanghina",
+   "dolcetto": "Dolcetto",
+   "bruni-54": "Incrocio Bruni 54",
+   "greco-nero": "Greco Nero",
+   "greco": "Greco",
+   "grechetto-rosso": "Grechetto Rosso",
+   "abrusco": "Colorino",
+   "ciliegiolo": "Ciliegiolo",
+   "chardonnay-blanc": "Chardonnay",
+   "cesanese-d-affile": "Cesanese d'Affile",
+   "cesanese-comune": "Cesanese Comune",
+   "carignan-noir": "Carignano",
+   "pecorino": "Pecorino",
+   "passerina": "Passerina",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "mostosa": "Mostosa",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "montonico-bianco": "Montonico Bianco",
+   "montepulciano": "Montepulciano",
+   "merlot-noir": "Merlot",
+   "manzoni-bianco": "Manzoni Bianco",
+   "sciaccarello": "Mammolo",
+   "malvasia-22968": "Malvasia",
+   "malvasia-del-lazio": "Malvasia del Lazio",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-bianca-di-candia": "Malvasia Bianca di Candia",
+   "cot": "Malbech",
+   "maiolica": "Maiolica",
+   "maceratino": "Maceratino",
+   "lacrima": "Lacrima",
+   "tannat": "Tannat",
+   "syrah": "Syrah",
+   "silvaner-gruen": "Sylvaner Verde",
+   "semillon": "Semillon",
+   "sauvignon-blanc": "Sauvignon",
+   "sangiovese": "Sangiovese",
+   "sagrantino": "Sagrantino",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "trebbiano-spoletino": "Trebbiano Spoletino",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "gewuerztraminer": "Traminer Aromatico",
+   "friulano": "Tocai Friulano",
+   "teroldego": "Teroldego",
+   "riesling-weiss": "Riesling",
+   "refosco-dal-peduncolo-rosso": "Refosco dal Peduncolo Rosso",
+   "rebo": "Rebo",
+   "primitivo": "Primitivo",
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "verdot-petit": "Petit Verdot",
+   "viognier": "Viogner",
+   "welschriesling": "Riesling Italico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-bettona.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   12.40252,
+   43.11043
+  ],
+  "bbox": [
+   11.91236,
+   42.59685,
+   13.26416,
+   43.61672
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITE21 Perugia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0853",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0853_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The white, also with a named grape, is straw yellow with greenish glints. The nose is winy, delicate and fruity, and the taste savoury, lively, fresh and harmonious. All of them are balanced, and the aromas typical of the grapes lead in the nose and the taste. Total alcohol is at least 10%, dry extract without sugar at least 13 g/L and total acidity at least 3.5 g/L.\n\nThe red, also with a named grape, is lively ruby, light to deep, turning garnet with age. The nose is winy, delicate and pleasant, and spicy when aged. The taste is full, soft, harmonious, fruity and delicately leafy, pleasantly bitter and pleasantly tannic. All of them are balanced, and the aromas typical of the grapes lead in the nose and the taste.",
+   "original": "Vino Bianco anche con specificazione di vitigno Breve descrizione testuale colore: giallo paglierino con riflessi verdognoli; odore: vinoso, delicato, fruttato; sapore: sapido, vivace, fresco, armonico. Tutti i vini bianchi presentano caratteristiche chimico-fisiche equilibrate in tutte le tipologie, mentre al sapore e all’odore si riscontrano aromi prevalenti tipici dei vitigni. Titolo alcolometrico volumico totale minimo:: 10,00% vol. Estratto non riduttore minimo: 13,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in milliequivalenti per litro Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino Rosso anche con specificazione di vitigno Breve descrizione testuale colore: rosso rubino, vivace, più o meno intenso, tendente al granato con l'invecchiamento; odore: vinoso, delicato, gradevole; speziato quando sottoposto ad invecchiamento; sapore: pieno, morbido, armonico, e piacevolmente amarognolo, fruttato, caratteristico, delicatamente erbaceo; piacevolmente tannico. Tutti i vini rossi presentano caratteristiche chimico-fisiche equilibrate in tutte le tipologie, mentre al sapore e all’odore si riscontrano aromi prevalenti tipici dei vitigni. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0853",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0853_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area lies at the foot of Monte Martano, 200 to 500 m above sea level. The plain has soils on terraced river deposits, and the hills have fairly young soils. In the last decade before the text was written, yearly rainfall rose on average, while temperatures stayed in line with the past.\n\nVines have marked the landscape for many centuries. The Etruscans already tended them with great care, and Pliny the Elder, in the 1st century AD, described in his “Historia Naturalis” how advanced local wine growing was.",
+   "original": "BETTONA Igp L’ Indicazione Geografica Bettona è ubicata alle pendici del Monte Martano con altimetria compresa tra i 200 ed i 500 mt.s.l.m.. E’ caratterizzata da suoli di pianura su alluvioni terrazzate e da Inceptisuoli in collina. L’ultimo decennio ha fatto registrare un aumento medio delle precipitazioni annuali. Il quadro termico risulta invece in linea con i valori riscontrati nel passato. La coltivazione della vite caratterizza da molti secoli il paesaggio di quest’ area. Già gli etruschi dedicavano gran cura a questa attività, e Plinio il Vecchio (I sec. d.C.) nella sua “Historia Naturalis” descrisse il grado di evoluzione raggiunto dalla vitivinicoltura locale.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0853",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0853_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

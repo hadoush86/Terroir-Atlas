@@ -1,0 +1,204 @@
+{
+ "id": "gr-tyrnavos",
+ "name": {
+  "local": "Τύρναβος",
+  "translit": "Tyrnavos"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0122",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0122 — Τύρναβος",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4881"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "limnio",
+   "debina",
+   "syrah",
+   "limniona",
+   "trebbiano-toscano",
+   "viura",
+   "muscat-hamburg",
+   "garnacha-tinta"
+  ],
+  "unresolved": [
+   {
+    "name": "Batiki",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0122",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0122_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0122",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0122_sd0.txt."
+  },
+  "spec_names": {
+   "muscat-hamburg": "Moschato Amvourgou",
+   "garnacha-tinta": "Grenache Rouge"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-tyrnavos.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.283,
+   39.733
+  ],
+  "bbox": [
+   22.1423,
+   39.62479,
+   22.4237,
+   39.84121
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR142 Larisa). The demarcated area lies within them and can be smaller. The pin stands on Tyrnavos, the town the area is named after.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tyrnavos",
+    "title": "Tyrnavos",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0122",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0122_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry and medium sweet white and rosé wines; dry, medium dry, medium sweet and sweet red wine. There are also semi-sparkling rosé wines.\n\nDry white: at least 11% alcohol and up to 9 g/L of sugar. Medium sweet red: at least 12% alcohol.\n\nThe grapes must give a natural alcohol of 10 to 10.5%, depending on the wine. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 mg/L.\n\nThe white smells of green apple, ripe pear and citrus, with a hint of jasmine. The taste has a firm structure, discreet acidity and a long finish.",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11,0% Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 9,0* -Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l): Ελάχιστη 3,5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l):200 * Όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Χρώμα κιτρινοπράσινο. Άρωμα που θυμίζει πράσινο μήλο, ώριμο αχλάδι, αρώματα εσπεριδοειδών με διακριτικές νότες γιασεμιού. Στην περίπτωση του οίνου από Μοσχάτο ξεχωρίζει ο αρωματικός χαρακτήρας μοσχάτου με νότες λουλουδιών. Στο στόμα το χαρακτηρίζει η έντονη δομή με διακριτική οξύτητα και μεγάλη επίγευση. Οίνος Ερυθρός ημίγλυκος Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 12.0 %Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 %Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0122",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0122_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Vines have been grown around Tyrnavos for centuries. A letter of 1295 from Michael Gavriilopoulos, lord of western Thessaly, mentions a tax on wine and oil. The traveller Evliya wrote in 1668 that a person leaving the town for Larissa passed 37 vineyards.\n\nUnder Ottoman rule vineyards were among the few lands that could be fully owned, and a tithe was paid on the must. Leake found 1500 families here in 1806, only 70 of them Turkish.\n\nHouseholders with wine to sell hung a branch over the gate, and anyone who saw it could walk in and taste. A journal of 1932 lists the old grapes of the area: Roditis, Batiki, Koukouli, Limniona, Sideritis, Kartsiotis and Outmali.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός Η αμπελοκαλλιέργεια στην περιοχή Τυρνάβου μετρά αιώνες ιστορίας. Αρκετοί περιηγητές αναφέρονται στους αμπελώνες του Τυρνάβου σε διαφορετικές χρονικές περιόδους. Ο Εβλιγιά (1668) αναφέρεται στους αμπελώνες του Τυρνάβου γράφοντας: «φεύγοντας, κανείς, από την νοτιοανατολική πλευρά της πόλης (Τύρναβος) και μέχρι να φτάσει στη Λάρισα βρίσκει 37 αμπελώνες». Αναφορές γίνονται επίσης και από τους: Brown (1669), Leake (1806) και Λεονάρδος (1836). Για την ιστορία της αμπελουργίας και του κρασιού στην περιοχή Τυρνάβου, υπάρχουν γραπτές αναφορές από τους Βυζαντινούς ακόμα χρόνους, σε γράμματα του άρχοντα της Δυτικής Θεσσαλίας, Μιχαήλ Γαβριηλόπουλου (1295), όπου αναφέρεται μεταξύ των άλλων ειδικός φόρος οίνου και ελαίου (Τσοποτός, 1896). Στην περίοδο της τουρκοκρατίας τα αμπέλια ήταν από τα λίγα κτήματα όπου αναγνωρίζονταν τέλεια και απεριόριστος ιδιοκτησία (Μουλκ). Ο Γάλλος Leon Heuzey, ένας από τους πιο γνωστούς ξένους ερευνητές – περιηγητές επισκέφθηκε τον Τύρναβο το 1858 και αναφέρει ότι μεταξύ των φόρων που πλήρωναν στους Τούρκους ήταν και το «ζινζιριέ» δηλαδή φόρος της δεκάτης επί του μούστου. ‘Όποιος δεν πλήρωνε τέτοιο φόρο σήμαινε ότι δεν έφτιαχνε κρασί (Ηeuzey, 1858). Σημειώνεται εδώ, ότι ο Τύρναβος ήταν μία κατ’ εξοχήν Ελληνική κωμόπολη. Ο W. Leake το 1806 βρήκε στον Τύρναβο 1500 οικογένειες, μεταξύ των οποίων 70 μόνο τουρκικές. Με δεδομένο το γεγονός ότι οι Τούρκοι απέφευγαν, εξαιτίας της θρησκείας, την παραγωγή κρασιού, συμπεραίνεται ότι ο Ελληνικός πληθυσμός ήταν αυτός που ασχολούνταν με την παραγωγή κρασιού. Ο Λεονάρδος γράφει για τον Τύρναβο : «Οι έχοντες εις τας οικίας των οίνον προς πώλησιν Τυρναβίται ανηρτούν κλάδον δένδρων προς δήλωσιν, ο βλέπων δε τον κλάδον επί του ανοφλίου της προαυλίου πύλης ανηρτημένον εισήρχετο εν αυτή ελευθέρως και παρετήρει δια της γεύσεως τον οίνο καν τε αγοράσει καν τε μη». Ο Σ.Παγανέλλης καθώς και ο Ζωσιμάς Εσφιγμενίτης, ο εκδότης του Προμηθέως, περιγράφοντας τον Τύρναβο του 1880 αναφέρουν: «Ο Τύρναβος έχει προϊόντα κουκούλια, πέπονας, πολύν οίνον αλλ΄αδύνατον, ούτος πέραν του Απριλίου δεν διατηρείται».1 Σύμφωνα με πληροφορίες που αναφέρονται στο περιοδικό Ελληνική Αμπελουργία και Οινολογία (1932), οι ποικιλίες αμπέλου που καλλιεργούνταν παλαιότερα στην περιοχή, ήταν οι: Ροδίτης, Μπαντίκι, Κουκούλι, Λημνιώνα, Σιδερίτης, Καρτσιώτης, Ούτμαλι Από την ίδια πηγή αντλούνται επίσης ορισμένες πληροφορίες σχετικά με την αμπελοκαλλιέργεια και την παραγωγή κρασιού στην περιοχή Τυρνάβου. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0122",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0122_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Batiki"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Semi-sparkling wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ημίγλυκος | Οίνος λευκός ξηρός | Οίνος Ερυθρωπός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11394",
+   "title": "Single document PGI-GR-A0122",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

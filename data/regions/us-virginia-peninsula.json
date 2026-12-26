@@ -1,0 +1,146 @@
+{
+ "id": "us-virginia-peninsula",
+ "name": {
+  "local": "Virginia Peninsula",
+  "en": "Virginia Peninsula"
+ },
+ "country": "US",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.279",
+  "status": "registered",
+  "year_created": {
+   "value": 2021,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.279",
+     "title": "27 CFR § 9.279 Virginia Peninsula",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2021-09-24."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "VA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.279",
+   "title": "27 CFR § 9.279 Virginia Peninsula",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-virginia-peninsula.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -76.78767,
+   37.30623
+  ],
+  "bbox": [
+   -77.27195,
+   36.93031,
+   -76.2706,
+   37.62664
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "The Virginia Peninsula viticultural area is located in James City, York, New Kent, and Charles City Counties, Virginia, as well as the independent Virginia cities of Poquoson, Hampton, Newport News, and Williamsburg. The boundary of the Virginia Peninsula viticultural area is as described below:\n(1) The beginning point is on the Norfolk, Virginia-North Carolina map at the intersection of the Newport News City boundary and the James River Bridge. From the beginning point, proceed northwesterly along the Newport News City boundary to the point in the James River where the city boundary becomes concurrent with the James City County boundary; then\n\n(2) Proceed northwesterly along the James City County boundary to the point where it becomes concurrent with the Charles City County boundary; then\n\n(3) Proceed along the Charles City County boundary, crossing onto the Petersburg, Virginia, map and continuing along the Charles City County boundary to the point where it intersects the Henrico County boundary at Turkey Island Creek; then\n\n(4) Proceed north-northeasterly along the concurrent Henrico County-Charles City County boundary to its intersection with the Chickahominy River, which is concurrent with the New Kent County boundary; then\n\n(5) Proceed northwesterly along the Chickahominy River-New Kent County boundary, crossing onto the Richmond, Virginia, map to its intersection with the Hanover County boundary; then\n\n(6) Proceed northeasterly along the Hanover County-New Kent County boundary to its intersection with the King William County boundary at the Pamunkey River; then\n\n(7) Proceed southeasterly along the King William County-New Kent County boundary, crossing onto the Tappahannock, Virginia-Maryland map, to the intersection of the concurrent county boundary with the York River; then\n\n(8) Proceed southeasterly along the York River, crossing onto the Williamsburg, Virginia map, to the intersection of the river with the Chesapeake Bay north of Tue Point; then\n\n(9) Proceed southeast in a straight line to the shoreline of Marsh Point; then\n\n(10) Proceed southeasterly, then southwesterly along the shoreline to the Hampton Roads Bridge-Tunnel; then\n\n(11) Proceed southwest in a straight line, crossing onto the Norfolk, Virginia-North Carolina map, to the northeastern terminus of the Hampton City boundary; then\n\n(12) Proceed southwesterly along the Hampton City boundary to the point where it intersects with the Newport News City boundary; then\n\n(13) Proceed southwesterly, then northwesterly along the Newport News City boundary, returning to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.279",
+     "title": "27 CFR § 9.279 Virginia Peninsula",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,312 @@
+{
+ "id": "es-valdeorras",
+ "name": {
+  "local": "Valdeorras"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A1132",
+  "status": "registered",
+  "year_created": {
+   "value": 1945,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://dovaldeorras.gal/en/do/",
+     "title": "The D.O.",
+     "publisher": "Consejo Regulador DO Valdeorras",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/DOP_VALDEORRAS_Pliego_Condiciones_octubre_2024_ES.pdf",
+     "title": "Pliego de condiciones DOP Valdeorras, October 2024 (in Spanish)",
+     "publisher": "Axencia Galega da Calidade Alimentaria (Xunta de Galicia)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The regulatory council gives 1945, by ministerial decree. The current rule book says that the wines were declared protected as a denomination of origin in 1957. The two official sources differ."
+  },
+  "governing_body": "Consejo Regulador de la Denominación de Origen Valdeorras",
+  "eu_protection_date": "1986-06-13"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A1132 — Valdeorras",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6903"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wines are pale yellow, with green or amber tints. They have clear, strong fruit, and are balanced and long. Godello is the leading grape. Its wines have good structure, and a natural acidity that keeps them fresh and elegant.\n\nReds are deep purple-cherry to ruby. They smell of red fruit and are balanced and long. Mencía is the main red grape.\n\nRosés are pink to cherry red, with red fruit.\n\nA rare sweet wine, Tostado, is made from grapes dried under cover for at least 30 days. It has fruit, honey, caramel and raisins. There is also sparkling wine, with fresh fruit.",
+   "original": "En los blancos destaca la variedad godello, propia de la zona, que da lugar a vinos de colores amarillo-pálido con matices verdosos con aromas primarios limpios, afrutados de intensidad media. En boca se muestran perfectamente estructurados, con una acidez natural que los hace frescos y elegantes, resultando vinos plenos, con postgusto largo y satisfactorio.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/DOP_VALDEORRAS_Pliego_Condiciones_octubre_2024_ES.pdf",
+     "title": "Pliego de condiciones DOP Valdeorras, October 2024 (in Spanish)",
+     "publisher": "Axencia Galega da Calidade Alimentaria (Xunta de Galicia)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Valdeorras is the natural gateway to Galicia from the east. The river Sil crosses it from east to west, in a deep, bright valley of granite and slate. The slopes on the left bank are very steep. Those on the right are gentler. Many vines grow on terraces held up by walls.\n\nThere are five kinds of soil: slate, limestone, granite, clay with iron, and river soils. Slate is shallow and warm, and gives riper, more complex grapes. Limestone gives wines that age well. Granite gives more floral wines.\n\nThe climate is Mediterranean with Atlantic influence. Winters are cold and summers warm. Rainfall is 850 to 1,000 mm a year, and the vines grow at 300 to 700 metres.",
+   "original": "Está moldeada por un profundo valle fértil y luminoso por el que discurre el río Sil, dominando un paisaje de granito y pizarra. […] El clima de la comarca es mediterráneo-oceánico (con influencia atlántica), con inviernos fríos, veranos cálidos y otoños y primaveras suaves, con temperaturas mínimas de 8 ºC y máximas de 33 ºC. La temperatura media es de 11 ºC y el índice de lluvias oscila entre los 850 y los 1.000 mm anuales.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/DOP_VALDEORRAS_Pliego_Condiciones_octubre_2024_ES.pdf",
+     "title": "Pliego de condiciones DOP Valdeorras, October 2024 (in Spanish)",
+     "publisher": "Axencia Galega da Calidade Alimentaria (Xunta de Galicia)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-henri-bouschet",
+   "alvarelhao",
+   "alvarinho",
+   "borracal",
+   "espadeiro-tinto",
+   "godello",
+   "gran-negro",
+   "lado",
+   "loureiro-blanco",
+   "manseng-noir",
+   "mencia",
+   "mouraton",
+   "palomino-fino",
+   "siria",
+   "tempranillo-tinto",
+   "trajadura",
+   "trousseau-noir",
+   "vinhao"
+  ],
+  "unresolved": [
+   {
+    "name": "Torrontés",
+    "why": "ambiguous: [213, 715, 1568, 4100, 5335]"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/DOP_VALDEORRAS_Pliego_Condiciones_octubre_2024_ES.pdf",
+    "title": "Pliego de condiciones DOP Valdeorras, October 2024 (in Spanish)",
+    "publisher": "Axencia Galega da Calidade Alimentaria (Xunta de Galicia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A1132",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/31244; text saved as pipeline/raw/specs/PDO-ES-A1132_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "alvarinho": "Albariño",
+   "alvarelhao": "Brancellao",
+   "espadeiro-tinto": "Espadeiro",
+   "manseng-noir": "Ferrón",
+   "godello": "Godello",
+   "gran-negro": "Gran Negro",
+   "mouraton": "Mouratón",
+   "lado": "Lado",
+   "loureiro-blanco": "Loureira",
+   "mencia": "Mencía",
+   "trousseau-noir": "Merenzao",
+   "vinhao": "Sousón",
+   "tempranillo-tinto": "Tempranillo",
+   "trajadura": "Treixadura",
+   "alicante-henri-bouschet": "Garnacha Tintorera",
+   "siria": "Dona Branca",
+   "palomino-fino": "Palomino",
+   "borracal": "Caíño tinto"
+  },
+  "principal": [
+   "mencia",
+   "godello"
+  ],
+  "note": "The rule book also names Torrontés, a white Galician grape. Several different varieties carry that name, so it is not linked to one here."
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 108.0,
+   "max_yield_kg_ha": 15000.0,
+   "ageing": [
+    {
+     "term": "Tostado",
+     "rule": "Grapes dried under cover for at least 30 days; at most 40 litres of wine from 100 kg of dried grapes; no added sugar or alcohol"
+    },
+    {
+     "term": "Producción controlada",
+     "rule": "Red wine or white Godello from registered low-yield vineyards; at least 12.5% alcohol"
+    },
+    {
+     "term": "Barrica, Crianza, Reserva, Gran Reserva",
+     "rule": "For white and red wine aged in oak, as the general Spanish and EU rules set; Crianza, Reserva and Gran Reserva need at least 12.5% alcohol"
+    }
+   ],
+   "note": "The figure above is for the other grapes. The preferred grapes, among them Godello and Mencía, may give at most 12,500 kg (90 hl) per hectare."
+  },
+  "sources": [
+   {
+    "url": "https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/DOP_VALDEORRAS_Pliego_Condiciones_octubre_2024_ES.pdf",
+    "title": "Pliego de condiciones DOP Valdeorras, October 2024 (in Spanish)",
+    "publisher": "Axencia Galega da Calidade Alimentaria (Xunta de Galicia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -7.04636,
+   42.38592
+  ],
+  "bbox": [
+   -7.19324,
+   42.27667,
+   -6.8475,
+   42.47972
+  ],
+  "sources": [
+   {
+    "url": "https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/Documento_unico_DOP_Valdeorras_octubre_2024_ES.pdf",
+    "title": "Documento único, DOP Valdeorras (October 2024): demarcated area",
+    "publisher": "Agacal, Xunta de Galicia",
+    "accessed": "2026-12-23",
+    "tier": "official"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of the eight municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary",
+    "note": "Items Q1607428, Q1607619, Q1618272, Q1617349, Q1607709, Q1631787, Q670366, Q516631"
+   }
+  ],
+  "boundary_note": "Centre of the 8 municipalities in the province of Ourense that the single document names. This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Caíño Tinto",
+     "Torrontés"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Tostado",
+     "Crianza",
+     "Reserva",
+     "Gran Reserva"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "The Romans came here for gold and brought the vine with them. A grape seed from the 4th century, found near Vilamartín, shows that vines grew here. More than 1,000 small old cellars, called “covas”, are still in the area. In 1882 the vine pest phylloxera destroyed thousands of hectares, and growers replanted with vines that gave big crops but plain wine. From the 1970s the “Revival” programme brought the local grapes back, above all Godello, which had almost been lost.",
+  "key_dates": [
+   {
+    "year": 1882,
+    "event": "Phylloxera destroys the vineyards"
+   },
+   {
+    "year": 1945,
+    "event": "Valdeorras is recognised by ministerial decree"
+   },
+   {
+    "year": 1974,
+    "event": "The idea of the “Revival” programme for local grapes is born"
+   },
+   {
+    "year": 2024,
+    "event": "Current rule book"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://dovaldeorras.gal/en/do/",
+    "title": "The D.O.",
+    "publisher": "Consejo Regulador DO Valdeorras",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/DOP_VALDEORRAS_Pliego_Condiciones_octubre_2024_ES.pdf",
+    "title": "Pliego de condiciones DOP Valdeorras, October 2024 (in Spanish)",
+    "publisher": "Axencia Galega da Calidade Alimentaria (Xunta de Galicia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,458 @@
+{
+ "id": "fr-perigord",
+ "name": {
+  "local": "Périgord"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1105",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1105 — Périgord",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8127"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "crouchen",
+   "danlas",
+   "mouyssagues",
+   "persan",
+   "muscadelle",
+   "cot",
+   "mueller-thurgau-weiss",
+   "vermentino",
+   "perdea",
+   "bourboulenc",
+   "courbu-noir",
+   "bouchales",
+   "counoise",
+   "monastrell",
+   "negrette",
+   "pascal-blanc",
+   "sangiovese",
+   "viognier",
+   "courbu-blanc",
+   "courbu-petit",
+   "ondenc",
+   "muscat-hamburg",
+   "mourvaison",
+   "muscat-a-petits-grains-roses",
+   "duras",
+   "bouillet",
+   "muscat-ottonel",
+   "muscardin",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "chasselas-rose",
+   "sciaccarello",
+   "aramon-blanc",
+   "ribol",
+   "jacquere",
+   "chardonnay-blanc",
+   "chasan",
+   "valdiguie",
+   "altesse",
+   "garnacha-tinta",
+   "alphonse-lavallee",
+   "chatus",
+   "chenanson",
+   "aligote",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "grolleau-noir",
+   "grolleau-gris",
+   "romorantin",
+   "gringet",
+   "arrouya",
+   "chasselas-blanc",
+   "len-de-l-el",
+   "arriloba",
+   "teoulier-noir",
+   "lauzet",
+   "segalin",
+   "carmenere",
+   "terret-blanc",
+   "servant",
+   "terret-gris",
+   "joubertin",
+   "aramon-gris",
+   "terret-noir",
+   "castets",
+   "knipperle",
+   "arbane",
+   "aranel",
+   "tibouren",
+   "cesar",
+   "aramon-noir",
+   "jurancon-noir",
+   "jurancon-blanc",
+   "garnacha-roja",
+   "saint-macaire",
+   "gascon",
+   "trousseau-noir",
+   "sauvignon-gris",
+   "ganson",
+   "gamay-noir",
+   "sacy",
+   "fer",
+   "gamay-teinturier-de-chaudenay",
+   "feunate",
+   "fuella-nera",
+   "saint-pierre-dore",
+   "folignan",
+   "franc-noir-de-la-haute-saone",
+   "abouriou",
+   "abondant",
+   "folle-blanche",
+   "sauvignon-blanc",
+   "gamay-teinturier-de-bouze",
+   "cudiverta",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "savagnin-rose",
+   "clairette-rose",
+   "clarin",
+   "roublot",
+   "gramon",
+   "graisse",
+   "genovese",
+   "savagnin-blanc",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "gouget",
+   "roussanne",
+   "roussette-d-ayze",
+   "colombard",
+   "goldriesling",
+   "tourbat",
+   "aleatico",
+   "claverie",
+   "syrah",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "pinot-noir",
+   "merlot-blanc",
+   "merille",
+   "semillon",
+   "baroque",
+   "cabernet-franc",
+   "meslier-saint-francois",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "piquepoul-noir",
+   "semebat",
+   "barbaroux",
+   "marselan",
+   "marsanne",
+   "melon",
+   "biancu-gentile",
+   "meslier-petit",
+   "egiodola",
+   "servanin",
+   "verdot-petit",
+   "graciano",
+   "blanc-dame",
+   "ekigaina",
+   "elbling-weiss",
+   "montils",
+   "monerac",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mauzac-blanc",
+   "mondeuse-blanche",
+   "mollard",
+   "pinot-blanc",
+   "molette",
+   "etraire-de-la-dui",
+   "verdesse",
+   "brun-argente",
+   "milgranet",
+   "pinot-meunier",
+   "pineau-d-aunis",
+   "caladoc",
+   "veltliner-fruehrot",
+   "auxerrois",
+   "tempranillo-tinto",
+   "calitor-noir",
+   "poulsard-noir",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "aubin-vert",
+   "aubin-blanc",
+   "viura",
+   "mauzac-rose",
+   "prunelard",
+   "parraleta",
+   "liliorila",
+   "arrufiac",
+   "carignan-noir",
+   "manseng-noir",
+   "select",
+   "mancin",
+   "portan",
+   "raffiat-de-moncade",
+   "alvarinho",
+   "aspiran-noir",
+   "aspiran-gris",
+   "aspiran-blanc",
+   "negret-de-banhars",
+   "gamaret",
+   "furmint",
+   "corbeau",
+   "brun-fourca",
+   "arbois-blanc",
+   "braquet-noir",
+   "gamay-teinturier-freaux",
+   "tressot-noir",
+   "camaralet",
+   "malingre-precoce",
+   "palomino-fino",
+   "bukettrebe",
+   "alvarega",
+   "beclan-petit",
+   "planta-fina",
+   "honigler",
+   "bachet-noir"
+  ],
+  "unresolved": [
+   {
+    "name": "Muscat Cendré",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Muresconu",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Noir Fleurien",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Pagadebiti",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Riminèse",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Rosé du Var",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Grassen",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Lival",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Picardan",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Durif",
+    "why": "ambiguous"
+   },
+   {
+    "name": "Bouze",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1105",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1105_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1105",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1105_sd0.txt."
+  },
+  "spec_names": {
+   "arbois-blanc": "Orbois",
+   "braquet-noir": "Brachet",
+   "gamay-teinturier-freaux": "Gamay Freaux",
+   "tressot-noir": "Tressot",
+   "camaralet": "Camaralet de Lasseube",
+   "malingre-precoce": "Precoce de Malingre",
+   "palomino-fino": "Listán",
+   "bukettrebe": "Bouquettraube",
+   "calitor-noir": "Bouteillan",
+   "servant": "Gros Vert",
+   "alvarega": "Carcajolo Blanc",
+   "beclan-petit": "Béclan",
+   "planta-fina": "Mayorquin",
+   "fer": "Bequignol",
+   "honigler": "Precoce Bousquet",
+   "bachet-noir": "Bachet"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-perigord.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   0.87357,
+   44.96305
+  ],
+  "bbox": [
+   -0.04178,
+   44.20334,
+   2.21121,
+   45.71457
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR625 Lot, FR611 Dordogne). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1105",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1105_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The IGP Périgord covers still red, rosé and white wines with at least 10.5% actual alcohol. Limits for total alcohol, total acidity, volatile acidity and sulphur dioxide are those of EU law.\n\nReds blend Aquitaine and local grapes. They are supple and round, with tannins that can be a little grainy and give them character. Rosés have a fruity nose and a fresh finish. Dry whites are fruity and light, with good volume and a touch of acidity at the end.\n\n“Vin de Domme” reds are fruity and supple. Those aged in oak are ruby, with fruit, a touch of liquorice and light wood. “Vin de Domme” rosés are deep in colour, with a very expressive nose of red fruit.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Périgord » est réservée aux vins tranquilles, rouges, rosés et blancs. Les vins tranquilles bénéficiant de l’indication géographique protégée « Périgord » présentent un titre alcoométrique volumique acquis minimum de 10,5% vol. Les teneurs (minimum ou maximum) en acidité totale, anhydride sulfureux total en acidité volatile, le titre alcoométrique volumique total, sont fixés par la règlementation communautaire. Caractéristiques organoleptiques De la complémentarité des cépages aquitains et locaux, les vins rouges tirent souplesse et rondeur avec des tanins parfois un peu granuleux ce qui leur confère un certain caractère. Les vins rosés présentent pour leur part des nez fruités avec une belle fraîcheur en finale. Les vins blancs secs sont aussi fruités, légers en bouche mais avec un beau volume et une pointe d’acidité en finale. Les vins rouges bénéficiant de la mention « Vin de Domme » sont des vins fruités et souples. Les vins élevés en fûts de chêne présentent une couleur rouge rubis aux arômes fruités et marqués par une touche réglissée et légèrement boisée. Les vins rosés bénéficiant de la mention « Vin de Domme », d’une couleur soutenue présentent un nez très expressif avec des notes de fruits rouges. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1105",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1105_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Périgord is the Dordogne, in the south-west of France, between the worn Massif Central and the wide Aquitaine basin. The Isle, the Vézère and other rivers cross it from north-east to south-west.\n\nThe climate is a weakened oceanic one, with wider swings over the year and less rain than on the coast. It grows cooler and wetter towards the north-east as the land rises. Spring is usually wetter than winter, and winds are mostly from the west.\n\nThe country around Domme is a dry limestone plateau full of caves and sinkholes, cut by the deep valley of the Céou. Holm oak and juniper scrub covers the bare rock. Crops grow on the plateaus and rounded tops where the limestone has worn into soil, and the vines take the well-exposed, airy ones.\n\nMaps of the 18th century show vines all along the Dordogne, with two centres around Bergerac and Domme. Today the vineyard is mostly around Bergerac and in the canton of Domme, which is seeing a revival.",
+   "original": "Informations détaillées sur la zone géographique: Le Périgord, que l’on assimile au département de la Dordogne, se situe au sud-ouest de la France. C’est un pays de transition entre le massif central érodé, et le vaste bassin sédimentaire aquitain. Il est traversé du nord-est au sud-ouest par un réseau hydrographique composé entre autres de l’Isle, de la Vézère et de leurs affluents mais surtout au sud du département de la Dordogne. Le Périgord bénéficie pleinement des influences atlantiques tant au niveau des températures que de la pluviométrie. Le gradient de température diminue du sud-ouest vers le nord-est au fur et à mesure que l’altitude s’élève. Pour la pluviométrie, c’est le phénomène inverse. Le climat est un climat océanique dégradé avec une amplitude thermique annuelle plus marquée et des précipitations moins abondantes que sur le littoral aquitain. Le printemps est généralement plus humide que l’hiver et les vents dominants sont de secteur ouest. Géomorphologiquement, la zone de production est un causse aride avec de nombreux phénomènes karstiques (grottes, gouffres, dolines, pertes et résurgences) traversée par la vallée très encaissée du Céou. Le paysage est très tranché avec quelques zones de céréaliculture dans les fonds de vallon, des versants abrupts et des bords de plateau où le calcaire affleure et où ne pousse qu’une végétation de taillis de chênes verts et de genévriers. Les zones de culture se trouvent sur les parties sommitales des plateaux et des croupes lorsque le calcaire a suffisamment été érodé pour porter un sol. Si la forêt est dominante dans les zones calcaires incultes, l’agriculture est présente sur les altérites avec un peu de céréale, de l’élevage ovin, mais aussi des noyers et une production de fraises dans le secteur de Nabirat et quelques cultures de tabac dans la vallée de la Dordogne. La vigne trouve tout naturellement sa place sur les plateaux calcaires bien exposés et bien aérés. Les cartographes du XVIIIème siècle (Belleyme en particulier) montrent que le vignoble se situait tout le long de la vallée de la Dordogne avec deux pôles importants autour de Bergerac et de Domme et en écharpe au nord-est du département au pied des premiers contreforts du massif central à la limite des schistes et des calcaires. Aujourd’hui le vignoble se concentre en Bergeracois et sur le canton de Domme qui connaît un certain renouveau. Pour le canton de Domme, l’anticlinal de Campagnac-les-Quercy constitue une pointe qui est venue s’insérer dans les calcaires crétacés. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1105",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1105_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Muscat Cendré",
+     "Noir Fleurien",
+     "Rosé du Var",
+     "Grassen",
+     "Lival",
+     "Bouze"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Muresconu",
+     "Pagadebiti",
+     "Riminèse",
+     "Picardan",
+     "Durif"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles, rouges, rosés et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1105",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

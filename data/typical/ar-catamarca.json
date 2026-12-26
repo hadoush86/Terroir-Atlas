@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "province",
+  "names": [
+   "Catamarca"
+  ],
+  "label": "the province of Catamarca"
+ },
+ "year": 2025,
+ "total_ha": 2110,
+ "grapes": [
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 39.1,
+   "ha": 825,
+   "id": "cereza"
+  },
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 17.1,
+   "ha": 360,
+   "id": "cot"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 13.9,
+   "ha": 293,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 9.9,
+   "ha": 210,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 6.3,
+   "ha": 132,
+   "id": "syrah"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 4.8,
+   "ha": 101,
+   "id": "corbeau"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 2.6,
+   "ha": 55,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Dattier De Beyrouth",
+   "colour": "white",
+   "pct": 1.4,
+   "ha": 29,
+   "id": "afus-ali"
+  }
+ ],
+ "other_pct": 4.9,
+ "colours": {
+  "red": 48.0,
+  "pink": 39.4,
+  "white": 12.7
+ },
+ "note": "Share of vineyard area by variety in the province of Catamarca, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 11% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-catamarca"
+}

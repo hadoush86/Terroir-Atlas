@@ -1,0 +1,191 @@
+{
+ "id": "gr-retsina-spaton",
+ "name": {
+  "local": "Ρετσίνα Σπάτων",
+  "translit": "Retsina Spaton"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1594",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1594 — Ρετσίνα Σπάτων",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7462"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-retsina-spaton.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   23.917,
+   37.967
+  ],
+  "bbox": [
+   23.81706,
+   37.87885,
+   24.02294,
+   38.04115
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR30 Attiki). The demarcated area lies within them and can be smaller. The pin stands on Spata, the town the wine is named after.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Spata",
+    "title": "Spata",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1594",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1594_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry white and rosé wines.\n\nDry white: 10% to 13.5% alcohol and up to 4 g/L of sugar. Dry rosé: 10% to 13.5% alcohol and up to 4 g/L of sugar.\n\nTotal acidity is at least 4.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 mg/L.\n\nThe white is light to deep yellow, often with gold and amber glints. The nose is pleasant and complex, led by pine resin. The taste is rich, full and intense, with resin again, medium acidity and a long, strong finish.",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Αποκτημένος αλκοολικός τίτλος : min 10.0 -max 13.5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 4.0 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 4.5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L Οργανοληπτικά χαρακτηριστικά: Χρώμα κίτρινο από ελαφρό έως έντονο, συχνά με ανταύγειες χρυσές και κεχριμπαρένιες. Μύτη ευχάριστη και σύνθετη, όπου δεσπόζει το χαρακτηριστικά άρωμα της ρητίνης( άρωμα πεύκου). Στόμα πλούσιο, γεμάτο, έντονο που προβάλλεται το άρωμα της ρητίνης, οξύτητα μέτρια και μακρά έντονη επίγευση. Οίνος Ερυθρωπός ξηρός Αναλυτικά χαρακτηριστικά: -Αποκτημένος αλκοολικός τίτλος : min 10.0 -max 13.5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 4.0 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 4.5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1,08 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1,08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L Οργανοληπτικά χαρακτηριστικά: Χρώμα ανοιχτό κόκκινο τριανταφυλλί με πορτοκαλί ανταύγειες. Μύτη ευχάριστη και σύνθετη, όπου δεσπόζει το χαρακτηριστικά άρωμα της ρητίνης( άρωμα πεύκου). Στόμα πλούσιο, γεμάτο, έντονο που προβάλλεται το άρωμα της ρητίνης, οξύτητα μέτρια και μακρά έντονη επίγευση.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1594",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1594_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The land is low and gently rolling, with vines up to 200 m, mostly on slopes close to the sea. Soils are the pale marls of Attica, with red earth in places, of medium texture and neutral, with more calcium carbonate here and there.\n\nThe climate is Mediterranean, hot and dry, with mild winters. The summer mean is 29.4°C, and in winter it does not often fall below 0°C.\n\nA study of ancient pots from Crete and mainland Greece by Dr Martlew, with Dr Tzedakis, found that the Minoans were already making wine with resin by 1700 BC. Clay jars of 2200-2700 BC, found east of Myrtos in southern Crete, had also held resined wine.\n\nBefore airtight glass bottles, wine soon spoiled in contact with air, so jars were sealed with pine resin, which slowly gave the wine its scent. Later the resin was added to the must itself, for its aroma and to help the wine keep. Retsina is made only in Greece.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Σε έρευνα της Δρ. Martlew σε οργανικά υπολείμματα σκευών στην Κρήτη και την Hπειρωτική Ελλάδα, που εκτέθηκαν στο Εθνικό Αρχαιολογικό Μουσείο σε συνεργασία με το Δρ. Τζεδάκη, οι Μινωίτες καλλιεργούσαν σταφύλια και τα πατούσαν παράγοντας κρασί με ρητίνη ήδη από το 1700 π.Χ. Επιπλέον σε αρχαιολογικές έρευνες που έγιναν ανατολικά του οικισμού Μύρτου, στη Νότια Κρήτη, ήρθαν στο φως πήλινα δοχεία (2200-2700 π.Χ), που εξαιρετικά ακριβείς επιστημονικές αναλύσεις έδειξαν ότι σ’ αυτά είχε αποθηκευτεί κρασί με ρετσίνι. Η παραγωγή ρετσίνας γινόταν από την αρχαιότητα όταν η προσθήκη ρητίνης (ρετσινιού) αποσκοπούσε στην καλύτερη συντήρηση του κρασιού, και όχι μόνο στην προσθήκη αρώματος. Η μοναδική γεύση της λέγεται ότι έχει προέλθει από την πρακτική της σφράγισης των αμφορέων, με ρετσίνι από πεύκα κατά τους αρχαίους χρόνους. Πριν από την εφεύρεση των στεγανών μπουκαλιών γυαλιού, το οξυγόνο αλλοίωνε τα κρασιά πολύ γρήγορα. Για να στεγανοποιήσουν το στόμιο, οι αρχαίοι εφεύραν την χρήση της ρετσίνας πεύκου, η οποία συγχρόνως εμπλούτιζε με την πάροδο του χρόνου το κρασί με το χαρακτηριστικό της άρωμα. Αργότερα εφευρέθηκε και η πρακτική της προσθήκης της ρετσίνας στο μούστο για τον αρωματισμό και τη γεύση του κρασιού και την καλύτερη συντήρησή του. Σήμερα η Ρετσίνα αποτελεί ένα δημοφιλές ελληνικούς κρασί που παρασκευάζεται αποκλειστικά στην Ελλάδα. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Πρόκειται για πεδινή αμπελουργική ζώνη με ομαλό λοφόδες ανάγλυφο, με τα αμπέλια να φτάνουν ως και το υψόμετρο των 200 μέτρων. Οι περισσότεροι αμπελώνες της περιοχής εκτείνονται σε πλαγιές σε μικρή απόσταση από την θάλασσα. Τα εδάφη των αμπελώνων είναι ανοικτόχρωμες μάργες της Αττικής αλλά και τοπικά κοκκινοχώματα μέσης μηχανικής σύστασης (SL, SCL) με ουδέτερο pH και τοπικά με αυξημένο ανθρακικό ασβέστιο. Με βάση τα μετεωρολογικά στοιχεία της ΕΜΥ, το κλίμα της περιοχής χαρακτηρίζεται ως Μεσογειακό ξηροθερμικό με ήπιους χειμώνες. ο Η μέση θερμοκρασία τους καλοκαιρινούς μήνες είναι 29,4 C ενώ τους χειμερινούς o μήνες δεν κατεβαίνει συχνά κάτω από τους 0 C . …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1594",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1594_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "roditis",
+   "savvatiano"
+  ],
+  "unresolved": [],
+  "spec_names": {
+   "roditis": "Roditis",
+   "savvatiano": "Savatiano"
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1594",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1594_sd0.txt."
+   }
+  ],
+  "principal": [
+   "roditis",
+   "savvatiano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1594",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-15",
+   "tier": "official",
+   "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1594_sd0.txt."
+  },
+  "note": "Every variety the single document names in its grape section, with its main varieties shown first."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Ρετσίνα νεαρή / Ρετσίνα Φρέσκια"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος λευκός ξηρός | Οίνος Ερυθρωπός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11103",
+   "title": "Single document PGI-GR-A1594",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

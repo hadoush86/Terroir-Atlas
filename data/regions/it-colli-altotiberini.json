@@ -1,0 +1,254 @@
+{
+ "id": "it-colli-altotiberini",
+ "name": {
+  "local": "Colli Altotiberini"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0838",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0838 — Colli Altotiberini",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5120"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colli-altotiberini.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.4563,
+   43.30535
+  ],
+  "bbox": [
+   12.02523,
+   42.99343,
+   12.70946,
+   43.61733
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "grechetto-bianco",
+   "grechetto-rosso",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "sangiovese",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Umbria in a minor share, which are not listed here. It names Grechetto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0838",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0838_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "grechetto-bianco": "Grechetto",
+   "grechetto-rosso": "Grechetto Rosso",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "sangiovese": "Prugnolo Gentile",
+   "trebbiano-toscano": "Trebbiano Toscano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "grechetto-bianco",
+   "merlot-noir",
+   "trebbiano-toscano",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "sangiovese",
+   "chardonnay-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0838",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0838_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Cabernet Sauvignon"
+  ],
+  "named_as": {
+   "grechetto-bianco": "Grechetto",
+   "grechetto-rosso": "Grechetto"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica Il vino «Colli Altotiberini» bianco e bianco Superiore devono essere ottenuti dalle uve provenienti da vitigni aventi, nell'ambito aziendale, la seguente composizione ampelografica: Trebbiano Toscano minimo: 50%. 1 Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca, idonei alla coltivazione nella Regione Umbria fino ad un massimo del 50% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. . Il vino «Colli Altotiberini» spumante deve essere ottenuto dalle uve provenienti dai vitigni Grechetto, Chardonnay, Pinot bianco, Pinot nero e Pinot grigio, da soli o congiuntamente, minimo per il 50%. Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca, idonei alla coltivazione nella Regione Umbria fino ad un massimo del 50% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. I vini «Colli Altotiberini» rosso, rosso riserva, rosato e novello debbono essere ottenuti dalle uve provenienti dai vigneti aventi nell'ambito aziendale la seguente composizione ampelografica: Sangiovese minimo: 50%. Possono concorrere alla produzione di detto vino altri vitigni a bacca nera, idonei alla coltivazione nella Regione Umbria fino ad un massimo del 50% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. Per i vini con riferimento al nome dei vitigni, questi debbono essere ottenuti da vigneti in cui il vitigno, nell'ambito aziendale, sia rappresentato minimo per l'85%. Possono concorrere alla produzione di detti vini altri vitigni nel rispetto delle tipologie a bacca bianca e nera, idonei alla coltivazione nella Regione Umbria e presenti nei vigneti in ambito aziendale nella misura massima del 15%.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 2500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The whites, also with a named grape, are straw yellow, light to deep. The nose is characteristic and pleasant, and the taste dry, pleasant and harmonious. There are 5 types: 3 basic ones, the sparkling wine and the Superiore. They centre on the local Trebbiano Toscano and Grechetto, which give the wine its colour and taste. Total alcohol is at least 10.5%, dry extract without sugar at least 15 g/L and total acidity at least 5 g/L.\n\nThe reds, also with a named grape, are bright ruby with a purple rim, fading to garnet in older wines. The nose is winy, characteristic and scented. The taste is dry, full-bodied, harmonious, intense and lasting, with good acidity.",
+   "original": "Vino Bianco anche con specificazione di vitigno Breve descrizione testuale colore: giallo paglierino più o meno intenso; odore: caratteristico, gradevole; sapore: asciutto, gradevole, armonico. I vini bianchi sono costituiti da 5 differenti tipologie (3 “di base” oltre lo spumante ed il Superiore) e sono incentrati sull’ uso delle uve autoctone Trebbiano Toscano e Grechetto che conferiscono al vino un caratteristico colore e sapore. Titolo alcolometrico volumico totale minimo: 10,50%. Estratto non riduttore minimo: 15,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino Rosso anche con specificazione di vitigno Breve descrizione testuale colore: rosso rubino sgargiante con unghia purpurea, che sfuma verso il rosso granato nei vini più invecchiati; odore: vinoso, caratteristico, profumato; sapore: asciutto, corposo, armonico, intenso e persistente con un buon tenore di acidità. In particolare si riscontr un buon tenore di acidità, il colore è rosso rubino sgargiante con unghia purpurea, che sfuma verso il rosso granato nei vini più invecchiati. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0838",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0838_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Gentle slopes of under 5% on river deposits of various ages alternate with steeper land that easily reaches 30%. Vines grow above the valley floors, which are excluded, and up to 550 m. Slope and exposure vary. Average rainfall is 800 to 950 mm a year.\n\nVines have grown here since Roman times. A local tradition thousands of years old shaped its own methods, which are now part of the production rules: the choice of grapes, the training of the vines, their spacing and the pruning.\n\nQuality sparkling wine is more recent and dates from the first half of the 20th century. It uses local and international grapes, such as Chardonnay, Pinot Bianco, Pinot Grigio, Pinot Nero and Grechetto, alone, together or blended with other permitted grapes.",
+   "original": "DOC \"Colli Altotiberini\" A superfici dolcemente inclinate (meno del 5%) su depositi alluvionali di varia età, si alternano aree più acclivi con pendenze che raggiungono facilmente il 30%. L’altitudine dell’ area vitata è compresa tra i fondovalle che sono esclusi e i 550 m s.l.m., con pendenza ed esposizioni variabili. Le precipitazioni medie annue oscillano tra gli 800 – 950 mm. La presenza della viticoltura risale all’epoca romana. Una tradizione millenaria locale che ha generato aspetti tecnico produttivi originali che costituiscono parte integrante del vigente disciplinare di produzione: la base ampelografica dei vigneti, le forme di allevamento, i sesti d’impianto e i sistemi di potatura. DOC \"Colli Altotiberini\" spumante A superfici dolcemente inclinate (meno del 5%) su depositi alluvionali di varia età, si alternano aree più acclivi con pendenze che raggiungono facilmente il 30%. L’altitudine dell’ area vitata è compresa tra i fondovalle che sono esclusi e i 550 m s.l.m., con pendenza ed esposizioni variabili. Le precipitazioni medie annue oscillano tra gli 800 – 950 mm.. La tradizione dei vini spumanti di qualità è più recente e risale alla prima metà del XX° secolo utilizzando e valorizzando vitigni locali ed internazionali come lo Chardonnay, il Pinot bianco, il Pinot grigio, il Pinot nero, e il Grechetto da soli, congiuntamente o in assemblaggio con altri vitigni autorizzati.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0838",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0838_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Cabernet Sauvignon"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Colli Altotiberini Novello"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1981-06-11; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Colli Altotiberini Cabernet Sauvignon: Cabernet Sauvignon"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

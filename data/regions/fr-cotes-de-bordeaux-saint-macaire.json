@@ -1,0 +1,188 @@
+{
+ "id": "fr-cotes-de-bordeaux-saint-macaire",
+ "name": {
+  "local": "Côtes de Bordeaux-Saint-Macaire"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0707",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin de triees successives, Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0707 — Côtes de Bordeaux-Saint-Macaire",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1612"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-de-bordeaux-saint-macaire.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.14128,
+   44.64293
+  ],
+  "bbox": [
+   -0.2358,
+   44.56234,
+   -0.10741,
+   44.65501
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "muscadelle",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "semillon"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-FR-A0707",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0707_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "muscadelle": "Muscadelle",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris",
+   "semillon": "Semillon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "semillon",
+   "sauvignon-gris",
+   "sauvignon-blanc",
+   "muscadelle"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0707",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0707_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0,
+   "min_planting_density_vines_ha": 4500.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Côtes de Bordeaux-Saint-Macaire covers dry and semi-sweet white wines. Dry wines have at least 11% natural alcohol and less than 4 g/L of sugar (glucose and fructose), and total alcohol is at most 13.5% if the must is enriched. Volatile acidity is at most 13.26 milliequivalents per litre and total sulphur dioxide at most 200 mg/L.\n\nSemi-sweet wines have at least 13.5% natural alcohol and 34 to 45 g/L of sugar.\n\nSémillon often gives delicate white flowers and white fruit and a full, soft palate. It is often joined by Sauvignon Blanc, Sauvignon Gris and Muscadelle, which bring fruit and freshness.",
+   "original": "Vins blancs secs Description textuelle concise Le cépage sémillon B présente fréquemment des arômes délicats de fleurs et fruits blancs suivis d’une bouche ample et douce. Il est souvent accompagné des cépages sauvignon B, sauvignon gris G et muscadelle B, qui apportent des notes fruitées et de la fraîcheur. TAVNM11%.teneur en sucres fermentescibles inférieure à 4g/l.Les vins ne dépassent pas, après enrichissement, le TAVTde 13,5 %. [table of figures left out] Vins blancs moelleux Description textuelle concise Le cépage sémillon B présente fréquemment des arômes délicats de fleurs et fruits blancs suivis d’une bouche ample et douce. Il est souvent accompagné des cépages sauvignon B, sauvignon gris G et muscadelle B, qui apportent des notes fruitées et de la fraîcheur. TAVNM 13,5%. teneur en sucres fermentescibles comprise entre 34 et 45 g/l. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0707",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0707_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The plots on the south-facing slopes have sandy clay with beds of gravel, on soft sandstone and clay called the molasse de l'Agenais. They suit white grapes especially well.\n\nThe wines are known for their softness, roundness or aroma, and they come from fully ripe grapes. Growers prune the vines to limit the crop on each one, plant them closely enough, and cap the crop of each plot before the grapes overripen. Yields are also set by the kind of wine, dry, semi-sweet or sweet. The more sugar the wine has, the lower the yield.",
+   "original": "Les parcelles des coteaux sud, constituées de sols sablo-argileux et de lits de graviers sur la molasse de l’Agenais, se prêtent particulièrement à l’expression des cépages blancs. Les vins, caractérisés par leur moelleux, leur rondeur ou leur expression aromatique, sont obtenus à partir de raisins à bonne maturité. Pour ce faire, les vignes sont taillées de manière à limiter la charge des pieds ; la densité de plantation est suffisante et la charge maximale à la parcelle est limitée avant sur-maturation. Le rendement est également maîtrisé en fonction du type de produit élaboré (vins blancs secs, moelleux ou liquoreux) et d’autant plus faible que la richesse en sucre du produit est élevée.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0707",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0707_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

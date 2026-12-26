@@ -1,0 +1,284 @@
+{
+ "id": "gr-kriti",
+ "name": {
+  "local": "Κρήτη",
+  "translit": "Kriti",
+  "alt": [
+   "Crete"
+  ]
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1605",
+  "status": "registered",
+  "year_created": {
+   "value": 1989,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11872",
+     "title": "Technical file PGI-GR-A1605 (Crete)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.winesofcrete.gr/en/crete/pgi-crete/",
+     "title": "P.G.I. Crete",
+     "publisher": "Wines of Crete (Winemakers’ Network of Crete)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Ministerial decision of 1 September 1989."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1605 — Κρήτη",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7541"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "assyrtiko",
+   "athiri-lefko-kotinis",
+   "cabernet-sauvignon",
+   "carignan-noir",
+   "chardonnay-blanc",
+   "garnacha-tinta",
+   "kotsifali",
+   "liatiko",
+   "malvasia-di-candia-aromatica",
+   "mandilaria",
+   "merlot-noir",
+   "monastrell",
+   "muscat-a-petits-grains-blancs",
+   "sauvignon-blanc",
+   "silvaner-gruen",
+   "syrah",
+   "trebbiano-toscano",
+   "vidiano",
+   "vilana",
+   "viognier",
+   "viura"
+  ],
+  "unresolved": [
+   {
+    "name": "Kotsifoliatiko",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Ladikino",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Dafni",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Plyto",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Romeiko",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the rule book permits. It names two of them, Assyrtiko and Cabernet Sauvignon, as main grapes.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11872",
+    "title": "Technical file PGI-GR-A1605 (Crete)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1605",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1605_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1605",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1605_sd0.txt."
+  },
+  "spec_names": {
+   "viognier": "Viogner",
+   "garnacha-tinta": "Grenache Rouge",
+   "athiri-lefko-kotinis": "Thrapsathiri",
+   "assyrtiko": "Assyrtiko",
+   "cabernet-sauvignon": "Cabernet Sauvignon"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-kriti.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   24.47259,
+   35.30376
+  ],
+  "bbox": [
+   23.52031,
+   34.80264,
+   26.34832,
+   35.6907
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR43 Kriti). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1605",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1605_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Crete makes white, red and rosé wine from dry to sweet, plus fortified wine and wine from sun-dried grapes. A dry white needs at least 10.5% vol of alcohol, a dry rosé 11% and a dry red 11.5%.\n\nWhites are bright and pale yellow, with lively scents of flowers and citrus and a fresh, fruity taste. Reds are bright purple-red and smell of sweet spice, plum and redcurrant; they feel round and lively. Rosés smell of rose, strawberry, pomegranate and cherry.\n\nFortified wines have 15 to 22% vol and smell of dried fruit. Wine from sun-dried grapes is deep red with brown glints, sweet and full, with at least 10% vol.",
+   "original": "1. Οίνος λευκός ξηρός - Ελάχιστος αποκτημένος αλκοολικός τίτλος: 10.5% Vol. […] Λευκοκίτρινο λαμπερό χρώμα. Ντελικάτα και ζωηρά αρώματα λουλουδιών με νότες εσπεριδοειδών […]. Στόμα με φρουτώδη φρεσκάδα και ευχάριστη δροσιά. 1. Οίνος Ερυθρός ξηρός - Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.5 % Vol. […] Λαμπερό πορφυρό χρώμα. Αρώματα γλυκών μπαχαρικών, δαμάσκηνου και φραγκοστάφυλου. […] 1. Οίνος Ερυθρωπός ξηρός - Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0 % Vol. […] Λαμπερό ροζέ χρώμα. Ελκυστικές ευωδίες τριαντάφυλλου συνδυασμένες με αρώματα φράουλας, ροδιού, κερασιού και νύξεις μπανάνας. […] Οίνοι λικέρ: Aποκτημένος αλκοολικός τίτλος: 15.0 – 22,0 % Vol. […] Οίνος Λιαστός: Βαθύ ερυθρό χρώμα με καφέ ανταύγειες. […] Ισορροπημένη γεύση, γλυκιά, με γεμάτο στόμα και αρωματική επίγευση με διάρκεια.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11872",
+     "title": "Technical file PGI-GR-A1605 (Crete)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Most vineyards lie on the north side of the island, where sea winds from the north and north-east cool them. They stand on plains and high plateaus, up to 1,000 metres. Most vines now grow in rows, but many old bush vines remain.\n\nThree mountain ranges, the White Mountains, Ida and Dikti, cross Crete from west to east. They form large plateaus and gorges, and with them an endless variety of vineyard sites.\n\nThe climate is very hot and dry. The sun shines on 70% of the days in a year, and less than 50 mm of rain falls in summer. The seas to the north and south soften the heat, and so does height.\n\nHot, sunny weather at the end of summer is ideal for drying grapes. Fortified wines and wines from sun-dried grapes make up 10–15% of the island’s output.",
+   "original": "Οι αμπελώνες στην Κρήτη εντοπίζονται κυρίως στη βόρεια πλευρά, η οποία δέχεται την ευνοϊκή επίδραση των βόρειων-βορειοανατολικών θαλασσινών ανέμων. Έτσι συγκεντρώνονται κυρίως σε πεδινές εκτάσεις και οροπέδια, σε υψόμετρο έως και 1.000μ. και είναι πλέον διαμορφωμένοι σε γραμμικά σχήματα, αν και διατηρούνται ακόμη πολλά παραδοσιακά κύπελλα. Οι οροσειρές των Λευκών Ορέων, της Ίδης και της Δίκτυς, με πολλές δεκάδες κορυφές, διατρέχουν την Κρήτη, από δύση προς ανατολή, σχηματίζοντας μεγάλα οροπέδια και χαράδρες και δημιουργώντας μια ατελείωτη ποικιλομορφία από αμπελοτόπια. Το ιδιαίτερα ξηροθερμικό κλίμα της Κρήτης, με την ηλιοφάνεια να καλύπτει το 70% των ημερών του έτους και την ελάχιστη θερινή βροχόπτωση (μικρότερη από 50mm), μετριάζεται από τη γειτνίαση με το Κρητικό πέλαγος στο βορρά και το Λυβικό στο νότο […] και από το υψόμετρο […]. […] Σήμερα η παραγωγή τους αντιπροσωπεύει το 10 – 15% της συνολικής παραγωγής οίνων της περιοχής.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11872",
+     "title": "Technical file PGI-GR-A1605 (Crete)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Kotsifoliatiko",
+     "Ladikino",
+     "Dafni",
+     "Plyto",
+     "Romeiko"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Οίνος λικέρ",
+     "Οίνος από λιαστά σταφύλια"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Vines have been grown on Crete for about 4,000 years. The oldest known grape press, more than 3,500 years old, was found at Vathypetro. The laws of ancient Gortyn already had rules for vineyards. In Roman times sweet Cretan wine was shipped far and wide: a jar found in Pompeii is marked “excellent Cretan wine” in Latin. Exports peaked under Venice, with over 20,000 barrels a year by 1415, and fell after the Ottoman conquest of 1669.",
+  "key_dates": [
+   {
+    "year": 1415,
+    "event": "More than 20,000 barrels exported each year"
+   },
+   {
+    "year": 1669,
+    "event": "Ottoman conquest; wine exports decline"
+   },
+   {
+    "year": 1989,
+    "event": "Crete becomes a protected regional wine name"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11872",
+    "title": "Technical file PGI-GR-A1605 (Crete)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine",
+   "Liqueur Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "note": "Maximum yields differ by grape. The rule book points to separate ministerial decisions and prints no figures.",
+   "vineyard_practice": "Whatever training is usual in the area."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11872",
+    "title": "Technical file PGI-GR-A1605 (Crete)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

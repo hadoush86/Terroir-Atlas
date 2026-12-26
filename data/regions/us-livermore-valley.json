@@ -1,0 +1,149 @@
+{
+ "id": "us-livermore-valley",
+ "name": {
+  "local": "Livermore Valley",
+  "en": "Livermore Valley"
+ },
+ "country": "US",
+ "parent": "us-central-coast",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.46",
+  "status": "registered",
+  "year_created": {
+   "value": 1982,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.46",
+     "title": "27 CFR § 9.46 Livermore Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 1982-10-01."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "also_within": [
+   "us-san-francisco-bay"
+  ],
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.46",
+   "title": "27 CFR § 9.46 Livermore Valley",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-livermore-valley.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -121.83871,
+   37.70085
+  ],
+  "bbox": [
+   -122.06461,
+   37.52027,
+   -121.61072,
+   37.88167
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The beginning point is on the Clayton map at the peak of Mount Diablo (VABM 3849) where the Mount Diablo Base Line and Mount Diablo Meridian Line intersect, T1S, R1E; (2) From the beginning point proceed southeast in a straight line for approximately 14 miles, crossing the Diablo and Tassajara maps, and pass onto the Byron Hot Springs map to the summit of Brushy Peak (elevation 1,702 feet), T1S, R2E; then (3) Continue due south in a straight line approximately 400 feet to the northern boundary of section 13, T2S, R2E; then (4) Proceed due east along the section 13 and section 18 northern boundary lines to the northeast corner of section 18, T2S, R3E; then (5) Continue southeast in a straight line approximately 1.8 miles to BM 720 in section 21, T2S, R3E, on the Altamont map; then (6) Continue south-southeast in a straight line approximately 1 mile to an unnamed, 1,147-foot peak in section 28, T2S, R3E; then (7) Continue south-southwest in a straight line approximately 1.1 miles to the intersection of the eastern boundary of section 32, T2S, R3E, with Interstate 580; then (8) Continue southeast in a straight line approximately 2.7 miles to BM 1602 in Patterson Pass in section 10, T3S, R3E; then (9) Continue south-southeast in a straight line approximately 2.8 miles to BM 1600, adjacent to Tesla Road in section 26, T3S, R3E, on the Midway map; then (10) Continue south in a straight line approximately 4.2 miles, passing onto the Cedar Mtn. map, to BM 1878, 40 feet north of Mines Road, in section 14, T4S, R3E; then (11) Proceed west-southwest in a straight line approximately 4.2 miles, passing onto the Mendenhall Springs map, to the southeast corner of section 19, T4S, R3E; then (12) Continue west along the southern boundaries of section 19, T4S, R3E, and section 24, T4S, R2E, to the southwest corner of section 24; then (13) Proceed north along the western boundary of section 24, T4S, R2E, to the southeast corner of section 14, T4S, R2E; then (14) Continue west along the southern boundary of section 14, T4S, R2E, to its southwest corner and then proceed north along the western boundary of section 14 to its intersection with the Hetch Hetchy Aqueduct, T4S, R2E; then (15) Follow the Hetch Hetchy Aqueduct west-southwest approximately 4.2 miles to the Aqueduct's intersection with the R1E/R2E range line on the La Costa Valley map, T4S; then (16) Continue southwest in a straight line approximately 3.9 miles, crossing Apperson, Welsh, and Alameda Creeks, to BM 533 in section 10, T5S, R1E; then (17) Proceed due west-northwest in a straight line approximately 1.9 miles, passing onto the Niles map, to the line's intersection with the eastern boundary of section 5 and the Fremont Boundary Line, T5S, R1E; then (18) Continue northwest in a straight line approximately 1.1 miles to an unnamed, 1,291-foot peak in section 32, T4S, R1E; then (19) Continue northwest in a straight line approximately 1.1 miles to an unnamed, 1,058-foot peak in section 30, T4S, R1E; then (20) Continue northwest in a straight line approximately 3.8 miles, passing through BM 161 in section 11, T4S, R1W, until the line intersects Palomares Road, a medium duty road, in section 11; then (21) Follow Palomares Road in a northerly direction for approximately 0.7 miles to the road's intersection with the power transmission line shown in section 11, T4S, R1W; then (22) Proceed northwest along the power transmission line for approximately 6.4 miles, passing through the Dublin map near Walpert Ridge, onto the Hayward map to the point where the power transmission line turns nearly west, approximately 500 feet south of an unnamed, 891-foot, peak, T3S, R2W; then (23) Continue north-northwest in a straight line approximately 1.4 miles to an unnamed, 840-foot peak, T3S, R2W; then (24) Proceed north-northeast in a straight line approximately 3.4 miles, returning to the Dublin map, to the point where the Contra Costa County-Alameda County line turns to the northwest, about 0.4 mile west of Wiedemann Hill (elevation 1,854 feet), section 20, T2S, R1W; then (25) Proceed in a northwesterly direction along the meandering Contra Costa County-Alameda County line for approximately 6.0 miles, passing briefly onto the Hayward, Las Trampas Ridge, and Diablo maps, before returning to the Las Trampas Ridge map and continuing to the point where the Contra Costa County-Alameda County line turns to the west-northwest, section 35, T1S, R2W; then (26) Continue north-northwest in a straight line approximately 2.7 miles to the summit of Las Trampas Peak (elevation 1,827 feet) in section 22, T1S, R2W; then (27) Proceed east-northeast in a straight line approximately 8.8 miles, passing through the Diablo map, and return to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.46",
+     "title": "27 CFR § 9.46 Livermore Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

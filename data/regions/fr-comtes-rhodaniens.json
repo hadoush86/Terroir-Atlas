@@ -1,0 +1,389 @@
+{
+ "id": "fr-comtes-rhodaniens",
+ "name": {
+  "local": "Comtés Rhodaniens"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1230",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1230 — Comtés Rhodaniens",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3041"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "villard-noir",
+   "muscat-a-petits-grains-rouges",
+   "mouyssagues",
+   "persan",
+   "muscadelle",
+   "cot",
+   "mueller-thurgau-weiss",
+   "vermentino",
+   "perdea",
+   "villard-blanc",
+   "bourboulenc",
+   "couderc-noir",
+   "counoise",
+   "monastrell",
+   "negrette",
+   "pascal-blanc",
+   "sangiovese",
+   "viognier",
+   "courbu-petit",
+   "ondenc",
+   "muscat-hamburg",
+   "mourvaison",
+   "muscat-a-petits-grains-roses",
+   "muscat-ottonel",
+   "muscardin",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "chasselas-rose",
+   "sciaccarello",
+   "aramon-blanc",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chasan",
+   "valdiguie",
+   "garnacha-tinta",
+   "alphonse-lavallee",
+   "chambourcin",
+   "chatus",
+   "chenanson",
+   "aligote",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "romorantin",
+   "chasselas-blanc",
+   "rayon-d-or",
+   "teoulier-noir",
+   "segalin",
+   "ravat-blanc",
+   "terret-blanc",
+   "terret-gris",
+   "varousset",
+   "aramon-gris",
+   "terret-noir",
+   "aranel",
+   "tibouren",
+   "aramon-noir",
+   "jurancon-noir",
+   "garnacha-roja",
+   "saint-macaire",
+   "trousseau-noir",
+   "sauvignon-gris",
+   "ganson",
+   "gamay-noir",
+   "sacy",
+   "gamay-teinturier-de-chaudenay",
+   "gewuerztraminer",
+   "rubilande",
+   "saint-pierre-dore",
+   "sauvignon-blanc",
+   "gamay-teinturier-de-bouze",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "savagnin-rose",
+   "clairette-rose",
+   "clarin",
+   "roublot",
+   "gramon",
+   "savagnin-blanc",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "roussanne",
+   "roussette-d-ayze",
+   "colombard",
+   "tourbat",
+   "aleatico",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "merlot-blanc",
+   "semillon",
+   "cabernet-franc",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "piquepoul-noir",
+   "semebat",
+   "barbaroux",
+   "marselan",
+   "marsanne",
+   "plantet",
+   "melon",
+   "biancu-gentile",
+   "meslier-petit",
+   "egiodola",
+   "servanin",
+   "verdot-petit",
+   "graciano",
+   "montils",
+   "monerac",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mondeuse-blanche",
+   "mollard",
+   "pinot-blanc",
+   "verdesse",
+   "brun-argente",
+   "pinot-meunier",
+   "pineau-d-aunis",
+   "caladoc",
+   "veltliner-fruehrot",
+   "tempranillo-tinto",
+   "calitor-noir",
+   "poulsard-noir",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "viura",
+   "mauzac-rose",
+   "prunelard",
+   "garnacha-peluda",
+   "carignan-noir",
+   "select",
+   "portan",
+   "portugieser-blau",
+   "seinoir",
+   "raffiat-de-moncade",
+   "gamaret",
+   "negret-de-banhars",
+   "plant-de-brunel",
+   "aspiran-blanc",
+   "aspiran-gris",
+   "aspiran-noir",
+   "arbois-blanc",
+   "seyval-blanc",
+   "gamay-teinturier-freaux",
+   "tressot-noir",
+   "malingre-precoce",
+   "palomino-fino",
+   "honigler"
+  ],
+  "unresolved": [
+   {
+    "name": "Muscat Cendré",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Muresconu",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Noir Fleurien",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Pagadebiti",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Oberlin",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Valerien",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Riminèse",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Rosé du Var",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Picardan",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1230",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1230_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1230",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1230_sd0.txt."
+  },
+  "spec_names": {
+   "arbois-blanc": "Orbois",
+   "seyval-blanc": "Seyval",
+   "gamay-teinturier-freaux": "Gamay Freaux",
+   "tressot-noir": "Tressot",
+   "malingre-precoce": "Precoce de Malingre",
+   "palomino-fino": "Listán",
+   "honigler": "Precoce Bousquet"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-comtes-rhodaniens.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   5.40993,
+   45.63607
+  ],
+  "bbox": [
+   3.62259,
+   44.11572,
+   7.18558,
+   47.15541
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR718 Haute-Savoie, FR717 Savoie, FR716 Rhône, FR715 Loire, FR714 Isère, FR713 Drôme, FR712 Ardèche, FR711 Ain, FR263 Saône-et-Loire). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1230",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1230_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Comtés Rhodaniens covers red, rosé and white still wines and quality sparkling wines. Still wines have at least 9% actual alcohol. Wines with at least 45 g/L of sugar (glucose and fructose) follow a special limit for volatile acidity, set by ministerial order. All other limits are those of EU law.\n\nThe wines are always fruity, more or less so depending on the grape and the winemaking. Reds are made for a soft frame and ripe, smooth tannins.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Comtés Rhodaniens » est réservée aux vins tranquilles et aux vins mousseux de qualité rouges, rosés et blancs. Les vins tranquilles bénéficiant de l’indication géographique protégée «Comtés Rhodaniens» présentent un titre alcoométrique volumique acquis au moins égal à 9 %. Les vins, dont la teneur en sucres fermentescibles (glucose et fructose) est supérieure ou égale à 45 grammes par litre, présentent à titre dérogatoire une teneur en acidité volatile fixée par arrêté conjoint du ministre chargé de la consommation et du ministre chargé de l’agriculture. Pour les vins tranquilles et vins mousseux de qualité, les teneurs (seuil ou limite) en titre alcoométrique acquis (mousseux seulement), titre alcoométrique total, acidité totale, acidité volatile, anhydride sulfureux total et anhydride carbonique (mousseux seulement) sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins produits sont marqués par des arômes fruités, toujours présents, même si leur intensité et leur nature varient selon les cépages et les technologies utilisées. Pour les vins rouges, les extractions sont conduites pour obtenir des structures douces aux tannins mûrs et suaves. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1230",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1230_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "This regional name was recognised in 1989. It lets growers blend wines from smaller named areas, once a tasting has passed them. It covers 9 departments, though its heart is the Ardèche, the Drôme and the Rhône.\n\nThose small areas made little wine each, from about 1,000 to 15,000 hl, among them Coteaux des Baronnies, Comté de Grignan, Collines Rhodaniennes, Coteaux du Grésivaudan and Urfé. Only the Coteaux de l'Ardèche was large, with 350,000 to 400,000 hl. A shared name helps people recognise the wines.\n\nIn the Ardèche the vines are in the southern half: Bas-Vivarais, the Coiron plateau and the Rhône corridor. The climate is almost Mediterranean, with a mild 3 to 4°C in January. It is windy, with the Mistral, a southern wind and damp west winds. Soils are rich, and vines share them with fruit trees, cereals and livestock. Along the Rhône, vines stand on hills above a thin strip of river plain.",
+   "original": "Informations détaillées sur la zone géographique: La région Rhône Alpes possède une vocation viticole reconnue, partagée entre ses vins d’appellation d’origine contrôlée et sa production revendiquée en indication géographique protégée traditionnellement dénommée « vins de pays ». Au sein de cette région, la production revendiquée en « vins de pays » s’est essentiellement construite sur des productions de petites zones : « Coteaux des Baronnies » (10 à 15 000 hl), « Comté de Grignan » (10 000 hl), « Collines Rhodaniennes » (10 à 15 000 hl), « Coteaux du Grésivaudan » (1 000 hl), « Balmes dauphinoises » (1 000 hl), « Allobrogie » (moins de 10 000 hl), « Urfé » (3 000 hl), « Coteaux de Montélimar » (moins de 3 000 hl) et plus récemment, à partir de la récolte 2006 « Gaules » (1 000 à 4000 hl). La zone « Coteaux de l’Ardèche » (350 à 400 000 hl) demeurant l’exception. De cet éparpillement des volumes produits a émergé l’idée d’un regroupement qui permettrait une meilleure reconnaissance des vins par le consommateur. Le vin de pays régional « Comtés Rhodaniens » reconnu en 1989 permet l’assemblage de vins bénéficiant initialement de l’une des dénominations de petite zone citées plus haut, après qu’un examen organoleptique ait permis d’en valider le niveau qualitatif. Le vin de pays régional « Comtés rhodaniens » a donc une emprise géographique large en s’étendant sur 9 départements, même si le cœur de la zone de production est principalement centré sur l’Ardèche, la Drôme et le Rhône. En Ardèche, les vignobles dédiés aux vins de pays sont installés dans la moitié sud du département selon trois dominantes sectorielles qui sont le Bas Vivarais, le plateau du Coiron et le couloir rhodanien. Le climat y est déjà presque méditerranéen, avec des températures hivernales douces (+3° à +4° C en janvier). La ventosité est marquée, avec le « mistral » venant du nord-est, avec le « vent du midi » soufflant du sud et des vents d'ouest porteurs d’humidité. Le réseau hydrographique y est moins dense (porosité des sols) que dans les sols cristallins. Les sols sont riches et fertiles, la vigne est présente en partage avec arboriculture, céréales, élevage. La rive droite du Rhône offre dans cette partie sud de l’Ardèche un étroit liseré de plaines alluviales, souvent soumis au mistral (vent dominant). Le Rhône y tempère les variations de température et l’influence méditerranéenne se fait sentir. Le vignoble y est installé en coteaux. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1230",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1230_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Muscat Cendré",
+     "Noir Fleurien",
+     "Oberlin",
+     "Valerien",
+     "Rosé du Var"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Muresconu",
+     "Pagadebiti",
+     "Riminèse",
+     "Picardan"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Quality sparkling wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles et aux vins mousseux de qualité rouges, rosés et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1230",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

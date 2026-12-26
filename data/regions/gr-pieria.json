@@ -1,0 +1,191 @@
+{
+ "id": "gr-pieria",
+ "name": {
+  "local": "Πιερία",
+  "translit": "Pieria"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0869",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0869 — Πιερία",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6604"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "syrah",
+   "limniona",
+   "cinsaut",
+   "trebbiano-toscano",
+   "malagouzia",
+   "pamid",
+   "garnacha-tinta"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0869",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0869_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0869",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0869_sd0.txt."
+  },
+  "spec_names": {
+   "pamid": "Pamidi",
+   "garnacha-tinta": "Grenache Rouge"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-pieria.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.39509,
+   40.25957
+  ],
+  "bbox": [
+   22.11498,
+   39.94589,
+   22.67845,
+   40.54876
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR125 Pieria). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0869",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0869_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry, medium sweet and sweet white and red wines; dry, medium dry and medium sweet rosé wine. There are also liqueur white and red wines.\n\nThe white wines must hold at least 11% alcohol. Sugar by style: dry up to 9 g/L; medium dry 4.5 to 17.5 g/L; medium sweet 12.5 to 45 g/L.\n\nThe grapes must give a natural alcohol of at least 10%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0% Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g /l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/ l ): Ελάχιστη 12,5 -Μέγιστη 45 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0869",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0869_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Forest covers the mountains on the borders of Pieria, and many vineyards have been planted in the hills of Olympus and the Pierian range. Old texts say that fine red wine was made here from at least 2500 BC.\n\nAt Kolindros vine growing flourished until the middle of the 20th century, on more than 2000 stremmata, a stremma being a tenth of a hectare. Its own grapes were Kolindrino, Moschostafyla, Xiriki and Eftakilo. Much of the wine was sold in nearby towns, and went to Thessaloniki by road and from the port of Methoni. Pydna and Dion also had large vineyards.\n\nRed and white liqueur wines have been made here for many decades. Winemakers kept some for the family, and it was the special wine of feast days.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Τα όρη στα όρια του Ν. Πιερίας είναι κατάφυτα από δάση. Η αμπελοκαλλιέργεια ήταν ανεπτυγμένη στην περιοχή της Πιερίας από τους αρχαιοτάτους χρόνους όπου, όπως αναφέρουν τα ιστορικά κείμενα, παράγονταν εκλεκτός ερυθρός οίνος τουλάχιστον από το 2500 π.Χ. Στα χρόνια της τουρκοκρατίας σε ημιορεινές περιοχές άνθισε η αμπελοκαλλιέργεια και το εμπόριο του κρασιού περιοχή .Η καλλιέργεια της αμπέλου συνεχίστηκε μέχρι σήμερα. Πολλοί αμπελώνες έχουν δημιουργηθεί σε ημιορεινές περιοχές του Ολύμπου και των Πιερίων. Οι συνεχείς βραβεύσεις των κρασιών της Πιερίας καταδεικνύει το υψηλό δυναμικό της αμπελοκαλλιέργειας στον Νομό. Σύμφωνα με ερευνητές της ιστορίας της Πιερίας κατά τους πρόσφατους χρόνους σε πολλούς νομούς υπήρχε έντονη αμπελουργική δραστηριότητα των κατοίκων. Ο μελετητής και συγγραφέας Αντώνιος Κάνουρας στην υπό έκδοση μελέτη του, αναφέρει πλήθος τοπικών ποικιλιών οι οποίες καλλιεργούνταν σε περιοχές της Πιερίας. Συγκεκριμένα στο Κολινδρό όπου ήκμασε η αμπελοκαλλιέργεια μέχρι τα μέσα του 20ου αιώνα καλλιεργούσαν ξεχωριστές ποικιλίες κρασοστάφυλων όπως το Κολινδρινό (ή Γιαννιτσιώτικο), τα Μοσχοστάφυλα, το Ξιρίκι, το Εφτάκιλο και άλλες περισσότερο διαδεδομένες στο Μακεδονικό αμπελώνα. Σύμφωνα με τον ερευνητή ο αμπελώνας αυτός ξεπερνούσε τα 2000 στρέμματα, εκτός δε από το κρασί παραγόταν και Τσίπουρο. Σημαντικό μέρος της παραγωγής αποτελούσε αντικείμενο εμπορίας προς γειτονικές πόλεις και νομούς, ιδιαίτερα δε προς την Θεσσαλονίκη προς την οποίαν η μεταφορά γινόταν και μέσω του λιμανιού της γειτονικής Μεθώνης. Εκτός από τον Κολινδρό σημαντικοί αμπελώνες υπήρχαν και στη γειτονική Πύδνα και το Δίον. Σε όλες τις προαναφερθείσες κωμοπόλεις (και σε άλλες ακόμα) πρόσφατα έχουν συσταθεί νέοι σύγχρονοι αμπελώνες από έμπειρους αμπελουργούς και οινοποιούς αλλά και από οινοποιητικές επιχειρήσεις με εμπειρία. Αυτή η επιλογή υπογραμμίζει το πολύ σημαντικό φυσικό πλεονέκτημα για την αμπελοκαλλιέργεια της οιναμπέλου που διαθέτει ο Νομός Πιερίας. Α1. Ιστορικός δεσμός για τους οίνους λικέρ Οι ερυθροί και λευκοί οίνοι λικέρ παράγονται παραδοσιακά στη περιοχή αυτή από πολλές δεκαετίες πριν, όταν οι οινοποιοί παρασκεύαζαν εκτός των ξηρών οίνων, και μια ποσότητα οίνου λικέρ για οικογενειακή χρήση. Ήταν ο ξεχωριστός οίνος που συνόδευε τα γιορτινά τραπέζια, τις γιορτές και τα πανηγύρια τους. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0869",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0869_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Οίνος λικέρ"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-08; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Liqueur wine"
+  ],
+  "colours_words": "Οίνος ερυθρός ξηρός, ημίξηρος, ημίγλυκος, γλυκός | Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος και γλυκός | Οίνος Ερυθρωπός ξηρός ημίξηρος και ημίγλυκος",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11787",
+   "title": "Single document PGI-GR-A0869",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

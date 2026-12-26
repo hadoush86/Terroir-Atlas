@@ -1,0 +1,234 @@
+{
+ "id": "it-cori",
+ "name": {
+  "local": "Cori"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0706",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0706 — Cori",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6284"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-cori.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.85476,
+   41.59479
+  ],
+  "bbox": [
+   12.75115,
+   41.47427,
+   12.9871,
+   41.71481
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "bellone",
+   "cesanese-comune",
+   "greco",
+   "malvasia-del-lazio",
+   "montepulciano",
+   "nero-buono-di-cori"
+  ],
+  "unresolved": [
+   {
+    "name": "Greco Bianco",
+    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
+   }
+  ],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lazio in a minor share, which are not listed here. It names Greco without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0706",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0706_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "bellone": "Bellone",
+   "cesanese-comune": "Cesanese Comune",
+   "greco": "Greco",
+   "malvasia-del-lazio": "Malvasia del Lazio",
+   "montepulciano": "Montepulciano",
+   "nero-buono-di-cori": "Nero Buono"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "bellone",
+   "greco",
+   "cesanese-d-affile",
+   "cesanese-comune",
+   "nero-buono-di-cori",
+   "montepulciano",
+   "malvasia-del-lazio"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0706",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0706_sd0.txt."
+  },
+  "named_as": {
+   "greco": "Greco"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata \"Cori\" devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: “Cori” Bianco Bellone minimo 50% Malvasia del Lazio minimo 20% Greco b. minimo 15% possono concorrere altri vitigni a bacca bianca idonei alla coltivazione per la Regione Lazio, sino a un massimo del 15%. “Cori” Rosso Nero Buono minimo 50% Montepulciano minimo 20% 1 Cesanese di Affile e/o Comune minimo 15% possono concorrere altri vitigni a bacca nera idonei alla coltivazione per la Regione Lazio, sino a un massimo del 15%. “Cori” Bellone Bellone minimo 85% possono concorrere altri vitigni a bacca bianca idonei alla coltivazione per la Regione Lazio, sino a un massimo del 15%. “Cori” Nero Buono Nero Buono minimo 85% possono concorrere altri vitigni a bacca nera idonei alla coltivazione per la Regione Lazio, sino a un massimo del 15%.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 105.0,
+   "max_yield_kg_ha": 15000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "prohibited"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The white, also as a named Bellone, is straw yellow, light to deep, with greenish glints in the Bellone. The nose is characteristic and pleasant. The taste is dry, balanced and of good structure, and savoury in the Bellone. Total alcohol is at least 11%, dry extract without sugar at least 16 g/L and total acidity at least 5 g/L.\n\nThe red may be a named Nero Buono, also Riserva. It is ruby with violet glints, turning garnet with age in the Nero Buono. The nose is fragrant, harmonious and fruity, or delicate with hints of forest fruit in the Nero Buono. The taste is dry, soft, harmonious, lasting and of good structure. Total alcohol is at least 11% and dry extract without sugar at least 22 g/L.",
+   "original": "Vino bianco, anche con la specifica del vitigno Bellone Breve descrizione testuale Il vino presenta: Colore: giallo paglierino più o meno intenso, con riflessi verdognoli nella tipologia “Bellone” Odore: caratteristico, gradevole Sapore: secco, equilibrato di buona struttura; sapido nella tipologia “Bellone” Titolo alcolometrico volumico totale minimo: 11% vol. Estratto non riduttore minimo: 16 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino rosso, anche con la specifica del vitigno Nero Buono (anche riserva) Breve descrizione testuale Il vino presenta: Colore: rosso rubino con riflessi violacei, tendente al granato con l'invecchiamento nella tipologia “Nero Buono” Odore: fragrante, armonico, fruttato; delicato, caratteristico del vitigno, con sentori di frutta di bosco nella tipologia “Nero Buono” Sapore: secco, morbido, armonico, buona struttura e persistenza Titolo alcolometrico volumico totale minimo: 11% vol. Estratto non riduttore minimo: 22 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0706",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0706_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is mostly hills at the north-western foot of the Lepini mountains, facing west and south-west. The volcanic soil drains naturally, and the place is airy and bright, very well suited to vines.\n\nWine history here began before the Romans and is set down in the statutes of 1327. The vine has stayed the main crop to this day; the text calls this the main proof of the close link between nature, people and the character of the wines.",
+   "original": "DOC \"Cori\" L’orografia principalmente collinare dell’areale di produzione posto alle pendici nord occidentali dei monti Lepini, e l’esposizione ad ovest e sudovest, concorrono a determinare un ambiente arioso, luminoso che con un suolo vulcanico naturalmente sgrondante dalle acque reflue è particolarmente vocato per la coltivazione dei vigneti. La millenaria storia vitivinicola di epoca preromana, sancita dagli Statuti del 1327, che nel corso dei secoli ha mantenuto il ruolo di coltura principe del territorio fino all’attualità, è la generale e fondamentale prova della stretta connessione ed interazione esistente tra i fattori naturali ed umani e le peculiari caratteristiche dei vini della DOC “Cori”.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0706",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0706_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

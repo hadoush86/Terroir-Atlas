@@ -1,0 +1,256 @@
+{
+ "id": "it-sannio",
+ "name": {
+  "local": "Sannio"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0281",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0281 — Sannio",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4961"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-sannio.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   14.70554,
+   41.24795
+  ],
+  "bbox": [
+   14.35205,
+   40.97509,
+   15.1492,
+   41.48636
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico",
+   "barbera-nera",
+   "coda-di-volpe-bianca",
+   "fiano",
+   "greco",
+   "malvasia-bianca-di-candia",
+   "muscat-a-petits-grains-blancs",
+   "piedirosso",
+   "sangiovese",
+   "sciascinoso",
+   "trebbiano-toscano",
+   "falanghina-flegrea"
+  ],
+  "unresolved": [
+   {
+    "name": "Falanghina",
+    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
+   }
+  ],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Benevento in a minor share, which are not listed here. It names Falanghina, Greco and Moscato without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0281",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0281_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "barbera-nera": "Barbera",
+   "coda-di-volpe-bianca": "Coda di Volpe Bianca",
+   "fiano": "Fiano",
+   "greco": "Greco",
+   "malvasia-bianca-di-candia": "Malvasia Bianca di Candia",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "piedirosso": "Piedirosso",
+   "sangiovese": "Sangiovese",
+   "sciascinoso": "Sciascinoso",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "falanghina-flegrea": "Falanghina"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "barbera-nera",
+   "aglianico",
+   "fiano",
+   "falanghina-flegrea",
+   "trebbiano-toscano",
+   "coda-di-volpe-bianca",
+   "muscat-a-petits-grains-blancs",
+   "malvasia-bianca-di-candia",
+   "sciascinoso",
+   "sangiovese",
+   "piedirosso"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0281",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0281_sd0.txt."
+  },
+  "named_as": {
+   "falanghina-flegrea": "Falanghina",
+   "greco": "Greco",
+   "muscat-a-petits-grains-blancs": "Moscato"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica 2.1) Le denominazioni d'origine controllata di cui all'art. 1 sono riservate ai vini, con o senza specificazione della sottozona, ottenuti da uve provenienti da vigneti aventi, nell’ambito aziendale, la seguente composizione varietale: « Sannio » bianco, bianco frizzante: Trebbiano toscano e Malvasia (bianca di Candia), da soli o congiuntamente, minimo 50%; per la restante parte possono concorrere altri vitigni a bacca bianca idonei alla coltivazione nell’ambito della provincia di Benevento, da soli o congiuntamente fino ad un massimo del 50%, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n° 242 del 14 ottobre 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. «Sannio» rosso, rosso superiore, rosso riserva, rosso frizzante, rosato, rosato frizzante, novello: Sangiovese: min. 50%; per la restante parte possono concorrere altri vitigni a bacca nera idonei alla coltivazione nell’ambito della provincia di Benevento, da soli o congiuntamente fino ad un massimo del 50%, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n° 242 del 14 ottobre 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. 2.2) La denominazione di origine controllata «Sannio» seguita dalla specificazione di vitigno e tipologia, con o senza specificazione della sottozona : Coda di volpe, Coda di volpe Passito, Coda di volpe spumante e spumante di qualità, Fiano, Fiano Passito, Fiano spumante e spumante di qualità, Greco, Greco Passito, Greco spumante e spumante di qualità, Moscato, Moscato Passito, Moscato spumante e spumante di qualità, Aglianico, Aglianico riserva, Aglianico Passito, Aglianico novello, Aglianico spumante e spumante di qualità, Aglianico rosato, Aglianico spumante e spumante di qualità rosato, Barbera, Barbera Passito, Barbera spumante e spumante di qualità, Piedirosso, Piedirosso Passito, Piedirosso spumante e spumante di qualità, Sciascinoso, Sciascinoso Passito, Sciascinoso spumante e spumante di qualità, è riservata ai vini ottenuti da uve provenienti da vigneti composti, nell’ambito aziendale, dal rispettivo vitigno per almeno l’85%; per la restante parte possono concorrere alla produzione di detti vini, da sole o congiuntamente, le uve a bacca di colore analogo provenienti da vitigni idonei alla coltivazione nell’ambito della provincia di Benevento, da soli o congiuntamente fino ad un massimo del 15%. 2.3) «Sannio» Aglianico-Piedirosso e Aglianico-Piedirosso rosato, con o senza specificazione della sottozona: Aglianico e Piedirosso congiuntamente, purché la varietà minoritaria sia presente per almeno il 40 %. 2.4) La denominazione di origine controllata «Sannio», seguita dalla specificazione del vitigno e dalla menzione spumante e spumante di qualità, con o senza specificazione della sottozona, è riservata al vino spumante e spumante di qualità ottenuto, con il metodo della rifermentazione in autoclave. 2.5) La denominazione di origine controllata «Sannio», seguita dalla specificazione del vitigno e dalla menzione spumante di qualità metodo classico, con o senza specificazione della sottozona, è riservata al vino spumante di qualità ottenuto, con il metodo della rifermentazione in bottiglia. 2.6) La denominazione di origine controllata «Sannio», seguita dalla menzione spumante e spumante di qualità, con o senza specificazione della sottozona, è riservata al vino spumante ottenuto, con il metodo di rifermentazione in autoclave da uve provenienti da vigneti composti, nell’ambito aziendale, dai vitigni Aglianico e/o Falanghina, da soli o congiuntamente, minimo 70%; per la restante parte possono concorrere alla produzione di detti vini, da sole o congiuntamente, le uve provenienti da vitigni idonei alla coltivazione nell’ambito della provincia di Benevento, da soli o congiuntamente fino ad un massimo del 30% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. 2.7) La denominazione di origine controllata «Sannio», seguita dalla menzione spumante di qualità metodo classico, con o senza specificazione della sottozona, è riservata al vino spumante ottenuto, con il metodo della rifermentazione in bottiglia, da uve provenienti da vigneti composti, nell’ambito aziendale, dai vitigni Aglianico e/o Falanghina, da soli o congiuntamente, minimo 70%; per la restante parte possono concorrere alla produzione di detti vini, da sole o congiuntamente, le uve a bacca di colore analogo provenienti da vitigni idonei alla coltivazione nell’ambito della provincia di Benevento, da soli o congiuntamente fino ad un massimo del 30% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Aromatic Sparkling Wine",
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 98.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 2500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Sannio Bianco may be still, lightly sparkling, sparkling (also by the classic method), dried-grape or classico, and may name Coda di Volpe, Fiano, Greco or Moscato. It is straw yellow, light to deep, and golden in the dried-grape wines. The foam of the sparkling wines is fine and lasting.\n\nThe nose is fruity and floral, and intense in the dried-grape wines. The taste is dry, fresh and balanced, and sweet in the dried-grape wines. Wines kept in wood may show a slight woody note.\n\nThe minimum total alcohol runs from 10.5% to 16.5%, depending on the wine. The minimum total acidity runs from 4.5 to 5 g/L and the minimum dry extract from 14 to 20 g/L.\n\nThe same wines may name a subzone: Guardia Sanframondi or Guardiolo, Sant’Agata dei Goti, Solopaca, Solopaca Classico or Taburno.",
+   "original": "Sannio Bianco Breve descrizione testuale Nelle categorie e tipologie frizzante, spumante, spumante di qualità,spumante di qualità metodo Classico, passito, classico, anche con la specificazione dei vitigni Coda di Volpe, Fiano, Greco, Moscato. Spuma fine e persistente negli spumanti. Colore giallo paglierino più o meno intenso, dorato nei passiti. Odore fruttato, floreale, intenso nei passiti. Sapore secco, fresco, equilibrato, dolce nei passiti. In relazione alla eventuale conservazione in recipienti di legno il sapore dei vini può rilevare lieve sentore legnoso. Titolo alcolometrico volumico totale minimo da 10,50% vol a 16,50 % vol. Acidità totale minima da 4,5 a 5,0 g/l. Estratto non riduttore minimo da 14 a 20 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Sannio Bianco Breve descrizione testuale Le categorie e tipologie sopra descritte con la specificazione di una delle seguenti sottozone: I. «Guardia Sanframondi o Guardiolo» II. «Sant’Agata dei Goti» III. «Solopaca» IV. «Solopaca Classico» V. «Taburno» Spuma fine e persistente negli spumanti. Colore giallo paglierino più o meno intenso, dorato nei passiti. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0281",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0281_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is hills and mountains, and most vineyards face south and south-east. These conditions favour the vine through all its stages.\n\nMany documents record thousands of years of wine growing in the province of Benevento. The text sees them as proof of the close tie between people, land and grapes. The wines are balanced in all types, and their scents and flavours are typical of the grapes.",
+   "original": "Sannio L’orografia collinare e montuosa del territorio di produzione e l'esposizione prevalente dei vigneti orientati a sud, sud-est, concorrono a determinare un ambiente favorevole all'espletamento di tutte le funzioni vegeto-produttive della pianta. La millenaria storia vitivinicola della provincia di Benevento, attestata da numerosi documenti, è la prova della stretta connessione e interazione esistente tra i fattori umani e le qualità peculiari del territorio e dei vitigni dai quali si ottiene il vino Sannio, che presenta caratteristiche chimico-fisiche equilibrate in tutte le tipologie, mentre al sapore e all'odore si riscontrano aromi prevalenti tipici dei vitigni.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0281",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0281_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Falanghina"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

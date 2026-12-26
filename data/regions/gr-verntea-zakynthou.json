@@ -1,0 +1,227 @@
+{
+ "id": "gr-verntea-zakynthou",
+ "name": {
+  "local": "Βερντέα Ζακύνθου",
+  "translit": "Verntea Zakynthou"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1050",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1050 — Βερντέα Ζακύνθου",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6247"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-a-petits-grains-blancs",
+   "sauvignon-blanc",
+   "chardonnay-blanc",
+   "robola",
+   "lagorthi",
+   "malagouzia",
+   "verdea",
+   "malvasia-bianca-lunga"
+  ],
+  "unresolved": [
+   {
+    "name": "Moschatela",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Mygdali",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Kakotrygis",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Skiadopoulo",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Zakynthino",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Goustolidi",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Chlores",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1050",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1050_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1050",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1050_sd0.txt."
+  },
+  "spec_names": {
+   "verdea": "Vardea",
+   "malvasia-bianca-lunga": "Pavlos"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-verntea-zakynthou.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   20.77901,
+   37.79009
+  ],
+  "bbox": [
+   20.62809,
+   37.64466,
+   20.99261,
+   37.93339
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR221 Zakynthos). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1050",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1050_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry white wine.\n\nDry white: at least 11.5% alcohol and up to 9 g/L of sugar.\n\nThe grapes must give a natural alcohol of at least 11%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 mg/L.\n\nThe wine is bright yellow-green, with intense white-fleshed fruit, flowers and citrus. The taste is full, rich and fruity, with a long finish.",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11,5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 11.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l):200 *όταν η περιεκτικότητα σε σάκχαρα υπερβαίνει τα 4g/l ισχύουν οι προϋποθέσεις του Παραρτήματος XIV του Καν(ΕΚ)607/2009 της Επιτροπής Οργανοληπτικά χαρακτηριστικά: Λαμπερό κιτρινοπράσινο χρώμα. Έντονα αρώματα λευκόσαρκων φρούτων, λουλουδιών καθώς και εσπεριδοειδών. Γεύση γεμάτη, πλούσια, φρουτώδης με μακρά επίγευση.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1050",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1050_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "Verntea is a traditional white from many grapes, made only on Zakynthos. The name may come from the Italian verde, for the green of unripe grapes, or from vera dea, true goddess, meaning a wine of the gods.\n\nThomas Dallam, envoy of Queen Elizabeth of England, wrote about it in 1599. Archduke Ludwig Salvator (1847 to 1915) singled it out among the island's wines as the white of the Zakynthos plain.\n\nThe climate is Mediterranean and humid, with 105 days of rain and 900 mm a year, 70% average humidity and winds of force 5. Soils are sedimentary, with clay, sandstone and marl, 1.5% organic matter and a pH of 7 to 7.5. Vines are not irrigated.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η βερντέα είναι ένα παραδοσιακό λευκό πολυποικιλιακό κρασί που παράγεται αποκλειστικά στην Ζάκυνθο. Η βερντέα οφείλει το όνομά της στην ιταλική λέξη verde που σημαίνεi πράσινο, παραπέμποντας στο πράσινο χρώμα των άγουρων στραφυλιών . Κατά μία άλλη εκδοχή το όνομα βερντέα είναι παραφθορά της ιταλικής έκφρασης vera dea , που σημαίνει αληθινή θεά, θέλοντας έτσι να δηλώσουν ότι πρόκειται για ένα κρασί των θεών. Σαν ονομασία κρασιού εμφανίζεται από πολύ παλιά. Υπάρχουν αναφορές από τον απεσταλμένο της βασίλισσας της Αγγλίας Ελισάβετ της Α' , Τόμας Ντάλαμ ,ήδη από το1599, που γράφει για τη βερντέα. Εκτενής αναφορά γίνεται επίσης από τον αρχιδούκα Λουδοβίκο Σαλβατόρ (1847 -1915) για τα ζακυνθινά κρασιά , με ιδιαίτερη μνεία για τη βερντέα το άσπρο κρασί που προέρχεται από το κάμπο της Ζακύνθου. Η παραδοσιακή βερντέα παραγέται από ενα μεγάλο αριθμό λευκών ζακυνθινών ποικιλιών , πολλές από τις οποίες συναντώνται μόνο στη Ζάκυνθο. Ήταν κρασι ξηρό , υψηλόβαθμο, με έντονη την αίσθηση της μακρόχρονης παραμονής σε δρύινα βαρέλια. Σήμερα, οι βερντέες χωρίς να έχουν χάσει το παραδοσιακό τους χαρακτήρα, εχουν περισσότερο φρουτώδη αρώματα, μεγαλύτερη φρεσκάδα και πικαντικη γεύση. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το αμπέλι και το κρασί είναι άρρηκτα δεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή των ανθρώπων της περιοχής από την αρχαιότητα μέχρι και σήμερα. Ο δεσμός αυτός συνεχίζεται στις ημέρες μας, με την οργάνωση εκδηλώσεων και ημερίδων που προβάλουν το κρασί, αλλά και την πολιτιστική παράδοση του τόπου. Γ. Γεωγραφικό περιβάλλον και γεωγραφική προέλευση. Το κλίμα είναι μεσογειακό με υψηλό ποσοστό υγρασίας μέση μεγίστη ετήσια θερμοκρασία στους 23 βαθμούς και μέση ελάχιστη στους 19 105 μέρες βροχόπτωσης ανά έτος 900 χιλιοστά βροχή και μέση υγρασία 70%. 5 μποφόρ άνεμοι μέσο όρο. Στα εδάφη 1,5%οργανική ουσία, PH 7,-7,5 και έτσι τα εδάφη δεν παρουσιάζουν οξυνιση .ιζηματογενή πετρώματα με άργιλο ψαμμίτες και μαργιες με ξερικές καλλιέργειες. Όλα αυτά συμβάλουν στην ποιότητα του ζακυνθινού κρασιού Ο αμπελώνας της Ζακύνθου αποτελείται κυρίως από άσπρες ποικιλίες σταφυλιών. Οι ποικιλίες αυτές, σε συνδυασμό με τις μοναδικές εδαφό-κλιματολογικές συνθήκες του νησιού, προσφέρουν τα ονομαστά για την ποιότητά τους σε όλη την Ελλάδα, ζακυνθινά κρασιά. Ένας ακόμη λόγος που κάνει τα κρασιά αξεπέραστα είναι το 'πάντρεμα' της πολύχρονης ζακυνθινής παράδοσης με τη σύγχρονητεχνολογία των εγκαταστάσεων του οινοποιείου. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1050",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1050_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Moschatela",
+     "Mygdali",
+     "Kakotrygis",
+     "Skiadopoulo",
+     "Zakynthino",
+     "Goustolidi",
+     "Chlores"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Οίνος λευκός ξηρός: Σκιαδόπουλο"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος λευκός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11031",
+   "title": "Single document PGI-GR-A1050",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

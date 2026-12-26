@@ -1,0 +1,306 @@
+{
+ "id": "es-rueda",
+ "name": {
+  "local": "Rueda"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A0889",
+  "status": "registered",
+  "year_created": {
+   "value": 1980,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://dorueda.com/historia/",
+     "title": "Historia D.O. Rueda (in Spanish)",
+     "publisher": "Consejo Regulador DO Rueda",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://dorueda.com/origen/",
+     "title": "Origen (in Spanish)",
+     "publisher": "Consejo Regulador DO Rueda",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The first rules were approved by an order of 12 January 1980. It was the first denomination of origin in Castilla y León."
+  },
+  "governing_body": "Consejo Regulador de la Denominación de Origen Rueda",
+  "eu_protection_date": "1986-06-13"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A0889 — Rueda",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6442"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wines are pale yellow to amber. They smell of fruit, flowers and herbs, and are fresh, with medium to full body. Those fermented or aged in oak have a deeper colour and a stronger taste, with some tannin.\n\nRosé is strawberry pink to onion-skin, with red fruit. Young reds have violet tints and black or red fruit.\n\nThere are two traditional strong wines. Dorado is golden and rich, with nuts, toast and spice from ageing in contact with air. Pálido is pale and dry, with almonds and bread yeast; it ages under a layer of yeast.\n\nSparkling wines have fine bubbles and flowers or fruit, with light notes of bread and toast.",
+   "original": "Vino Blanco: Fase visual: color amarillo pálido a ámbar con tonos dorados o verdosos. Fase olfativa: Franco. De intensidad media donde predominen aromas primarios a fruta y/o, florales y/o herbáceos. Fase gustativa: Franco, fresco y con cuerpo de intensidad media a alta. […] Dorado: Color amarillo dorado o dorado […] aromas terciarios aportados por la madera, como los tostados y/o, ahumados y/o especiados y/o frutos secos. […] Pálido: Color amarillo pajizo a dorado pálido […] crianza biológica (almendras y/o levadura de pan y/o especiados).",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://dorueda.com/download/pliego-de-condiciones-d-o-p-rueda-2025/?wpdmdl=9419",
+     "title": "Pliego de condiciones de la DOP Rueda, revision 4 (in Spanish)",
+     "publisher": "Consejo Regulador DO Rueda",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Rueda lies on a high plain south of the river Duero, mostly in the south of Valladolid province, with parts of Segovia and Ávila. The land is flat but high, between 700 and 870 metres.\n\nWinters are long and cold, late frosts are common in spring, and summers are hot and dry. Only 400 to 430 mm of rain falls in a year, so the vines must send their roots deep. Warm days and cool nights are the key to the wine: the sun gives the grapes sugar, and the cool nights keep their acidity.\n\nMany of the best-known vineyards stand on stony ground, with rounded quartzite pebbles over reddish sandy clay. The local grape, Verdejo, is well suited to this place.",
+   "original": "La D.O. Rueda se eleva entre 700 y 870 metros sobre el nivel del mar, con tierras llanas pero altas, que soportan inviernos fríos y muy largos, primaveras cortas con heladas tardías y veranos calurosos y secos, sólo alterados por inoportunas tormentas. […] la diferencia de temperaturas entre el día y la noche, es el secreto del equilibrio entre el azúcar que la uva gana con el sol y la acidez que no pierde durante la fresca nocturnidad.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://dorueda.com/download/pliego-de-condiciones-d-o-p-rueda-2025/?wpdmdl=9419",
+     "title": "Pliego de condiciones de la DOP Rueda, revision 4 (in Spanish)",
+     "publisher": "Consejo Regulador DO Rueda",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "alfrocheiro",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "garnacha-blanca",
+   "garnacha-tinta",
+   "gewuerztraminer",
+   "merlot-noir",
+   "muscat-a-petits-grains-blancs",
+   "muscat-of-alexandria",
+   "palomino-fino",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "syrah",
+   "tempranillo-tinto",
+   "verdejo-blanco",
+   "viognier",
+   "viura"
+  ],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://dorueda.com/download/pliego-de-condiciones-d-o-p-rueda-2025/?wpdmdl=9419",
+    "title": "Pliego de condiciones de la DOP Rueda, revision 4 (in Spanish)",
+    "publisher": "Consejo Regulador DO Rueda",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A0889",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29544; text saved as pipeline/raw/specs/PDO-ES-A0889_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "garnacha-tinta": "Garnacha Tinta",
+   "viura": "Macabeo",
+   "merlot-noir": "Merlot",
+   "palomino-fino": "Palomino Fino",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "verdejo-blanco": "Verdejo",
+   "viognier": "Viognier",
+   "riesling-weiss": "Riesling",
+   "garnacha-blanca": "Garnacha Blanca",
+   "muscat-a-petits-grains-blancs": "Moscatel de grano menudo",
+   "muscat-of-alexandria": "Moscatel de Alejandría",
+   "gewuerztraminer": "Gewürztraminer",
+   "alfrocheiro": "Bruñal"
+  },
+  "principal": [
+   "verdejo-blanco",
+   "tempranillo-tinto"
+  ],
+  "note": "The rule book also permits the red grape Cenicienta, which has no page in this atlas yet."
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 86.4,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 1100.0,
+   "irrigation": "allowed",
+   "ageing": [
+    {
+     "term": "Dorado",
+     "rule": "At least 4 years, ageing in contact with air; the last 2 years in oak"
+    },
+    {
+     "term": "Pálido",
+     "rule": "Aged under a layer of yeast; at least the last 3 years in oak"
+    },
+    {
+     "term": "Gran Vino de Rueda",
+     "rule": "Vines more than 30 years old, at most 6,500 kg of grapes per hectare; not on sale before 15 October of the year after the harvest"
+    },
+    {
+     "term": "Vino de … (with a village name)",
+     "rule": "At least 85% of the grapes come from that village"
+    },
+    {
+     "term": "Vino Generoso",
+     "rule": "Dry wine from white grapes, aged on average at least 2 years in oak under a layer of yeast"
+    }
+   ],
+   "note": "The highest yield is for Viura on wires. Verdejo on wires may give 10,000 kg (72 hl) per hectare, bush vines 8,000 kg, and red grapes 7,000 kg. Yields may be 20% higher for grapes grown only for sparkling wine. The density rule is for vineyards planted since 2019."
+  },
+  "sources": [
+   {
+    "url": "https://dorueda.com/download/pliego-de-condiciones-d-o-p-rueda-2025/?wpdmdl=9419",
+    "title": "Pliego de condiciones de la DOP Rueda, revision 4 (in Spanish)",
+    "publisher": "Consejo Regulador DO Rueda",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -4.83991,
+   41.24823
+  ],
+  "bbox": [
+   -5.33,
+   40.96861,
+   -4.39639,
+   41.54861
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 68 municipalities placed from the product specification's list. This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Fermentado en barrica",
+     "Rueda Dorado"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "White wine from the “Land of Medina” was already well known in the 15th century, and its most famous wine was the golden Dorado. Trade moved with the fairs of Medina del Campo, then with the road and the railway to the north. The vine pest phylloxera struck in the 19th century. In the 1970s the winery Marqués de Riscal came to the area to make a white wine of quality and chose the local grape, Verdejo. Rueda became a denomination of origin in 1980.",
+  "key_dates": [
+   {
+    "year": 1494,
+    "event": "First local rules to protect the vineyards"
+   },
+   {
+    "year": 1970,
+    "event": "Marqués de Riscal arrives and chooses Verdejo"
+   },
+   {
+    "year": 1980,
+    "event": "Rueda becomes a denomination of origin"
+   },
+   {
+    "year": 2019,
+    "event": "New rule book; “Gran Vino de Rueda” is created"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://dorueda.com/historia/",
+    "title": "Historia D.O. Rueda (in Spanish)",
+    "publisher": "Consejo Regulador DO Rueda",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://dorueda.com/origen/",
+    "title": "Origen (in Spanish)",
+    "publisher": "Consejo Regulador DO Rueda",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

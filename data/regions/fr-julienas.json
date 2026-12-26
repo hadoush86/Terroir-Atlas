@@ -1,0 +1,223 @@
+{
+ "id": "fr-julienas",
+ "name": {
+  "local": "Juliénas"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A1025",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A1025 — Juliénas",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2841"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-julienas.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.72273,
+   46.23479
+  ],
+  "bbox": [
+   4.67689,
+   46.2267,
+   4.73679,
+   46.25943
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "chardonnay-blanc",
+   "gamay-noir",
+   "melon"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "aligote": "Aligoté",
+   "chardonnay-blanc": "Chardonnay",
+   "gamay-noir": "Gamay",
+   "melon": "Melon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Aligoté",
+      "id": "aligote"
+     },
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Melon",
+      "id": "melon"
+     }
+    ]
+   }
+  ],
+  "roles_version": "2 décembre 2011",
+  "proportion_rules": {
+   "text": "In red-wine vineyards the accessory grapes may be planted only among the main grape, and together they are limited to 15% of the vines in each plot.",
+   "lang": "fr",
+   "original": "Les cépages accessoires sont autorisés uniquement en mélange de plants dans les vignes. Leur proportion totale est limitée à 15 % au sein de chaque parcelle.",
+   "translated_by": "editorial"
+  },
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5184",
+   "title": "Cahier des charges (PDO-FR-A1025, eAmbrosia attachment 5184)",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A1025",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A1025_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 61.0,
+   "min_planting_density_vines_ha": 6000.0,
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5184",
+    "title": "Cahier des charges (PDO-FR-A1025, eAmbrosia attachment 5184)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Juliénas covers dry still red wines. Natural alcohol is at least 10.5%, and total alcohol at most 13% if the must is enriched. Bottled wines hold at most 0.4 g/L of malic acid. Sugar (glucose and fructose) is at most 3 g/L, and volatile acidity at most 14.17 milliequivalents per litre. Limits for total acidity and sulphur dioxide are those of EU law.\n\nThe colour is a handsome purplish red that grows darker and deeper with time. The nose often shows flowers and fruit, with spice coming later. On the palate the wine is lively, structured, fruity and full-bodied, with some mineral character and sometimes some tannin.",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles rouges. Les vins ont un titre alcoométrique volumique naturel minimum de 10,5 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. Les vins présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins finis, prêts à être mis à la consommation, présentent les normes analytiques suivantes : [table of figures left out] Les teneurs en acidité totale et anhydride sulfureux sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Le vin présente une robe d’un beau rouge violacé qui s’assombrit et s’intensifie avec le temps. Au nez, il présente fréquemment des notes florales et fruitées s’enrichissant, à l’évolution, de notes épicées. En bouche, le vin est nerveux, charpenté, fruité, corsé, marqué par une certaine minéralité et parfois un caractère tannique.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1025",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1025_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The area is on the eastern side of the northern Beaujolais hills, mostly on the south face of the Mont de Bessay, 478 m. It is 15 km south-west of Mâcon and 30 km north of Villefranche-sur-Saône, in the communes of Juliénas, Jullié, Emeringes and Pruzilly.\n\nThree kinds of ground meet here. In the middle, pink granite has worn to sand of varying depth. East of the village, clay and flinty debris mixes with that sand. High on the slopes there is greenish volcanic schist, rich in iron and magnesium, on steep ground with thin soils that hold more clay. Vines grow on all three, at 225 to 450 m, facing east, south and south-west.\n\nThe climate is oceanic, with continental and southern air. Rain is spread over the year and the average is near 11°C. The Beaujolais hills stop the west winds and dry the air. The wide Saône valley brings light and strong summer heat. The vines are sheltered from the north and east winds.\n\nThe names Juliénas and Jullié are said to come from Julius Caesar, whose legions were posted nearby during the conquest of Gaul.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique est établie sur les flancs orientaux du nord des « Monts du Beaujolais » et principalement sur la face exposée au midi du « Mont de Bessay » (478 mètres), à 15 kilomètres au sud-ouest de Mâcon, et à 30 kilomètres, au nord de Villefranche-sur-Saône. Elle s’étend ainsi sur le territoire des communes de Juliénas, Jullié, Emeringes et Pruzilly. Sur ce territoire coexistent 3 types de substrats : -L’assise commune de la région beaujolaise est composée de granite rose, bien développé dans la partie centrale de la zone géographique ; une fois altéré en surface, il engendre une arène sableuse d’épaisseur variable ; -A l’est du village de Juliénas, cette arène granitique se mêle de colluvions argilo-siliceuses ; -Sur le haut des coteaux affleurent des schistes d’origine volcano-sédimentaire ; de couleur verdâtre, liée à la richesse en minéraux ferro-magnésiens, ils forment des pentes accusées ; les sols sont plus argileux, mais restent superficiels. Ainsi, le territoire de la zone géographique est une zone de transition où l’on trouve à la fois, des formations granitiques, volcaniques et sédimentaires et des formations plus récentes riches de colluvions, à l’origine de sols plus profonds et argileux. Les parcelles délimitées pour la récolte des raisins sont situées sur tous ces substrats, à une altitude comprise entre 225 mètres et 450 mètres, sur des coteaux exposés à l’est, au sud et au sud-ouest. Le climat est océanique, soumis à des influences continentales et méridionales. Les précipitations sont régulièrement réparties au cours de l’année et la température moyenne annuelle est proche de 11°C. Les « Monts du Beaujolais » jouent un rôle essentiel de protection vis-à-vis des vents venant de l’ouest, atténuant ainsi l’influence océanique. L'effet de foehn qu'ils induisent assèche l'air humide, augmentant d'autant la luminosité et réduisant les précipitations. La large vallée de la Saône joue également un rôle prépondérant dans le développement de la vigne, offrant une grande luminosité et véhiculant les influences méridionales, marquées en particulier par de fortes chaleurs estivales. Le vignoble est abrité des vents du nord et de l’est. b) – Description des facteurs humains contribuant au lien Jules CESAR serait à l’origine des noms des villages de Juliénas et Jullié, lorsque ses légions stationnaient à proximité, lors de la conquête de la Gaule, au siècle précédant notre ère. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A1025",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1025_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

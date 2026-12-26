@@ -1,0 +1,183 @@
+{
+ "id": "bg-oryahovitsa",
+ "name": {
+  "local": "Оряховица",
+  "translit": "Oryahovitsa"
+ },
+ "country": "BG",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BG-A1344",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BG-A1344 — Оряховица",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6362"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/bg/bg-oryahovitsa.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   25.56765,
+   42.37057
+  ],
+  "bbox": [
+   25.27873,
+   42.17986,
+   25.91499,
+   42.56136
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "merlot-noir"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-BG-A1344",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BG-A1344_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "merlot-noir": "Merlot"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "merlot-noir",
+   "cabernet-sauvignon"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-BG-A1344",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BG-A1344_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 1112.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wines from Cabernet Sauvignon and Merlot are deeply coloured, with red fruit and spice. They are velvety and full, with a touch of resin and a lasting finish.\n\nRosés need at least 10.5% alcohol, 4 g/L of total acidity and 16 g/L of extract without sugar. Volatile acidity is at most 13.3 meq/L and total sulphur dioxide at most 200 mg/L.\n\nReds need at least 11.5% alcohol, 4 g/L of total acidity and 20 g/L of extract without sugar. Volatile acidity is at most 15 meq/L and total sulphur dioxide at most 150 mg/L.\n\nThe wines are dry: residual sugar is at most 4 g/L, or 9 g/L if total acidity is no more than 2 g/L below it.\n\nCabernet Sauvignon: deep red with a garnet tint. Ripe black cherry, black pepper, leather and dried fig, with almond, cocoa, clove and cinnamon.\n\nMerlot: deep cherry red. Ripe red fruit, spice, blue plum and resin, soft, with balanced tannins.\n\nRosé: pink with a wild cherry tint. Wild strawberry, raspberry and blueberry, fresh, velvety and full.",
+   "original": "Каберне совиньон Аналитични характеристики: •действително алкохолно съдържание: минимум 11,5 об. %; •общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина: не повече от 15 meq; •общ серен диоксид: не повече от 150 mg/l; •беззахарен екстракт: минимум 20 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. Допуска се незначителна утайка от багрилна материя, възникнала в следствие продължително стареене в бутилки; •Цвят: наситено червен цвят с гранатов оттенък; •Аромат и вкус: аромат на зряла черна череша, черен пипер, кожа и сладки сушени смокини, вкусът е структуриран с аромат на бадем и какао, с траен послевкус, оставащ спомен за карамфил и канела. Мерло Аналитични характеристики: •действително алкохолно съдържание: минимум 11,5 об. %; •общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина: не повече от 15 meq; •общ серен диоксид: не повече от 150 mg/l; •беззахарен екстракт: минимум 20 g/l. …",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A1344",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A1344_sd0.txt. Summed up in English for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The vineyards of Dalboki, Oryahovitsa, Bratya Kunchevi and Kolena lie at the foot of the southern slopes of Sredna Gora, at 170 to 260 m. The land slopes at 3 to 6 degrees, gently rolling and flat in places. The climate is moderate continental.\n\nOver the growing season, days above 10°C add up to 3,815°C of warmth. The hottest month averages 23°C. Some 510 to 625 mm of rain falls a year. The soils are stony slope soils, meadow soils and leached cinnamon forest soils.\n\nSredna Gora stops cold northern air, yet keeps the vineyards well aired in summer. These conditions and the soils bring out the character of two grapes, Cabernet Sauvignon and Merlot.",
+   "original": "Оряховица Данни за географския район Лозовите насаждения в землищата на с. Дълбоки, с. Оряховица, с. Братя Кунчеви и с. Колена, са разположени в полите на южните склонове на Средна гора. Средната надморска височина е от 170 до 260 m. Релефът е наклонен и се движи в границите от 3º до 6º, слабо вълнообразен, като на места преминава в равнинен. Климатът е умерено-континентален. Средната годишна сума на валежите е между 510 и 625 mm. Общата температурна сума за периода със средни дневни температури над 10 ºС (април-октомври) е 3815 ºC. Средно-дневната температура на най-топлия месец е 23 ºC. Почвените типове са: делувиално-каменисти, средно и тежко песъчливо-глинести, алувиално–делувиално ливадни, тежко песъчливо-глинести и излужени канелено-горски, средно песъчливо-глинести. Данни за продукта Вината от сортовете Каберне совиньон и Мерло са интензивно оцветени с характерни аромати на червени плодове и подправки, вкусът е кадифен и плътен, с долавящи се смолисти тонове и траен послевкус. Причинна взаимовръзка Характерният климат на района, обусловен от близостта на Средна гора, която спира от север студените въздушни течения и същевременно осигурява добрата проветривост през лятото, както и благоприятните почвени условия, съчетани с ограниченията наложени от човешкия фактор, дават възможност на двата сорта – Каберне совиньон и Мерло да разкрият характерни качества.",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A1344",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A1344_sd0.txt. Summed up in English for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "id": "gr-agio-oros",
+ "name": {
+  "local": "Άγιο Όρος",
+  "translit": "Agio Oros"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A0873",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A0873 — Άγιο Όρος",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6621"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "chardonnay-blanc",
+   "limnio",
+   "syrah",
+   "athiri-lefko-kotinis",
+   "garnacha-tinta"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0873",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0873_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A0873",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0873_sd0.txt."
+  },
+  "spec_names": {
+   "garnacha-tinta": "Grenache Rouge"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-agio-oros.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   24.32722,
+   40.15833
+  ],
+  "bbox": [
+   23.88504,
+   40.04457,
+   24.47496,
+   40.49543
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR127 Chalkidiki). The demarcated area lies within them and can be smaller. The pin stands on Mount Athos (Agio Oros). The rough outline drawn here is Chalkidiki and stops short of the Athos peninsula.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mount_Athos",
+    "title": "Mount Athos",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0873",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A0873_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry and sweet white and red wines; dry and medium dry rosé wine. There are also sun-dried white and red and liqueur red wines.\n\nDry white: at least 11% alcohol and up to 9 g/L of sugar. Medium dry white: at least 11% alcohol and 4.5 to 17.5 g/L of sugar. Sweet white: at least 11% alcohol and total alcohol of at least 15%.\n\nThe grapes must give a natural alcohol of at least 10%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος και γλυκός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11.0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9.0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l ): Ελάχιστη 3.5 -Μέγιστη 7.5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4.5 -Μέγιστη 17.5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7.5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g /l ): Μέγιστη 1.08 -Περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L *** 3. Οίνος λευκός γλυκός -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % Vol -Ολικός αλκοολικός τίτλος: Ελάχιστος 15.0 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 10.0 % Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0873",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0873_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Vines on Mount Athos are recorded in many writings by the monks. All the monasteries still have their wineries, and each made about 80 to 100 tonnes of wine a year. The smaller communities and cells also grow vines and drink their own wine.\n\nThe old grapes are Limnio, Fokiano, Mavroudi, Roditis and Muscat of Alexandria. Merlot, Cabernet Sauvignon and Syrah came after 1990.\n\nThe founding of the monasteries led to planned vineyards and winemaking on a large scale. The first charter of the community, from 972, already set rules for trading wine within Athos.\n\nHigh temperatures and long sunshine let the grapes gather sugar. They give the alcohol and the aromas needed for good wines, sun-dried and liqueur wines among them.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός Η αμπελοκαλλιέργεια στην περιοχή του Αγίου Όρους ήταν ανεπτυγμένη όπως αποδεικνύεται από διάφορες γραπτές μαρτυρίες των Μοναχών. Εκτενής αναφορά της αμπελοκαλλιέργειας γίνεται στο βιβλίο του Ιερομόναχου Ευλόγιου Κουρίλα του Λαυρεώτου. Υπάρχουν σήμερα μαρτυρίες που αποδεικνύουν την μεγάλη αμπελοκαλλιέργεια στο Άγιο Όρος από τα οινοποιεία τα οποία έχουν ακόμη και σήμερα, όλα τα μοναστήρια του Αγίου Όρους. Επιγραμματικά αναφέρουμε πως κάθε μοναστήρι παρήγαγε γύρω στους 80 με 100 τόνους κρασί, κάθε χρόνο. Πέρα όμως από τα είκοσι μοναστήρια του Αγίου Όρους, υπάρχουν και τα εξαρτήματα, Ιερές Σκήτες και τα Ιερά Κελιά τα οποία καλλιεργούν αμπέλια και καταναλώνουν κρασιά. Οι ποικιλίες που υπήρχαν από παλαιά είναι οι εξής: Λημνιό, Φωκιανό, Μαυρούδι, Ροδίτης, Μοσχάτο Αλεξανδρείας. Μετά το 1990 άρχισαν να καλλιεργούνται και ξενικές ποικιλίες Merlot, Cabernet Sauvignon και Syrah. Η ίδρυση των μονών του Αγίου όρους έχει ως αποτέλεσμα τη συστηματική καλλιέργεια των αμπελιών και την οινοπαραγωγή μεγάλης κλίμακας. Σε ειδικό κείμενο, που αποτελεί το πρώτο «τυπικό» για το οινεμπόριο στο Άγιο όρος (972), καθορίζεται η διαδικασία εμπορίας του οίνου μέσα στα όρια του Άθω. Σύντομα όμως, αρχίζει το εμπόριο μοναστηριακών κρασιών και εκτός Αγίου όρους. Για τα επόμενα χίλια χρόνια, σε πολλά μέρη της Ελλάδας, τα μοναστήρια θα αποτελέσουν κιβωτούς διαφύλαξης της αμπελοκαλλιέργειας και μέσα σε αυτά θα λειτουργήσουν οργανωμένα οινοποιεία. Α1. Ιστορικός δεσμός για τους οίνους λικέρ και για τους λιαστούς Οι οίνοι λικέρ και οι λιαστοί παράγονται παραδοσιακά στη περιοχή αυτή πολλά χρόνια πριν, όταν οι μοναχοί παρασκεύαζαν εκτός των ξηρών οίνων, και μια ποσότητα οίνου (λιαστού ή λικέρ). Ήταν ο ξεχωριστός οίνος που συνόδευε τα γεύματα των μεγάλων εορτών της χριστιανοσύνης. Οι υψηλές θερμοκρασίες της περιοχής και η μεγάλη ηλιοφάνεια επιτρέπουν την συσσώρευση σακχάρων στα σταφύλια που αποκτούν έτσι τον κατάλληλο αλκοολικό βαθμό αλλά και τα απαραίτητα αρωματικά συστατικά που οδηγούν στην παραγωγή οίνων (λιαστών ή λικέρ ) ποιότητας. Με το πέρασμα του χρόνου οι οίνοι αυτοί άρχισαν να αποκτούν φήμη και εκτός της περιοχής παραγωγής τους και να γίνονται γνωστοί για την ποιότητα και τα ιδιαίτερα οργανοληπτικά τους χαρακτηριστικά σε όλη την Ελλάδα. Πριν δύο περίπου δεκαετίες άρχισε να γίνεται η συστηματική παραγωγή και διακίνησή τους από τα οινοποιεία της περιοχής, τα οποία ακολούθησαν τις παραδοσιακές τεχνικές συνδυάζοντάς τες με την σύγχρονη τεχνολογία. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A0873",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A0873_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Liqueur wine",
+   "Wine from raisined grapes"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός, ημίξηρος και γλυκός | Οίνος λευκός ξηρός, ημίξηρος και γλυκός | Οίνος Ερυθρωπός ξηρός και ημίξηρος",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11538",
+   "title": "Single document PGI-GR-A0873",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

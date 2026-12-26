@@ -1,0 +1,278 @@
+{
+ "id": "es-carinena",
+ "name": {
+  "local": "Cariñena"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A0043",
+  "status": "registered",
+  "year_created": {
+   "value": 1932,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://carinenawines.com/en/history/",
+     "title": "History",
+     "publisher": "Consejo Regulador D.O.P. Cariñena",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ],
+   "note": "One of the first official wine areas in Spain."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1989-10-07"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A0043 — Cariñena",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7642"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The whites are pale yellow, with tones from greenish to amber. Their aromas are clean, fresh and fruity, of medium intensity. The taste is soft, light, fruity and balanced. The rosés run from violet to salmon pink, with clean, fresh, fruity aromas. They recall red fruit in the mouth, with medium to high acidity. Total acidity is at least 4.5 g/L and volatile acidity at most 13.3 milliequivalents per litre. Sulphur dioxide is at most 180 mg/L, or 240 mg/L from 5 g/L of sugar up.\n\nThe reds are purple cherry red, clean and bright, with good depth and glints from violet to ruby. The nose is intense, with the ripe red fruit of the grapes used. The taste is fleshy and dry, with balanced tannin, medium to high acidity and a pleasant finish.",
+   "original": "Vinos Blancos, Rosados\n\nBreve descripción textual Blancos: Colores amarillos pálido con tonalidades de verdosas a ambarinas. Aromas primarios limpios y frescos, afrutado de intensidad media. En boca, se muestran suave, ligero y afrutado, equilibrado en su estructura. Rosados: Colores rosáceos con matices del violeta al salmón. Aromas de intensidad media, limpio, fresco y afrutado. Franco en paso de boca que recuerda a frutas rojas con acidez media-alta. *sulfuroso máximo 240 mgr/l si azúcares ≥ 5 gr/l\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\nFICHA TÉCNICA\n\n4,5 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 13,3 miliequivalentes por litro):\n\nAcidez total mínima:\n\nContenido máximo total 180 de anhídrido sulfuroso (en miligramos por litro): Tintos\n\nBreve descripción textual Color rojo picota morado, limpio, brillante de buena capa, con reflejos del violeta al rubí. Intensos aromas a frutos rojos maduros, propios de las variedades de que proceden. En boca, Carnoso, seco, equilibrada expresión tánica, acidez media-alta y agradable postgusto. …",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0043",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0043_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The vines of Aragon began in the region called Celtiberia. There stood the Roman town of Carae, today Cariñena. Its people are known to have drunk wine mixed with honey in the 3rd century BC. By 1696 planting was already limited for the sake of quality, in municipalities that belong to the area today.\n\nThe soils vary. Rain is low, temperatures are extreme, and the dry cierzo wind blows. Over the centuries this selective setting has kept vines growing and given a distinct product, adapted to its place.",
+   "original": "El origen de los viñedos aragoneses se sitúa en la región llamada Celtibera, donde se encontraba la villa romana de Carae (hoy Cariñena) de cuyos habitantes se sabe que bebían vino mezclado con miel, allá por el siglo III antes de Cristo. Ya en 1696 se limitaron plantaciones en función de la calidad, coincidiendo con municipios actuales que recoge esta DOP. Las características de los diferentes suelos de la zona geográfica, sumadas a condiciones de bajas precipitaciones, temperaturas extremas y presencia de cierzo, conforman un ecosistema selectivo, que con el paso de los siglos ha mantenido el cultivo del viñedo, obteniendo un producto final específico y singularizado adaptado al medio.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0043",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0043_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "carignan-noir",
+   "chardonnay-blanc",
+   "garnacha-blanca",
+   "garnacha-tinta",
+   "merlot-noir",
+   "monastrell",
+   "moristel",
+   "muscat-of-alexandria",
+   "parellada",
+   "sauvignon-blanc",
+   "syrah",
+   "tempranillo-tinto",
+   "verdejo-blanco",
+   "vidadillo",
+   "viura"
+  ],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A0043",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29279; text saved as pipeline/raw/specs/PDO-ES-A0043_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "garnacha-blanca": "Garnacha Blanca",
+   "garnacha-tinta": "Garnacha Tinta",
+   "viura": "Macabeo",
+   "carignan-noir": "Mazuela",
+   "merlot-noir": "Merlot",
+   "monastrell": "Monastrell",
+   "moristel": "Moristel",
+   "muscat-of-alexandria": "Moscatel de Alejandria",
+   "parellada": "Parellada",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "verdejo-blanco": "Verdejo",
+   "vidadillo": "Vidadillo"
+  },
+  "principal": [
+   "cabernet-sauvignon",
+   "tempranillo-tinto",
+   "syrah",
+   "merlot-noir",
+   "carignan-noir",
+   "viura",
+   "garnacha-tinta",
+   "chardonnay-blanc"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine",
+   "Wine Of Overripe Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 66.6,
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 1500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -1.20199,
+   41.36285
+  ],
+  "bbox": [
+   -1.41043,
+   41.21917,
+   -1.00584,
+   41.49552
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 14 municipalities placed from the product specification's list. This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Semisecos semidulces y dulces",
+     "Vinos naturalmente dulce blancos y tintos",
+     "Vinos de vendimia tardía",
+     "Espumosos de calidad",
+     "Vinos de aguja",
+     "Vino de licor"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1989-10-07; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "People grew vines here in the 3rd century BC, and later the Romans did so around the town of Carae. When King Philip II came in 1585, the town welcomed him with two fountains of wine, one red and one white. A local law of 1696, the Statute of the Vine, set rules for planting. The French traveller Alexandre de Laborde praised the wine, “known by the name of Garnacha”, in 1809. A railway to Zaragoza opened in 1887. In 1932 Cariñena became one of the first official wine areas in Spain, and it is the oldest in Aragon.",
+  "key_dates": [
+   {
+    "year": 1585,
+    "event": "Two fountains of wine for King Philip II"
+   },
+   {
+    "year": 1696,
+    "event": "The Statute of the Vine sets rules for planting"
+   },
+   {
+    "year": 1887,
+    "event": "The railway to Zaragoza opens"
+   },
+   {
+    "year": 1932,
+    "event": "Cariñena becomes an official wine area"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://carinenawines.com/en/history/",
+    "title": "History",
+    "publisher": "Consejo Regulador D.O.P. Cariñena",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.foodswinesfromspain.com/en/wine/articles/2023/may/aragon-wines-carinena-calatayud-campo-de-borja-somontano",
+    "title": "Aragón: Cariñena, Calatayud, Campo de Borja and Somontano",
+    "publisher": "Foods and Wines from Spain (ICEX)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
+ }
+}

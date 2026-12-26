@@ -1,0 +1,324 @@
+{
+ "id": "de-brandenburger-landwein",
+ "name": {
+  "local": "Brandenburger Landwein"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-DE-A1281",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-DE-A1281 — Brandenburger Landwein",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4685"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "regent",
+   "blaufraenkisch",
+   "schiava-grossa",
+   "kerner",
+   "pinot-blanc",
+   "portugieser-blau",
+   "pinot-gris",
+   "silvaner-gruen",
+   "dornfelder",
+   "pinot-noir",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "domina",
+   "osteiner",
+   "hoelder",
+   "cabernet-dorsa",
+   "hibernal",
+   "veltliner-gruen",
+   "chasselas-blanc",
+   "heroldrebe",
+   "helfensteiner",
+   "scheurebe",
+   "helios",
+   "hegel",
+   "neronet",
+   "bronner-17129",
+   "elbling-rot",
+   "rotberger",
+   "merlot-noir",
+   "ortega",
+   "merzling",
+   "rondo",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "sirius",
+   "cabernet-mitos",
+   "cabernet-dorio",
+   "prinzipal",
+   "kernling",
+   "muscat-ottonel",
+   "arnsburger",
+   "kanzler",
+   "deckrot",
+   "prior",
+   "palas",
+   "wuerzer",
+   "tauberschwarz",
+   "solaris",
+   "cabernet-carol",
+   "huxelrebe",
+   "cabernet-sauvignon",
+   "andre",
+   "chardonnay-blanc",
+   "schoenburger",
+   "auxerrois",
+   "rieslaner",
+   "riesling-rot",
+   "dakapo",
+   "johanniter",
+   "reichensteiner",
+   "bacchus-weiss",
+   "regner",
+   "juwel",
+   "mariensteiner",
+   "zweigeltrebe-blau",
+   "ehrenbreitsteiner",
+   "morio-muskat",
+   "villaris",
+   "phoenix",
+   "acolon",
+   "elbling-weiss",
+   "muscat-a-petits-grains-blancs",
+   "saphira",
+   "ehrenfelser",
+   "staufer",
+   "faberrebe",
+   "zala-gyoengye",
+   "pinot-precoce-noir",
+   "albalonga",
+   "perle",
+   "nobling",
+   "freisamer",
+   "silvaner-blau",
+   "siegerrebe",
+   "monarch",
+   "sauvignon-blanc",
+   "orion",
+   "dunkelfelder",
+   "saint-laurent",
+   "silcher",
+   "bouvier",
+   "pinot-meunier",
+   "goldriesling",
+   "cabernet-blanc",
+   "muscaris",
+   "souvignier-gris",
+   "accent",
+   "allegro",
+   "blauburger",
+   "bolero",
+   "cabernet-franc",
+   "cabernet-jura",
+   "cabertin",
+   "muscat-hamburg",
+   "piroso",
+   "rubinet",
+   "pinotin",
+   "muscat-a-petits-grains-rouges",
+   "chasselas-rose",
+   "savagnin-rose",
+   "veltliner-fruehrot"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1281",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1281_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1281",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1281_sd0.txt."
+   }
+  ],
+  "principal": [
+   "riesling-weiss",
+   "mueller-thurgau-weiss",
+   "pinot-noir",
+   "dornfelder",
+   "silvaner-gruen",
+   "pinot-gris",
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "schiava-grossa",
+   "pinot-meunier",
+   "blaufraenkisch",
+   "regent",
+   "chasselas-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1281",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1281_sd0.txt."
+  },
+  "spec_names": {
+   "chasselas-blanc": "Gutedel",
+   "regent": "Regent",
+   "blaufraenkisch": "Blauer Limberger",
+   "pinot-meunier": "Schwarzriesling",
+   "schiava-grossa": "Blauer Trollinger",
+   "kerner": "Kerner",
+   "portugieser-blau": "Blauer Portugieser",
+   "dornfelder": "Dornfelder",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "riesling-weiss": "Weißer Riesling",
+   "muscat-a-petits-grains-rouges": "Roter Muskateller",
+   "chasselas-rose": "Roter Gutedel",
+   "savagnin-rose": "Roter Traminer",
+   "veltliner-fruehrot": "Früher Roter Malvasier",
+   "pinot-blanc": "Weißer Burgunder",
+   "pinot-gris": "Ruländer",
+   "silvaner-gruen": "Grüner Silvaner",
+   "pinot-noir": "Blauer Spätburgunder"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-brandenburger-landwein.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   14.15782,
+   52.45714
+  ],
+  "bbox": [
+   11.26573,
+   51.36206,
+   14.76324,
+   53.55376
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (DE4 Brandenburg). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1281",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-DE-A1281_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wine must hold at least 4.5% alcohol. If it is enriched, which means its natural alcohol is raised in the cellar, total alcohol may reach 11.5% in whites and rosés and 12% in reds. Dry means at most 4 g/L of sugar, or 9 g/L when total acidity is no more than 2 g/L below the sugar. Medium dry goes up to 12 g/L, or 18 g/L when total acidity is no more than 10 g/L below the sugar.\n\nTotal acidity is at least 3.5 g/L. Volatile acidity is at most 18 milliequivalents per litre in whites and rosés, and 20 in reds.",
+   "original": "Analytische und organoleptische Eigenschaften Analysemerkmale: Analytisch Nachfolgend aufgeführte Analysenwerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Werte, die bei den angegebenen Weinsorten erreicht werden müssen bzw. dürfen um die Bezeichnung verwenden zu dürfen: -Vorhandener Alkoholgehalt von mindestens 4,5 %vol -Gesamtalkoholgehalt nach Anreicherung maximal 11,5 %vol bei Weißwein sowie Roséwein und 12 %vol bei Rotwein -Gesamtzuckergehalt gemäß Anhang XIV Teil A + B der VO (EG) Nr. 607/2009 Geschmacksangabe Zuckergehalt Wenn der Zuckergehalt folgende Werte nicht überschreitet: -4 g/l oder trocken -9 g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 2 g/l niedriger ist als der Restzuckergehalt Wenn der Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte aber nicht überschreitet: -12 g/l oder halbtrocken -18 g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Restzuckergehalt -Gesamtsäure muss mindestens 3,5 g/l betragen -maximale Gehalte an flüchtiger Säure: -18 Milliäquivalent je Liter bei Weißwein und Roséwein -20 Milliäquivalent je Liter bei Rotwein -Gesamtschwefeldioxidgehalte: Der Gesamtschwefeldioxidgehalt der Weine darf zum Zeitpunkt des Inverkehrbringens zum unmi …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1281",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1281_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The last ice age shaped Brandenburg. Ridges take turns with broad old river valleys, channels cut by the ice, flat plates and many lakes. The plates and single hills lie at 50 to 150 metres, and the old valleys at 20 to 60 metres.\n\nVineyards were once scattered over warm slopes, tied to the many estates of nobles and the church. Today most vines grow on flat to medium slopes that face south. Outside the lowlands the soils are mostly sandy, in part gravelly.\n\nThe climate is noticeably continental, above all in Lusatia. The Potsdam weather station recorded averages of 9.2 to 10.2 °C, 1,600 to 1,800 hours of sun and 520 to 620 mm of rain a year for 2001 to 2010. Lower Lusatia is among the sunniest places in Germany.\n\nWhite and red grapes are grown and made into white, rosé and red wines. The light soils, low in minerals, give the wines an interesting fruitiness.",
+   "original": "Angaben zum geografischen Gebiet Geografische Verhältnisse 1.Landschaft und Morphologie Die Landschaft Brandenburgs ist durch eiszeitliche und nacheiszeitliche Elemente, wie Grund-und Endmoränen sowie Sanderflächen gekennzeichnet, die im Rahmen mehrerer Eisvorstöße in das Norddeutsche Tiefland während der letzten Eiszeit entstanden sind. Das Landschaftsbild ist sehr abwechslungsreich, es wechseln sich Höhenrücken mit breiten Urstromtälern, glazialen Rinnen, Platten und einer Vielzahl an Seen ab. Die durchschnittliche Höhe der Platten und Einzelhügel beträgt zwischen 50 und 150 m ü. NN, die Urstromtäler liegen zwischen 20 und 60 m ü. NN. Historisch hat sich der Weinbau als Streulagenanbau an klimatisch begünstigten Hanglagen in Verbindung mit den vielen weltlichen und kirchlichen Gütern entwickelt. Heute wird der Weinbau überwiegend auf nach Süden ausgerichteten, flachen bis mittleren Hanglagen durchgeführt. 2. Geologie Die Ausgangssubstrate der Böden sind durch die Landschaftsentwicklung während der Eiszeit geprägt. Die Böden sind, außerhalb der Niederungen, deshalb meist sandig, teilweise kiesig. Geschiebemergel kommt nur relativ gering mächtig vor, teilweise fehlt er ganz. 3. Klimatische Einflüsse Im Land Brandenburg ist ein spürbarer Einfluss des Kontinentalklimas, besonders in der Lausitz erkennbar. Folgende Durchschnittswerte der letzten 10 Jahre (2001 – 2010) wurden in der Wetterstation Potsdam ermittelt, wobei regional erhebliche Schwankungen auftreten können: regional erhebliche Schwankungen auftreten können: -Jahresdurchschnittstemperatur: 9,2 – 10,2 °C -mittlere Sonnenscheindauer: 1.600 – 1.800 Stunden pro Jahr -mittlerer Jahresniederschlag: 520 -620 mm Das Land Brandenburg und hier insbesondere die Region Niederlausitz gehört zu den Sonnenschein reichsten Gebieten in Deutschland. Angaben zum Erzeugnis: Im Anbaugebiet Brandenburger Landwein werden sowohl Weißwein-als auch Rotweinsorten angebaut und zu Weiß-, Rosé-und Rotweinen ausgebaut. Charakteristisch für Brandenburg sind die leichten Böden mit geringer Mineralität, die den Weinen eine interessante Fruchtigkeit bei landestypischer Sortenvielfalt verleihen. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-DE-A1281",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1281_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Weißwein sowie Roséwein | Rotwein",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1281",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

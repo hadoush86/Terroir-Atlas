@@ -1,0 +1,214 @@
+{
+ "id": "fr-coulee-de-serrant",
+ "name": {
+  "local": "Coulée de Serrant"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0983",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1625 of 23 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5203",
+     "title": "Cahier des charges (PDO-FR-A0983, eAmbrosia attachment 5203)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0983 — Coulée de Serrant",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2523"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-coulee-de-serrant.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.6371,
+   47.39279
+  ],
+  "bbox": [
+   -0.64105,
+   47.3904,
+   -0.63518,
+   47.39397
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "chenin-blanc"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chenin-blanc": "Chenin"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0983",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0983_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 35.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "yields": [
+    {
+     "wine": "Vin secs",
+     "wine_en": "dry wines",
+     "base_hl_ha": 30.0,
+     "ceiling_hl_ha": 35.0
+    },
+    {
+     "wine": "Vins moelleux ou doux",
+     "wine_en": "medium-sweet or sweet wines",
+     "base_hl_ha": 25.0,
+     "ceiling_hl_ha": 30.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5203",
+    "title": "Cahier des charges (PDO-FR-A0983, eAmbrosia attachment 5203)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 23 novembre 2011; later amendments may change these figures."
+   },
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5203",
+    "title": "Cahier des charges (PDO-FR-A0983, eAmbrosia attachment 5203)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Coulée de Serrant covers still white wines: dry, semi-sweet or sweet. Natural alcohol is at least 12.5% for dry wines and 15.5% for the others, and actual alcohol at least 11.5% after fermentation. Sugar is at most 4 g/L in dry wines and at least 30 g/L in semi-sweet ones. Limits for total acidity, volatile acidity and total sulphur dioxide are those of EU law.\n\nMost of the wines are dry, straw to golden yellow. The nose is intense and complex: quince, apricot, peach or dried fruit, with spicy or smoky notes. The palate is what wins people over: concentrated, rich in fruit, well balanced and full.",
+   "original": "Caractéristiques analytiques Les vins sont des vins blancs tranquilles secs, moelleux ou doux dont les principales caractéristiques analytiques sont les suivantes : -Titre alcoométrique volumique naturel minimum pour les vins secs 12,5 % -Titre alcoométrique volumique naturel minimum pour les autres vins 15,5 % -Les vins présentent, après fermentation, un titre alcoométrique volumique acquis minimum de 11,5 %. -Les vins secs présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 4 grammes par litre. Les vins moelleux présentent, après fermentation, une teneur en sucres fermentescibles (glucose + fructose) supérieure ou égale à 30 grammes par litre. -Les teneurs en acidité volatile, acidité totale, anhydride sulfureux total sont celles fixées par la réglementation communautaire Caractéristiques organoleptiques Les vins sont blancs et le plus souvent secs. Leur robe jaune paille à jaune doré témoigne d'une certaine élégance. Le nez dévoile un bouquet aromatique, intense et complexe. Les notes fruitées qui peuvent rappeler le coing, l’abricot, la pèche, ou les fruits secs se mêlent à des aromes épicés ou fumés. Mais ce vin séduit surtout par sa magnifique expression en bouche. Une grande concentration, une richesse aromatique fruitée, un bel équilibre des saveurs, et la présence de gras, apportent au vin un beau volume. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0983",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0983_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Coulée de Serrant lies on the right bank of the Loire, about a dozen kilometres from Angers, in the commune of Savennières. It has always been seen as the jewel of the Savennières vineyard. It takes both sides of a small valley that opens to the south and south-east, between the slope of Epiré and that of La Roche aux Moines.\n\nIt has three parts. The Grand Clos de la Coulée, 3.985 hectares, is on a steep western side. The Clos du Château, 0.855 hectares, faces it below a wall of the old castle of La Roche de Serrant. Les Plantes, 2.03 hectares, are partly steep and east-facing and partly gentle and south-facing.\n\nSoils come mostly from schist and sandy schist, with volcanic veins in places. The rock is usually very near the surface. Soils are shallow, poor and very stony, drain well and hold little water.\n\nThe climate is oceanic, but the Mauges hills to the west give shelter: 600 mm of rain a year, against more than 800 mm there. The gap is widest from June to harvest. The average is fairly high, about 12°C, and the site itself strengthens all this.",
+   "original": "Informations détaillées sur la zone géographique: 1°-Informations sur la zone géographique a) -Description des facteurs naturels contribuant au lien Le vignoble de la « Coulée de Serrant » est situé sur la rive droite de la Loire, à une douzaine de kilomètres d'Angers. Ce lieu-dit réputé de la commune de Savennières occupe les pentes qui surplombent un talweg d'orientation sud/sud-est. Au nord de celui-ci, se trouve un vaste plateau, plus froid, exposé aux vents et principalement voué à l'élevage et la culture céréalière. La « Coulée de Serrant » est située de part et d'autre du vallon qui sépare le coteau d'Epire, au nord, de celui de la » Roche aux Moines », au sud. La « Coulée de Serrant », a toujours été considérée comme le fleuron du vignoble de Savennières. Elle est constituée de trois parties distinctes : -Le « grand clos de la coulée » (3ha 98a 50ca), situé en forte pente sur le flanc occidental du coteau de Chamboureau ; -Le « clos du Château » (85a 50ca), pente symétrique par rapport à la coulée au sens géographique du terme, sous le pan de mur de l'ancien château de la Roche de Serrant ; -Les « Plantes » (2ha 03a), dont une partie plonge en pente forte, exposée au levant, sur la coulée, et le reste se situe en pente douce orientée vers le midi, sur le coteau de la « Roche aux Moines ». Les formations géologiques appartiennent au Massif Armoricain. Les sols sont essentiellement issus des formations schisteuses et schisto-gréseuses de l'Ordovicien supérieur au Dévonien inférieur. Localement, apparaissent des filons volcaniques dont le matériau initial acide a produit des rhyolites. Dans cette situation de coteaux, la roche mère est le plus souvent très proche de la surface. Les sols sont généralement peu profonds, peu fertiles et très caillouteux. Ils ont une capacité de drainage importante et leur réserve hydrique est faible. Le climat s'inscrit dans le contexte climatique de l’appellation d’origine contrôlée « Savennières », de type océanique. Les massifs des Mauges, situés à l'ouest, nuancent cette caractéristique océanique par un effet de foehn. La pluviométrie annuelle moyenne est de 600 millimètres et caractérise un ensemble abrité des vents humides alors qu’elle dépasse 800 millimètres sur les collines des Mauges. Cet écart de pluviométrie est encore plus marqué durant le cycle végétatif de la vigne, notamment à partir du mois de juin jusqu’à la période des vendanges. Les températures moyennes annuelles sont relativement élevées (environ 12°C). Ces caractéristiques sont cependant renforcées au niveau mésoclimatique. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0983",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0983_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

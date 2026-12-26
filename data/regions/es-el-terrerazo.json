@@ -1,0 +1,190 @@
+{
+ "id": "es-el-terrerazo",
+ "name": {
+  "local": "El Terrerazo"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A0940",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A0940 — El Terrerazo",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6249"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The red is black-cherry red, with no sign of age in its colour. The nose is complex, of medium to high intensity. Red and black fruit, plum, blackberry and blueberry mix with the thyme and Mediterranean scrub of the place. The taste is fleshy and full, with ripe, sweet tannin, and ends on elegant, well-balanced acidity.\n\nTotal acidity is at least 4.5 g/L and sulphur dioxide at most 150 mg/L. The minimum alcohol may vary by 0.25% either way. Volatile acidity is at most 15 milliequivalents per litre. It may rise by 1 for each degree of alcohol above 10%, up to 20.",
+   "original": "Vino tinto\n\nBreve descripción textual Color rojo picota. Sin notas de evolución. En nariz, intensidad media-alta con complejidad. Se mezclan aromas de fruta roja y negra, ciruelas, moras y arándanos, con notas del entorno, tomillo y monte bajo mediterráneo. En boca es carnoso, con cuerpo, los taninos son maduros y golosos. Al final sobresale con elegancia una acidez bien equilibrada. La graduación alcohólica adquirida mínima podrá tener un margen de tolerancia de más/menos 0,25% La acidez volátil máxima puede aumentar 1 mEq/l por cada grado de alcohol que exceda de 10% de volumen hasta un máximo de 20 mEq/l\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico\n\nFICHA TÉCNICA\n\nvolumétrico adquirido mínimo (en % vol): 4,5 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 15 miliequivalentes por litro):\n\nAcidez total mínima:\n\nContenido máximo total 150 de anhídrido sulfuroso (en miligramos por litro):",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0940",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0940_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The lie of the land keeps the vineyard in the sun all day long. It stands at 870 metres, so days are far warmer than nights and the grapes ripen very slowly.\n\nThis gap in temperature gives the wines their typical colour and the balance of their acidity. Their finesse comes from the soil, an alkaline sandy loam rich in lime.",
+   "original": "El desnivel de apenas 1,5 km hace que, durante la totalidad del día, el viñedo esté siempre iluminado por el sol, permitiendo, en conjunción de la altitud del paraje de 870 metros, que se produzca una integral térmica muy elevada, es decir, un gran contraste de temperatura entre el día y la noche, proporcionando una maduración muy lenta de las uvas. El gradiente térmico es el responsable del color característico de los vinos y del grado de equilibrio de su acidez. Por otra parte, la finura del vino es debida al tipo de suelo, de textura franco-arenosa, calizo y de pH básico.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0940",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0940_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "bobal",
+   "cabernet-sauvignon",
+   "garnacha-tinta",
+   "merlot-noir",
+   "syrah",
+   "tempranillo-tinto"
+  ],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A0940",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28727; text saved as pipeline/raw/specs/PDO-ES-A0940_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "bobal": "Bobal",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "garnacha-tinta": "Garnacha Tinta",
+   "merlot-noir": "Merlot",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo"
+  },
+  "principal": [
+   "bobal",
+   "syrah",
+   "merlot-noir",
+   "garnacha-tinta"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 59.0,
+   "max_yield_kg_ha": 7300.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -1.20667,
+   39.56722
+  ],
+  "bbox": [
+   -1.23667,
+   39.53722,
+   -1.17667,
+   39.59722
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 1 municipalities placed from the product specification's list. This is a marker, not the boundary.",
+  "photo_note": "This photo is also used for Vera de Estenas, because both areas are placed at the same point."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

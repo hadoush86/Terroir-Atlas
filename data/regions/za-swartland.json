@@ -1,0 +1,224 @@
+{
+ "id": "za-swartland",
+ "name": {
+  "local": "Swartland"
+ },
+ "country": "ZA",
+ "parent": "za-coastal-region",
+ "children": [
+  "za-malmesbury",
+  "za-paardeberg",
+  "za-paardeberg-south",
+  "za-piket-bo-berg",
+  "za-porseleinberg",
+  "za-riebeekberg",
+  "za-riebeeksrivier",
+  "za-st-helena-bay"
+ ],
+ "classification": {
+  "scheme": "South Africa: Wine of Origin scheme (Liquor Products Act 60 of 1989)",
+  "level": "WO district",
+  "eu_type": null,
+  "register_id": "UK swartland",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "Date of demarcation not in the list; the regulator's register (SAWIS) is unreachable from this build environment."
+  },
+  "governing_body": "Wine Certification Authority (formerly the Wine and Spirit Board), administered by SAWIS",
+  "status_note": "Also protected in the UK (UK registration 2020-12-31)."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.gov.uk/protected-food-drink-names/swartland",
+   "title": "UK GI register: Swartland",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  },
+  {
+   "url": "https://www.wosa.co.za/DocumentLibrary/DownloadDoc/32B8A60F-4513-476E-9CDE-D567DB3B5249",
+   "title": "Production areas defined in terms of the Wine of Origin Scheme (February 2026)",
+   "publisher": "Wines of South Africa (WOSA)",
+   "accessed": "2026-12-12",
+   "tier": "secondary",
+   "note": "The scheme's official list of production areas as republished by the industry body WOSA (linked from https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa); the regulator's site (SAWIS / Wine Certification Authority) is unreachable from this build environment. Saved as pipeline/raw/za_wosa/Production_areas_Eng_Afr_Feb26.pdf."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   18.62025,
+   -33.30974
+  ],
+  "bbox": [
+   18.56025,
+   -33.35974,
+   18.68025,
+   -33.25974
+  ],
+  "sources": [
+   {
+    "url": "https://www.wosa.co.za/DocumentLibrary/DownloadDoc/32B8A60F-4513-476E-9CDE-D567DB3B5249",
+    "title": "Production areas defined in terms of the Wine of Origin Scheme (February 2026)",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-12",
+    "tier": "secondary",
+    "note": "The scheme's official list of production areas as republished by the industry body WOSA (linked from https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa); the regulator's site (SAWIS / Wine Certification Authority) is unreachable from this build environment. Saved as pipeline/raw/za_wosa/Production_areas_Eng_Afr_Feb26.pdf."
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/ZA.zip",
+    "title": "GeoNames gazetteer, South Africa (ZA.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the place the unit is named after (GeoNames: Swartland), not the Wine of Origin boundary set by the Wine Certification Authority."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "A Wine of Origin area certifies where the grapes were grown; it has no grape list of its own (the national list of approved varieties applies)."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The name means “the black land”, after the dark renosterbos, or rhino bush, that covers the hills. For a long time this was grain country, and its wines were mostly strong reds and fortified wines. New estates changed its name for wine around the year 2000, among them Spice Route in 1998 and Sadie in 2000.",
+  "key_dates": [
+   {
+    "year": 1973,
+    "event": "South Africa’s Wine of Origin scheme begins"
+   },
+   {
+    "year": 1998,
+    "event": "Spice Route starts"
+   },
+   {
+    "year": 2000,
+    "event": "Sadie starts"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/",
+    "title": "Winelands of South Africa: Swartland",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wosa.co.za/WOSA-News/Blogs/Cape-Chatter/-Reasons-Not-to-Shy-Away-from-Swartland-Chenin-Blanc/",
+    "title": "Reasons not to shy away from Swartland Chenin Blanc",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_introduction.php",
+    "title": "Wine of Origin: introduction",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the descriptions by Wines of South Africa.\n\nVineyards lie on the foothills of the mountains at Piketberg, Porterville, Riebeek and Perdeberg, and along the Berg River. The climate is Mediterranean and mostly hot; the Atlantic cools some parts. Soils include granite, schist and iron-rich ground. Many vines grow as low bushes, whose leaves shade the grapes.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/",
+     "title": "Winelands of South Africa: Swartland",
+     "publisher": "Wines of South Africa (WOSA)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.wosa.co.za/WOSA-News/Blogs/Cape-Chatter/-Reasons-Not-to-Shy-Away-from-Swartland-Chenin-Blanc/",
+     "title": "Reasons not to shy away from Swartland Chenin Blanc",
+     "publisher": "Wines of South Africa (WOSA)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.wosa.co.za/WOSA-News/Blogs/Cape-Chatter/Swartland-Shiraz/",
+     "title": "Swartland Shiraz",
+     "publisher": "Wines of South Africa (WOSA)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“W.O. Swartland” on the label",
+     "rule": "All of the grapes (100%) must come from the district."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest, and the wine must be certified."
+    },
+    {
+     "term": "The seal on the bottle",
+     "rule": "It shows that the wine was certified: what the label says about origin, grape and vintage has been checked."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_scheme.php",
+    "title": "Wine of Origin scheme",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_cultivar.php",
+    "title": "Wine of Origin: cultivar",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_vintage.php",
+    "title": "Wine of Origin: vintage",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_seal.php",
+    "title": "The certification seal",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

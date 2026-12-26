@@ -1,0 +1,281 @@
+{
+ "id": "si-vipavska-dolina",
+ "name": {
+  "local": "Vipavska dolina"
+ },
+ "country": "SI",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-SI-A0448",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.gov.si/teme/kakovost-in-oznacevanje-vina/",
+     "title": "Kakovost in označevanje vina (Wine quality and labelling, in Slovenian)",
+     "publisher": "Ministry of Agriculture, Forestry and Food of the Republic of Slovenia (GOV.SI)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11503",
+     "title": "Vipavska dolina: EU PDO single document PDO-SI-A0448 (in Slovenian)",
+     "publisher": "Ministry of Agriculture, Forestry and Food of Slovenia, via European Commission eAmbrosia",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "No single earlier national founding year is given in the checked sources; Slovenia’s Ministry of Agriculture lists Vipavska dolina among the country’s Protected Designations of Origin (ZOP), and the EU register dates protection from 17 February 2006."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-SI-A0448 — Vipavska dolina",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5861"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "hierarchy",
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/si/si-vipavska-dolina.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   13.83956,
+   45.85433
+  ],
+  "bbox": [
+   13.57445,
+   45.60023,
+   14.12958,
+   46.10806
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "barbera-nera",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "glera",
+   "klarnica",
+   "merlot-noir",
+   "muscat-a-petits-grains-blancs",
+   "pergolin",
+   "pinella",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "poljsakica",
+   "sauvignon-blanc",
+   "syrah",
+   "welschriesling",
+   "zelen",
+   "picolit",
+   "ribolla-gialla",
+   "refosco-dal-peduncolo-rosso",
+   "friulano"
+  ],
+  "unresolved": [
+   {
+    "name": "Malvazija",
+    "why": "ambiguous: [7266, 7269]"
+   },
+   {
+    "name": "Vitovska Grganja",
+    "why": "ambiguous: [16017, 24412]"
+   }
+  ],
+  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "barbera-nera": "Barbera",
+   "pinot-blanc": "Beli Pinot",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "klarnica": "Klarnica",
+   "welschriesling": "Laški Rizling",
+   "merlot-noir": "Merlot",
+   "pinot-noir": "Modri Pinot",
+   "pergolin": "Pergolin",
+   "pinella": "Pinela",
+   "poljsakica": "Poljsakica",
+   "glera": "Prosecco",
+   "muscat-a-petits-grains-blancs": "Rumeni Muškat",
+   "sauvignon-blanc": "Sauvignon",
+   "pinot-gris": "Sivi Pinot",
+   "syrah": "Syrah",
+   "zelen": "Zelen",
+   "picolit": "Pikolit",
+   "ribolla-gialla": "Rebula",
+   "refosco-dal-peduncolo-rosso": "Refošk",
+   "friulano": "Zeleni Sauvignon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Vipavska Dolina makes white, rosé and red wines. Sugar-free dry extract must reach at least 17 g/L in whites and rosés and 20 g/L in reds. Glycerol must reach at least 5 g/L, and ash at least 1.2 g/L in whites, 1.4 g/L in rosés and 1.6 g/L in reds.\n\nWhite: balanced, fresh, fruity and easy to drink, made both from single grapes and as quality blends. The text names two blends: Vrtovčan, from malvazija, zelen and sauvignon, and Vipavec, from malvazija, rebula, sauvignon and others. Higher glycerol and alcohol often bring a sweetish taste and a pleasant warmth. The colour runs from golden yellow to amber.\n\nRed: many blends as well as single-grape wines. Sugar levels are high, so alcohol and extract are higher too. Ripe polyphenols give deep colour and a tannin structure that lets the wines age and mature in wood.",
+   "original": "Analitične značilnosti: Vsebnost snovi v vinu mora biti v skladu s Prilogami 1A, 1B in 1C Uredbe Komisije 606/2009. Sladkorja prosti ekstrakt mora znašati najmanj 17 g/l za bela in rose vina ter 20 g/l za rdeča vina. Vsebnost glicerola mora znašati najmanj 5 g/l. Vsebnost pepela mora znašati najmanj 1,2 g/ l za bela, 1,4 g/l za rose in 1,6 g/l za rdeča vina. Organoleptične značilnosti: Bela vina okoliša Vipavska dolina so skladna, odnos med sestavinami je ravno pravi, kar jim daje ubranost in jih približuje vinski popolnosti. Zanje je značilna svežina, sadnost in pitkost. Vinarji pridelujejo sortna vina, ki nas navdušujejo s razpoznavnostjo in posebno kakovostjo in kakovostne zvrsti (Vrtovčan – zvrst malvazije, zelena, sauvignona in Vipavec – malvazija, rebula, sauvignon,..), kjer se prednosti posameznih sort združijo tako, da dobimo nov tip vina, ki je lahko še boljši od posameznih vin. Pitka, sadna, sveža vina z primernim alkoholom. Višji gliceroli in višji alkoholi dajejo vino velikokrat sladkast okus in prijetno toplino. Barva vin je zlatorumena do jantarna. Iz rdečih sort okoliša Vipavska dolina vinarji prav tako pridelujejo veliko zvrsti, sortna vina, ki nas navdušujejo z razpoznavnostjo in posebno kakovostjo. Tako kot pri belih sortah so tudi pri rdečih sortah sladkorne stopnje visoke, posledično so višji tudi alkoholi, ekstrakti. …",
+   "lang": "sl",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-SI-A0448",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-SI-A0448_sd0.txt. Summed up in English for this atlas from the official Slovenian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The valley lies in the basin of the river Vipava, between the Trnovo plateau to the north and the Karst to the south. It is about 40 km long and takes in the flat valley floor, the Vipava hills and the Vrhe hills. The hills stand at 180 to 200 m in the lower valley and pass 500 m in the upper part. The ground is Eocene flysch.\n\nThe climate is a transition of its own kind. The valley is open to the west, where moderate Mediterranean air comes in from the sea across the Gorizia plain and meets influences from the continent. Rain averages 1,400 to 1,700 mm a year and is heaviest in June, September and November.\n\nThe valley holds 35.6% of the vineyards of Primorska and 14.5% of all Slovenian vineyards. Some 69% are terraced, the largest share in Slovenia together with Goriška Brda. Machines help in the vineyard, but the grapes are still picked by hand.\n\nAt best ripeness the grapes reach 19 to 23 Brix. Warm nights bring the acidity down to between 5.5 and 7 g/L. Fresh whites hold 10.5 to 12.5% alcohol. Whites from the hills, picked overripe, reach 12.5 to 16% alcohol with 3.5 to 5.5 g/L of acidity, go through malolactic fermentation and smell of dried, overripe fruit.",
+   "original": "Podrobnosti o geografskem območju Vipavska dolina leži v porečju reke Vipave, njeni glavni pritoki pa so Močilnik, Hubelj, Lijak, Branica in Raša. Je naravna enot, stisnjena med Trnovsko planoto na severu in Krasom na jugu. Obsega ravno dolinsko dno, Vipavske griče in Vrhe. Dolga je cca 40 km. V spodnjem delu doline so griči visoki 180 do 200 m nadmorske višine, v zgornjem delu pa obsegajo tudi nadmorsko višino nad 500 m. Vipavsko dolino gradijo usedline eocenskega fliša. Na območju fliša so se razvile značilne talne oblike kot so: redzina, rjava nasičena tla, rjava sprana tla in psevdoglejna tla. Ima svojevrstno prehodno podnebje. Odprta je proti zahodu, od koder prihajajo zmerni mediterantski vplivi z morja preko Goriške ravnine in se srečujejo z vplivi s celine. Povprečna vsota efektivnih temperatur med rastno dobo znaša v vinorodnem okolišu Vipavska dolina med 1403,3 °C v Ajdovščini in 1466,4 °C v Biljah, v povprečju 1436,4 °C. Povprečna količina padavin v dolini je med 1400 mm in 1700 mm. Najbolj izdatne padavine so junija, septembra in novembra. V Vipavski dolini je posajenih 35,6 % vinogradov vinorodne dežele Primorske oziroma 14,5 % vseh vinogradov Slovenije.(Vir: MKGP,RPGV 2011). Skoraj 45 % vinogradov se prideluje na terasah z nagibom od 0 do 15 %, 29 % vinogradov leži na terasah z nagibom od 16 % do 30 %. Poleg Goriških brd je v dolini največji delež terasiranih (69 %) vinogradov v Sloveniji. Povprečna površina na vinogradnika je 1,3 ha vinograda. Največji delež pridelovalcev obdeluje vinograde v razredu od 0,1 – 0,5 ha. Vinogradi se obdelujejo s pomočjo mehanizacije, trgatev pa še vedno poteka ročno. V Vipavski dolini se pridela v povprečju več kot 18 % grozdja in vina vinorodne dežele Primorske. Vino se pridela in prodaja tako doma na kmetijah, kot tudi v restavracijah, trgovskih centrih in tujini, tako da se vzdržuje povezava med turizmom in vinarji. Podatki o proizvodu: Bela vina okoliša Vipavska dolina so skladna, odnos med sestavinami je ravno pravi, kar jim daje ubranost in jih približuje vinski popolnosti. Zanje je značilna svežina, sadnost in pitkost. Vinarji pridelujejo sortna vina, ki nas navdušujejo s razpoznavnostjo in posebno kakovostjo in kakovostne zvrsti (Vrtovčan – zvrst malvazije, zelena, sauvignona in Vipavec – malvazija, rebula, sauvignon,..), kjer se prednosti posameznih sort združijo tako, da dobimo nov tip vina, ki je lahko še boljši od posameznih vin. Pitka, sadna, sveža vina z primernim alkoholom. Barva vin je zlatorumena do jantarna. …",
+   "lang": "sl",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-SI-A0448",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-SI-A0448_sd0.txt. Summed up in English for this atlas from the official Slovenian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Malvazija",
+     "Vitovska Grganja"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Penina",
+     "Mlado vino"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Vrtovčan: malvazija",
+     "Vipavec: malvazija"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Stretching roughly 40 kilometres between the Trnovo plateau and the Karst in western Slovenia’s Primorska wine region, the Vipava Valley combines Adriatic warmth with cool Alpine air and preserves rare native white varieties — Zelen and Pinela — alongside traditional blends such as Vipavec and Vrtovčan. Slovenia joined the OIV in 1993 and protects Vipavska dolina as a national and EU Protected Designation of Origin (ZOP/PDO), accounting for 35.6% of Primorska’s vineyards (14.5% of Slovenia’s total).",
+  "key_dates": [
+   {
+    "year": 1993,
+    "event": "Slovenia joins the International Organisation of Vine and Wine (OIV)"
+   },
+   {
+    "year": 2006,
+    "event": "EU wine register dates Vipavska dolina PDO protection from 17 February"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.si/teme/vinogradnistvo-in-vinarstvo/",
+    "title": "Vinogradništvo in vinarstvo (Viticulture and winemaking, in Slovenian)",
+    "publisher": "Ministry of Agriculture, Forestry and Food of the Republic of Slovenia (GOV.SI)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.gov.si/teme/kakovost-in-oznacevanje-vina/",
+    "title": "Kakovost in označevanje vina (Wine quality and labelling, in Slovenian)",
+    "publisher": "Ministry of Agriculture, Forestry and Food of the Republic of Slovenia (GOV.SI)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11503",
+    "title": "Vipavska dolina: EU PDO single document PDO-SI-A0448 (in Slovenian)",
+    "publisher": "Ministry of Agriculture, Forestry and Food of Slovenia, via European Commission eAmbrosia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ }
+}

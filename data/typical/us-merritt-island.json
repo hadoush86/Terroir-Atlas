@@ -1,0 +1,96 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Yolo"
+  ],
+  "label": "Yolo County"
+ },
+ "year": 2025,
+ "total_ha": 5786,
+ "grapes": [
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 36.6,
+   "ha": 2120,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Pinot Gris",
+   "colour": "white",
+   "pct": 11.7,
+   "ha": 678,
+   "id": "pinot-gris"
+  },
+  {
+   "name": "Pinot Noir",
+   "colour": "red",
+   "pct": 9.3,
+   "ha": 537,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 8.2,
+   "ha": 474,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Petite Sirah",
+   "colour": "red",
+   "pct": 5.4,
+   "ha": 310,
+   "id": "durif"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 5.1,
+   "ha": 294,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Chenin Blanc",
+   "colour": "white",
+   "pct": 3.6,
+   "ha": 208,
+   "id": "chenin-blanc"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 2.9,
+   "ha": 170,
+   "id": "syrah"
+  }
+ ],
+ "other_pct": 17.2,
+ "colours": {
+  "white": 70.0,
+  "red": 30.0
+ },
+ "note": "Share of wine-grape area planted in Yolo County in 2025. Published per county, so this describes the county as a whole, not only Merritt Island. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-merritt-island"
+}

@@ -1,0 +1,239 @@
+{
+ "id": "ro-dealurile-munteniei",
+ "name": {
+  "local": "Dealurile Munteniei"
+ },
+ "country": "RO",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-RO-A1085",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-04-28",
+  "other_register_ids": [
+   "PGI-RO-A1427"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-RO-A1085 — Dealurile Munteniei",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6827"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-RO-A1427 — Dealurile Munteniei",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7141"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "grasa-de-cotnari",
+   "sangiovese",
+   "pinot-blanc",
+   "verdot-petit",
+   "zweigeltrebe-blau",
+   "babeasca-neagra",
+   "chardonnay-blanc",
+   "cabernet-franc",
+   "muscat-a-petits-grains-rouges",
+   "syrah",
+   "riesling-weiss",
+   "welschriesling",
+   "crimposie",
+   "barbera-nera",
+   "pinot-noir",
+   "novac",
+   "negru-de-dragasani",
+   "negru-aromat",
+   "nebbiolo",
+   "viognier",
+   "trebbiano-nero",
+   "monastrell",
+   "garnacha-tinta",
+   "blaufraenkisch"
+  ],
+  "unresolved": [
+   {
+    "name": "Traminer Roz",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-RO-A1085",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-RO-A1085_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-RO-A1085",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-RO-A1085_sd0.txt."
+  },
+  "spec_names": {
+   "garnacha-tinta": "Grenache Noir",
+   "blaufraenkisch": "Burgund Mare"
+  }
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wines need at least 9% alcohol and 4.5 g/L of total acidity.\n\nVolatile acidity is at most 18 meq/L in whites and rosés and 20 meq/L in reds. Total sulphur dioxide is at most 150 mg/L in dry reds and 200 mg/L in dry whites and rosés. From 5 g/L of sugar upwards the ceilings are 200 and 250 mg/L. No more than 50 mg/L may be free.\n\nFetească regală: brilliant, lemon yellow with greenish tints, up to golden yellow. Semi-aromatic, with a discreet floral aroma. Fresh, fruity, lively, easy-going and light.\n\nFetească albă: brilliant, straw yellow with greenish reflections and no trace of oxidation. Delicate, with an interesting bouquet of exotic fruit and pears. Harmonious and naturally fine, slightly mineral, with acacia honey.\n\nRhine Riesling: brilliant, green with slight yellowish tints. Neutral and mineral on the nose. Sober, full, balanced and rich in extract.\n\nSauvignon blanc: clear and brilliant, light yellow with greenish reflections. Semi-aromatic: vine flower, cut hay, asparagus, citrus and jasmine. Balanced, ample and long, with personality and hints of citrus, grapefruit and spice.\n\nChardonnay: straw or golden yellow. Fresh butter and an unmistakable floral aroma like acacia and honeycomb. Smooth, round, velvety and ample, with hints of walnut and almond.\n\nPinot gris: straw or greenish yellow. Neutral and slightly coarse on the nose, with discreet hints of honey and spice. Ample, rich in extract, slightly bitter and sometimes mineral.\n\nViognier: greenish yellow. Floral, with jasmine, acacia and hints of apricot. Fresh, fruity and rich in extract, discreetly spiced.\n\nAligoté: greenish yellow to yellowish green. A slight earthy, mineral smell. Vigorous acidity, lively and sober, with an earthy taste.\n\nTămâioasă românească: brilliant, golden yellow to yellowish green. Honeycomb, honey, linden and acacia flowers. smooth and velvety, and harmonious, fresh and lively when young.\n\nBusuioacă de Bohotin: pink with violet or orange tints. Floral, with rose, basil, honeysuckle and jasmine. Velvety, round and harmonious, with hints of almond and ripe peach.\n\nMuscat Ottonel: brilliant, straw to golden yellow. Floral and muscat-like, with hints of orange, grapefruit and rose petal. Delicate, elegant, fine and harmonious.\n\nGrasă de Cotnari: clear and smooth, greenish yellow when young, turning to a straw yellow like honey with amber tints. Raisins, apricots, honeycomb, walnut and bitter almond. Sweet and pleasant.\n\nCrâmpoșie selecționată: whitish yellow with greenish tints. Its own scent, with a discreet aroma of fresh fruit. Light and refreshing, with high acidity.\n\nPinot blanc: greenish yellow. Fine aroma. Ample and rich in extract, with high acidity.\n\nTraminer roz: greenish to straw yellow. Rose petals and linden flowers. Pleasant and velvety, sometimes recalling vanilla or almonds.\n\nTrebbiano: yellow with greenish tints, up to golden yellow. Discreet aroma. Fresh, fruity and light.\n\nRiesling italian: greenish yellow. Fine, pleasant aroma of ripening grapes. Acidic, lively and fruity, balanced, with a pleasant finish.\n\nCabernet Sauvignon: translucent ruby red with very great depth, turning brick red with age. Black forest fruit, ripe fruit and blueberries, then hints of violets and tobacco as the strong tannin softens. Herbaceous and rustic, with green pepper and imposing astringency. Generous and full-bodied, sometimes too harsh, it turns soft and velvety when mature, with tobacco and leather.\n\nMerlot: transparent and brilliant ruby red, with terracotta tints after ageing. Fresh raspberry, sour cherry and spice. Less harsh, velvety and soft, recalling bitter cherries. With age it loses a little richness but gains an attractive bouquet.\n\nPinot noir: brilliant ruby red, not especially deep. Ripe red fruit, raisins, black pepper, even cinnamon and sweet almond. Fine, ample, round, soft, velvety and complex.\n\nFetească neagră: intense and brilliant garnet red. Discreet but very specific aroma of dried plum, blackcurrant and cinnamon. Ample, velvety, round and full-bodied enough, with soft tannins.\n\nBurgund mare: garnet red with violet tints. Delicate forest fruit. Balanced, substantial and long, its astringent tannins well balanced.\n\nSyrah: bright, intense, vivid red. Pepper, black cherries and fresh forest fruit. Delicate, supple and velvety, with a sweet, spiced finish of dark chocolate.\n\nNovac: intense garnet red. Blueberries, with spicy clove and black pepper. Blueberry and strawberry on the palate, with well-integrated tannin.\n\nNegru de Drăgășani: dark red. Ripe forest fruit, cherries and spice. Velvety, with well-integrated acidity and a long finish.\n\nNegru aromat: transparent and brilliant, a deep ruby red. Black forest fruit, spice and a fine muscat aroma. Velvety, soft, harmonious and long.\n\nCabernet franc: deep ruby red. Black forest fruit. Herbaceous and vigorous, less tannic than Cabernet Sauvignon, and soft and velvety when mature.\n\nSangiovese: brilliant ruby red of medium depth. Fine, complex, well-structured aroma. Fine and typical, able to age.\n\nBăbească neagră: a moderate but vivid and brilliant red. Intense, original aroma of its grape. Very pleasant and harmonious: moderate alcohol and higher acidity make it lively and fresh, and modest tannin leaves no astringency.\n\nBarbera: intense garnet red. Complex but discreet aroma. Ample, well built, full-bodied and heavy, turning velvety with age in bottle.\n\nPetit Verdot: intense and brilliant red. Complex floral aroma. Ample, harmonious and velvety, with liquorice, ripe fruit and freshly ground pepper.\n\nMourvèdre: dark red, smelling of cherries. Velvety, with well-integrated acidity and typical spice.\n\nGrenache: brilliant purple red. Intense aroma. Harmonious, with sweet plum and spice and a soft, velvety texture.\n\nNebbiolo: clear and brilliant. The document gives it a straw-yellow colour, although it is a black grape. Delicate, with an interesting bouquet of raspberry and vanilla. Harmonious, intense, slightly tannic, well structured and fresh, with a persistent finish.",
+   "original": "Caracteristici analitice Caracteristici analitice: -tărie alcoolică dobândită: minim 9.0 % vol.; -aciditate totală (acid tartric ): minim 4.5 g/l -aciditate volatilă (acid acetic ): -maxim 18 miliechivalenţi/l pentru vinurile albe şi roze -maxim 20 miliechivalenţi/l pentru vinurile roşii. -zaharuri reducătoare, g/l (glucoză şi fructoză), în conformitate cu tipul de vin obţinut şi prevăzut de legislaţia în vigoare. -dioxid de sulf total, maxim: -150 mg/l pentru vinuri roşii seci; -200 mg/l pentru vinuri albe şi roze seci; -200 mg/l pentru vinuri roşii, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; -250 mg/l pentru vinuri albe şi roze, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; -dioxid de sulf liber: maxim 50 mg/l. Caracteristici organoleptice: 1.Fetească regală Limpiditate: limpede, strălucitor, cristalin. Culoare: galben-limonie, cu nuanţe verzui, putând ajunge până la galben-auriu. Miros: semiaromat, cu o aromă florală, discretă, Gust: proaspăt şi fructuos, sprinţar şi odihnitor, lejer. 2.Fetească albă: Limpiditate: limpede, strălucitor, cristalin. Culoare: galben-pai, cu reflexe verzui, fără urme de oxidare. Miros: delicat, cu un buchet interesant de fructe exotice şi pere. Gust: armonios, cu o fineţe naturală tipică, uşor mineral, miere de salcâm . 3.Riesling de Rhin Limpiditate: limpede, cristalin. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-RO-A1085",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-RO-A1085_sd0.txt. Summed up in English for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The hills lie below the Carpathians between the Teleajen and the Buzău, a strip 65 km long and 3 to 12 km wide, on gravels, sands and clays.\n\nThe west has red clays and iron-rich soils that suit reds, though the ground can slip. In the east, limestone and volcanic tuff give stony soils high in lime, which favour aromatic wines. Black earths (chernozems) appear towards the plain, and brown forest soils in the north.",
+   "original": "Legătura cu aria delimitată Detalii privind zona geografică: Regiunea geografică a Dealurilor Munteniei se încadrează în zona dealurilor subcarpaţilor meridionali, cuprinzând colinele şi depresiunile situate între râul Teleajen la vest şi râul Buzău la est. Este delimitată la nord de zona dealurilor înalte şi a pădurilor, iar la sud printr-o limită care corespunde, pentru centrul viticol Valea Călugărească cu şoseaua naţională Ploieşti – Buzău şi care, începând de la Urlaţi către Buzău, se retrage spre piciorul pantei la o distanţă de 2-3 km nord de şosea. Din punct de vedere geomorfologic, ea face parte din marea unitate a subcarpaţilor de curbură, în cuprinsul căreia plantaţiile viticole ocupă versanţii colinelor şi depresiunile acestora. Masivul viticol se întinde pe o lungime de cca 65 km şi are o lăţime ce variază între 3 şi 12 km. Existenţa viilor pe acest teritoriu este confirmată de săpăturile arheologice, resturile ceramice şi toponimia care atestă prezenţa plantaţiilor viticole din cele mai vechi timpuri. Cadrul natural. Litologia este reprezentată prin faciesuri aparţinând atât levantinului cât şi vilafranchianului, cu succesiuni de pietrişuri, nisipuri şi argile, din care s-au format sedimente de solificare, alcătuite din argile, luturi, nisipuri şi pietrişuri. Solurile. În cadrul podgoriei se întâlneşte o mare diversitate de soluri, datorită, atât frământărilor pe care le-a suferit regiunea, cât şi fenomenului de eroziune, care se produce foarte activ. Partea de vest a masivului prezintă soluri formate pe argile roşii, marne şi în proporţie mai redusă pe nisipuri fine roşcate. Adeseori, alternanţele dintre straturile de argilă şi cele de nisip, înclinate în sensul pantei, provoacă alunecări de terenuri, proces destul de frecvent în podgorie. Aceste soluri, cu un conţinut ridicat în oxizi de fier, sunt foarte indicate pentru cultura soiurilor pentru vinuri roşii. Solurile din partea estică a masivului au la bază calcare sarmatice, argile, gresii şi tufuri dacitice, depozite de nisipuri fine în alternanţă cu pietriş format din fragmente de roci cristaline, lehmuri şi löess. Ca tip genetic, spre vest predomină solurile brun-roşcate de pădure erodate iar în zona de est rendzinele, pseudorendzinele şi, în măsură mai mică, solurile nisipoase solificate. În anumite centre se întâlnesc soluri scheletice, cu roca mamă la mică adâncime şi cu un conţinut ridicat în carbonat de calciu, care favorizează obţinerea vinurilor aromate. La trecerea spre câmpie se întâlnesc soluri cernoziomice iar în partea de nord soluri brune de pădure. …",
+   "lang": "ro",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-RO-A1085",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-RO-A1085_sd0.txt. Summed up in English for this atlas from the official Romanian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   26.51467,
+   45.06592
+  ],
+  "bbox": [
+   26.26467,
+   44.81592,
+   26.76467,
+   45.31592
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Middle of the points of Dealu Mare and Pietroasa. Position approximate, no defined boundary in the data."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Traminer Roz"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Vin alb: Traminer roz",
+     "Vin alb: Trebbiano",
+     "Vin roze: Busuioacă de Bohotin"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-04-28; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Vin alb: Fetească regală",
+     "Vin alb: Fetească albă",
+     "Vin alb: Sauvignon blanc",
+     "Vin alb: Pinot gris",
+     "Vin alb: Aligoté",
+     "Vin alb: Tămâioasă romănească",
+     "Vin alb: Muscat Ottonel",
+     "Vin alb: Crâmpoşie selectionată",
+     "Vin roşu: Cabernet Sauvignon",
+     "Vin roşu: Merlot",
+     "Vin roşu: Fetească neagră"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Soiuri roşii/roze",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/7746",
+   "title": "Product specification PGI-RO-A1085",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

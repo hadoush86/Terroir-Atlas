@@ -1,0 +1,196 @@
+{
+ "id": "bg-stambolovo",
+ "name": {
+  "local": "Стамболово",
+  "translit": "Stambolovo"
+ },
+ "country": "BG",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-BG-A1487",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2007-05-10"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-BG-A1487 — Стамболово",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6375"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/bg/bg-stambolovo.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   25.67969,
+   41.72585
+  ],
+  "bbox": [
+   25.56064,
+   41.60848,
+   25.8183,
+   41.84297
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "muscat-a-petits-grains-blancs",
+   "pamid"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-BG-A1487",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BG-A1487_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "merlot-noir": "Merlot",
+   "pamid": "Pamid",
+   "muscat-a-petits-grains-blancs": "Tamyanka"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "pamid"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-BG-A1487",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-BG-A1487_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 1112.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The white has white fruit, citrus and flowers. Reds have red forest fruit with spice, smoke, chocolate and cinnamon, full and ripe, with soft tannins.\n\nWhites and rosés need at least 10.5% alcohol, 4 g/L of total acidity and 16 g/L of extract without sugar. Volatile acidity is at most 13.3 meq/L and total sulphur dioxide at most 200 mg/L.\n\nReds need at least 11.5% alcohol, 4 g/L of total acidity and 20 g/L of extract without sugar. Volatile acidity is at most 15 meq/L and total sulphur dioxide at most 150 mg/L. For Pamid, a light red, 10.5% alcohol is enough.\n\nThe wines are dry: residual sugar is at most 4 g/L, or 9 g/L if total acidity is no more than 2 g/L below it.\n\nTamyanka: straw yellow with a green tint. Fine Muscat scent with white fruit, citrus and flowers, full, fruity and fresh.\n\nRosé: bright strawberry. Wild strawberry, cherry and flowers, juicy and fresh.\n\nPamid: light red. Ripe red fruit, soft and light, for early drinking.\n\nCabernet Sauvignon: dark red with violet tints. Ripe black forest fruit, blackcurrant, spice, smoke, chocolate and cinnamon, juicy, with soft tannins.\n\nMerlot: dense ruby red with purple tints. Ripe red fruit, baked plum, raisin and a light touch of vanilla, leather and spice, full, with balanced tannins.",
+   "original": "Тамянка Аналитични характеристики: •действително алкохолно съдържание: минимум 10,5 об. %; •общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина: не повече от 13.3 meq; •общ серен диоксид: не повече от 200 mg/l; •беззахарен екстракт: минимум 16 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. Допуска се незначителна утайка от багрилна материя, възникнала в следствие продължително стареене в бутилки; •Цвят: сламено-жълт със зеленикав оттенък; •Аромат и вкус: фин мискетов аромат с нюанси на бели плодове, цитруси и цветя , вкусът е балансиран, плътен, плодов и свеж. Розе Аналитични характеристики: •действително алкохолно съдържание: минимум 10,5 об. %; •общо съдържание на захари: до 4 g/l или 9 g/l, при условие, че общата киселинност, изразена в грамове винена киселина на литър, е не повече от 2 грама под съдържанието на остатъчната захар; •обща киселинност, като винена киселина – минимум 4 g/l; •летлива киселинност, като оцетна киселина: не повече от 13.3 meq; •общ серен диоксид: не повече от 200 mg/l; •беззахарен екстракт: минимум 16 g/l. Органолептични характеристики: •Бистрота -бистра течност с блясък. …",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A1487",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A1487_sd0.txt. Summed up in English for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The vineyards of the places listed below are in the south of the Thracian lowland and the north-west of the Eastern Rhodopes. The climate is moderate continental, with a gentle Mediterranean influence, so winter is mild and summer hot. The land is broken and half mountain, at about 250 m.\n\nOver the growing season, days above 10°C add up to 4,000°C of warmth. The hottest month averages 23.6°C. About 630 mm of rain falls a year. The soils are cinnamon forest soils and limey black earth, light to heavy sandy clay.\n\nThe slopes of the Rhodopes, the gentle Mediterranean influence, the folded land and the typical cinnamon forest soils give full, concentrated, fruity wines.\n\nThe area covers land in Gledka, Tsareva Polyana, Kralevo, Stambolovo, Malak Izvor, Golyam Izvor, Tankovo, Zimovina and Lyaskovets.",
+   "original": "Стамболово Данни за географския район Лозовите насаждения в землищата на с. Гледка, с. Царева поляна, с. Кралево, с. Стамболово, с. Малък извор, с. Голям извор, с. Тънково, с. Зимовина и с. Лясковец, попадат в южната част на Тракийската низина и северозападните части на Източните Родопи. Климатът е умерено-континентален, като се чувства нежното влияние на Средиземно море. В резултат на това зимата е мека, а лятото горещо. Релефът е пресечен, полупланински, а надморската височина е около 250 m. Средната годишна сума на валежите е около 630 mm. Общата температурна сума за периода със средни дневни температури над 10 ºС (април-октомври) е 4000 ºC. Средно-дневната температура на най-топлия месец е 23.6 ºC. Почвените типове са: канелени горски почви леко и тежко песъчливо-глинести и карбонатни черноземни почви, леко до тежко песъчливо-глинести. Данни за продукта Бялото вино е с аромат на бели плодове, цитруси и цветя, с балансиран, плътен и свеж вкус. Розето е с искрящ ягодов цвят, ароматът му е елегантен, с нюанси на горска ягода, череша и цветя. Тялото е със силен цветист аромат, комплексно, сочно, с приятна свежест на послевкус. Червените вина са с аромати на червени горски плодове, примесени с акценти на подправки, дим, шоколад и канела, вкусът е плодов, плътен, хармоничен, с меки танини и усещане за зрялост. Причинна взаимовръзка Характерният климат на района, повлиян от склоновете на планината Родопи и нежното влияние на Средиземно море, в съчетание с нагънатия релеф и типичните канелени горски почви, както и ограниченията на човешкия фактор, го предопределят като район за производство на плътни, екстрактивни и богати на плодови аромати вина.",
+   "lang": "bg",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-BG-A1487",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-BG-A1487_sd0.txt. Summed up in English for this atlas from the official Bulgarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Тамянка: Тамянка"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

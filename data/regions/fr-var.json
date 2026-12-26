@@ -1,0 +1,446 @@
+{
+ "id": "fr-var",
+ "name": {
+  "local": "Var"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-FR-A1145",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1978-03-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-FR-A1145 — Var",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2927"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "crouchen",
+   "villard-noir",
+   "muscat-a-petits-grains-rouges",
+   "mouyssagues",
+   "persan",
+   "muscadelle",
+   "cot",
+   "mueller-thurgau-weiss",
+   "vermentino",
+   "perdea",
+   "villard-blanc",
+   "bourboulenc",
+   "courbu-noir",
+   "couderc-noir",
+   "bouchales",
+   "counoise",
+   "monastrell",
+   "negrette",
+   "pascal-blanc",
+   "sangiovese",
+   "viognier",
+   "courbu-blanc",
+   "courbu-petit",
+   "ondenc",
+   "muscat-hamburg",
+   "mourvaison",
+   "muscat-a-petits-grains-roses",
+   "duras",
+   "bouillet",
+   "muscat-ottonel",
+   "muscardin",
+   "manseng-petit-blanc",
+   "muscat-of-alexandria",
+   "muscat-a-petits-grains-blancs",
+   "sciaccarello",
+   "aramon-blanc",
+   "chardonnay-blanc",
+   "riesling-weiss",
+   "chasan",
+   "valdiguie",
+   "altesse",
+   "garnacha-tinta",
+   "alphonse-lavallee",
+   "chatus",
+   "chenanson",
+   "aligote",
+   "chenin-blanc",
+   "manseng-gros-blanc",
+   "grolleau-noir",
+   "grolleau-gris",
+   "gringet",
+   "arrouya",
+   "arriloba",
+   "teoulier-noir",
+   "lauzet",
+   "segalin",
+   "carmenere",
+   "terret-blanc",
+   "terret-gris",
+   "joubertin",
+   "varousset",
+   "aramon-gris",
+   "terret-noir",
+   "castets",
+   "knipperle",
+   "arbane",
+   "aranel",
+   "tibouren",
+   "cesar",
+   "aramon-noir",
+   "jurancon-noir",
+   "jurancon-blanc",
+   "garnacha-roja",
+   "saint-macaire",
+   "gascon",
+   "sauvignon-gris",
+   "gamay-noir",
+   "sacy",
+   "fer",
+   "gewuerztraminer",
+   "feunate",
+   "fuella-nera",
+   "saint-pierre-dore",
+   "folignan",
+   "folle-blanche",
+   "sauvignon-blanc",
+   "gamay-teinturier-de-bouze",
+   "cudiverta",
+   "alicante-henri-bouschet",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "clarin",
+   "roublot",
+   "gramon",
+   "graisse",
+   "genovese",
+   "arinarnoa",
+   "trebbiano-toscano",
+   "gouget",
+   "roussanne",
+   "roussette-d-ayze",
+   "colombard",
+   "goldriesling",
+   "tourbat",
+   "claverie",
+   "syrah",
+   "cabernet-sauvignon",
+   "silvaner-gruen",
+   "merlot-noir",
+   "pinot-noir",
+   "merlot-blanc",
+   "merille",
+   "semillon",
+   "baroque",
+   "cabernet-franc",
+   "meslier-saint-francois",
+   "piquepoul-blanc",
+   "piquepoul-gris",
+   "piquepoul-noir",
+   "semebat",
+   "barbaroux",
+   "marselan",
+   "marsanne",
+   "melon",
+   "biancu-gentile",
+   "meslier-petit",
+   "egiodola",
+   "servanin",
+   "verdot-petit",
+   "graciano",
+   "blanc-dame",
+   "ekigaina",
+   "elbling-weiss",
+   "montils",
+   "monerac",
+   "pinot-gris",
+   "mondeuse-noire",
+   "mauzac-blanc",
+   "mondeuse-blanche",
+   "mollard",
+   "pinot-blanc",
+   "molette",
+   "etraire-de-la-dui",
+   "verdesse",
+   "brun-argente",
+   "milgranet",
+   "pinot-meunier",
+   "pineau-d-aunis",
+   "caladoc",
+   "veltliner-fruehrot",
+   "auxerrois",
+   "tempranillo-tinto",
+   "calitor-noir",
+   "carignan-blanc",
+   "tannat",
+   "aubun",
+   "aubin-vert",
+   "aubin-blanc",
+   "viura",
+   "mauzac-rose",
+   "prunelard",
+   "parraleta",
+   "garnacha-peluda",
+   "liliorila",
+   "marechal-foch",
+   "carignan-noir",
+   "manseng-noir",
+   "select",
+   "mancin",
+   "portan",
+   "portugieser-blau",
+   "seinoir",
+   "raffiat-de-moncade",
+   "brun-fourca",
+   "corbeau",
+   "plant-de-couston",
+   "furmint",
+   "gamaret",
+   "negret-de-banhars",
+   "plant-de-brunel",
+   "aspiran-blanc",
+   "aspiran-gris",
+   "aspiran-noir",
+   "arbois-blanc",
+   "braquet-noir",
+   "tressot-noir",
+   "camaralet",
+   "malingre-precoce",
+   "palomino-fino",
+   "bukettrebe",
+   "servant",
+   "alvarega",
+   "beclan-petit",
+   "planta-fina",
+   "honigler",
+   "bachet-noir"
+  ],
+  "unresolved": [
+   {
+    "name": "Muscat Cendré",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Muresconu",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Noir Fleurien",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Pagadebiti",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Oberlin",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Riminèse",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Rosé du Var",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Grassen",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Durif",
+    "why": "ambiguous"
+   },
+   {
+    "name": "Picardan",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1145",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1145_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1145",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1145_sd0.txt."
+  },
+  "spec_names": {
+   "arbois-blanc": "Orbois",
+   "braquet-noir": "Brachet",
+   "tressot-noir": "Tressot",
+   "camaralet": "Camaralet de Lasseube",
+   "malingre-precoce": "Precoce de Malingre",
+   "palomino-fino": "Listán",
+   "bukettrebe": "Bouquettraube",
+   "calitor-noir": "Bouteillan",
+   "servant": "Gros Vert",
+   "alvarega": "Carcajolo Blanc",
+   "beclan-petit": "Béclan",
+   "planta-fina": "Mayorquin",
+   "fer": "Bequignol",
+   "honigler": "Precoce Bousquet",
+   "bachet-noir": "Bachet"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-var.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   6.26423,
+   43.41514
+  ],
+  "bbox": [
+   5.65603,
+   42.98182,
+   6.93372,
+   43.80873
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (FR825 Var). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-FR-A1145",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-FR-A1145_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Var covers still wines and quality sparkling wines, in red, rosé and white. Still wines have at least 9% actual alcohol. Wines with at least 45 g/L of sugar (glucose and fructose) follow a special limit for volatile acidity, set by ministerial order. All other limits, for both kinds, are those of EU law.\n\nRosés are usually pale, lively and fruity, and vary with the grapes and method. Reds are usually fleshy and well built, and the more concentrated ones can be powerful. Whites and sparkling wines are fine, fruity and lively.",
+   "original": "Caractéristiques analytiques L’indication géographique protégée « Var» est réservée aux vins tranquilles, et aux vins mousseux de qualité, rouges, rosés et blancs. Les vins tranquilles bénéficiant de l’indication géographique protégée « Var » présentent un titre alcoométrique volumique acquis au moins égal à 9 %. Les vins, dont la teneur en sucres fermentescibles (glucose et fructose) est supérieure ou égale à 45 grammes par litre, présentent à titre dérogatoire une teneur en acidité volatile fixée par arrêté conjoint du ministre chargé de la consommation et du ministre chargé de l’agriculture. Pour les vins tranquilles et vins mousseux de qualité, les teneurs (seuil ou limite) en titre alcoométrique acquis (mousseux seulement), titre alcoométrique total, acidité totale, acidité volatile, anhydride sulfureux total et anhydride carbonique (mousseux seulement) sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rosés présentent généralement une robe de couleur pâle. Ils sont caractérisés principalement par leur vivacité et des arômes fruités, évidemment variables selon les cépages et les techniques de vinification utilisées. Les vins rouges sont généralement charnus avec une bonne structure, parfois puissants pour les vins plus concentrés. Les vins blancs ainsi que les vins mousseux de qualité allient finesse, fruité et vivacité.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1145",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1145_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "Var is a department of Provence, in the south-east of France, between Bouches-du-Rhône to the west and Alpes-Maritimes to the east, with the Mediterranean to the south. It is named after the coastal river Var, which once marked its eastern edge.\n\nWest of a line from Toulon to Draguignan the rock is limestone, covered with low scrub. To the east it is crystalline, with taller scrub and forests of pine and oak. Neither gives much humus. Soils are generally poor and well drained but wash away easily, which suits the vine. The official text says that the Romans brought the vine here 2,600 years ago.\n\nSunshine marks the climate. Summers are hot and dry, winters mild, and rain comes in autumn and spring. Wide temperature swings help growers choose which plots suit reds and which suit rosés.\n\nThe main wind is the Mistral, from the north. It is icy in winter and brings some coolness in summer. It can be violent, but it keeps the vines dry and protects them from mildew.\n\nProduction has settled at about 250,000 hl a year in the early 21st century. On average 70% is rosé, mostly from blends.",
+   "original": "Informations détaillées sur la zone géographique: Le Var est l’un des départements situés dans la région Provence-Alpes-Côte d'Azur au Sud-Est de la France. Il tient son nom du fleuve côtier Var qui en fixait jadis la limite orientale. Il est délimité à l’ouest par le département des Bouches-du-Rhône, au nord par le département des Alpes de Haute-Provence, à l’est par le département des Alpes-Maritimes et enfin au sud par la mer Méditerranée. La zone géographique présente un relief varié avec deux parties géologiquement différentes: une partie calcaire à l'ouest d'un axe Toulon-Draguignan, et une partie cristalline à l'est. A ces deux ensembles géologiques distincts sont associés deux types de végétations caractéristiques de la zone méditerranéenne, à savoir : la garrigue sur les sols calcaires et le maquis et la forêt (pins et chênes) sur les sols plus cristallins. Ces deux types de végétation n’apportent que peu d’humus. Les sols du Var sont généralement pauvres, bien drainés mais sensibles à l’érosion. Ce terrain est favorable au développement de la vigne. Les Romains ne s’y étaient pas trompés lorsqu’il y a 2600 ans, ils introduisirent la vigne en développant la Provincia Romana (la Provence). L’une des principales caractéristiques du climat varois est l’ensoleillement. Le département du Var bénéficie d’un climat méditerranéen caractérisé par des étés chauds et secs et des hivers doux avec deux périodes pluvieuses en automne et au printemps. Ces conditions sont propices à la culture de la vigne et les amplitudes thermiques très souvent intéressantes conduisent à caractériser les parcelles à dédier à la vinification des vins rouges et rosés. Le vent dominant dans la région est le Mistral (nord). Glacial en hiver après avoir glissé sur les neiges alpines, mais garant d’un peu de fraîcheur en été. Certes, il est parfois violent mais le viticulteur retient surtout sa qualité essentielle : il préserve la vigne d’une ambiance trop humide et de ses néfastes pressions cryptogamiques (mildiou). Informations détaillées sur le produit: Depuis sa création, la production de l’Indication géographique protégée « Var » (Vin de Pays du Var) n’a cessé de se développer pour se stabiliser en ce début du ème XXI siècle aux alentours de 250 000 hl. La production est majoritairement orientée vers des vins rosés (70% en moyenne), essentiellement issus d’assemblage. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-FR-A1145",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-FR-A1145_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Muscat Cendré",
+     "Noir Fleurien",
+     "Oberlin",
+     "Rosé du Var",
+     "Grassen"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Muresconu",
+     "Pagadebiti",
+     "Riminèse",
+     "Durif",
+     "Picardan"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1978-03-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Quality sparkling wine"
+  ],
+  "colours_words": "est réservée aux vins tranquilles, et aux vins mousseux de qualité, rouges, rosés et blancs",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-FR-A1145",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

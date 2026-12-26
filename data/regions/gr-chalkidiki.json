@@ -1,0 +1,201 @@
+{
+ "id": "gr-chalkidiki",
+ "name": {
+  "local": "Χαλκιδική",
+  "translit": "Chalkidiki"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1403",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1403 — Χαλκιδική",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7183"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "limnio",
+   "syrah",
+   "athiri-lefko-kotinis",
+   "trebbiano-toscano",
+   "malagouzia",
+   "viognier",
+   "muscat-of-alexandria",
+   "garnacha-tinta"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1403",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1403_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1403",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1403_sd0.txt."
+  },
+  "spec_names": {
+   "viognier": "Viogner",
+   "muscat-of-alexandria": "Moschato Alexandrias",
+   "garnacha-tinta": "Grenache Rouge"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-chalkidiki.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   23.39539,
+   40.29699
+  ],
+  "bbox": [
+   23.00526,
+   39.91598,
+   24.02107,
+   40.64261
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR127 Chalkidiki). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1403",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1403_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry and medium sweet white, red and rosé wines.\n\nDry white: at least 11% alcohol and up to 9 g/L of sugar. Medium dry white: at least 11% alcohol and 4.5 to 17.5 g/L of sugar. Medium sweet white: at least 11% alcohol.\n\nThe grapes must give a natural alcohol of at least 10.5%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5% Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g/l ): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L 2. Οίνος λευκός ημίξηρος Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0% Vol. --Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ ( g/l ): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g /l ): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 250 mg/L*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1403",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1403_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Ancient vineyards are recorded in Chalkidiki, at Mende, Skione, Akanthos and on the Athos peninsula, and at Stagira, where Aristotle himself had a vineyard. The white of Mende was for centuries one of the famous and most traded Greek wines. Torone and Akanthos followed with wines of their own.\n\nIn Byzantine times the many monasteries of Mount Athos, for whose monks wine was a staple, filled almost all of Chalkidiki with vines. By the 10th century there was so much wine that it was sold in Thessaloniki, then shipped to Constantinople and abroad.\n\nThe wine was kept in special stores inside the monasteries and on their estates across Chalkidiki. It was known well beyond Greece.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Για την αρχαϊκή και την κλασική περίοδο έχουμε πολλές πληροφορίες για την καλλιέργεια της αμπέλου και την οινοποιία στη Μακεδονία κυρίως από κείμενα της περιόδου, από παραστάσεις σε νομίσματα κυρίως του 6ου αι π.Χ. και σε μικρότερο βαθμό από παραστάσεις σε αγγεία της κλασικής περιόδου. Σύμφωνα με τις πληροφορίες, υπήρχαν αμπελώνες στη Χαλκιδική (στη Μένδη, Σκιώνη, Άκανθο και στη χερσόνησο του Αγίου Όρους), στη Θάσο, στην Πέλλα και στα Στάγειρα, όπου και ο ίδιος ο Αριστοτέλης διατηρούσε αμπελώνα. Στον αμπελώνα στη Χαλκιδική, ο πιο ονομαστός οίνος ήταν ο λευκός οίνος Μένδης. Για πολλούς αιώνες συγκαταλεγόταν μέσα στους διάσημους και ιδιαίτερα εμπορικούς ελληνικούς οίνους, ενώ και άλλες περιοχές της Χαλκιδικής ακολουθούσαν με τα κρασιά τους (οίνος Τορώνης και οίνος Ακάνθου). Στη Βυζαντινή εποχή, η αμπελοκαλλιέργεια εδώ βρέθηκε σε μεγάλη άνθηση. Εξίσου σημαντική, αν όχι σημαντικότερη περιοχή για την οινοπαραγωγή στην περίοδο του Βυζαντίου ήταν η Χαλκιδική. Λόγω των πολλών μονών στο Άγιο Όρος -πολλών περισσότερων από ότι σήμερα-και της θέσης του κρασιού ως βασικού στοιχείου διατροφής των μοναχών, όλη σχεδόν η Χαλκιδική, τόσο στο νότο, όσο και στα βορειοδυτικά, μέχρι τη σημερινή Καλαμαριά, ήταν γεμάτη από αμπέλια που χρησίμευαν για οινοπαραγωγή. Η συστηματική καλλιέργεια των αμπελιών είχε ως ο αποτέλεσμα τον 10 αι. να υπάρχει αφθονία κρασιού στο Άγιο Όρος, να αρχίσει η εμπορία του πρώτα στη Θεσσαλονίκη και αργότερα η μεταφορά του με πλοία σε άλλες περιοχές της Μακεδονίας, στην Κωνσταντινούπολη και σε άλλες χώρες. Το κρασί αποθηκευόταν σε ειδικές αποθήκες μέσα στις μονές, τα βαγεναριά, και σε αντίστοιχες αποθήκες στα μετόχια των μονών σε όλη τη Χαλκιδική. Από τα παλιά χρόνια, στην αρχαία Ακανθο, στην περιοχή της σημερινής Ιερισσού Χαλκιδικής, υπήρχε η παράδοση της παραγωγής κρασιού, από σταφύλια εκλεκτής ποιότητας. Μάλιστα, το κρασί της περιοχής ήταν γνωστό, όχι μόνο στην Ελλάδα, αλλά και πέρα από τα σύνορα αυτής. Σημαντικό ρόλο προς αυτή την κατεύθυνση διαδραμάτισε το λιμάνι της Ιερισσού, που πολλές φορές αποτελούσε σημείο αναφοράς πολλών εμπορικών πλοίων. Η παραγωγή οίνου στην περιοχή βεβαιώνεται και από το Θουκυδίδη, αλλά και από την παράσταση φύλλων αμπελιού σε σειρά από τετράδραχμά της, που ως ένα βαθμό μαρτυρά τη μεγάλη εξαγωγή του κρασιού, λόγω της πολύ καλής ποιότητάς του. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1403",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1403_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Οίνος λευκός ξηρός: Ροδίτης",
+     "Οίνος λευκός ξηρός: Ασύρτικο",
+     "Οίνος λευκός ημίξηρος: Ροδίτης",
+     "Οίνος λευκός ημίξηρος: Ασύρτικο",
+     "Οίνος λευκός ημίγλυκος: Ροδίτης",
+     "Οίνος λευκός ημίγλυκος: Ασύρτικο",
+     "Οίνος Ερυθρός ξηρός: Cabernet Sauvignon",
+     "Οίνος Ερυθρός ημίξηρος: Cabernet Sauvignon",
+     "Οίνος Ερυθρός ημίγλυκος: Cabernet Sauvignon"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος Ερυθρός ξηρός, ημίξηρος, ημίγλυκος | Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος | Οίνος Ερυθρωπός ξηρός, ημίξηρος, ημίγλυκος",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11309",
+   "title": "Single document PGI-GR-A1403",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

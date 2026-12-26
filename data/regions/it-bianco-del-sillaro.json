@@ -1,0 +1,167 @@
+{
+ "id": "it-bianco-del-sillaro",
+ "name": {
+  "local": "Bianco del Sillaro",
+  "alt": [
+   "Sillaro"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0526",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0526 — Bianco del Sillaro / Sillaro",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4781"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "albana-bianca"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0526",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0526_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0526",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0526_sd0.txt."
+   }
+  ],
+  "principal": [
+   "albana-bianca"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0526",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0526_sd0.txt."
+  },
+  "spec_names": {
+   "albana-bianca": "Albana"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-bianco-del-sillaro.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   11.66286,
+   44.26427
+  ],
+  "bbox": [
+   10.8037,
+   43.74073,
+   12.75564,
+   44.80476
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD59 Rimini, ITD58 Forlì-Cesena, ITD57 Ravenna, ITD55 Bologna). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0526",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0526_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Sillaro, or Bianco del Sillaro, is made from Albana grapes that are not used for the DOCG wine of the same name. It is straw yellow. The nose is intense, with floral or fruity scents, and the taste dry and savoury. There is also a lightly sparkling type. Total alcohol is at least 10%, dry extract without sugar at least 13 g/L and total acidity at least 3.5 g/L.\n\nThe Novello is made from the same grapes and is straw yellow. The nose is fruity and fairly intense, which comes from carbonic maceration. The taste is nicely soft and savoury. Total alcohol is at least 10%.",
+   "original": "Sillaro o Bianco del Sillaro (anche frizzante) Breve descrizione testuale Il vino a denominazione di origine controllata “Sillaro” o “Bianco del Sillaro” ottenuto dalle uve di Albana che non vengono utilizzate per dare origine all’omonimo vino a DOCG, è un vino che presenta un color giallo paglierino, un odore intenso con sentori floreali e/o fruttati e con un sapore secco e sapido, frizzante nella specifica tipologia. titolo alcolometrico volumico totale minimo 10,00 % vol. estratto non riduttore minimo: 13,0 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Sillaro o Bianco del Sillaro novello Breve descrizione testuale Il vino a denominazione di origine controllata “Sillaro” o “Bianco del Sillaro” novello, anch’esso ottenuto dalle uve di Albana che non vengono utilizzate per dare origine all’omonimo vino a DOCG, è un vino che presenta un color giallo paglierino, un odore di buona intensità e fruttato, derivato dall’ utilizzo della tecnica della macerazione carbonica delle uve ed un sapore di buona morbidezza e sapidità. titolo alcolometrico volumico totale minimo 10,00 % vol. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0526",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0526_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The wine is named after the river that some take as the western edge of Romagna. The area covers hill communes and the plain just below the Via Emilia, where Albana was widely grown in the past.\n\nPlace and grape together give wines with some structure and good freshness. Local custom settled on still and lightly sparkling wines. The bubbles came from bottling wine with some sugar left, which fermented again in spring. The first Albana picked was used for a wine to drink young, and from that came the Novello.",
+   "original": "SILLARO o BIANCO DEL SILLARO Porta il nome del fiume che alcuni pongono come limite occidentale della Romagna. L’areale di produzione comprende comuni di colle e di pianura immediatamente sottostante la Via Emilia, che in passato si sono caratterizzati per una buona presenza in coltivazione del vitigno Albana. L’interazione ambiente-vitigno consente di ottenere vini di una certa struttura e al contempo di buona freschezza, che gli usi e costumi locali hanno consolidato nella forma ferma e frizzante Quest’ ultima era la conseguenza di imbottigliamento di prodotti con un certo residuo zuccherino che a primavera rifermentavano. La prima raccolta di Albana era utile per produrre un vino di pronta beva. Da quì il Novello",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0526",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0526_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "id": "gr-evvoia",
+ "name": {
+  "local": "Εύβοια",
+  "translit": "Evvoia"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1559",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1559 — Εύβοια",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6081"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "moschofilero",
+   "sauvignon-blanc",
+   "merlot-noir",
+   "aidani-aspro",
+   "syrah",
+   "karabraimis",
+   "athiri-lefko-kotinis",
+   "garnacha-blanca",
+   "mandilaria",
+   "malagouzia",
+   "monemvassia",
+   "garnacha-tinta",
+   "mavroudi-arachovis"
+  ],
+  "unresolved": [
+   {
+    "name": "Vradyano",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1559",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1559_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1559",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1559_sd0.txt."
+  },
+  "spec_names": {
+   "monemvassia": "Monemvasia",
+   "garnacha-tinta": "Grenache Rouge",
+   "mavroudi-arachovis": "Ritino"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-evvoia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   23.91785,
+   38.49989
+  ],
+  "bbox": [
+   22.82894,
+   37.9562,
+   24.68185,
+   39.03851
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR242 Evvoia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1559",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1559_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry, medium dry, medium sweet and sweet white, red and rosé wines.\n\nThe white wines must hold at least 11.5% alcohol. Sugar by style: dry up to 9 g/L; medium dry 4.5 to 17.5 g/L; medium sweet 12.5 to 45 g/L.\n\nThe grapes must give a natural alcohol of at least 11%. Total acidity is 3.5 to 7.5 g/L, volatile acidity at most 1.08 g/L and total sulphur dioxide at most 200 or 250 mg/L, depending on the wine.",
+   "original": "Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος, γλυκός Αναλυτικά χαρακτηριστικά: 1. Οίνος λευκός ξηρός -Ελάχιστος αποκτημένος αλκοολικός τίτλος : 11.5 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,5% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα ( g/l ): Μέγιστη 9,0* -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5-Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l):200 2. Οίνος λευκός ημίξηρος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.5 % Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Ελάχιστη 4,5 -Μέγιστη 17,5** -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ ( g /l ): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου(mg /l):250*** 3. Οίνος λευκός ημίγλυκος -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.5 % Vol -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0% Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l ): Ελάχιστη 12,5 -Μέγιστη 45 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3.5 -Μέγιστη 7,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1.08 -Μέγιστη περιεκτικότητα των οίνων σε ολικό διοξείδιο του θείου (mg/l): 250 4. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1559",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1559_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Vine growing here goes back to antiquity, as the Iliad shows. The Abantes, the first Greek tribe to settle on Evia, lived mainly around Chalkida and Eretria between 2100 and 1900 BC. The poet Theognis praises the good vineyards of the Lelantine plain.\n\nHomer calls Istiaia, on this island, rich in grapes.\n\nBetween Chalkida and Eretria alone, about 10,000 stremmata were once planted, with Savatiano, Roditis and Mavri Koundoura among the grapes. A stremma is a tenth of a hectare.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η αμπελοκαλλιέργεια στην περιοχή ήταν αναπτυγμένη όπως αποδεικνύεται και από τον Όμηρο στο έπος της Ιλιάδας. Αβαντίς είναι η αρχαία ονομασία της Εύβοιας προερχόμενη από το όνομα των κατοίκων της. Οι Άβαντες ήταν το πρώτο προϊστορικό ελληνικό φύλλο που εγκαταστάθηκε στην Εύβοια, κυρίως γύρω από την Χαλκίδα και την Ερέτρια, μεταξύ 2100 -1900 π.Χ. Σύμφωνα με ένα μύθο το όνομά τους πήραν από τη νύμφη Άβα. Ήταν φιλοπόλεμος μαχητικός λαός που είχε πάρει μέρος μεταξύ άλλων και στον Τρωικό Πόλεμο με αρχηγό τον Βασιλιά Ελεφήνωρα. «Και τους ανδρείους Άβαντας κατοίκους της Ευβοίας από Χαλκίδ’ Ερέτριαν και απ’ την σταφυλοφόραν Ιστίαιαν και Κήρινθον ακρόγιαλην και ακόμη από το Δίον το υψηλό, την Κάρυστον και Στύρα, τους διοικούσε ο φοβερός στην μάχην Ελεφήνωρ Χαλκωδοντιάδης αρχηγός των ψυχερών Αβάντων. Γοργόποδοι με τα μαλλιά στες πλάτες απλωμένα, λογχιστές ήσαν πρόθυμοι με τα μακριά κοντάρια στα στήθη επάνω των εχθρών τους θώρακες να σπάσουν και αυτόν σαράντα ολόμαυρα καράβια ακολουθούσαν.» ΙΛΙΑΔΟΣ -ΡΑΨΩΔΙΑ Β΄ (στίχοι : 494-590) Παρατίθεται απόσπασμα του Θεόγνι του Μεγαρεύς (784, 892) που σχετίζεται με την αμπελουργική παράδοση της Εύβοιας από τους αρχαίους χρόνους.: “ήλθον δ’ Ευβοίης απελόειν πεδίον.. και Ληλάντου δ’αγαθόν κείρεται οινοπέδου”. Πιθανολογώντας την έκταση των αμπελώνων, μόνο μεταξύ Χαλκίδας και Ερέτριας καλλιεργούνταν 10.000 στρέμματα από τις ποικιλίες Σαββατιανό, Ροδίτης, Μαύρη Κουντούρα, Καραμπραϊμης. Πλέον με ποιοτικό προσανατολισμό και πίστη στην περιοχή, η Εύβοια ανήκει στη νέα γενιά ανερχόμενων και πολλά υποσχόμενων περιοχών με εξειδίκευση στην ποικιλία Syrah, τα έντονα αρωματικά λευκά και την παγκόσμια καταξίωση στα γλυκά κρασιά. Είναι ιδιαίτερη εμπειρία οι δρόμοι και διαδρομές του κρασιού στη νότια Εύβοια. Ο καρυστινός αμπελώνας, μια παράδοση που χάνεται στα βάθη των αιώνων, διευρύνθηκε πολύ το δεύτερο μισό του 20ου αιώνα και έπαιξε πρωτεύοντα ρόλο στην οικονομία της περιοχής. Καρυστινοί έμποροι έκαναν γνωστό στις αγορές του Βόλου και της Θεσσαλονίκης το μούστο της Καρυστίας. Χιλιάδες ξύλινα βαρέλια με μούστο φορτώθηκαν σε μεγάλα καΐκια από το λιμάνι της Καρύστου. Κάτι ανάμεσα σε πανηγύρι και πόλεμο. Τον 6ο μ.Χ. αιώνα η ευβοϊκή Κύμη αναφέρεται ως πόλη από τον γεωγράφο Στέφανο τον Βυζάντιο, ενώ κατά την περίοδο της δυτικής κυριαρχίας στην Εύβοια (1204-1470) είναι γνωστή και ως λιμάνι (Porto Chimi). Την τελευταία περίοδο της τουρκοκρατίας αναπτύσσεται οικονομικά χάρη, κυρίως, στην παραγωγή και το εμπόριο κρασιού. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1559",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1559_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Vradyano"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος ερυθρός ξηρός, ημίξηρος, ημίγλυκος, γλυκός | Οίνος λευκός ξηρός, ημίξηρος, ημίγλυκος, γλυκός | Οίνος ερυθρωπός ξηρός, ημίξηρος, ημίγλυκος, γλυκός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11226",
+   "title": "Single document PGI-GR-A1559",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

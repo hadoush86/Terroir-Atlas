@@ -1,0 +1,247 @@
+{
+ "id": "it-epomeo",
+ "name": {
+  "local": "Epomeo"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0258",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0258 — Epomeo",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5224"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "bombino-bianco",
+   "biancolella",
+   "barbera-nera",
+   "ragusano",
+   "ancellotta",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "forastera",
+   "fiano",
+   "guarnaccia",
+   "greco-nero",
+   "catalanesca",
+   "sciascinoso",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "sangiovese",
+   "san-lunardo",
+   "lagorthi",
+   "trebbiano-toscano",
+   "primitivo",
+   "piedirosso",
+   "coda-di-volpe-bianca"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0258",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0258_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0258",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0258_sd0.txt."
+   }
+  ],
+  "principal": [
+   "cabernet-sauvignon",
+   "bombino-bianco",
+   "biancolella",
+   "barbera-nera",
+   "ragusano",
+   "ancellotta",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "forastera",
+   "fiano",
+   "falanghina-flegrea",
+   "guarnaccia",
+   "greco-nero",
+   "trebbiano-toscano",
+   "coda-di-volpe-bianca",
+   "catalanesca",
+   "sciascinoso",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "sangiovese",
+   "san-lunardo",
+   "lagorthi",
+   "primitivo",
+   "piedirosso"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0258",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0258_sd0.txt."
+  },
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "bombino-bianco": "Bombino Bianco",
+   "biancolella": "Biancolella",
+   "barbera-nera": "Barbera",
+   "ragusano": "Asprinio Bianco",
+   "ancellotta": "Ancellotta",
+   "aleatico": "Aleatico",
+   "aglianicone": "Aglianicone",
+   "aglianico": "Aglianico",
+   "forastera": "Forastera",
+   "fiano": "Fiano",
+   "falanghina-flegrea": "Falanghina",
+   "guarnaccia": "Guarnaccia",
+   "greco-nero": "Greco Nero",
+   "trebbiano-toscano": "Greco Bianco",
+   "coda-di-volpe-bianca": "Coda di Volpe",
+   "catalanesca": "Catalanesca",
+   "sciascinoso": "Olivella Nera",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "montonico-bianco": "Montonico Bianco",
+   "montepulciano": "Montepulciano",
+   "merlot-noir": "Merlot",
+   "sangiovese": "Sangiovese",
+   "san-lunardo": "S. Lunardo",
+   "lagorthi": "Verdeca",
+   "primitivo": "Primitivo",
+   "piedirosso": "Piedirosso"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-epomeo.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   13.8959,
+   40.7148
+  ],
+  "bbox": [
+   13.82267,
+   40.67639,
+   13.97733,
+   40.79361
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF33 Napoli). The demarcated area lies within them and can be smaller. The pin stands on Serrara Fontana, the village on the slope of Mount Epomeo on Ischia.",
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3166657",
+    "title": "Serrara Fontana",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0258",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0258_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Epomeo Bianco is straw yellow, light to deep. The nose is fruity and floral, and the taste dry and balanced.\n\nThe Rosato is pink, light to deep. The nose is floral and characteristic, and the taste dry and balanced, sometimes medium-sweet.\n\nThe Rosso is ruby, light to deep. The nose is fruity, floral and characteristic. The taste runs from dry to sweet, savoury and full-bodied.\n\nAll may also be medium-sweet, lightly sparkling, Passito or Novello. The Passito is medium-sweet or sweet, with body. Minimum total alcohol runs from 9% for the white to 14% for the Passito from black grapes. Dry extract is at least 15 to 19 g/L in the same order, and total acidity at least 4 g/L.",
+   "original": "Epomeo Bianco, rosso e rosato anche amabile, frizzante, passito e novello Breve descrizione testuale Bianco:colore giallo paglierino più o meno intenso per i bianchi, rosso rubino piu' o meno intenso per i rossi e rosa per i rosati; odore: fruttato, floreale per i bianchi e rossi e passiti; sapore: secco ed equilibrato per i bianchi e rossi, amabile o dolce di corpo per i passiti. Rosato: colore rosa più o meno intenso; odore: floreale caratteristico; sapore: dal secco ,equilibrato, a volte amabile. Rosso: colore rosso rubino più o meno intenso; odore: fruttato, floreale e caratteristico; sapore: dall’asciutto al dolce, sapido, di buon corpo. Tit alc vol tot min: da 9 % vol bianco a 14 % vol passito bacca nera Estratto non ridutore minimo da 15 g/l bianco a 19 g/l passito bacca nera Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,0 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0258",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0258_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "Wine growing on Ischia goes back thousands of years. An old Greek farm, kept by well-off farmers, was found by chance at Punta Chiarito.\n\nThe Cup of Nestor, found in 1953, bears witness to the Greek settlement of old Pithaecussai. It dates from 725 BC and is the oldest example of Greek writing in Italy.\n\nThe “heroic” growing of vines goes on here to this day, amid a thousand difficulties.",
+   "original": "Epomeo La viticoltura ad Ischia ha origini millenarie, il ritrovamento fortuito di un'antica fattoria greca tenuta da agricoltori benestanti alla località Punta Chiarito ne è un esempio. Testimonianza della colonizzazione greca e dell'antica Pithaecussai è il ritrovamento della Coppa di Nestore avvenuta nel 1953 e risalente al 725 a.c.,costituisce il piu' antico esempio di scrittura in lingua greca presente in Italia. La viticoltura “eroica”continua ancora ad oggi tra mille difficoltà in un territorio che",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0258",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0258_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

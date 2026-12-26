@@ -1,0 +1,289 @@
+{
+ "id": "hu-balatonboglar",
+ "name": {
+  "local": "Balatonboglár",
+  "alt": [
+   "Balatonboglári"
+  ]
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HU-A1378",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1378 — Balatonboglár / Balatonboglári",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5793"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-balatonboglar.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   17.74948,
+   46.77116
+  ],
+  "bbox": [
+   17.0404,
+   46.20824,
+   18.21329,
+   46.94632
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blauburger",
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "cot",
+   "csaba-gyoengye",
+   "cserszegi-fueszeres",
+   "csoka-szoeloe",
+   "csomorika",
+   "feteasca-regala",
+   "furmint",
+   "harslevelue",
+   "irsai-oliver",
+   "kadarka-kek",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "semillon",
+   "syrah",
+   "veltliner-gruen",
+   "welschriesling",
+   "zenit",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Gohér",
+    "why": "ambiguous homonym in VIVC: GRASA DE COTNARI (4948); AUGSTER WEISS (767)"
+   },
+   {
+    "name": "Leányka",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-HU-A1378",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1378_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "blauburger": "Blauburger",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "chasselas-blanc": "Chasselas",
+   "csaba-gyoengye": "Csabagyöngye",
+   "cserszegi-fueszeres": "Cserszegi Füszeres",
+   "csomorika": "Csomorika",
+   "csoka-szoeloe": "Csókaszölö",
+   "furmint": "Furmint",
+   "harslevelue": "Hárslevelü",
+   "irsai-oliver": "Irsai Oliver",
+   "kadarka-kek": "Kadarka",
+   "feteasca-regala": "Királyleányka",
+   "blaufraenkisch": "Kékfrankos",
+   "portugieser-blau": "Kékoportó",
+   "merlot-noir": "Merlot",
+   "welschriesling": "Olasz Rizling",
+   "muscat-ottonel": "Ottonel Muskotály",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Rajnai Rizling",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "pinot-gris": "Szürkebarát",
+   "muscat-a-petits-grains-blancs": "Sárga Muskotály",
+   "savagnin-blanc": "Tramini",
+   "zenit": "Zenit",
+   "zweigeltrebe-blau": "Zweigelt",
+   "veltliner-gruen": "Zöld Veltelíni",
+   "cot": "Cot"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "zweigeltrebe-blau",
+   "pinot-noir",
+   "merlot-noir",
+   "blaufraenkisch",
+   "cabernet-franc",
+   "veltliner-gruen",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "welschriesling",
+   "harslevelue",
+   "furmint",
+   "chasselas-blanc",
+   "chardonnay-blanc",
+   "cabernet-sauvignon",
+   "cserszegi-fueszeres"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-HU-A1378",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1378_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Aerated Semi-Sparkling Wine",
+   "Quality Aromatic Sparkling Wine",
+   "Quality Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 100.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 3300.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Balatonboglár makes still, sparkling, quality sparkling, aromatic quality sparkling and semi-sparkling wines. All except the aromatic one come in white, rosé and red. Total acidity must be 4.6 to 10 g/L in every wine.\n\nLowest alcohol: still wines need 9% total alcohol, with 6% actual alcohol in whites and rosés and 9% in reds. Sparkling wine needs 9.5% for both. Quality sparkling needs 10% for both. Grower's sparkling wine, ordinary or quality, needs 10% total and 11.5% actual. Aromatic quality sparkling needs 10% total and 6% actual, and semi-sparkling 9% and 7%.\n\nWhite: pale to deeper straw yellow with greenish tints. Fresh, spicy and fruity, with citrus and yellow peach, an intense, complex scent, lively acidity and a long, fruity taste.\n\nRosé: pale pink to salmon with a slight violet tint. Very fruity, with blackberry, raspberry and blueberry. Light and lively, with no trace of barrel ageing.\n\nRed: pale red to deeper ruby. Fresh strawberry, raspberry and blackberry, often with light notes from the barrel. Silky, with elegant, ripe tannin and a long, fruity taste.\n\nSparkling: white is silvery pale yellow, airy, with white-fleshed fruit and well-integrated acidity. Rosé runs from pale onion skin to darker pink, with cherry and sour cherry and a long, fruity finish. Red shows forest fruit.\n\nGrower's sparkling: long ageing in bottle on the yeast adds bread and yeast notes to the fruit, with fine, velvety bubbles. White runs from silvery pale to golden yellow. Rosé combines red berries with fresh bread crust. Red shows forest fruit and yeast notes.\n\nQuality sparkling: the same colours, with fruit, bread and the flavours of ageing in balance and fine bubbles throughout. The grower's version is aged longer in bottle on the yeast.\n\nAromatic quality sparkling: silvery pale to straw yellow. The flowers and fruit of the aromatic grape lead, and medium acidity balances the remaining sugar.\n\nSemi-sparkling with added carbon dioxide: silvery pale to golden yellow, onion skin to darker pink, or red. Always fruity, and the carbon dioxide brings out scent and flavour.",
+   "original": "bor Analitikai jellemzők: Minimális Minimum összes Összes tényleges bortípus alkohol-tartalomsavtartalom [g/l] alkohol-tartalom [%vol] [%vol] 1. Fehér 9,0 4,6 – 10,0 6,0 2. Rozé 9,0 4,6 – 10,0 6,0 3. Vörös 9,0 4,6 – 10,0 9,0 Érzékszervi jellemzők: bortípus érzékszervi jellemzők Halvány szalmasárgától az erőteljes szalmasárgáig változó színű bor, melyben enyhén zöldes árnyalatok figyelhetők meg. Üde, fűszeres, gyümölcsös (citrusfélék, sárga húsú 1. Fehér őszibarack) fehérborok élénk illatintenzitással és komplex illataromákkal. Ízében az élénk savérzet mellett az illataromákra jellemző gyümölcsök intenzív, hosszan tartó ízérzete jellemző. Halvány rózsaszíntől a lazac színig terjedő rozébor, melynek csillogó színében enyhe ibolyás színtónus figyelhető meg. Rendkívül gyümölcsös illataromájú (szeder, 2. Rozé málna, áfonya), gyümölcsös ízvilággal rendelkező, könnyed, élénk savérzetű gyümölcsös bor. Fahordós érlelés jegyei sem ízében sem illatában nem jelenik meg. Színe a halványpirostól az erőteljesebb rubin színig terjed. A Balatonboglári vörösborokra az üde gyümölcsösség jellemző illatukban, különösen a piros bogyós gyümölcsök dominálnak (eper, málna, 3. Vörös szeder) gyakran kiegészülve a fahordós érlelésből származó enyhe jegyekkel. Selymes struktúrájú, elegáns, érett tanninú vörösbor, az illataromákra jellemző gyümölcsök intenzív, hosszan tartó ízérzettel. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1378",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1378_sd0.txt. Summed up in English for this atlas from the official Hungarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Balatonboglár stretches for about 50 km along the southern shore of Lake Balaton and up to 20 to 25 km inland. Vineyards lie at 105 to 300 m on hills of clayey and sandy sediment from the Pannonian Sea, low in lime. The soils are deep, fertile and hold water well, so summer drought is hardly felt.\n\nThe lake makes the climate more even than elsewhere in Hungary. About 623 mm of rain falls each year, 351 mm of it in the growing season, with 2,000 hours of sunshine and an average of 10.6°C. Autumn days are long and sunny, and even late grapes such as Olasz rizling and Cabernet sauvignon ripen every year. Northerly winds off the lake and southerly winds from the forests dry the bunches quickly.\n\nThe area has been known for vines since Roman times. After phylloxera, growers planted Szürkebarát and Olasz rizling, and over the 60 years before the text was written they turned to aromatic grapes such as Chardonnay, Sauvignon blanc, Rizlingszilváni and Irsai Olivér, with more and more black grapes. Three local winemakers have received Hungary's Winemaker of the Year award.\n\nStill wines share marked fruit, complex aromas and light but elegant acidity. Sparkling wine has been made here for more than 30 years. Warm, long summers ripen the grapes while the lake helps them keep their acidity, which gives light, elegant base wines. Longer ageing gives the quality sparkling wine finer bubbles and buttery, biscuity notes.",
+   "original": "bor A földrajzi terület részletei: 1. A körülhatárolt terület bemutatása Természeti tényezők Balatonboglár lehatárolt termőterület a Balaton Déli partján mintegy 50 km hosszúságban helyenként 20-25 km szélességbe benyúlva helyezkedik el. Dél-Nyugat irányú dombos vonulatokon helyezkednek el a szőlőültetvények, ahol a tengerszint feletti magasság 105-300 méter. Balatonboglár lehatárolt termőterületén mélyrétegű, jó tápanyag-és vízgazdálkodású talajok találhatóak. Ennek köszönhető, hogy a nyári aszály ezen a vidéken alig érezteti hatását. A dombok valójában a Pannon-tenger agyagos, homokos üledékének tekinthető, melynek mésztartalma alacsony. A borvidék északi határát a Balaton tó jelenti, mely jelentősen befolyásolja a borvidék klímáját: az országra jellemző kontinentális klímánál kiegyenlítettebb időjárás jellemző, a szélsőséges időjárási körülmények nem jellemzőek. A borvidék ősz eleji klímáját befolyásoló mediterrán anticiklonnak köszönhetően hosszú, napsütéses nappalok jellemzőek az ősz folyamán. Az éves átlagos csapadékmennyiség (623 mm), több mint a fele (351 mm) a vegetációs időszakban hullik le. Az átlagos napsütötte órák száma 2 000 óra/év, az átlag hőmérséklet 10,6°C. Emberi tényezők A római kortól híres szőlőtermő vidéken a török megszállásig fejlett borkultúrára utaló feljegyzéseket találunk. A fajtakör jelentős módosulása a filoxéra vészt követő időszakban következett be. Ekkortól vonták termesztésbe a helyi termesztési viszonyokhoz jól alkalmazkodó Szürkebarát és Olasz rizling fajtákat. Az elmúlt hatvan év folyamán a termelők, felismerve az illatos fajták termelésében rejlő ökológiai adottságaikat, fokozatosan az aromatikus fajták felé fordultak, mint a Chardonnay, Sauvignon blanc, Rizlingszilváni (Müller Thurgau), Irsai Olivér, illetve fokozatosan növekedett a vörösborszőlők aránya a termőterületen. A rendszerváltozást követő átalakulások következtében a borvidéken családi borászatok lettek a termelés minőségi mozgatórugói. A Balatonboglári borok hírnevét nagyban növelte, hogy a legnagyobb, évenként kiosztott borászati díjnak tekinthető „év borásza” kitüntetést három Balatonboglári borász is elnyerte. A helyi ökológiai adottságoknak megfelelően kialakult középmagas művelésmódok, és a mélységi, jó vízkapacitású talajoknak köszönhetően viszonylag magasabb (100 hl/ha) terméshozam mellett is a szőlő fejlődése kiegyensúlyozott. A borvidék ökológiai adottságainak, a termesztett fajták sokszínűségének és az itt élő szakemberek szaktudásának köszönhetően a borvidék fejlődése az elmúlt évtizedek folyamán rendkívül dinamikus. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1378",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1378_sd0.txt. Summed up in English for this atlas from the official Hungarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Gohér"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Leányka"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "id": "it-fortana-del-taro",
+ "name": {
+  "local": "Fortana del Taro"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0513",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0513 — Fortana del Taro",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4649"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "fortana-nera"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0513",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0513_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0513",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0513_sd0.txt."
+   }
+  ],
+  "principal": [
+   "fortana-nera"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0513",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0513_sd0.txt."
+  },
+  "spec_names": {
+   "fortana-nera": "Fortana"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-fortana-del-taro.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.09681,
+   44.69222
+  ],
+  "bbox": [
+   9.43839,
+   44.34629,
+   10.50432,
+   45.04407
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD52 Parma). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0513",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0513_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The Novello is pale ruby. The nose is typical and fruity, and the taste runs from dry to sweet. Total alcohol is at least 11%, dry extract without sugar at least 14 g/L and total acidity at least 3.5 g/L.\n\nThe lightly sparkling wine is pale ruby. The nose is typical and fruity, and the taste runs from dry to sweet. Total alcohol is at least 9%, dry extract without sugar at least 14 g/L and total acidity at least 3.5 g/L.\n\nThe partly fermented grape must is pale ruby. The nose is typical and fruity, and the taste dry, off-dry or medium-sweet. Dry extract without sugar is at least 14 g/L.",
+   "original": "Fortana del Taro Novello Breve descrizione testuale colore: rosso rubino chiaro odore : tipico, fruttato sapore: da secco a dolce, abboccato, amabile; estratto non riduttore minimo 14 g/l titolo alcolometrico volumico totale minimo 11% vol Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Fortana del Taro frizzante Breve descrizione testuale colore: rosso rubino chiaro odore : tipico, fruttato sapore: da secco a dolce, abboccato, amabile estratto non riduttore minimo 14 g/l titolo alcolometrico volumico totale minimo 9 % vol Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Fortana del Taro mosto parzialmente fermentato Breve descrizione testuale colore: rosso rubino chiaro odore : tipico, fruttato sapore: secco, abboccato, amabile; estratto non riduttore minimo 14 g/l titolo alcolometrico volumico effettivo mi …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0513",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0513_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The Fortana grape found its natural home in the lowlands of Parma, with their own small climate and medium loam with clay. It also fits the farming and cooking of the area. The text calls Emilia the home of lightly sparkling wines, the fruit of a long local tradition.\n\nThe grape has large, round berries. The wine is a fine ruby, fruity on the nose, and sweet, fresh, lightly sparkling and harmonious. It began as a sweet filtered wine with little alcohol and a lot of sugar. Changing tastes and cellar methods then led to today’s types, with more alcohol and a dry taste.",
+   "original": "FORTANA DEL TARO NOVELLO, FRIZZANTE, MOSTO PARZIALMENTE FERMENTATO Il vitigno Fortana ha trovato nella Bassa Parmense il suo habitat naturale per un connubio di microclima e di terreno argilloso di medio impasto, unito alla vocazionalità agricola della zona e alla cucina locale. L’Emilia è patria dei vini frizzanti, frutto della lunga tradizione locale. L’uva si contraddistingue per i suoi acini grossi e tondi; il vino ha un bel colore rosso rubino, dal profumo fruttato e dal sapore dolce, fresco, frizzante e armonico. Storicamente nacque come filtrato dolce, a bassa gradazione alcolica ed elevato residuo zuccherino, l’evoluzione dei gusti e della tecnica enologica hanno portato alla nascita delle attuali tipologie a aggiore grado alcolico e a sapore secco",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0513",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0513_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

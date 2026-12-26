@@ -1,0 +1,243 @@
+{
+ "id": "fr-muscadet",
+ "name": {
+  "local": "Muscadet"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0497",
+  "status": "registered",
+  "year_created": {
+   "value": 1937,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e435f8dc-85b9-4172-ac00-637750581682/telechargement",
+     "title": "Cahier des charges: Muscadet (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.muscadet.fr/le-lien-au-terroir/",
+     "title": "AOC, le lien au terroir",
+     "publisher": "Fédération des Vins de Nantes",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC recognised by the decree of 23 September 1937."
+  },
+  "governing_body": "Fédération des Vins de Nantes",
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin primeur, Vin sur lie, Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges approved by the arrêté of 26 November 2025 (JORF 3 December 2025)",
+   "year": 2025,
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e435f8dc-85b9-4172-ac00-637750581682/telechargement",
+     "title": "Cahier des charges: Muscadet (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0497 — Muscadet",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 2506"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-muscadet.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -1.24268,
+   47.12411
+  ],
+  "bbox": [
+   -1.97105,
+   46.88738,
+   -0.99382,
+   47.45246
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "melon"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "melon": "Melon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0497",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0497_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 83.0,
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 70.0,
+     "ceiling_hl_ha": 83.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e435f8dc-85b9-4172-ac00-637750581682/telechargement",
+    "title": "Cahier des charges: Muscadet (arrêté of 26 November 2025)",
+    "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-22",
+    "tier": "official",
+    "note": "Version of 2025; later amendments may change these figures."
+   },
+   "note": "The wine must be separated from its fine lees by 15 December of the year after the harvest.",
+   "min_planting_density_vines_ha": 5000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Muscadet is a still, dry white wine.\n\nAnalysis: natural alcohol at least 9.5% vol; total alcohol after enrichment at most 12% vol. Fermentable sugar (glucose and fructose) is at most 5 g/L, and volatile acidity at most 10 milliequivalents per litre. Wines with 3 to 5 g/L of sugar must have a total acidity between 61 and 112 milliequivalents per litre.\n\nThe wines have delicate aromas, mostly fruity or floral, and freshness leads the balance on the palate.",
+   "original": "Caractéristiques analytiques Les vins sont blancs, secs et tranquilles. Les vins présentent : -un titre alcoométrique volumique naturel minimum de 9,5 % ; -une teneur maximale en sucres fermentescibles (glucose et fructose) de 5 grammes par litre ; -une teneur maximale en acidité volatile de 10 milliéquivalents par litre ; -un titre alcoométrique volumique total maximal, après enrichissement, de 12 % ; -une teneur en acidité totale comprise entre 61 et 112 milliéquivalents par litre pour les vins présentant une teneur en sucres fermentescibles (glucose et fructose) comprise entre 3 grammes par litre et 5 grammes par litre. La teneur en anhydride sulfureux total des vins et la teneur en acidité totale des vins présentant une teneur en sucres fermentescibles (glucose et fructose) inférieure à 3 grammes par litre, et le titre alcoométrique total acquis des vins respectent les seuils fixés par la réglementation communautaire. Caractéristiques organoleptiques Les vins sont blancs, secs et tranquilles. Ils présentent des arômes délicats, le plus souvent dans une série fruitée ou florale, et un équilibre gustatif dominé globalement par la fraîcheur.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0497",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0497_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Vines on slopes and mounds alternate with hedged meadows in the valleys. The finest spots are marked by old windmills or folies nantaises, country houses built around Nantes by nobles and merchants in the 18th century. The vineyards lie mainly on slopes shaped by the Loire, the Sèvre and the Maine, the Goulaine marsh, the lake of Grandlieu and their streams, south and east of Nantes.\n\nClose to the Atlantic, the area belongs to Brittany by its history and to the Loire valley by its geography. It covers 81 communes of the Loire-Atlantique, Maine-et-Loire and Vendée.\n\nThe climate is oceanic. Temperatures vary little through the year, thanks to the ocean, the Loire estuary, the lake and the marsh. Winters are very mild and summers stay cool, with sea breezes. Rain is slightly short while the vines grow, so there is plenty of sun for this latitude, though the great autumn tides sometimes bring heavy showers.\n\nThe geology is complex: ancient granite and gabbro, and rocks changed by heat and pressure, such as gneiss, mica schist, eclogite and amphibolite, covered in places by clay and pebbly sand. Even so, the soils are mostly healthy brown ones, sandy and rich in stones.\n\nOnly slopes in open landscapes, planted mainly or traditionally with vines, are included, on soils that drain well, warm up easily, hold little water and are only moderately fertile.",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique présente un paysage façonné par l’alternance de vignes sur les coteaux et les buttes et de prairies bocagères dans les vallées, souligné dans les plus beaux sites par la présence d’anciens moulins ou de « folies ème nantaises » (maisons de villégiature construites au XVIII siècle par l'aristocratie ou la bourgeoisie en périphérie de Nantes). Les parcelles de vigne sont implantées essentiellement sur les versants formés par la Loire, la Sèvre et la Maine, le marais de Goulaine, le lac de Grandlieu et leurs affluents, au sud et à l’est de la ville de Nantes. Proche des côtes de l’océan Atlantique, la zone géographique se rattache à la fois à la Bretagne par son histoire et au Val de Loire par sa situation géographique et s’étend sur 81 communes des départements de la Loire-Atlantique, de Maine-et-Loire et de la Vendée. La zone géographique bénéficie d’un climat océanique caractérisé par la faible variation annuelle des températures, du fait de la proximité d’importantes masses d’eau (océan, estuaire de la Loire, lac de Grandlieu, marais de Goulaine). Les températures hivernales sont particulièrement douces et les étés restent frais, avec une ventilation assurée par les brises maritimes. Les précipitations sont légèrement déficitaires pendant la période de végétation de la vigne, d’où un ensoleillement important pour cette latitude, quoique les grandes marées de l’automne s’accompagnent parfois de fortes averses. La zone géographique présente une géologie complexe. Au Précambrien et à l’ère Primaire, des orogénèses ont conduit à la mise en place de roches plutoniques (granites, gabbros) et de roches métamorphiques (gneiss, micaschistes, éclogites, amphibolites). Ce socle est recouvert localement par des sédiments tertiaires (argiles, sables à galets). Les limons éoliens qui se sont déposés sur la région à l’ère Quaternaire ont généralement été décapés par l’érosion. Malgré cette diversité géologique, les sols qui se développent sur ces formations sont le plus souvent bruns sains, sableux et riches en cailloux. Traduisant les usages, l’aire parcellaire pour la récolte des raisins délimite strictement les coteaux qui présentent des paysages ouverts, essentiellement ou traditionnellement plantés en vigne, et les parcelles présentant des sols filtrants, dotés d’une bonne aptitude au réchauffement, d’une capacité de rétention en eau limitée et d’une fertilité chimique modérée. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0497",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0497_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "history": {
+  "text": "Wine has been made here since the first centuries of our era. Nantes, a sea port at the mouth of the Loire, shipped it to the British Isles and northern Europe, and Dutch merchants pushed growers towards white wine and brandy. The Melon grape came from Burgundy; the first written records of it under the name Muscadet date from the mid-17th century. The terrible winter of 1709 destroyed most of the vines. Melon, which stands frost better, was then planted on the best sites. War in 1793 and phylloxera from 1884 slowed its rise but did not stop it.",
+  "key_dates": [
+   {
+    "year": 1709,
+    "event": "A harsh winter destroys most of the vineyard; Melon takes over"
+   },
+   {
+    "year": 1884,
+    "event": "Phylloxera arrives"
+   },
+   {
+    "year": 1936,
+    "event": "AOC Muscadet Sèvre et Maine and Muscadet Coteaux de la Loire"
+   },
+   {
+    "year": 1937,
+    "event": "AOC Muscadet"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3682",
+    "title": "Cahier des charges: Muscadet",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.muscadet.fr/le-lien-au-terroir/",
+    "title": "AOC, le lien au terroir",
+    "publisher": "Fédération des Vins de Nantes",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

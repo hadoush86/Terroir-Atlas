@@ -1,0 +1,164 @@
+{
+ "id": "es-costa-de-cantabria",
+ "name": {
+  "local": "Costa de Cantabria"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-ES-A0129",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-01-26"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-ES-A0129 — Costa de Cantabria",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5022"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The whites and reds show the qualities of the traditional wines of the area. They have moderate alcohol, little sugar, and a good balance of alcohol and acidity. Total acidity is at least 5 g/L. Sulphur dioxide is at most 150 mg/L in whites and 120 mg/L in reds. Alcohol in the whites is at least 9.5%.",
+   "original": "VINO -Vinos Blancos\n\nBreve descripción textual Los vinos dispuestos para el consumo presentan las cualidades organolépticas propias de los vinos tradicionales de la zona, con moderada graduación alcohólica, baja concentración en azúcares y adecuado equilibrio alcohol / acidez.\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\n9,5\n\n5 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 0,8 miliequivalentes por litro):\n\nAcidez total mínima:\n\nContenido máximo total\n\n150\n\nFICHA TÉCNICA\n\nde anhídrido sulfuroso (en miligramos por litro): VINO -Vinos Tintos\n\nBreve descripción textual Los vinos dispuestos para el consumo presentan las cualidades organolépticas propias de los vinos tradicionales de la zona, con moderada graduación alcohólica, baja concentración en azúcares y adecuado equilibrio alcohol / acidez.\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\n5 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 0,8 miliequivalentes por litro):\n\nAcidez total mínima:\n\nContenido máximo total 120 de anhídrido sulfuroso (en miligramos por litro):",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-ES-A0129",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-ES-A0129_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The sea keeps the temperature moderate, without great swings. This gives fresh, fruity wines in which alcohol and acidity are in balance.",
+   "original": "El vínculo se basa en una temperatura moderada, sin grandes oscilaciones, debida a ls influencia del mar, produciendo vinos frscos y afrutados con equilibrada relación alcohol/acidez.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-ES-A0129",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-ES-A0129_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-ES-A0129",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28071; text saved as pipeline/raw/specs/PGI-ES-A0129_sd0.txt."
+   }
+  ],
+  "principal": [
+   "alvarinho",
+   "gewuerztraminer"
+  ],
+  "spec_names": {
+   "alvarinho": "Albariño",
+   "gewuerztraminer": "Gewurztraminer"
+  },
+  "note": "Main grapes as the single document lists them; the full permitted list is not in the sources loaded so far."
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -4.0,
+   43.33333
+  ],
+  "bbox": [
+   -4.3,
+   43.03333,
+   -3.7,
+   43.63333
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-ES-A0129, section 5",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q3946",
+    "title": "Wikidata Q3946: Cantabria",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "The single document's area is the coastal part of Cantabria; the marker is Wikidata's coordinate for Cantabria. This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-01-26; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "-Vinos Tintos | -Vinos Blancos",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-ES-A0129",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

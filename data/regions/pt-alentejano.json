@@ -1,0 +1,240 @@
+{
+ "id": "pt-alentejano",
+ "name": {
+  "local": "Alentejano"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-PT-A1543",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-PT-A1543 — Alentejano",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4834"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "encruzado",
+   "viosinho",
+   "pinot-gris",
+   "verdot-petit",
+   "sercial",
+   "bical",
+   "siria",
+   "pinot-noir",
+   "semillon",
+   "viognier",
+   "rayada-melonera",
+   "tamarez",
+   "manteudo",
+   "manteudo-preto",
+   "malvasia-fina",
+   "syrah",
+   "verdelho-branco",
+   "tannat",
+   "cabernet-sauvignon",
+   "arinto",
+   "merlot-noir",
+   "rabo-de-ovelha",
+   "trincadeira",
+   "carignan-noir",
+   "alvarinho",
+   "fernao-pires",
+   "sauvignon-blanc",
+   "castelao",
+   "antao-vaz",
+   "lariao",
+   "trincadeira-das-pratas",
+   "tempranillo-tinto",
+   "riesling-weiss",
+   "alicante-henri-bouschet",
+   "grand-noir",
+   "planta-fina",
+   "carrega-tinto",
+   "garnacha-tinta",
+   "alfrocheiro",
+   "caladoc",
+   "tinto-cao",
+   "primitivo",
+   "chasselas-blanc",
+   "cinsaut",
+   "gouveio",
+   "gewuerztraminer",
+   "touriga-franca",
+   "touriga-nacional",
+   "tinta-carvalha",
+   "parraleta",
+   "chardonnay-blanc",
+   "tinta-barroca",
+   "graciano",
+   "baga",
+   "moreto",
+   "muscat-of-alexandria",
+   "palomino-fino",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1543",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1543_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-PT-A1543",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-PT-A1543_sd0.txt."
+  },
+  "spec_names": {
+   "palomino-fino": "Perrum",
+   "trebbiano-toscano": "Talia",
+   "trincadeira": "Mourisco Branco"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-alentejano.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -8.02136,
+   38.4969
+  ],
+  "bbox": [
+   -8.88964,
+   37.3224,
+   -6.93174,
+   39.66281
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (PT184 Baixo Alentejo, PT183 Alentejo Central, PT182 Alto Alentejo, PT181 Alentejo Litoral). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1543",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1543_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010, 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Red, rosé, white and sparkling wines must hold at least 11% alcohol, and fortified wine at least 17.5%.\n\nThe wines must be clear or only slightly hazy. Slight haze is allowed only in wine still in tank or similar, never in bottled or packaged wine. Fortified wine must be clear.\n\nReds go from ruby to very dark red and turn garnet and brownish with age. Rosés run from pink to salmon. Whites go from pale lemon to light gold.",
+   "original": "Vinho, vinho espumante e vinho licoroso IG Alentejano Características analíticas: Os vinhos IG Alentejano devem ter um Título Alcoométrico Adquirido Mínimo de: Vinho tinto e rosado – mínimo de 11% vol.; Vinho branco -mínimo de 11 % vol.; Vinho espumante -mínimo de 11% vol.; Vinho licoroso – mínimo de 17,5% vol. Características organolépticas: Do ponto de vista organoléptico, os vinhos devem satisfazer os requisitos apropriados quanto à cor, à limpidez, ao aroma e ao sabor, definidos nos «Requisitos Organolépticos Mínimos dos produtos vínicos da Região do Alentejo para a obtenção e controlo da Denominação de Origem Alentejo e indicação Geográfica Alentejano. Quanto à limpidez, o vinho deve apresentar-se límpido ou ligeiramente opalino. Apenas é admitido que o vinho se apresente ligeiramente opalino quando este se encontrar em depósito ou em outro tipo de acondicionamento, exceptuando-se o vinho engarrafado ou embalado.O vinho licoroso deve apresentar-se límpido. Relativamente à cor, o vinho tinto deve apresentar cor entre o rubi e vermelho retinto evoluindo para cor própria de acordo com o ano de colheita, granada e acastanhado. O vinho rosé deve apresentar cor entre o rosado e o salmão. O vinho branco deve apresentar cor entre citrino descorado e ligeiramente dourado. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-PT-A1543",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-PT-A1543_sd0.txt. Summed up in English for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The wines are fruity, soft, full and sturdy. Above all, they keep this character from one vintage to the next.\n\nThe region covers three districts: Portalegre, Évora and Beja. Soils vary greatly. Portalegre has granite, schist, limestone and red or yellow Mediterranean soils. Évora adds sandstone, gneiss and river deposits. Beja also has heavy clay, marl and sandy soils.\n\nThe climate is temperate, with Mediterranean and continental traits. Spring and summer are hot and dry. Rain, 550 to 650 mm a year, falls mostly in winter. The average temperature is 15.5 to 16 °C, with about 3,000 hours of sun. This favours sugar in the grapes and colour in their skins.",
+   "original": "Vinho, vinho espumante e vinho licoroso IG Alentejano Elementos relativos à área geográfica: Apesar das diferenças regionais vincadas, apesar da multiplicidade de castas presentes nos encepamentos, apesar da evidente heterogeneidade de solos que caracteriza o Alentejo, existem inúmeros traços comuns nos vinhos da grande planície alentejana. A composição dos solos é uma das características mais marcantes na região alentejana, tendo os três distritos a seguinte caracterização: -Distrito de Portalegre: Solos litólicos não húmicos derivados de granitos; Litossolos derivados de xistos; Solos mediterrânicos vermelhos, amarelos ou pardos, em geral derivados de xistos e calcários; Solos podzolizados não hidromórficos; Solos calcários pardos e vermelhos; -Distrito de Évora: Solos litólicos não húmicos, em geral derivados de arenitos, granitos e gneisses; Litossolos derivados de xistos; Solos mediterrânicos pardos, vermelhos ou amarelos, em geral derivados de argila, xistos, gneisses, calcários e rochas cristalofílicas; Aluviossolos modernos não calcários; Solos de baixas não calcários; -Distrito de Beja: Solos litólicos não húmicos derivados de xistos; Litossolos derivados de xistos; Solos mediterrânicos vermelhos, amarelos ou pardos, em geral derivados de arenitos, argilas, dioritos, xistos, margas ou rochas cristalofílicas; Barros calcários e não calcários; Solos calcários vermelhos; Regossolos psamíticos. O clima da região é temperado e com características mediterrânicas e continentais, com primaveras e verões quentes e secos. A precipitação concentra-se sobretudo nos meses do Inverno e a média anual é de 550-650 mm. A temperatura média anual é de 15,5 – 16ºC e os valores relativos às horas de sol anuais são muito elevados (aproximadamente 3000 horas), particularmente nos meses que antecedem as vindimas, o que contribui para a perfeita manutenção das uvas e da qualidade dos vinhos. Estas condições climatéricas marcadamente favoráveis à síntese e acumulação dos açucares e à concentração de matérias corantes na película dos bagos. Dados sobre o produto: O vinho Alentejano é essencialmente caracterizado pelos aromas frutados, a suavidade, o corpo cheio e entroncado, e, sobretudo, pela enorme consistência destas características, que se mantêm colheita após colheita. Nexo causal: O vasto e diferenciado território do Alentejo encontra-se dividido administrativamente em três distritos, Portalegre, Évora e Beja que, juntos, perfazem as fronteiras naturais do Vinho Regional Alentejano. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-PT-A1543",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-PT-A1543_sd0.txt. Summed up in English for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vinho espumante"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "eu_categories": [
+   "Wine",
+   "Sparkling wine",
+   "Liqueur wine"
+  ],
+  "colours_words": "Vinho tinto e rosado | Vinho branco -mínimo",
+  "colours_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-PT-A1543",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ }
+}

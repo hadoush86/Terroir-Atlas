@@ -1,0 +1,210 @@
+{
+ "id": "it-capalbio",
+ "name": {
+  "local": "Capalbio"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1379",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1379 — Capalbio",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6909"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-capalbio.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.3465,
+   42.56644
+  ],
+  "bbox": [
+   11.08154,
+   42.37767,
+   11.6218,
+   42.75553
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "sangiovese",
+   "vermentino"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1379",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1379_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "sangiovese": "Prugnolo Gentile",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "vermentino",
+   "graciano",
+   "sangiovese",
+   "trebbiano-toscano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1379",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1379_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 (Base ampelografica) 1. I vini di cui all’art. 1 devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: «Capalbio» rosso, rosato e rosso riserva: Sangiovese minimo 50%. 1 Possono concorrere alla produzione di detti vini, fino a un massimo del 50%, le uve a bacca rossa provenienti da altri vitigni idonei alla coltivazione per la regione Toscana, con l’esclusione dell’Aleatico. «Capalbio» bianco e Vin Santo: Trebbiano toscano minimo 50%. Possono concorrere alla produzione di detti vini, fino a un massimo del 50%, le uve a bacca bianca provenienti da altri vitigni idonei alla coltivazione per la regione Toscana, con l’esclusione del Moscato bianco. «Capalbio» Vermentino: il vino deve essere ottenuto da uve prodotte dai vigneti composti dal vitigno Vermentino per almeno l’85%. Possono concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve a bacca bianca provenienti da altri vitigni idonei alla coltivazione per la regione Toscana, con l’esclusione del Moscato bianco. «Capalbio» Sangiovese: il vino deve essere ottenuto da uve prodotte dai vigneti composti dal vitigno Sangiovese per almeno l’85%. Possono concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve a bacca rossa provenienti da altri vitigni idonei alla coltivazione per la regione Toscana, con l’esclusione dell’Aleatico. «Capalbio» Cabernet Sauvignon: il vino deve essere ottenuto da uve prodotte dai vigneti composti dal vitigno Cabernet Sauvignon per almeno l’85%. Possono concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve a bacca rossa provenienti da altri vitigni idonei alla coltivazione per la regione Toscana, con l’esclusione dell’Aleatico. 2. I vitigni idonei alla coltivazione per la Regione Toscana, citati al precedente comma 1, sono quelli iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n. 242 del 14 ottobre 2004, e successivi aggiornamenti, il cui elenco completo è riportato nell’allegato 1 al presente disciplinare.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.5,
+   "max_yield_kg_ha": 11500.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Capalbio white may name Vermentino. It is straw yellow, light to deep, sometimes with greenish glints in the Vermentino. The nose is delicate, fresh and fruity. The taste is dry, and savoury in the Vermentino. The Vin Santo is golden yellow to deep amber, with an ethereal, intense nose and a harmonious, velvety taste.\n\nTotal alcohol is at least 10.5%, or 11% for Vermentino and 16% for Vin Santo, which needs at least 12% actual alcohol. Dry extract is at least 15 g/L, or 21 g/L for Vin Santo. Total acidity is at least 5 g/L. Volatile acidity is at most 18 milliequivalents per litre, or 30 for Vin Santo.\n\nCapalbio red, also as Riserva or named Sangiovese or Cabernet Sauvignon, is ruby, light to deep. It turns towards garnet in the Riserva and may have violet glints in the Cabernet Sauvignon. The rosé is pink, light to deep.",
+   "original": "Vino Bianco (anche con l’indicazione del vitigno Vermentino) e Vin Santo Breve descrizione testuale Colore: giallo paglierino più o meno intenso, talvolta con riflessi verdognoli nel Vermentino; dal giallo dorato fino all’ambrato intenso nel Vin Santo. Odore: delicato, fresco, fruttato; etereo, intenso nel Vin Santo. Sapore: asciutto; sapido nel Vermentino; armonico e vellutato nel Vin Santo. Titolo alcolometrico volumico totale minimo (% vol)10,50; 11,00 nel Vermentino; 16,00 nel Vin Santo; Titolo alcolometrico volumico effettivo minimo (% vol): 12,00 nel Vin Santo Acidità volatile massima (meq/l)18,00; 30,00 nel Vin Santo; Estratto non riduttore minimo (g/l)15,00; 21,00 nel Vin Santo. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): 5,00 in grammi per litro espresso in acido Acidità totale minima: tartarico Acidità volatile massima 30,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino Rosso anche con la menzione Riserva e con l’indicazione del vitigno Sangiovese e Cabernet Sauvignon; vino rosato Breve descrizione testuale Colore: rosso rubino più o meno intenso, tendente al granato nella Riserva, talvolta con riflessi violacei nel Cabernet Sauvignon; rosa più o meno intenso nel rosato. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1379",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1379_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area covers hills and foothills in the south of the province of Grosseto. The low and middle hills have medium to steep slopes. South of Capalbio there are low terraces and flats with a gentle slope. The climate is Mediterranean, with mild temperatures and uneven rain that falls mostly in autumn and winter.\n\nThere are traces of vines from Etruscan, Greek and Roman times. Over the centuries the southern Maremma has handed down its traditional ways of growing vines and making wine.",
+   "original": "DOC Capalbio Ricade nella zona collinare e pedecollinare della parte sud della provincia di Grosseto. Il territorio è costituito da rilievi di bassa e media collina, a pendenza media e alta. A sud di Capalbio si rinvengono terrazzi e ripiani di bassa quota a debole pendenza. Il clima è mediterraneo, con temperature miti e precipitazioni disordinate concentrate soprattutto nei mesi autunnali-invernali. Esistono testimonianze della coltivazione della vite che risalgono al periodo etrusco, greco e romano. La tradizione vitivinicola della Maremma meridionaleha tramandato nel corso dei secoli, le tecniche tradizionali di coltivazione della vite ma anche le rituali prassi enologiche.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1379",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1379_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

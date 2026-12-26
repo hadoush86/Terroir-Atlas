@@ -1,0 +1,208 @@
+{
+ "id": "es-mondejar",
+ "name": {
+  "local": "Mondéjar"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A0048",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A0048 — Mondéjar",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7647"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The whites may be young, more than a year old, or fermented in barrel. They are low in alcohol. The text singles out Torrontés, the traditional grape of the district. It gives light wines with an intense, deep, perfumed scent and pleasant acidity. Barrel-fermented whites are yellow, balanced and clean, with fruit or flowers of medium intensity, and the finish recalls these and the barrel.\n\nAlcohol is at least 10% and total acidity at least 4.5 g/L. Volatile acidity is at most 10 milliequivalents per litre, or 13.3 in wines that are not young. Sulphur dioxide is at most 190 mg/L, or 200 mg/L from 5 g/L of sugar up. The rosés are described in the same words.",
+   "original": "Vinos blancos jóvenes, de más de 1 año y fermentados en barrica\n\nBreve descripción textual Son vinos de poca graduación, mención de la variedad tradicional comarcal Torrontés con la que se elaboran vinos de intenso y profundo aroma, ligeros. gratamente ácidos, con marcados acentos perfumados. Los vinos blancos fermentados en barrica son de color amarillo, con aromas limpios, de intensidad media, primarios (frutales y/o florales), equilibrados y postgusto que recuerda los aromas primarios y en barrica * Volátil máxima para los no jóvenes: 13,3 meq/l * Sulfuros máximo: 200 mg/l si azúcares ≥ 5g/l\n\nCaracterísticas analíticas generales Grado alcohólico 10 volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\nAcidez total mínima:\n\n4,5 en gramos por litro expresado en ácido tartárico\n\nFICHA TÉCNICA\n\nAcidez volátil máxima (en 10 miliequivalentes por litro): Contenido máximo total 190 de anhídrido sulfuroso (en miligramos por litro): Vinos rosados jóvenes, de más de 1 año y fermentados en barrica\n\nBreve descripción textual Son vinos de poca graduación, mención de la variedad tradicional comarcal Torrontés con la que se elaboran vinos de intenso y profundo aroma, ligeros. gratamente ácidos, con marcados acentos perfumados. …",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0048",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0048_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Temperatures range from 40 °C in summer to -8 °C in winter, and rain averages 500 mm a year. The soil is red and deep, over silt and clay with gravel. It is a loam of clay and sand that lets water and air through. It holds small pieces of limestone, is alkaline, poor in organic matter and phosphorus, and rich in potassium.\n\nThe wines smell of fruit and flowers with medium to high intensity. They are fresh and pleasantly acid, with a light touch of aniseed. The whites from Malvar and Torrontés stand out. The reds have medium to high tannin, with a lasting, harmonious finish.",
+   "original": "Las temperaturas oscilan de los 40 ºC en verano a los -8ºC en invierno, con una precipitación media de 500mm al año.El suelo es rojo sobre sedimentos limo arcillosos con grava, profundo, textura francoarcilloarenosa,con buena permeabilidad y aireación. Caliza de pequeño tamaño, alcalino, pobre en materia orgánica y fósforo, rico en potasio. Los vinos son de intensidad aromática media-alta con aromas a frutales y florales, frescos de grata acidez, alto contenido en alcoholes superiores y tonos levemente anisados, destacan los vinos blancos de las variedades Malvar y Torrontés. Los tintos tienen una tanicidad también media-alta con postgusto persistente y armónico.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0048",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0048_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "malvar",
+   "merlot-noir",
+   "sauvignon-blanc",
+   "syrah",
+   "tempranillo-tinto",
+   "verdejo-blanco",
+   "viura",
+   "muscat-a-petits-grains-blancs"
+  ],
+  "unresolved": [
+   {
+    "name": "Torrontés",
+    "why": "ambiguous: [213, 715, 1568, 4100, 5335]"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A0048",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29272; text saved as pipeline/raw/specs/PDO-ES-A0048_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "viura": "Macabeo",
+   "malvar": "Malvar",
+   "merlot-noir": "Merlot",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "verdejo-blanco": "Verdejo",
+   "muscat-a-petits-grains-blancs": "Moscatel de Grano Menudo"
+  },
+  "principal": [
+   "cabernet-sauvignon",
+   "tempranillo-tinto",
+   "syrah",
+   "malvar"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 58.0,
+   "max_yield_kg_ha": 8290.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -2.96422,
+   40.36336
+  ],
+  "bbox": [
+   -3.20556,
+   40.15528,
+   -2.70288,
+   40.54752
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 21 municipalities placed from the product specification's list. This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Torrontés"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

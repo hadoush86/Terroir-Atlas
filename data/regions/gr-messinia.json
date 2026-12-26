@@ -1,0 +1,211 @@
+{
+ "id": "gr-messinia",
+ "name": {
+  "local": "Μεσσηνία",
+  "translit": "Messinia"
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-GR-A1009",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-16"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-GR-A1009 — Μεσσηνία",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6246"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "sauvignon-blanc",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "carignan-noir",
+   "lagorthi",
+   "trebbiano-toscano",
+   "arinto",
+   "garnacha-tinta"
+  ],
+  "unresolved": [
+   {
+    "name": "Fokiano",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1009",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1009_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1009",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1009_sd0.txt."
+  },
+  "spec_names": {
+   "arinto": "Arintho",
+   "garnacha-tinta": "Grenache Rouge"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-messinia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.93081,
+   37.08396
+  ],
+  "bbox": [
+   21.53907,
+   36.69866,
+   22.40131,
+   37.48326
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (GR255 Messinia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1009",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-GR-A1009_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The rules cover dry white and red wines.\n\nDry white: at least 11% alcohol and up to 4 g/L of sugar. Dry red: at least 11% alcohol and up to 4 g/L of sugar.\n\nThe grapes must give a natural alcohol of 10 to 10.5%, depending on the wine. Total acidity is at least 3.5 g/L, volatile acidity at most 1 or 1.2 g/L and total sulphur dioxide at most 150 or 200 mg/L, depending on the wine.\n\nThe white is bright white-yellow, rich, fresh in acidity and long, with a bouquet of pineapple, honeyed melon, pear and citrus.",
+   "original": "Οίνος λευκός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,0 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 4,0 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1,0 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/L Οργανοληπτικά χαρακτηριστικά: Ο οίνος με Π.Γ.Ε. Μεσσηνία διακρίνεται για το λαμπερό λευκοκίτρινο χρώμα, το πλούσιο στόμα, στην δροσερή οξύτητα, την μακριά επίγευση και το μπουκέτο από αρώματα φρούτων που τον χαρακτηρίζει (ανανάς, μελωμένο πεπόνι, αχλάδι, εσπεριδοειδή). Οίνος ερυθρός ξηρός Αναλυτικά χαρακτηριστικά: -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0 % Vol. -Ολικός αλκοολικός τίτλος: Ελάχιστος 11,0% Vol. -Ελάχιστος φυσικός αλκοολικός τίτλος: 10,5 % Vol. -Περιεκτικότητα σε ολικά σάκχαρα (g/l): Μέγιστη 4,0 -Ολική οξύτητα εκφρασμένη σε τρυγικό οξύ (g/l): Ελάχιστη 3,5 -Πτητική οξύτητα εκφρασμένη σε οξικό οξύ (g/l): Μέγιστη 1,2 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 150 mg/L Οργανοληπτικά χαρακτηριστικά: Ο Ερυθρός οίνος με Π.Γ.Ε. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1009",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1009_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Homer already mentions the vines of Messinia. He calls Pedasos, today's Methoni, rich in vineyards, and has King Nestor of Pylos serve Telemachus wine in golden cups.\n\nIn Nestor's palace at Pylos, diggers found two large wine jars in the waiting room and hundreds of cups in the store next door. Finds there show the worship of Dionysus in the 13th century BC.\n\nPausanias says that here the women who followed Dionysus tasted the local wine and first cried out a toast to it, which gave Mount Eva its name. The harvest has been a great feast from ancient times until today.",
+   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: Α. Ιστορικός δεσμός. Η αμπελοκαλλιέργεια στην Μεσσηνία, όπως και σε όλη την Ελλάδα, ήταν γνωστή από την αρχαιότητα. Στα έπη του Ομήρου υπάρχουν αναφορές διάφορες περιοχές της Μεσσηνίας, οι οποίες μαρτυρούν παράδοση στην παραγωγή κρασιού. Συγκεκριμένα την περιοχή Μεθώνης Μεσσηνίας (παλαιά Πήδασο) χαρακτηρίζει κατάμεστη από αμπέλια : «….. καλήν τ’Αίπειαν και Πήδασον αμπελόεσσαν» (Ι στιχ. 152 και 294). Ακόμα στο γεύμα που παρέθεσε ο βασιλιάς της Πύλου Νέστορας στον Τηλέμαχο, ο Όμηρος αναφέρει ότι οι καλεσμένοι ήπιαν κρασί μέσα σε χρυσά κύπελλα : «… εν δ’ οίνον έχεεν χρυσσίω δέπαι…» (γ στιχ. 41) Ο Παυσανίας επίσης στα Μεσσηνιακά αναφέρει ότι ήταν εδώ στη Μεσσηνία και ο Διόνυσος και οι γυναίκες που τον ακολουθούσαν, αναφώνησαν για πρώτη φορά «Ενοί» (εβίβα) αφού δοκίμασαν το κρασί του τόπου και έδωσαν έτσι όνομα στο βουνό Εύα, που βρίσκεται στην καρδιά του νομού. Η διονυσιακή λατρεία, στην οποία πρωταγωνιστικό ρόλο κατείχε το κρασί, ήταν γνωστή στο ελληνικό χώρο και ιδιαίτερα ο στη Μεσσηνία από τις αναφορές που έγιναν στην Πύλο και αναφέρονται στον 13 π.Χ. αιώνα. ο Ένα από τα βασίλεια που τίμησαν περισσότερο τον 10 και 13 π.Χ αιώνα ήταν της Πύλου και στα ανάκτορα του βασιλιά Νέστορος στις ανασκαφές βρέθηκαν στο Δωμάτιο αναμονής δύο μεγάλοι πίθοι για κρασί για τους επισκέπτες και στο διπλανό δωμάτιο ήταν αποθήκη τροφίμων με εκατοντάδες κύλικες πάνω σε ξύλινα ράφια όπου αποθήκευαν το λάδι και το κρασί. Το αμπέλι και το κρασί είναι άρρηκτα συνδεδεμένα με την πολιτιστική, κοινωνική και οικονομική ζωή της Μεσσηνίας από την αρχαιότητα μέχρι σήμερα. Από τα λιμάνια της Καλαμάτας, της Κορώνης και της Πύλου γινόταν εξαγωγή των κυριοτέρων προϊόντων της περιοχής: λάδια, κρασιά, σταφίδες. Ο τρύγος ήταν μεγάλη γιορτή από τα αρχαία χρόνια μέχρι σήμερα. Επίσης το άνοιγμα των βαρελιών και η δοκιμή των κρασιών, όπου ο νοικοκύρης πριν δοκιμάσει έχυνε λίγο κρασί από το ποτήρι όπως οι αρχαίοι που κάνανε χοές στους θεούς και την γή για να την ευχαριστήσουν για τα αγαθά που τους προσφέρει και αφού έκανε ευχή να είναι τα αμπέλια, πίνει και προσπαθεί να καταλάβει με την γεύση πόσο το κρασί έχει πετύχει σε γεύση, χρώμα και οσμή. Ο θεσμός αυτός συνεχίζεται και στις ημέρες μας που σε όλη την Μεσσηνία οργανώνονται εκδηλώσεις και ημερίδες όπου προβάλλεται το κρασί και πόσο αυτό συνδέεται με την πολιτιστική παράδοση του τόπου. Β. Πολιτιστικός, κοινωνικός και οικονομικός δεσμός. Το κρασί είναι ένα ποτό με έντονη συμβολική αξία, στενά συνδεδεμένο με την εορταστική διάθεση. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-GR-A1009",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-GR-A1009_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Fokiano"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Οίνος ερυθρός ξηρός: Φωκιανό"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Οίνος λευκός ξηρός: Ασύρτικο",
+     "Οίνος λευκός ξηρός: Ροδίτης",
+     "Οίνος λευκός ξηρός: Φιλέρι",
+     "Οίνος ερυθρός ξηρός: Cabernet Sauvignon"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "Οίνος ερυθρός ξηρός | Οίνος λευκός ξηρός",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10440",
+   "title": "Single document PGI-GR-A1009",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "id": "za-cape-south-coast",
+ "name": {
+  "local": "Cape South Coast",
+  "alt": [
+   "Kaap Suidkus"
+  ]
+ },
+ "country": "ZA",
+ "parent": "za-cape-coast",
+ "children": [
+  "za-cape-agulhas",
+  "za-elgin",
+  "za-herbertsdale",
+  "za-lower-duivenhoks-river",
+  "za-napier",
+  "za-overberg",
+  "za-plettenberg-bay",
+  "za-still-bay",
+  "za-swellendam",
+  "za-walker-bay"
+ ],
+ "classification": {
+  "scheme": "South Africa: Wine of Origin scheme (Liquor Products Act 60 of 1989)",
+  "level": "WO region",
+  "eu_type": null,
+  "register_id": "UK cape-south-coast",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "Date of demarcation not in the list; the regulator's register (SAWIS) is unreachable from this build environment."
+  },
+  "governing_body": "Wine Certification Authority (formerly the Wine and Spirit Board), administered by SAWIS",
+  "status_note": "Also protected in the UK (UK registration 2020-12-31)."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.gov.uk/protected-food-drink-names/cape-south-coast",
+   "title": "UK GI register: Cape South Coast",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  },
+  {
+   "url": "https://www.wosa.co.za/DocumentLibrary/DownloadDoc/32B8A60F-4513-476E-9CDE-D567DB3B5249",
+   "title": "Production areas defined in terms of the Wine of Origin Scheme (February 2026)",
+   "publisher": "Wines of South Africa (WOSA)",
+   "accessed": "2026-12-12",
+   "tier": "secondary",
+   "note": "The scheme's official list of production areas as republished by the industry body WOSA (linked from https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa); the regulator's site (SAWIS / Wine Certification Authority) is unreachable from this build environment. Saved as pipeline/raw/za_wosa/Production_areas_Eng_Afr_Feb26.pdf."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   20.54298,
+   -34.25907
+  ],
+  "bbox": [
+   20.29298,
+   -34.50907,
+   20.79298,
+   -34.00907
+  ],
+  "sources": [
+   {
+    "url": "https://www.wosa.co.za/DocumentLibrary/DownloadDoc/32B8A60F-4513-476E-9CDE-D567DB3B5249",
+    "title": "Production areas defined in terms of the Wine of Origin Scheme (February 2026)",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-12",
+    "tier": "secondary",
+    "note": "The scheme's official list of production areas as republished by the industry body WOSA (linked from https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa); the regulator's site (SAWIS / Wine Certification Authority) is unreachable from this build environment. Saved as pipeline/raw/za_wosa/Production_areas_Eng_Afr_Feb26.pdf."
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/ZA.zip",
+    "title": "GeoNames gazetteer, South Africa (ZA.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hermanus",
+    "title": "Hermanus",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.winewithseth.com/winewiki/walker-bay/",
+    "title": "Walker Bay: wine guide",
+    "publisher": "Wine with Seth",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Middle of the points of Cape Agulhas, Elgin, Herbertsdale, Napier, Overberg, Plettenberg Bay, Still Bay, Swellendam and Walker Bay. Position approximate, no defined boundary in the data."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "A Wine of Origin area certifies where the grapes were grown; it has no grape list of its own (the national list of approved varieties applies)."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

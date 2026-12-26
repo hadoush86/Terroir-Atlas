@@ -1,0 +1,370 @@
+{
+ "id": "pt-alentejo",
+ "name": {
+  "local": "Alentejo"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1542",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Alentejo.pdf",
+     "title": "Caderno de Especificações DO “Alentejo” (rule book, file of February 2026)",
+     "publisher": "Instituto da Vinha e do Vinho (IVV)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The rule book dates the first protected names of the Alentejo to 1988, but does not say when “Alentejo” itself became one."
+  },
+  "governing_body": "Comissão Vitivinícola Regional Alentejana (CVRA)",
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1542 — Alentejo",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3742"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-alentejo.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -7.566,
+   38.36853
+  ],
+  "bbox": [
+   -8.4105,
+   37.74113,
+   -6.93174,
+   39.51354
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alfrocheiro",
+   "alicante-henri-bouschet",
+   "alvarinho",
+   "antao-vaz",
+   "arinto",
+   "baga",
+   "bical",
+   "cabernet-sauvignon",
+   "calabrese",
+   "caladoc",
+   "carignan-noir",
+   "castelao",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "cinsaut",
+   "durif-blanc",
+   "encruzado",
+   "fernao-pires",
+   "garnacha-tinta",
+   "gewuerztraminer",
+   "gouveio",
+   "graciano",
+   "grand-noir",
+   "lariao",
+   "malvasia-fina",
+   "manseng-petit-blanc",
+   "manteudo-preto",
+   "marsanne",
+   "merlot-noir",
+   "moreto",
+   "muscat-of-alexandria",
+   "parraleta",
+   "pinot-gris",
+   "pinot-noir",
+   "planta-fina",
+   "primitivo",
+   "rabo-de-ovelha",
+   "rayada-melonera",
+   "riesling-weiss",
+   "roussanne",
+   "sangiovese",
+   "sauvignon-blanc",
+   "semillon",
+   "sercial",
+   "siria",
+   "syrah",
+   "tamarez",
+   "tannat",
+   "tempranillo-tinto",
+   "tinta-barroca",
+   "tinta-carvalha",
+   "tinto-cao",
+   "touriga-franca",
+   "touriga-nacional",
+   "trincadeira",
+   "trincadeira-das-pratas",
+   "verdelho-branco",
+   "verdot-petit",
+   "vermentino",
+   "viognier",
+   "viosinho",
+   "palomino-fino",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [
+   {
+    "name": "Diagalves",
+    "why": "ambiguous: [2520, 8888]"
+   },
+   {
+    "name": "Mourisco Branco",
+    "why": "ambiguous: [5335, 5648]"
+   },
+   {
+    "name": "Tinta Grossa",
+    "why": "ambiguous: [1225, 2125, 8086, 8951, 12462, 14149]"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alfrocheiro": "Alfrocheiro",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "planta-fina": "Alicante Branco",
+   "alvarinho": "Alvarinho",
+   "antao-vaz": "Antão Vaz",
+   "tempranillo-tinto": "Aragonez",
+   "arinto": "Arinto",
+   "baga": "Baga",
+   "bical": "Bical",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "caladoc": "Caladoc",
+   "carignan-noir": "Carignan",
+   "castelao": "Castelão",
+   "chardonnay-blanc": "Chardonnay",
+   "chasselas-blanc": "Chasselas",
+   "cinsaut": "Cinsaut",
+   "rayada-melonera": "Corropio",
+   "durif-blanc": "Durif",
+   "encruzado": "Encruzado",
+   "fernao-pires": "Fernão Pires",
+   "gewuerztraminer": "Gewürztraminer",
+   "gouveio": "Gouveio",
+   "grand-noir": "Grand Noir",
+   "garnacha-tinta": "Grenache",
+   "lariao": "Larião",
+   "malvasia-fina": "Malvasia Fina",
+   "manteudo-preto": "Manteúdo Preto",
+   "marsanne": "Marsanne",
+   "merlot-noir": "Merlot",
+   "moreto": "Moreto",
+   "muscat-of-alexandria": "Moscatel Graúdo",
+   "calabrese": "Nero D'Avola",
+   "manseng-petit-blanc": "Petit Manseng",
+   "verdot-petit": "Petit Verdot",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "rabo-de-ovelha": "Rabo de Ovelha",
+   "riesling-weiss": "Riesling",
+   "roussanne": "Roussanne",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "sercial": "Sercial",
+   "syrah": "Syrah",
+   "siria": "Síria",
+   "tamarez": "Tamarez",
+   "tannat": "Tannat",
+   "tinta-barroca": "Tinta Barocca",
+   "parraleta": "Tinta Caiada",
+   "tinta-carvalha": "Tinta Carvalha",
+   "graciano": "Tinta Miúda",
+   "tinto-cao": "Tinto Cao",
+   "touriga-franca": "Touriga Franca",
+   "touriga-nacional": "Touriga Nacional",
+   "trincadeira-das-pratas": "Trincadeira Das Pratas",
+   "trincadeira": "Trincadeira",
+   "verdelho-branco": "Verdelho",
+   "vermentino": "Vermentino",
+   "viognier": "Viognier",
+   "viosinho": "Viosinho",
+   "primitivo": "Zinfandel",
+   "palomino-fino": "Malvasia Rei",
+   "trebbiano-toscano": "Tália"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-PT-A1542",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-PT-A1542_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 75,
+   "max_yield_kg_ha": 10000,
+   "varieties_note": "Each sub-region has rules of its own on which grapes may be combined and in what shares. The rule book points to them without printing them.",
+   "note": "Maximum yield is 65 hl/ha (8,500 kg/ha) for red wine and 75 hl/ha (10,000 kg/ha) for white. The wine may leave Portugal only bottled and labelled."
+  },
+  "sources": [
+   {
+    "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Alentejo.pdf",
+    "title": "Caderno de Especificações DO “Alentejo” (rule book, file of February 2026)",
+    "publisher": "Instituto da Vinha e do Vinho (IVV)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Alentejo wines must have at least this much alcohol: red and rosé 12% vol, white 11.5%, sparkling 11% and fortified 17.5%.\n\nReds are ruby to very dark red and turn garnet and brownish with age. Rosés are pink to salmon. Whites are pale lemon to slightly golden. Young wines smell and taste of fruit or flowers; with age they gain more complex aromas.\n\nSparkling wine shows fine to medium bubbles. Fortified wine from white grapes is slightly golden to topaz; from red grapes it has the colours of red wine. A wine with a quality term on the label must stand out for its structure and balance.",
+   "original": "Os vinhos DO Alentejo devem ter um Título Alcoométrico Adquirido Mínimo de: Vinho tinto e rosado – mínimo de 12% vol.; Vinho branco - mínimo de 11,5 % vol.; Vinho espumante - mínimo de 11% vol.; Vinho licoroso – mínimo de 17,5% vol. […] o vinho tinto deve apresentar cor entre o rubi e vermelho retinto evoluindo para cor própria de acordo com o ano de colheita, granada e acastanhado. O vinho rosé deve apresentar cor entre o rosado e o salmão. O vinho branco deve apresentar cor entre citrino descorado e ligeiramente dourado. Quanto ao aroma e sabor, o vinho deve apresentar aroma e sabor jovem frutado e/ou floral quando novo, evoluindo com a idade para aromas terciários mais complexos […]. O vinho espumante […] deve apresentar no exame visual bolha fina a média […]. O vinho licoroso com origem em uvas brancas deve apresentar cor entre ligeiramente dourado e topázio. […] O vinho com designativo de qualidade deve apresentar […] características organolépticas destacadas, nomeadamente na estrutura e no equilíbrio aromático e gustativo […].",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Alentejo.pdf",
+     "title": "Caderno de Especificações DO “Alentejo” (rule book, file of February 2026)",
+     "publisher": "Instituto da Vinha e do Vinho (IVV)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The Alentejo is a flat land. With few hills in the way, moist sea air does not turn into rain, so the Atlantic has little influence. The few hills there are give each sub-region its own character.\n\nThe climate is temperate, both Mediterranean and continental, with warm, dry springs and summers. Rain falls mostly in winter: 550–650 mm a year, but 750–850 mm in Borba and 900–1,000 mm in Portalegre. The mean yearly temperature is 15.5–16 °C. About 3,000 hours of sun a year help the grapes build sugar and colour.\n\nSoils differ from one sub-region to the next: mostly marble-like limestone in Borba, granite in Portalegre, igneous rock with some schist in Redondo and Reguengos, limestone and clay in Moura. Vineyards on river soils and on heavy black clays are left out.\n\nMany local grapes give the wines a strong regional character. Others arrived more recently and have adapted well.",
+   "original": "A planura característica do Alentejo e a correspondente falta de barreiras orográficas impedem a condensação da humidade vinda do mar, reduzindo a expressão atlântica no Alentejo. Mas são precisamente os poucos acidentes orográficos da paisagem alentejana que condicionam e individualizam as diferentes sub-regiões […]. O clima da região é temperado e com características mediterrânicas e continentais, com primaveras e verões quentes e secos. A precipitação concentra-se sobretudo nos meses do Inverno e a média anual é de 550-650 mm, sendo exceção a região de Borba (750-850 mm) e Portalegre (900-1000 mm). A temperatura média anual é de 15,5 – 16ºC e os valores relativos às horas de sol anuais são muito elevados (aproximadamente 3000 horas) […]. a) Borba - solos dominantemente derivados, direta ou indiretamente, de calcários cristalinos […]; d) Moura - solos calcários pardos e vermelhos; barros calcários […]; e) Portalegre - solos dominantemente de origem granítica […]; f) Redondo - solos dominantemente derivados de rochas eruptivas […]; g) Reguengos - solos dominantemente derivados de rochas eruptivas […]. São de excluir […] as vinhas instaladas ou a instalar em solos do tipo aluviossolos, coluviosolos, barros pretos e barros castanho-avermelhados não calcários. […] Para além das muitas castas autóctones que imprimem um forte carácter regional, […] existem outras variedades de introdução relativamente recente […].",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Alentejo.pdf",
+     "title": "Caderno de Especificações DO “Alentejo” (rule book, file of February 2026)",
+     "publisher": "Instituto da Vinha e do Vinho (IVV)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Diagalves",
+     "Mourisco Branco",
+     "Tinta Grossa"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vinho espumante"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Phoenicians and Romans already made wine here, and some cellars still use clay jars and amphorae (talhas). The Moors grew vines too. After the Christian reconquest vineyards spread; records of this go back to 1143. Trade with England brought a high point in the late 17th century. The first protected names of the Alentejo were regulated in 1988, which led to its wine commission a year later.",
+  "key_dates": [
+   {
+    "year": 1143,
+    "event": "First records of vineyards spreading after the reconquest"
+   },
+   {
+    "year": 1988,
+    "event": "First protected wine names of the Alentejo are regulated"
+   },
+   {
+    "year": 1989,
+    "event": "The regional wine commission (CVRA) is created"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Alentejo.pdf",
+    "title": "Caderno de Especificações DO “Alentejo” (rule book, file of February 2026)",
+    "publisher": "Instituto da Vinha e do Vinho (IVV)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "province",
+  "names": [
+   "San Juan"
+  ],
+  "label": "the province of San Juan"
+ },
+ "year": 2025,
+ "total_ha": 26330,
+ "grapes": [
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 36.4,
+   "ha": 9586,
+   "id": "cereza"
+  },
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 10.4,
+   "ha": 2731,
+   "id": "cot"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 7.2,
+   "ha": 1895,
+   "id": "corbeau"
+  },
+  {
+   "name": "Pedro Gimenez",
+   "colour": "white",
+   "pct": 6.8,
+   "ha": 1801,
+   "id": "pedro-gimenez"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 6.8,
+   "ha": 1785,
+   "id": "syrah"
+  },
+  {
+   "name": "Moscatel De Alejandria",
+   "colour": "white",
+   "pct": 4.6,
+   "ha": 1212,
+   "id": "muscat-of-alexandria"
+  },
+  {
+   "name": "Torrontes Sanjuanino",
+   "colour": "white",
+   "pct": 4.1,
+   "ha": 1066,
+   "id": "torrontes-sanjuanino"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 3.5,
+   "ha": 923,
+   "id": "cabernet-sauvignon"
+  }
+ ],
+ "other_pct": 20.2,
+ "colours": {
+  "pink": 39.8,
+  "red": 33.5,
+  "white": 26.7
+ },
+ "note": "Share of vineyard area by variety in the province of San Juan, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 32% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-san-juan"
+}

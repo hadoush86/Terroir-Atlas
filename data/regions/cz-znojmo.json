@@ -1,0 +1,190 @@
+{
+ "id": "cz-znojmo",
+ "name": {
+  "local": "Znojmo"
+ },
+ "country": "CZ",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-CZ-A1086",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-20"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-CZ-A1086 — Znojmo",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8234"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cz/cz-znojmo.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.26174,
+   48.86517
+  ],
+  "bbox": [
+   15.80075,
+   48.73701,
+   16.3468,
+   49.16666
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "veltliner-gruen"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-CZ-A1086",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-CZ-A1086_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "riesling-weiss": "Ryzlink Rýnský",
+   "sauvignon-blanc": "Sauvignon",
+   "veltliner-gruen": "Veltlínské Zelené"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "veltliner-gruen",
+   "sauvignon-blanc",
+   "riesling-weiss"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-CZ-A1086",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-CZ-A1086_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 12000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Znojmo, labelled VOC Znojmo, is a strongly aromatic white wine from three grapes: Sauvignon Blanc, Riesling and Grüner Veltliner, alone or blended. Actual alcohol must be at least 8.5% and acidity at least 4.9 g per litre as tartaric acid. Volatile acidity may not pass 18 meq per litre, or total sulphur dioxide 250 mg per litre.\n\nSauvignon Blanc has clear notes of peach, blackcurrant and pineapple, alone or together, and a light yellow colour with green tints.\n\nRiesling shows apricot and orange with honey undertones, and is light yellow to greenish.\n\nGrüner Veltliner tastes fresh and spicy with peppery notes. The nose has muscat or almond, and the colour is light yellow to yellow-green. Blends combine the traits of the three grapes.\n\nThe grapes are crushed or pressed as whole bunches, either at once or after a short maceration at a controlled temperature. The wine ferments and matures in steel or in large acacia or oak casks. Malolactic fermentation is allowed, but barrique ageing and long ageing on the lees are not.",
+   "original": "Stručný textový popis Vína VOC Znojmo se vyznačuje výrazným aromatickým charakterem. Víno z odrůdy Sauvignon má ve vůni a chuti výrazné tóny broskve, černého rybízu a ananasu a to samostatně nebo v kombinaci. Barva vína je světlě žlutá s nazelenalými tóny. Víno z odrůdy Ryzlink rýnský jsou ve vůni a chuti patrné tóny meruňky a pomeranče s medovými podtóny. Barva je světle žlutá až nazelenalá. Víno z odrůdy Veltlínské zelené má svěží, kořenitou chuť s pepřovými tóny. Ve vůni cítíme muškátové nebo mandlové tóny. Barva vína je světle žlutá až žlutozelená. Cuveé z výše uvedených odrůd kombinují vlastností těchto odrůd (podrobnosti jsou ve specifikaci produktu). Všeobecné analytické vlastnosti Maximální celkový obsah alkoholu (v % objemových): Minimální skutečný obsah 8,5 alkoholu (v % objemových): 4,9 vyjádřená v gramech kyseliny vinné na litr Minimální celková kyselost: Maximální obsah 18 těkavých kyselin (v miliekvivalentech na litr): Maximální celkový obsah 250 oxidu siřičitého (v miligramech na litr):",
+   "lang": "cs",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-CZ-A1086",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-CZ-A1086_sd0.txt. Summed up in English for this atlas from the official Czech text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "lang": "cs",
+   "original": "5. VYMEZENÁ OBLAST Znojemská podoblast se nachází v Jihomoravském kraji, z převážné části v okrese Znojmo a dále částečně v okrese Brno-venkov. Jedna vinařská obec – Kojetice se nachází v kraji Vysočina, v okrese Třebíč. Vína VOC Znojmo je povoleno vyrábět z hroznů vypěstovaných na vinicích následujících obcí: Borotice, Božice, Dobšice, Dyjákovičky, Dyje, Havraníky, Hnanice, Horní Dunajovice, Hostěradice, Hrádek, Chvalovice, Jaroslavice, Kojetice, Krhovice, Nový Šaldorf – Sedlešovice, Oleksovice, Slup, Strachotice, Tasovice, Tvořihráz, Vrbovec a Znojmo.\n\n1.1 Zhodnocení podoblasti po stránce meteorologické Meteorologická data pochází z měření a výpočtů Českého hydrometeorologického ústavu (ČHMÚ). Meteorologická data jsou představovaná 30-letými průměry klimatických parametrů za období 1980- 2010. Průměrná roční teplota je 9,6°C. Průměrná teplota za vegetační období (1. dubna – 31. října) je 15,3°C. Suma efektivních teplot za vegetační období je 1245,9°C a tuto podoblast je možné podle HUGLIN a SCHNEIDER (1998) zařadit do zóny 1. Hodnota heliotermického indexu podle HUGLIN (1978) je 1787,9 a zařazuje podoblast do kategorie H-2 (oblast chladná). Průměrná teplota nejteplejšího měsíce je 20,1°C a nejchladnějšího měsíce – 1,1°C. Průměrná maximální teplota za vegetační období představuje 21,0°C a minimální teplota za vegetační období 9,7°C. Průměrný roční úhrn srážek ve Znojemské podoblasti je 506,9 mm a průměrný úhrn srážek za vegetační období je 368,7 mm. Počet hodin slunečního svitu za vegetační období je 1445,9 hodin. 1.2 Zhodnocení podoblasti po stránce geologické a půdní Znojemsko leží v dešťovém stínu Českomoravské vrchoviny tvořené prahorními útvary, jejichž výběžky daly na mnohých místech vzniknout kamenitým půdám význačným pro pěstování bílých odrůd. Bioekologicky patří Znojemsko do bioregionu lechovického, který je velmi teplý se srážkovým stínem z Českomoravské vrchoviny. Celý region je vystavený západnímu proudění větru. Od severozápadu zasahuje do podoblasti půdní podloží krystalinika Českého masivu s granitoidy chudými na vápník, hořčík a fosfor. Tyto půdy jsou vhodné pro produkci vín z odrůd Ryzlink rýnský, Sauvignon, Veltlínské zelené. Na jihu a jihovýchodě se vyskytují štěrkopísky a písky chudé na živiny. V severovýchodní části jsou málo mocné spraše vhodné pro pěstování odrůd Müller Thurgau a Veltlínské zelené. Ve význačných viničních polohách je mesoklima velmi teplé, s občasnými vpády chladného vzduchu.\n\n7. POPIS SOUVISLOSTI (SOUVISLOSTÍ) Vína VOC Znojmo se vyznačují bohatou strukturou aromatických látek, které se projevují ve vůni a chuti. Ve vůni je možné najít ovocné tóny broskví, citrusů, černého rybízu, mandlí a také kořenité a květinové tóny. Aromatická struktura vín je ovlivněná průběhem teplot a vyšším slunečním svitem během zrání hroznů. Velký vliv mají především klimatické faktory. Chuť vína je mohutná, plná harmonická, s medovými tóny. Kombinace chuťových látek vychází z geologických, půdních a klimatických podmínek podoblasti. Barva vína je žlutá, žlutozelená, zlatavá. Barevnost je ovlivněná především slunečním zářením.",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/17135",
+     "title": "Technical file PDO-CZ-A1086",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-23",
+     "tier": "official",
+     "note": "Summed up in English for this atlas from the official Czech text; the original is shown alongside."
+    },
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/17134",
+     "title": "Product specification PDO-CZ-A1086",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    }
+   ],
+   "text": "The area is part of the Znojmo sub-region of Moravia, mostly in the Znojmo district, with a part in Brno-venkov and the village of Kojetice in the Vysočina region.\n\nThe wine comes from these villages: Borotice, Božice, Dobšice, Dyjákovičky, Dyje, Havraníky, Hnanice, Horní Dunajovice, Hostěradice, Hrádek, Chvalovice, Jaroslavice, Kojetice, Krhovice, Nový Šaldorf-Sedlešovice, Oleksovice, Slup, Strachotice, Tasovice, Tvořihráz, Vrbovec and Znojmo.\n\nThe official text links the rich scent of peach, citrus, blackcurrant, almond, spice and flowers to the warmth and plentiful sunshine of the ripening season, along with the full, harmonious taste with its honey notes.",
+   "translated_by": "editorial",
+   "summary": true,
+   "machine_translated": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-20; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

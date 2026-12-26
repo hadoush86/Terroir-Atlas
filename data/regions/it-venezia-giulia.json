@@ -1,0 +1,369 @@
+{
+ "id": "it-venezia-giulia",
+ "name": {
+  "local": "Venezia Giulia"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0977",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0977 — Venezia Giulia",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6547"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "verduzzo-trevigiano",
+   "verduzzo-friulano",
+   "verdiso",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "ancellotta",
+   "glera",
+   "groppello-di-revo",
+   "cividin-bianco",
+   "lagarino-bianco",
+   "maor",
+   "montagna",
+   "saint-laurent",
+   "erbamat",
+   "garganega",
+   "gamay-noir",
+   "blaufraenkisch",
+   "forzarin",
+   "chardonnay-blanc",
+   "carmenere",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "malvasia-bianca-lunga",
+   "cot",
+   "lambrusco-maestri",
+   "tazzelenghe",
+   "silvaner-gruen",
+   "semillon",
+   "sciaglin",
+   "schioppettino",
+   "sauvignon-blanc",
+   "ucelut",
+   "gewuerztraminer",
+   "friulano",
+   "terrano",
+   "welschriesling",
+   "riesling-weiss",
+   "ribolla-gialla",
+   "refosco-nostrano",
+   "refosco-dal-peduncolo-rosso",
+   "raboso-veronese",
+   "raboso-piave",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pignolo",
+   "picolit",
+   "piccola-nera",
+   "vitovska"
+  ],
+  "unresolved": [
+   {
+    "name": "Cjanoire",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Moscato Rosa",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Piculit-Neri",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Verdealbara",
+    "why": "not among the grapes in this atlas yet"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Moscato Rosa, Piculit-Neri.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0977",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0977_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0977",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0977_sd0.txt."
+   }
+  ],
+  "principal": [
+   "vitovska",
+   "verduzzo-trevigiano",
+   "verduzzo-friulano",
+   "verdiso",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "ancellotta",
+   "montagna",
+   "glera",
+   "garganega",
+   "gamay-noir",
+   "blaufraenkisch",
+   "forzarin",
+   "cividin-bianco",
+   "chardonnay-blanc",
+   "carmenere",
+   "mueller-thurgau-weiss",
+   "moscato-giallo",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "malvasia-bianca-lunga",
+   "cot",
+   "lambrusco-maestri",
+   "tazzelenghe",
+   "silvaner-gruen",
+   "semillon",
+   "sciaglin",
+   "schioppettino",
+   "sauvignon-blanc",
+   "ucelut",
+   "gewuerztraminer",
+   "friulano",
+   "terrano",
+   "riesling-weiss",
+   "ribolla-gialla",
+   "refosco-nostrano",
+   "refosco-dal-peduncolo-rosso",
+   "raboso-veronese",
+   "raboso-piave",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pignolo",
+   "picolit",
+   "piccola-nera",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0977",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0977_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Moscato Rosa",
+   "Piculit-Neri"
+  ],
+  "spec_names": {
+   "vitovska": "Vitouska",
+   "verduzzo-trevigiano": "Verduzzo Trevigiano",
+   "verduzzo-friulano": "Verduzzo Friulano",
+   "verdiso": "Verdiso",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "ancellotta": "Ancellotta",
+   "montagna": "Paolina",
+   "glera": "Glera",
+   "garganega": "Garganega",
+   "gamay-noir": "Gamay",
+   "blaufraenkisch": "Franconia",
+   "forzarin": "Forgiarin",
+   "cividin-bianco": "Cividin",
+   "chardonnay-blanc": "Chardonnay",
+   "carmenere": "Carmenere",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "moscato-giallo": "Moscato Giallo",
+   "merlot-noir": "Merlot",
+   "marzemino": "Marzemino",
+   "manzoni-bianco": "Manzoni Bianco",
+   "malvasia-istriana": "Malvasia Istriana",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "cot": "Malbech",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "tazzelenghe": "Tazzelenghe",
+   "silvaner-gruen": "Sylvaner Verde",
+   "semillon": "Semillon",
+   "sciaglin": "Sciaglin",
+   "schioppettino": "Schioppettino",
+   "sauvignon-blanc": "Sauvignon",
+   "ucelut": "Ucelut",
+   "gewuerztraminer": "Traminer Aromatico",
+   "friulano": "Tocai Friulano",
+   "terrano": "Terrano",
+   "riesling-weiss": "Riesling",
+   "ribolla-gialla": "Ribolla Gialla",
+   "refosco-nostrano": "Refosco Nostrano",
+   "refosco-dal-peduncolo-rosso": "Refosco dal Peduncolo Rosso",
+   "raboso-veronese": "Raboso Veronese",
+   "raboso-piave": "Raboso Piave",
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "pignolo": "Pignolo",
+   "picolit": "Picolit",
+   "piccola-nera": "Piccola Nera",
+   "saint-laurent": "Saint Laurent",
+   "welschriesling": "Riesling Italico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-venezia-giulia.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   13.05753,
+   46.12445
+  ],
+  "bbox": [
+   12.32093,
+   45.58223,
+   13.91877,
+   46.6476
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD44 Trieste, ITD43 Gorizia, ITD42 Udine, ITD41 Pordenone). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0977",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0977_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Venezia Giulia white, also lightly sparkling, runs from straw to golden yellow, sometimes with greenish or coppery glints. The nose is pleasant and fine, sometimes aromatic. The taste is pleasant, from dry to sweet. Total alcohol is at least 9%, or 10.5% for the lightly sparkling wine. Dry extract is at least 14 g/L and total acidity at least 3.5 g/L.\n\nThe rosé, also lightly sparkling, is pink, light to deep. The nose is pleasant and delicate. The taste is fresh and harmonious, from dry to sweet. The alcohol limits are the same.",
+   "original": "“Venezia Giulia” bianco anche nella tipologia frizzante Breve descrizione testuale Vino bianco Colore: da giallo paglierino a giallo dorato, talvolta con riflessi verdolini o ramati; Odore: gradevole e fine, talvolta aromatico; Sapore: gradevole, da secco a dolce Anche nella tipologia “frizzante” titolo alcolometrico volumico totale minimo: 9,00% vol; tipologia frizzante 10,50 % vol. estratto non riduttore minimo: 14,0 g/l; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Venezia Giulia” rosato anche nella tipologia frizzante Breve descrizione testuale Colore: rosato più o meno intenso; Odore: gradevole e delicato; Sapore: fresco e armonico, da secco a dolce; Anche nella tipologia “frizzante” titolo alcolometrico volumico totale minimo: 9,00% vol; tipologia frizzante 10,50 % vol. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0977",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0977_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The land suits vines because the Mediterranean air of the Adriatic softens the continental climate. Summers are hot but not sultry, and winters are cold and rainy. Vines have grown here since ancient times, and the wines were already liked in the Roman Empire.\n\nMany more grape varieties arrived in the 19th century, and some of them are still the base of the wines today. Training forms and winemaking have steadily improved and have brought the wines worldwide recognition.",
+   "original": "Venezia Giulia Il territorio è vocato alla coltivazione della vite in quanto il clima continentale viene mitigato dal clima mediterraneo del mare Adriatico: estati calde (non afose) e inverni freddi e piovosi. Queste caratteristiche hanno permesso sin dall’antichità la coltivazione della vite nel territorio regionale: i vini risultavano apprezzati sin dai tempi dell’impero romano. Nel XIX secolo si segnala un notevole arricchimento varietale. Alcune di queste varietà costituiscono ancora oggi la base ampelografica; le forme di allevamento e le pratiche relative all’elaborazione dei vini si sono progressivamente evolute e hanno portato i vini ad una eccellenza riconosciuta nel mondo.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0977",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0977_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Cjanoire",
+     "Piculit-Neri"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Moscato Rosa"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Verdealbara"
+    ],
+    "why": "No variety in the atlas grape list goes by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Moscato Rosa",
+     "Piculit-Neri"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "\"Venezia Giulia” con la specificazione del nome del vitigno"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

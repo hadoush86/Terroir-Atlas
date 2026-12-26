@@ -1,0 +1,258 @@
+{
+ "id": "it-garda-colli-mantovani",
+ "name": {
+  "local": "Garda Colli Mantovani"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1070",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1070 — Garda Colli Mantovani",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5015"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-garda-colli-mantovani.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   10.61445,
+   45.35401
+  ],
+  "bbox": [
+   10.45034,
+   45.2799,
+   10.72341,
+   45.42811
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "chardonnay-blanc",
+   "garganega",
+   "merlot-noir",
+   "rondinella",
+   "trebbiano-giallo",
+   "trebbiano-romagnolo",
+   "trebbiano-toscano",
+   "verdicchio-bianco"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lombardia in a minor share, which are not listed here. It names Trebbiano without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1070",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1070_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "garganega": "Garganega",
+   "merlot-noir": "Merlot",
+   "rondinella": "Rondinella",
+   "verdicchio-bianco": "Trebbiano di Soave",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "carmenere": "Carmenere"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "garganega",
+   "pinot-gris",
+   "pinot-blanc",
+   "molinara",
+   "chardonnay-blanc",
+   "cabernet-franc",
+   "trebbiano-toscano",
+   "sauvignon-blanc",
+   "sangiovese",
+   "rondinella",
+   "riesling-weiss"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1070",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1070_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Negrara",
+   "Riesling Italico"
+  ],
+  "named_as": {
+   "trebbiano-romagnolo": "Trebbiano"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica 1. I vini a denominazione di origine controllata “Garda Colli Mantovani” bianco anche passito, vendemmia tardiva e riserva devono essere ottenuti dalle uve provenienti da vigneti, aventi in ambito aziendale, la seguente composizione ampelografica: Garganega: massimo: 40% Trebbiano (Trebbiano di Soave o Turbiana e/o Trebbiano giallo, e/o Trebbiano toscano) e/o Chardonnay da soli o congiuntamente fino ad un massimo del 60% Possono concorrere alla produzione di detti vini le uve provenienti da altri vitigni, anche aromatici a bacca bianca o a bacca nera vinificati in bianco, idonei alla coltivazione nella Regione Lombardia fino ad un massimo del 20%. I vitigni aromatici non possono superare il 5%. 2. I vini a denominazione di origine controllata “Garda Colli Mantovani” rosso anche superiore e riserva, Chiaretto devono essere ottenuti dalle uve provenienti dai seguenti vitigni: 1 Cabernet (Cabernet franc e/o Cabernet sauvignon e/o Carmenère), Merlot, Rondinella da soli o congiuntamente per almeno l’85%. Possono concorrere alla produzione di detto vino le uve provenienti da altri vitigni, a bacca nera non aromatici, idonei alla coltivazione nella Regione Lombardia, fino ad un massimo del 15%.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 91.0,
+   "max_yield_kg_ha": 13000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The Merlot is ruby, turning towards garnet with age. The nose is winy, intense, characteristic and delicate, and ethereal if aged. The taste is dry, savoury, full-bodied, rightly tannic and harmonious. Total alcohol is at least 11.5%, dry extract without sugar at least 20 g/L and total acidity at least 4.5 g/L.\n\nThe Cabernet has the same colour. The nose is winy, intense, characteristic and pleasant. The taste is dry, savoury, full-bodied, lightly herbaceous, rightly tannic and harmonious. Total alcohol is at least 11.5%, dry extract without sugar at least 20 g/L and total acidity at least 4.5 g/L.\n\nFor the Chardonnay: Total alcohol is at least 11%, dry extract without sugar at least 16 g/L and total acidity at least 5 g/L.",
+   "original": "Garda Colli Mantovani Merlot Caratteristiche analitiche: -titolo alcolometrico volumico totale minimo: 11,50% vol; -acidità totale minima: 4,50 g/l; -estratto non riduttore minimo: 20,00 g/l. Caratteristiche organolettiche: -colore: rosso rubino, tendente al granato con l’invecchiamento; -odore: vinoso, intenso, caratteristico, delicato, etereo e gradevole se invecchiato; -sapore: asciutto, sapido, di corpo, giustamente tannico, armonico; Garda Colli Mantovani Cabernet Caratteristiche analitiche: -titolo alcolometrico volumico totale minimo: 11,50% vol; -acidità totale minima: 4,50 g/l; -estratto non riduttore minimo: 20,00 g/l. Caratteristiche organolettiche: -colore: rosso rubino, tendente al granato se invecchiato; -odore: vinoso, intenso, caratteristico, gradevole; -sapore: asciutto, sapido, di corpo, lievemente erbaceo, giustamente tannico, armonico e caratteristico; Garda Colli Mantovani Chardonnay Caratteristiche analitiche: -titolo alcolometrico volumico totale minimo: 11,00% vol; -acidità totale minima: 5,00 g/l; -estratto non riduttore minimo: 16,00 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1070",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1070_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The area is in the moraine amphitheatre of Lake Garda, at heights up to 200 m. The hills are sediments laid down by glaciers and rivers. The soils are loose and drain freely, so a real water system forms underground. The first water table is 10-30 metres down, and at ground level in low places. The Mincio is the main river.\n\nLake Garda makes the climate mild and airy, somewhere between Mediterranean and oceanic. Summers are hot on average. Rain passes 700 mm a year and falls mostly in autumn and spring.\n\nVines have a very old history in the province of Mantua. Digs in the moraine hills found a bowl of grape seeds from the Neolithic age of the lake dwellings. The Etruscans later brought the culture of wine.\n\nThe letters of Isabella d’Este from her journey to Cavriana and Lake Garda in September 1535 speak of the wines and grapes of the hills. So does a description of the castle of Solferino from 1588, kept in the state archive of Mantua. Teofilo Folengo of Mantua also described a mythical harvest, probably with his own land in mind.\n\nThe grapes grown today are the result of long selection by people who looked for quality. The ones that suit the soils and climate best are those traditional in the area.",
+   "original": "DOC Garda Colli Mantovani Informazioni sulla zona geografica: 1) Fattori naturali rilevanti per il legame La zona geografica di produzione è compresa nell’Anfiteatro Morenico del Garda, con quote che arrivano a 200 m. slm. Le colline moreniche sono costituite da sedimenti di origine fluvio-glaciale. I suoli sono sciolti e permeabili, consentono uno spiccato drenaggio superficiale e la formazione di un vero e proprio regime idrico sotterraneo. La prima falda è a 10-30 metri di profondità e al livello di campagna nelle zone depresse. Il Mincio costituisce l’asse idrologico principale. Il clima è mite e ventilato per la presenza del lago di Garda. Il clima è da considerare intermedio tra quello mediterraneo e quello oceanico, causa la continentalità, è un clima caratterizzato da temperature medie estive elevate. Le precipitazioni medie annue superano i 700 mm concentrandosi maggiormente in autunno e in primavera. 2) Fattori umani rilevanti per il legame Fondamentali i fattori umani legati al territorio che hanno contribuito in modo determinante all’ottenimento del vino a denominazione di origine controllata “Garda Colli Mantovani . La coltivazione della vite in provincia di Mantova ha origini antiche, gli scavi archeologici nelle colline moreniche hanno portato alla luce una ciotola di vinaccioli databile al Neolitico delle palafitte. Successivamente la civiltà etrusca portò la cultura del vino. Testimonianza importante per i vini e le uve dei colli ci viene fornita dalla corrispondenza di Isabella d’Este nel suo viaggio a Cavriana e sul lago di Garda nel settembre del 1535, e nella “ Descrittione in compendio del castello di Solferino” un documento dell’Archivio di Stato di Mantova del 1588. Anche il mantovano Teofilo Folengo descrive i gesti secolari di una mitologica vendemmia avendo probabilmente sotto gli occhi ciò che accadeva nelle sue terre. Possiamo affermare che tutto il territorio di produzione della denominazione di origine controllata “Garda Colli Mantovani” ha vocazione viticola e l’uomo è stato determinante a caratterizzare la produzione vitivinicola in particolare a determinare: -la base ampelografica dei vigneti è frutto di una lunga selezione operata dall‘uomo in funzione di una produzione di qualità. I vitigni più idonei alla specificità dei terreni e alle caratteristiche climatiche sono quelli tradizionalmente coltivati nelle aree di produzione. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1070",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1070_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Negrara",
+     "Riesling Italico"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Garda Colli Mantovani Cabernet: Cabernet"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

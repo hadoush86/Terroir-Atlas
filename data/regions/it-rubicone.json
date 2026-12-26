@@ -1,0 +1,266 @@
+{
+ "id": "it-rubicone",
+ "name": {
+  "local": "Rubicone"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0525",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0525 — Rubicone",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4663"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "verdicchio-bianco",
+   "canina-nera",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "barbera-nera",
+   "ancellotta",
+   "alicante-42205",
+   "garganega",
+   "fortana-nera",
+   "famoso",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "centesimino",
+   "negretto",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "montu",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malbo-gentile",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "uva-longanesi",
+   "trebbiano-romagnolo",
+   "terrano",
+   "welschriesling",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "raboso-veronese",
+   "pinot-noir",
+   "pinot-blanc",
+   "pignoletto"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0525",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0525_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0525",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0525_sd0.txt."
+   }
+  ],
+  "principal": [
+   "verdicchio-bianco",
+   "canina-nera",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "barbera-nera",
+   "ancellotta",
+   "alicante-42205",
+   "garganega",
+   "fortana-nera",
+   "famoso",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "centesimino",
+   "negretto",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "montu",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malbo-gentile",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "uva-longanesi",
+   "trebbiano-romagnolo",
+   "terrano",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "raboso-veronese",
+   "pinot-noir",
+   "pinot-blanc",
+   "pignoletto",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0525",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0525_sd0.txt."
+  },
+  "spec_names": {
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "canina-nera": "Canina Nera",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "bombino-bianco": "Bombino Bianco",
+   "barbera-nera": "Barbera",
+   "ancellotta": "Ancellotta",
+   "alicante-42205": "Alicante",
+   "garganega": "Garganega",
+   "fortana-nera": "Fortana",
+   "famoso": "Famoso",
+   "ciliegiolo": "Ciliegiolo",
+   "chardonnay-blanc": "Chardonnay",
+   "centesimino": "Centesimino",
+   "negretto": "Negretto",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "montu": "Montù",
+   "merlot-noir": "Merlot",
+   "marzemino": "Marzemino",
+   "manzoni-bianco": "Manzoni Bianco",
+   "malbo-gentile": "Malbo Gentile",
+   "syrah": "Syrah",
+   "sauvignon-blanc": "Sauvignon",
+   "sangiovese": "Sangiovese",
+   "uva-longanesi": "Uva Longanesi",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "terrano": "Terrano",
+   "riesling-weiss": "Riesling",
+   "refosco-dal-peduncolo-rosso": "Refosco dal Peduncolo Rosso",
+   "raboso-veronese": "Raboso Veronese",
+   "pinot-noir": "Pinot Nero",
+   "pinot-blanc": "Pinot Bianco",
+   "pignoletto": "Pignoletto",
+   "welschriesling": "Riesling Italico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-rubicone.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   11.66286,
+   44.26427
+  ],
+  "bbox": [
+   10.8037,
+   43.74073,
+   12.75564,
+   44.80476
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD59 Rimini, ITD58 Forlì-Cesena, ITD57 Ravenna, ITD55 Bologna). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0525",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0525_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The whites of Rubicone, also with a named grape or lively, are straw yellow, at times deep. The nose is fairly intense, with floral or fruity scents depending on the grapes and the place. The taste is generally savoury, more or less fresh, and runs from dry to sweet. Total alcohol is at least 10%, dry extract without sugar at least 13 g/L and total acidity at least 3.5 g/L.\n\nThe reds, also with a named grape, Novello or lively, are ruby, light to deep. The nose is winy, with fruity notes more or less ripe, at times floral ones, mostly violet but also rose, and spice. The taste is generally full, nicely savoury and of fair acidity, and runs from dry to sweet.",
+   "original": "Rubicone vino bianco anche con specificazione di vitigno anche vivace Breve descrizione testuale I vini Rubicone bianchi presentano un color giallo paglierino, a volte anche intenso, un odore di altrettanta buona intensità, con sentori floreali e/o fruttati prevalenti a seconda della composizione varietale e dell’ambiente di coltivazione. Il sapore è generalmente sapido, più o meno fresco e varia da secco a dolce. titolo alcolometrico volumico totale minimo: 10,00% vol estratto non riduttore minimo: 13,0 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Rubicone vino rosso anche con specificazione di vitigno anche novello e vivace Breve descrizione testuale I vini Rubicone rossi presentano un color rubino più o meno intenso, un odore vinoso, con note fruttate più o meno mature abbinate talvolta a note floreali, di viola in prevalenza ma anche di rosa nonché a note speziate derivate dalla composizione varietale e dall ’ambiente di coltivazione. Il sapore è generalmente pieno, di buona sapidità, di giusta acidità e varia da secco a dolce. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0525",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0525_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "This IGT roughly follows the borders of Romagna, taken as a landscape and not as an administrative unit. Its ground and soils are fairly uniform. The sea and the Po brought different peoples, with their own grapes and methods. Latin writers speak of very productive vines between Faenza and Rimini, and of some wines of worth, such as Caesenas and Faventium.\n\nAfter the fall of the Roman Empire, monasteries kept wine growing alive. The vineyards were rebuilt after the First World War. Technical progress came in the 1960s, when lightly sparkling and sparkling wines grew.",
+   "original": "Rubicone Questa IGT ricalca grosso modo i confini della Romagna, non stabiliti in senso amministrativo, e definisce un territorio piuttosto uniforme dal punto di vista geo-pedologico. Il mare e il Po hanno fatto arrivare diverse civiltà, con vitigni e tecniche differenti. I classici latini parlano di viti particolarmente produttive tra Faenza e Rimini, con anche vini di un certo pregio, quali i “Caesenas” e i “Faventium”. Dopo la caduta dell’Impero Romano la cultura si mantiene all’interno dei monasteri.La ristrutturazione dei vigneti risale a dopo il I° conflitto mondiale, ma il miglioramento tecnico e tecnologico occorre arriva negli anni ’60 quando si potenzia il settore dei frizzanti e spumanti.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0525",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0525_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

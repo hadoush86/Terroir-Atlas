@@ -1,0 +1,288 @@
+{
+ "id": "cn-helanshan-dong-lu-pu-tao-jiu",
+ "name": {
+  "local": "贺兰山东麓葡萄酒",
+  "translit": "Ningxia (Helan Mountain East)",
+  "alt": [
+   "Helanshan Dong Lu Pu Tao Jiu"
+  ]
+ },
+ "country": "CN",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-CN-2714",
+  "status": "registered",
+  "year_created": {
+   "value": 2011,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65625",
+     "title": "Technical specifications: Helanshan Dong Lu Pu Tao Jiu (Wine in Helan Mountain East Region)",
+     "publisher": "People’s Government of Ningxia Hui Autonomous Region, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "China protected the name on 30 January 2011 (AQSIQ Notice (2011) No. 14). The EU register followed on 1 March 2021."
+  },
+  "governing_body": "People’s Government of Ningxia Hui Autonomous Region (applicant)",
+  "eu_protection_date": "2021-03-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-CN-2714 — 贺兰山东麓葡萄酒 / Helanshan Dong Lu Pu Tao Jiu",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 17907"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "carmenere",
+   "merlot-noir",
+   "cabernet-franc",
+   "syrah",
+   "pinot-noir",
+   "marselan",
+   "sangiovese",
+   "tannat",
+   "verdot-petit",
+   "chardonnay-blanc",
+   "welschriesling",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "chenin-blanc",
+   "semillon",
+   "gewuerztraminer",
+   "manseng-petit-blanc",
+   "longyan"
+  ],
+  "unresolved": [
+   {
+    "name": "Beimei",
+    "why": "the summary sheet names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Beihong",
+    "why": "the summary sheet names it, but it fits no single variety in the atlas grape list"
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Cabernet Gernischt",
+   "merlot-noir": "Merlot",
+   "cabernet-franc": "Cabernet Franc",
+   "syrah": "Syrah",
+   "pinot-noir": "Pinot Noir",
+   "marselan": "Marselan",
+   "sangiovese": "Sangiovese",
+   "tannat": "Tannat",
+   "verdot-petit": "Petit Verdot",
+   "chardonnay-blanc": "Chardonnay",
+   "welschriesling": "Italian Riesling",
+   "riesling-weiss": "Riesling",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "chenin-blanc": "Chenin Blanc",
+   "semillon": "Semillon",
+   "gewuerztraminer": "Gewurztraminer",
+   "manseng-petit-blanc": "Petit Mansen",
+   "longyan": "Longyan"
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia summary sheet PGI-CN-2714",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Grape varieties section; text saved as pipeline/raw/specs/PGI-CN-2714_sd0.txt."
+   }
+  ],
+  "note": "Every variety the summary sheet names in its grape section; it singles out no main variety. 3 names in that list could not be matched to a single variety in the atlas."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Beimei",
+     "Beihong"
+    ],
+    "why": "The official document names it, but it fits no single variety in the atlas grape list."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   106.01,
+   37.89667
+  ],
+  "bbox": [
+   105.71,
+   37.59667,
+   106.31,
+   38.19667
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/1797693",
+    "title": "Qingtongxia",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at Qingtongxia, a place inside the area (GeoNames); position approximate, no outline in the data."
+ },
+ "history": {
+  "text": "Vines have grown in this part of China for about 2,000 years, but the wine region is young. In 1998, about 3,000 hectares of wine grapes were planted on poor, stony land between the mountain and the Yellow River. In 2011, a red wine from Helan Qingxue won a top trophy in London. That surprised the wine world, and many new wineries followed. Today about 40,000 hectares are planted or being prepared.",
+  "key_dates": [
+   {
+    "year": 1998,
+    "event": "About 3,000 hectares of wine grapes are planted"
+   },
+   {
+    "year": 2011,
+    "event": "China protects the name (30 January)"
+   },
+   {
+    "year": 2011,
+    "event": "A wine from Helan Qingxue wins a top trophy in London"
+   },
+   {
+    "year": 2013,
+    "event": "Ningxia starts to rank its wineries, as Bordeaux does"
+   },
+   {
+    "year": 2021,
+    "event": "The EU adds the name to its register (1 March)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.decanter.com/premium/ningxia-chinas-rapidly-emerging-fine-wine-region-535584",
+    "title": "Ningxia: China’s rapidly emerging fine wine region",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://en.people.cn/n3/2026/0804/c90000-20484958.html",
+    "title": "Vineyards along the eastern foothills of Helan Mountain",
+    "publisher": "Xinhua, via People’s Daily Online",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65625",
+    "title": "Technical specifications: Helanshan Dong Lu Pu Tao Jiu (Wine in Helan Mountain East Region)",
+    "publisher": "People’s Government of Ningxia Hui Autonomous Region, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wines are almost clear to golden and taste fresh and balanced. Red wines are deep purple to deep ruby. They taste rich and round. The scent of the grape is clear and strong.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65625",
+     "title": "Technical specifications: Helanshan Dong Lu Pu Tao Jiu (Wine in Helan Mountain East Region)",
+     "publisher": "People’s Government of Ningxia Hui Autonomous Region, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  },
+  "link": {
+   "text": "The vineyards lie in a long strip in the north of China, with Helan Mountain to the west and the Yellow River to the east. The mountain keeps out the desert storms.\n\nThe climate is dry and sunny. Only about 193 mm of rain falls in a year, so growers water the vines with river water. In late summer, days are 10–15 °C warmer than nights.\n\nThe soils are sandy, with gravel, and hold little plant food. Winters can fall below -20 °C, so growers bury the vines in autumn and dig them out in spring.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65625",
+     "title": "Technical specifications: Helanshan Dong Lu Pu Tao Jiu (Wine in Helan Mountain East Region)",
+     "publisher": "People’s Government of Ningxia Hui Autonomous Region, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.decanter.com/premium/ningxia-chinas-rapidly-emerging-fine-wine-region-535584",
+     "title": "Ningxia: China’s rapidly emerging fine wine region",
+     "publisher": "Decanter",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "Grapes",
+     "rule": "Only the 22 grapes on the list, all grown in the area"
+    },
+    {
+     "term": "Sugar in the grapes",
+     "rule": "At least 190 g/L"
+    },
+    {
+     "term": "Alcohol, white wine",
+     "rule": "11–14%"
+    },
+    {
+     "term": "Alcohol, red wine",
+     "rule": "12–15%"
+    },
+    {
+     "term": "Ageing",
+     "rule": "White wine at least 6 months, red wine at least 18 months, below 18 °C"
+    },
+    {
+     "term": "Red wine",
+     "rule": "Fermented on the skins; the second, softening fermentation is required"
+    },
+    {
+     "term": "Making",
+     "rule": "Made and bottled inside the area"
+    }
+   ],
+   "note": "Read from the English text in the EU register. In another part, the text gives “fresh” red wine a shorter time: 6 months to 2 years."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65625",
+    "title": "Technical specifications: Helanshan Dong Lu Pu Tao Jiu (Wine in Helan Mountain East Region)",
+    "publisher": "People’s Government of Ningxia Hui Autonomous Region, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}
