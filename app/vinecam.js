@@ -110,23 +110,20 @@ export function vineCameraPose(view, { w, h, slopeDeg = 0, groundY = () => 0, to
     return fit(V(0, Math.cos(0.16), Math.sin(0.16)), mid, pts, 40, w, h, top, bottom, groundY);
   }
   if (view === 'hillside') {
-    // True side slope profile: stand at low eye-level outside the lower (-x) flank looking straight across
-    // the 6 rows (z = 0 to -10 m) so the slope angle, stepped dry-stone terraces, and horizon/sky read in
-    // true cross-section profile (level on flat land, climbing uphill on steep sites like Mosel).
-    const zSpan = 11.4; // z = +0.5 to -10.9 m across all 6 rows
-    const fov = phonePortrait ? 46 : 40;
+    // True level side cross-section profile: stand strictly perpendicular to the rows on the +x flank
+    // (theta = +90 deg, zero diagonal yaw) with a telephoto profile lens so the 6 rows (z = 0 to -10 m)
+    // step cleanly uphill left-to-right with dry-stone terraces and a level horizon/skyline.
+    const zSpan = 12.6; // z = +0.8 to -11.8 m across all 6 rows
+    const fov = phonePortrait ? 34 : midAspect ? 25 : 22;
     const ty = Math.tan(THREE.MathUtils.degToRad(fov / 2)), tx = ty * aspect;
     const freeV = Math.max(0.32, (h - top - bottom) / h);
     const climb = Math.abs(groundY(0, BLOCK.back) - groundY(0, 0));
-    const dH = (zSpan * 0.54) / (tx * 0.90);
-    const dV = ((climb + 2.6) * 0.56) / (ty * freeV * 0.90);
-    const d = clamp(Math.max(dH, dV), 19.5, 34);
-    const tgt = V(0, groundY(0, -5) + 1.05, -5);
-    const px = -d * Math.cos(0.08), pz = tgt.z + d * Math.sin(0.08);
-    // Low side-elevation eye height: ~2.1 m above local slope on steep sites (looking across/up the hillside),
-    // and ~2.8 m on flat sites so every row behind stays legible.
-    const eyeAbove = slopeDeg >= 8 ? 2.1 : 2.9;
-    const py = Math.max(floorAt(px, pz, groundY) + 1.1, groundY(px, pz) + eyeAbove);
+    const dH = (zSpan * 0.58) / (tx * 0.86);
+    const dV = ((climb + 3.4) * 0.62) / (ty * freeV * 0.86);
+    const d = clamp(Math.max(dH, dV), 31, 54);
+    const tgt = V(0, groundY(0, -5) + 1.12, -5);
+    const px = d, pz = tgt.z;
+    const py = Math.max(floorAt(px, pz, groundY) + 0.8, tgt.y + 0.35);
     // Clamp polar angle cleanly within LIMITS.maxPhi so keepInBounds leaves the preset untouched
     const off = V(px - tgt.x, py - tgt.y, pz - tgt.z);
     const sp = new THREE.Spherical().setFromVector3(off);
@@ -135,16 +132,16 @@ export function vineCameraPose(view, { w, h, slopeDeg = 0, groundY = () => 0, to
     return { fov, toPos, toTgt: tgt };
   }
   if (view === 'close') {
-    // Exact centre vine (x = 0, 1.8 m clear of both posts): straight-on, isolated and centred at every width.
+    // Exact centre vine (x = 0, isolated via setSolo(true)): straight-on, centred, with comfortable margins at every width.
     const vx = CLOSE_X, g = groundY(vx, 0);
-    const fov = phonePortrait ? 44 : 38;
+    const fov = phonePortrait ? 42 : 38;
     const ty = Math.tan(THREE.MathUtils.degToRad(fov / 2)), tx = ty * aspect;
     const freeV = Math.max(0.32, (h - top - bottom) / h);
-    // Fit the full bilateral cordon + bunches (±0.60 m) inside the horizontal width, and trunk/fruiting/canopy vertically
-    const dH = 0.60 / (tx * 0.90);
-    const dV = 0.36 / (ty * freeV * 0.90);
-    const d = clamp(Math.max(dH, dV), 1.55, 3.35);
-    return { fov, toPos: V(vx, g + 0.98, d), toTgt: V(vx, g + 0.88, 0.03) };
+    const dH = 0.62 / (tx * 0.82);
+    const dV = 0.68 / (ty * freeV * 0.88);
+    const dMaxPost = 1.72 / tx;
+    const d = clamp(Math.min(Math.max(dH, dV), dMaxPost), 1.85, 3.45);
+    return { fov, toPos: V(vx, g + 0.94, d), toTgt: V(vx, g + 0.86, 0.02) };
   }
   if (slopeDeg >= 8) {
     const pose = {

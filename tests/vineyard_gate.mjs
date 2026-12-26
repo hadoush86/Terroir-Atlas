@@ -487,8 +487,27 @@ for (const [vp, w, h, top, bottom] of VIEWPORTS) {
 {
   const sphOf = (v, slope) => { const p = Cam.vineCameraPose(v, { w: 1280, h: 720, slopeDeg: slope, groundY: ground(slope), top: 52, bottom: 191 }); const s = new THREE.Spherical().setFromVector3(p.toPos.clone().sub(p.toTgt)); return { phi: THREE.MathUtils.radToDeg(s.phi), theta: THREE.MathUtils.radToDeg(s.theta) }; };
   const hMosel = sphOf('hillside', 13);
-  ok(sphOf('aerial', 0).phi < 12 && hMosel.phi > 82 && hMosel.phi < 106 && Math.abs(hMosel.theta) >= 80 && sphOf('rows', 0).phi > 80, `View angles: aerial from above, hillside true side slope profile (phi=${hMosel.phi.toFixed(1)}, theta=${hMosel.theta.toFixed(1)}), rows at eye level`);
+  ok(sphOf('aerial', 0).phi < 12 && hMosel.phi > 85 && hMosel.phi < 93 && Math.abs(Math.abs(hMosel.theta) - 90) < 1 && sphOf('rows', 0).phi > 80, `View angles: aerial from above, hillside true level side profile (phi=${hMosel.phi.toFixed(1)}, theta=${hMosel.theta.toFixed(1)}), rows at eye level`);
   ok(Cam.CLOSE_X === 0, 'Close vine must target the isolated centre vine (x=0, 1.8 m clear of posts)');
+  // ta-v10-190: Close vine solo isolation renders only the single centre vine (v=3) with zero neighbours/back rows/posts
+  {
+    const sv = Vines.createVineyardScene({ south: false, slopeDeg: cfgs['de-mosel'].slopeDeg, dark: false });
+    sv.update(Season.vineStateAt(cfgs['de-mosel'].model, cfgs['de-mosel'].model.ripe), 'blanc');
+    sv.setSolo(true);
+    const nearCam = makeCam(1280, 720, 52, 191, cfgs['de-mosel'].slopeDeg, 'close');
+    sv.scene.updateMatrixWorld(true); nearCam.updateMatrixWorld(true); sv.scene.onBeforeRender(null, sv.scene, nearCam);
+    const visVines = [];
+    sv.scene.traverseVisible(o => { if (/^rowVine-/.test(o.name) && o.count > 0) visVines.push([o.name, o.count]); });
+    ok(visVines.length === 1 && visVines[0][0] === 'rowVine-near-3' && visVines[0][1] === 1, `Close vine solo must draw only 1 isolated centre vine, got ${JSON.stringify(visVines)}`);
+    ok(!sv.scene.getObjectByName('heroTrunks').visible && !sv.scene.getObjectByName('posts').visible && !sv.scene.getObjectByName('terraces').visible, 'Close vine solo must hide neighbour trunks, posts, and terraces');
+    sv.setSolo(false);
+    sv.dispose();
+  }
+  // ta-v10-190: WebGL stability order — rest hidden map BEFORE allocating Three.js context, guard detached canvas contextlost, pause MapLibre terrain while resting
+  const enterBody = mainJs.slice(mainJs.indexOf('async function enterStudy('), mainJs.indexOf('async function exitStudy()'));
+  ok(enterBody.indexOf('M.rest(true)') > -1 && enterBody.indexOf('M.rest(true)') < enterBody.indexOf('makeRenderer('), 'enterStudy() must rest MapLibre BEFORE makeRenderer()');
+  ok(mainJs.includes('if (cv !== canvas || state.disposingGL || !state.study) return;'), 'bindContextEvents() must ignore stale contextlost events from detached canvases');
+  ok(/const light = saver \|\| resting;[\s\S]*map\.setTerrain\(light \? null/.test(mapJs), 'map.js applySaver() must pause MapLibre 3D terrain while resting behind 3D study');
 }
 
 // ---------------------------------------------------------------- 5c. Every row is real vines: leaves and bunches at every distance, inside the drawing budget

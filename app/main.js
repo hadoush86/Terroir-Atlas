@@ -158,8 +158,8 @@ function loop(t) {
   if (dt < 200) { frames.push(dt); if (frames.length > 40) frames.shift(); }
   if (frames.length === 40) {
     const avg = frames.reduce((a, b) => a + b, 0) / 40;
-    if (avg > 26 && pr > 1) { pr = Math.max(1, pr - 0.25); renderer.setPixelRatio(pr); resize(); frames = []; }
-    else if (avg < 12 && pr < (isVine ? Math.min(maxPR, 1.5) : maxPR)) { pr = Math.min(maxPR, pr + 0.25); renderer.setPixelRatio(pr); resize(); frames = []; }
+    if (avg > 34 && pr > 1) { pr = Math.max(1, pr - 0.25); renderer.setPixelRatio(pr); resize(); frames = []; }
+    else if (!isVine && avg < 12 && pr < maxPR) { pr = Math.min(maxPR, pr + 0.25); renderer.setPixelRatio(pr); resize(); frames = []; }
   }
 }
 document.addEventListener('visibilitychange', () => {
@@ -216,7 +216,7 @@ async function retryWebGL() {
     if (state.level === 'region' && state.region && isExpert()) {
       disposeVine();
       state.study = false;
-      await enterStudy(prevKind, { day: prevDay, colour: prevCol });
+      await enterStudy(prevKind, { day: prevDay, colour: prevCol, retried: true });
       requestRender();
     } else {
       route();
@@ -254,14 +254,20 @@ function releaseGL() {
 function bindContextEvents(cv) {
   cv.addEventListener('webglcontextlost', e => {
     e.preventDefault();
-    if (state.disposingGL || !state.study) return;
+    if (cv !== canvas || state.disposingGL || !state.study) return;
     stopVinePlay();
     state.paused = true;
     state.contextLost = true;
     try { tiles.dropGPU(); } catch {}
+    if (!state.autoRetried) {
+      state.autoRetried = true;
+      retryWebGL();
+      return;
+    }
     showGLFallback('Graphics context lost on this device. Tap Retry 3D view to restore the vineyard, or go Back to region.');
   });
   cv.addEventListener('webglcontextrestored', async () => {
+    if (cv !== canvas || state.disposingGL) return;
     state.contextLost = false;
     state.paused = document.hidden;
     hideGLFallback();
@@ -746,6 +752,7 @@ function applyVineView(id, animate = false) {
   if (!state.vine || !controls) return;
   const view = Cam.viewOf(id), f = vineFrame(), pose = Cam.vineCameraPose(view.id, f);
   state.vineView = view.id; state.vineMoved = false; state.vineFit = f;
+  state.vine.setSolo?.(view.id === 'close');
   vineMotion.clear(); cancelAnim();
   vUI?.views.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === view.id)));
   setVineDrag(view.drag);
@@ -788,6 +795,9 @@ function holdVineCamera() {
   if (!controls) return;
   const p = camera.position, tg = controls.target, r = p.distanceTo(tg);
   Cam.keepInBounds(p, tg, state.vine.groundY, controls.maxDistance, state.anim ? null : vineLast);
+  if (state.vineView === 'close' && !state.anim) {
+    state.vine.setSolo?.(r < 5.0 && Math.hypot(tg.x, tg.z) < 2.0);
+  }
   // from above and from afar a drag slides over the ground; close to the vines it also goes up and down
   controls.screenSpacePanning = r < 8 && Math.acos(THREE.MathUtils.clamp((p.y - tg.y) / Math.max(r, 1e-6), -1, 1)) > 0.96;
   camera.lookAt(tg);
@@ -1006,11 +1016,14 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
     return false;
   }
   const glNow = renderer?.getContext?.();
+  if (mapOK) M.rest(true); // free hidden map framebuffer and DEM memory before allocating the 3D study context
+  const studyPR = Math.min(maxPR, 1.25);
   if (!renderer || glNow?.isContextLost?.()) {
     try {
       state.contextLost = false;
       state.paused = document.hidden;
-      makeRenderer();
+      pr = studyPR;
+      makeRenderer({ antialias: pr <= 1.1 });
       setupControls();
     } catch (e) {
       console.warn('Lazy WebGL renderer init failed', e);
@@ -1053,7 +1066,7 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
     state.vineColour = opts.colour || cfg.varieties.colour;
     disposeVine();
     try { tiles.dropGPU(); } catch {}
-    if (renderer && pr > 1.5) { pr = 1.5; renderer.setPixelRatio(pr); }
+    if (renderer && pr > studyPR) { pr = studyPR; renderer.setPixelRatio(pr); resize(); }
     try {
       state.vine = Vines.createVineyardScene({ south: cfg.south, slopeDeg: cfg.slopeDeg, dark: isDark() });
     } catch (e) {
@@ -1062,7 +1075,7 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
       return false;
     }
     state.study = true; state.studyKind = 'vineyard';
-    if (mapOK) M.rest(true); // the map behind is hidden: free its graphics memory before the first vineyard picture
+    if (!opts.retried) state.autoRetried = false;
     app.classList.add('study');
     document.body.classList.add('vine-study');
     const ui = ensureVineUI();
@@ -1564,6 +1577,7 @@ onTheme(() => {
     const c = camera.position.clone(), tg = controls.target.clone(), d = state.vineDay, col = state.vineColour;
     disposeVine();
     state.vine = Vines.createVineyardScene({ south: state.vineCfg.south, slopeDeg: state.vineCfg.slopeDeg, dark: isDark() });
+    state.vine.setSolo?.(state.vineView === 'close' && !state.vineMoved);
     state.vine.update(Season.vineStateAt(state.vineCfg.model, d), col);
     camera.position.copy(c); controls.target.copy(tg); controls.update(); requestRender();
     return;

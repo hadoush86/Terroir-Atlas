@@ -507,27 +507,32 @@ export function setTheme(dark) {
 let saver = false;
 function applySaver() {
   if (!map || !map.getStyle()) return;
-  map.setTerrain(saver ? null : { source: 'dem', exaggeration: 1.4 });
-  if (map.getLayer('relief')) map.setLayoutProperty('relief', 'visibility', saver ? 'none' : 'visible');
+  const light = saver || resting;
+  map.setTerrain(light ? null : { source: 'dem', exaggeration: 1.4 });
+  if (map.getLayer('relief')) map.setLayoutProperty('relief', 'visibility', light ? 'none' : 'visible');
   photosOn = null; photos();
   map.setPixelRatio?.(sharpness());
 }
 // While the 3D vineyard covers the map, the hidden map keeps its place but gives back most of its graphics memory
-// (ta-v10-156): its picture is drawn at a quarter of normal sharpness until the vineyard closes. exitStudy() in main.js
-// restores it after the vineyard has let go of its own memory and before the map is shown again.
+// (ta-v10-156): its picture is drawn at a quarter of normal sharpness and its 3D terrain is paused until the vineyard
+// closes. exitStudy() in main.js restores it after the vineyard has let go of its own memory and before the map shows.
 const REST = 0.25;
 let resting = false;
 function sharpness() { return resting ? REST : saver ? 1 : Math.min(devicePixelRatio || 1, 2); }
 export function rest(on) {
   if (resting === !!on) return;
   resting = !!on;
-  try { map?.setPixelRatio?.(sharpness()); } catch (e) { console.warn('Map sharpness', e); } // a lost map is built anew, sharp, by ensureAlive()
+  try {
+    if (resting) map?.stop?.();
+    if (map?.getStyle?.()) applySaver();
+    else map?.setPixelRatio?.(sharpness());
+  } catch (e) { console.warn('Map sharpness', e); } // a lost map is built anew, sharp, by ensureAlive()
 }
 // the close-up aerial photos (IGN, USGS) only in a flat or gently tilted view: tilted, they covered only the near part of
 // the view in different colours, a sharp horizontal slice across the land (review: Napa, Champagne)
 let photosOn = null;
 function photos() {
-  const on = !saver && map.getPitch() < 30;
+  const on = !saver && !resting && map.getPitch() < 30;
   if (on === photosOn) return; photosOn = on;
   for (const id of ['ign-photo', 'usgs-photo']) if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none');
 }

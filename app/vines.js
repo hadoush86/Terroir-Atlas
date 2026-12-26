@@ -108,8 +108,8 @@ export function groundY(x, z, slopeDeg = 1.5) {
   const micro = 0.012 * Math.sin(x * 0.55 + z * 0.35) + 0.006 * Math.cos(x * 1.1 - z * 0.6);
   // Full continuous hillside slope across foreground (+z), hero row (0), and upslope depth rows (-z)
   const pitchTan = Math.tan((clamp(slopeDeg, 0, 26) * Math.PI) / 180);
-  const crossTan = slopeDeg > 4 ? Math.tan((clamp((slopeDeg - 2) * (slopeDeg >= 8 ? 0.85 : 0.72), 0, 16) * Math.PI) / 180) : 0;
-  const hillGrade = -z * pitchTan + x * crossTan;
+  const crossTan = slopeDeg > 4 ? Math.tan((clamp((slopeDeg - 2) * (slopeDeg >= 8 ? 0.45 : 0.40), 0, 7) * Math.PI) / 180) : 0;
+  const hillGrade = -z * pitchTan + Math.tanh(x / 5.5) * 5.5 * crossTan;
   // Rolling perimeter hills/valley walls enclosing the horizon (scaled steeper for steep-slope regions)
   const r = Math.hypot(x * 0.78, z + 6);
   let hills = 0;
@@ -590,7 +590,8 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
     const x = fgPos.getX(i);
     const z = fgPos.getZ(i) - 5;
     fgPos.setZ(i, z);
-    fgPos.setY(i, groundY(x, z, slopeDeg));
+    const onRim = Math.abs(x) >= 13.9 || z <= -17.9 || z >= 7.9;
+    fgPos.setY(i, groundY(x, z, slopeDeg) - (onRim ? 0.14 : 0));
   }
   fgGeo.computeVertexNormals();
   const groundTex = makeGroundTexture(slopeDeg, south);
@@ -605,15 +606,15 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
   scene.add(soilMesh);
 
   // Outer rolling hillside mesh closing the horizon completely (no void)
-  const hillGeo = new THREE.PlaneGeometry(220, 220, 18, 18);
+  const hillGeo = new THREE.PlaneGeometry(220, 220, 44, 44);
   hillGeo.rotateX(-Math.PI / 2);
   const hillPos = hillGeo.attributes.position;
   for (let i = 0; i < hillPos.count; i++) {
     const x = hillPos.getX(i);
     const z = hillPos.getZ(i) - 18;
     hillPos.setZ(i, z);
-    const insideFg = Math.abs(x) < 13.6 && z > -17.6 && z < 7.6;
-    hillPos.setY(i, groundY(x, z, slopeDeg) - (insideFg ? 0.14 : 0.02));
+    const insideFg = Math.abs(x) < 13.2 && z > -17.2 && z < 7.2;
+    hillPos.setY(i, groundY(x, z, slopeDeg) - (insideFg ? 0.25 : 0.02));
   }
   hillGeo.computeVertexNormals();
   const hillMat = new THREE.MeshStandardMaterial({ color: isSlate ? 0x5c6258 : 0x5b7645, roughness: 0.98, metalness: 0 });
@@ -979,7 +980,8 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
       }
     }
   }
-  depthGroup.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(depthWirePts), depthWireMat));
+  const depthWire = new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(depthWirePts), depthWireMat);
+  depthGroup.add(depthWire);
   const dPostMesh = new THREE.InstancedMesh(new THREE.CylinderGeometry(1, 1.12, 1, 5, 1, true), postMat, depthPostMatrices.length);
   depthPostMatrices.forEach((m, i) => dPostMesh.setMatrixAt(i, m));
   dPostMesh.instanceMatrix.needsUpdate = true;
@@ -1073,6 +1075,8 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
 
   const heroVines = Array.from({ length: VINES }, (_, v) => ({ v, x: vineX(v), y: groundY(vineX(v), 0, slopeDeg), z: 0, yaw: 0, size: 1, tone: 1, hero: true }));
   const allVines = [...heroVines, ...depthVines].map(o => ({ ...o, m: new THREE.Matrix4().compose(P.set(o.x, o.y, o.z), Q.setFromEuler(E.set(0, o.yaw, 0, 'XYZ')), S.setScalar(o.size)).elements.slice(), dist: 0 }));
+  const SOLO_VINE = Math.floor(VINES / 2); // exact centre vine (v=3, x=0)
+  const soloVine = allVines.find(o => o.hero && o.v === SOLO_VINE);
   // One drawn mesh per vine and distance; its shape is only filled in when a vine at that distance is in view
   const vineMeshes = DETAIL.map(({ name }, d) => Array.from({ length: VINES }, (_, v) => {
     const mesh = new THREE.InstancedMesh(new THREE.BufferGeometry(), vineMat, allVines.filter(o => o.v === v).length);
@@ -1099,6 +1103,7 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
         geo.attributes[k].setUsage(THREE.DynamicDrawUsage);
       }
       geo.setIndex(new Array(ni).fill(0));
+      geo.index.setUsage(THREE.DynamicDrawUsage);
     }
     const pos = geo.attributes.position.array, nor = geo.attributes.normal.array, col = geo.attributes.color.array, uv = geo.attributes.uv.array, idx = geo.index.array;
     let nv = 0, ni = 0;
@@ -1140,11 +1145,40 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
    * every distance, so nothing changes shape as you move. Runs from the scene itself, so every camera move is covered.
    */
   const VP = new THREE.Matrix4(), lastVP = new THREE.Matrix4();
-  let lastPose = -1;
+  let lastPose = -1, solo = false;
+  function setSolo(on) {
+    const next = !!on;
+    if (solo === next) return;
+    solo = next;
+    postsGroup.visible = !solo;
+    moundsGroup.visible = !solo;
+    terracesGroup.visible = !solo;
+    rowShadows.visible = !solo;
+    dPostMesh.visible = !solo;
+    depthWire.visible = !solo;
+    fallenMesh.visible = !solo;
+    lastPose = -1;
+  }
   function fitDetail(camera) {
     VP.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse);
     if (!pose || (lastPose === pose && VP.equals(lastVP))) return;
     lastVP.copy(VP); lastPose = pose;
+    for (const row of vineMeshes) for (const vm of row) vm.mesh.count = 0;
+    if (solo && soloVine) {
+      for (const m of heroMeshes) m.visible = false;
+      const vm = vineMeshes[0][SOLO_VINE];
+      vm.mesh.instanceMatrix.array.set(soloVine.m, 0);
+      vm.mesh.instanceColor.array.fill(1, 0, 3);
+      vm.mesh.count = 1;
+      for (const row of vineMeshes) for (const item of row) {
+        item.mesh.visible = item.mesh.count > 0;
+        if (!item.mesh.visible) continue;
+        if (item.pose !== pose) fillVine(item);
+        item.mesh.instanceMatrix.needsUpdate = true;
+        item.mesh.instanceColor.needsUpdate = true;
+      }
+      return;
+    }
     const e = VP.elements, cw = camera.matrixWorld.elements, lens = Math.tan(((camera.fov || 40) * Math.PI) / 360) / Math.tan(Math.PI / 9) / (camera.zoom || 1);
     let heroNear = Infinity;
     for (const o of allVines) {
@@ -1153,7 +1187,6 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
     }
     const heroAsRow = heroNear > HERO_SWAP;
     for (const m of heroMeshes) m.visible = !heroAsRow;
-    for (const row of vineMeshes) for (const vm of row) vm.mesh.count = 0;
     allVines.sort((a, b) => a.dist - b.dist); // nearest first, so what they hide is skipped
     for (const o of allVines) {
       if (o.hero && !heroAsRow) continue;
@@ -1442,7 +1475,7 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
     });
   }
 
-  return { scene, update, dispose, stats, fitDetail, groundY: (x, z) => groundY(x, z, slopeDeg) };
+  return { scene, update, dispose, stats, fitDetail, setSolo, groundY: (x, z) => groundY(x, z, slopeDeg) };
 }
 
 /** sRGB bytes of a colour, for the small texture that gives each part its own glow. */
