@@ -71,8 +71,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -139,6 +139,20 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the Capstone California (Wine Institute) study guides.\n\nLocated directly east of the Sacramento–San Joaquin River Delta, Lodi receives a cooling “Delta Breeze” that gives it a warm Mediterranean climate (mainly Region IV). Its seven sub-AVAs reflect three main soils: deep, fine alluvial Tokay sandy loam in Mokelumne River; gravelly red volcanic Redding clay loam on the eastern rolling hills (Clements Hills, Borden Ranch, Sloughhouse); and shallow San Joaquin sandy clay loam over hardpan (Jahant, Cosumnes River, Alta Mesa).",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://capstonecalifornia.com/study-guides/regions/inland_valleys/lodi_and_the_delta/terroir",
+     "title": "Lodi and the Delta: local terroir",
+     "publisher": "Capstone California (Wine Institute)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -150,5 +164,95 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Settlers arrived in the Mokelumne River area in 1846. The Lodi AVA took effect in March 1986 with 42,000 acres (17,000 ha) of vines, and the Lodi Winegrape Commission was founded in 1991. In August 2006 seven nested AVAs were approved inside Lodi: Alta Mesa, Borden Ranch, Clements Hills, Cosumnes River, Jahant, Mokelumne River and Sloughhouse. By 2018 plantings reached 105,000 acres (42,492 ha).",
+  "key_dates": [
+   {
+    "year": 1846,
+    "event": "First European-descent settlers arrive"
+   },
+   {
+    "year": 1986,
+    "event": "Lodi takes effect as an AVA"
+   },
+   {
+    "year": 1991,
+    "event": "Lodi Winegrape Commission is founded"
+   },
+   {
+    "year": 2006,
+    "event": "Seven nested AVAs are approved inside Lodi"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://capstonecalifornia.com/study-guides/regions/inland_valleys/lodi_and_the_delta/history",
+    "title": "Lodi and the Delta: history",
+    "publisher": "Capstone California (Wine Institute)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://capstonecalifornia.com/study-guides/regions/inland_valleys/lodi_and_the_delta/terroir",
+    "title": "Lodi and the Delta: local terroir",
+    "publisher": "Capstone California (Wine Institute)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Lodi” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in California (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

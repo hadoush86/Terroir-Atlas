@@ -65,8 +65,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -133,6 +133,27 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the pages of the Anderson Valley Winegrowers Association.\n\nA 15-mile (24 km) valley along Highway 128 in western Mendocino County, close to the Pacific Ocean. Dense marine fog and coastal winds keep the average annual temperature around 53 °F (12 °C), with day-to-night swings of up to 50 °F (28 °C).",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://avwines.com/",
+     "title": "Anderson Valley Winegrowers Association",
+     "publisher": "Anderson Valley Winegrowers Association",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://avwines.com/blog/alsatiangrapehistoryandersonvalley/",
+     "title": "Alsatian grape history in Anderson Valley",
+     "publisher": "Anderson Valley Winegrowers Association",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -144,5 +165,87 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Modern viticulture in Anderson Valley began in the late 1960s, when growers recognised the cool coastal climate along Highway 128 for Pinot Noir, Chardonnay and aromatic white grapes from Alsace. The Anderson Valley AVA took effect in September 1983.",
+  "key_dates": [
+   {
+    "year": 1968,
+    "event": "Modern cool-climate vineyards begin in the late 1960s"
+   },
+   {
+    "year": 1983,
+    "event": "Anderson Valley takes effect as an AVA"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://avwines.com/",
+    "title": "Anderson Valley Winegrowers Association",
+    "publisher": "Anderson Valley Winegrowers Association",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://avwines.com/blog/alsatiangrapehistoryandersonvalley/",
+    "title": "Alsatian grape history in Anderson Valley",
+    "publisher": "Anderson Valley Winegrowers Association",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Anderson Valley” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in California (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -68,8 +68,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -136,6 +136,34 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the pages of the Santa Barbara County Vintners.\n\nAn east-west valley in Santa Barbara County whose climate changes dramatically with distance from the Pacific. The western end (Sta. Rita Hills) gets foggy mornings and cool ocean breezes suited to Pinot Noir and Chardonnay; moving east through Ballard Canyon and the alluvial terraces of Los Olivos District to Happy Canyon, temperatures warm for Rhône and Bordeaux grapes.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://sbcountywines.com/region/areas-avas/",
+     "title": "Areas & AVAs — Santa Barbara Wine Country",
+     "publisher": "Santa Barbara County Vintners",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://sbcountywines.com/portfolio_page/sta-rita-hills-2/",
+     "title": "Sta. Rita Hills AVA",
+     "publisher": "Santa Barbara County Vintners",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://sbcountywines.com/portfolio_page/los-olivos-district/",
+     "title": "Los Olivos District AVA",
+     "publisher": "Santa Barbara County Vintners",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -147,5 +175,87 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Established as an AVA in May 1983, Santa Ynez Valley became the overarching appellation of central Santa Barbara County. As growers mapped its sharp east-to-west climate shift, four nested AVAs were later carved out inside it: Sta. Rita Hills, Ballard Canyon, Los Olivos District and Happy Canyon of Santa Barbara.",
+  "key_dates": [
+   {
+    "year": 1983,
+    "event": "Santa Ynez Valley takes effect as an AVA"
+   },
+   {
+    "year": 2001,
+    "event": "Sta. Rita Hills sub-AVA is established in the cool west"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://sbcountywines.com/region/areas-avas/",
+    "title": "Areas & AVAs — Santa Barbara Wine Country",
+    "publisher": "Santa Barbara County Vintners",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://sbcountywines.com/portfolio_page/sta-rita-hills-2/",
+    "title": "Sta. Rita Hills AVA",
+    "publisher": "Santa Barbara County Vintners",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Santa Ynez Valley” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in California (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

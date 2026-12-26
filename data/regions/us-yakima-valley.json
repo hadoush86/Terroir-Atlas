@@ -67,8 +67,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -135,6 +135,34 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the Washington State Wine Commission guides.\n\nIn south-central Washington inside the Columbia Valley, spanning about 708,710 total acres (286,804 ha) with 18,924 acres (7,658 ha) of vineyards—roughly a third of Washington’s planted vines. It is arid, averaging 8 inches (200 mm) of rain a year, with deep silt-loam soils over basalt bedrock and gravel.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.washingtonwine.org/resource/wa-wine-360/",
+     "title": "WA Wine 360",
+     "publisher": "Washington State Wine Commission",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.washingtonwine.org/wp-content/uploads/2021/05/WA-WINE-101_CURRENT-MASTER_June-2022.pdf",
+     "title": "Washington Wine 101",
+     "publisher": "Washington State Wine Commission",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.washingtonwine.org/imw-study-week-wines/",
+     "title": "IMW Study Week — AVAs",
+     "publisher": "Washington State Wine Commission",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -146,5 +174,91 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "William Bridgman planted wine grapes in the Yakima Valley in 1914 and opened Upland Winery after Prohibition ended in 1933. In April 1983 Yakima Valley became Washington’s first federally approved AVA.",
+  "key_dates": [
+   {
+    "year": 1914,
+    "event": "William Bridgman plants wine grapes"
+   },
+   {
+    "year": 1933,
+    "event": "Upland Winery opens after Prohibition"
+   },
+   {
+    "year": 1983,
+    "event": "Yakima Valley becomes Washington’s first AVA"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.washingtonwine.org/wp-content/uploads/2020/04/CAI.Washington-Wine-Impacts-2020-Update.FINAL-REPORT.2020-04161.pdf",
+    "title": "Washington Wine Impacts (2020 Update)",
+    "publisher": "Washington State Wine Commission",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.washingtonwine.org/resource/wa-wine-360/",
+    "title": "WA Wine 360",
+    "publisher": "Washington State Wine Commission",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Yakima Valley” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in Washington (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }
