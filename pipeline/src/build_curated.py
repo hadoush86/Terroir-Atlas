@@ -5453,6 +5453,134 @@ C['at-neusiedlersee'] = {
     'producers': AT_TIERS('Neusiedlersee'),
 }
 
+# ---- Tier 5, second list, group 7: Georgia, Greece, Hungary, Slovenia, Croatia (26 Dec 2026) ----
+import t5_east2 as t5e2
+
+C['ge-tsinandali'] = {
+    'checked': '2026-12-26', 'wine': 'Tsinandali (dry white and red)', 'colour': 'White and red', 'grape': 'Rkatsiteli, Mtsvane Kakhuri, Saperavi',
+    'say': [{'text': 'Tsinandali', 'na': 'Wiktionary shows no IPA pronunciation for this name.', 'src': [WIKT('Tsinandali')]}],
+    'taste': {'text': 'Classic dry white Tsinandali combines Rkatsiteli’s crisp orchard fruit with the softer floral lift of Mtsvane Kakhuri; dry red Tsinandali is made purely from Saperavi, showing dark fruit and firm structure.', 'src': [t5e2.NWA_TS, VWH12, VRE12]},
+    'style': {'text': 'Georgia’s best-known classic dry white appellation from Kakheti, made under European-style temperature-controlled fermentation (with optional oak ageing of at least 6 months); dry red Tsinandali is also permitted under the specification.', 'src': [t5e2.NWA_TS, t5e2.UKGI_TS]},
+    'grapes': {'text': 'White Tsinandali is at least 85% Rkatsiteli with up to 15% Mtsvane Kakhuri; red Tsinandali is 100% Saperavi. Maximum grape yield is 10 t/ha for Rkatsiteli and Saperavi and 8 t/ha for Mtsvane Kakhuri.', 'src': [t5e2.NWA_TS, t5e2.UKGI_TS]},
+    'levels': {'text': 'One protected appellation of origin (Sakpatenti AO No. 3), covering dry white and dry red wines (max. 4 g/l residual sugar). Oak ageing of at least 6 months is optional, not a separate quality tier.', 'src': [t5e2.NWA_TS, t5e2.UKGI_TS]},
+    'area': {'text': 'Fifteen villages on the right bank of the Alazani river in Kakheti’s Telavi municipality, at 350 to 700 m elevation on alluvial and carbonate foothill soils.', 'src': [t5e2.NWA_TS, t5e2.UKGI_TS]},
+    'temp': WHITE_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Tsinandali'), 'age': NO_AGE9('Tsinandali'),
+    'food': NA('Not available: no checked official source publishes food pairings specific to Tsinandali.'),
+    'try': [{'id': 'ge-kakheti-kakhuri', 'why': 'The wider Kakheti region, home to both qvevri amber wines and dry whites'}, {'id': 'ge-mukuzani', 'why': 'Kakheti’s benchmark dry red Saperavi further down the Alazani valley'}, {'id': 'ge-atenuri', 'why': 'Another fresh Georgian white appellation, from Kartli to the west'}],
+    'producers': PROD11('Tsinandali'),
+}
+C['ge-mukuzani'] = {
+    'checked': '2026-12-26', 'wine': 'Mukuzani (dry Saperavi red)', 'colour': 'Red', 'grape': 'Saperavi',
+    'say': [{'text': 'Mukuzani', 'na': 'Wiktionary has no entry for this name.', 'src': [t5e2.NWA_MK]}],
+    'taste': {'text': 'Deeply coloured, full-bodied dry red Saperavi with dark berries, liquorice, spice and firm tannic structure; versions aged in oak add velvety breadth and savoury complexity.', 'src': [t5e2.NWA_MK, VRE12]},
+    'style': {'text': 'Georgia’s flagship dry red appellation (max. 4 g/l residual sugar), produced since 1888 from 100% Saperavi in Kakheti, with optional oak ageing of at least 6 months.', 'src': [t5e2.NWA_MK, t5e2.UKGI_MK]},
+    'grapes': {'text': '100% Saperavi — Georgia’s dark-fleshed native red grape; no other variety is permitted. Maximum grape yield is 10 t/ha.', 'src': [t5e2.NWA_MK, t5e2.UKGI_MK]},
+    'levels': {'text': 'One protected appellation of origin (Sakpatenti AO No. 2) with no quality ladder. Wines must be dry (≤ 4 g/l sugar) and may optionally be aged in oak for at least 6 months.', 'src': [t5e2.NWA_MK, t5e2.UKGI_MK]},
+    'area': {'text': 'Right bank of the Alazani river on the north-eastern slopes of the Tsiv-Gombori ridge in Kakheti, at 350 to 700 m elevation.', 'src': [t5e2.NWA_MK, t5e2.UKGI_MK]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Mukuzani'),
+    'age': {'text': 'Serious dry Saperavi can age for 10 years or more, says Georgia’s National Wine Agency.', 'src': [VRE12]},
+    'food': {'text': 'Dry Georgian Saperavi pairs with grilled meat skewers (mtsvadi), steak and aged cheese.', 'src': [GTR12('saperavi', 'Saperavi')]}, 'foods': ['meat', 'cheese'],
+    'try': [{'id': 'ge-kakheti-kakhuri', 'why': 'The wider Kakheti region surrounding Mukuzani'}, {'id': 'ge-kindzmarauli', 'why': 'Same Saperavi grape across the Alazani, made naturally semi-sweet'}, {'id': 'ge-tsinandali', 'why': 'Kakheti’s classic dry white appellation to the north-west'}],
+    'producers': PROD11('Mukuzani'),
+}
+C['ge-kindzmarauli'] = {
+    'checked': '2026-12-26', 'wine': 'Kindzmarauli (naturally semi-sweet Saperavi)', 'colour': 'Red', 'grape': 'Saperavi',
+    'say': [{'text': 'Kindzmarauli', 'na': 'Wiktionary shows no IPA pronunciation for this name.', 'src': [WIKT('Kindzmarauli')]}],
+    'taste': {'text': 'Deep dark-red, naturally semi-sweet Saperavi balancing ripe dark-berry fruit and gentle sweetness against fresh natural acidity.', 'src': [t5e2.NWA_KZ, VRE12]},
+    'style': {'text': 'Georgia’s most exported protected wine: a naturally semi-sweet red (18–45 g/l residual sugar, min. 10.5% abv) made by halting fermentation before all the grape sugar ferments dry.', 'src': [t5e2.NWA_KZ, t5e2.UKGI_KZ]},
+    'grapes': {'text': '100% Saperavi and/or Saperavi Budeshuriseburi harvested within the Kindzmarauli micro-zone. Maximum yield is 10 t/ha (650 l/t).', 'src': [t5e2.NWA_KZ, t5e2.UKGI_KZ]},
+    'levels': {'text': 'One protected appellation of origin (Sakpatenti AO No. 787) with no quality ladder; all bottles must be naturally semi-sweet red (18–45 g/l sugar) from incomplete fermentation.', 'src': [t5e2.NWA_KZ, t5e2.UKGI_KZ]},
+    'area': {'text': 'Foothills of the Greater Caucasus in Kakheti’s Kvareli district, at 250 to 550 m elevation on alluvial black-slate river leptosols where warm days ripen Saperavi to high natural sugar.', 'src': [t5e2.NWA_KZ, t5e2.UKGI_KZ]},
+    'temp': {'text': 'Serve lightly chilled, says Wines of Georgia for sweeter Georgian reds. No exact temperature in degrees is given.', 'src': [STY12]},
+    'glass': RED_GLASS, 'decant': NO_DEC9('Kindzmarauli'),
+    'age': {'text': 'Best drunk within 1 or 2 years, says Georgia’s National Wine Agency.', 'src': [VRE12]},
+    'food': NA('Not available: no checked official source publishes food pairings specific to Kindzmarauli.'),
+    'try': [{'id': 'ge-mukuzani', 'why': 'Same Saperavi grape across the valley, fermented completely dry'}, {'id': 'ge-kakheti-kakhuri', 'why': 'The wider Kakheti wine region'}, {'id': 'ge-tsinandali', 'why': 'Kakheti’s classic dry white appellation'}],
+    'producers': PROD11('Kindzmarauli'),
+}
+C['gr-samos'] = {
+    'checked': '2026-12-26', 'wine': 'PDO Samos (sweet White Muscat)', 'colour': 'White (sweet)', 'grape': 'White Muscat (Moschato Aspro)',
+    'say': [{'text': 'Samos', 'ipa': '/ˈsa.mos/ (Greek)', 'easy': 'SAH-mos', 'src': [WIKT('%CE%A3%CE%AC%CE%BC%CE%BF%CF%82')]}],
+    'taste': {'text': 'Explosive aromas of peach, tropical fruit and rose petals with concentrated sweetness and balancing acidity; oak-aged and sun-dried styles add honey, nuts, coffee, spice and homemade preserves.', 'src': [t5e2.WOG_MUSCAT, t5e2.WOG_SAMOS_ART]},
+    'style': {'text': 'Greece’s most celebrated dessert-wine PDO, made purely from small-berried White Muscat in both fortified (Vin Doux Naturel, Vin Doux) and unfortified sun-dried straw-wine (Vin Naturellement Doux / liastos) styles.', 'src': [t5e2.WOG_SAMOS, t5e2.WOG_SAMOS_ART]},
+    'grapes': {'text': '100% Moschato Aspro (White Muscat / Muscat Blanc à Petits Grains), the sole permitted variety. Samos is the only Greek Muscat PDO whose label does not have to state the grape name.', 'src': [t5e2.WOG_SAMOS, EU8(16146, 'Samos')]},
+    'levels': {'text': 'Four PDO sweet styles: Vin Doux (sweet liqueur wine), Vin Doux Naturel (fortified during fermentation), Vin Doux Naturel Grand Cru (from selected mountain vineyards above 400 m) and Vin Naturellement Doux (from sun-dried grapes).', 'src': [t5e2.WOG_SAMOS, EU8(16146, 'Samos')]},
+    'area': {'text': 'Eastern Aegean island of Samos, where Muscat vines climb dry-stone terraces from near sea level up to 1,000 m around Mount Karvounis/Ambelos (1,153 m) and the north-eastern slopes of Mount Kerkis (1,443 m); irrigation is prohibited.', 'src': [t5e2.WOG_SAMOS, EU8(16146, 'Samos')]},
+    'temp': NA('Not available: Wines of Greece gives no serving temperature in degrees for PDO Samos.'),
+    'glass': WHITE_GLASS, 'decant': NO_DEC9('Samos'), 'age': NO_AGE9('Samos'),
+    'food': {'text': 'Wines of Greece notes that Samos sweet wines accompany desserts and a wide range of dishes, without naming specific recipes.', 'src': [t5e2.WOG_SAMOS_ART]},
+    'try': [{'id': 'gr-santorini', 'why': 'Another iconic Aegean island PDO, known for both volcanic dry Assyrtiko and sun-dried Vinsanto'}, {'id': 'gr-mantineia', 'why': 'High-altitude aromatic Greek white from the Peloponnese'}, {'id': 'gr-kriti', 'why': 'Greece’s largest wine-growing island to the south-west'}],
+    'producers': PROD11('Samos'),
+}
+C['gr-mantineia'] = {
+    'checked': '2026-12-26', 'wine': 'PDO Mantineia (dry and sparkling Moschofilero)', 'colour': 'White (still and sparkling)', 'grape': 'Moschofilero, Asproudes',
+    'say': [{'text': 'Mantineia', 'na': 'Wiktionary gives no modern Greek IPA pronunciation for this name.', 'src': [WIKT('Mantineia')]}],
+    'taste': {'text': 'Pale lemon sometimes tinged grey-pink from the grape’s tinted skins, with bright rose-petal, citrus and green-fruit aromas, light body and crisp, energetic acidity. Plateau plots are more floral; surrounding slopes are more citrusy and taut.', 'src': [t5e2.WOG_MANT, t5e2.WOG_MOSCH]},
+    'style': {'text': 'Cool-climate, high-altitude dry white and sparkling white wines (traditional or tank method) made almost exclusively from native pink-skinned Moschofilero; rosés made from the grape cannot carry the PDO.', 'src': [t5e2.WOG_MANT, t5e2.WOG_MOSCH]},
+    'grapes': {'text': 'At least 85% Moschofilero, with Asproudes permitted for the balance; in practice almost all modern PDO Mantineia wines are 100% Moschofilero.', 'src': [t5e2.WOG_MANT, EU8(11314, 'Mantineia')]},
+    'levels': {'text': 'Dry white (≤ 4 g/l sugar, min. 11% abv) and sparkling white (brut nature to doux). Aged dry whites may be labelled Réserve (≥ 1 year ageing, incl. 6 months in oak and 3 in bottle) or Grande Réserve (≥ 2 years, incl. 12 months in oak and 6 in bottle).', 'src': [t5e2.WOG_MANT, EU8(11314, 'Mantineia')]},
+    'area': {'text': 'Central-eastern Arcadia in the Peloponnese: a mountain-ringed plateau at a mean altitude of 660 m (slopes up to 800 m), making it one of Greece’s coldest PDO zones, with slow ripening and late mid-October harvests.', 'src': [t5e2.WOG_MANT]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Mantineia'),
+    'age': {'text': 'Most PDO Mantineia wines are drunk fresh, though Wines of Greece notes that some cellaring can improve them. No exact number of years is given.', 'src': [t5e2.WOG_MANT]},
+    'food': {'text': 'Wines of Greece recommends Moschofilero as an apéritif or with light, elegant dishes, without naming specific recipes.', 'src': [t5e2.WOG_MOSCH]},
+    'try': [{'id': 'gr-nemea', 'why': 'Neighbouring Peloponnese PDO to the north-east, home to red Agiorgitiko'}, {'id': 'gr-santorini', 'why': 'Crisp, mineral Greek white from volcanic island vineyards'}, {'id': 'gr-samos', 'why': 'Aromatic Greek white from the eastern Aegean, made sweet from White Muscat'}],
+    'producers': PROD11('Mantineia'),
+}
+C['hu-somloi'] = {
+    'checked': '2026-12-26', 'wine': 'Somló (Somlói volcanic whites)', 'colour': 'White (still, sparkling and orange)', 'grape': 'Furmint, Hárslevelű, Juhfark',
+    'say': [{'text': 'Somló', 'na': 'Wiktionary has no entry for this name.', 'src': [t5e2.BOR_SOMLO]}],
+    'taste': {'text': 'Full-bodied, high-acid dry white wines with pronounced salty-mineral character derived from weathered basalt, slight floral and mignonette notes, glycerol richness and a subtle savoury finish.', 'src': [EU8(23051, 'Somlói'), t5e2.BOR_SOMLO]},
+    'style': {'text': 'Hungary’s smallest historic wine district, renowned for structured, fiercely mineral dry white wines from a solitary extinct volcanic butte. Following the 2024 PDO merger, sparkling and orange wines are also included alongside dry whites.', 'src': [t5e2.BOR_SOMLO]},
+    'grapes': {'text': 'Traditional Somló white grapes are Furmint, Hárslevelű, Olaszrizling (Welschriesling) and rare local Juhfark (plus Tramini/Savagnin Blanc in the EU register). Superior wines allow only the four traditional varieties.', 'src': [t5e2.BOR_SOMLO, EU8(23051, 'Somlói')]},
+    'levels': {'text': 'In 2024 the former Somló and Nagy-Somló PDOs merged into Somló PDO, adding orange wine and a Superior tier (organic or in-conversion vineyards, traditional varieties only, at least half aged ≥ 5 months in barrel or amphora; single-vineyard names may still be stated).', 'src': [t5e2.BOR_SOMLO]},
+    'area': {'text': 'The 431 m truncated volcanic basalt cone of Somló Hill (plus Ság Hill and Kis-Somlyó since 1997, 453 ha total) rising from western Hungary’s flat Marcal Basin. Vineyards at 170–350 m sit on crumbly weathered nepheline basanite, basalt cinders, loess and clay.', 'src': [t5e2.BOR_SOMLO]},
+    'temp': {'text': 'Wines of Hungary recommends 8–10 °C for light dry Furmint and 10–12 °C for fuller dry Furmint.', 'src': [FUR12]},
+    'glass': WHITE_GLASS, 'decant': NO_DEC9('Somló'),
+    'age': {'text': 'Wines of Hungary notes that serious dry Furmint gains from a few years in bottle; no Somló-specific keeping range is given.', 'src': [FUR12]},
+    'food': NA('Not available: no checked official source publishes food pairings specific to Somló wines.'),
+    'try': [{'id': 'hu-tokaj', 'why': 'Hungary’s other volcanic home of Furmint and Hárslevelű, in the north-east'}, {'id': 'hu-szekszard', 'why': 'Red-wine hills in southern Hungary built on deep loess and red clay'}, {'id': 'hu-eger', 'why': 'Volcanic-cellar wine district in northern Hungary'}],
+    'producers': PROD11('Somló'),
+}
+C['hu-szekszard'] = {
+    'checked': '2026-12-26', 'wine': 'Szekszárd (Kékfrankos, Kadarka and Bikavér)', 'colour': 'Mostly red (~80%); also rosé and white', 'grape': 'Kékfrankos, Kadarka, Merlot',
+    'say': [{'text': 'Szekszárd', 'ipa': '[ˈsɛksaːrd] (Hungarian)', 'easy': 'SEK-sahrd', 'src': [WIKT('Szeksz%C3%A1rd')]}],
+    'taste': {'text': 'Smooth, spicy, medium-to-full-bodied reds uniting fine calcareous acidity with velvety texture — ranging from fragrant, light-coloured Kadarka to structured Kékfrankos and complex oak-aged Bikavér blends.', 'src': [t5e2.BOR_SZEKSZARD, KAD12]},
+    'style': {'text': 'One of Hungary’s premier red-wine districts (~80% black grapes) and the southern home of Bikavér (“Bull’s Blood”), alongside varietal Kékfrankos, heritage Kadarka, Bordeaux varieties, rosé and some white wines.', 'src': [t5e2.BOR_SZEKSZARD, EU8(11060, 'Szekszárd')]},
+    'grapes': {'text': 'Kékfrankos (Blaufränkisch) and Kadarka are the two signature grapes, joined by Merlot, Cabernet Franc, Cabernet Sauvignon, Pinot Noir, Zweigelt and white grapes such as Olaszrizling and Chardonnay. Bikavér requires ≥ 4 varieties led by Kékfrankos (≥ 40%; ≥ 45% in Premium) and ≥ 5% Kadarka.', 'src': [t5e2.BOR_SZEKSZARD]},
+    'levels': {'text': 'Still white, rosé, red, Szekszárdi Bikavér (≥ 12 months oak, min. 12.5% abv, ≤ 100 hl/ha) and Premium Bikavér (≤ 60 hl/ha, ≥ 12 months oak + ≥ 12 months bottle, vineyard names permitted). The optional Szekszárd Bottle requires approval by two-thirds of a 12-member winemaker committee.', 'src': [t5e2.BOR_SZEKSZARD]},
+    'area': {'text': 'Over 2,000 ha across the Szekszárd and north-eastern Geresd hills in southern Hungary, overlooking the Danube floodplains. Thick (20–40 m) calcareous loess (5–30% lime) and iron-rich red clay ridges cut by north–south erosion valleys, with 2,050–2,100 hours of sunshine and ~600 mm rain.', 'src': [t5e2.BOR_SZEKSZARD, EU8(11060, 'Szekszárd')]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Szekszárd'), 'age': NO_AGE9('Szekszárd'),
+    'food': NA('Not available: Wines of Hungary’s Szekszárd district guide publishes no specific dish pairings.'),
+    'try': [{'id': 'hu-eger', 'why': 'Hungary’s northern home of Bikavér, cooler and volcanic'}, {'id': 'hu-villany', 'why': 'Hungary’s warmest southern red-wine region immediately to the south-west'}, {'id': 'hu-somloi', 'why': 'Volcanic white-wine hill in western Hungary'}],
+    'producers': PROD11('Szekszárd'),
+}
+C['si-vipavska-dolina'] = {
+    'checked': '2026-12-26', 'wine': 'Vipavska dolina (Vipava Valley)', 'colour': 'White, red, rosé and sparkling', 'grape': 'Zelen, Pinela, Rebula',
+    'say': [{'text': 'Vipavska dolina', 'na': 'Wiktionary has no entry for this name.', 'src': [t5e2.EU_VIPAVA]}],
+    'taste': {'text': 'Fresh, fruity, harmonious whites — from herbal-spicy native Zelen and rich Pinela to golden-yellow Rebula and Malvazija blends — plus supple, fruit-driven reds led by Merlot.', 'src': [t5e2.SI_GOV, t5e2.EU_VIPAVA]},
+    'style': {'text': 'A versatile western Slovenian valley making crisp varietal whites, traditional local white blends (Vipavec and Vrtovčan), oak-aged or fresh reds, rosé, young wine (Mlado vino) and sparkling wine (Penina).', 'src': [t5e2.SI_GOV, t5e2.EU_VIPAVA]},
+    'grapes': {'text': 'Merlot is the most widely planted variety, but Slovenia’s Ministry of Agriculture highlights two indigenous whites — Zelen and Pinela — plus Malvazija and Rebula (Ribolla Gialla) as the valley’s truest signature, alongside Sauvignon Blanc, Chardonnay, Pinot Gris, Barbera, Refošk and Cabernet.', 'src': [t5e2.SI_GOV, t5e2.EU_VIPAVA]},
+    'levels': {'text': 'Protected Designation of Origin (ZOP / PDO Vipavska dolina, max. yield 80 hl/ha), covering white, red, rosé, sparkling (Penina), young wine (Mlado vino) and traditional white blends Vrtovčan (Malvazija, Zelen, Sauvignon) and Vipavec (Malvazija, Rebula, Sauvignon and others).', 'src': [t5e2.EU_VIPAVA, t5e2.SI_GOV_Q]},
+    'area': {'text': 'A 40 km valley (~2,100 ha of vines) squeezed between the Trnovo plateau to the north and the Karst to the south in Slovenia’s Primorska region, from 180 m hills up past 500 m. Built on Eocene flysch where cool Alpine air descending from the north meets warm breezes from the Gulf of Trieste (1,400–1,700 mm rain/year).', 'src': [t5e2.SI_GOV, t5e2.EU_VIPAVA]},
+    'temp': WHITE_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Vipavska dolina'), 'age': NO_AGE9('Vipavska dolina'),
+    'food': NA('Not available: no checked official source publishes food pairings specific to Vipavska dolina.'),
+    'try': [{'id': 'si-goriska-brda', 'why': 'Neighbouring Primorska hills just to the north-west, famed for Rebula'}, {'id': 'si-kras', 'why': 'The limestone Karst plateau immediately south of the valley, home of Teran'}, {'id': 'hr-hrvatska-istra', 'why': 'Adriatic peninsula to the south sharing Malvazija and coastal climate'}],
+    'producers': PROD11('Vipavska dolina'),
+}
+C['hr-dingac'] = {
+    'checked': '2026-12-26', 'wine': 'Dingač (Plavac Mali)', 'colour': 'Red', 'grape': 'Plavac Mali',
+    'say': [{'text': 'Dingač', 'na': 'Wiktionary has no entry for this name.', 'src': [t5e2.HR_SPEC]}],
+    'taste': {'text': 'Deep ruby-red, full-bodied, rounded and gently astringent with notable freshness; wood-aged wines show hallmark aromas of dried plum, dried fig, subtle spice and freshly baked bread on the finish.', 'src': [t5e2.HR_SPEC, t5e2.EU_DINGAC]},
+    'style': {'text': 'Croatia’s first legally protected wine (1961): an intense, sun-drenched Dalmatian red (min. 13.5% abv, high glycerol up to 14 g/l) made purely from low-yielding bush-trained Plavac Mali on sheer Adriatic sea cliffs.', 'src': [t5e2.HR_SPEC, t5e2.EU_DINGAC]},
+    'grapes': {'text': '100% Plavac mali crni, Croatia’s native Dalmatian red (a spontaneous cross of Tribidrag and Dobričić crni), whose long uneven ripening leaves ripe and sun-raisined berries side by side on the same bunch. Maximum yield is 8,000 kg/ha (48 hl/ha).', 'src': [t5e2.HR_SPEC, t5e2.EU_DINGAC]},
+    'levels': {'text': 'Three PDO Dingač tiers: standard Dingač, Klasiko (aged at least 12 months — 9 in wood and 3 in bottle) and Riserva (best vintages, aged at least 24 months — 18 in wood). Named vineyard sites require at least 85% of grapes from that site.', 'src': [t5e2.HR_SPEC, t5e2.EU_DINGAC]},
+    'area': {'text': 'Just 78.5 ha under vine along an 8 km strip of steep south-western coastal slopes on the Pelješac peninsula (cadastral municipalities of Pijavičino, Podobuče, Potomje and Trstenik). Dry-stone terraces built from native rock over pale, potassium-rich stony soils bask in intense Mediterranean sun.', 'src': [t5e2.HR_SPEC, t5e2.EU_DINGAC]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Dingač'), 'age': NO_AGE9('Dingač'),
+    'food': NA('Not available: Croatia’s official Dingač specification publishes no dish pairings.'),
+    'try': [{'id': 'hr-ponikve', 'why': 'Neighbouring Plavac Mali PDO further east on the Pelješac peninsula'}, {'id': 'hr-srednja-i-juzna-dalmacija', 'why': 'The wider Central and Southern Dalmatia wine region'}, {'id': 'hr-hrvatska-istra', 'why': 'Croatia’s northern Adriatic peninsula, led by Malvazija istarska and Teran'}],
+    'producers': PROD11('Dingač'),
+}
+
 # Polish pass P4: official or labelled general rows. Always last, so that a rebuild never brings an older row back.
 import p4_gaps
 p4_gaps.apply(C)

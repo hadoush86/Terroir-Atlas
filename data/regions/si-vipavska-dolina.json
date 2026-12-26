@@ -14,7 +14,23 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "sources": [
+    {
+     "url": "https://www.gov.si/teme/kakovost-in-oznacevanje-vina/",
+     "title": "Kakovost in označevanje vina (Wine quality and labelling, in Slovenian)",
+     "publisher": "Ministry of Agriculture, Forestry and Food of the Republic of Slovenia (GOV.SI)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11503",
+     "title": "Vipavska dolina: EU PDO single document PDO-SI-A0448 (in Slovenian)",
+     "publisher": "Ministry of Agriculture, Forestry and Food of Slovenia, via European Commission eAmbrosia",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "No single earlier national founding year is given in the checked sources; Slovenia’s Ministry of Agriculture lists Vipavska dolina among the country’s Protected Designations of Origin (ZOP), and the EU register dates protection from 17 February 2006."
   },
   "governing_body": null,
   "eu_protection_date": "2006-02-17"
@@ -33,12 +49,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -224,13 +237,45 @@
      "Vipavec: malvazija"
     ],
     "why": "The specification names them for that wine, but each fits no single variety in VIVC."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Stretching roughly 40 kilometres between the Trnovo plateau and the Karst in western Slovenia’s Primorska wine region, the Vipava Valley combines Adriatic warmth with cool Alpine air and preserves rare native white varieties — Zelen and Pinela — alongside traditional blends such as Vipavec and Vrtovčan. Slovenia joined the OIV in 1993 and protects Vipavska dolina as a national and EU Protected Designation of Origin (ZOP/PDO), accounting for 35.6% of Primorska’s vineyards (14.5% of Slovenia’s total).",
+  "key_dates": [
+   {
+    "year": 1993,
+    "event": "Slovenia joins the International Organisation of Vine and Wine (OIV)"
+   },
+   {
+    "year": 2006,
+    "event": "EU wine register dates Vipavska dolina PDO protection from 17 February"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.si/teme/vinogradnistvo-in-vinarstvo/",
+    "title": "Vinogradništvo in vinarstvo (Viticulture and winemaking, in Slovenian)",
+    "publisher": "Ministry of Agriculture, Forestry and Food of the Republic of Slovenia (GOV.SI)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.gov.si/teme/kakovost-in-oznacevanje-vina/",
+    "title": "Kakovost in označevanje vina (Wine quality and labelling, in Slovenian)",
+    "publisher": "Ministry of Agriculture, Forestry and Food of the Republic of Slovenia (GOV.SI)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11503",
+    "title": "Vipavska dolina: EU PDO single document PDO-SI-A0448 (in Slovenian)",
+    "publisher": "Ministry of Agriculture, Forestry and Food of Slovenia, via European Commission eAmbrosia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

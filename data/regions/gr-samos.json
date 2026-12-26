@@ -14,8 +14,18 @@
   "register_id": "PDO-GR-A1564",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1970,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://winesofgreece.org/pdo/pdo-samos/",
+     "title": "PDO Samos (ΠΟΠ Σάμος)",
+     "publisher": "Wines of Greece (National Interprofessional Organization of Vine and Wine, EDOAO)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "PDO Samos was established in 1970 (Wines of Greece). The EU register dates its protection from 11 June 1981."
   },
   "governing_body": null,
   "eu_protection_date": "1981-06-11"
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -150,13 +157,41 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1981-06-11; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Sweet Muscat wines from the stone-terraced mountain slopes of Samos in the eastern Aegean are Greece’s best-known dessert wines abroad. The PDO Samos zone was established in 1970, and Samos is the only Greek Muscat PDO where the island name alone stands for the designation without requiring the word Muscat. Under a special local wine-management system, the Union of Vinicultural Cooperatives of Samos (EOSS) was the sole PDO producer until 2016; since 2016 both cooperative and private wineries have been active.",
+  "key_dates": [
+   {
+    "year": 1970,
+    "event": "PDO Samos production zone established"
+   },
+   {
+    "year": 1981,
+    "event": "EU wine register dates PDO Samos protection from 11 June"
+   },
+   {
+    "year": 2016,
+    "event": "Private wineries permitted to produce PDO Samos alongside EOSS"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://winesofgreece.org/pdo/pdo-samos/",
+    "title": "PDO Samos (ΠΟΠ Σάμος)",
+    "publisher": "Wines of Greece (National Interprofessional Organization of Vine and Wine, EDOAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://winesofgreece.org/articles/samos/",
+    "title": "Samos (regional article)",
+    "publisher": "Wines of Greece (National Interprofessional Organization of Vine and Wine, EDOAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

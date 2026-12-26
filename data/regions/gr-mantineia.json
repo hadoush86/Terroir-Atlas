@@ -14,8 +14,18 @@
   "register_id": "PDO-GR-A1554",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1971,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://winesofgreece.org/pdo/pdo-mantinia/",
+     "title": "PDO Mantinia (ΠΟΠ Μαντινεία)",
+     "publisher": "Wines of Greece (National Interprofessional Organization of Vine and Wine, EDOAO)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "PDO Mantinia was established in 1971 (Wines of Greece). The EU register dates its protection from 11 June 1981."
   },
   "governing_body": null,
   "eu_protection_date": "1981-06-11"
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -161,13 +168,30 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1981-06-11; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Viticulture on the high plateau of Mantineia in Arcadia (central Peloponnese) reaches back to antiquity, attested in the PDO specification by archaeological finds tied to Dionysus and the ancient vine of Pausanias. The modern PDO Mantinia production zone was established in 1971 for crisp dry white and sparkling wines led by the native pink-skinned Moschofilero grape.",
+  "key_dates": [
+   {
+    "year": 1971,
+    "event": "PDO Mantinia production zone established"
+   },
+   {
+    "year": 1981,
+    "event": "EU wine register dates PDO Mantineia protection from 11 June"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://winesofgreece.org/pdo/pdo-mantinia/",
+    "title": "PDO Mantinia (ΠΟΠ Μαντινεία)",
+    "publisher": "Wines of Greece (National Interprofessional Organization of Vine and Wine, EDOAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

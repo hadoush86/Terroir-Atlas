@@ -17,7 +17,16 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "sources": [
+    {
+     "url": "https://bor.hu/en/szekszardi-wine-district/",
+     "title": "Szekszárdi Wine district",
+     "publisher": "Wines of Hungary (bor.hu, Magyar Bor)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "No single earlier national founding year is given in the checked sources: vineyards are documented since 1061, the EU register dates PDO protection from 17 February 2006, and Wines of Hungary records Szekszárd’s first modern origin-protection rules in 2009 (updated 2012, 2016 and 2018)."
   },
   "governing_body": null,
   "eu_protection_date": "2006-02-17",
@@ -47,12 +56,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -279,13 +285,47 @@
      "Leányka"
     ],
     "why": "VIVC, the international variety catalogue, has no variety by this name."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "After Roman viticulture around ancient Alisca, Szekszárd and its vineyards first appear in written records in 1061 under King Béla I, with royal charters confirming Szekszárd Abbey in 1267 and 1272. Ottoman rule brought Kadarka (“the Turkish grape”) and red-wine vat fermentation; in the early 18th century German settlers from Hessen and the Pfalz built some 7,000 hillside cellars. A county phylloxera committee formed in 1881 and the Cellar Cooperative in 1929. Local origin-protection rules arrived in 2009, Premium Bikavér in 2012, and the committee-approved Szekszárd Bottle in 2014.",
+  "key_dates": [
+   {
+    "year": 1061,
+    "event": "First written records of Szekszárd and its vineyards"
+   },
+   {
+    "year": 1881,
+    "event": "Tolna County phylloxera committee established"
+   },
+   {
+    "year": 1929,
+    "event": "Szekszárd Cellar Cooperative (Pinceszövetkezet) founded"
+   },
+   {
+    "year": 2006,
+    "event": "EU wine register dates Szekszárd PDO protection from 17 February"
+   },
+   {
+    "year": 2012,
+    "event": "Premium Bikavér category introduced under mandatory PDO specification"
+   },
+   {
+    "year": 2014,
+    "event": "Committee-approved Szekszárd Bottle launched for Kadarka, Kékfrankos and Bikavér"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://bor.hu/en/szekszardi-wine-district/",
+    "title": "Szekszárdi Wine district",
+    "publisher": "Wines of Hungary (bor.hu, Magyar Bor)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -13,8 +13,25 @@
   "register_id": "PDO-HR-A1649",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1961,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://poljoprivreda.gov.hr/UserDocsImages/dokumenti/hrana/zastita_oznaka_izvrsnosti_vina/na_razini_EU/Dingac.pdf",
+     "title": "Specifikacija proizvoda ZOI „Dingač“ (in Croatian)",
+     "publisher": "Ministry of Agriculture of the Republic of Croatia (poljoprivreda.gov.hr)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://hgk.hr/na-inauguraciji-novog-americkog-predsjednika-tocit-ce-se-prvo-hrvatsko-zasticeno-vino-dingac",
+     "title": "Prvo hrvatsko zaštićeno vino Dingač (in Croatian)",
+     "publisher": "Croatian Chamber of Economy (HGK)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Protected in September 1961 according to Croatia’s Ministry of Agriculture product specification — Croatia’s first legally protected wine name. The EU register dates PDO protection from 1 July 2013."
   },
   "governing_body": null,
   "eu_protection_date": "2013-07-01"
@@ -33,12 +50,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -164,13 +178,48 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2013-07-01; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "High on the steep, sun-baked south-western slopes of the Pelješac peninsula, Dingač’s dry-stone terraces of Plavac mali crni were prized for centuries — and frequently imitated. In September 1961 the name Dingač was formally protected, becoming Croatia’s first legally protected wine of controlled origin, followed by international protection and a 1964 scientific monograph cited in the official specification. Upon Croatia’s EU accession, Dingač entered the EU PDO register on 1 July 2013.",
+  "key_dates": [
+   {
+    "year": 1961,
+    "event": "Name Dingač formally protected in September — Croatia’s first protected wine origin"
+   },
+   {
+    "year": 1964,
+    "event": "Reference study “Dingač – čuveno dalmatinsko vino” published"
+   },
+   {
+    "year": 2013,
+    "event": "EU wine register dates Dingač PDO protection from 1 July"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://poljoprivreda.gov.hr/UserDocsImages/dokumenti/hrana/zastita_oznaka_izvrsnosti_vina/na_razini_EU/Dingac.pdf",
+    "title": "Specifikacija proizvoda ZOI „Dingač“ (in Croatian)",
+    "publisher": "Ministry of Agriculture of the Republic of Croatia (poljoprivreda.gov.hr)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27841",
+    "title": "Dingač: EU PDO product specification PDO-HR-A1649 (in Croatian)",
+    "publisher": "Ministry of Agriculture of Croatia, via European Commission eAmbrosia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://hgk.hr/na-inauguraciji-novog-americkog-predsjednika-tocit-ce-se-prvo-hrvatsko-zasticeno-vino-dingac",
+    "title": "Prvo hrvatsko zaštićeno vino Dingač (in Croatian)",
+    "publisher": "Croatian Chamber of Economy (HGK)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

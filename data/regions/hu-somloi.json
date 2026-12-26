@@ -16,8 +16,18 @@
   "register_id": "PDO-HU-A1376",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2002,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://bor.hu/en/somloi-wine-district/",
+     "title": "Somlói Wine district",
+     "publisher": "Wines of Hungary (bor.hu, Magyar Bor)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Wines of Hungary records Somló’s PDO wine regulations from 2002–2003 (earlier hill regulations date to 1629, 1752 and 1868; the 2012 Somló and Nagy-Somló PDOs merged in 2024). The EU register dates protection from 17 February 2006."
   },
   "governing_body": null,
   "eu_protection_date": "2006-02-17"
@@ -36,12 +46,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -182,13 +189,46 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Documented viticulture on the solitary volcanic cone of Somló began under King St Stephen, who donated vineyards to Benedictine nuns, followed by Walloon winegrowers settled under King Béla IV and aristocratic estates such as the Esterházys and Zichys. Hill regulations protecting origin and quality were enacted in 1629, 1752 and 1868 before the 1888 phylloxera epidemic and 1946 nationalisation broke the hill into tiny plots. Modern recovery followed the 1987 wine community law, the 2002–2003 PDO rules, the 2012 Somló and Nagy-Somló PDOs, and their 2024 merger under the single Somló PDO.",
+  "key_dates": [
+   {
+    "year": 1629,
+    "event": "First recorded hill regulations protecting origin and quality"
+   },
+   {
+    "year": 1888,
+    "event": "Phylloxera devastates Somló’s vineyards"
+   },
+   {
+    "year": 1946,
+    "event": "Communist nationalisation divides the hill into small plots"
+   },
+   {
+    "year": 1987,
+    "event": "Wine community law revives local quality regulation"
+   },
+   {
+    "year": 2002,
+    "event": "Protected Designation of Origin wine rules adopted (2002–2003)"
+   },
+   {
+    "year": 2024,
+    "event": "Somló and Nagy-Somló PDOs merge into Somló PDO, adding Superior and orange wine"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://bor.hu/en/somloi-wine-district/",
+    "title": "Somlói Wine district",
+    "publisher": "Wines of Hungary (bor.hu, Magyar Bor)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }
