@@ -109,6 +109,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['26 December 2026', '10.204', ['Group 14 curated European guides (374 total, completing Groups 8–14): Leithaberg, Mittelburgenland, Carnuntum, Vaud, Neuchâtel, English PDO, Codru, Malta and Côtes de Sambre et Meuse — with official DAC, AOC, PDO and PGI rules, history and clarified producer directory notes.']],
   ['26 December 2026', '10.203', ['Group 13 curated South America & South Africa guides (365 total): Río Negro, Tupungato, Paraje Altamira, Valle de San Antonio, Valle de Curicó, Elim, Bot River, Hemel-en-Aarde Ridge and Cederberg — with official IG, Chilean D.O. and South African Wine of Origin terroir summaries and label rules.']],
   ['26 December 2026', '10.202', ['Group 12 curated Australia & New Zealand guides (356 total): Canberra District, Beechworth, King Valley, Geelong, Orange, Frankland River, Canterbury, Nelson and Gisborne — with official GI registration history, terroir summaries, label rules and clarified Nelson producer directory notes.']],
   ['26 December 2026', '10.201', ['Group 11 curated United States guides (347 total): Anderson Valley, Calistoga, Spring Mountain District, Santa Ynez Valley, Lodi, Eola-Amity Hills, Ribbon Ridge, Yakima Valley and Horse Heaven Hills — with official AVA history, terroir summaries, federal 27 CFR Part 4 label rules and clarified producer directory notes.']],

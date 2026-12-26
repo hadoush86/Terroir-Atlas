@@ -13,8 +13,18 @@
   "register_id": "PDO-AT-A0216",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2010,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.austrianwine.com/our-wine-/history",
+     "title": "History of Austrian wine",
+     "publisher": "Austrian Wine Marketing Board",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Leithaberg DAC launched 1 September 2010 (from 2009 white / 2008 red vintages)"
   },
   "governing_body": null,
   "eu_protection_date": "2009-08-01",
@@ -46,7 +56,6 @@
    "hierarchy",
    "grape principal/secondary split",
    "ageing and must-weight rules",
-   "soil, history, highlights, food",
    "sommelier layer"
   ]
  },
@@ -191,5 +200,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "One of Central Europe’s oldest wine areas—Celtic Hallstatt burial mounds at Zagersdorf (8th century BC) yielded grape seeds. On the Burgenland slopes of the Leitha Range west of Lake Neusiedl, Leithaberg DAC was introduced in 2010 for mineral, slate-and-limestone dry whites and Blaufränkisch reds.",
+  "key_dates": [
+   {
+    "year": 2010,
+    "event": "Leithaberg DAC is introduced on the market"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.austrianwine.com/our-wine/winegrowing-regions/burgenland/leithaberg-incl-rust",
+    "title": "Leithaberg (incl. Rust)",
+    "publisher": "Austrian Wine Marketing Board",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.austrianwine.com/our-wine-/history",
+    "title": "History of Austrian wine",
+    "publisher": "Austrian Wine Marketing Board",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

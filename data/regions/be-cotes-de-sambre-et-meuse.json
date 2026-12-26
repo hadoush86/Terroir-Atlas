@@ -13,8 +13,25 @@
   "register_id": "PDO-BE-A0009",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2004,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10202",
+     "title": "Cahier des charges AOP Côtes de Sambre et Meuse (in French)",
+     "publisher": "European Commission, eAmbrosia",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://agriculture.wallonie.be/files/20182/21867/l%C3%A9gislation%20vitivinicole.pdf",
+     "title": "La législation vitivinicole en Wallonie (in French)",
+     "publisher": "Service public de Wallonie",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised at national level by the Walloon Government Decree of 27 May 2004"
   },
   "governing_body": null,
   "eu_protection_date": "2006-02-17"
@@ -37,7 +54,6 @@
    "hierarchy",
    "grape principal/secondary split",
    "ageing and must-weight rules",
-   "soil, history, highlights, food",
    "sommelier layer"
   ]
  },
@@ -279,5 +295,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Belgium’s Walloon still-wine Protected Designation of Origin, Côtes de Sambre et Meuse was recognised on 27 May 2004 by decree of the Walloon Government for dry white, rosé and red wines from the Meuse river basin.",
+  "key_dates": [
+   {
+    "year": 2004,
+    "event": "Côtes de Sambre et Meuse is recognised as an AOP in Wallonia"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10202",
+    "title": "Cahier des charges AOP Côtes de Sambre et Meuse (in French)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://agriculture.wallonie.be/files/20182/21867/l%C3%A9gislation%20vitivinicole.pdf",
+    "title": "La législation vitivinicole en Wallonie (in French)",
+    "publisher": "Service public de Wallonie",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

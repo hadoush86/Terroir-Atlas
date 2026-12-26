@@ -13,8 +13,18 @@
   "register_id": "PDO-AT-A0217",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2019,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.austrianwine.com/our-wine-/history",
+     "title": "History of Austrian wine",
+     "publisher": "Austrian Wine Marketing Board",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Carnuntum DAC established in 2019"
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -46,7 +56,6 @@
    "hierarchy",
    "grape principal/secondary split",
    "ageing and must-weight rules",
-   "soil, history, highlights, food",
    "sommelier layer"
   ]
  },
@@ -272,5 +281,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Stretching east of Vienna to the Slovak border along the Danube, Carnuntum became in 2019 the first DAC region in Lower Austria (Niederösterreich) to include red wines—Blaufränkisch and Zweigelt—alongside Grüner Veltliner, Chardonnay and Pinot Blanc.",
+  "key_dates": [
+   {
+    "year": 2019,
+    "event": "Carnuntum DAC is established"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.austrianwine.com/our-wine-/history",
+    "title": "History of Austrian wine",
+    "publisher": "Austrian Wine Marketing Board",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.austrianwine.com/our-wine/strategy-for-origin-marketing/qualitaetswein-with-regional-typicity-dac",
+    "title": "Qualitätswein with regional typicity (DAC)",
+    "publisher": "Austrian Wine Marketing Board",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -13,8 +13,18 @@
   "register_id": "PDO-AT-A0214",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2006,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.austrianwine.com/our-wine/winegrowing-regions/burgenland/mittelburgenland",
+     "title": "Mittelburgenland",
+     "publisher": "Austrian Wine Marketing Board",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Mittelburgenland DAC established from the 2005 vintage"
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -46,7 +56,6 @@
    "hierarchy",
    "grape principal/secondary split",
    "ageing and must-weight rules",
-   "soil, history, highlights, food",
    "sommelier layer"
   ]
  },
@@ -190,5 +199,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Known as “Blaufränkischland” for its concentration of Austria’s flagship red grape around Deutschkreutz, Horitschon, Lutzmannsburg and Neckenmarkt, Mittelburgenland became a DAC from the 2005 vintage for fruity, spicy Blaufränkisch.",
+  "key_dates": [
+   {
+    "year": 2005,
+    "event": "First Mittelburgenland DAC vintage"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.austrianwine.com/our-wine/winegrowing-regions/burgenland/mittelburgenland",
+    "title": "Mittelburgenland",
+    "publisher": "Austrian Wine Marketing Board",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

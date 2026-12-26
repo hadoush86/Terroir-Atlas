@@ -552,12 +552,15 @@ for (const [q, k, id] of EXPECTED_SEARCH) {
 {
   const plain = t => t.normalize('NFKD').replace(/\p{M}/gu, ''), idx = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/search.json'), 'utf8'));
   const title = new Map(idx.filter(x => x.k === 'region').map(x => [x.id, x.t]));
+  const countryNames = new Set(idx.filter(x => x.k === 'country').map(x => plain(x.t).toLowerCase()));
   for (const f of fs.readdirSync(path.join(ROOT, 'data/curated'))) {
     const id = f.replace(/\.json$/, ''), t = title.get(id);
     if (!t) continue;
+    const isCountryName = countryNames.has(plain(t).toLowerCase());
     for (const q of new Set([t, plain(t), plain(t).replace(/-/g, ' ').toLowerCase()])) {
-      const top = (await Search.withRelated(Search.query(q)))[0];
-      if (!top || top.k !== 'region' || (top.id !== id && plain(top.t) !== plain(t))) hits.push(`search "${q}": expected region:${id} #1, got ${top ? `${top.k}:${top.id}` : 'none'}`);
+      const res = await Search.withRelated(Search.query(q));
+      const top = isCountryName && res[0]?.k === 'country' ? res[1] : res[0];
+      if (!top || top.k !== 'region' || (top.id !== id && plain(top.t) !== plain(t))) hits.push(`search "${q}": expected region:${id} #${isCountryName ? 2 : 1}, got ${top ? `${top.k}:${top.id}` : 'none'}`);
     }
   }
 }

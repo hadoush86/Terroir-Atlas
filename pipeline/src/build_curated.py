@@ -6381,6 +6381,128 @@ C['za-cederberg'] = {
     'producers': NO_TIERS8('Cederberg'),
 }
 
+
+# Tier 5, third list, group 14 (26 Dec 2026): Rest of Europe & new countries
+import t5_europe3 as t5e3
+
+C['at-leithaberg'] = {
+    'checked': '2026-12-26', 'wine': 'Leithaberg DAC white and Blaufränkisch', 'colour': 'White and red', 'grape': 'Blaufränkisch, Grüner Veltliner, Pinot Blanc',
+    'say': NW_NOSAY('Leithaberg', t5e3.AT_LEI),
+    'taste': {'text': 'Close-knit, spicy, elegant and mineral dry wines with a slight saltiness from shell limestone and tension from slate, with little or no overt oak.', 'src': [t5e3.AT_LEI]},
+    'style': {'text': 'Mineral, characterful dry whites and structured Blaufränkisch reds from the Burgenland slopes of the Leitha Range west of Lake Neusiedl.', 'src': [t5e3.AT_LEI]},
+    'grapes': {'text': 'Leithaberg DAC whites are made from Pinot Blanc (Weißburgunder), Chardonnay, Neuburger or Grüner Veltliner (single-varietal or blends); reds are made from Blaufränkisch.', 'src': [t5e3.AT_LEI]},
+    'levels': {'text': 'Leithaberg DAC (since 2010) for regionally typical dry whites and Blaufränkisch; other varieties and styles from the area are bottled under the broader Burgenland designation.', 'src': [t5e3.AT_LEI, t5e3.AT_HIS]},
+    'area': {'text': 'Slopes of the Leitha Range west of Lake Neusiedl in Burgenland, combining 15-million-year-old shell limestone with crystalline slate and gneiss; warm lake winds balance cool mountain nights.', 'src': [t5e3.AT_LEI]},
+    'temp': AT_TEMP, 'glass': AT_GLASS, 'decant': DE_DECANT('Leithaberg wines'), 'age': NO_AGE9('Leithaberg'),
+    'food': NA('Not available: the Austrian Wine Leithaberg page checked names no specific food pairings.'),
+    'try': [{'id': 'at-neusiedlersee', 'why': 'Lake Neusiedl’s eastern shore for Zweigelt and sweet wines'}, {'id': 'at-mittelburgenland', 'why': 'Rich, spicy Blaufränkisch further south in Burgenland'}, {'id': 'at-eisenberg', 'why': 'Mineral, slate-driven Blaufränkisch in southern Burgenland'}],
+    'producers': NO_TIERS8('Leithaberg'),
+}
+C['at-mittelburgenland'] = {
+    'checked': '2026-12-26', 'wine': 'Mittelburgenland DAC Blaufränkisch', 'colour': 'Mostly red', 'grape': 'Blaufränkisch, Zweigelt, Merlot',
+    'say': NW_NOSAY('Mittelburgenland', t5e3.AT_MB),
+    'taste': {'text': 'Fruity, spicy Blaufränkisch; Reserve bottlings are powerful with pronounced oak-cask character.', 'src': [t5e3.AT_MB]},
+    'style': {'text': 'Austria’s “Blaufränkischland”: deeply fruited, spicy reds ranging from classic large-cask wines to powerful single-vineyard and barrique-aged Reserves.', 'src': [t5e3.AT_MB]},
+    'grapes': {'text': 'Mittelburgenland DAC is exclusively Blaufränkisch. Across the 2,026 ha region, reds cover 92%: Blaufränkisch (51%, 1,041 ha), Zweigelt (24%, 480 ha), Merlot (6.3%) and Cabernet Sauvignon (3.8%).', 'src': [t5e3.AT_MB]},
+    'levels': {'text': 'Mittelburgenland DAC (min. 12.5% alc.), Mittelburgenland DAC with vineyard name (min. 13%), and Mittelburgenland DAC Reserve (min. 13%, released from 1 March in the second year after harvest).', 'src': [t5e3.AT_MB]},
+    'area': {'text': 'Centered on four key villages—Deutschkreutz, Horitschon, Lutzmannsburg and Neckenmarkt—in central Burgenland (2,026 ha) on marl-like clay, clay and sandy soils.', 'src': [t5e3.AT_MB]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': DE_DECANT('Mittelburgenland wines'), 'age': NO_AGE9('Mittelburgenland'),
+    'food': NA('Not available: the Austrian Wine Mittelburgenland page checked names no specific food pairings.'),
+    'try': [{'id': 'at-leithaberg', 'why': 'Limestone-and-slate Blaufränkisch further north in Burgenland'}, {'id': 'at-eisenberg', 'why': 'Sleek, mineral Blaufränkisch in southern Burgenland'}, {'id': 'at-carnuntum', 'why': 'Blaufränkisch and Zweigelt east of Vienna'}],
+    'producers': NO_TIERS8('Mittelburgenland'),
+}
+C['at-carnuntum'] = {
+    'checked': '2026-12-26', 'wine': 'Carnuntum DAC Blaufränkisch, Zweigelt and Grüner Veltliner', 'colour': 'Red and white', 'grape': 'Zweigelt, Blaufränkisch, Grüner Veltliner',
+    'say': NW_NOSAY('Carnuntum', t5e3.AT_DAC),
+    'taste': NA('Not available: the Austrian Wine DAC overview checked names the permitted varieties and calcareous soils, but gives no grape-by-grape flavour list for Carnuntum.'),
+    'style': {'text': 'Lower Austria’s first DAC to feature red wines—Zweigelt and calcareous-soil Blaufränkisch—alongside structured whites from Grüner Veltliner, Chardonnay and Pinot Blanc.', 'src': [t5e3.AT_HIS, t5e3.AT_DAC]},
+    'grapes': {'text': 'Carnuntum DAC covers five varieties: Zweigelt and Blaufränkisch for reds, and Grüner Veltliner, Chardonnay and Pinot Blanc for whites.', 'src': [t5e3.AT_DAC, t5e3.AT_HIS]},
+    'levels': {'text': 'Carnuntum DAC (established 2019) for regionally typical reds and whites, alongside broader Niederösterreich Qualitätswein.', 'src': [t5e3.AT_HIS, t5e3.AT_DAC]},
+    'area': {'text': 'Stretching east of Vienna to the Slovak border south of the Danube across three hill ranges—the Leitha, Arbesthal and Hainburg hills—on calcareous, sandy and gravelly soils.', 'src': [t5e3.AT_DAC]},
+    'temp': AT_TEMP, 'glass': AT_GLASS, 'decant': DE_DECANT('Carnuntum wines'), 'age': NO_AGE9('Carnuntum'),
+    'food': NA('Not available: the Austrian Wine DAC pages checked name no specific food pairings for Carnuntum.'),
+    'try': [{'id': 'at-wien', 'why': 'Vienna’s vineyards immediately to the west'}, {'id': 'at-mittelburgenland', 'why': 'Austria’s heartland of Blaufränkisch to the south'}, {'id': 'at-neusiedlersee', 'why': 'Zweigelt country right across the Burgenland border'}],
+    'producers': NO_TIERS8('Carnuntum'),
+}
+C['ch-vaud'] = {
+    'checked': '2026-12-26', 'wine': 'Vaud Chasselas and Pinot Noir', 'colour': 'Mostly white; also red', 'grape': 'Chasselas, Pinot Noir, Gamay',
+    'say': NW_NOSAY('Vaud', t5e3.CH_VD),
+    'taste': {'text': 'Chasselas: fresh, fruity and delicate, reflecting soil diversity—with powerful, slightly salty minerality in Chablais and finesse in Lavaux. Pinot Noir: fine structure and spice.', 'src': [t5e3.CH_VD]},
+    'style': {'text': 'Switzerland’s home of dry, mineral Chasselas white wine, complemented by elegant Pinot Noir and Gamay reds (around one-quarter of output).', 'src': [t5e3.CH_VD]},
+    'grapes': {'text': 'Chasselas leads at 59% (2,233 ha), followed by Pinot Noir (13%, 476 ha), Gamay (8%, 311 ha), Gamaret (4%), Garanoir (3%) and Chardonnay (1%).', 'src': [t5e3.CH_VD]},
+    'levels': {'text': 'Canton Vaud has 7 AOCs (Vaud, Bonvillars, Chablais, Côtes de l’Orbe, La Côte, Lavaux, Vully) plus 3 AOC Grand Crus (Calamin, Dézaley, Dézaley-Marsens).', 'src': [t5e3.CH_VD]},
+    'area': {'text': 'Representing 26% of Switzerland’s vineyard surface from Lake Geneva’s dry-stone terraces (Lavaux) and La Côte to the Alpine foothills of Chablais (590 ha) and northern slopes.', 'src': [t5e3.CH_VD]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Vaud wines'), 'age': NO_AGE9('Vaud'),
+    'food': NA('Not available: the Swiss Wine Vaud regional page checked names no specific food pairings.'),
+    'try': [{'id': 'ch-valais-wallis', 'why': 'Switzerland’s largest alpine wine canton to the east'}, {'id': 'ch-neuchatel', 'why': 'Chasselas and Pinot Noir further north along Lake Neuchâtel'}, {'id': 'ch-geneve', 'why': 'Neighbouring Lake Geneva vineyards to the south-west'}],
+    'producers': NO_TIERS8('Vaud'),
+}
+C['ch-neuchatel'] = {
+    'checked': '2026-12-26', 'wine': 'Neuchâtel Chasselas and Pinot Noir', 'colour': 'White and red', 'grape': 'Pinot Noir, Chasselas, Chardonnay',
+    'say': NW_NOSAY('Neuchâtel', t5e3.CH_3L),
+    'taste': {'text': 'Chasselas: lively, fresh and elegant. Pinot Noir: aromatic red with fine structure and finesse.', 'src': [t5e3.CH_3L]},
+    'style': {'text': 'Traditional Swiss lakeside wines: crisp, lively Chasselas, award-winning Chardonnay and sparkling wines, and finely structured Pinot Noir.', 'src': [t5e3.CH_3L]},
+    'grapes': {'text': 'Chasselas, Pinot Noir and Chardonnay lead Neuchâtel; across the wider Three Lakes region Pinot Noir accounts for 47% (442 ha), Chasselas 26% (248 ha), Pinot Gris 5% and Chardonnay 4%.', 'src': [t5e3.CH_3L]},
+    'levels': {'text': 'Cantonal AOC Neuchâtel, part of Switzerland’s Three Lakes wine region alongside Vully and Lake Biel.', 'src': [t5e3.CH_3L]},
+    'area': {'text': 'About 600 ha of vineyards stretching along the northern shore of Lake Neuchâtel, where a mild lakeside climate and sandstone-rich soils give freshness and elegance.', 'src': [t5e3.CH_3L]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Neuchâtel wines'), 'age': NO_AGE9('Neuchâtel'),
+    'food': NA('Not available: the Swiss Wine Three Lakes page checked names no specific food pairings.'),
+    'try': [{'id': 'ch-vaud', 'why': 'Switzerland’s Chasselas heartland to the south'}, {'id': 'ch-valais-wallis', 'why': 'Alpine Pinot Noir and indigenous grapes in Valais'}, {'id': 'fr-arbois', 'why': 'Neighbouring Jura wines across the French border'}],
+    'producers': NO_TIERS8('Neuchâtel'),
+}
+C['gb-english'] = {
+    'checked': '2026-12-26', 'wine': 'English sparkling and still wine', 'colour': 'Sparkling, white, rosé and red', 'grape': 'Chardonnay, Pinot Noir, Bacchus',
+    'say': NW_NOSAY('English', t5e3.GB_PDO),
+    'taste': {'text': 'Still PDO wines: clean with enhanced aromatics and refreshing acidity. Quality Sparkling PDO wines: distinct varietal fruit with autolytic notes from bottle-fermentation lees ageing.', 'src': [t5e3.GB_PDO]},
+    'style': {'text': 'Cool-climate, high-acid traditional-method sparkling wines and crisp aromatic still wines grown close to the northern limit of viticulture.', 'src': [t5e3.GB_PDO]},
+    'grapes': {'text': 'Only Vitis vinifera varieties are allowed for English PDO (no hybrids; 79+ permitted varieties in the specification), anchored by classic sparkling varieties (Chardonnay, Pinot Noir, Meunier) and cool-climate whites such as Bacchus.', 'src': [t5e3.GB_PDO, t5e3.GB_QWS]},
+    'levels': {'text': 'English Protected Designation of Origin (PDO): 100% English grapes from vineyards below 220 m; Quality Sparkling PDO must be traditional method with at least 9 months on yeast lees. Every wine passes independent lab and tasting tests.', 'src': [t5e3.GB_PDO, t5e3.GB_QWS]},
+    'area': {'text': 'Vineyards across England above 49.9° N and below 220 m elevation, with long summer daylight, few days over 30 °C and high day-to-night swings that preserve crisp natural acidity.', 'src': [t5e3.GB_PDO]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('English wines'), 'age': NO_AGE9('English wine'),
+    'food': NA('Not available: the DEFRA UK GI specification checked names no specific food pairings.'),
+    'try': [{'id': 'fr-champagne', 'why': 'Traditional-method sparkling wine on chalk across the Channel'}, {'id': 'it-trento', 'why': 'High-altitude traditional-method sparkling wine in northern Italy'}, {'id': 'fr-alsace', 'why': 'Cool-climate aromatic still white wines'}],
+    'producers': NO_TIERS8('English'),
+}
+C['md-codru'] = {
+    'checked': '2026-12-26', 'wine': 'Codru white, red and sparkling wine', 'colour': 'White, red, rosé and sparkling', 'grape': 'Fetească Regală, Fetească Neagră, Cabernet Sauvignon',
+    'say': NW_NOSAY('Codru', t5e3.MD_COD),
+    'taste': NA('Not available: the AGEPI national register and ONVV overview checked list the wine categories and varieties, but give no grape-by-grape flavour list for Codru.'),
+    'style': {'text': 'Central Moldova’s flagship PGI covering dry and sweet still wines (white, rosé, red), quality sparkling wines and liqueur wines, alongside the famous underground galleries of Cricova and Mileștii Mici.', 'src': [t5e3.MD_AG, t5e3.MD_ONVV]},
+    'grapes': {'text': '43 varieties are registered for IGP Codru, combining local grapes such as Fetească Albă, Fetească Regală and Fetească Neagră with Cabernet Sauvignon, Riesling, Muscat Ottonel and Cabernet Franc.', 'src': [t5e3.MD_AG]},
+    'levels': {'text': 'IGP Codru (AGEPI IG-1, registered 14 July 2013): one of Moldova’s four Protected Geographical Indications, protected both in Moldova and in the EU.', 'src': [t5e3.MD_AG, t5e3.MD_ONVV]},
+    'area': {'text': 'Central Republic of Moldova, managed by its regional PGI producers’ association under the National Office of Vine and Wine (ONVV).', 'src': [t5e3.MD_ONVV, t5e3.MD_COD]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Codru wines'), 'age': NO_AGE9('Codru'),
+    'food': NA('Not available: the ONVV and AGEPI pages checked name no specific food pairings for Codru.'),
+    'try': [{'id': 'md-stefan-voda', 'why': 'Moldova’s south-eastern PGI region'}, {'id': 'md-valul-lui-traian', 'why': 'Moldova’s warmer southern PGI region'}, {'id': 'ro-dealu-mare', 'why': 'Fetească Neagră and reds across the border in Romania'}],
+    'producers': NO_TIERS8('Codru'),
+}
+C['mt-malta'] = {
+    'checked': '2026-12-26', 'wine': 'Malta DOK red, white and rosé', 'colour': 'Red, white and rosé', 'grape': 'Girgentina, Ġellewża, Syrah',
+    'say': NW_NOSAY('Malta', t5e3.MT_EU),
+    'taste': NA('Not available: the eAmbrosia PDO-MT-A1630 summary checked gives analytical thresholds and climate, but no grape-by-grape tasting notes.'),
+    'style': {'text': 'Warm Mediterranean island wines spanning dry, medium-dry and sweet white, rosé and red styles made from indigenous Maltese and international grapes.', 'src': [t5e3.MT_EU]},
+    'grapes': {'text': '30 permitted varieties in PDO-MT-A1630, including native white Girgentina and red Ġellewża alongside Syrah, Cabernet Sauvignon, Merlot, Chardonnay, Sauvignon Blanc and Vermentino.', 'src': [t5e3.MT_EU]},
+    'levels': {'text': 'DOK Malta (EU PDO-MT-A1630): dry wines require at least 11.0% vol. for white/rosé and 11.5% vol. for red; medium-dry and sweet styles are also defined.', 'src': [t5e3.MT_EU]},
+    'area': {'text': 'The island of Malta in the central Mediterranean: sea-moderated climate with monthly mean temperatures from 9.9 °C in winter to 31.7 °C in summer, and about 600 mm of annual rain concentrated in November and December.', 'src': [t5e3.MT_EU]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Malta wines'), 'age': NO_AGE9('Malta'),
+    'food': NA('Not available: the eAmbrosia PDO-MT-A1630 document checked names no specific food pairings.'),
+    'try': [{'id': 'it-sicilia', 'why': 'Mediterranean island wines just north across the strait'}, {'id': 'es-lanzarote', 'why': 'Dry island viticulture in the Atlantic'}, {'id': 'fr-cassis', 'why': 'Sea-influenced Mediterranean whites on limestone'}],
+    'producers': NO_TIERS8('Malta'),
+}
+C['be-cotes-de-sambre-et-meuse'] = {
+    'checked': '2026-12-26', 'wine': 'Côtes de Sambre et Meuse dry white, rosé and red', 'colour': 'White, rosé and red', 'grape': 'Chardonnay, Pinot Noir, Auxerrois',
+    'say': NW_NOSAY('Côtes de Sambre et Meuse', t5e3.BE_EU),
+    'taste': {'text': 'Dry, fruity still wines with marked acidity, low tannin and clear varietal character; whites are pale with a mineral finish, reds are well coloured and rarely oaked.', 'src': [t5e3.BE_EU]},
+    'style': {'text': 'Cool-climate northern European still wines (white, rosé and red) with crisp natural acidity, light tannin and pure fruit.', 'src': [t5e3.BE_EU]},
+    'grapes': {'text': '34 permitted Vitis vinifera varieties in the PDO specification, including Chardonnay, Pinot Noir, Auxerrois, Pinot Blanc, Pinot Gris and Müller-Thurgau.', 'src': [t5e3.BE_EU, t5e3.BE_WAL]},
+    'levels': {'text': 'Wallonia’s still-wine AOP (recognised 27 May 2004, EU PDO-BE-A0009): 100% grapes from the Meuse basin, dry (≤8 g/L sugar), max enriched strength 11.5% vol. white / 12% vol. red.', 'src': [t5e3.BE_EU, t5e3.BE_WAL]},
+    'area': {'text': 'The Meuse river basin in Wallonia (southern Belgium), split by the Sambre and Meuse valleys between loam soils in the north and stony limestone-or-shale loams to the south.', 'src': [t5e3.BE_EU, t5e3.BE_WAL]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Côtes de Sambre et Meuse wines'), 'age': NO_AGE9('Côtes de Sambre et Meuse'),
+    'food': NA('Not available: the Walloon AOP cahier des charges checked names no specific food pairings.'),
+    'try': [{'id': 'be-hagelandse-wijn', 'why': 'Belgium’s Flemish cool-climate AOP to the north'}, {'id': 'be-haspengouwse-wijn', 'why': 'Neighbouring Belgian AOP on rolling loam hills'}, {'id': 'fr-alsace', 'why': 'Cool-climate Auxerrois, Pinot Blanc and Pinot Gris further south'}],
+    'producers': NO_TIERS8('Côtes de Sambre et Meuse'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
