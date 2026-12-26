@@ -6259,6 +6259,128 @@ C['nz-gisborne'] = {
     'producers': NO_TIERS8('Gisborne'),
 }
 
+
+# Tier 5, third list, group 13 (26 Dec 2026): South America and South Africa
+import t5_south3 as t5s3
+
+C['ar-rio-negro'] = {
+    'checked': '2026-12-26', 'wine': 'Río Negro Malbec and Pinot Noir', 'colour': 'Red and white', 'grape': 'Malbec, Pinot Noir, Merlot',
+    'say': NW_NOSAY('Río Negro', t5s3.WOA_RN),
+    'taste': GEN25('General guide for Patagonian Malbec: reddish-black colour with ripe red-berry fruit and structured tannins. No grape-by-grape flavour guide for Río Negro alone was found on the checked official pages.', t5s3.WOA_VAR),
+    'style': {'text': 'Fresh, southern Patagonian reds and whites shaped by cool latitudes, river-valley breezes and stony fluvial soils.', 'src': [t5s3.WOA_RN, t5s3.WOA_VAR]},
+    'grapes': {'text': 'Malbec, Pinot Noir, Merlot and cool-climate whites grow across roughly 1,526 to 1,618 ha in the Negro River basin. An Argentine I.G. sets no legal grape list.', 'src': [t5s3.WOA_RN, t5s3.WOA_20, t5s3.WOA_VAR]},
+    'levels': {'text': 'A provincial Argentine Geographical Indication (I.G., 2002) enclosing sub-zones such as Alto Valle de Río Negro. The name says where the grapes grew, not how good the wine is.', 'src': [t5s3.WOA_RN, t5s.INV_IG]},
+    'area': {'text': 'Northern Patagonia along the Negro River (4 to 370 m elevation): a 160 km-long Upper Valley oasis of clay and sandy-loam soils over stony gravel, plus an Atlantic-influenced Lower Valley.', 'src': [t5s3.WOA_RN]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Río Negro wines'), 'age': NO_AGE9('Río Negro'),
+    'food': NA('Not available: the Wines of Argentina province sheets checked name no specific food pairings for Río Negro.'),
+    'try': [{'id': 'ar-patagonia', 'why': 'The broader Patagonian wine region'}, {'id': 'ar-neuquen', 'why': 'Neighbouring Patagonian province to the west'}, {'id': 'ar-valle-de-uco', 'why': 'High-altitude cool-climate Malbec in Mendoza'}],
+    'producers': NO_TIERS8('Río Negro'),
+}
+C['ar-tupungato'] = {
+    'checked': '2026-12-26', 'wine': 'Tupungato Malbec and Chardonnay', 'colour': 'Mostly red; also white', 'grape': 'Malbec, Chardonnay, Cabernet Sauvignon',
+    'say': NW_NOSAY('Tupungato', t5s3.WOA_MZ),
+    'taste': GEN25('General guide for Cuyo (Mendoza) Malbec: ruby-reddish colour with quince, fig, plum and caramel notes. No flavour list for Tupungato alone was found on the checked official pages.', t5s3.WOA_VAR),
+    'style': {'text': 'High-altitude Andean reds and crisp whites from the northern Uco Valley, known for freshness and distinct mountain-terroir character.', 'src': [t5s3.WOA_MZ, t5s3.WOA_GA]},
+    'grapes': {'text': 'Malbec is the main variety; Chardonnay, Cabernet Sauvignon, Pinot Noir and Cabernet Franc are also key grapes in Tupungato. An Argentine I.G. sets no legal grape list.', 'src': [t5s3.WOA_MZ]},
+    'levels': {'text': 'An official Geographical Indication (I.G., 2002) in the northern Uco Valley of Mendoza, including high-elevation areas such as Gualtallary. The name says where the grapes grew, not how good the wine is.', 'src': [t5s3.WOA_MZ, t5s.INV_IG]},
+    'area': {'text': 'Alluvial sedimentary fans at the foot of the Andes in northern Uco Valley, where vineyards climb up to 1,600 m (as in Gualtallary) for a cooler climate than lower Mendoza.', 'src': [t5s3.WOA_MZ, t5s3.WOA_GA]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Tupungato wines'), 'age': NO_AGE9('Tupungato'),
+    'food': NA('Not available: the Wines of Argentina province sheets checked name no specific food pairings for Tupungato.'),
+    'try': [{'id': 'ar-valle-de-uco', 'why': 'The wider Uco Valley around Tupungato'}, {'id': 'ar-paraje-altamira', 'why': 'Carbonate-rich alluvial fan Malbec further south in Uco Valley'}, {'id': 'ar-lujan-de-cuyo', 'why': 'Lower-elevation, fuller Mendoza Malbec to the north'}],
+    'producers': NO_TIERS8('Tupungato'),
+}
+C['ar-paraje-altamira'] = {
+    'checked': '2026-12-26', 'wine': 'Paraje Altamira Malbec', 'colour': 'Mostly red', 'grape': 'Malbec, Cabernet Franc, Cabernet Sauvignon',
+    'say': NW_NOSAY('Paraje Altamira', t5s3.WOA_MZ),
+    'taste': GEN25('General guide for Cuyo (Mendoza) Malbec: ruby-reddish colour with quince, fig, plum and caramel notes; Paraje Altamira red grapes are noted specifically for colour and natural acidity.', t5s3.WOA_VAR, t5s3.WOA_MZ),
+    'style': {'text': 'Vibrant, high-altitude Uco Valley reds prized for deep colour, crisp natural acidity and mineral-edged structure from calcium-carbonate alluvial soils.', 'src': [t5s3.WOA_MZ, t5s3.WOA_GA]},
+    'grapes': {'text': 'Red grapes lead plantings on the Tunuyán alluvial cone, anchored by Malbec alongside Cabernet Franc and Cabernet Sauvignon. An Argentine I.G. sets no legal grape list.', 'src': [t5s3.WOA_MZ]},
+    'levels': {'text': 'A demarcated Geographical Indication (I.G., 2013) inside the San Carlos department of Mendoza’s Uco Valley. The name says where the grapes grew, not how good the wine is.', 'src': [t5s3.WOA_MZ, t5s.INV_IG]},
+    'area': {'text': 'Set on the upper alluvial fan of the Tunuyán River in San Carlos (Uco Valley), combining high Andean elevation with heterogeneous alluvial soils rich in carbonate deposits.', 'src': [t5s3.WOA_MZ]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Paraje Altamira wines'), 'age': NO_AGE9('Paraje Altamira'),
+    'food': NA('Not available: the Wines of Argentina province sheets checked name no specific food pairings for Paraje Altamira.'),
+    'try': [{'id': 'ar-tupungato', 'why': 'High-altitude Uco Valley Malbec to the north'}, {'id': 'ar-valle-de-uco', 'why': 'The broader Uco Valley region'}, {'id': 'ar-cafayate', 'why': 'Extreme high-altitude Malbec in northern Argentina'}],
+    'producers': NO_TIERS8('Paraje Altamira'),
+}
+C['cl-valle-de-san-antonio'] = {
+    'checked': '2026-12-26', 'wine': 'San Antonio Sauvignon Blanc, Chardonnay and Pinot Noir', 'colour': 'White and red', 'grape': 'Sauvignon Blanc, Pinot Noir, Chardonnay',
+    'say': NW_NOSAY('Valle de San Antonio', t5s3.CL_SA),
+    'taste': NA('Not available: the Wines of Chile and Enoturismo Chile pages checked describe the cool coastal climate and varieties, but give no flavour notes specific to San Antonio.'),
+    'style': {'text': 'Crisp, coastal cool-climate whites and delicate Pinot Noir shaped by cold Pacific Ocean breezes on steep coastal hills.', 'src': [t5s3.CL_SA, t5s.CL_REG, t5s.CL_MAP]},
+    'grapes': {'text': 'Sauvignon Blanc, Chardonnay and Pinot Noir lead plantings in this cool coastal valley. Chilean wine law sets no grape list by valley.', 'src': [t5s3.CL_SA, t5s.CL_REG, CLD10]},
+    'levels': {'text': 'An official Chilean wine valley (D.O., 2002) inside the Aconcagua wine region, containing the nested Leyda Valley sub-zone. The name says where the grapes grew, not how good the wine is.', 'src': [t5s3.CL_SA, CLD10]},
+    'area': {'text': 'Steep coastal hillsides in the Valparaíso region close to the port of San Antonio, strongly cooled by cold breezes off the Pacific Ocean.', 'src': [t5s3.CL_SA, t5s.CL_MAP]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('San Antonio Valley wines'), 'age': NO_AGE9('San Antonio Valley'),
+    'food': GEN25('For Chilean coastal wine in general: Sauvignon Blanc with ceviche and local seafood.', CL_DIET), 'foods': ['seafood'],
+    'try': [{'id': 'cl-valle-de-leyda', 'why': 'The well-known coastal sub-zone inside San Antonio'}, {'id': 'cl-valle-de-casablanca', 'why': 'Neighbouring cool-climate coastal valley to the north'}, {'id': 'nz-marlborough', 'why': 'Crisp maritime Sauvignon Blanc across the Pacific'}],
+    'producers': NO_TIERS8('San Antonio Valley'),
+}
+C['cl-valle-de-curico'] = {
+    'checked': '2026-12-26', 'wine': 'Curicó Cabernet Sauvignon, Carménère and Sauvignon Blanc', 'colour': 'Red and white; also sparkling', 'grape': 'Cabernet Sauvignon, Carménère, Sauvignon Blanc',
+    'say': NW_NOSAY('Valle de Curicó', t5s3.CL_CU),
+    'taste': GEN25('General guide for Chilean reds: Cabernet Sauvignon shows blackcurrant and often eucalyptus, Carménère ripe berries. No flavour list for Curicó alone was found on the checked official pages.', CL_BRAND),
+    'style': {'text': 'A versatile Central Valley region producing both classic structured reds and crisp Sauvignon Blanc and sparkling wines near the Coastal Range.', 'src': [t5s3.CL_CU, t5s.CL_MAP]},
+    'grapes': {'text': 'Cabernet Sauvignon, Carménère and Sauvignon Blanc are prominent, alongside sparkling-wine varieties near the Coastal Range. Chilean wine law sets no grape list by valley.', 'src': [t5s3.CL_CU, CLD10]},
+    'levels': {'text': 'An official Chilean wine valley inside the Central Valley region. The name says where the grapes grew, not how good the wine is.', 'src': [CLD10]},
+    'area': {'text': 'In the Maule administrative region 190 km south of Santiago, with wide day-to-night temperature swings across family-owned vineyards from the Andes foothills toward the Coastal Range.', 'src': [t5s3.CL_CU, t5s.CL_MAP]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Curicó Valley wines'), 'age': NO_AGE9('Curicó Valley'),
+    'food': GEN25('For Chilean wine in general: Cabernet Sauvignon with lamb and rosemary, and Carménère with grilled salmon.', CL_DIET), 'foods': ['meat', 'seafood'],
+    'try': [{'id': 'cl-valle-del-maule', 'why': 'Neighbouring historic valley immediately to the south'}, {'id': 'cl-valle-de-colchagua', 'why': 'Warm red-wine valley immediately to the north'}, {'id': 'cl-valle-del-maipo', 'why': 'Chile’s benchmark Cabernet Sauvignon valley'}],
+    'producers': NO_TIERS8('Curicó Valley'),
+}
+C['za-elim'] = {
+    'checked': '2026-12-26', 'wine': 'Elim Sauvignon Blanc, Semillon and Shiraz', 'colour': 'White and red', 'grape': 'Sauvignon Blanc, Semillon, Shiraz',
+    'say': NW_NOSAY('Elim', t5s3.WOSA_WL),
+    'taste': NA('Not available: the Wines of South Africa Winelands guide checked describes the very cool maritime ripening and main grapes, but gives no grape-by-grape flavour list for Elim.'),
+    'style': {'text': 'Cool-climate, wind-sculpted maritime whites led by Sauvignon Blanc and Semillon alongside peppery cool-climate Shiraz.', 'src': [t5s3.WOSA_WL]},
+    'grapes': {'text': 'Sauvignon Blanc leads plantings, with Semillon and Shiraz also highlighted by Wines of South Africa. A Wine of Origin ward sets no legal grape list.', 'src': [t5s3.WOSA_WL]},
+    'levels': {'text': 'An official Wine of Origin ward inside South Africa’s Cape Agulhas district. The name says where the grapes grew, not how good the wine is.', 'src': [t5s3.WOSA_WL]},
+    'area': {'text': 'A small coastal ward near Cape Agulhas, Africa’s southernmost point, centred on the 1824 Moravian mission village of Elim, where strong cooling summer winds create a very cool ripening season.', 'src': [t5s3.WOSA_WL]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Elim wines'), 'age': NO_AGE9('Elim'),
+    'food': NA('Not available: the Wines of South Africa guide checked names no specific food pairings for Elim.'),
+    'try': [{'id': 'za-walker-bay', 'why': 'Cool maritime district immediately to the west'}, {'id': 'za-elgin', 'why': 'Cool upland Sauvignon Blanc and Pinot Noir'}, {'id': 'za-darling', 'why': 'Atlantic-cooled Sauvignon Blanc north of Cape Town'}],
+    'producers': NO_TIERS8('Elim'),
+}
+C['za-bot-river'] = {
+    'checked': '2026-12-26', 'wine': 'Bot River Chenin Blanc, Pinotage and Shiraz', 'colour': 'White and red', 'grape': 'Chenin Blanc, Sauvignon Blanc, Shiraz',
+    'say': NW_NOSAY('Bot River', t5s3.WOSA_WL),
+    'taste': NA('Not available: the Wines of South Africa Winelands guide checked describes the maritime microclimate, shale soils and grapes, but gives no specific flavour notes for Bot River.'),
+    'style': {'text': 'Handcrafted, maritime-cooled whites and reds spanning Chenin Blanc, Sauvignon Blanc, Pinotage, Shiraz and Rhône varieties.', 'src': [t5s3.WOSA_WL]},
+    'grapes': {'text': 'Chenin Blanc, Sauvignon Blanc, Pinotage, Shiraz and other Rhône varieties perform particularly well here. A Wine of Origin ward sets no legal grape list.', 'src': [t5s3.WOSA_WL]},
+    'levels': {'text': 'An official Wine of Origin ward inside South Africa’s Walker Bay district. The name says where the grapes grew, not how good the wine is.', 'src': [t5s3.WOSA_WL]},
+    'area': {'text': 'Gateway to Walker Bay stretching from the Bot River lagoon into the Groenlandberg and Babylonstoren foothills, cooled by afternoon sea breezes over Bokkeveld shale and Table Mountain sandstone.', 'src': [t5s3.WOSA_WL]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Bot River wines'), 'age': NO_AGE9('Bot River'),
+    'food': NA('Not available: the Wines of South Africa guide checked names no specific food pairings for Bot River.'),
+    'try': [{'id': 'za-walker-bay', 'why': 'The broader coastal district around Bot River'}, {'id': 'za-hemel-en-aarde-ridge', 'why': 'Cool coastal Pinot Noir and Chardonnay nearby in Walker Bay'}, {'id': 'za-elgin', 'why': 'Cool mountain-basin neighbour to the north-west'}],
+    'producers': NO_TIERS8('Bot River'),
+}
+C['za-hemel-en-aarde-ridge'] = {
+    'checked': '2026-12-26', 'wine': 'Hemel-en-Aarde Ridge Pinot Noir and Chardonnay', 'colour': 'Red and white', 'grape': 'Pinot Noir, Chardonnay, Sauvignon Blanc',
+    'say': NW_NOSAY('Hemel-en-Aarde Ridge', t5s3.WOSA_WL),
+    'taste': NA('Not available: the Wines of South Africa guides checked describe the cool coastal Walker Bay terroir and varieties, but give no flavour list for Hemel-en-Aarde Ridge alone.'),
+    'style': {'text': 'Cool-climate coastal Pinot Noir and Chardonnay alongside Sauvignon Blanc and Shiraz from the elevated ridge ward of the Hemel-en-Aarde.', 'src': [t5s3.WOSA_WL, t5s3.WOSA_MAP, t5s3.WOSA_GEO]},
+    'grapes': {'text': 'Pinot Noir and Chardonnay lead the Hemel-en-Aarde’s reputation, with Sauvignon Blanc and Shiraz also thriving in Walker Bay. A Wine of Origin ward sets no legal grape list.', 'src': [t5s3.WOSA_GEO, t5s3.WOSA_MAP]},
+    'levels': {'text': 'One of three official Hemel-en-Aarde Wine of Origin wards inside South Africa’s Walker Bay district. The name says where the grapes grew, not how good the wine is.', 'src': [t5s3.WOSA_WL]},
+    'area': {'text': 'Near Hermanus in the coastal Walker Bay district, sharing the cool maritime air that made the Hemel-en-Aarde wards South Africa’s benchmark for Pinot Noir and Chardonnay since the 1980s.', 'src': [t5s3.WOSA_GEO, t5s3.WOSA_WL]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Hemel-en-Aarde Ridge wines'), 'age': NO_AGE9('Hemel-en-Aarde Ridge'),
+    'food': NA('Not available: the Wines of South Africa guides checked name no specific food pairings for Hemel-en-Aarde Ridge.'),
+    'try': [{'id': 'za-hemel-en-aarde-valley', 'why': 'The lower Hemel-en-Aarde ward closer to the ocean'}, {'id': 'za-upper-hemel-en-aarde-valley', 'why': 'The middle ward of the Hemel-en-Aarde trio'}, {'id': 'za-bot-river', 'why': 'Neighbouring maritime ward in Walker Bay'}],
+    'producers': NO_TIERS8('Hemel-en-Aarde Ridge'),
+}
+C['za-cederberg'] = {
+    'checked': '2026-12-26', 'wine': 'Cederberg Sauvignon Blanc and Shiraz', 'colour': 'White and red', 'grape': 'Sauvignon Blanc, Shiraz, Cabernet Sauvignon',
+    'say': NW_NOSAY('Cederberg', t5s3.WOSA_WL),
+    'taste': NA('Not available: the Wines of South Africa Winelands and geology guides checked describe the extreme altitude and glacial-shale soils, but give no grape-by-grape flavour list for Cederberg.'),
+    'style': {'text': 'High-altitude mountain whites and structured reds grown in remote, cool mountain conditions far above the surrounding valleys.', 'src': [t5s3.WOSA_WL, t5s3.WOSA_GEO]},
+    'grapes': {'text': 'Cool-climate whites and mountain reds grow on high-elevation shale slopes; a Wine of Origin ward sets no legal grape list.', 'src': [t5s3.WOSA_WL, t5s3.WOSA_GEO]},
+    'levels': {'text': 'A stand-alone Wine of Origin ward in South Africa’s Western Cape, outside any district. The name says where the grapes grew, not how good the wine is.', 'src': [t5s3.WOSA_WL]},
+    'area': {'text': 'Bordering the Olifants River region in the rugged Cederberg mountains, home to some of South Africa’s remotest and highest vineyards planted on 440-million-year-old Cederberg Formation glacial shales.', 'src': [t5s3.WOSA_WL, t5s3.WOSA_GEO]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Cederberg wines'), 'age': NO_AGE9('Cederberg'),
+    'food': NA('Not available: the Wines of South Africa guides checked name no specific food pairings for Cederberg.'),
+    'try': [{'id': 'za-olifants-river', 'why': 'The neighbouring lower-elevation river region'}, {'id': 'za-swartland', 'why': 'Dry-farmed Cape wines to the south-west'}, {'id': 'za-elgin', 'why': 'Another cool, high-elevation Cape wine area'}],
+    'producers': NO_TIERS8('Cederberg'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))

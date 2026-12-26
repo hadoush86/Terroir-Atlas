@@ -41,8 +41,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
@@ -54,5 +54,113 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Vineyards in the Hemel-en-Aarde area near Hermanus have been planted since the 1980s as a cool coastal home for Pinot Noir and Chardonnay. Hemel-en-Aarde Ridge is one of three distinct wards defined under the Walker Bay district.",
+  "key_dates": [
+   {
+    "year": 1980,
+    "event": "Cool-climate vineyards planted in the Hemel-en-Aarde area in the 1980s"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://wine.wosa.co.za/download/geology_and_wine_in_sa.pdf",
+    "title": "Geology and wine in South Africa",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/",
+    "title": "Winelands of South Africa",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the Wines of South Africa guides and Walker Bay map.\n\nOne of the three Hemel-en-Aarde wards in the cool coastal Walker Bay district (alongside Hemel-en-Aarde Valley and Upper Hemel-en-Aarde Valley), where maritime breezes favour Pinot Noir, Chardonnay, Sauvignon Blanc and Shiraz.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/",
+     "title": "Winelands of South Africa",
+     "publisher": "Wines of South Africa (WOSA)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://wine.wosa.co.za/maps/15_botrivier_elgin_hemelaarde.pdf",
+     "title": "Walker Bay, Bot River, Elgin & Hemel-en-Aarde map",
+     "publisher": "Wines of South Africa (WOSA)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://wine.wosa.co.za/download/geology_and_wine_in_sa.pdf",
+     "title": "Geology and wine in South Africa",
+     "publisher": "Wines of South Africa (WOSA)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“W.O. Hemel-en-Aarde Ridge” on the label",
+     "rule": "All of the grapes (100%) must come from the district."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest, and the wine must be certified."
+    },
+    {
+     "term": "The seal on the bottle",
+     "rule": "It shows that the wine was certified: what the label says about origin, grape and vintage has been checked."
+    }
+   ],
+   "note": "The geographical indication fixes the boundary and label rules, not a grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_scheme.php",
+    "title": "Wine of Origin scheme",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_cultivar.php",
+    "title": "Wine of Origin: cultivar",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_vintage.php",
+    "title": "Wine of Origin: vintage",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_seal.php",
+    "title": "The certification seal",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }
