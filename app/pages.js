@@ -109,6 +109,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['26 December 2026', '10.207', ['Group 16 curated Italian guides (392 total): Maremma Toscana, Carema, Erbaluce di Caluso, Lessini Durello, Carso, Cònero, Cesanese del Piglio, Falanghina del Sannio and Cirò — with official MASAF disciplinari, DOC/DOCG recognition years and search names.']],
   ['26 December 2026', '10.206', ['Group 15 curated French guides (383 total): Touraine, Vin de Savoie, Côtes du Jura, Cairanne, Ventoux, Rivesaltes, Bergerac, Entre-deux-Mers and Ajaccio — with official INAO, InterLoire, Inter Rhône, CIVJ and IVBD sources, AOC recognition years and clarified producer directory notes.']],
   ['26 December 2026', '10.205', ['3D vineyard and terrain study audit fixes: clean map recovery if terrain tiles fail to load, non-overlapping phone elevation profile placement with auto-folding map key, wrapped desktop terrain toolbar so Contours and Profile stay unclipped at 1280px, and delayed lateral shoot emergence so no detached leaves float at Budbreak.']],
   ['26 December 2026', '10.204', ['Group 14 curated European guides (374 total, completing Groups 8–14): Leithaberg, Mittelburgenland, Carnuntum, Vaud, Neuchâtel, English PDO, Codru, Malta and Côtes de Sambre et Meuse — with official DAC, AOC, PDO and PGI rules, history and clarified producer directory notes.']],

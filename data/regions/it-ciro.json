@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0610",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1969,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Cirò DOC (DPR 02.04.1969) (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised by D.P.R. of 2 April 1969 (G.U. 139, 4 June 1969)."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -213,13 +220,27 @@
      "Greco Bianco"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Linked to the ancient Greek colony of Krimisa (present-day Cirò Marina) on Calabria’s Ionian coast, Cirò became Calabria’s flagship denomination when recognised as a DOC by presidential decree on 2 April 1969, anchored by indigenous Gaglioppo and Greco Bianco.",
+  "key_dates": [
+   {
+    "year": 1969,
+    "event": "Cirò recognised as a DOC (2 April)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Cirò DOC (DPR 02.04.1969) (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

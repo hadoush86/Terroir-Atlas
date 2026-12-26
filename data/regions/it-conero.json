@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0449",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2004,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Cònero DOCG (DM 01.09.2004) (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised as Cònero DOCG by Ministerial Decree of 1 September 2004 (G.U. 212, 9 September 2004)."
   },
   "governing_body": null,
   "eu_protection_date": "2006-02-17",
@@ -54,12 +64,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -203,13 +210,30 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Rooted in ancient Picene viticulture and first protected under Rosso Conero DOC in 1967, the top Montepulciano-based Riserva tier from the white calcareous-marl slopes of Monte Conero overlooking the Adriatic was elevated to standalone Cònero DOCG by ministerial decree on 1 September 2004.",
+  "key_dates": [
+   {
+    "year": 1967,
+    "event": "Rosso Conero DOC recognised (21 July)"
+   },
+   {
+    "year": 2004,
+    "event": "Cònero elevated to DOCG (1 September)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Cònero DOCG (DM 01.09.2004) (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

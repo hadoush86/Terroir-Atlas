@@ -16,8 +16,18 @@
   "register_id": "PDO-IT-A0447",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1987,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Lessini Durello o Durello Lessini DOC (DM 25.06.1987) (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Initially recognised by Ministerial Decree of 25 June 1987 (G.U. 6, 9 January 1988)."
   },
   "governing_body": null,
   "eu_protection_date": "2011-12-12",
@@ -46,12 +56,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -200,13 +207,26 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-12; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The thick-skinned, naturally high-acid Durella grape is documented in the volcanic Monti Lessini hills between Verona and Vicenza since 1290. Recognised by ministerial decree on 25 June 1987 within DOC Lessini e Durello, Lessini Durello became a dedicated sparkling DOC covering both tank-fermented Spumante and bottle-fermented Riserva.",
+  "key_dates": [
+   {
+    "year": 1987,
+    "event": "Lessini e Durello recognised as a DOC (25 June)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Lessini Durello o Durello Lessini DOC (DM 25.06.1987) (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

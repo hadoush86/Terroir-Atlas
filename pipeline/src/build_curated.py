@@ -6624,6 +6624,127 @@ C['fr-ajaccio'] = {
     'producers': NO_TIERS8('Ajaccio'),
 }
 
+# Tier 5, fourth list, group 16 (26 Dec 2026): nine Italian DOC/DOCG appellations
+import t5_italy4 as t5it4
+
+C['it-maremma-toscana'] = {
+    'checked': '2026-12-26', 'wine': 'Maremma Toscana DOC (white, red, rosé, sparkling and sweet)', 'colour': 'White, red, rosé, sparkling and sweet', 'grape': 'Vermentino, Sangiovese, Ciliegiolo',
+    'say': [{'text': 'Maremma Toscana', 'na': 'The checked official source gives no pronunciation for this Italian appellation name.', 'src': [t5it4.MASAF_MAR]}],
+    'taste': {'text': 'Maremma Toscana Bianco is straw yellow with a fine, delicate aroma and a dry or off-dry, harmonious palate; the wider DOC spans crisp coastal Vermentino whites, berry-fruited coastal reds, rosés, sparkling wines and traditional Vin Santo.', 'src': [t5it4.MASAF_MAR]},
+    'style': {'text': 'Broad southern Tuscan coastal DOC covering still Bianco, Rosso and Rosato alongside Spumante, Passito, Vendemmia Tardiva, Novello, Vin Santo and single-varietal bottlings.', 'src': [t5it4.MASAF_MAR]},
+    'grapes': {'text': 'Permits Tuscan and international varietals including Vermentino, Ansonica, Trebbiano, Chardonnay, Sauvignon and Viognier for whites, and Sangiovese, Ciliegiolo, Alicante, Canaiolo, Cabernet Sauvignon, Merlot and Syrah for reds.', 'src': [t5it4.MASAF_MAR]},
+    'levels': {'text': 'Maremma Toscana DOC (elevated from 1995 IGT by Ministerial Decree of 30 September 2011; minimum 10.5% alcohol for Bianco).', 'src': [t5it4.MASAF_MAR]},
+    'area': {'text': 'The entire administrative territory of the Province of Grosseto across coastal and hillside southern Tuscany.', 'src': [t5it4.MASAF_MAR]},
+    'temp': MIX_TEMP5, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Maremma Toscana'), 'age': NO_AGE9('Maremma Toscana'),
+    'food': NA('Not available: the checked MASAF Maremma Toscana DOC regulation names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'it-morellino-di-scansano', 'why': 'Sangiovese-led coastal DOCG nestled inside the Province of Grosseto'}, {'id': 'it-bolgheri', 'why': 'Coastal Tuscan neighbour to the north known for Bordeaux varieties and Vermentino'}, {'id': 'it-montecucco', 'why': 'Inland Grosseto hills neighbour on the slopes of Monte Amiata'}],
+    'producers': NO_TIERS8('Maremma Toscana'),
+}
+C['it-carema'] = {
+    'checked': '2026-12-26', 'wine': 'Carema DOC (mountain Nebbiolo red)', 'colour': 'Red', 'grape': 'Nebbiolo',
+    'say': [{'text': 'Carema', 'na': 'The checked official source gives no pronunciation for this Piedmont village name.', 'src': [t5it4.MASAF_CAR]}],
+    'taste': NA('Not available: the checked MASAF Carema DOC regulation summary does not list detailed aroma descriptors beyond dry Nebbiolo red styles.'),
+    'style': {'text': 'High-altitude, finely structured dry mountain red made from Nebbiolo on terraced Alpine slopes, released as Carema and longer-aged Carema Riserva.', 'src': [t5it4.MASAF_CAR]},
+    'grapes': {'text': 'At least 85% Nebbiolo, with up to 15% other non-aromatic red grape varieties authorised in Piedmont.', 'src': [t5it4.MASAF_CAR]},
+    'levels': {'text': 'Carema DOC (D.P.R. 9 July 1967): Carema and Carema Riserva (minimum 36 months ageing from 1 November after harvest, including at least 12 months in wood; maximum yield 8 t/ha / 5,600 L/ha).', 'src': [t5it4.MASAF_CAR]},
+    'area': {'text': 'Steep glacial-moraine terraces above the Dora Baltea valley at Piedmont’s northern border with Valle d’Aosta, trained on pergolas supported by dry-stone walls and stone pillars (topion).', 'src': [t5it4.MASAF_CAR]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Carema'), 'age': NO_AGE9('Carema'),
+    'food': NA('Not available: the checked MASAF Carema DOC regulation names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'it-gattinara', 'why': 'Northern Piedmont volcanic-soil Nebbiolo DOCG to the east'}, {'id': 'it-lessona', 'why': 'Small Alto Piemonte Nebbiolo DOC on acidic marine sands'}, {'id': 'it-valle-d-aosta', 'why': 'Immediate Alpine neighbour just upstream along the Dora Baltea'}],
+    'producers': NO_TIERS8('Carema'),
+}
+C['it-erbaluce-di-caluso'] = {
+    'checked': '2026-12-26', 'wine': 'Erbaluce di Caluso DOCG (dry white, sparkling and Passito)', 'colour': 'White, sparkling and sweet', 'grape': 'Erbaluce',
+    'say': [{'text': 'Erbaluce di Caluso', 'na': 'The checked official source gives no pronunciation for this Piedmont appellation name.', 'src': [t5it4.MASAF_ERB]}],
+    'taste': NA('Not available: the checked MASAF Erbaluce di Caluso DOCG summary confirms crisp still, sparkling and sweet Passito styles without listing specific aroma notes.'),
+    'style': {'text': 'Three distinct expressions of a single high-acid indigenous Piedmont white grape: dry still Erbaluce di Caluso, sparkling Spumante and traditional dried-grape sweet Caluso Passito.', 'src': [t5it4.MASAF_ERB]},
+    'grapes': {'text': '100% Erbaluce, an indigenous white grape of northern Piedmont.', 'src': [t5it4.MASAF_ERB]},
+    'levels': {'text': 'Erbaluce di Caluso o Caluso DOCG (DOC by D.P.R. 9 July 1967; elevated to DOCG by D.M. 8 October 2010): still dry white, Spumante and Caluso Passito.', 'src': [t5it4.MASAF_ERB]},
+    'area': {'text': 'Glacial moraine hills of the Canavese amphitheatre around Caluso north of Turin in Piedmont.', 'src': [t5it4.MASAF_ERB]},
+    'temp': MIX_TEMP5, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Erbaluce di Caluso'), 'age': NO_AGE9('Erbaluce di Caluso'),
+    'food': NA('Not available: the checked MASAF Erbaluce di Caluso DOCG regulation names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'it-canavese', 'why': 'Surrounding Canavese DOC covering local reds, rosés and whites'}, {'id': 'it-gavi', 'why': 'Southern Piedmont’s benchmark crisp indigenous white DOCG from Cortese'}, {'id': 'it-carema', 'why': 'Northern Canavese Alpine neighbour focused on terraced Nebbiolo'}],
+    'producers': NO_TIERS8('Erbaluce di Caluso'),
+}
+C['it-lessini-durello'] = {
+    'checked': '2026-12-26', 'wine': 'Lessini Durello DOC (volcanic sparkling white)', 'colour': 'Sparkling white', 'grape': 'Durella, Chardonnay, Pinot Nero',
+    'say': [{'text': 'Lessini Durello', 'na': 'The checked official source gives no pronunciation for this Veneto appellation name.', 'src': [t5it4.MASAF_LES]}],
+    'taste': {'text': 'High natural acidity from thick-skinned Durella grapes with crisp, flinty mineral notes linked to volcanic soils and diurnal mountain swings.', 'src': [t5it4.MASAF_LES]},
+    'style': {'text': 'Dedicated Veneto mountain sparkling white DOC made both by tank fermentation (Spumante) and by traditional bottle fermentation with extended lees ageing (Spumante Riserva).', 'src': [t5it4.MASAF_LES]},
+    'grapes': {'text': 'At least 85% Durella (documented in the Lessini hills since 1290), with up to 15% Chardonnay, Garganega, Pinot Bianco and/or Pinot Nero.', 'src': [t5it4.MASAF_LES]},
+    'levels': {'text': 'Lessini Durello o Durello Lessini DOC (first recognised inside DOC Lessini e Durello by D.M. 25 June 1987): Spumante (autoclave/tank method) and Spumante Riserva (Metodo Classico bottle-fermented, minimum 36 months on lees).', 'src': [t5it4.MASAF_LES]},
+    'area': {'text': 'Volcanic slopes of the Monti Lessini hills straddling the provinces of Verona and Vicenza in western Veneto.', 'src': [t5it4.MASAF_LES]},
+    'temp': SPARK_TEMP, 'glass': {'text': 'General guide for sparkling wine: a narrow glass such as a flute, which keeps the bubbles and aromas longer.', 'general': True, 'src': [BIVB_GLASS]}, 'decant': NO_DEC9('Lessini Durello'), 'age': NO_AGE9('Lessini Durello'),
+    'food': NA('Not available: the checked MASAF Lessini Durello DOC regulation names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'it-soave', 'why': 'Adjacent volcanic-soil Verona white DOC led by Garganega'}, {'id': 'it-trento', 'why': 'Alpine Metodo Classico sparkling neighbour to the north'}, {'id': 'it-franciacorta', 'why': 'Lombardy’s bottle-fermented sparkling DOCG to the west'}],
+    'producers': NO_TIERS8('Lessini Durello'),
+}
+C['it-carso'] = {
+    'checked': '2026-12-26', 'wine': 'Carso / Carso-Kras DOC (karst whites and Terrano reds)', 'colour': 'White and red', 'grape': 'Vitovska, Malvasia Istriana, Terrano',
+    'say': [{'text': 'Carso', 'na': 'The checked official source gives no pronunciation for this Friuli-Venezia Giulia appellation name.', 'src': [t5it4.MASAF_KRA]}],
+    'taste': {'text': 'Terrano reds show intense ruby colour with violet reflections, a vinous aroma and a dry palate with lively natural acidity (minimum 6.0 g/L); local Vitovska and Malvasia Istriana lead crisp karst whites.', 'src': [t5it4.MASAF_KRA]},
+    'style': {'text': 'Limestone-karst coastal DOC spanning aromatic and crisp dry whites alongside brisk, high-acid Terrano-led reds.', 'src': [t5it4.MASAF_KRA]},
+    'grapes': {'text': 'Seven permitted white varieties (Vitovska, Malvasia Istriana, Chardonnay, Sauvignon, Pinot Grigio, Glera, Traminer) and five red varieties (Terrano, Refosco dal Peduncolo Rosso, Merlot, Cabernet Franc, Cabernet Sauvignon); varietals require at least 85% and Rosso at least 70% Terrano.', 'src': [t5it4.MASAF_KRA]},
+    'levels': {'text': 'Carso o Carso-Kras DOC (D.P.R. 17 July 1985), including the Carso Classico subzone covering Trieste, Duino-Aurisina, Monrupino and Sgonico.', 'src': [t5it4.MASAF_KRA]},
+    'area': {'text': 'Rocky limestone-karst plateau in the provinces of Trieste and Gorizia (Friuli-Venezia Giulia) bordering Slovenia above the Adriatic.', 'src': [t5it4.MASAF_KRA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Carso'), 'age': NO_AGE9('Carso'),
+    'food': NA('Not available: the checked MASAF Carso DOC regulation names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'it-collio-goriziano', 'why': 'Neighbouring Friulian hillside DOC across the Isonzo plain'}, {'id': 'it-friuli-colli-orientali', 'why': 'Friulian foothills DOC for indigenous whites and Refosco'}, {'id': 'si-kras', 'why': 'Cross-border Slovenian continuation of the same karst plateau and Teran tradition'}],
+    'producers': NO_TIERS8('Carso'),
+}
+C['it-conero'] = {
+    'checked': '2026-12-26', 'wine': 'Cònero DOCG (coastal Montepulciano Riserva)', 'colour': 'Red', 'grape': 'Montepulciano, Sangiovese',
+    'say': [{'text': 'Cònero', 'na': 'The checked official source gives no pronunciation for this Marche headland name.', 'src': [t5it4.MASAF_CON]}],
+    'taste': {'text': 'Ruby red, vinous, dry and full-bodied Montepulciano-based Riserva from calcareous coastal slopes.', 'src': [t5it4.MASAF_CON]},
+    'style': {'text': 'Structured, aged coastal red Riserva — the standalone DOCG top tier carved out above Rosso Conero DOC.', 'src': [t5it4.MASAF_CON]},
+    'grapes': {'text': 'At least 85% Montepulciano, with up to 15% Sangiovese.', 'src': [t5it4.MASAF_CON]},
+    'levels': {'text': 'Cònero DOCG (elevated from Rosso Conero DOC by D.M. 1 September 2004; minimum 12.5% total alcohol, Riserva ageing required).', 'src': [t5it4.MASAF_CON]},
+    'area': {'text': 'White calcareous-marl slopes around the 572 m Monte Conero promontory overlooking the Adriatic in Marche (70% of vineyards at 20–140 m, 80% southwest-facing, ~775 mm annual rainfall).', 'src': [t5it4.MASAF_CON]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Cònero'), 'age': NO_AGE9('Cònero'),
+    'food': NA('Not available: the checked MASAF Cònero DOCG regulation names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'it-rosso-conero', 'why': 'Sister DOC sharing the Monte Conero slopes for younger Montepulciano reds'}, {'id': 'it-verdicchio-dei-castelli-di-jesi', 'why': 'Marche’s flagship inland white DOC just west of Ancona'}, {'id': 'it-montepulciano-d-abruzzo', 'why': 'Adriatic Montepulciano benchmark further south in Abruzzo'}],
+    'producers': NO_TIERS8('Cònero'),
+}
+C['it-cesanese-del-piglio'] = {
+    'checked': '2026-12-26', 'wine': 'Cesanese del Piglio DOCG (Lazio red)', 'colour': 'Red', 'grape': 'Cesanese di Affile, Cesanese Comune',
+    'say': [{'text': 'Cesanese del Piglio', 'na': 'The checked official source gives no pronunciation for this Lazio appellation name.', 'src': [t5it4.MASAF_CES]}],
+    'taste': {'text': 'Ruby red with violet highlights, intense floral, berry and drupe-fruit aromas, and a dry, harmonious, full-bodied palate.', 'src': [t5it4.MASAF_CES]},
+    'style': {'text': 'Lazio’s flagship indigenous dry red DOCG, produced as Cesanese del Piglio (o Piglio), Superiore and aged Superiore Riserva.', 'src': [t5it4.MASAF_CES]},
+    'grapes': {'text': 'At least 90% Cesanese di Affile and/or Cesanese Comune, with up to 10% other authorised Lazio grape varieties.', 'src': [t5it4.MASAF_CES]},
+    'levels': {'text': 'Cesanese del Piglio o Piglio DOCG (DOC by D.P.R. 29 May 1973; elevated to DOCG by D.M. 1 August 2008): base, Superiore and Superiore Riserva (minimum 12.5% alcohol).', 'src': [t5it4.MASAF_CES]},
+    'area': {'text': 'Hillsides around Piglio and neighbouring Frosinone communes southeast of Rome in southern Lazio.', 'src': [t5it4.MASAF_CES]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Cesanese del Piglio'), 'age': NO_AGE9('Cesanese del Piglio'),
+    'food': NA('Not available: the checked MASAF Cesanese del Piglio DOCG regulation names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'it-cesanese-di-affile', 'why': 'Neighbouring hilltop DOC devoted to the same indigenous Cesanese grape'}, {'id': 'it-frascati-superiore', 'why': 'Lazio’s historic volcanic white DOCG closer to Rome'}, {'id': 'it-lazio', 'why': 'Broader regional IGT spanning Lazio’s volcanic and Apennine hills'}],
+    'producers': NO_TIERS8('Cesanese del Piglio'),
+}
+C['it-falanghina-del-sannio'] = {
+    'checked': '2026-12-26', 'wine': 'Falanghina del Sannio DOC (dry white, sparkling and sweet)', 'colour': 'White, sparkling and sweet', 'grape': 'Falanghina',
+    'say': [{'text': 'Falanghina del Sannio', 'na': 'The checked official source gives no pronunciation for this Campania appellation name.', 'src': [t5it4.MASAF_FAL]}],
+    'taste': {'text': 'Straw yellow with fine floral and fruity aromas and a dry, fresh, balanced palate.', 'src': [t5it4.MASAF_FAL]},
+    'style': {'text': 'Dedicated southern Italian white DOC led by crisp dry Falanghina, alongside Spumante, bottle-fermented Spumante Metodo Classico, Vendemmia Tardiva and sweet Passito.', 'src': [t5it4.MASAF_FAL]},
+    'grapes': {'text': 'Falanghina (indigenous Campanian white grape).', 'src': [t5it4.MASAF_FAL]},
+    'levels': {'text': 'Falanghina del Sannio DOC (D.M. 30 September 2011; minimum 11% alcohol, 11.5% for subzones such as Taburno, delimited 1986; Metodo Classico minimum 12 months on lees; Passito minimum 16% potential alcohol).', 'src': [t5it4.MASAF_FAL]},
+    'area': {'text': 'Hills of the Province of Benevento in inland Campania, including historic subzones such as Taburno.', 'src': [t5it4.MASAF_FAL]},
+    'temp': MIX_TEMP5, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Falanghina del Sannio'), 'age': NO_AGE9('Falanghina del Sannio'),
+    'food': NA('Not available: the checked MASAF Falanghina del Sannio DOC regulation names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'it-greco-di-tufo', 'why': 'Campanian inland white DOCG just south in Irpinia'}, {'id': 'it-fiano-di-avellino', 'why': 'Aromatic Campanian white DOCG from neighbouring Avellino hills'}, {'id': 'it-aglianico-del-taburno', 'why': 'Red DOCG sharing the Taburno slopes of Benevento'}],
+    'producers': NO_TIERS8('Falanghina del Sannio'),
+}
+C['it-ciro'] = {
+    'checked': '2026-12-26', 'wine': 'Cirò DOC (Gaglioppo red and rosé; Greco Bianco white)', 'colour': 'Red, rosé and white', 'grape': 'Gaglioppo, Greco Bianco',
+    'say': [{'text': 'Cirò', 'na': 'The checked official source gives no pronunciation for this Calabrian town name.', 'src': [t5it4.MASAF_CIR]}],
+    'taste': NA('Not available: the checked MASAF Cirò DOC regulation summary confirms Gaglioppo red/rosé and Greco Bianco white styles without listing specific aroma descriptors.'),
+    'style': {'text': 'Calabria’s historic Ionian-coast DOC spanning savoury Gaglioppo reds (including Classico, Superiore and Riserva), dry Gaglioppo Rosato and crisp Greco Bianco whites.', 'src': [t5it4.MASAF_CIR]},
+    'grapes': {'text': 'Rosso and Rosato require at least 80% Gaglioppo (with up to 10% combined Barbera, Cabernet Franc, Cabernet Sauvignon, Sangiovese and Merlot); Bianco requires at least 80% Greco Bianco.', 'src': [t5it4.MASAF_CIR]},
+    'levels': {'text': 'Cirò DOC (D.P.R. 2 April 1969): Bianco, Rosato, Rosso, Rosso Classico, Rosso Superiore, Rosso Classico Superiore and Rosso Classico Superiore Riserva (Rosso released from 1 June following harvest).', 'src': [t5it4.MASAF_CIR]},
+    'area': {'text': 'Coastal hills and plains of Cirò, Cirò Marina and adjoining communes in the Province of Crotone on Calabria’s Ionian coast.', 'src': [t5it4.MASAF_CIR]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Cirò'), 'age': NO_AGE9('Cirò'),
+    'food': NA('Not available: the checked MASAF Cirò DOC regulation names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'it-taurasi', 'why': 'Southern Italian age-worthy red DOCG from Campania’s Aglianico'}, {'id': 'it-aglianico-del-vulture', 'why': 'Volcanic southern Italian red from Basilicata’s Monte Vulture'}, {'id': 'it-etna', 'why': 'Volcanic Sicilian DOC with pale-coloured, structured indigenous reds'}],
+    'producers': NO_TIERS8('Cirò'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
