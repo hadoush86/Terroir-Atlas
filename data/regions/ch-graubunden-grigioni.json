@@ -38,11 +38,10 @@
   }
  ],
  "completeness": {
-  "phase": "index",
+  "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "all content groups"
+   "boundary"
   ]
  },
  "location": {
@@ -80,5 +79,58 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Documented viticulture in Graubünden begins in 765, when Bishop Tello of Chur bequeathed a vineyard near Ilanz to Disentis monastery; by 800 church vineyards reached 1,200 m in the Bündner Oberland and Lower Engadine. Schloss Salenegg in Maienfeld has made wine since 1068, a Malans Completer vineyard is recorded in 1321, and until 1600 white grapes such as Elbling prevailed before Pinot Noir became the canton’s flagship.",
+  "key_dates": [
+   {
+    "year": 765,
+    "event": "Bishop Tello of Chur bequeaths a vineyard near Ilanz to Disentis monastery"
+   },
+   {
+    "year": 1068,
+    "event": "Schloss Salenegg in Maienfeld begins producing wine"
+   },
+   {
+    "year": 1321,
+    "event": "First written record of a Completer vineyard in Malans"
+   },
+   {
+    "year": 1582,
+    "event": "Neubruchtorkel wine cellar built in Chur"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.swisswine.com/en/swiss-wine-regions/german-speaking-switzerland-wine-region/graubuenden-en",
+    "title": "Grisons (Graubünden) wine region",
+    "publisher": "Swiss Wine Promotion",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the Swiss Wine Promotion Graubünden regional guide.\n\nJust over 400 ha of vineyards (about 3% of Switzerland’s vineyard area; 72% red, 28% white) line the Rhine Valley from Bonaduz to Fläsch, anchored by the four Bündner Herrschaft villages of Fläsch, Maienfeld, Jenins and Malans plus the Chur Rhine Valley. Sheltered by Alpine peaks on calcareous, chalky soils, the area benefits from warm Föhn winds (“grape cookers”) and wide day–night temperature swings ideal for Pinot Noir (68%, 287 ha), Müller-Thurgau (8%), Chardonnay (6%), Pinot Gris (3%) and the rare native Completer.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.swisswine.com/en/swiss-wine-regions/german-speaking-switzerland-wine-region/graubuenden-en",
+     "title": "Grisons (Graubünden) wine region",
+     "publisher": "Swiss Wine Promotion",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.swisswine.com/en/swiss-wine-regions/german-speaking-switzerland-wine-region",
+     "title": "Wine region of German-speaking Switzerland",
+     "publisher": "Swiss Wine Promotion",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
  }
 }

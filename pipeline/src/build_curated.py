@@ -7231,6 +7231,129 @@ C['br-altos-de-pinto-bandeira'] = {
     'producers': NO_TIERS8('Altos de Pinto Bandeira'),
 }
 
+# ---- Fourth list, Group 21: Final 9 Europe (ta-v10-212, 26 Dec 2026) ----
+import t5_europe4 as t5e4
+
+C['at-thermenregion'] = {
+    'checked': '2026-12-26', 'wine': 'Thermenregion DAC (Zierfandler, Rotgipfler, Pinot Noir and St. Laurent)', 'colour': 'White and red', 'grape': 'Zierfandler, Rotgipfler, Pinot Noir',
+    'say': [{'text': 'Thermenregion', 'na': 'The checked Austrian Wine pages give no pronunciation guide for this German region name.', 'src': [t5e4.AT_TH]}],
+    'taste': {'text': 'Ripe-acidity, medium-bodied dry whites from native Rotgipfler and Zierfandler alongside Pinot Blanc and Chardonnay, plus aromatic, structured Pinot Noir and Sankt Laurent reds; Ortswein also includes sweet Auslese, Beerenauslese and Trockenbeerenauslese.', 'src': [t5e4.AT_TH]},
+    'style': {'text': 'Three-tier Lower Austrian DAC (from the 2023 vintage) spanning dry Gebietswein, dry or noble-sweet Ortswein, and single-vineyard Riedenwein (no rosé or blanc de noirs under the DAC).', 'src': [t5e4.AT_TH, t5e4.AT_TH_DAC]},
+    'grapes': {'text': 'Riedenwein is limited to six varieties—Rotgipfler, Zierfandler, Pinot Blanc, Chardonnay, Pinot Noir and Sankt Laurent; Ortswein adds Pinot Gris and Zweigelt; Gebietswein adds Neuburger, Blauer Portugieser and Gemischter Satz.', 'src': [t5e4.AT_TH, t5e4.AT_TH_DAC]},
+    'levels': {'text': 'Thermenregion DAC (from the 2023 vintage): Gebietswein (dry, ≥12% abv), Ortswein (dry or Auslese/BA/TBA, ≥12% abv, across named municipalities including Gumpoldskirchen, Perchtoldsdorf, Tattendorf, Baden and Bad Vöslau) and Riedenwein (≥12.5% abv, max 6,000 kg/ha or 4,500 l/ha, reds ≤4 g/l sugar).', 'src': [t5e4.AT_TH, t5e4.AT_TH_DAC, t5e4.AT_RIS_TH]},
+    'area': {'text': '1,821 ha (57% white, 43% red) along the Wienerwald foothills south of Vienna past the Anninger ridge to Baden and Wiener Neustadt, on calcareous Vienna Basin marine sediments and Steinfeld gravel in a warm Pannonian climate (1,800 sunshine hours).', 'src': [t5e4.AT_TH]},
+    'temp': AT_TEMP, 'glass': AT_GLASS, 'decant': DE_DECANT('Thermenregion wines'), 'age': NO_AGE9('Thermenregion'),
+    'food': {'text': 'Austrian Wine pairs Thermenregion whites with asparagus, Wiener Schnitzel, Beuscherl, tandoori chicken and glazed pork belly, and Pinot Noir or Sankt Laurent with tender beef and dark-meat poultry such as St Martin’s goose or Peking duck.', 'src': [t5e4.AT_TH]}, 'foods': ['veg', 'poultry', 'pork', 'meat'],
+    'try': [{'id': 'at-wien', 'why': 'Vienna’s vineyards immediately to the north'}, {'id': 'at-carnuntum', 'why': 'Neighbouring Lower Austrian DAC to the east, also combining reds and whites'}, {'id': 'at-leithaberg', 'why': 'Limestone and slate Burgenland DAC across the Vienna Basin'}],
+    'producers': NO_TIERS8('Thermenregion'),
+}
+C['at-weststeiermark'] = {
+    'checked': '2026-12-26', 'wine': 'Weststeiermark DAC Schilcher rosé and crisp Styrian dry whites', 'colour': 'Rosé and white', 'grape': 'Blauer Wildbacher, Sauvignon Blanc, Weißburgunder',
+    'say': [{'text': 'Weststeiermark', 'na': 'The checked Austrian Wine pages give no pronunciation guide for this German region name.', 'src': [t5e4.AT_WS]}],
+    'taste': {'text': 'Schilcher (from Blauer Wildbacher) is a zesty, pink-hued dry rosé marked by red berries from strawberry to raspberry and invigorating acidity; regional whites are fresh, fruity, spicy and mineral.', 'src': [t5e4.AT_WS]},
+    'style': {'text': 'Austria’s traditional “Schilcherland”: hand-harvested dry Weststeiermark DAC rosé (Schilcher) alongside crisp Styrian dry white wines across Gebietswein, Ortswein and Riedenwein tiers.', 'src': [t5e4.AT_WS]},
+    'grapes': {'text': 'Blauer Wildbacher covers 62% of the 655 ha vineyard (406 ha) and makes Schilcher; DAC whites permit Sauvignon Blanc, Weißburgunder, Welschriesling, Morillon (Chardonnay), Grauburgunder, Riesling, Muskateller and Traminer.', 'src': [t5e4.AT_WS]},
+    'levels': {'text': 'Weststeiermark DAC (from the 2018 vintage; hand harvest mandatory, dry ≤4 g/l sugar): Gebietswein (Schilcher Klassik), Ortswein (Ligist, Stainz, Deutschlandsberg, Eibiswald—focused on Schilcher and Sauvignon Blanc), Riedenwein, plus Reserve (released 12 months later for Schilcher, 18 months later for whites).', 'src': [t5e4.AT_WS, t5e4.AT_RIS_WS]},
+    'area': {'text': '655 ha (65% red, 35% white) rising up to 600 m on steep Koralpe and Reinischkogel foothills from Ligist via Stainz and Deutschlandsberg to Eibiswald, on ancient gneiss and mica schist under an Illyrian climate.', 'src': [t5e4.AT_WS]},
+    'temp': AT_TEMP, 'glass': AT_GLASS, 'decant': DE_DECANT('Weststeiermark wines'), 'age': NO_AGE9('Weststeiermark'),
+    'food': {'text': 'Austrian Wine pairs Weststeiermark whites and Schilcher with a cold Buschenschank platter (ham, bacon, cheeses and spreads), Styrian fried chicken, Indian lamb biryani, and sushi with salmon, roe or sardines.', 'src': [t5e4.AT_WS]}, 'foods': ['pork', 'poultry', 'meat', 'seafood', 'cheese'],
+    'try': [{'id': 'at-sudsteiermark', 'why': 'Neighbouring Styrian DAC famous for steep-slope Sauvignon Blanc'}, {'id': 'at-burgenland', 'why': 'Eastern Austrian wine state spanning Lake Neusiedl to Eisenberg'}, {'id': 'si-vipavska-dolina', 'why': 'Cross-border Slovenian cool-fresh white and red valley to the southwest'}],
+    'producers': NO_TIERS8('Weststeiermark'),
+}
+C['ch-graubunden-grigioni'] = {
+    'checked': '2026-12-26', 'wine': 'Graubünden AOC Pinot Noir (Blauburgunder), crisp alpine whites and Completer', 'colour': 'Mostly red; also white', 'grape': 'Pinot Noir, Müller-Thurgau, Chardonnay',
+    'say': [{'text': 'Graubünden / Grigioni', 'na': 'The checked Swiss Wine pages give no pronunciation guide for this bilingual canton name.', 'src': [t5e4.CH_GR]}],
+    'taste': NA('Not available: the checked Swiss Wine Promotion Graubünden guide highlights Pinot Noir, high-acid Completer and pale-red Churer Schiller without giving a unified grape-by-grape tasting profile.'),
+    'style': {'text': 'Alpine Rhine Valley appellation centred on low-yield, sustainably farmed Pinot Noir (72% red plantings), complemented by crisp white wines, high-acid ancient Completer and pale-red Churer Schiller.', 'src': [t5e4.CH_GR]},
+    'grapes': {'text': 'Pinot Noir (Blauburgunder) leads at 68% (287 ha), ahead of Müller-Thurgau / Riesling-Sylvaner (8%, 32 ha), Chardonnay (6%, 27 ha) and Pinot Gris (3%, 11 ha), alongside rare native Completer (documented in Malans since 1321), Merlot, Garanoir and Pinot Blanc.', 'src': [t5e4.CH_GR]},
+    'levels': {'text': 'Cantonal AOC Graubünden / Grigioni (federal Swiss Wine Ordinance RS 916.140 and cantonal AOC register); local specialities include pale-red Churer Schiller (a Pinot Noir–led blend with white grapes) and varietal Completer.', 'src': [t5e4.CH_GR, t5e4.CH_DS]},
+    'area': {'text': 'Just over 400 ha (3% of Swiss vineyards) stretching along the Rhine from Bonaduz to Fläsch—centred on the Bündner Herrschaft villages (Fläsch, Maienfeld, Jenins, Malans) and the Chur Rhine Valley—on calcareous soils warmed by Alpine Föhn winds.', 'src': [t5e4.CH_GR, t5e4.CH_DS]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Graubünden wines'), 'age': NO_AGE9('Graubünden'),
+    'food': {'text': 'Swiss Wine Promotion pairs Bündner Herrschaft Pinot Noir with hearty Graubünden barley soup, and Eastern Swiss Pinot Noir with Bratwurst and Rösti.', 'src': [t5e4.CH_FOOD]}, 'foods': ['pork'],
+    'try': [{'id': 'ch-vaud', 'why': 'Lake Geneva Swiss wine canton famed for terraced Chasselas'}, {'id': 'ch-neuchatel', 'why': 'Three Lakes Swiss canton prized for Pinot Noir and Chasselas'}, {'id': 'ch-valais-wallis', 'why': 'Alpine Rhône valley canton with diverse indigenous Swiss grapes'}],
+    'producers': NO_TIERS8('Graubünden / Grigioni'),
+}
+C['hu-badacsony'] = {
+    'checked': '2026-12-26', 'wine': 'Badacsony PDO volcanic whites (Olaszrizling, Szürkebarát and Kéknyelű)', 'colour': 'Mostly white; also rosé, red and sweet', 'grape': 'Olaszrizling, Szürkebarát (Pinot Gris), Kéknyelű',
+    'say': [{'text': 'Badacsony', 'na': 'The checked Wines of Hungary and eAmbrosia pages give no pronunciation guide for this Hungarian place name.', 'src': [t5e4.BOR_BAD]}],
+    'taste': {'text': 'Predominantly pale-yellow volcanic whites marked by mignonette, floral aromatics and a distinctive salty-mineral basalt finish, with full-bodied richness and rounded, smooth acidity; Kéknyelű adds lively acidity and fragrance.', 'src': [t5e4.EU_BAD, t5e4.BOR_BAD]},
+    'style': {'text': 'Lake Balaton’s flagship volcanic white-wine PDO, producing dry and sweet still whites, single-hill oak-aged whites, late-harvest, ice and shrivelled-grape wines, plus sparkling styles since 2018.', 'src': [t5e4.BOR_BAD, t5e4.BOR_BAD_HU, t5e4.EU_BAD]},
+    'grapes': {'text': '22 varieties are permitted in PDO-HU-A1506, led traditionally by Olaszrizling (Welschriesling), Szürkebarát (Pinot Gris) and indigenous Kéknyelű, alongside Furmint, Rajnai Rizling, Budai Zöld, Rózsakő and Zeusz.', 'src': [t5e4.BOR_BAD, t5e4.EU_BAD]},
+    'levels': {'text': 'Badacsony PDO (EU PDO-HU-A1506, min. 10.6% total alcohol) plus a single-hill tier (szőlőhegynévvel megkülönböztetett bor): white only, 100% grapes from a named volcanic hill (such as Badacsony or Szent György-hegy), max 7.5 t/ha yield, aged ≥9 months including ≥3 months in oak.', 'src': [t5e4.BOR_BAD, t5e4.BOR_BAD_HU, t5e4.EU_BAD]},
+    'area': {'text': 'Volcanic basalt buttes (Badacsony 438 m, Szent György-hegy 415 m, Gulács, Csobánc, Tóti- and Sabar-hegy) on Lake Balaton’s northern shore, sheltered by the Bakony Hills with sub-Mediterranean moderation (600–700 mm rain, >11 °C mean temperature, ~2,000 sunshine hours).', 'src': [t5e4.BOR_BAD]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Badacsony wines'), 'age': NO_AGE9('Badacsony'),
+    'food': NA('Not available: the checked Wines of Hungary Badacsony district guide and eAmbrosia specification name no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'hu-somloi', 'why': 'Neighbouring western Hungarian volcanic hill known for mineral whites'}, {'id': 'hu-tokaj', 'why': 'Hungary’s historic volcanic Furmint and sweet Aszú region'}, {'id': 'hu-eger', 'why': 'Northern Hungarian PDO spanning crisp whites and Bikavér reds'}],
+    'producers': NO_TIERS8('Badacsony'),
+}
+C['si-kras'] = {
+    'checked': '2026-12-26', 'wine': 'Kras PDO (Refošk / Teran reds, Malvazija and Vitovska Grganja whites)', 'colour': 'Red, white and rosé', 'grape': 'Refošk, Malvazija, Vitovska Grganja',
+    'say': [{'text': 'Kras', 'na': 'The checked GOV.SI and eAmbrosia pages give no pronunciation guide for this Slovenian place name.', 'src': [t5e4.EU_KRAS]}],
+    'taste': {'text': 'Whites are balanced, fresh, fruity and easy-drinking; reds achieve high natural extract, deep colour and firm tannic structure suited to oak maturation, led by the Karst’s distinctive Refošk-based Teran PTP style.', 'src': [t5e4.EU_KRAS]},
+    'style': {'text': 'Limestone-plateau PDO of Slovenia’s Primorska region producing varietal and blended dry whites, rosés, structured reds and sparkling wines, renowned locally for Refošk (sold as Teran PTP under its sister PDO).', 'src': [t5e4.EU_KRAS, t5e4.SI_GOV_Q]},
+    'grapes': {'text': '24 permitted varieties in PDO-SI-A0616, centred on red Refošk (plus Merlot, Cabernet Sauvignon, Barbera and Syrah) and whites Malvazija, Vitovska Grganja, Rebula, Chardonnay, Sauvignon and Beli Pinot.', 'src': [t5e4.EU_KRAS]},
+    'levels': {'text': 'Kras ZOP/PDO (EU PDO-SI-A0616; min. 17 g/l sugar-free extract for white/rosé, 20 g/l for red; max 80 hl/ha), sold under Slovenian traditional quality terms (kakovostno / vrhunsko vino ZGP, penina) alongside separately protected Teran PTP.', 'src': [t5e4.EU_KRAS, t5e4.SI_GOV_Q]},
+    'area': {'text': 'Karst limestone plateau (Kraška planota and Vrhe sub-districts) between the Gulf of Trieste, Vipava Valley and Brkini hills at 200–300 m, on porous Cretaceous limestone topped with iron-rich jerina (terra rossa) soil and 1,417–1,638 mm annual rain.', 'src': [t5e4.EU_KRAS]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Kras wines'), 'age': NO_AGE9('Kras'),
+    'food': NA('Not available: the checked GOV.SI and eAmbrosia PDO-SI-A0616 documents name no specific food pairings.'), 'foods': [],
+    'try': [{'id': 'it-carso', 'why': 'Cross-border Italian continuation of the same karst plateau and Terrano/Vitovska tradition'}, {'id': 'si-vipavska-dolina', 'why': 'Adjacent Primorska valley immediately north of the Karst plateau'}, {'id': 'si-goriska-brda', 'why': 'Neighbouring Slovenian Primorska hillside PDO'}],
+    'producers': NO_TIERS8('Kras'),
+}
+C['hr-slavonija'] = {
+    'checked': '2026-12-26', 'wine': 'Slavonija PDO (Graševina dry and late-harvest whites, plus continental reds)', 'colour': 'Mostly white; also red, rosé and sparkling', 'grape': 'Graševina, Riesling, Frankovka',
+    'say': [{'text': 'Slavonija', 'na': 'The checked Croatian Ministry of Agriculture and eAmbrosia pages give no pronunciation guide for this Croatian region name.', 'src': [t5e4.EU_SLAV]}],
+    'taste': {'text': 'Normal-harvest whites are crystal-clear yellow-green to golden yellow with medium-to-high alcohol, moderate acidity, rich extract, discreet-to-pronounced fruity and floral aromas and silicate-soil minerality; predicate late-harvest and ice wines are dense, viscous and honeyed with noble-rot complexity.', 'src': [t5e4.EU_SLAV]},
+    'style': {'text': 'Continental Croatia’s leading white-wine PDO—centred on dry, rich and age-worthy Graševina alongside sweet predicate harvests (izborna berba, ledeno vino), crisp sparkling/semi-sparkling wines and continental reds.', 'src': [t5e4.EU_SLAV, t5e4.HR_MIN]},
+    'grapes': {'text': '42 permitted varieties in PDO-HR-A1660, led by Graševina (Welschriesling), Rajnski Rizling (Riesling), Chardonnay, Pinot Gris, Sauvignon Blanc and Traminac for whites, and Frankovka (Blaufränkisch), Zweigelt, Pinot Noir, Cabernet Sauvignon and Merlot for reds.', 'src': [t5e4.EU_SLAV]},
+    'levels': {'text': 'Slavonija ZOI/PDO (EU PDO-HR-A1660; max 84 hl/ha / 12,000 kg/ha) spans Kvalitetno vino KZP, Vrhunsko vino KZP, predicate sweet grades (from 105° Oe up to 154° Oe dried-berry selection and 127° Oe ice wine), plus sparkling and biser semi-sparkling wines.', 'src': [t5e4.EU_SLAV, t5e4.HR_MIN, t5e4.HR_UPUTA]},
+    'area': {'text': 'Hillsides of Papuk, Krndija, Dilj and eastern Bilogora—including the Požega Valley (Vallis Aurea: Venje, Mitrovac, Kaptol, Kutjevo)—on light, well-drained loess and silicate-rich Pleistocene terraces (1,450–1,550 °C growing-season heat sum, 714–890 mm rain).', 'src': [t5e4.EU_SLAV]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Slavonija wines'), 'age': NO_AGE9('Slavonija'),
+    'food': NA('Not available: the checked Croatian Ministry of Agriculture and eAmbrosia PDO-HR-A1660 texts name no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'hr-hrvatska-istra', 'why': 'Croatia’s Adriatic peninsula PDO led by Malvazija Istarska'}, {'id': 'hr-dingac', 'why': 'Croatia’s historic Dalmatian coastal red PDO on Pelješac'}, {'id': 'hu-villany', 'why': 'Neighbouring southern Hungarian continental PDO just across the Drava'}],
+    'producers': NO_TIERS8('Slavonija'),
+}
+C['gr-rapsani'] = {
+    'checked': '2026-12-26', 'wine': 'PDO Rapsani (dry red Mount Olympus blend)', 'colour': 'Red', 'grape': 'Xinomavro, Krassato, Stavroto',
+    'say': [{'text': 'Rapsani', 'na': 'The checked Wines of Greece pages give no phonetic pronunciation guide for this Greek village name.', 'src': [t5e4.WOG_RAP]}],
+    'taste': {'text': 'Bright deep ruby red with an intense, clean nose of dried fruit, sweet black fruit, spices and leather notes; velvety, full and balanced on the palate with softening Xinomavro tannins, dense Krassato extract and a very long finish.', 'src': [t5e4.EU_RAP, t5e4.WOG_KRA]},
+    'style': {'text': 'Greece’s southernmost Xinomavro PDO: exclusively dry mountain red wine co-blended from three indigenous grapes on the slopes of Mount Olympus.', 'src': [t5e4.WOG_RAP, t5e4.EU_RAP]},
+    'grapes': {'text': 'Exclusively a three-grape blend of Xinomavro (contributing acidity, tannin and aromatics), local Olympian Krassato (colour, richness and alcohol) and Stavroto (Ambelakiotiko), traditionally planted in roughly equal thirds.', 'src': [t5e4.WOG_RAP, t5e4.WOG_KRA, t5e4.EU_RAP]},
+    'levels': {'text': 'PDO Rapsani (established 1971, EU PDO-GR-A0116; dry red ≥11% abv, ≤4 g/l sugar, max 80 hl/ha) plus Selected / Réserve dry red aged at least 2 years.', 'src': [t5e4.WOG_RAP, t5e4.EU_RAP]},
+    'area': {'text': 'Steep mountain slopes on the southeastern foot of Mount Olympus (2,917 m) across Rapsani, Pyrgetos and Ambelakia in Larissa (Thessalia), framing the Pinios River and Vale of Tempe opposite Mount Kissavos.', 'src': [t5e4.WOG_RAP, t5e4.EU_RAP]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Rapsani wines'),
+    'age': {'text': 'Ready on release (at three years or older in some bottlings), and Wines of Greece notes that Rapsani reds can cellar for 10 to 20 years or more.', 'src': [t5e4.WOG_KRA]},
+    'food': {'text': 'Wines of Greece pairs PDO Rapsani with rich meat dishes in hearty sauces or grilled lamb.', 'src': [t5e4.WOG_KRA]}, 'foods': ['meat'],
+    'try': [{'id': 'gr-naousa', 'why': 'Northern Greek benchmark for 100% Xinomavro reds'}, {'id': 'gr-nemea', 'why': 'Peloponnese flagship dry red PDO from Agiorgitiko'}, {'id': 'gr-mantineia', 'why': 'High-altitude Greek mountain PDO focused on crisp Moschofilero'}],
+    'producers': NO_TIERS8('Rapsani'),
+}
+C['ge-khvanchkara'] = {
+    'checked': '2026-12-26', 'wine': 'Khvanchkara (naturally semi-sweet red from Aleksandrouli and Mujuretuli)', 'colour': 'Red', 'grape': 'Aleksandrouli, Mujuretuli',
+    'say': [{'text': 'Khvanchkara', 'na': 'The checked National Wine Agency of Georgia and UK GI specifications give no phonetic pronunciation guide for this Georgian name.', 'src': [t5e4.NWA_KH]}],
+    'taste': {'text': 'Per the official Georgian and UK GI specification: light to dark ruby colour with a harmonised, fine, velvety palate and pleasant natural semi-sweetness reflecting Aleksandrouli and Mujuretuli fruit.', 'src': [t5e4.NWA_KH, t5e4.UKGI_KH]},
+    'style': {'text': 'Georgia’s Appellation of Origin No. 1: a naturally semi-sweet red wine (30–45 g/l residual sugar, ≥11% abv) made by incomplete fermentation on grape skins from late-harvested mountain grapes.', 'src': [t5e4.NWA_KH, t5e4.UKGI_KH]},
+    'grapes': {'text': 'Exclusively indigenous Rachan Aleksandrouli and Mujuretuli grown inside the Khvanchkara micro-zone, harvested at ≥24% sugar in late October (no other varieties permitted; max yield 7 t/ha and 650 l/t).', 'src': [t5e4.NWA_KH, t5e4.UKGI_KH, VRE12]},
+    'levels': {'text': 'Single protected appellation of origin (Sakpatenti AO No. 1, registered 14 July 2005; UK GI from 31 December 2020) with no quality ladder; grape processing and winemaking must occur inside the micro-zone, with release permitted only from 1 January after harvest.', 'src': [t5e4.NWA_KH, t5e4.UKGI_KH]},
+    'area': {'text': 'Sheltered mountain valley along both banks of the River Rioni in Racha’s Ambrolauri district (plus Alpana and Orbeli in Tsageri) at 450–750 m on heat-retaining rocky limestone humus-carbonate and alluvial clay soils.', 'src': [t5e4.NWA_KH, t5e4.UKGI_KH]},
+    'temp': {'text': 'Serve lightly chilled, says Wines of Georgia for sweeter Georgian reds. No exact temperature in degrees is given.', 'src': [STY12]},
+    'glass': RED_GLASS, 'decant': NO_DEC9('Khvanchkara'), 'age': NO_AGE9('Khvanchkara'),
+    'food': NA('Not available: the checked National Wine Agency of Georgia and UK GI Khvanchkara specifications name no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'ge-kindzmarauli', 'why': 'Kakheti’s naturally semi-sweet red appellation made from Saperavi'}, {'id': 'ge-mukuzani', 'why': 'Classic dry Georgian red appellation from Kakheti'}, {'id': 'ge-atenuri', 'why': 'Mountain Kartli appellation in central Georgia'}],
+    'producers': NO_TIERS8('Khvanchkara'),
+}
+C['gb-welsh'] = {
+    'checked': '2026-12-26', 'wine': 'Welsh PDO (aromatic cool-climate still wines and bottle-fermented quality sparkling wine)', 'colour': 'Sparkling, white, rosé and red', 'grape': 'Chardonnay, Pinot Noir, Bacchus',
+    'say': [{'text': 'Welsh', 'na': 'The checked DEFRA / GOV.UK Welsh PDO pages give no pronunciation guide.', 'src': [t5e4.GB_W_REG]}],
+    'taste': {'text': 'Per the DEFRA / EU PDO specification: cool-climate still wines from aromatic varieties marked by pronounced aromatic flavours and crisp, high natural acidity, alongside bottle-fermented quality sparkling wines.', 'src': [t5e4.EU_WEL, t5e4.GB_W_PDO]},
+    'style': {'text': 'Northern-latitude British PDO covering both crisp, high-acid aromatic still wines (white, rosé and red) and traditional-method Welsh Quality Sparkling Wine (≥3.5 bar pressure).', 'src': [t5e4.GB_W_REG, t5e4.GB_W_PDO, t5e4.EU_WEL]},
+    'grapes': {'text': 'Roughly 80 cool-climate varieties are permitted for Welsh still PDO wine (including Bacchus, Solaris, Phoenix, Rondo, Regent and Seyval); Welsh Quality Sparkling Wine is restricted to six classic varieties—Chardonnay, Pinot Noir, Pinot Noir Précoce, Pinot Meunier, Pinot Blanc and Pinot Gris.', 'src': [t5e4.GB_W_PDO, t5e4.EU_WEL]},
+    'levels': {'text': 'Welsh Protected Designation of Origin (EU PDO-GB-A1587 from 29 December 2011; UK GI registered 10 March 2021): covers Welsh Wine (still, ≥8.5% actual abv, ≥4 g/l total acidity) and Welsh Quality Sparkling Wine (second fermentation in bottle, max yield 80 hl/ha).', 'src': [t5e4.GB_W_REG, t5e4.GB_W_PDO, t5e4.GB_QWS, t5e4.EU_WEL]},
+    'area': {'text': 'Wales, with all vineyards situated north of 49.9° N near the climatic limit of viticulture, combining long summer daylight hours, moderate temperatures (few days above 30 °C) and a high diurnal range.', 'src': [t5e4.EU_WEL, t5e4.GB_W_PDO]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Welsh wines'), 'age': NO_AGE9('Welsh'),
+    'food': NA('Not available: the checked DEFRA / GOV.UK Welsh PDO pages and product specification name no specific food pairings.'), 'foods': [],
+    'try': [{'id': 'gb-english', 'why': 'Neighbouring UK PDO covering English sparkling and still wines'}, {'id': 'gb-sussex', 'why': 'Dedicated southern English chalk-slope PDO for sparkling and still wines'}, {'id': 'gb-kent', 'why': 'Southeastern English vineyard county known for traditional-method sparkling wine'}],
+    'producers': NO_TIERS8('Welsh'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))

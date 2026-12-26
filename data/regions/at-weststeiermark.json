@@ -13,8 +13,25 @@
   "register_id": "PDO-AT-A0234",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2018,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.austrianwine.com/our-wine/winegrowing-regions/steiermark/weststeiermark",
+     "title": "Weststeiermark",
+     "publisher": "Austrian Wine Marketing Board",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010440",
+     "title": "DAC-Verordnung „Weststeiermark“ (Gesetzesnummer 20010440, in German)",
+     "publisher": "Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Weststeiermark DAC established from the 2018 vintage (DAC-Verordnung „Weststeiermark“)."
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -46,7 +63,6 @@
    "hierarchy",
    "grape principal/secondary split",
    "ageing and must-weight rules",
-   "soil, history, highlights, food",
    "sommelier layer"
   ]
  },
@@ -254,13 +270,34 @@
      "Gemischter Satz"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The smallest winegrowing region in Styria (Steiermark) has been cultivated since Illyrian, Celtic and Roman times and is known as “Schilcherland” for its crisp, pink-hued Schilcher wine made from native Blauer Wildbacher. Weststeiermark DAC was introduced from the 2018 vintage, making it the only Styrian region permitted to label Schilcher under its regional DAC alongside classic Styrian dry whites.",
+  "key_dates": [
+   {
+    "year": 2018,
+    "event": "Weststeiermark DAC takes effect from the 2018 vintage, protecting Schilcher and regional whites"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.austrianwine.com/our-wine/winegrowing-regions/steiermark/weststeiermark",
+    "title": "Weststeiermark",
+    "publisher": "Austrian Wine Marketing Board",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010440",
+    "title": "DAC-Verordnung „Weststeiermark“ (Gesetzesnummer 20010440, in German)",
+    "publisher": "Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

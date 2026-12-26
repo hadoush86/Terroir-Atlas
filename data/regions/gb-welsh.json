@@ -13,8 +13,18 @@
   "register_id": "PDO-GB-A1587",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2011,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/protected-food-drink-names/welsh",
+     "title": "Welsh: UK protected wine name (PDO)",
+     "publisher": "DEFRA (GOV.UK)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Protected as a Protected Designation of Origin (PDO) in the EU from 29 December 2011 and registered under the UK Geographical Indication scheme on 10 March 2021 (DEFRA / GOV.UK)."
   },
   "governing_body": null,
   "eu_protection_date": "2011-12-29"
@@ -37,7 +47,6 @@
    "hierarchy",
    "grape principal/secondary split",
    "ageing and must-weight rules",
-   "soil, history, highlights, food",
    "sommelier layer"
   ]
  },
@@ -351,10 +360,6 @@
      "Welsh Quality Sparkling Wine"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-29; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [
@@ -369,5 +374,41 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Grown close to the northern viticultural limit above 49.9° N, Welsh wine gained EU Protected Designation of Origin status on 29 December 2011 (PDO-GB-A1587) and was registered under the UK Geographical Indication scheme on 10 March 2021. The PDO covers both aromatic cool-climate still wines from roughly 80 permitted grape varieties and bottle-fermented Welsh Quality Sparkling Wine restricted to six classic varieties.",
+  "key_dates": [
+   {
+    "year": 2011,
+    "event": "Welsh Wine is registered as an EU Protected Designation of Origin (29 December)"
+   },
+   {
+    "year": 2021,
+    "event": "Welsh PDO is registered under the UK Geographical Indication scheme (10 March)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.uk/protected-food-drink-names/welsh",
+    "title": "Welsh: UK protected wine name (PDO)",
+    "publisher": "DEFRA (GOV.UK)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/271312/pfn-welsh-wine-pdo.pdf",
+    "title": "Welsh Wine — Protected Designation of Origin (PDO) specification",
+    "publisher": "DEFRA (GOV.UK)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.gov.uk/government/publications/uk-quality-wine-schemes-guidance-still-wines/uk-quality-wine-schemes-guidance-still-wines",
+    "title": "UK Quality Wine Schemes guidance — still wines",
+    "publisher": "DEFRA (GOV.UK)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

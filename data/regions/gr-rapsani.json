@@ -14,8 +14,18 @@
   "register_id": "PDO-GR-A0116",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1971,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://winesofgreece.org/pdo/pdo-rapsani/",
+     "title": "PDO Rapsani (ΠΟΠ Ραψάνη)",
+     "publisher": "Wines of Greece (National Interprofessional Organization of Vine and Wine, EDOAO)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "PDO Rapsani was established in 1971 (Wines of Greece). The EU register dates its protection from 11 June 1981."
   },
   "governing_body": null,
   "eu_protection_date": "1981-06-11"
@@ -38,7 +48,6 @@
    "hierarchy",
    "grape principal/secondary split",
    "ageing and must-weight rules",
-   "soil, history, highlights, food",
    "sommelier layer"
   ]
  },
@@ -162,13 +171,41 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1981-06-11; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Centred on the village of Rapsani—whose Byzantine predecessor dates to the 10th century AD—and the neighbouring slopes of Pyrgetos and Ambelakia along the lower reaches of Mount Olympus above the Vale of Tempe, Rapsani’s sturdy reds were praised from Byzantine times through the 18th–20th centuries. Established as a Greek PDO in 1971 (EU protection from 11 June 1981), the zone was kept alive solely by Tsantali until 2005, since when additional wineries have joined.",
+  "key_dates": [
+   {
+    "year": 1971,
+    "event": "PDO Rapsani production zone established"
+   },
+   {
+    "year": 1981,
+    "event": "EU wine register dates PDO Rapsani protection from 11 June"
+   },
+   {
+    "year": 2005,
+    "event": "Additional producers begin bottling PDO Rapsani alongside long-time sole producer Tsantali"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://winesofgreece.org/pdo/pdo-rapsani/",
+    "title": "PDO Rapsani (ΠΟΠ Ραψάνη)",
+    "publisher": "Wines of Greece (National Interprofessional Organization of Vine and Wine, EDOAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-GR-A0116 (Rapsani)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

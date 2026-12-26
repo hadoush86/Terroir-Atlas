@@ -13,8 +13,25 @@
   "register_id": "PDO-AT-A0229",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2023,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.austrianwine.com/press-media/news/news-1/article/austrias-thermenregion-finalises-the-dac-implementation-phase",
+     "title": "Austria’s Thermenregion finalises the DAC implementation phase (1 June 2023)",
+     "publisher": "Austrian Wine Marketing Board",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012293",
+     "title": "DAC-Verordnung „Thermenregion“ (Gesetzesnummer 20012293, in German)",
+     "publisher": "Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Thermenregion DAC established from the 2023 vintage (DAC-Verordnung „Thermenregion“), completing Austria’s 18-region DAC system. The EU PDO register dates earlier Thermenregion protection from 15 November 1996."
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -46,7 +63,6 @@
    "hierarchy",
    "grape principal/secondary split",
    "ageing and must-weight rules",
-   "soil, history, highlights, food",
    "sommelier layer"
   ]
  },
@@ -265,13 +281,41 @@
      "Heuriger"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Named for the sulphurous thermal springs of Baden, viticulture south of Vienna reaches back more than 2,000 years to Roman legionnaires at Carnuntum and Vindobona and flourished in the Middle Ages under Cistercian monks from Burgundy—whose Heiligenkreuz Abbey still owns Freigut Thallern. From the 2023 vintage, Thermenregion DAC became the 18th and final Austrian winegrowing region to join the DAC origin system.",
+  "key_dates": [
+   {
+    "year": 2023,
+    "event": "Thermenregion DAC takes effect from the 2023 vintage, completing Austria’s 18 DAC regions"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.austrianwine.com/our-wine/winegrowing-regions/niederoesterreich-lower-austria/thermenregion",
+    "title": "Thermenregion",
+    "publisher": "Austrian Wine Marketing Board",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.austrianwine.com/press-media/news/news-1/article/austrias-thermenregion-finalises-the-dac-implementation-phase",
+    "title": "Austria’s Thermenregion finalises the DAC implementation phase (1 June 2023)",
+    "publisher": "Austrian Wine Marketing Board",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012293",
+    "title": "DAC-Verordnung „Thermenregion“ (Gesetzesnummer 20012293, in German)",
+    "publisher": "Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }
