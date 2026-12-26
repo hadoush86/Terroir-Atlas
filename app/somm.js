@@ -76,9 +76,13 @@ function stepFacts(l) {
   if (l.min_natural_alcohol != null) out.push(['Grapes must reach', `${l.min_natural_alcohol}% potential alcohol`]);
   if (l.min_must_weight) out.push(['Must weight', `≥ ${l.min_must_weight.value} ${l.min_must_weight.unit}`]);
   if (l.min_total_alcohol != null) out.push(['Wine at least', `${l.min_total_alcohol}% alcohol${l.alcohol_by_mass ? ' by mass, as the specification states it' : ''}`]);
-  if (l.min_ageing_months != null) out.push(['Ageing', `at least ${months(l.min_ageing_months)}`]);
-  if (l.wood_months != null) out.push(['In wood', `at least ${months(l.wood_months)}`]);
-  if (l.bottle_months != null) out.push(['In bottle', `at least ${months(l.bottle_months)}`]);
+  if (l.min_ageing_months != null && l.bottle_months === l.min_ageing_months && l.wood_months == null) {
+    out.push(['Ageing in bottle', `at least ${months(l.min_ageing_months)}`]);
+  } else {
+    if (l.min_ageing_months != null) out.push(['Ageing', `at least ${months(l.min_ageing_months)}`]);
+    if (l.wood_months != null) out.push(['In wood', `at least ${months(l.wood_months)}`]);
+    if (l.bottle_months != null) out.push(['In bottle', `at least ${months(l.bottle_months)}`]);
+  }
   if (l.counted_from) out.push(['Counted from', l.counted_from]);
   if (l.release) out.push(['Release', l.release]);
   return out;

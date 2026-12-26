@@ -328,7 +328,8 @@ C['es-rioja'] = {
     'taste': {'text': 'A Crianza balances the fruit with the aromas the oak cask gives; a Reserva adds the aromas of age, such as tobacco, leather and truffle.', 'src': [RJ_CR]},
     'style': {'text': 'Reds are often blends, but single-plot and single-variety wines are made too; a red may include up to 15 % white grapes. Lighter, fruitier young reds are fermented with whole grapes; fuller reds meant to age are destemmed and aged in oak.', 'src': [RJ_RED]},
     'grapes': {'text': '14 grape varieties are allowed. Tempranillo covers most of the vineyard; with it Garnacha (freshness), Graciano (aroma, colour, acidity), Mazuelo (tannin, acidity, stable colour) and Maturana Tinta. Viura has been the main white grape since the 1970s.', 'src': [RJ_GRAPES]},
-    'age': {'text': 'By the rules, as the Consejo explains them: Crianza at least 2 years, 1 of them in 225-litre oak casks; Reserva 3 years, at least 1 in oak and 6 months in bottle; Gran Reserva 5 years, 2 in oak and 2 in bottle. A Crianza is best in its first few years; a Reserva is ready to drink but can be kept a few years.', 'src': [RJ_CLASS, RJ_CR]},
+    'age': {'text': 'A Crianza is best in its first few years; a Reserva is ready to drink but can be kept a few years.', 'src': [RJ_CR]},
+    'oak': {'text': 'Ageing before sale, by the rules: Crianza at least 2 years, 1 of them in 225-litre oak casks; Reserva 3 years, at least 1 in oak and 6 months in bottle; Gran Reserva 5 years, 2 in oak and 2 in bottle.', 'src': [RJ_CLASS]},
     'area': {'text': 'More than 66,000 ha along 100 km of the Ebro valley, up to 40 km wide, with vineyards up to about 900 m. Two climates meet here, Atlantic and Mediterranean. Three zones (Rioja Alta, Rioja Alavesa, Rioja Oriental) and 144 municipalities in La Rioja, the Basque Country and Navarre.', 'src': [RJ_AREAS, RJ_CLASS]},
     'food': {'text': 'Crianza for everyday food: pasta, grilled meats, soft cheeses, barbecues. Reserva for more elaborate dishes and red meat.', 'src': [RJ_CR]},
     'foods': ['meat', 'pasta', 'cheese'],
@@ -347,7 +348,7 @@ C['it-chianti-classico'] = {
     'say': [{'text': 'Chianti', 'ipa': '/kiˈɑnti/', 'easy': 'kee-AHN-tee', 'src': [WIKT('Chianti')]}],
     'taste': {'text': 'Vibrant ruby, deepening with age, with a scent of violets; dry, balanced and slightly tannic. The everyday wine (Annata) is fruity, fine and easy to drink; the Riserva adds oak that supports the wine without taking over; the Gran Selezione is fruity, spicy and enveloping.', 'src': [VT_CC, CC_TYPES]},
     'style': {'text': 'At least 80 % Sangiovese, up to 20 % other red grapes: local ones such as Canaiolo Nero and Colorino, or international ones such as Cabernet Sauvignon and Merlot. Pure Sangiovese is allowed. Every bottle carries the Black Rooster mark.', 'src': [CC_CHAR]},
-    'age': {'text': 'By the rules: at least 12 months for the Annata, 24 months for the Riserva and 30 months for the Gran Selezione (since 2014, only from the estate’s own grapes and at least 90 % Sangiovese).', 'src': [CC_TYPES]},
+    'oak': {'text': 'Minimum ageing before release, by the rules: 12 months for Annata, 24 months for Riserva and 30 months for Gran Selezione (since 2014, estate-grown grapes only and at least 90 % Sangiovese).', 'src': [CC_TYPES]},
     'area': {'text': '71,800 ha between Florence and Siena: all of Castellina, Gaiole, Greve and Radda in Chianti, and parts of Barberino Tavarnelle, Castelnuovo Berardenga, Poggibonsi and San Casciano Val di Pesa.', 'src': [CC_ZONE]},
     'food': {'text': 'The classics of Tuscan cooking, starting with Florentine steak or rib-eye; oven-baked pigeon also works; in general, red meat.', 'src': [VT_CC]},
     'foods': ['meat', 'poultry'],
@@ -1160,7 +1161,11 @@ VW7 = lambda path, title: S5(f'https://www.vinea-wachau.at/{path}', title, 'Vine
 KT7 = lambda path, title: S5(f'https://www.weinkultur-kamptal.at/der-wein-im-kamptal/{path}', title, 'Weinkultur Kamptal')
 WB7 = lambda path, title: S5(f'https://www.weinburgenland.at/{path}/', title, 'Wein Burgenland')
 AT_TEMP = {**DE_MIX_TEMP, 'general': True}
-AT_GLASS = {**DE_MIX_GLASS, 'general': True}
+AT_GLASS = {
+    'text': 'General guide, not a local rule: a fairly small, tulip-shaped glass for dry whites; a round, wide-bowled glass for fuller reds. Fill it no further than its widest point.',
+    'src': [D_GLASS],
+    'general': True,
+}
 AT_TIERS = lambda name, extra='': {'tiers': [], 'note': f'Tiers not given: no official ranking of {name} estates exists.{extra} Any names under “Producers to know” are unranked.'}
 
 C['at-wachau'] = {
@@ -5584,6 +5589,49 @@ C['hr-dingac'] = {
 # Polish pass P4: official or labelled general rows. Always last, so that a rebuild never brings an older row back.
 import p4_gaps
 p4_gaps.apply(C)
+
+# Audit P1: backfill Goes-with filter tags where food.text already names dishes matching FOOD_TAGS,
+# and mark sponsored, editorial, or single-producer serving/food/style rows with general: True.
+_BACKFILL_FOODS = {
+    'ca-annapolis-valley': ['seafood', 'veg', 'cheese'],
+    'es-cava': ['veg', 'seafood'],
+    'es-conca-de-barbera': ['seafood', 'meat'],
+    'es-getariako-txakolina': ['seafood'],
+    'es-montsant': ['veg'],
+    'es-rueda': ['seafood', 'cheese', 'poultry'],
+    'es-valdeorras': ['seafood', 'cheese'],
+    'ge-atenuri': ['seafood', 'veg'],
+    'ge-kakheti-kakhuri': ['poultry', 'veg', 'cheese', 'pork', 'meat'],
+    'hu-eger': ['meat', 'poultry'],
+    'hu-tokaj': ['cheese', 'poultry', 'seafood', 'pork'],
+    'hu-villany': ['meat', 'pasta'],
+    'it-gavi': ['seafood', 'poultry', 'veg', 'pasta'],
+    'it-montefalco': ['pasta', 'meat', 'cheese', 'seafood', 'poultry', 'pork'],
+    'jp-hokkaido': ['cheese'],
+    'jp-nagano-wine': ['poultry', 'pasta', 'seafood', 'meat'],
+}
+_ED_DOMAINS = ('decanter.com', 'winefolly.com', 'matchingfoodandwine.com', 'worldoffinewine.com', 'wineanorak.com', 'jancisrobinson.com')
+for _rid, _tags in _BACKFILL_FOODS.items():
+    if _rid in C and not C[_rid].get('foods'):
+        C[_rid]['foods'] = list(_tags)
+for _rid, _c in C.items():
+    for _fld in ('temp', 'glass', 'decant', 'age', 'food', 'taste', 'style', 'grapes', 'area'):
+        _v = _c.get(_fld)
+        if not isinstance(_v, dict) or _v.get('na') or not _v.get('text'):
+            continue
+        _srcs = _v.get('src') or []
+        if not _srcs:
+            continue
+        _has_sponsored = any('/sponsored/' in (s.get('url') or '').lower() or 'with texas hill country' in (s.get('publisher') or '').lower() for s in _srcs)
+        _has_editorial = any(any(d in (s.get('url') or '').lower() for d in _ED_DOMAINS) for s in _srcs)
+        _all_producer = all(re.search(r'\(producer\b|producer\)', s.get('publisher') or '', re.I) for s in _srcs)
+        if _has_sponsored:
+            for _s in _srcs:
+                if '/sponsored/' in (_s.get('url') or '').lower() and 'sponsored' not in (_s.get('title') or '').lower():
+                    _s['title'] = f"{_s['title']} (sponsored feature)"
+            _v['general'] = True
+        elif _fld in ('temp', 'glass', 'decant', 'age', 'food') and (_has_editorial or _all_producer):
+            _v['general'] = True
 
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)

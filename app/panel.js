@@ -529,11 +529,13 @@ function ruleUpdates(r) {
     ${srcList(u.flatMap(x => x.sources).filter((s, i, a) => a.findIndex(y => y.url === s.url) === i))}`;
 }
 
-function rulesDetailBlock(r) {
+function rulesDetailBlock(r, sd) {
   const ru = r.styles?.rules, sm = r.sommelier, ot = r.official_texts;
   const out = [];
-  if (ru && (ru.must_weight || ru.ageing || ru.enrichment || ru.note)) out.push(`<h3>Rules in detail</h3>
-      ${ru.must_weight ? `<dl>${ru.must_weight.map(m => `<dt>${esc(m.term)}</dt><dd>≥ ${m.value}${m.unit === 'Oechsle' || m.unit === 'KMW' || m.unit === 'Baume' ? '° ' : ' '}${esc(m.unit)}</dd>`).join('')}</dl>` : ''}
+  const hasLadderMust = !!sd?.ladder?.some(l => l.min_must_weight);
+  const showMust = ru?.must_weight && !hasLadderMust;
+  if (ru && (showMust || ru.ageing || ru.enrichment || ru.note)) out.push(`<h3>Rules in detail</h3>
+      ${showMust ? `<dl>${ru.must_weight.map(m => `<dt>${esc(m.term)}</dt><dd>≥ ${m.value}${m.unit === 'Oechsle' || m.unit === 'KMW' || m.unit === 'Baume' ? '° ' : ' '}${esc(m.unit)}</dd>`).join('')}</dl>` : ''}
       ${ru.ageing ? `<dl>${ru.ageing.map(m => `<dt>${esc(m.term)}</dt><dd>${esc(m.rule)}</dd>`).join('')}</dl>` : ''}
       ${[['enrichment', 'Enrichment'], ['sweetening', 'Sweetening'], ['prohibited_for_praedikat', 'Not allowed for Prädikatswein'],
          ['blending', 'Blending'], ['min_alcohol_detail', 'Minimum alcohol'], ['harvest', 'Harvest'],
@@ -619,7 +621,8 @@ export function listCaption(pr, dates) {
   const m = (pr.selection_note || '').match(std), own = m ? pr.selection_note.slice(m[0].length) : pr.selection_note || '';
   const years = pr.list.map(p => dates?.[p.source?.url]), known = [...new Set(years.filter(Boolean))].sort();
   const from = !known.length ? 'no year noted' : `from ${known.length > 1 ? `${known.slice(0, -1).join(', ')} and ${known.at(-1)}` : known[0]}${years.every(Boolean) ? '' : ', no year noted for the rest'}`;
-  const told = !dates || /\b20\d\d\b|carries no date/.test(own); // the note gives the year itself, or the years did not load
+  const ownNoAccess = own.replace(/\((?:read|checked)[^)]*\b20\d\d\b[^)]*\)|\b(?:read|checked)\s+(?:on\s+|in\s+)?[^.,;]*\b20\d\d\b/gi, '');
+  const told = !dates || /\b20\d\d\b|carries no date/.test(ownNoAccess); // the note gives the publication year itself, or the years did not load
   const plain = /not a ranking|order of quality/.test(own);
   if (m || !own) return `As given by the ${m?.[1] || ''}source under each name${told ? '' : `, ${from}`}. ${own ? own.trim() + ' ' : ''}A selection, not a complete ranking.`;
   return `${own.trim()}${told ? '' : ` Year of the list: ${known.length ? from.replace(/^from /, '') : 'not noted'}.`}${plain ? '' : ' Not a complete ranking.'}`;
@@ -633,16 +636,18 @@ function styleLine(x, gn) {
     ${x.grapes_rule ? `<br><span class="wine-grapes">${esc(x.grapes_rule)}</span>` : grapes ? `<br><span class="wine-grapes">${grapes}</span>` : ''}
     ${plainNote(x.note) ? `<br><span class="src">${escN(x.note)}</span>` : ''}</li>`;
 }
-function producerCard(p) {
+function producerCard(p, dates) {
   const host = p.website ? (() => { try { return new URL(p.website).hostname.replace(/^www\./, ''); } catch { return null; } })() : null;
   const ph = p.photo;
   const pic = ph ? `<img src="${esc(ph.src)}" width="${ph.w || 120}" height="${ph.h || 90}" loading="lazy" decoding="async" referrerpolicy="no-referrer"
       alt="${esc(ph.alt || 'Photo of ' + p.name)}" onerror="this.closest('.prod-pic').hidden=true">` : '';
+  const pubYear = p.source ? (dates?.[p.source.url] || p.source.year || '') : '';
+  const srcMeta = p.source ? [pubYear ? `published ${pubYear}` : 'no publication year noted', p.source.accessed ? `checked ${p.source.accessed}` : ''].filter(Boolean).join(', ') : '';
   return `<li class="producer">${ph ? `<figure class="prod-pic">${pic}<figcaption>${ph.author ? `${esc(ph.author)} · ` : ''}
         ${ph.licence_url ? `<a href="${esc(ph.licence_url)}" rel="license noopener" target="_blank">${esc(ph.licence)}</a>` : esc(ph.licence)} ·
         <a href="${esc(ph.source_url)}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>` : ''}
     <b>${esc(p.name)}</b>${host ? ` · <a class="prod-site" href="${esc(p.website)}" target="_blank" rel="noopener">${esc(host)}</a>` : ''}
-    ${p.source ? `<br><span class="src">Listed by <a href="${esc(p.source.url)}" target="_blank" rel="noopener">${esc(p.source.publisher || p.source.title)}</a>${p.source.accessed ? `, checked ${esc(p.source.accessed)}` : ''}</span>` : ''}</li>`;
+    ${p.source ? `<br><span class="src">Listed by <a href="${esc(p.source.url)}" target="_blank" rel="noopener">${esc(p.source.publisher || p.source.title)}</a>${srcMeta ? ` (${esc(srcMeta)})` : ''}</span>` : ''}</li>`;
 }
 function winesBlock(w, gn, r, t, heading = 'h3') {
   if (!w) return `<p class="note na">Not available: ${t ? 'the rules for this area do not define wine styles, and the atlas has no official or reviewed source naming its producers. What is planted is shown under Grapes and planting.' : 'no official or reviewed source describing wine styles and producers has been added for this area yet.'}</p>`;
@@ -659,7 +664,7 @@ function winesBlock(w, gn, r, t, heading = 'h3') {
   } else if (st?.note) out.push(`<${heading}>Wines of this appellation</${heading}><p class="note">${escN(st.note)}${t ? ' What is planted is shown under Grapes and planting.' : ''}</p>${srcList(st.sources)}`);
   if (pr?.list?.length) {
     out.push(`<${heading}>Producers to know (${pr.list.length})</${heading}><p class="note list-from">${escN(listCaption(pr, w.listDates))}</p>
-      <ul class="list producers">${pr.list.map(producerCard).join('')}</ul>
+      <ul class="list producers">${pr.list.map(p => producerCard(p, w.listDates)).join('')}</ul>
       ${pr.note ? `<p class="note">${escN(pr.note)}</p>` : ''}`);
   } else if (pr?.note) out.push(`<${heading}>Producers to know</${heading}><p class="note">${escN(pr.note)}</p>`);
   return out.join('');
@@ -752,11 +757,19 @@ export async function regionSheet(id, meta) {
     if (rows) expTasteParts.push(`<p class="typ-label"><span class="typ">${legal ? 'Official rules' : 'Typical, not a rule'}</span></p><dl class="cu">${rows}</dl>`);
   }
   if (!cu?.taste && sd?.summary) expTasteParts.push(`<p>${esc(sd.summary)}</p>${srcList([{ ...sd.source, tier: 'official' }])}`);
+  let hasSommTaste = false;
   if (sm?.tasting) {
     const tt = sm.tasting, nose = [...(tt.nose?.primary || []), ...(tt.nose?.tertiary || [])];
-    if (nose.length || tt.quality_readiness) expTasteParts.push(`<h3>Typical wine (official description)</h3>${nose.length ? `<p>${nose.map(esc).join('; ')}.</p>` : ''}${tt.quality_readiness ? `<p>${esc(tt.quality_readiness)}</p>` : ''}`);
+    if (nose.length || tt.quality_readiness) {
+      hasSommTaste = true;
+      expTasteParts.push(`<h3>Official tasting profile</h3>${nose.length ? `<p>${nose.map(esc).join('; ')}.</p>` : ''}${tt.quality_readiness ? `<p>${esc(tt.quality_readiness)}</p>` : ''}`);
+    }
   }
-  if (ot?.wine) expTasteParts.push(`<h3>The wine${isOfficial(ot.wine) ? ' (official description)' : ''}</h3>${officialText(ot.wine)}`);
+  if (ot?.wine) {
+    expTasteParts.push(hasSommTaste
+      ? `<details class="fold"><summary>The wine (full official specification text)</summary>${officialText(ot.wine)}</details>`
+      : `<h3>The wine${isOfficial(ot.wine) ? ' (official description)' : ''}</h3>${officialText(ot.wine)}`);
+  }
   const expTaste = expTasteParts.join('') || '<p class="note na">Not available: no tasting description from an official or regional wine body has been added for this area yet.</p>';
 
   // ---- Serving
@@ -780,7 +793,7 @@ export async function regionSheet(id, meta) {
 
   // ---- Food pairings
   const begFood = cu?.food?.text && !cu.food.na
-    ? `<p class="typ-label"><span class="typ">Typical, not a rule</span></p><p>${esc(cu.food.text)}</p><p class="cu-src">Source: ${srcMini(cu.food.src)}</p>`
+    ? `<p class="typ-label"><span class="typ">${cu.food.general ? 'General food guide' : 'Typical, not a rule'}</span></p><p>${esc(cu.food.text)}</p><p class="cu-src">Source: ${srcMini(cu.food.src)}</p>`
     : sd?.pairings?.length ? `<p class="typ-label"><span class="typ">Official</span> Food pairings named in the area’s official specification.</p><ul class="list">${sd.pairings.map(p => `<li>${esc(p.dish)}</li>`).join('')}</ul>${srcList([{ ...sd.source, tier: 'official' }])}`
     : cu?.food?.na ? `<p class="note gap-honest">Not available — ${esc(cu.food.na.replace(/^Not available\s*[:—–-]\s*/i, ''))}${cu.food.src?.length ? ` <span class="cu-src">Checked: ${srcMini(cu.food.src)}</span>` : ''}</p>` : '';
   const expFoodParts = [];
@@ -820,7 +833,7 @@ export async function regionSheet(id, meta) {
   if (t) gpParts.push(typicalBlock(t, 'h3'));
   const expGrapes = gpParts.join('') || `<p class="note na">Not available: ${esc(r.gaps?.items?.find(x => x.what === 'Grape varieties')?.why || 'no permitted-variety list or vineyard planting breakdown has been added for this area yet.')}</p>`;
 
-  const legalParts = [ruleUpdates(r), keyRules(r, 'h3'), rulesDetailBlock(r), sommBlock(sd, r, gn, { heading: 'h3' })].filter(Boolean);
+  const legalParts = [ruleUpdates(r), keyRules(r, 'h3'), rulesDetailBlock(r, sd), sommBlock(sd, r, gn, { heading: 'h3' })].filter(Boolean);
   const expLegal = legalParts.join('') || (cl.status === 'none_found' ? '<p class="note na">Not available: no wine rules for this area were found in the checked sources.</p>' : cl.status === 'unregulated' ? '<p class="note na">Not available: no wine law sets rules for this area, so there are no limits on yield, alcohol or ageing to show.</p>' : '<p class="note na">Not available: this area’s official register entry sets geographic boundaries without published yield, alcohol or ageing rules (common in New World AVAs and GIs). Checked: official national register.</p>');
 
   const ctsParts = [memberBlocks(id, meta, 'h3'), geoSoilClimateBlocks(r), vb].filter(Boolean);
@@ -1205,7 +1218,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-195';
+export const APP_VERSION = 'ta-v10-196';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

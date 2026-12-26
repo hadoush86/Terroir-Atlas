@@ -200,6 +200,29 @@ def main():
             labels.append({"type": "Feature", "properties": lp,
                            "geometry": {"type": "Point", "coordinates": [round(r["xy"][0], 5), round(r["xy"][1], 5)]}})
 
+    # Spread overlapping pin coordinates (same 4-decimal point) on a tight golden-angle spiral so labels
+    # and pins never stack invisibly on top of each other; the highest-priority region stays at its exact centroid.
+    import math
+    rank_by = {r["id"]: (r.get("rk") is None, r.get("rk") or 999999, r["id"]) for r in regions}
+    by_xy = {}
+    for feat in labels:
+        lon, lat = feat["geometry"]["coordinates"]
+        by_xy.setdefault((round(lon, 4), round(lat, 4)), []).append(feat)
+    golden = math.pi * (3.0 - math.sqrt(5.0))
+    for grp in by_xy.values():
+        if len(grp) <= 1:
+            continue
+        grp.sort(key=lambda f: rank_by.get(f["properties"]["id"], (True, 999999, f["properties"]["id"])))
+        base_lon, base_lat = grp[0]["geometry"]["coordinates"]
+        cos_lat = max(0.2, math.cos(math.radians(base_lat)))
+        for idx, feat in enumerate(grp[1:], start=1):
+            rad = 0.0025 * math.sqrt(idx)
+            ang = idx * golden
+            feat["geometry"]["coordinates"] = [
+                round(base_lon + (rad * math.cos(ang)) / cos_lat, 5),
+                round(base_lat + rad * math.sin(ang), 5),
+            ]
+
     def dump(name, feats):
         p = OUT / name
         p.write_text(json.dumps({"type": "FeatureCollection", "features": feats}, ensure_ascii=False, separators=(",", ":")))
