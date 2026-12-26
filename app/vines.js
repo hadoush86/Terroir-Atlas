@@ -866,14 +866,15 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
     fallenData.push({ x: fx, y: soilY(fx, fz, slopeDeg) + 0.016 + lr() * 0.008, z: fz, yaw: lr() * Math.PI * 2, scale: 0.15 + lr() * 0.09, thresh: lr(), seed: lr() * 1e8 });
   }
 
-  // Instanced meshes for hero row botanical elements
+  // Instanced meshes for hero row botanical elements (share one material across plain instanced organs to cut PBR shader programs)
+  const organMat = new THREE.MeshStandardMaterial({ roughness: 0.80 });
   const segGeo = new THREE.CylinderGeometry(1, 1.12, 1, 3, 1, true);
   segGeo.translate(0, 0.5, 0);
-  const segMesh = new THREE.InstancedMesh(segGeo, new THREE.MeshStandardMaterial({ roughness: 0.80 }), shoots.length * NODES);
+  const segMesh = new THREE.InstancedMesh(segGeo, organMat, shoots.length * NODES);
   segMesh.name = 'shoots';
 
   const budGeo = new THREE.SphereGeometry(1, 5, 3);
-  const budMesh = new THREE.InstancedMesh(budGeo, new THREE.MeshStandardMaterial({ roughness: 0.82 }), budAnchors.length);
+  const budMesh = new THREE.InstancedMesh(budGeo, organMat, budAnchors.length);
   budMesh.name = 'buds';
 
   const leafGeo = buildGrapeLeaf3D();
@@ -893,18 +894,18 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
 
   const tendrilGeo = buildTendrilGeometry();
   const maxTendrils = shoots.filter(s => !s.isLateral).length;
-  const tendrilMesh = new THREE.InstancedMesh(tendrilGeo, new THREE.MeshStandardMaterial({ roughness: 0.78 }), maxTendrils);
+  const tendrilMesh = new THREE.InstancedMesh(tendrilGeo, organMat, maxTendrils);
   tendrilMesh.name = 'tendrils';
 
   const fruitingShoots = shoots.filter(s => s.fruit);
   const numClusters = fruitingShoots.length; // 1 prominent, well-exposed cluster per fruiting shoot (42 clusters)
   const pedGeo = new THREE.CylinderGeometry(0.0028, 0.0042, 0.11, 4, 1, true);
   pedGeo.translate(0, -0.055, 0);
-  const pedMesh = new THREE.InstancedMesh(pedGeo, new THREE.MeshStandardMaterial({ roughness: 0.78 }), numClusters);
+  const pedMesh = new THREE.InstancedMesh(pedGeo, organMat, numClusters);
   pedMesh.name = 'peduncles';
 
   const floretGeo = new THREE.SphereGeometry(1, 4, 2);
-  const floretMesh = new THREE.InstancedMesh(floretGeo, new THREE.MeshStandardMaterial({ roughness: 0.70 }), numClusters * FLORETS_PER_PANICLE);
+  const floretMesh = new THREE.InstancedMesh(floretGeo, organMat, numClusters * FLORETS_PER_PANICLE);
   floretMesh.name = 'florets';
 
   const berryGeo = new THREE.SphereGeometry(1, 8, 4); // 48 tris/berry: smooth circular grape silhouette
@@ -1039,9 +1040,7 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
   const PART = { leaf: 0.125, berry: 0.375, wood: 0.625 };
   const glowTex = new THREE.DataTexture(new Uint8Array(16), 4, 1);
   glowTex.colorSpace = THREE.SRGBColorSpace;
-  const roughTex = new THREE.DataTexture(new Uint8Array([0, 158, 0, 255, 0, 87, 0, 255, 0, 222, 0, 255, 0, 222, 0, 255]), 4, 1);
-  roughTex.needsUpdate = true;
-  const vineMat = new THREE.MeshStandardMaterial({ vertexColors: true, side: THREE.DoubleSide, roughness: 1, metalness: 0, roughnessMap: roughTex, emissive: 0xffffff, emissiveIntensity: 0.34, emissiveMap: glowTex });
+  const vineMat = new THREE.MeshStandardMaterial({ vertexColors: true, side: THREE.DoubleSide, roughness: 0.68, metalness: 0, emissive: 0xffffff, emissiveIntensity: 0.34, emissiveMap: glowTex });
 
   const strip = buildShootStrip(), bead = buildBead(true), dot = buildBead(false);
   const midLeaf = buildGrapeLeaf3D('mid'), farLeaf = buildGrapeLeaf3D('far');
@@ -1460,7 +1459,7 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
   function dispose() {
     groundTex?.dispose?.();
     shadowTex?.dispose?.();
-    glowTex.dispose(); roughTex.dispose();
+    glowTex.dispose();
     const seenGeos = new Set();
     const seenMats = new Set();
     scene.traverse(obj => {

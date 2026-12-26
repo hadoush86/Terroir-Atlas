@@ -503,11 +503,15 @@ for (const [vp, w, h, top, bottom] of VIEWPORTS) {
     sv.setSolo(false);
     sv.dispose();
   }
-  // ta-v10-190: WebGL stability order — rest hidden map BEFORE allocating Three.js context, guard detached canvas contextlost, pause MapLibre terrain while resting
+  // ta-v10-191: WebGL & map stability — rest hidden map BEFORE makeRenderer(), keep MapLibre terrain intact during rest(), unhide #map before ensureAlive(), guard detached canvas & region map flights
   const enterBody = mainJs.slice(mainJs.indexOf('async function enterStudy('), mainJs.indexOf('async function exitStudy()'));
+  const exitBody = mainJs.slice(mainJs.indexOf('async function exitStudy()'), mainJs.indexOf('async function memberGeom('));
+  const restBody = mapJs.slice(mapJs.indexOf('export function rest('), mapJs.indexOf('let photosOn'));
   ok(enterBody.indexOf('M.rest(true)') > -1 && enterBody.indexOf('M.rest(true)') < enterBody.indexOf('makeRenderer('), 'enterStudy() must rest MapLibre BEFORE makeRenderer()');
   ok(mainJs.includes('if (cv !== canvas || state.disposingGL || !state.study) return;'), 'bindContextEvents() must ignore stale contextlost events from detached canvases');
-  ok(/const light = saver \|\| resting;[\s\S]*map\.setTerrain\(light \? null/.test(mapJs), 'map.js applySaver() must pause MapLibre 3D terrain while resting behind 3D study');
+  ok(restBody.includes('map.remove?.()') && !restBody.includes('setPixelRatio') && !restBody.includes('setTerrain('), 'map.js rest() must release MapLibre WebGL context via map.remove() instead of buggy dynamic setPixelRatio()');
+  ok(exitBody.indexOf("app.classList.remove('study')") > -1 && exitBody.indexOf("app.classList.remove('study')") < exitBody.indexOf('await M.ensureAlive('), 'exitStudy() must unhide #map BEFORE calling M.ensureAlive()');
+  ok(mainJs.includes('await flight.catch('), 'showRegion() must catch map flight errors so a map hiccup never fails a region page load');
 }
 
 // ---------------------------------------------------------------- 5c. Every row is real vines: leaves and bunches at every distance, inside the drawing budget

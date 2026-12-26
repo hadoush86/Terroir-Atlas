@@ -185,43 +185,52 @@ function showGLFallback(msg) {
 }
 function hideGLFallback() { const fb = document.getElementById('gl-fallback'); if (fb) fb.hidden = true; }
 
+let studyEpoch = 0;
+
 async function retryWebGL() {
+  const ep = ++studyEpoch;
   const prevKind = state.studyKind || 'vineyard';
   const prevDay = state.vineDay;
   const prevCol = state.vineColour;
   hideGLFallback();
   try {
-    await new Promise(r => setTimeout(r, 120));
+    disposeVine();
+    dropTerrain();
+    try { tiles.dropGPU(); } catch {}
+    if (mapOK) { state.studyRested = true; M.rest(true); }
+    await new Promise(r => setTimeout(r, 350));
+    if (ep !== studyEpoch) return;
     state.contextLost = false;
     state.paused = document.hidden;
-    const gl = renderer?.getContext?.();
-    if (!renderer || (gl && gl.isContextLost?.())) {
-      if (gl && gl.isContextLost?.()) {
-        const fresh = canvas.cloneNode(false);
-        canvas.replaceWith(fresh);
-        canvas = fresh;
-        canvasRO?.disconnect();
-        canvasRO = new ResizeObserver(resize);
-        canvasRO.observe(canvas);
-        bindCanvasEvents(canvas);
-      }
-      try { renderer?.dispose(); } catch {}
-      renderer = null;
-      pr = 1;
-      makeRenderer({ antialias: false });
-      setupControls();
+    try { controls?.dispose(); } catch {}
+    controls = null;
+    try { renderer?.dispose(); } catch {}
+    renderer = null;
+    if (canvas?.parentNode) {
+      const fresh = canvas.cloneNode(false);
+      canvas.replaceWith(fresh);
+      canvas = fresh;
+      canvasRO?.disconnect();
+      canvasRO = new ResizeObserver(resize);
+      canvasRO.observe(canvas);
+      bindCanvasEvents(canvas);
     }
+    pr = 1;
+    makeRenderer({ antialias: false });
+    setupControls();
     const newGl = renderer?.getContext?.();
     if (!newGl || newGl.isContextLost?.()) throw new Error('WebGL context remained lost after retry');
     if (state.level === 'region' && state.region && isExpert()) {
-      disposeVine();
       state.study = false;
-      await enterStudy(prevKind, { day: prevDay, colour: prevCol, retried: true });
+      const ok = await enterStudy(prevKind, { day: prevDay, colour: prevCol, retried: true });
+      if (ep !== studyEpoch) return;
+      if (!ok) throw new Error('3D study re-entry returned false');
       requestRender();
     } else {
       route();
     }
   } catch (err) {
+    if (ep !== studyEpoch) return;
     console.warn('WebGL retry failed', err);
     state.contextLost = true;
     showGLFallback('Could not restart the 3D view on this device right now. Tap Back to region to return to the map.');
@@ -456,7 +465,7 @@ async function showGlobe() {
   setPins(mapOK ? (await getJSON('data/web/countries.json')).map(c => ({ href: `#/c/${c.iso}`, label: c.name })) : []);
   crumbs([]);
   const first = intro; intro = false;
-  await M.toWorld(first);
+  await M.toWorld(first).catch(e => console.warn('Map world flight skipped', e));
 }
 
 /** The wine-growing part of a country (not its whole territory), trimmed to the mainland cluster. */
@@ -482,7 +491,7 @@ async function showCountry(iso) {
   setPins(regs.slice(0, 200).map(r => ({ id: r.id, label: `${rname(r)}, ${lvlName(r.lvl, r.c)}` })));
   crumbs([[cname, `#/c/${iso}`]]);
   const bb = await wineBox(iso);
-  if (bb) await M.toCountry(bb);
+  if (bb) await M.toCountry(bb).catch(e => console.warn('Map country flight skipped', e));
 }
 
 /** A link that leads nowhere (a mistyped or retired address): say so plainly and offer the way home and the search. */
@@ -547,7 +556,7 @@ async function showRegion(id) {
   if (state.region !== id) return;
   crumbs([[cn, `#/c/${r.c}`], [rname(r), `#/r/${id}`]]);
   setPins([...(at === r ? [{ id, label: `${rname(r)} (current region)` }] : at ? [{ id: at.id, label: rname(at) }] : []), ...r.kids.map(k => ({ id: k, label: rname(regs.find(x => x.id === k)) || k }))]);
-  await flight;
+  await flight.catch(e => console.warn('Map region flight skipped', e));
 }
 
 // ---------------------------------------------------------------- Expert 3D vineyard growing-season UI (#vine-ui)
@@ -1011,19 +1020,22 @@ function disposeVine() {
  *  Regions with a DEM tile also offer secondary 'terrain' layers view. */
 async function enterStudy(kind = 'vineyard', opts = {}) {
   if (!isExpert() || !state.region) return false;
+  const ep = opts.retried ? studyEpoch : ++studyEpoch;
+  hideGLFallback();
   if (!hasWebGL) {
     showGLFallback('3D graphics are currently unavailable on this device. Tap Back to region to return to the map.');
     return false;
   }
   const glNow = renderer?.getContext?.();
-  if (mapOK) M.rest(true); // free hidden map framebuffer and DEM memory before allocating the 3D study context
+  if (!state.study && !state.mapView) state.mapView = M.saveView();
+  if (mapOK) { state.studyRested = true; M.rest(true); } // release MapLibre WebGL context before allocating 3D study context (single active GL context)
   const studyPR = Math.min(maxPR, 1.25);
   if (!renderer || glNow?.isContextLost?.()) {
     try {
       state.contextLost = false;
       state.paused = document.hidden;
       pr = studyPR;
-      makeRenderer({ antialias: pr <= 1.1 });
+      makeRenderer({ antialias: false });
       setupControls();
     } catch (e) {
       console.warn('Lazy WebGL renderer init failed', e);
@@ -1037,9 +1049,9 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
   }
   const id = state.region;
   const regs = await getJSON('data/web/regions.json');
+  if (ep !== studyEpoch) return false;
   const r = regs.find(x => x.id === id);
   if (!r) return false;
-  if (!state.study) state.mapView = M.saveView();
 
   if (kind === 'vineyard') {
     endProfile(); Win.setRegion(null); clearLabels();
@@ -1059,7 +1071,7 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
       return false;
     }
     statusEl.textContent = '';
-    if (state.region !== id || !isExpert()) return false;
+    if (ep !== studyEpoch || state.region !== id || !isExpert()) return false;
     state.hasTile = !!(r.tile && !meta?.flat);
     const cfg = Season.buildRegionSeason({ id, r: reg, me: r, meta, gn, cu, typ });
     state.vineCfg = cfg;
@@ -1105,7 +1117,7 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
   let tile;
   try { tile = await tiles.get(r.tile); } catch (e) { console.error('Terrain failed', r.tile, e); showError('The terrain layers did not load. Check your connection and try again.'); return false; }
   statusEl.textContent = '';
-  if (state.region !== id || !isExpert()) return false;
+  if (ep !== studyEpoch || state.region !== id || !isExpert()) return false;
   state.tile = tile; state.study = true; state.studyKind = 'terrain';
   labelCanvas(false);
   app.classList.add('study');
@@ -1132,6 +1144,7 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
     showGLFallback('Could not build the 3D terrain block on this device.');
     return false;
   }
+  if (ep !== studyEpoch) return false;
   if (fade) requestAnimationFrame(() => canvas.classList.remove('fade'));
   updateLegend();
   X.setProfileRes(tile.meta.grid.res_m, tile.meta.dem?.product);
@@ -1141,37 +1154,38 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
 }
 
 async function exitStudy() {
+  studyEpoch++;
   hideGLFallback();
-  const wasStudy = state.study || document.body.classList.contains('vine-study');
+  const wasStudy = state.study || document.body.classList.contains('vine-study') || app.classList.contains('study');
   stopVinePlay();
   disposeVine();
   vineMotion.clear(); state.vineFit = null;
   if (vUI) vUI.root.hidden = true;
-  if (!wasStudy) {
-    state.study = false;
-    labelCanvas(false);
-    document.body.classList.remove('vine-study');
-    return;
+  if (wasStudy) {
+    try { endProfile(); } catch {}
+    try { Win.setRegion(null); } catch {}
+    dropTerrain(); clearLabels();
+    releaseGL();
+    const vt = $('#btn-vine-tab'); if (vt) vt.hidden = true;
+    const tb = $('#toolbar'); tb.classList.add('map'); tb.classList.remove('flat');
+    const st = studyPill;
+    if (st) { st.removeAttribute('aria-pressed'); st.textContent = '3D study'; st.hidden = !hasWebGL || !isExpert() || state.level !== 'region'; }
+    Object.assign(state.layers, LAYERS0);
+    document.querySelectorAll('[data-layer]').forEach(x => x.setAttribute('aria-pressed', String(!!state.layers[x.dataset.layer])));
+    $('#legend').hidden = true;
+    if (camera) camera.clearViewOffset();
   }
-  try { endProfile(); } catch {}
-  try { Win.setRegion(null); } catch {}
-  dropTerrain(); clearLabels();
-  releaseGL();
   state.study = false; state.studyKind = null; state.vineCfg = null;
   labelCanvas(false);
-  const vt = $('#btn-vine-tab'); if (vt) vt.hidden = true;
-  const tb = $('#toolbar'); tb.classList.add('map'); tb.classList.remove('flat');
-  const st = studyPill;
-  if (st) { st.removeAttribute('aria-pressed'); st.textContent = '3D study'; st.hidden = !hasWebGL || !isExpert() || state.level !== 'region'; }
-  Object.assign(state.layers, LAYERS0);
-  document.querySelectorAll('[data-layer]').forEach(x => x.setAttribute('aria-pressed', String(!!state.layers[x.dataset.layer])));
-  $('#legend').hidden = true;
-  if (camera) camera.clearViewOffset();
-  M.rest(false);
-  const mv = state.mapView; state.mapView = null;
-  await M.ensureAlive(mv).catch(() => {});
+  // Unhide #map BEFORE restoring full sharpness and calling ensureAlive() so MapLibre resizes and repaints a visible canvas
   app.classList.remove('study');
   document.body.classList.remove('vine-study');
+  if (wasStudy || state.studyRested) {
+    state.studyRested = false;
+    M.rest(false);
+    const mv = state.mapView; state.mapView = null;
+    await M.ensureAlive(mv).catch(() => {});
+  }
 }
 studyPill.addEventListener('click', () => { state.study ? exitStudy() : enterStudy('vineyard'); });
 
@@ -1973,10 +1987,10 @@ async function route() {
       const target = grapeMapBox(gObj, cs, rs, pl);
       if (target?.bbox) {
         M.select({ country: target.iso });
-        await M.toCountry(target.bbox);
+        await M.toCountry(target.bbox).catch(e => console.warn('Map grape flight skipped', e));
       } else {
         M.select({});
-        await M.toWorld();
+        await M.toWorld().catch(e => console.warn('Map grape world skipped', e));
       }
     } else if (KNOWN_PAGES.has(h)) await showGlobe();
     else notFound();

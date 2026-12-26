@@ -407,13 +407,14 @@ let hoverId = '';
 const frames = new Map();
 let labelsP = null;
 
-let containerEl = null, initOpts = null, mapContextLost = false, reviveP = null;
+let containerEl = null, initOpts = null, mapContextLost = false, reviveP = null, curDark = false;
 export function init(el, opts) {
-  containerEl = el; initOpts = opts; mapContextLost = false;
+  containerEl = el; initOpts = opts; mapContextLost = false; curDark = !!opts.dark;
   onPick = opts.onPick || onPick; padRaw = opts.padding || padRaw;
   if (!window.maplibregl) return Promise.reject(new Error('MapLibre not loaded'));
   map = new maplibregl.Map({
-    container: el, style: style(opts.dark), center: opts.center || [10, 35], zoom: opts.zoom ?? 1.6,
+    container: el, style: style(curDark), center: opts.center || [10, 35], zoom: opts.zoom ?? 1.6,
+    pitch: opts.pitch ?? 0, bearing: opts.bearing ?? 0,
     attributionControl: { compact: true }, maxPitch: 78, renderWorldCopies: false, fadeDuration: 180,
     pixelRatio: sharpness(), cooperativeGestures: false, dragRotate: true, pitchWithRotate: true,
     canvasContextAttributes: { antialias: true }, maxTileCacheZoomLevels: 6, localIdeographFontFamily: 'sans-serif',
@@ -463,10 +464,10 @@ export function init(el, opts) {
     applySaver();
     applySelection();
     getJSON('data/web/countries.geojson').then(fc => { isoPts = fc.features.filter(f => f.properties.lbl).map(f => [f.properties.iso, f.properties.lbl.slice(0, 2)]); limbNames(); return fc; })
-      .then(fc => map.getSource('wineland')?.setData({ type: 'FeatureCollection',
+      .then(fc => map?.getSource('wineland')?.setData({ type: 'FeatureCollection',
       features: fc.features.filter(f => f.properties.lbl).map(f => ({ type: 'Feature', properties: { iso: f.properties.iso, name: f.properties.name, r: f.properties.lbl[2] || 3 },
         geometry: { type: 'Point', coordinates: f.properties.lbl.slice(0, 2) } })) })).catch(() => {});
-    getJSON('data/web/banks.json').then(b => map.getSource('banks')?.setData({ type: 'FeatureCollection',
+    getJSON('data/web/banks.json').then(b => map?.getSource('banks')?.setData({ type: 'FeatureCollection',
       features: Object.values(b.zones).map(z => ({ type: 'Feature', properties: { name: z.name, fr: z.fr }, geometry: { type: 'Point', coordinates: z.xy } })) })).catch(() => {});
     labelsP = getJSON('data/web/borders/labels.json').then(fc => fc.features.forEach(f => {
       labelZ.set(f.properties.id, f.properties.z); pts.set(f.properties.id, [f.geometry.coordinates, f.properties.n]);
@@ -476,7 +477,7 @@ export function init(el, opts) {
     labelsP.then(drawMarks);
   }).catch(() => {});
   // far out, the title's shading would only darken empty space round the globe: it fades away there
-  const far = () => document.body.classList.toggle('map-far', map.getZoom() < 2.6);
+  const far = () => { if (map) document.body.classList.toggle('map-far', map.getZoom() < 2.6); };
   map.on('zoom', far); map.on('load', far);
   map.on('moveend', () => { clearTimeout(cellTimer); cellTimer = setTimeout(loadCells, 120); drawMarks(); limbNames(); opts.onMove?.(); });
   map.on('click', e => { const hit = pick(e.point); if (hit) onPick(hit); });
@@ -495,9 +496,10 @@ export const get = () => map;
 export const whenReady = () => ready || Promise.reject(new Error('no map'));
 
 export function setTheme(dark) {
+  curDark = !!dark;
   if (!map) return;
   const keep = map.getSource('detail')?._data;
-  map.setStyle(style(dark), { diff: true });
+  map.setStyle(style(curDark), { diff: true });
   map.once('idle', drawMarks); // a new look rebuilds the map's pictures; the pins are drawn again once it settles
   map.once('styledata', () => { if (keep) map.getSource('detail')?.setData(keep); applySaver(); applySelection(); });
 }
@@ -507,32 +509,32 @@ export function setTheme(dark) {
 let saver = false;
 function applySaver() {
   if (!map || !map.getStyle()) return;
-  const light = saver || resting;
-  map.setTerrain(light ? null : { source: 'dem', exaggeration: 1.4 });
-  if (map.getLayer('relief')) map.setLayoutProperty('relief', 'visibility', light ? 'none' : 'visible');
+  map.setTerrain(saver ? null : { source: 'dem', exaggeration: 1.4 });
+  if (map.getLayer('relief')) map.setLayoutProperty('relief', 'visibility', saver ? 'none' : 'visible');
   photosOn = null; photos();
   map.setPixelRatio?.(sharpness());
 }
-// While the 3D vineyard covers the map, the hidden map keeps its place but gives back most of its graphics memory
-// (ta-v10-156): its picture is drawn at a quarter of normal sharpness and its 3D terrain is paused until the vineyard
-// closes. exitStudy() in main.js restores it after the vineyard has let go of its own memory and before the map shows.
-const REST = 0.25;
+// While the 3D study covers the map, release MapLibre's WebGL context completely (ta-v10-191) so the browser never holds
+// two simultaneous WebGL contexts and never runs MapLibre's buggy dynamic setPixelRatio() resize. exitStudy() releases
+// Three.js first, then calls rest(false) + ensureAlive(mv) to remount the map directly at the saved view.
 let resting = false;
-function sharpness() { return resting ? REST : saver ? 1 : Math.min(devicePixelRatio || 1, 2); }
+function sharpness() { return saver ? 1 : Math.min(devicePixelRatio || 1, 2); }
 export function rest(on) {
-  if (resting === !!on) return;
-  resting = !!on;
-  try {
-    if (resting) map?.stop?.();
-    if (map?.getStyle?.()) applySaver();
-    else map?.setPixelRatio?.(sharpness());
-  } catch (e) { console.warn('Map sharpness', e); } // a lost map is built anew, sharp, by ensureAlive()
+  const next = !!on;
+  if (resting === next && (!next || !map)) return;
+  resting = next;
+  if (resting && map) {
+    try { map.stop?.(); } catch {}
+    try { map.remove?.(); } catch (e) { console.warn('Map rest remove', e); }
+    map = null;
+    mapContextLost = false;
+  }
 }
 // the close-up aerial photos (IGN, USGS) only in a flat or gently tilted view: tilted, they covered only the near part of
 // the view in different colours, a sharp horizontal slice across the land (review: Napa, Champagne)
 let photosOn = null;
 function photos() {
-  const on = !saver && !resting && map.getPitch() < 30;
+  const on = !saver && map.getPitch() < 30;
   if (on === photosOn) return; photosOn = on;
   for (const id of ['ign-photo', 'usgs-photo']) if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none');
 }
@@ -670,7 +672,7 @@ function keepPin() {
 
 /** The whole wine world, over Europe and the Mediterranean (the opening view sweeps in from the Atlantic). */
 export async function toWorld(intro) {
-  if (reviveP) await reviveP;
+  if (reviveP) await reviveP.catch(() => {});
   if (!map) return Promise.resolve();
   if (intro && motion()) map.jumpTo({ center: [-48, 18], zoom: 0.9, pitch: 0, bearing: 0 });
   syncPad(true);
@@ -694,13 +696,13 @@ function fit(bbox, { pitch = 0, bearing = 0, maxZoom = 12 } = {}) {
 }
 
 export async function toCountry(bbox) {
-  if (reviveP) await reviveP;
+  if (reviveP) await reviveP.catch(() => {});
   return fit(bbox, { maxZoom: 7.5 });
 }
 
 /** An area: framed and tilted to show its relief, from the equator side as a grower would see the slopes. */
 export async function toRegion(r) {
-  if (reviveP) await reviveP;
+  if (reviveP) await reviveP.catch(() => {});
   if (labelsP) await Promise.race([labelsP, new Promise(res => setTimeout(res, 1500))]);
   const b = frames.get(r.id) || r.bbox || (r.xy && [r.xy[0] - 0.08, r.xy[1] - 0.06, r.xy[0] + 0.08, r.xy[1] + 0.06]);
   if (!b) return Promise.resolve();
@@ -721,34 +723,53 @@ export function resize() {
 }
 export async function ensureAlive(restoreViewObj) {
   if (reviveP) {
-    await reviveP;
+    const ok = await reviveP.catch(() => false);
     if (map && restoreViewObj) restoreView(restoreViewObj);
-    if (map) { resize(); map.triggerRepaint?.(); }
-    return true;
+    if (map) { map.setPixelRatio?.(sharpness()); resize(); map.triggerRepaint?.(); }
+    return !!ok;
   }
   const cv = map?.getCanvas?.();
   let gl = null;
-  try { gl = cv && (cv.getContext('webgl2') || cv.getContext('webgl')); } catch {}
+  try { gl = map?.painter?.context?.gl || (cv && (cv.getContext('webgl2') || cv.getContext('webgl'))); } catch {}
   const dead = !map || mapContextLost || !!gl?.isContextLost?.();
   if (dead && containerEl && initOpts) {
     const prevSel = { ...sel };
+    const nextOpts = {
+      ...initOpts,
+      dark: curDark,
+      ...(restoreViewObj ? {
+        center: restoreViewObj.center,
+        zoom: restoreViewObj.zoom,
+        pitch: restoreViewObj.pitch,
+        bearing: restoreViewObj.bearing,
+      } : {}),
+    };
     reviveP = (async () => {
       try { map?.remove(); } catch {}
       map = null; mapContextLost = false;
-      await init(containerEl, initOpts);
+      await init(containerEl, nextOpts);
       select(prevSel);
       if (restoreViewObj) restoreView(restoreViewObj);
       resize();
       map?.triggerRepaint?.();
       return true;
-    })().finally(() => { reviveP = null; });
+    })().catch(err => {
+      console.warn('Map revive failed', err);
+      return false;
+    }).finally(() => { reviveP = null; });
     return reviveP;
   }
   if (map) {
+    map.setPixelRatio?.(sharpness());
     resize();
     if (restoreViewObj) restoreView(restoreViewObj);
     map.triggerRepaint?.();
-    requestAnimationFrame(() => { resize(); map?.triggerRepaint?.(); });
+    requestAnimationFrame(() => {
+      if (!map) return;
+      resize();
+      map.triggerRepaint?.();
+      requestAnimationFrame(() => map?.triggerRepaint?.());
+    });
   }
   return !dead;
 }
