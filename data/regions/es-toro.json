@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A0886",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1987,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.dotoro.com/el-consejo-regulador/legislacion-y-reglamentacion/",
+     "title": "Legislación y reglamentación — D.O. Toro (Orden de 25 de mayo de 1987, in Spanish)",
+     "publisher": "Consejo Regulador de la Denominación de Origen Toro",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised by Orden of 25 May 1987 (D.O. Toro Consejo Regulador)."
   },
   "governing_body": null,
   "eu_protection_date": "1989-10-07"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -128,7 +137,8 @@
   "rules": {
    "max_yield_hl_ha": 64.8,
    "max_yield_kg_ha": 9000.0,
-   "min_planting_density_vines_ha": 500.0
+   "min_planting_density_vines_ha": 500.0,
+   "note": "Scheduled regulatory update (not yet in force as of 26 December 2026): Orden AGR/1351/2026 of 3 December 2026 (published in BOCYL nº 237/2026 on 10 December 2026) approves a revised Regulation for DOP Toro and its Consejo Regulador covering governance, vineyard and winery registries, operator self-control and back-label rules, without changing the wine product specification (pliego de condiciones). It is scheduled to enter into force 20 days after publication, on 30 December 2026."
   },
   "sources": [
    {
@@ -138,6 +148,13 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://bocyl.jcyl.es/boletin.do?fechaBoletin=10/12/2026",
+    "title": "Orden AGR/1351/2026, de 3 de diciembre (BOCYL nº 237/2026, 10 December 2026, in Spanish)",
+    "publisher": "Boletín Oficial de Castilla y León (Junta de Castilla y León)",
+    "accessed": "2026-12-26",
+    "tier": "official"
    }
   ]
  },
@@ -177,12 +194,7 @@
   "boundary_note": "Centre of the main cluster of the 15 municipalities placed from the product specification's list. This is a marker, not the boundary."
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1989-10-07; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [
    {
     "what": "Minimum planting density",
@@ -190,5 +202,30 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Deeply coloured, durable Toro wines were documented for centuries and shipped on early voyages to the Americas. Denominación de Origen Toro and its Consejo Regulador were formally recognised by ministerial order on 25 May 1987 (with EU PDO protection recorded from 7 October 1989).",
+  "key_dates": [
+   {
+    "year": 1987,
+    "event": "D.O. Toro and its Consejo Regulador recognised (25 May)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.dotoro.com/el-consejo-regulador/legislacion-y-reglamentacion/",
+    "title": "Legislación y reglamentación — D.O. Toro (Orden de 25 de mayo de 1987, in Spanish)",
+    "publisher": "Consejo Regulador de la Denominación de Origen Toro",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.dotoro.com/grapes/tinta-de-toro/",
+    "title": "Tinta de Toro — D.O. Toro",
+    "publisher": "Consejo Regulador de la Denominación de Origen Toro",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

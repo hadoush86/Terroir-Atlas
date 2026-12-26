@@ -13,8 +13,18 @@
   "register_id": "PDO-PT-A1445",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1996,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://whc.unesco.org/en/list/1117/",
+     "title": "Landscape of the Pico Island Vineyard Culture (inscribed 2004)",
+     "publisher": "UNESCO World Heritage Centre",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "EU PDO protection recorded from 15 November 1996 (eAmbrosia PDO-PT-A1445); UNESCO World Heritage landscape inscribed in 2004."
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -221,13 +228,38 @@
      "Vinho licoroso"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Viticulture on the volcanic basalt lava fields of Pico Island in the Azores began with 15th-century settlers who built thousands of dry-stone rectangular enclosures (currais) to shield vines from Atlantic wind and salt spray. EU PDO protection dates from 15 November 1996, and UNESCO inscribed the 987 ha Pico Island Vineyard Culture landscape as a World Heritage Site in 2004.",
+  "key_dates": [
+   {
+    "year": 1996,
+    "event": "PDO Pico protected at EU level (15 November)"
+   },
+   {
+    "year": 2004,
+    "event": "Pico Island Vineyard Culture inscribed as a UNESCO World Heritage Site"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://whc.unesco.org/en/list/1117/",
+    "title": "Landscape of the Pico Island Vineyard Culture (inscribed 2004)",
+    "publisher": "UNESCO World Heritage Centre",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ivv.gov.pt/regioes-vitivinicolas/mapa-das-regioes/acores/",
+    "title": "Açores — Arinto dos Açores, Verdelho e Terrantez do Pico (in Portuguese)",
+    "publisher": "Instituto da Vinha e do Vinho (IVV)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

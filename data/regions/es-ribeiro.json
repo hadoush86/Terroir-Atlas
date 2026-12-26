@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A1123",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1932,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.ribeiro.wine/es/la-do-ribeiro-resulta-doblemente-premiada-esta-semana",
+     "title": "La D.O. Ribeiro resulta doblemente premiada (Galicia’s oldest DO, 1932, in Spanish)",
+     "publisher": "Consello Regulador da Denominación de Orixe Ribeiro",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised in 1932 as Galicia’s oldest Denominación de Origen (Consello Regulador D.O. Ribeiro)."
   },
   "governing_body": null,
   "eu_protection_date": "1986-06-13"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -247,10 +256,6 @@
      "Vino de uvas pasificadas - Ribeiro Tostado: Caíño longo"
     ],
     "why": "The specification names them for that wine, but each fits no single variety in VIVC."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1986-06-13; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [
@@ -263,5 +268,30 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Recognised in 1932, Ribeiro is Galicia’s oldest Denominación de Origen, rooted in the river valleys around Ribadavia in Ourense province and shaped around indigenous Atlantic varieties led by Treixadura.",
+  "key_dates": [
+   {
+    "year": 1932,
+    "event": "D.O. Ribeiro recognised, Galicia’s oldest Denominación de Origen"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ribeiro.wine/es/la-do-ribeiro-resulta-doblemente-premiada-esta-semana",
+    "title": "La D.O. Ribeiro resulta doblemente premiada (Galicia’s oldest DO, 1932, in Spanish)",
+    "publisher": "Consello Regulador da Denominación de Orixe Ribeiro",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ribeiro.wine/types-of-grapes/treixadura-en",
+    "title": "Treixadura — D.O. Ribeiro",
+    "publisher": "Consello Regulador da Denominación de Orixe Ribeiro",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

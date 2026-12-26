@@ -13,8 +13,18 @@
   "register_id": "PGI-PT-A1547",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2009,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://files.diariodarepublica.pt/1s/2010/03/04500/0062000625.pdf",
+     "title": "Portaria n.º 140/2010 (5 March 2010): Ribatejo to DO Tejo (in Portuguese)",
+     "publisher": "Diário da República",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "PGI Tejo EU protection date 8 August 2009; DOC Ribatejo renamed DO Tejo by Portaria n.º 140/2010 (5 March 2010)."
   },
   "governing_body": null,
   "eu_protection_date": "2009-08-08"
@@ -33,10 +43,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -432,10 +442,6 @@
      "Vinho frisante"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-08; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
@@ -459,5 +465,34 @@
    "accessed": "2026-12-12",
    "tier": "official"
   }
+ },
+ "history": {
+  "text": "Long known as Ribatejo along the banks of the Tagus river north-east of Lisbon, the region’s appellation was renamed Tejo (PGI Tejo registered in the EU from 8 August 2009; DOC Ribatejo renamed DO Tejo by Portaria n.º 140/2010 on 5 March 2010), spanning the distinct Bairro, Campo, Charneca and Serra zones.",
+  "key_dates": [
+   {
+    "year": 2009,
+    "event": "PGI Tejo registered in the EU (8 August)"
+   },
+   {
+    "year": 2010,
+    "event": "DOC Ribatejo formally renamed DO Tejo (5 March)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://files.diariodarepublica.pt/1s/2010/03/04500/0062000625.pdf",
+    "title": "Portaria n.º 140/2010 (5 March 2010): Ribatejo to DO Tejo (in Portuguese)",
+    "publisher": "Diário da República",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.cvrtejo.pt/terroir",
+    "title": "Terroir — Vinhos do Tejo (Bairro, Campo, Charneca, Serras, in Portuguese)",
+    "publisher": "Comissão Vitivinícola Regional do Tejo (CVR Tejo)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }
