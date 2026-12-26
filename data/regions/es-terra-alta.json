@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A1556",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1982,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2006-21397",
+     "title": "Reglamento D.O. Terra Alta (citing 1982 regulation, in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "D.O. Terra Alta regulation approved in 1982 (cited in BOE-A-2006-21397)."
   },
   "governing_body": null,
   "eu_protection_date": "1986-06-13"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -220,13 +229,27 @@
      "Vinos de aguja"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1986-06-13; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "High in southern Catalonia’s inland hills west of the Ebro, Terra Alta has long been a stronghold of Garnatxa Blanca. Its Denominación de Origen regulation was approved in 1982 (published in DOGC in 1984 and subsequently updated).",
+  "key_dates": [
+   {
+    "year": 1982,
+    "event": "D.O. Terra Alta regulation approved"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2006-21397",
+    "title": "Reglamento D.O. Terra Alta (citing 1982 regulation, in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

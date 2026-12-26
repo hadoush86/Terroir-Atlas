@@ -13,8 +13,18 @@
   "register_id": "PDO-PT-A1546",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1999,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1999-694222",
+     "title": "Decreto-Lei n.º 442/99, de 2 de novembro — Beira Interior DOC (in Portuguese)",
+     "publisher": "Diário da República",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Established by Decreto-Lei n.º 442/99 of 2 November 1999 (Diário da República)."
   },
   "governing_body": null,
   "eu_protection_date": "2004-04-14",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -267,13 +274,34 @@
      "Vinho espumante"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Situated in Portugal’s mountainous eastern interior bordering Spain, Beira Interior DOC was created by Decreto-Lei n.º 442/99 on 2 November 1999, uniting the three historic sub-regions of Castelo Rodrigo, Cova da Beira and Pinhel under the Comissão Vitivinícola Regional da Beira Interior (CVRBI).",
+  "key_dates": [
+   {
+    "year": 1999,
+    "event": "Beira Interior DOC established uniting Castelo Rodrigo, Cova da Beira and Pinhel (2 November)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1999-694222",
+    "title": "Decreto-Lei n.º 442/99, de 2 de novembro — Beira Interior DOC (in Portuguese)",
+    "publisher": "Diário da República",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.cvrbi.pt/",
+    "title": "Comissão Vitivinícola Regional da Beira Interior (CVRBI, in Portuguese)",
+    "publisher": "Comissão Vitivinícola Regional da Beira Interior",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

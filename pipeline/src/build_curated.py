@@ -5835,6 +5835,128 @@ C['it-rosso-conero'] = {
     'producers': NO_TIERS8('Rosso Conero'),
 }
 
+# Tier 5, third list, group 10 (26 Dec 2026): nine Iberian wine regions (Spain & Portugal)
+import t5_iberia3 as t5ib3
+
+C['es-toro'] = {
+    'checked': '2026-12-26', 'wine': 'Toro', 'colour': 'Mostly red; also rosé and white', 'grape': 'Tinta de Toro, Garnacha, Malvasía Castellana',
+    'say': [{'text': 'Toro', 'na': 'The checked pages give no pronunciation for this Spanish appellation name.', 'src': [t5ib3.TORO_GRAPE]}],
+    'taste': {'text': 'Deeply coloured, full-bodied Tinta de Toro reds with concentrated dark fruit and firm structure; smaller volumes of crisp Verdejo and Malvasía whites and fresh rosés.', 'src': [t5ib3.TORO_GRAPE, t5ib3.TORO_LEG]},
+    'style': {'text': 'Structured, long-lived continental Castilla y León reds led by Tinta de Toro (the local Tempranillo biotype), alongside rosés and dry whites.', 'src': [t5ib3.TORO_GRAPE, t5ib3.TORO_LEG]},
+    'grapes': {'text': 'Tinta de Toro leads the reds (with Garnacha Tinta); Malvasía Castellana and Verdejo lead the whites.', 'src': [t5ib3.TORO_GRAPE]},
+    'levels': {'text': 'One Denominación de Origen (recognised 25 May 1987), using Spain’s traditional Joven, Crianza, Reserva and Gran Reserva ageing categories.', 'src': [t5ib3.TORO_LEG]},
+    'area': {'text': 'High-altitude plateau along the Duero river in Zamora and Valladolid provinces (Castilla y León), with hot summers, cold winters and old ungrafted bush vines.', 'src': [t5ib3.TORO_LEG, t5ib3.TORO_GRAPE]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Toro'), 'age': NO_AGE9('Toro'),
+    'food': NA('Not available: the checked D.O. Toro pages give no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'es-ribera-del-duero', 'why': 'Upstream Duero Tempranillo neighbour at higher altitude'}, {'id': 'es-rueda', 'why': 'Immediate eastern neighbour famous for dry Verdejo whites'}, {'id': 'es-cigales', 'why': 'Castilla y León neighbour known for rosados and Tinto del País reds'}],
+    'producers': NO_TIERS8('Toro'),
+}
+C['es-ribeiro'] = {
+    'checked': '2026-12-26', 'wine': 'Ribeiro', 'colour': 'Mostly white; also red and sweet Tostado', 'grape': 'Treixadura, Torrontés, Loureira',
+    'say': [{'text': 'Ribeiro', 'na': 'The checked pages give no pronunciation for this Galician appellation name.', 'src': [t5ib3.RIB_TX]}],
+    'taste': {'text': 'Treixadura-led whites are refined, smooth and balanced with Atlantic freshness and bottle-ageing potential.', 'src': [t5ib3.RIB_TX]},
+    'style': {'text': 'Galicia’s oldest Denominación de Origen (1932), centred on aromatic, multi-varietal Atlantic white blends alongside light local reds and rare sweet Tostado.', 'src': [t5ib3.RIB_90, t5ib3.RIB_TX]},
+    'grapes': {'text': 'Treixadura is the flagship white grape, traditionally blended with local Galician varieties such as Torrontés, Loureira, Godello and Albariño.', 'src': [t5ib3.RIB_TX]},
+    'levels': {'text': 'One Denominación de Origen (recognised 1932), distinguishing wineries (bodegas) and small grower-bottlers (colleiteiros).', 'src': [t5ib3.RIB_90]},
+    'area': {'text': 'Sheltered river valleys around Ribadavia in Ourense province (southern Galicia), where well-oriented slopes and warm soils allow slow-ripening Treixadura to mature.', 'src': [t5ib3.RIB_TX]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Ribeiro'),
+    'age': {'text': 'Consello Regulador notes that Treixadura-predominant whites evolve well in bottle, without stating a fixed number of years.', 'src': [t5ib3.RIB_TX]},
+    'food': NA('Not available: the checked D.O. Ribeiro pages give no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'es-rias-baixas', 'why': 'Coastal Galician neighbour famed for Albariño whites'}, {'id': 'es-valdeorras', 'why': 'Inland eastern Galician DO led by Godello'}, {'id': 'es-ribeira-sacra', 'why': 'Steep terraced Galician valley famed for Mencía reds'}],
+    'producers': NO_TIERS8('Ribeiro'),
+}
+C['es-lanzarote'] = {
+    'checked': '2026-12-26', 'wine': 'Lanzarote', 'colour': 'Mostly white (dry to sweet); also rosé, red and sparkling', 'grape': 'Malvasía Volcánica, Listán Blanco, Listán Negro',
+    'say': [{'text': 'Lanzarote', 'na': 'The checked pages give no pronunciation for this Canary Islands name.', 'src': [t5ib3.LNZ_CR]}],
+    'taste': {'text': 'Clean, aromatic floral and fruity whites; overripe and sweet styles show ripe, raisined and candied fruit on a dense, savoury, complex palate.', 'src': [t5ib3.LNZ_BOE]},
+    'style': {'text': 'Volcanic island wines led by dry, semi-sweet and sweet Malvasía Volcánica whites, alongside smaller volumes of rosé, red and sparkling wines.', 'src': [t5ib3.LNZ_BOE, t5ib3.LNZ_CR]},
+    'grapes': {'text': 'Malvasía Volcánica is the island’s signature white grape, alongside Listán Blanco, Moscatel and Listán Negro.', 'src': [t5ib3.LNZ_CR]},
+    'levels': {'text': 'One island-wide Denominación de Origen (established 14 December 1993) covering still whites, rosés and reds (min. 9% vol.), sparkling wines (min. 10% vol.) and overripe-grape wines (min. 13% vol.).', 'src': [t5ib3.LNZ_BOE]},
+    'area': {'text': 'Covers the entire volcanic island of Lanzarote (Canary Islands), famous for La Geria’s hand-dug hollows (hoyos) in black volcanic ash (picón) shielded by dry-stone walls.', 'src': [t5ib3.LNZ_BOE, t5ib3.LNZ_CR]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Lanzarote'), 'age': NO_AGE9('Lanzarote'),
+    'food': NA('Not available: the checked D.O. Lanzarote and BOE regulation pages give no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'es-valle-de-la-orotava', 'why': 'Volcanic northern Tenerife DO famous for braided cordón trenzado vines'}, {'id': 'es-tacoronte-acentejo', 'why': 'Tenerife’s oldest DO, centred on Listán Negro reds'}, {'id': 'es-ycoden-daute-isora', 'why': 'North-western Tenerife volcanic slopes'}],
+    'producers': NO_TIERS8('Lanzarote'),
+}
+C['es-valle-de-la-orotava'] = {
+    'checked': '2026-12-26', 'wine': 'Valle de La Orotava', 'colour': 'White, red and rosé', 'grape': 'Listán Blanco, Listán Negro, Vijariego Negro',
+    'say': [{'text': 'Valle de La Orotava', 'na': 'The checked pages give no pronunciation for this Tenerife appellation name.', 'src': [t5ib3.ORO_CT]}],
+    'taste': {'text': 'Volcanic, Atlantic-influenced dry whites and savoury, peppery reds shaped by humid trade winds and mild island temperatures.', 'src': [t5ib3.ORO_CT, t5ib3.ORO_VAR]},
+    'style': {'text': 'Northern Tenerife volcanic appellation distinguished worldwide by cordón trenzado — long, multi-metre braided vine canes trained above the ground.', 'src': [t5ib3.ORO_CT]},
+    'grapes': {'text': 'Listán Blanco de Canarias and Listán Negro dominate, alongside indigenous Vijariego Negro, Vijariego Blanco, Albillo Criollo, Malvasía and Baboso Negro.', 'src': [t5ib3.ORO_CT, t5ib3.ORO_VAR]},
+    'levels': {'text': 'One Denominación de Origen (ratified 15 November 1995) covering white, rosé and red wines.', 'src': [t5ib3.ORO_BOE]},
+    'area': {'text': 'Volcanic northern slopes of Tenerife across Los Realejos, La Orotava and Puerto de la Cruz, with mild temperatures and steady trade-wind humidity.', 'src': [t5ib3.ORO_CT, t5ib3.ORO_BOE]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Valle de La Orotava'), 'age': NO_AGE9('Valle de La Orotava'),
+    'food': NA('Not available: the checked D.O. Valle de La Orotava pages give no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'es-lanzarote', 'why': 'Canary Islands volcanic neighbour famed for Malvasía Volcánica'}, {'id': 'es-tacoronte-acentejo', 'why': 'Immediate eastern neighbour on northern Tenerife'}, {'id': 'es-ycoden-daute-isora', 'why': 'Immediate western volcanic neighbour on Tenerife'}],
+    'producers': NO_TIERS8('Valle de La Orotava'),
+}
+C['es-terra-alta'] = {
+    'checked': '2026-12-26', 'wine': 'Terra Alta', 'colour': 'White, red, rosé and traditional sweet/rancio', 'grape': 'Garnatxa Blanca, Garnatxa Negra, Garnatxa Peluda',
+    'say': [{'text': 'Terra Alta', 'na': 'The checked pages give no pronunciation for this Catalan appellation name.', 'src': [t5ib3.TA_BOE]}],
+    'taste': {'text': 'Textured, aromatic Mediterranean Garnatxa Blanca whites and warm, ripe Garnatxa reds.', 'src': [t5ib3.TA_BOE]},
+    'style': {'text': 'Inland southern Catalan appellation renowned as a leading centre for Garnatxa Blanca whites, alongside Garnatxa-led reds, rosés and traditional brisat (skin-contact) and sweet styles.', 'src': [t5ib3.TA_BOE]},
+    'grapes': {'text': 'Garnatxa Blanca leads the whites; Garnatxa Negra, Garnatxa Peluda and Carinyena (Samsó) lead the reds.', 'src': [t5ib3.TA_BOE]},
+    'levels': {'text': 'One Catalan Denominación de Origen (regulation approved 1982), with strict varietal Garnatxa Blanca distinctions.', 'src': [t5ib3.TA_BOE]},
+    'area': {'text': 'High inland plateau and hills in south-western Tarragona province (Catalonia), west of the Ebro river.', 'src': [t5ib3.TA_BOE]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Terra Alta'), 'age': NO_AGE9('Terra Alta'),
+    'food': NA('Not available: the checked official regulation pages give no specific dish pairings for Terra Alta.'), 'foods': [],
+    'try': [{'id': 'es-priorat', 'why': 'Slate-slope Catalan DOCa neighbour to the north-east'}, {'id': 'es-montsant', 'why': 'Garnatxa and Carinyena DO ringing Priorat'}, {'id': 'es-tarragona', 'why': 'Neighbouring southern Catalan DO toward the coast'}],
+    'producers': NO_TIERS8('Terra Alta'),
+}
+C['pt-tejo'] = {
+    'checked': '2026-12-26', 'wine': 'Tejo (Vinho Regional Tejo & DO Tejo)', 'colour': 'White, red, rosé and sparkling', 'grape': 'Fernão Pires, Castelão, Touriga Nacional',
+    'say': [{'text': 'Tejo', 'na': 'The checked pages give no pronunciation for this Portuguese river-valley name.', 'src': [t5ib3.TEJO_TER]}],
+    'taste': {'text': 'Aromatic, approachable whites and fruit-forward to structured reds reflecting the contrast between fertile river flats, warm sandy plains and limestone hills.', 'src': [t5ib3.TEJO_TER]},
+    'style': {'text': 'Central Portuguese river-valley region (formerly Ribatejo) producing dry whites, reds, rosés and sparkling wines across both Vinho Regional (IGP Tejo) and DOC DO Tejo.', 'src': [t5ib3.TEJO_TER, t5ib3.TEJO_DR]},
+    'grapes': {'text': 'Native Portuguese Fernão Pires, Arinto, Castelão, Trincadeira and Touriga Nacional alongside international varieties permitted under IGP/DOC rules.', 'src': [t5ib3.TEJO_DR]},
+    'levels': {'text': 'IGP Tejo (EU protection from 8 August 2009) and DOC DO Tejo (renamed from Ribatejo by Portaria n.º 140/2010 on 5 March 2010).', 'src': [t5ib3.TEJO_DR]},
+    'area': {'text': 'Along the Tagus (Tejo) river north-east of Lisbon, divided by CVR Tejo into four distinct terroir zones: Bairro (limestone-clay hills), Campo (alluvial river plains), Charneca (warm sandy soils) and Serra.', 'src': [t5ib3.TEJO_TER]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Tejo'), 'age': NO_AGE9('Tejo'),
+    'food': NA('Not available: the checked CVR Tejo terroir page gives no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'pt-lisboa', 'why': 'Cooler Atlantic coastal neighbour to the west'}, {'id': 'pt-alentejo', 'why': 'Warmer southern plains neighbour'}, {'id': 'pt-setubal', 'why': 'Peninsula south of the Tagus famed for Moscatel and Castelão'}],
+    'producers': NO_TIERS8('Tejo'),
+}
+C['pt-beira-interior'] = {
+    'checked': '2026-12-26', 'wine': 'Beira Interior', 'colour': 'White, red, rosé and sparkling', 'grape': 'Síria, Fonte Cal, Rufete',
+    'say': [{'text': 'Beira Interior', 'na': 'The checked pages give no pronunciation for this Portuguese mountain-region name.', 'src': [t5ib3.BI_DR]}],
+    'taste': {'text': 'High-altitude, fresh aromatic whites and vibrant, spicy mountain reds shaped by steep diurnal temperature swings.', 'src': [t5ib3.BI_CVR, t5ib3.BI_DR]},
+    'style': {'text': 'Continental high-elevation Portuguese DOC uniting three mountain sub-regions along the Spanish border, producing crisp whites and structured reds.', 'src': [t5ib3.BI_DR, t5ib3.BI_CVR]},
+    'grapes': {'text': 'Local white Síria (Roupeiro), Fonte Cal and Arinto alongside red Rufete, Touriga Nacional, Tinta Roriz and Marufo.', 'src': [t5ib3.BI_CVR]},
+    'levels': {'text': 'Beira Interior DOC (created 2 November 1999 by Decreto-Lei n.º 442/99), encompassing three registered sub-regions: Castelo Rodrigo, Cova da Beira and Pinhel.', 'src': [t5ib3.BI_DR]},
+    'area': {'text': 'Mountainous eastern Portugal around the Serra da Estrela, Serra da Marofa and Serra da Gardunha, bordering Spain.', 'src': [t5ib3.BI_DR]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Beira Interior'), 'age': NO_AGE9('Beira Interior'),
+    'food': NA('Not available: the checked CVRBI pages give no specific dish pairings for Beira Interior.'), 'foods': [],
+    'try': [{'id': 'pt-dao', 'why': 'Granite-soil central Portuguese DOC immediately to the west'}, {'id': 'pt-douro', 'why': 'Steep schist river-valley DOC directly to the north'}, {'id': 'pt-bairrada', 'why': 'Atlantic-influenced central Portuguese DOC further west'}],
+    'producers': NO_TIERS8('Beira Interior'),
+}
+C['pt-colares'] = {
+    'checked': '2026-12-26', 'wine': 'Colares', 'colour': 'Red and white', 'grape': 'Ramisco, Malvasia de Colares',
+    'say': [{'text': 'Colares', 'na': 'The checked pages give no pronunciation for this Portuguese coastal DOC name.', 'src': [t5ib3.COL_VL]}],
+    'taste': {'text': 'Taut, saline, briskly acidic coastal reds from Ramisco with firm, long-lived tannins, and crisp, aromatic Malvasia whites.', 'src': [t5ib3.COL_VL]},
+    'style': {'text': 'Tiny, historic Atlantic coastal DOC west of Sintra celebrated for ungrafted (pé franco) vines planted in deep sandy soils.', 'src': [t5ib3.COL_VL]},
+    'grapes': {'text': 'Autochthonous Ramisco leads the reds and Malvasia leads the whites (with Castelão, Arinto and Fernão Pires also listed in the region).', 'src': [t5ib3.COL_VL]},
+    'levels': {'text': 'One historic Denominação de Origem demarcated in 1908, distinguishing deep-sand (chão de areia) vineyards from harder soils.', 'src': [t5ib3.COL_VL]},
+    'area': {'text': 'Coastal sand dunes (chão de areia) and clay subsoils at the foot of the Sintra hills facing the Atlantic Ocean, north-west of Lisbon.', 'src': [t5ib3.COL_VL]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Colares'), 'age': NO_AGE9('Colares'),
+    'food': NA('Not available: the checked CVR Lisboa Colares page gives no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'pt-lisboa', 'why': 'The broader Atlantic coastal wine region surrounding Colares'}, {'id': 'pt-bucelas', 'why': 'Historic Arinto white-wine DOC north of Lisbon'}, {'id': 'pt-carcavelos', 'why': 'Tiny historic fortified DOC on the nearby Lisbon coast'}],
+    'producers': NO_TIERS8('Colares'),
+}
+C['pt-pico'] = {
+    'checked': '2026-12-26', 'wine': 'Pico (Azores)', 'colour': 'White (dry and fortified generoso)', 'grape': 'Arinto dos Açores, Verdelho, Terrantez do Pico',
+    'say': [{'text': 'Pico', 'na': 'The checked pages give no pronunciation for this Azores island appellation name.', 'src': [t5ib3.PICO_UN]}],
+    'taste': {'text': 'High acidity, incisive freshness and unmistakable natural Atlantic salinity across both dry volcanic whites and historic fortified generosos.', 'src': [t5ib3.PICO_IVV]},
+    'style': {'text': 'Mid-Atlantic volcanic island PDO (both dry table whites and traditional fortified Lajido/generoso styles) grown in black basalt stone enclosures.', 'src': [t5ib3.PICO_IVV, t5ib3.PICO_UN]},
+    'grapes': {'text': 'Native island varieties Arinto dos Açores, Verdelho and Terrantez do Pico.', 'src': [t5ib3.PICO_IVV]},
+    'levels': {'text': 'PDO Pico (EU protection recorded from 15 November 1996); its 987 ha coastal vineyard landscape was inscribed as a UNESCO World Heritage Site in 2004.', 'src': [t5ib3.PICO_UN]},
+    'area': {'text': 'Northern and western rocky volcanic basalt coastline of Pico Island (Azores), where thousands of dry-stone rectangular walls (currais) shelter vines from ocean wind and salt spray.', 'src': [t5ib3.PICO_UN]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Pico'), 'age': NO_AGE9('Pico'),
+    'food': NA('Not available: the checked IVV and UNESCO pages give no specific dish pairings for Pico.'), 'foods': [],
+    'try': [{'id': 'pt-madeira', 'why': 'Portugal’s iconic volcanic Atlantic island fortified wine'}, {'id': 'pt-graciosa', 'why': 'Neighbouring Azores white-wine PDO'}, {'id': 'pt-biscoitos', 'why': 'Terceira Island basalt-walled Azores PDO'}],
+    'producers': NO_TIERS8('Pico'),
+}
+
 # Polish pass P4: official or labelled general rows. Always last, so that a rebuild never brings an older row back.
 import p4_gaps
 p4_gaps.apply(C)

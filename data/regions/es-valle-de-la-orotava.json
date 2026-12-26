@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A1040",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1995,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1995-25944",
+     "title": "Orden de 15 de noviembre de 1995 — Reglamento D.O. Valle de La Orotava (in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Ratified by Orden of 15 November 1995 (BOE-A-1995-25944)."
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -258,10 +267,6 @@
      "Vino Dulce Clásico"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [
@@ -271,5 +276,30 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "On the volcanic northern slopes of Tenerife, growers developed the unique cordón trenzado — long braided vine canes stretched across the hillside — adapted to mild temperatures, volcanic soils and humid trade winds. Denominación de Origen Valle de La Orotava was ratified by ministerial order on 15 November 1995.",
+  "key_dates": [
+   {
+    "year": 1995,
+    "event": "D.O. Valle de La Orotava ratified (15 November)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1995-25944",
+    "title": "Orden de 15 de noviembre de 1995 — Reglamento D.O. Valle de La Orotava (in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://dovalleorotava.com/historia-del-cordon-trenzado/",
+    "title": "El cordón trenzado del Valle de La Orotava (in Spanish)",
+    "publisher": "Consejo Regulador de la D.O.P. Valle de La Orotava",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

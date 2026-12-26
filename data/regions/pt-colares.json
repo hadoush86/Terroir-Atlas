@@ -13,8 +13,18 @@
   "register_id": "PDO-PT-A1461",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1908,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.vinhosdelisboa.com/pages/territorio/colares",
+     "title": "Colares — Denominação de Origem desde 1908 (in Portuguese)",
+     "publisher": "Comissão Vitivinícola da Região de Lisboa (CVR Lisboa)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Denominação de Origem demarcated in 1908 (CVR Lisboa)."
   },
   "governing_body": null,
   "eu_protection_date": "1991-12-24",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -192,10 +199,6 @@
      "Malvasia"
     ],
     "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1991-12-24; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [
@@ -209,5 +212,23 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Demarcated in 1908 on the Atlantic coast west of Sintra, Colares is famed for ungrafted (pé franco) Ramisco and Malvasia vines planted deep through wind-blown coastal sand (chão de areia) into underlying clay, which protected them from phylloxera.",
+  "key_dates": [
+   {
+    "year": 1908,
+    "event": "Colares demarcated as a Denominação de Origem"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.vinhosdelisboa.com/pages/territorio/colares",
+    "title": "Colares — Denominação de Origem desde 1908 (in Portuguese)",
+    "publisher": "Comissão Vitivinícola da Região de Lisboa (CVR Lisboa)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

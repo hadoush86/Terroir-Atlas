@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A0113",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1993,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-13740",
+     "title": "Resolución de 20 de julio de 2011 — Reglamento D.O. Lanzarote (citing Orden de 14 de diciembre de 1993, in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Established by Orden of 14 December 1993 (cited in BOE-A-2011-13740)."
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -261,13 +270,34 @@
      "Vino de uvas sobremaduradas"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Following the 18th-century volcanic eruptions that blanketed much of Lanzarote in black volcanic lapilli (picón), growers devised stone-walled hollows (hoyos) in La Geria to trap moisture and shield vines from trade winds. Denominación de Origen Lanzarote was established by Canary Islands order on 14 December 1993.",
+  "key_dates": [
+   {
+    "year": 1993,
+    "event": "D.O. Lanzarote established (14 December)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-13740",
+    "title": "Resolución de 20 de julio de 2011 — Reglamento D.O. Lanzarote (citing Orden de 14 de diciembre de 1993, in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://dolanzarote.com/en/bodegas/bodega-la-geria/",
+    "title": "D.O. Lanzarote — La Geria and Malvasía Volcánica",
+    "publisher": "Consejo Regulador de la Denominación de Origen Vinos de Lanzarote",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }
