@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0332",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1970,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Lambrusco di Sorbara (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised by D.P.R. of 1 May 1970 (G.U. 206, 17 August 1970)."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -200,10 +207,6 @@
      "Lambrusco di Sorbara frizzante"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
@@ -239,5 +242,37 @@
     }
    ]
   }
- ]
+ ],
+ "history": {
+  "text": "Prized since the 19th century on the central Modenese plain north of Modena, the native Lambrusco di Sorbara vine is naturally self-sterile and traditionally interplanted with Lambrusco Salamino for pollination. Lambrusco di Sorbara was recognised as a DOC by presidential decree on 1 May 1970.",
+  "key_dates": [
+   {
+    "year": 1970,
+    "event": "Lambrusco di Sorbara recognised as a DOC (1 May)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://lambrusco.net/denominazioni/lambrusco-di-sorbara-doc/",
+    "title": "Lambrusco di Sorbara DOC (in Italian)",
+    "publisher": "Consorzio Tutela Lambrusco",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://lambrusco.net/vitigni/sorbara/",
+    "title": "Sorbara — Vitigni (in Italian)",
+    "publisher": "Consorzio Tutela Lambrusco",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Lambrusco di Sorbara (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ }
 }

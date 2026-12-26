@@ -5712,6 +5712,129 @@ C['fr-monbazillac'] = {
     'producers': NO_TIERS8('Monbazillac'),
 }
 
+# Tier 5, third list, group 9 (26 Dec 2026): nine Italian DOC appellations
+import t5_italy3 as t5it3
+
+C['it-langhe'] = {
+    'checked': '2026-12-26', 'wine': 'Langhe DOC (Nebbiolo, Rosso, Bianco and varietals)', 'colour': 'Red, white and rosé', 'grape': 'Nebbiolo, Barbera, Arneis',
+    'say': [{'text': 'Langhe', 'na': 'The checked pages give no pronunciation for this Italian regional name.', 'src': [t5it3.LV_LANGHE]}],
+    'taste': {'text': 'Wide range by grape: structured, aromatic Nebbiolo and bright Barbera reds; delicate, dry Arneis, Nascetta, Favorita and Chardonnay whites.', 'src': [t5it3.LV_LANGHE, t5it3.LV_LANGHE_PDF]},
+    'style': {'text': 'Flexible territorial Piedmont DOC covering single-variety wines and blends from both native and international grapes across dry still, frizzante (Freisa) and passito styles.', 'src': [t5it3.LV_LANGHE, t5it3.LV_LANGHE_PDF]},
+    'grapes': {'text': 'Permits varietal wines from Nebbiolo, Barbera, Dolcetto, Freisa, Cabernet Sauvignon, Merlot, Pinot Nero, Arneis, Favorita, Nascetta, Chardonnay, Riesling, Rossese Bianco and Sauvignon, plus Rosso, Bianco and Rosato blends.', 'src': [t5it3.LV_LANGHE, t5it3.LV_LANGHE_PDF]},
+    'levels': {'text': 'One territorial DOC (created 22 November 1994) allowing optional vineyard (vigna) mentions on specified varietals and the Nascetta del Comune di Novello subzone.', 'src': [t5it3.LV_LANGHE, t5it3.LV_LANGHE_PDF]},
+    'area': {'text': 'Hills of the Langhe and Roero around Alba in Cuneo province, over a complex mosaic of marly, calcareous, sandy and clay soils.', 'src': [t5it3.LV_LANGHE]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Langhe DOC'), 'age': NO_AGE9('Langhe DOC'),
+    'food': NA('Not available: the checked consortium page gives no specific dish pairings for Langhe DOC.'), 'foods': [],
+    'try': [{'id': 'it-barolo', 'why': 'Flagship Nebbiolo DOCG on Langhe marl hills'}, {'id': 'it-barbaresco', 'why': 'Neighbouring Nebbiolo DOCG east of Alba'}, {'id': 'it-barbera-d-alba', 'why': 'Dedicated Barbera DOC across the same Alba hills'}],
+    'producers': NO_TIERS8('Langhe DOC'),
+}
+C['it-barbera-d-alba'] = {
+    'checked': '2026-12-26', 'wine': 'Barbera d’Alba', 'colour': 'Red only', 'grape': 'Barbera',
+    'say': [{'text': 'Barbera d’Alba', 'na': 'The checked pages give no pronunciation for this Italian appellation name.', 'src': [t5it3.LV_BARBERA_PDF]}],
+    'taste': {'text': 'Vibrant, fresh red fruit with lively Barbera acidity and fuller structure in Superiore bottlings.', 'src': [t5it3.LV_BARBERA_PDF, t5it3.LV_CHECKIN]},
+    'style': {'text': 'Dry Piedmont red built on Barbera from the Langhe and Roero hills around Alba, made in fresh everyday versions and oak-aged Superiore.', 'src': [t5it3.LV_BARBERA_PDF]},
+    'grapes': {'text': 'Barbera (at least 85%, with up to 15% Nebbiolo permitted under the DOC specification).', 'src': [t5it3.LV_BARBERA_PDF]},
+    'levels': {'text': 'Barbera d’Alba DOC (recognised 27 May 1970) and Barbera d’Alba Superiore (longer minimum cellar ageing before release).', 'src': [t5it3.LV_BARBERA_PDF]},
+    'area': {'text': 'The municipality of Alba plus 39 full communes and 13 partial communes across the Langhe and Roero hills.', 'src': [t5it3.LV_CHECKIN, t5it3.LV_BARBERA_PDF]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Barbera d’Alba'), 'age': NO_AGE9('Barbera d’Alba'),
+    'food': NA('Not available: the checked consortium pages give no specific dish pairings for Barbera d’Alba.'), 'foods': [],
+    'try': [{'id': 'it-barbera-d-asti', 'why': 'Neighbouring Barbera DOCG across the Asti hills'}, {'id': 'it-langhe', 'why': 'Territorial Alba-area DOC covering Nebbiolo, Barbera and whites'}, {'id': 'it-roero', 'why': 'Sandy-hill neighbour across the Tanaro river'}],
+    'producers': NO_TIERS8('Barbera d’Alba'),
+}
+C['it-trento'] = {
+    'checked': '2026-12-26', 'wine': 'Trento DOC (Trentodoc)', 'colour': 'Sparkling white and rosé', 'grape': 'Chardonnay, Pinot Nero, Pinot Bianco',
+    'say': [{'text': 'Trento', 'na': 'The checked pages give no pronunciation for this name.', 'src': [t5it3.TD_DOC]}],
+    'taste': {'text': 'Fine, persistent perlage with crisp mountain acidity and yeast-aged complexity from extended lees contact.', 'src': [t5it3.TD_DOC, t5it3.TD_GLOS]},
+    'style': {'text': 'Mountain traditional-method (Metodo Classico) bottle-fermented sparkling wine in white and rosé, from non-vintage to long-aged Riserva.', 'src': [t5it3.TD_DOC, t5it3.TN_DISC]},
+    'grapes': {'text': 'Chardonnay, Pinot Nero, Pinot Bianco and Meunier, used singly or in any blend.', 'src': [t5it3.TD_GLOS, t5it3.TN_DISC]},
+    'levels': {'text': 'Three minimum lees-ageing tiers within Trento DOC (recognised 9 July 1993): Senza Annata (at least 15 months on lees), Millesimato (at least 24 months) and Riserva (at least 36 months).', 'src': [t5it3.TD_DOC, t5it3.TN_DISC]},
+    'area': {'text': 'Alpine slopes and mountain valleys of the province of Trento, where high-altitude diurnal swings preserve acidity for early-harvested base wines (max grape yield 15 t/ha).', 'src': [t5it3.TD_DOC, t5it3.TN_DISC]},
+    'temp': SPARK_TEMP, 'glass': NA('Not available: no checked official source gives a glass shape for Trento DOC.'), 'decant': NO_DEC9('Trento DOC'), 'age': NO_AGE9('Trento DOC'),
+    'food': NA('Not available: the checked Istituto Trento DOC pages give no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'it-franciacorta', 'why': 'Lombardy’s bottle-fermented sparkling DOCG'}, {'id': 'it-trentino', 'why': 'Still whites and reds from the same Trentino valleys'}, {'id': 'it-alta-langa', 'why': 'Piedmont’s high-altitude Metodo Classico DOCG'}],
+    'producers': NO_TIERS8('Trento DOC'),
+}
+C['it-friuli-colli-orientali'] = {
+    'checked': '2026-12-26', 'wine': 'Friuli Colli Orientali', 'colour': 'White and red (still and sweet)', 'grape': 'Friulano, Ribolla Gialla, Refosco dal Peduncolo Rosso',
+    'say': [{'text': 'Friuli Colli Orientali', 'na': 'The checked pages give no pronunciation for this Italian appellation name.', 'src': [t5it3.CO_TERR]}],
+    'taste': {'text': 'Crisp, aromatic hill whites and savoury native reds, plus sweet meditation wines in historic enclaves.', 'src': [t5it3.CO_TERR, t5it3.CO_CONS]},
+    'style': {'text': 'Hillside Friulian appellation celebrated for pure single-varietal native whites (Friulano, Ribolla Gialla, Malvasia, Picolit/Verduzzo heritage) alongside structured native reds.', 'src': [t5it3.CO_TERR]},
+    'grapes': {'text': 'Native Friulano, Ribolla Gialla, Verduzzo Friulano, Refosco dal Peduncolo Rosso, Schioppettino, Pignolo and Tazzelenghe alongside Pinot Grigio, Sauvignon, Chardonnay and Merlot.', 'src': [t5it3.CO_TERR, t5it3.MASAF('Friuli Colli Orientali')]},
+    'levels': {'text': 'DOC established in 1970, including historic subzones such as Cialla, Rosazzo and Schioppettino di Prepotto; Ramandolo and Colli Orientali del Friuli Picolit are separate DOCGs.', 'src': [t5it3.CO_TERR, t5it3.CO_CONS]},
+    'area': {'text': 'Sun-exposed eastern hills of Udine province in Friuli-Venezia Giulia bordering Slovenia, sheltered by the Julian Prealps and tempered by Adriatic breezes.', 'src': [t5it3.CO_TERR]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Friuli Colli Orientali'), 'age': NO_AGE9('Friuli Colli Orientali'),
+    'food': NA('Not available: the checked consortium pages give no specific dish pairings for Friuli Colli Orientali.'), 'foods': [],
+    'try': [{'id': 'it-collio-goriziano', 'why': 'Immediate border-hill neighbour in Gorizia province'}, {'id': 'it-friuli-grave', 'why': 'Stony alluvial plain DOC further west in Friuli'}, {'id': 'it-ramandolo', 'why': 'Sweet Verduzzo DOCG enclave at the northern edge of the hills'}],
+    'producers': NO_TIERS8('Friuli Colli Orientali'),
+}
+C['it-montepulciano-d-abruzzo'] = {
+    'checked': '2026-12-26', 'wine': 'Montepulciano d’Abruzzo', 'colour': 'Red only', 'grape': 'Montepulciano',
+    'say': [{'text': 'Montepulciano d’Abruzzo', 'na': 'The checked pages give no pronunciation for this name.', 'src': [t5it3.AB_SCHEDA]}],
+    'taste': {'text': 'Intense ruby with violet hues in youth turning garnet with age; ripe red-fruit aromas, generous colour and supple-to-firm tannins.', 'src': [t5it3.AB_DISC, t5it3.AB_SCHEDA]},
+    'style': {'text': 'Dry central-Italian red built on the Montepulciano grape (unrelated to Tuscany’s Vino Nobile di Montepulciano), spanning juicy young reds to structured Riserva bottlings.', 'src': [t5it3.AB_DISC, t5it3.AB_SCHEDA]},
+    'grapes': {'text': 'At least 85% Montepulciano, with up to 15% other non-aromatic red varieties authorised in Abruzzo.', 'src': [t5it3.AB_DISC, t5it3.AB_SCHEDA]},
+    'levels': {'text': 'Montepulciano d’Abruzzo DOC (recognised 24 May 1968), Riserva (aged at least 2 years, including wood), regional subzones, and the separate Colline Teramane Montepulciano d’Abruzzo DOCG.', 'src': [t5it3.AB_SCHEDA, t5it3.AB_DISC]},
+    'area': {'text': 'Hilly coastal and inland slopes across Abruzzo between the Apennines (Gran Sasso and Maiella) and the Adriatic Sea.', 'src': [t5it3.AB_DISC, t5it3.AB_SCHEDA]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Montepulciano d’Abruzzo'), 'age': NO_AGE9('Montepulciano d’Abruzzo'),
+    'food': NA('Not available: the checked consortium technical sheet gives no specific dish pairings for Montepulciano d’Abruzzo.'), 'foods': [],
+    'try': [{'id': 'it-colline-teramane-montepulciano-d-abruzzo', 'why': 'The stricter northern Abruzzo Montepulciano DOCG'}, {'id': 'it-cerasuolo-d-abruzzo', 'why': 'Deep-pink Montepulciano rosé DOC from the same region'}, {'id': 'it-trebbiano-d-abruzzo', 'why': 'Abruzzo’s flagship white-wine DOC'}],
+    'producers': NO_TIERS8('Montepulciano d’Abruzzo'),
+}
+C['it-sicilia'] = {
+    'checked': '2026-12-26', 'wine': 'Sicilia DOC', 'colour': 'White, red, rosé and sparkling', 'grape': 'Nero d’Avola, Grillo, Catarratto',
+    'say': [{'text': 'Sicilia', 'na': 'The checked pages give no pronunciation for this Italian regional name.', 'src': [t5it3.SI_CONS]}],
+    'taste': {'text': 'Nero d’Avola: ruby-garnet, structured and tannic with ageability. Frappato: fine, fruity, for early drinking. Grillo and Catarratto: pale straw, crisp and aromatic Mediterranean whites.', 'src': [t5it3.SI_VIT]},
+    'style': {'text': 'Island-wide Sicilian DOC spotlighting native island grapes (Nero d’Avola, Grillo, Catarratto, Frappato, Perricone, Nocera, Carricante) alongside international varieties.', 'src': [t5it3.SI_CONS, t5it3.SI_VIT]},
+    'grapes': {'text': 'Led by Nero d’Avola, Grillo (a Catarratto × Zibibbo cross), Catarratto, Frappato, Perricone, Nocera, Nerello Mascalese, Nerello Cappuccio and Carricante.', 'src': [t5it3.SI_VIT]},
+    'levels': {'text': 'One island-wide DOC established on 22 November 2011 (covering Bianco, Rosso, Rosato, Spumante, Vendemmia Tardiva and varietal bottlings); Etna, Cerasuolo di Vittoria and Marsala remain separate appellations.', 'src': [t5it3.SI_CONS]},
+    'area': {'text': 'Spans the island of Sicily across coastal plains, inland hills and volcanic foothills — from Trapani and Agrigento in the west to Catania, Messina and Siracusa in the east.', 'src': [t5it3.SI_VIT, t5it3.SI_CONS]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Sicilia DOC'),
+    'age': {'text': 'Consorzio notes Nero d’Avola is suited to ageing while Frappato and light Catarratto styles are best drunk young; no fixed number of years is given.', 'src': [t5it3.SI_VIT]},
+    'food': NA('Not available: the checked Sicilia DOC consortium pages give no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'it-etna', 'why': 'High-altitude volcanic Nerello Mascalese and Carricante DOC'}, {'id': 'it-cerasuolo-di-vittoria', 'why': 'Sicily’s only DOCG, blending Nero d’Avola and Frappato'}, {'id': 'it-marsala', 'why': 'Western Sicily’s historic fortified wine DOC'}],
+    'producers': IT_OLD('Sicilia DOC', 'a 4 April 2023 board-election announcement of the Consorzio di Tutela Vini DOC Sicilia'),
+}
+C['it-lambrusco-di-sorbara'] = {
+    'checked': '2026-12-26', 'wine': 'Lambrusco di Sorbara', 'colour': 'Rosé to light ruby red (frizzante and spumante)', 'grape': 'Lambrusco di Sorbara, Lambrusco Salamino',
+    'say': [{'text': 'Lambrusco di Sorbara', 'na': 'The checked pages give no pronunciation for this Italian appellation name.', 'src': [t5it3.LM_SORB]}],
+    'taste': {'text': 'Pale rosé to light ruby with lively pink foam; signature violet and rose-petal florals with blueberry, cherry and red-fruit notes, brisk acidity and graceful tannin.', 'src': [t5it3.LM_SORB, t5it3.LM_VIT]},
+    'style': {'text': 'The palest, most aromatic and highest-acid of the Modenese Lambruscos — delicate and light-bodied in secco, semisecco, amabile or dolce styles.', 'src': [t5it3.LM_SORB]},
+    'grapes': {'text': 'At least 60% Lambrusco di Sorbara, up to 40% Lambrusco Salamino (needed to pollinate self-sterile Sorbara vines), and up to 15% other Lambrusco varieties.', 'src': [t5it3.LM_SORB, t5it3.LM_VIT]},
+    'levels': {'text': 'One DOC (recognised 1 May 1970) covering rosso and rosato in secco, semisecco, amabile and dolce sweetness levels (max grape yield 180 q/ha).', 'src': [t5it3.LM_SORB, t5it3.MASAF('Lambrusco di Sorbara')]},
+    'area': {'text': 'Twelve communes on the central Modenese plain north of Modena: Bastiglia, Bomporto, Campogalliano, Camposanto, Carpi, Castelfranco Emilia, Modena, Nonantola, Ravarino, San Cesario, San Prospero and Soliera.', 'src': [t5it3.LM_SORB]},
+    'temp': SPARK_TEMP, 'glass': NA('Not available: no checked official source gives a glass shape for Lambrusco di Sorbara.'), 'decant': NO_DEC9('Lambrusco di Sorbara'), 'age': NO_AGE9('Lambrusco di Sorbara'),
+    'food': NA('Not available: the checked consortium page praises its food versatility without naming specific dishes.'), 'foods': [],
+    'try': [{'id': 'it-lambrusco-grasparossa-di-castelvetro', 'why': 'Deeper, fuller hillside Lambrusco DOC south of Modena'}, {'id': 'it-lambrusco-salamino-di-santa-croce', 'why': 'Neighbouring Modenese Lambrusco DOC'}, {'id': 'it-colli-bolognesi', 'why': 'Emilian hills immediately east around Bologna'}],
+    'producers': NO_TIERS8('Lambrusco di Sorbara'),
+}
+C['it-verdicchio-di-matelica'] = {
+    'checked': '2026-12-26', 'wine': 'Verdicchio di Matelica', 'colour': 'White only (still, spumante and passito)', 'grape': 'Verdicchio',
+    'say': [{'text': 'Verdicchio di Matelica', 'na': 'The checked pages give no pronunciation for this Italian appellation name.', 'src': [t5it3.IMT_MAT]}],
+    'taste': {'text': 'Crystalline pale straw with green glints; citrus, hawthorn, broom flower and sweet-to-bitter almond over a taut, saline, high-acid palate.', 'src': [t5it3.IMT_MAT]},
+    'style': {'text': 'A crisp, structured “mountain Verdicchio” from an inland Apennine valley — drier and more linear than coastal Castelli di Jesi, with spumante and passito styles also permitted.', 'src': [t5it3.IMT_MAT, t5it3.MASAF('Verdicchio di Matelica')]},
+    'grapes': {'text': 'At least 85% Verdicchio, with up to 15% other white varieties grown in the Marche.', 'src': [t5it3.IMT_MAT]},
+    'levels': {'text': 'Verdicchio di Matelica DOC (recognised 21 July 1967, the Marche’s first DOC) covers still, spumante and passito; Verdicchio di Matelica Riserva is a separate DOCG.', 'src': [t5it3.IMT_MAT, t5it3.MASAF('Verdicchio di Matelica')]},
+    'area': {'text': 'About 381.68 ha at 250 to 700 m elevation in the inland north–south Esino valley across parts of Matelica, Esanatoglia, Gagliole, Castelraimondo, Camerino, Pioraco (Macerata), Cerreto d’Esi and Fabriano (Ancona), over calcarenite and marly-limestone soils (<14 °C mean temperature, >700–800 mm annual rain).', 'src': [t5it3.IMT_MAT]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Verdicchio di Matelica'), 'age': NO_AGE9('Verdicchio di Matelica'),
+    'food': NA('Not available: the checked IMT page gives no specific dish pairings for Verdicchio di Matelica.'), 'foods': [],
+    'try': [{'id': 'it-verdicchio-dei-castelli-di-jesi', 'why': 'Larger, sea-influenced Verdicchio DOC downstream toward the Adriatic'}, {'id': 'it-verdicchio-di-matelica-riserva', 'why': 'The separate age-worthy Riserva DOCG of the same valley'}, {'id': 'it-rosso-conero', 'why': 'Coastal Marche Montepulciano red DOC on Monte Conero'}],
+    'producers': IT_OLD('Verdicchio di Matelica', 'the Istituto Marchigiano di Tutela Vini (IMT) member list dated 1 January 2026'),
+}
+C['it-rosso-conero'] = {
+    'checked': '2026-12-26', 'wine': 'Rosso Conero', 'colour': 'Red only', 'grape': 'Montepulciano',
+    'say': [{'text': 'Rosso Conero', 'na': 'The checked pages give no pronunciation for this Italian appellation name.', 'src': [t5it3.IMT_CON]}],
+    'taste': {'text': 'Deep ruby with violet glints turning garnet with age; sour cherry (amarena), raspberry, plum and violet notes with firm tannins, lively acidity and savoury grip.', 'src': [t5it3.IMT_CON]},
+    'style': {'text': 'Structured, full-bodied coastal Marche red from late-harvested Montepulciano grown on the limestone-clay slopes of Monte Conero.', 'src': [t5it3.IMT_CON]},
+    'grapes': {'text': 'At least 85% Montepulciano, with up to 15% other non-aromatic red varieties authorised in the Marche.', 'src': [t5it3.IMT_CON]},
+    'levels': {'text': 'Rosso Conero DOC (recognised 21 July 1967); Conero Riserva is a separate DOCG requiring extended ageing.', 'src': [t5it3.IMT_CON, t5it3.MASAF('Rosso Cònero')]},
+    'area': {'text': 'About 109.82 ha (2025: 8,464 hl certified) across Ancona, Offagna, Camerano, Sirolo, Numana and parts of Castelfidardo and Osimo on the Adriatic promontory of Monte Conero (hills around 200 m, peak 550 m), over calcareous-chalk and clay soils (~15 °C mean temperature, ~700 mm annual rain).', 'src': [t5it3.IMT_CON]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Rosso Conero'),
+    'age': {'text': 'The official MASAF disciplinare notes Rosso Conero can evolve in bottle for over 10 years as its youthful tannins soften.', 'src': [t5it3.MASAF('Rosso Cònero')]},
+    'food': NA('Not available: the checked IMT page gives no specific dish pairings for Rosso Conero.'), 'foods': [],
+    'try': [{'id': 'it-conero', 'why': 'The separate Conero Riserva DOCG from the same coastal promontory'}, {'id': 'it-rosso-piceno', 'why': 'Broader Marche Montepulciano–Sangiovese red DOC'}, {'id': 'it-montepulciano-d-abruzzo', 'why': 'Abruzzo’s flagship Montepulciano red DOC further south'}],
+    'producers': NO_TIERS8('Rosso Conero'),
+}
+
 # Polish pass P4: official or labelled general rows. Always last, so that a rebuild never brings an older row back.
 import p4_gaps
 p4_gaps.apply(C)

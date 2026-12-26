@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0723",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1968,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.vinidabruzzo.it/wp-content/uploads/2024/04/MONTEPULCIANO-DABRUZZO-DOC.pdf",
+     "title": "Scheda tecnica Montepulciano d’Abruzzo DOC (DPR 24.05.1968, in Italian)",
+     "publisher": "Consorzio Tutela Vini d’Abruzzo",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised by D.P.R. of 24 May 1968 (G.U. 178, 15 July 1968)."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -191,12 +198,7 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
  },
@@ -230,5 +232,30 @@
     }
    ]
   }
- ]
+ ],
+ "history": {
+  "text": "Montepulciano d’Abruzzo became Abruzzo’s flagship red appellation when recognised as a DOC by presidential decree on 24 May 1968, establishing a regional framework across the hilly coastal and Apennine foothills of Abruzzo that has since been refined with dedicated subzones and the separate Colline Teramane DOCG.",
+  "key_dates": [
+   {
+    "year": 1968,
+    "event": "Montepulciano d’Abruzzo recognised as a DOC (24 May)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.vinidabruzzo.it/wp-content/uploads/2024/04/MONTEPULCIANO-DABRUZZO-DOC.pdf",
+    "title": "Scheda tecnica Montepulciano d’Abruzzo DOC (DPR 24.05.1968, in Italian)",
+    "publisher": "Consorzio Tutela Vini d’Abruzzo",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vinidabruzzo.it/wp-content/uploads/2024/02/Montepulciano-dAbruzzo-Disciplinare.pdf",
+    "title": "Disciplinare di produzione Montepulciano d’Abruzzo DOC (in Italian)",
+    "publisher": "Consorzio Tutela Vini d’Abruzzo",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ }
 }
