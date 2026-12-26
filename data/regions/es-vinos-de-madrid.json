@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A1525",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1990,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1990-30081",
+     "title": "Orden de 19 de noviembre de 1990 — Reglamento D.O. Vinos de Madrid (in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Ratified by Orden of 19 November 1990 (BOE-A-1990-30081)."
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -216,10 +225,6 @@
      "Vino espumoso de calidad"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [
@@ -229,5 +234,23 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Following its precursor Denominación Específica approved in 1986, Denominación de Origen Vinos de Madrid and its Consejo Regulador were formally ratified by ministerial order on 19 November 1990 (EU PDO registered 15 November 1996), uniting four distinct subzones around the Spanish capital: Arganda, Navalcarnero, San Martín de Valdeiglesias and El Molar.",
+  "key_dates": [
+   {
+    "year": 1990,
+    "event": "D.O. Vinos de Madrid ratified by ministerial order (19 November)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1990-30081",
+    "title": "Orden de 19 de noviembre de 1990 — Reglamento D.O. Vinos de Madrid (in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

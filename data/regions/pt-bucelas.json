@@ -13,8 +13,18 @@
   "register_id": "PDO-PT-A1463",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1911,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.vinhosdelisboa.com/pages/territorio/bucelas",
+     "title": "Bucelas — Denominação de Origem desde 1911 (in Portuguese)",
+     "publisher": "Comissão Vitivinícola da Região de Lisboa (CVR Lisboa)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Demarcated as a Denominação de Origem in 1911 (CVR Lisboa; cited in Decreto-Lei n.º 377/93)."
   },
   "governing_body": null,
   "eu_protection_date": "1991-12-24",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -170,13 +177,37 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1991-12-24; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Demarcated in 1911 just north of Lisbon, Bucelas is Portugal’s historic white-only Denominação de Origem — famed for centuries as “Bucellas” or “Charneco” at the English court for its crisp, age-worthy Arinto wines grown on shell-fossil limestone soils.",
+  "key_dates": [
+   {
+    "year": 1911,
+    "event": "Bucelas demarcated as a Denominação de Origem"
+   },
+   {
+    "year": 1993,
+    "event": "DOC Bucelas statute updated by Decreto-Lei n.º 377/93 (5 November)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.vinhosdelisboa.com/pages/territorio/bucelas",
+    "title": "Bucelas — Denominação de Origem desde 1911 (in Portuguese)",
+    "publisher": "Comissão Vitivinícola da Região de Lisboa (CVR Lisboa)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1993-665161",
+    "title": "Decreto-Lei n.º 377/93 (5 November 1993): DOC Bucelas (citing 1911 demarcation, in Portuguese)",
+    "publisher": "Diário da República",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

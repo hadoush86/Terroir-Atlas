@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A0622",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1991,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1991-6773",
+     "title": "Orden de 9 de marzo de 1991 — Reconocimiento D.O. Cigales (in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised by Orden of 9 March 1991 (BOE-A-1991-6773)."
   },
   "governing_body": null,
   "eu_protection_date": "1992-06-20"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -205,10 +214,6 @@
      "Vino espumoso de calidad"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1992-06-20; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [
@@ -225,5 +230,30 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Historically famed across Castilla y León for pale, refreshing claretes and rosados from the Pisuerga valley north of Valladolid, Cigales was recognised as a Denominación de Origen by ministerial order on 9 March 1991 and today also produces structured oak-aged Tempranillo reds, whites and sparkling wines.",
+  "key_dates": [
+   {
+    "year": 1991,
+    "event": "D.O. Cigales recognised by ministerial order (9 March)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1991-6773",
+    "title": "Orden de 9 de marzo de 1991 — Reconocimiento D.O. Cigales (in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/cigales_2022_03_25.pdf",
+    "title": "Pliego de Condiciones de la DOP Cigales (in Spanish)",
+    "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

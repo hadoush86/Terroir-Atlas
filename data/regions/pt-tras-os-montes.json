@@ -13,8 +13,18 @@
   "register_id": "PDO-PT-A1466",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2006,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://diariodarepublica.pt/dr/detalhe/portaria/1204-2006-546039",
+     "title": "Portaria n.º 1204/2006 (9 November 2006): DO Trás-os-Montes and sub-regions (in Portuguese)",
+     "publisher": "Diário da República",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Codified by Portaria n.º 1204/2006 of 9 November 2006 (updated by Portaria n.º 223/2020)."
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -235,13 +242,38 @@
      "Vinho licoroso"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Occupying Portugal’s mountainous northeastern corner above the Douro, DO Trás-os-Montes and its three sub-regions — Chaves, Planalto Mirandês and Valpaços — were codified under Portaria n.º 1204/2006 on 9 November 2006 and updated by Portaria n.º 223/2020 on 22 September 2020.",
+  "key_dates": [
+   {
+    "year": 2006,
+    "event": "DO Trás-os-Montes and its three sub-regions codified by Portaria n.º 1204/2006 (9 November)"
+   },
+   {
+    "year": 2020,
+    "event": "DO Trás-os-Montes regulation updated by Portaria n.º 223/2020 (22 September)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://diariodarepublica.pt/dr/detalhe/portaria/1204-2006-546039",
+    "title": "Portaria n.º 1204/2006 (9 November 2006): DO Trás-os-Montes and sub-regions (in Portuguese)",
+    "publisher": "Diário da República",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://diariodarepublica.pt/dr/detalhe/portaria/223-2020-143437626",
+    "title": "Portaria n.º 223/2020 (22 September 2020): DO Trás-os-Montes regulation (in Portuguese)",
+    "publisher": "Diário da República",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -17,8 +17,18 @@
   "register_id": "PDO-ES-A0746",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1994,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-24852",
+     "title": "Orden de 2 de noviembre de 1994 — Reglamento D.O. Chacolí de Bizkaia-Bizkaiko Txakolina (in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised by Basque Orden of 1 March 1994 and ratified by Orden of 2 November 1994 (BOE-A-1994-24852)."
   },
   "governing_body": null,
   "eu_protection_date": "1999-02-19"
@@ -39,9 +49,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -187,13 +196,26 @@
   "boundary_note": "Centre of the main cluster of the 108 municipalities placed from the product specification's list (4 names could not be placed). This is a marker, not the boundary."
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Reviving centuries-old Atlantic coastal viticulture in Biscay (Bizkaia), Denominación de Origen Bizkaiko Txakolina / Chacolí de Bizkaia was definitively recognised by Basque ministerial order on 1 March 1994 and ratified nationally by BOE order on 2 November 1994.",
+  "key_dates": [
+   {
+    "year": 1994,
+    "event": "D.O. Bizkaiko Txakolina recognised (1 March) and ratified in BOE (2 November)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-24852",
+    "title": "Orden de 2 de noviembre de 1994 — Reglamento D.O. Chacolí de Bizkaia-Bizkaiko Txakolina (in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

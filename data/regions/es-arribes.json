@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A0614",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 2007,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2008-9914",
+     "title": "Resolución D.O. Arribes (citing Orden AYG/1264/2007 of 11 July 2007, in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised by Orden AYG/1264/2007 of 11 July 2007 (published in BOE-A-2008-9914)."
   },
   "governing_body": null,
   "eu_protection_date": "2004-04-16"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -211,13 +220,27 @@
      "Fermentado en barrica"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Set along the steep granite canyons carved by the River Duero between southwestern Zamora and northwestern Salamanca, Arribes was recognised as a Denominación de Origen by Castilla y León Orden AYG/1264/2007 on 11 July 2007 (published in BOE in 2008), safeguarding rare local varieties led by Juan García.",
+  "key_dates": [
+   {
+    "year": 2007,
+    "event": "D.O. Arribes recognised by Orden AYG/1264/2007 (11 July)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2008-9914",
+    "title": "Resolución D.O. Arribes (citing Orden AYG/1264/2007 of 11 July 2007, in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

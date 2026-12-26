@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A1523",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1986,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2007-49",
+     "title": "Orden APA/4026/2006 — D.O. Costers del Segre (citing 1986 and 1988 orders, in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Founded in 1986 and ratified in 1988 (cited in BOE-A-2007-49)."
   },
   "governing_body": null,
   "eu_protection_date": "1989-10-07"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -258,13 +267,31 @@
      "Vino espumoso de calidad: Moscateles"
     ],
     "why": "The specification names them for that wine, but each fits no single variety in VIVC."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1989-10-07; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Created in 1986 in Catalonia’s inland Lleida province and ratified nationally in 1988, Costers del Segre pioneered modern mosaic-style Catalan viticulture across scattered continental subzones from the Ebro basin up into the Pyrenean foothills.",
+  "key_dates": [
+   {
+    "year": 1986,
+    "event": "D.O. Costers del Segre founded in Catalonia"
+   },
+   {
+    "year": 1988,
+    "event": "D.O. Costers del Segre ratified nationally"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2007-49",
+    "title": "Orden APA/4026/2006 — D.O. Costers del Segre (citing 1986 and 1988 orders, in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -6745,6 +6745,127 @@ C['it-ciro'] = {
     'producers': NO_TIERS8('Cirò'),
 }
 
+# Tier 5, fourth list, group 17 (26 Dec 2026): nine Iberian DOC/DOP appellations
+import t5_iberia4 as t5ib4
+
+C['es-vinos-de-madrid'] = {
+    'checked': '2026-12-26', 'wine': 'Vinos de Madrid DOP (red, white, rosé and sparkling)', 'colour': 'Red, white, rosé and sparkling', 'grape': 'Garnacha Tinta, Tempranillo, Malvar',
+    'say': [{'text': 'Vinos de Madrid', 'na': 'The checked official source gives no pronunciation for this Spanish appellation name.', 'src': [t5ib4.MAD_BOE]}],
+    'taste': NA('Not available: the checked BOE Vinos de Madrid regulation establishes styles and subzones without listing specific aroma descriptors.'),
+    'style': {'text': 'Diverse central Spanish DOP spanning dry reds (young to oak-aged), fresh whites, rosés and sparkling wines across four subzones around Madrid.', 'src': [t5ib4.MAD_BOE]},
+    'grapes': {'text': 'Preferred red varieties are Garnacha Tinta (Navalcarnero, San Martín de Valdeiglesias, El Molar) and Tempranillo / Tinto Fino (Arganda); preferred whites are Malvar and Albillo Real, with Airén, Viura, Parellada, Torrontés, Moscatel, Cabernet Sauvignon, Merlot and Syrah also authorised.', 'src': [t5ib4.MAD_BOE]},
+    'levels': {'text': 'D.O.P. Vinos de Madrid (ratified by Orden of 19 November 1990) across four subzones: Arganda, Navalcarnero, San Martín de Valdeiglesias and El Molar.', 'src': [t5ib4.MAD_BOE]},
+    'area': {'text': 'Four subzones surrounding the Comunidad de Madrid, spanning river terraces in Arganda to higher granite foothills in San Martín de Valdeiglesias.', 'src': [t5ib4.MAD_BOE]},
+    'temp': MIX_TEMP5, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Vinos de Madrid'), 'age': NO_AGE9('Vinos de Madrid'),
+    'food': NA('Not available: the checked BOE Vinos de Madrid regulation names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'es-mentrida', 'why': 'Immediate western neighbour in Toledo sharing old-vine Garnacha'}, {'id': 'es-cebreros', 'why': 'High-altitude Sierra de Gredos Garnacha and Albillo Real neighbour'}, {'id': 'es-la-mancha', 'why': 'Vast central plateau neighbour to the south'}],
+    'producers': NO_TIERS8('Vinos de Madrid'),
+}
+C['es-costers-del-segre'] = {
+    'checked': '2026-12-26', 'wine': 'Costers del Segre DOP (red, white, rosé and sparkling)', 'colour': 'Red, white, rosé and sparkling', 'grape': 'Garnatxa Negra, Tempranillo, Macabeu',
+    'say': [{'text': 'Costers del Segre', 'na': 'The checked official source gives no pronunciation for this Catalan appellation name.', 'src': [t5ib4.COS_BOE]}],
+    'taste': NA('Not available: the checked BOE Costers del Segre regulation defines subzones and varieties without listing specific tasting notes.'),
+    'style': {'text': 'Continental Catalan mosaic DOP producing dry reds, whites, rosés and sparkling wines from both indigenous Catalan grapes and international varieties.', 'src': [t5ib4.COS_BOE]},
+    'grapes': {'text': 'Reds include Garnatxa Negra, Ull de Llebre (Tempranillo), Trepat, Monastrell, Cabernet Sauvignon, Merlot, Syrah, Pinot Noir and Cabernet Franc; whites include Macabeu, Xarel·lo, Parellada, Garnatxa Blanca, Chardonnay, Sauvignon Blanc and Riesling.', 'src': [t5ib4.COS_BOE]},
+    'levels': {'text': 'D.O.P. Costers del Segre (founded 1986, ratified 1988) covering scattered subzones across Lleida province including Raimat, Artesa, Valls del Riu Corb, Les Garrigues, Pallars Jussà and Segrià.', 'src': [t5ib4.COS_BOE]},
+    'area': {'text': 'Dispersed continental calcareous slopes across the province of Lleida in western Catalonia, from the Segre basin to the Pyrenean foothills.', 'src': [t5ib4.COS_BOE]},
+    'temp': MIX_TEMP5, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Costers del Segre'), 'age': NO_AGE9('Costers del Segre'),
+    'food': NA('Not available: the checked BOE Costers del Segre regulation names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'es-somontano', 'why': 'Aragonese Pyrenean-foothill neighbour immediately west'}, {'id': 'es-priorat', 'why': 'Southern Catalan slate-slope Garnatxa and Carinyena benchmark'}, {'id': 'es-penedes', 'why': 'Coastal Catalan neighbour sharing Macabeu, Xarel·lo and Parellada'}],
+    'producers': NO_TIERS8('Costers del Segre'),
+}
+C['es-bizkaiko-txakolina'] = {
+    'checked': '2026-12-26', 'wine': 'Bizkaiko Txakolina DOP (Atlantic white, rosé and red)', 'colour': 'Mostly white; also rosé and red', 'grape': 'Hondarrabi Zuri, Hondarrabi Beltza',
+    'say': [{'text': 'Bizkaiko Txakolina', 'na': 'The checked official source gives no pronunciation for this Basque appellation name.', 'src': [t5ib4.BIZ_BOE]}],
+    'taste': NA('Not available: the checked BOE Bizkaiko Txakolina ratification order does not list detailed aroma descriptors beyond crisp Atlantic white, Ojo de Gallo rosé and young red styles.'),
+    'style': {'text': 'Crisp, high-acid Atlantic Basque white wine (including barrel-fermented styles) alongside smaller volumes of pale Ojo de Gallo rosé and light, herbaceous red.', 'src': [t5ib4.BIZ_BOE]},
+    'grapes': {'text': 'Recommended indigenous varieties are Hondarrabi Zuri (Ondarrabi Zuri) for whites and Hondarrabi Beltza for rosés and reds, alongside authorised Petit Courbu (Hondarrabi Zuri Zerratia), Folle Blanche, Gros Manseng, Petit Manseng, Sauvignon Blanc, Riesling and Chardonnay.', 'src': [t5ib4.BIZ_BOE]},
+    'levels': {'text': 'D.O.P. Bizkaiko Txakolina / Chacolí de Bizkaia (recognised 1 March 1994, ratified by BOE Orden of 2 November 1994).', 'src': [t5ib4.BIZ_BOE]},
+    'area': {'text': 'Humid, temperate Atlantic mid-slopes across the province of Bizkaia in the Basque Country, on shallow clay-loam soils over limestone and marl.', 'src': [t5ib4.BIZ_BOE]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Bizkaiko Txakolina'), 'age': NO_AGE9('Bizkaiko Txakolina'),
+    'food': NA('Not available: the checked BOE Bizkaiko Txakolina order names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'es-getariako-txakolina', 'why': 'Coastal Gipuzkoa neighbour for spritzy Hondarrabi Zuri whites'}, {'id': 'es-arabako-txakolina', 'why': 'Inland Basque Txakoli appellation to the south'}, {'id': 'es-rias-baixas', 'why': 'Atlantic Galician benchmark for crisp coastal white wine'}],
+    'producers': NO_TIERS8('Bizkaiko Txakolina'),
+}
+C['es-cigales'] = {
+    'checked': '2026-12-26', 'wine': 'Cigales DOP (rosado/clarete, red, white and sparkling)', 'colour': 'Rosé, red, white and sparkling', 'grape': 'Tempranillo, Garnacha Tinta, Verdejo',
+    'say': [{'text': 'Cigales', 'na': 'The checked official source gives no pronunciation for this Castilian appellation name.', 'src': [t5ib4.CIG_BOE]}],
+    'taste': {'text': 'Rosados and claretes range from violet-pink to strawberry, salmon and onion-skin with a fresh, light, balanced palate; oak-aged reds show fruit alongside toasted, spicy, balsamic and mineral notes.', 'src': [t5ib4.CIG_MAPA]},
+    'style': {'text': 'Castilla y León DOP historically centred on fresh rosados/claretes, now equally noted for oak-aged Tempranillo reds alongside whites and quality sparkling wines.', 'src': [t5ib4.CIG_MAPA]},
+    'grapes': {'text': 'Tempranillo (Tinta del País) and Garnacha Tinta lead reds and rosados (with Cabernet Sauvignon, Merlot and Syrah also permitted); whites draw on Verdejo, Albillo Mayor and Sauvignon Blanc.', 'src': [t5ib4.CIG_MAPA]},
+    'levels': {'text': 'D.O.P. Cigales (Orden of 9 March 1991): Rosado/Clarete, Blanco, Tinto (Joven, Roble, Crianza, Reserva, Gran Reserva) and Espumoso de Calidad; max yields 7,000 kg/ha (reds) and 9,000 kg/ha (whites, rosados, sparkling).', 'src': [t5ib4.CIG_BOE, t5ib4.CIG_MAPA]},
+    'area': {'text': 'Pisuerga river valley straddling Valladolid and Palencia in Castilla y León under an extreme continental climate (mean 10.5–12.5 °C, swings from −6 °C to 40 °C) on alkaline soils (~pH 8.1).', 'src': [t5ib4.CIG_MAPA]},
+    'temp': MIX_TEMP5, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Cigales'), 'age': NO_AGE9('Cigales'),
+    'food': NA('Not available: the checked MAPA Cigales Pliego de Condiciones names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'es-ribera-del-duero', 'why': 'High-plateau Tempranillo red neighbour to the east'}, {'id': 'es-toro', 'why': 'Structured Tinta de Toro neighbour to the southwest'}, {'id': 'es-rueda', 'why': 'Immediate southern Valladolid neighbour famous for Verdejo whites'}],
+    'producers': NO_TIERS8('Cigales'),
+}
+C['es-arribes'] = {
+    'checked': '2026-12-26', 'wine': 'Arribes DOP (Juan García reds, rosés and whites)', 'colour': 'Red, rosé and white', 'grape': 'Juan García, Rufete, Malvasía Castellana',
+    'say': [{'text': 'Arribes', 'na': 'The checked official source gives no pronunciation for this Castilian appellation name.', 'src': [t5ib4.ARR_BOE]}],
+    'taste': NA('Not available: the checked BOE Arribes recognition resolution confirms dry red, rosé and white styles without listing specific aroma descriptors.'),
+    'style': {'text': 'Small-production Duero-canyon DOP preserving rare indigenous red and white grapes in young and oak-aged dry styles.', 'src': [t5ib4.ARR_BOE]},
+    'grapes': {'text': 'Anchored by indigenous Juan García (Mouratón) alongside Rufete, Bruñal, Tempranillo, Mencía, Garnacha Tinta and Syrah for reds, and Malvasía Castellana, Verdejo, Albillo Real and Albillo Mayor for whites.', 'src': [t5ib4.ARR_BOE]},
+    'levels': {'text': 'D.O.P. Arribes (recognised by Orden AYG/1264/2007 of 11 July 2007, published in BOE-A-2008-9914).', 'src': [t5ib4.ARR_BOE]},
+    'area': {'text': 'Steep granite valleys and penillanura along the River Duero canyons on the Portuguese border across southwestern Zamora and northwestern Salamanca.', 'src': [t5ib4.ARR_BOE]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Arribes'), 'age': NO_AGE9('Arribes'),
+    'food': NA('Not available: the checked BOE Arribes resolution names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'es-toro', 'why': 'Upstream Zamora red appellation along the Duero'}, {'id': 'es-sierra-de-salamanca', 'why': 'Mountain Salamanca neighbour devoted to indigenous Rufete'}, {'id': 'pt-douro', 'why': 'Immediate cross-border Portuguese continuation of the Duero/Douro canyon'}],
+    'producers': NO_TIERS8('Arribes'),
+}
+C['es-binissalem'] = {
+    'checked': '2026-12-26', 'wine': 'Binissalem DOP (Mallorcan red, white, rosé and sparkling)', 'colour': 'Red, white, rosé and sparkling', 'grape': 'Manto Negro, Moll, Moscatel',
+    'say': [{'text': 'Binissalem', 'na': 'The checked official source gives no pronunciation for this Mallorcan town name.', 'src': [t5ib4.BIN_BOE]}],
+    'taste': NA('Not available: the checked BOE and MAPA Binissalem regulation texts define principal varieties and styles without listing detailed tasting descriptors.'),
+    'style': {'text': 'Mallorca’s historic inland DOP producing Mediterranean reds led by indigenous Manto Negro alongside crisp Moll whites, rosés and sparkling wines.', 'src': [t5ib4.BIN_BOE, t5ib4.BIN_MAPA]},
+    'grapes': {'text': 'Principal varieties are Manto Negro (minimum 30% in reds), Moll (Prensal Blanco) and Moscatel, joined by Callet, Gorgollassa, Tempranillo, Monastrell, Cabernet Sauvignon, Merlot, Syrah and Chardonnay.', 'src': [t5ib4.BIN_BOE, t5ib4.BIN_MAPA]},
+    'levels': {'text': 'D.O.P. Binissalem (established by Balearic Decreto 84/1990 of 20 September 1990; nationally ratified 1991).', 'src': [t5ib4.BIN_BOE]},
+    'area': {'text': 'Central Mallorca (Balearic Islands), sheltered from northern winds by the Serra de Tramuntana range.', 'src': [t5ib4.BIN_BOE, t5ib4.BIN_MAPA]},
+    'temp': MIX_TEMP5, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Binissalem'), 'age': NO_AGE9('Binissalem'),
+    'food': NA('Not available: the checked BOE and MAPA Binissalem texts name no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'es-pla-i-llevant', 'why': 'Eastern Mallorcan DOP sharing Callet and Moll'}, {'id': 'es-mallorca', 'why': 'Island-wide PGI covering wider Mallorcan vineyard areas'}, {'id': 'es-priorat', 'why': 'Mainland Mediterranean Catalan benchmark for warm-climate reds'}],
+    'producers': NO_TIERS8('Binissalem'),
+}
+C['pt-dotejo'] = {
+    'checked': '2026-12-26', 'wine': 'DO Tejo DOC (white, red, rosé, sparkling and fortified)', 'colour': 'White, red, rosé, sparkling and fortified', 'grape': 'Fernão Pires, Touriga Nacional, Castelão',
+    'say': [{'text': 'DO Tejo', 'na': 'The checked official source gives no pronunciation for this Portuguese appellation name.', 'src': [t5ib4.DOTEJO_DR]}],
+    'taste': NA('Not available: the checked Diário da República and CVR Tejo pages describe sub-regions and terroir zones without listing specific tasting notes.'),
+    'style': {'text': 'Strict DOC tier of Portugal’s Tagus valley (formerly DOC Ribatejo), spanning crisp aromatic whites, fruit-forward and structured reds, rosés, sparkling wines and late-harvest/fortified styles.', 'src': [t5ib4.DOTEJO_DR, t5ib4.DOTEJO_TER]},
+    'grapes': {'text': 'Led by Portuguese varieties including Fernão Pires, Arinto, Alvarinho and Antão Vaz for whites and Touriga Nacional, Castelão, Trincadeira, Aragonez and Alfrocheiro for reds.', 'src': [t5ib4.DOTEJO_DR, t5ib4.DOTEJO_TER]},
+    'levels': {'text': 'DO Tejo DOC (Portaria n.º 140/2010 of 5 March 2010), encompassing six protected sub-regions: Almeirim, Cartaxo, Chamusca, Coruche, Santarém and Tomar.', 'src': [t5ib4.DOTEJO_DR, t5ib4.DOTEJO_DL]},
+    'area': {'text': 'Both banks of the Tagus river north-east of Lisbon across the alluvial Campo, sandy Charneca, limestone Bairro and Serra zones.', 'src': [t5ib4.DOTEJO_TER, t5ib4.DOTEJO_DL]},
+    'temp': MIX_TEMP5, 'glass': MIX_GLASS9, 'decant': NO_DEC9('DO Tejo'), 'age': NO_AGE9('DO Tejo'),
+    'food': NA('Not available: the checked Diário da República and CVR Tejo pages name no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'pt-tejo', 'why': 'Broader regional Vinho Regional Tejo IGP covering the same river valley'}, {'id': 'pt-lisboa', 'why': 'Atlantic coastal neighbour to the west'}, {'id': 'pt-alentejo', 'why': 'Warmer southern inland neighbour'}],
+    'producers': NO_TIERS8('DO Tejo'),
+}
+C['pt-tras-os-montes'] = {
+    'checked': '2026-12-26', 'wine': 'Trás-os-Montes DOC (mountain red, white, rosé and sparkling)', 'colour': 'Red, white, rosé and sparkling', 'grape': 'Touriga Nacional, Tinta Roriz, Malvasia Fina',
+    'say': [{'text': 'Trás-os-Montes', 'na': 'The checked official source gives no pronunciation for this Portuguese regional name.', 'src': [t5ib4.TOM_DR]}],
+    'taste': NA('Not available: the checked Diário da República Trás-os-Montes ordinances define sub-regions and rules without listing tasting descriptors.'),
+    'style': {'text': 'High-elevation northeastern Portuguese mountain DOC producing structured reds, fresh continental whites, rosés and sparkling wines.', 'src': [t5ib4.TOM_DR, t5ib4.TOM_DR20]},
+    'grapes': {'text': 'Traditional northern Portuguese varieties including Touriga Nacional, Tinta Roriz, Trincadeira, Bastardo, Alicante Bouschet and Baga for reds, and Malvasia Fina, Côdega do Larinho, Síria, Gouveio, Arinto and Alvarinho for whites.', 'src': [t5ib4.TOM_DR, t5ib4.TOM_DR20]},
+    'levels': {'text': 'DO Trás-os-Montes (Portaria n.º 1204/2006 of 9 November 2006; updated by Portaria n.º 223/2020) with three sub-regions: Chaves, Planalto Mirandês and Valpaços.', 'src': [t5ib4.TOM_DR, t5ib4.TOM_DR20]},
+    'area': {'text': 'Mountainous interior of far northeastern Portugal north of the Douro, bordering Galicia and Castilla y León.', 'src': [t5ib4.TOM_DR]},
+    'temp': MIX_TEMP5, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Trás-os-Montes'), 'age': NO_AGE9('Trás-os-Montes'),
+    'food': NA('Not available: the checked Diário da República Trás-os-Montes ordinances name no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'pt-douro', 'why': 'Immediate southern river-valley neighbour sharing key grape varieties'}, {'id': 'pt-vinho-verde', 'why': 'Humid Atlantic neighbour to the west'}, {'id': 'pt-beira-interior', 'why': 'High-altitude granite mountain DOC further south along the Spanish border'}],
+    'producers': NO_TIERS8('Trás-os-Montes'),
+}
+C['pt-bucelas'] = {
+    'checked': '2026-12-26', 'wine': 'Bucelas DOC (Arinto white and traditional-method sparkling)', 'colour': 'White and sparkling white', 'grape': 'Arinto, Sercial, Rabo de Ovelha',
+    'say': [{'text': 'Bucelas', 'na': 'The checked official source gives no pronunciation for this Portuguese village name.', 'src': [t5ib4.BUC_VL]}],
+    'taste': {'text': 'Firm natural acidity and mineral tension from Arinto grown on shell-fossil limestone, capable of long bottle ageing.', 'src': [t5ib4.BUC_VL]},
+    'style': {'text': 'Exclusive white-wine DOC just north of Lisbon producing crisp, age-worthy still dry whites and traditional-method sparkling wines.', 'src': [t5ib4.BUC_VL, t5ib4.BUC_DR]},
+    'grapes': {'text': 'At least 75% Arinto, complemented by Sercial (Esgana-Cão) and Rabo de Ovelha.', 'src': [t5ib4.BUC_VL]},
+    'levels': {'text': 'DOC Bucelas (demarcated in 1911; updated by Decreto-Lei n.º 377/93): still dry white and traditional-method sparkling white only.', 'src': [t5ib4.BUC_VL, t5ib4.BUC_DR]},
+    'area': {'text': 'Compact valley of ~118 ha just north of Lisbon on limestone soils rich in fossilised marine shells known locally as “olho de cão”.', 'src': [t5ib4.BUC_VL]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Bucelas'), 'age': NO_AGE9('Bucelas'),
+    'food': NA('Not available: the checked CVR Lisboa Bucelas page names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'pt-colares', 'why': 'Neighbouring historic 1908 Lisboa DOC on Atlantic coastal sands'}, {'id': 'pt-lisboa', 'why': 'Broader surrounding Atlantic coastal wine region'}, {'id': 'pt-vinho-verde', 'why': 'Northern Portuguese benchmark for high-acid coastal white wines'}],
+    'producers': NO_TIERS8('Bucelas'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))

@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A1056",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1990,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-11649",
+     "title": "Reglamento D.O. Binissalem (citing Decreto 84/1990 of 20 September 1990, in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Established by Decreto 84/1990 of 20 September 1990 (cited in BOE-A-2009-11649; nationally ratified 1991)."
   },
   "governing_body": null,
   "eu_protection_date": "1992-06-20"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -225,13 +234,34 @@
      "Vino espumoso blanco: Moll"
     ],
     "why": "The specification names them for that wine, but each fits no single variety in VIVC."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1992-06-20; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Mallorca’s oldest Denominación de Origen, Binissalem was established by Balearic Decree 84/1990 on 20 September 1990 (ratified nationally in January 1991), centring on indigenous island varieties Manto Negro and Moll (Prensal Blanco) in the shelter of the Serra de Tramuntana.",
+  "key_dates": [
+   {
+    "year": 1990,
+    "event": "D.O. Binissalem established by Balearic Decree 84/1990 (20 September)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-11649",
+    "title": "Reglamento D.O. Binissalem (citing Decreto 84/1990 of 20 September 1990, in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/binissalem_2026_04_27.pdf",
+    "title": "Pliego de Condiciones de la DOP Binissalem (in Spanish)",
+    "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }
