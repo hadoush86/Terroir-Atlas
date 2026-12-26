@@ -110,7 +110,7 @@ export function query(q, limit = 12) {
  *  it, labelled with the reason ("Champagne" -> Chardonnay, Pinot noir: "permitted in Champagne (official list)").
  *  The official lists do not rank grapes by importance, so they are ordered by how many appellations permit each one,
  *  and long lists (Rioja, Mosel, Bordeaux) add nothing rather than an order that would mislead. */
-const REL_MAX_LIST = 7, REL_SHOW = 2;
+const REL_MAX_LIST = 8, REL_SHOW = 2;
 export async function withRelated(res, limit = 12) {
   const top = res[0];
   if (!top || top.k !== 'region' || top.score < 100) return res;
@@ -119,7 +119,11 @@ export async function withRelated(res, limit = 12) {
   const ids = rec.grapes?.permitted || [];
   if (!ids.length || ids.length > REL_MAX_LIST) return res;
   const label = `permitted in ${top.t} (official list)`;
-  const rel = ids.map(id => byId.get('grape:' + id)).filter(Boolean).sort((a, b) => (b.w || 0) - (a.w || 0)).slice(0, REL_SHOW)
+  const principal = new Set(rec.grapes?.principal || []);
+  const pri = x => (principal.has(x.id) ? 1 : 0);
+  const rel = ids.map(id => byId.get('grape:' + id)).filter(Boolean)
+    .sort((a, b) => pri(b) - pri(a) || (b.w || 0) - (a.w || 0) || a.t.localeCompare(b.t))
+    .slice(0, REL_SHOW)
     .map(x => ({ ...x, tris: undefined, tt: undefined, score: 0, why: label }));
   const seen = new Set(rel.map(x => x.id));
   const rest = res.slice(1).filter(x => !(x.k === 'grape' && seen.has(x.id)));

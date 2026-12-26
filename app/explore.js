@@ -137,7 +137,7 @@ export async function filterSheet() {
         <input type="range" id="f-alt1" min="0" max="1500" step="10" value="${a[1]}" aria-label="Maximum altitude in metres"></div></fieldset>
     <button type="button" class="rowbtn" id="f-reset">Clear all filters</button>
   </form>
-  <p class="note">Grape lists come from the EU product specifications (1,066 regions so far). Climate is TerraClimate 1991–2020 (version 1.1, over the vineyards only, where the old average took in mountains or land without vines),
+  <p class="note">Counts beside each option show how many registered wine areas have published data for that field (not total wine production). Grape lists come from the EU product specifications (1,066 regions so far). Climate is TerraClimate 1991–2020 (version 1.1, over the vineyards only, where the old average took in mountains or land without vines),
    soil is SoilGrids 2.0, altitude is the Copernicus DEM over mapped vineyard parcels (or the whole area where none are mapped).
    These three filters cover the regions with terrain and climate data. GDD uses the monthly method: months with a mean below 10 °C count as zero, so cool regions whose spring and autumn means sit near 10 °C (for example Central Otago) read clearly lower than published daily-data GDD, and may fall below Winkler Ia.</p>
   <div id="f-results"><h2>Matching regions (${list.length > fview.shown ? `${fmt(fview.shown)} of ${fmt(list.length)}` : fmt(list.length)})</h2>
@@ -145,7 +145,9 @@ export async function filterSheet() {
     <button type="button" class="chip sm" data-fcsv>Save list (CSV)</button></div>` : ''}
   ${list.slice(0, fview.shown).map(r => { const x = facets[r.id]; return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(rname(r))}
      <span class="src">${esc(cn[r.c] || r.c)} · ${esc(r.lvl)}${x.gdd != null ? ` · ${fmt(x.gdd)} GDD (${winklerOf(x.gdd)})` : ''}${x.alt != null ? ` · ${fmt(x.alt)} m` : ''}</span></button>`; }).join('')
-    || '<p>No region matches. Try removing a filter.</p>'}
+    || `<p class="note">No wine area matches all active filters. Try clearing one filter, or reset all filters below.</p>
+        <p><button type="button" class="rowbtn" data-freset>Clear all filters and show all areas</button></p>
+        <p><a class="link" href="#/regions">Browse curated regions ›</a> · <a class="link" href="#/s">Browse by wine style ›</a></p>`}
   ${list.length > fview.shown ? `<button type="button" class="rowbtn" data-fmore>Show ${fmt(Math.min(100, list.length - fview.shown))} more</button>` : ''}</div>`;
 }
 
@@ -155,7 +157,11 @@ const fview = { sort: 'name', shown: 100 };
 let lastList = [];
 export const fviewReset = () => { fview.shown = 100; };
 function saveCsv() {
-  const q = v => /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v);
+  const q = v => {
+    const s = String(v ?? '');
+    const safe = /^[=+\-@\t\r]/.test(s) ? "'" + s : s;
+    return /[",\n\r]/.test(safe) ? `"${safe.replace(/"/g, '""')}"` : safe;
+  };
   const base = location.href.split('#')[0];
   const rows = [['Region', 'Country', 'Kind of name', 'Growing degree-days', 'Altitude (m)', 'Link'], ...lastList.map(r => [...r.slice(0, 5), base + r[5]])];
   const blob = new Blob(['\ufeff' + rows.map(r => r.map(q).join(',')).join('\r\n')], { type: 'text/csv' });
@@ -172,6 +178,7 @@ export function bindFilter(root, grapes, onChange, facets = {}) {
     root.addEventListener('click', e => {
       if (e.target.closest('[data-fmore]')) { fview.shown += 100; root._fchange?.({ keepView: true }); }
       else if (e.target.closest('[data-fcsv]')) saveCsv();
+      else if (e.target.closest('[data-freset]')) { resetFilter(); root._fchange?.({ reset: true }); }
     });
     root.addEventListener('change', e => { if (e.target.id === 'f-sort') { fview.sort = e.target.value; root._fchange?.({ keepView: true }); } });
   }
@@ -297,8 +304,10 @@ export async function compareSheet(ids) {
   const R = ids.map((id, i) => ({ id, r: regs.find(x => x.id === id), f: facets[id] || {}, rec: recs[i], s: sds[i], cu: cus[i], ty: tys[i] })).filter(x => x.r);
   const rm = x => `<button type="button" class="chip sm" data-uncompare="${esc(x.id)}" aria-label="Remove ${esc(rname(x.r))} from compare">Remove</button>`;
   if (R.length < 2) return `<h1>Compare</h1><p>Add two or three regions with the <b>+ Compare</b> button on a region page.
-    ${R.length ? `You have chosen ${R.length === 1 ? 'one' : R.length} so far.` : 'None chosen yet.'}</p>
-    ${R.map(x => `<div class="cmp-item"><a class="rowbtn" href="#/r/${esc(x.id)}">${esc(rname(x.r))} <span class="src">${esc(cn[x.r.c] || x.r.c)}</span></a>${rm(x)}</div>`).join('')}`;
+    ${R.length ? `You have chosen ${R.length === 1 ? 'one' : R.length} so far — add one more to see them side by side.` : 'None chosen yet.'}</p>
+    ${R.map(x => `<div class="cmp-item"><a class="rowbtn" href="#/r/${esc(x.id)}">${esc(rname(x.r))} <span class="src">${esc(cn[x.r.c] || x.r.c)}</span></a>${rm(x)}</div>`).join('')}
+    <p><a class="rowbtn" href="#/regions" style="text-decoration:none"><b>Browse curated regions</b> to pick areas to compare ›</a></p>
+    <p><a class="rowbtn" href="#/f" style="text-decoration:none"><b>Filter wine areas</b> by grape, style, climate or altitude ›</a></p>`;
   const rules = x => x.rec?.styles?.rules || {};
   const PLAIN_LVL = { PDO: 'Protected origin name (PDO)', 'AOC/AOP': 'Protected origin name (AOC)', PGI: 'Protected regional name (PGI)',
     AVA: 'Official US wine area (AVA)', Region: 'Registered wine region', Zone: 'Registered wine zone', 'Registered GI': 'Registered wine region', 'I.G.': 'Registered wine region (I.G.)' };

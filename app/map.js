@@ -54,14 +54,14 @@ function style(dark) {
       layout: { 'text-field': ['get', 'n'], 'text-font': ['match', ['get', 'o'], 1, ['literal', FONT_B], ['literal', FONT_I]],
         'text-size': ['interpolate', ['linear'], ['zoom'], 3, 13, 9, 14.5, 14, 16],
         'text-letter-spacing': 0.03, 'text-max-width': 9, 'symbol-sort-key': ['+', ['*', ['get', 'd'], 1000], ['get', 'z']],
-        'text-padding': 4, 'text-variable-anchor': ['center', 'top', 'bottom'], 'text-radial-offset': 0.4 },
+        'text-padding': 6, 'text-variable-anchor': ['center', 'top', 'bottom'], 'text-radial-offset': 0.4 },
       paint: { 'text-color': c.label, 'text-halo-color': c.halo, 'text-halo-width': 2.2, 'text-halo-blur': 0.2,
         'text-opacity': ['interpolate', ['linear'], ['zoom'], z, 0, z + 0.4, 1] } });
   }
   // a small wine country (Lebanon, Luxembourg…): once it is open, every one of its areas is named, whatever the zoom
   bands.push({ id: 'area-name-all', type: 'symbol', source: 'labels', filter: ['==', ['get', 'id'], '\u0000'],
     layout: { 'text-field': ['get', 'n'], 'text-font': ['literal', FONT_B], 'text-size': 14, 'text-letter-spacing': 0.03, 'text-max-width': 9,
-      'text-padding': 3, 'text-variable-anchor': ['center', 'top', 'bottom', 'left', 'right'], 'text-radial-offset': 0.5 },
+      'text-padding': 5, 'text-variable-anchor': ['center', 'top', 'bottom', 'left', 'right'], 'text-radial-offset': 0.5 },
     paint: { 'text-color': c.label, 'text-halo-color': c.halo, 'text-halo-width': 2.2, 'text-halo-blur': 0.2 } });
   return {
     version: 8,
@@ -108,18 +108,17 @@ function style(dark) {
         'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } },
       { id: 'earth', type: 'raster', source: 'earth', paint: { 'raster-saturation': -0.08, 'raster-contrast': 0.06,
         'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } },
-      // the detailed EOX tiles only from zoom 3.4, fading in by 4.2: the globe and the largest countries use the
-      // seamless Blue Marble picture above
-      { id: 'sat-lo', type: 'raster', source: 'satlo', minzoom: 4.6,
-        paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 4.6, 0, 5.6, 1], 'raster-saturation': -0.08, 'raster-contrast': 0.06,
-          'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } },
-      { id: 'sat', type: 'raster', source: 'sat', minzoom: 4.6,
-        paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 4.6, 0, 5.6, 1],
+      // the detailed EOX tiles fade in smoothly across 4.4–5.8 so there is no abrupt seam from NASA Blue Marble
+      { id: 'sat-lo', type: 'raster', source: 'satlo', minzoom: 4.4,
+        paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 4.4, 0, 5.8, 1], 'raster-saturation': -0.08, 'raster-contrast': 0.06,
+          'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 260, 'raster-resampling': 'linear' } },
+      { id: 'sat', type: 'raster', source: 'sat', minzoom: 4.4,
+        paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 4.4, 0, 5.8, 1],
           'raster-saturation': -0.08, 'raster-contrast': 0.06, 'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 350, // sharper tiles blend in, no square edges while they load (review: faint seams)
           'raster-resampling': 'linear' } },
       ...['ign', 'usgs'].map(id => ({ id: `${id}-photo`, type: 'raster', source: id, minzoom: 11.6,
-        paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 11.6, 0, 12.6, 1], 'raster-fade-duration': 220, 'raster-saturation': -0.05,
-          'raster-brightness-max': dark ? 0.88 : 1 } })),
+        paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 11.6, 0, 12.8, 1], 'raster-fade-duration': 280, 'raster-saturation': -0.05,
+          'raster-brightness-max': dark ? 0.88 : 1, 'raster-resampling': 'linear' } })),
       { id: 'relief', type: 'hillshade', source: 'shade', minzoom: 5,
         paint: { 'hillshade-exaggeration': 0.2, 'hillshade-shadow-color': 'rgba(10,8,20,0.35)', 'hillshade-highlight-color': 'rgba(255,250,235,0.08)',
           'hillshade-illumination-direction': 315, 'hillshade-accent-color': 'rgba(0,0,0,0)' } },
@@ -205,7 +204,7 @@ function style(dark) {
       // only the 46 wine countries of the atlas are named on the globe (all 200 were clutter), larger ones first
       { id: 'country-name', type: 'symbol', source: 'wineland', maxzoom: 6.5,
         layout: { 'text-field': ['upcase', ['get', 'name']], 'text-font': FONT_B, 'text-size': ['interpolate', ['linear'], ['zoom'], 1, ['max', 11, ['-', 13, ['get', 'r']]], 5, 14], // never under 11 px (review: small labels)
-          'symbol-sort-key': ['get', 'r'], 'text-padding': 3,
+          'symbol-sort-key': ['get', 'r'], 'text-padding': 6,
           'text-letter-spacing': 0.18, 'text-max-width': 7 },
         paint: { 'text-color': 'rgba(255,252,246,0.92)', 'text-halo-color': 'rgba(10,8,6,0.9)', 'text-halo-width': 1.6,
           'text-opacity': ['interpolate', ['linear'], ['zoom'], 5.5, 1, 6.5, 0] } },
@@ -665,7 +664,13 @@ function keepPin() {
   let right = box.width - pad.right;
   const rail = document.getElementById('rail')?.getBoundingClientRect(); // the tool buttons stand on the map's right
   if (rail?.width && rail.left > box.left + box.width * 0.3) right = Math.min(right, rail.left - box.left - 8);
-  // the name is written to the right of the pin: keep room for it, so it never runs under the tool buttons
+  const rightSheet = document.getElementById('sheet');
+  const folded = document.body.classList.contains('side-mini') && getComputedStyle(document.getElementById('side-fold') || rightSheet).display !== 'none';
+  if (rightSheet && !folded) {
+    const sr = rightSheet.getBoundingClientRect();
+    if (sr.width > 0 && sr.width < box.width * 0.65 && sr.left > box.left + box.width * 0.35) right = Math.min(right, sr.left - box.left - 8);
+  }
+  // the name is written to the right of the pin: keep room for it, so it never runs under the tool buttons or panel
   if (p.y > top + 46 && p.y < bottom - 12 && p.x > left + 30 && p.x < right - 180) return;
   map.panBy([p.x - ((left + right) / 2 - 70), p.y - Math.max(top + 60, (top + bottom) / 2 + 20)], { duration: motion() ? 400 : 0 });
 }

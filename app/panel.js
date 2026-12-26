@@ -1,5 +1,5 @@
 // Info sheets (level 4). Only data from the pipeline is shown.
-import { getJSON, esc, escN, countryCase, plainNote, fmt, srcList, rname, nname, localAlt, lvlName, ownPhoto, nearestArea, borrowedNote } from './util.js';
+import { getJSON, esc, escN, countryCase, plainNote, fmt, srcList, httpsUrl, rname, nname, localAlt, lvlName, ownPhoto, nearestArea, borrowedNote } from './util.js';
 import { SLOPE_STOPS, ASPECT_COLS } from './terrain.js';
 import { sommData, sommBlock, familyLink, vintageBlock } from './somm.js';
 import { levelMeaning } from './pages.js';
@@ -592,7 +592,7 @@ const pubShort = p => p.replace(/\s*\([^)]*\)/g, '').replace(/,.*$/, '').trim();
 const srcMini = src => {
   const g = new Map();
   for (const x of src || []) { const k = pubShort(x.publisher); (g.get(k) || g.set(k, []).get(k)).push(x); }
-  return [...g].map(([k, xs]) => `${esc(k)}: ${xs.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title.replace(/^“|”, pronunciation$/g, '').replace(/ \(.*\)$/, ''))}</a>`).join(', ')}`).join(' · ');
+  return [...g].map(([k, xs]) => `${esc(k)}: ${xs.map(x => `<a href="${esc(httpsUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title.replace(/^“|”, pronunciation$/g, '').replace(/ \(.*\)$/, ''))}</a>`).join(', ')}`).join(' · ');
 };
 /** One row: the text, or "Not available" with the reason; every row names its source. */
 function cuRow(label, v, extraSrc) {
@@ -644,10 +644,10 @@ function producerCard(p, dates) {
   const pubYear = p.source ? (dates?.[p.source.url] || p.source.year || '') : '';
   const srcMeta = p.source ? [pubYear ? `published ${pubYear}` : 'no publication year noted', p.source.accessed ? `checked ${p.source.accessed}` : ''].filter(Boolean).join(', ') : '';
   return `<li class="producer">${ph ? `<figure class="prod-pic">${pic}<figcaption>${ph.author ? `${esc(ph.author)} · ` : ''}
-        ${ph.licence_url ? `<a href="${esc(ph.licence_url)}" rel="license noopener" target="_blank">${esc(ph.licence)}</a>` : esc(ph.licence)} ·
-        <a href="${esc(ph.source_url)}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>` : ''}
-    <b>${esc(p.name)}</b>${host ? ` · <a class="prod-site" href="${esc(p.website)}" target="_blank" rel="noopener">${esc(host)}</a>` : ''}
-    ${p.source ? `<br><span class="src">Listed by <a href="${esc(p.source.url)}" target="_blank" rel="noopener">${esc(p.source.publisher || p.source.title)}</a>${srcMeta ? ` (${esc(srcMeta)})` : ''}</span>` : ''}</li>`;
+        ${ph.licence_url ? `<a href="${esc(httpsUrl(ph.licence_url))}" rel="license noopener" target="_blank">${esc(ph.licence)}</a>` : esc(ph.licence)} ·
+        <a href="${esc(httpsUrl(ph.source_url))}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>` : ''}
+    <b>${esc(p.name)}</b>${host ? ` · <a class="prod-site" href="${esc(httpsUrl(p.website))}" target="_blank" rel="noopener">${esc(host)}</a>` : ''}
+    ${p.source ? `<br><span class="src">Listed by <a href="${esc(httpsUrl(p.source.url))}" target="_blank" rel="noopener">${esc(p.source.publisher || p.source.title)}</a>${srcMeta ? ` (${esc(srcMeta)})` : ''}</span>` : ''}</li>`;
 }
 function winesBlock(w, gn, r, t, heading = 'h3') {
   if (!w) return `<p class="note na">Not available: ${t ? 'the rules for this area do not define wine styles, and the atlas has no official or reviewed source naming its producers. What is planted is shown under Grapes and planting.' : 'no official or reviewed source describing wine styles and producers has been added for this area yet.'}</p>`;
@@ -1218,7 +1218,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-196';
+export const APP_VERSION = 'ta-v10-197';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

@@ -415,16 +415,18 @@ function mapPadding() {
   const c = $('#stage').getBoundingClientRect();
   const bar = document.getElementById('topbar').getBoundingClientRect();
   const sh = document.getElementById('sheet'), sr = sh.getBoundingClientRect();
-  const folded = document.body.classList.contains('side-mini') && getComputedStyle(document.getElementById('side-fold')).display !== 'none';
-  const overlay = getComputedStyle(sh).position === 'fixed' && !folded;
-  const side = !overlay && sr.width > 0 && sr.left > c.left + c.width * 0.4 ? Math.max(0, c.right - sr.left) : 0;
-  const bottom = overlay && sr.top < c.bottom ? Math.max(0, c.bottom - sr.top) : 0;
-  const pl = document.getElementById('places')?.getBoundingClientRect();
-  const strip = pl && pl.height && pl.top > c.top + c.height * 0.5 ? Math.max(0, c.bottom - pl.top - bottom) : 0;
+  const folded = document.body.classList.contains('side-mini') && getComputedStyle(document.getElementById('side-fold') || sh).display !== 'none';
+  const isSide = !folded && sr.width > 0 && sr.width < c.width * 0.65 && sr.left > c.left + c.width * 0.35;
+  const isBottom = !folded && !isSide && sr.height > 0 && sr.top > c.top + c.height * 0.25 && sr.top < c.bottom;
+  const side = isSide ? Math.max(0, c.right - sr.left) : 0;
+  const bottom = isBottom ? Math.max(0, c.bottom - sr.top) : 0;
+  const dock = document.getElementById('dock');
+  const pl = dock && !dock.hidden ? document.getElementById('places')?.getBoundingClientRect() : null;
+  const strip = pl && pl.height && pl.top > c.top + c.height * 0.45 ? Math.max(0, c.bottom - pl.top - bottom + 8) : 0;
   // the title block over the map: frame below it, so an area's name on the map never sits under the page title
   const hero = document.getElementById('hero')?.getBoundingClientRect();
   const top = Math.max(0, bar.bottom - c.top, hero && hero.height && hero.left < c.left + c.width / 2 ? hero.bottom - c.top - 8 : 0);
-  const sc = v => Math.round(Math.min(v, c.height * 0.42));
+  const sc = v => Math.round(Math.min(v, c.height * 0.45));
   return { top: sc(top + 16), bottom: sc(bottom + strip + 16), left: 16 + Math.round(Math.min(56, c.width * 0.06)), right: Math.round(side + 16 + (innerWidth > 600 ? 56 : 0)) };
 }
 let mapOK = false;
@@ -447,6 +449,7 @@ async function showGlobe() {
   Win.setRegion(null); await exitStudy();
   state.level = 'globe'; state.country = null; state.region = null; dropTerrain();
   app.className = app.className.replace(/level-\w+/, 'level-globe');
+  setMapFilter(null);
   M.select({});
   $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels();
   const cs = await getJSON('data/web/countries.json');
@@ -483,6 +486,7 @@ async function showCountry(iso) {
   app.className = app.className.replace(/level-\w+/, 'level-country');
   $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels();
   const own = (await getJSON('data/web/regions.json')).filter(r => r.c === iso);
+  setMapFilter(null);
   M.select({ country: iso, labelAll: own.length <= 25 ? own.map(r => r.id) : null });
   setSheet(await countrySheet(iso), cname, ['c', iso, cname]);
   if (state.country !== iso) return;
@@ -499,6 +503,7 @@ function notFound(what) {
   endProfile(); leaveTerrain(); Win.setRegion(null); exitStudy();
   state.level = 'globe'; state.country = null; state.region = null; dropTerrain();
   app.className = app.className.replace(/level-\w+/, 'level-globe');
+  setMapFilter(null);
   M.select({}); $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels(); setPins([]);
   setSheet(`<h1>Page not found</h1>
     <p>${esc(what || 'This address does not lead to a page in the atlas')}. The link may be mistyped, or the page may have moved.</p>
@@ -533,6 +538,7 @@ async function showRegion(id) {
   // one map for every area: framed, tilted over the real relief, its border lit, its sub-areas outlined
   state.level = 'region';
   app.className = app.className.replace(/level-\w+/, 'level-region');
+  setMapFilter(null);
   M.select({ id, kids: r.kids, country: r.c });
   const tb = $('#toolbar'); tb.hidden = !mapOK; tb.classList.add('map'); tb.classList.remove('flat');
   $('#btn-up').textContent = `‹ ${cn}`; $('#btn-up').setAttribute('aria-label', `Back to ${cn}`);
@@ -1058,11 +1064,15 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
     statusEl.textContent = 'Loading 3D vineyard…';
     let reg, gn, cu = null, typ = null, meta = null;
     try {
+      const [cuIx, typIx] = await Promise.all([
+        getJSON('data/web/curated.json').then(a => new Set(a)).catch(() => new Set()),
+        getJSON('data/web/typical.json').then(a => new Set(a)).catch(() => new Set()),
+      ]);
       [reg, gn, cu, typ, meta] = await Promise.all([
         getJSON(`data/regions/${id}.json`),
         getJSON('data/web/grapes.json').catch(() => ({})),
-        getJSON(`data/curated/${id}.json`).catch(() => null),
-        getJSON(`data/typical/${id}.json`).catch(() => null),
+        cuIx.has(id) ? getJSON(`data/curated/${id}.json`).catch(() => null) : Promise.resolve(null),
+        typIx.has(id) ? getJSON(`data/typical/${id}.json`).catch(() => null) : Promise.resolve(null),
         r.tile ? tileMeta(r.tile).catch(() => null) : Promise.resolve(null),
       ]);
     } catch (e) {
@@ -1296,7 +1306,9 @@ function placeLabels() {
   }
 }
 function setPins(list) {
-  $('#pins').innerHTML = list.map(p => `<li><a href="${esc(p.href || '#/r/' + p.id)}" aria-label="Map pin: ${esc(p.label)}">${esc(p.label)}</a></li>`).join('');
+  const ul = $('#pins');
+  ul.innerHTML = list.map(p => `<li><a href="${esc(p.href || '#/r/' + p.id)}" aria-label="Map pin: ${esc(p.label)}">${esc(p.label)}</a></li>`).join('');
+  ul.hidden = !list.length;
 }
 
 // ---------------------------------------------------------------- layers
@@ -1632,7 +1644,7 @@ function showResults(asked, res) {
   const KIND = { country: 'Country', region: 'Wine area', grape: 'Grape', style: 'Wine style', page: 'Page', village: 'Village', term: 'Glossary' };
   results.innerHTML = current.map((r, i) => `<li role="option" id="opt-${i}" aria-selected="false" data-i="${i}">
       <span class="k">${KIND[r.k] || r.k}${r.why ? ` · <span class="why">${esc(r.why)}</span>` : ''}</span><span class="t">${esc(r.t)}</span><span class="s">${esc(r.s)}</span></li>`).join('')
-    || (q.value.trim().length > 1 ? `<li role="option" aria-disabled="true"><span class="s">No match for “${esc(q.value.trim())}”. Check the spelling, or try a region, village or grape.</span></li>` : '');
+    || (q.value.trim().length > 1 ? `<li role="option" aria-disabled="true"><span class="s">No match for “${esc(q.value.trim())}”. Check the spelling, or try a region, village or grape (e.g. Barolo, Champagne, Shiraz, Pinot Grigio).</span></li>` : '');
   results.hidden = !results.innerHTML; q.setAttribute('aria-expanded', String(!results.hidden));
 }
 function clearSearch() {
@@ -1826,12 +1838,13 @@ function leaveTerrain() {
   // on moving the camera after we reset it, leaving the globe far out of view
   if (state.level === 'region' || state.region) cancelAnim();
   exitStudy();
-  state.region = null; dropTerrain();
-  if (state.level !== 'region') return;
-  // the map stays where it is (one continuous map); only the region's selection and tools go
-  state.level = 'globe'; app.className = app.className.replace(/level-\w+/, 'level-globe');
-  $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels();
-  M.select({});
+  state.region = null; state.country = null; dropTerrain();
+  if (state.level !== 'globe') {
+    // clear any prior country or region selection, forced labels, and tools so nothing leaks onto the next page
+    state.level = 'globe'; app.className = app.className.replace(/level-\w+/, 'level-globe');
+    $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels();
+    M.select({});
+  }
 }
 
 // ---------------------------------------------------------------- pages that list areas move the map to them
@@ -1839,7 +1852,7 @@ let filterIds = null; // what the filter page last matched, kept while other pag
 /** Frame a set of areas: the map shows where they are and names only them. Spread over the world: the globe. */
 async function frameIds(ids) {
   if (ids && !Array.isArray(ids)) ids = [...ids]; // the filter gives a Set: it has no length, so the map never moved (review)
-  setMapFilter(ids && ids.length ? ids : filterIds);
+  setMapFilter(ids && ids.length ? ids : null);
   if (!ids || !ids.length) return M.toWorld();
   const regs = await getJSON('data/web/regions.json'), want = new Set(ids);
   let b = null;
@@ -1871,13 +1884,13 @@ async function route() {
       endProfile(); leaveTerrain();
       const [title, html] = await Nav.navSheet(h);
       if (seq !== routeSeq) return;
-      setSheet(html, title); crumbs([[title, h]]); showPanel(); setMapFilter(filterIds); M.toWorld();
+      setSheet(html, title); crumbs([[title, h]]); showPanel(); setMapFilter(null); M.toWorld();
       sheet.classList.remove('expanded', 'collapsed');
       return;
     }
     if (h === '#/help') {
       endProfile(); leaveTerrain();
-      setSheet(guideHTML(), 'How to use'); crumbs([['Guide', h]]); showPanel(); setMapFilter(filterIds); M.toWorld();
+      setSheet(guideHTML(), 'How to use'); crumbs([['Guide', h]]); showPanel(); setMapFilter(null); M.toWorld();
       sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
       return;
     }
@@ -1895,7 +1908,7 @@ async function route() {
       if (seq !== routeSeq) return;
       if (!html) { location.replace('#/fam'); return; }
       const fname = fid ? (html.match(/<h1[^>]*>([^<]*)<\/h1>/) || [, fid])[1].replace(/&amp;/g, '&') : 'Grape families';
-      setSheet(html, fname); showPanel(); setMapFilter(filterIds); M.toWorld();
+      setSheet(html, fname); showPanel(); setMapFilter(null); M.toWorld();
       sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
       crumbs(fid ? [['Grape families', '#/fam'], [fname, h]] : [['Grape families', h]]);
       return;
@@ -1903,7 +1916,7 @@ async function route() {
     if (h.startsWith('#/glossary?')) {
       const term = h.slice(11);
       endProfile(); leaveTerrain();
-      setSheet(Pages.glossarySheet(), 'Glossary'); crumbs([['Glossary', '#/glossary']]); showPanel(); setMapFilter(filterIds); M.toWorld();
+      setSheet(Pages.glossarySheet(), 'Glossary'); crumbs([['Glossary', '#/glossary']]); showPanel(); setMapFilter(null); M.toWorld();
       sheet.classList.remove('expanded', 'collapsed');
       const dt = document.getElementById('g-' + term);
       if (dt) { // scroll inside the panel's own scroll area so the term sits below the Beginner/Expert switch, not under it
@@ -1919,7 +1932,7 @@ async function route() {
       const html = h === '#/glossary' ? Pages.glossarySheet() : h === '#/coverage' ? await Pages.coverageSheet()
         : h === '#/changes' ? Pages.changesSheet() : Pages.sourcesSheet();
       if (seq !== routeSeq) return;
-      setSheet(html, title); crumbs([[title, h]]); showPanel(); setMapFilter(filterIds); M.toWorld();
+      setSheet(html, title); crumbs([[title, h]]); showPanel(); setMapFilter(null); M.toWorld();
       sheet.classList.remove('expanded', 'collapsed');
       return;
     }
@@ -1983,7 +1996,11 @@ async function route() {
         getJSON('data/web/planted.json').catch(() => ({})),
       ]);
       if (seq !== routeSeq) return;
-      setMapFilter(null);
+      const grapeRegions = [...new Set([
+        ...(gObj?.regions || []),
+        ...((pl?.[g] || []).map(x => (typeof x === 'string' ? x : x?.id)).filter(Boolean)),
+      ])];
+      setMapFilter(grapeRegions.length ? grapeRegions : null);
       const target = grapeMapBox(gObj, cs, rs, pl);
       if (target?.bbox) {
         M.select({ country: target.iso });

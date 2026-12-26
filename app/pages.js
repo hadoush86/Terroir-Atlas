@@ -74,7 +74,7 @@ export function glossarySheet() {
 }
 
 export async function coverageSheet() {
-  const [rs, cs, cfull] = await Promise.all([getJSON('data/web/regions.json'), getJSON('data/web/countries.json'), getJSON('data/countries.json')]);
+  const [rs, cs, cfull, cu] = await Promise.all([getJSON('data/web/regions.json'), getJSON('data/web/countries.json'), getJSON('data/countries.json'), getJSON('data/web/curated.json').catch(() => [])]);
   const n = new Map();
   for (const r of rs) n.set(r.c, (n.get(r.c) || 0) + 1);
   const name = new Map(cs.map(c => [c.iso, c.name]));
@@ -83,8 +83,14 @@ export async function coverageSheet() {
   const prod = c => c.oiv?.wine_production_khl?.value;
   const none = missing.filter(c => c.region_register?.status === 'none_exists');
   const todo = missing.filter(c => c.region_register?.status !== 'none_exists').sort((a, b) => (prod(b) || 0) - (prod(a) || 0));
+  const nTile = rs.filter(r => r.tile || r.sat).length;
   return `<h1>Coverage</h1><p class="sub">${fmt(rs.length)} wine areas in ${n.size} countries</p>
     <p>The atlas adds a wine area only from an official register: the EU register, a national register or the law that creates it. Some countries have hundreds of legally separate areas (France lists every village and climat), and others have only a few, so the counts show how each country organises its wine names, not how much wine it makes.</p>
+    <dl>
+      <dt>Registered wine areas (${fmt(rs.length)})</dt><dd>Every legally protected wine name loaded from official registers (including sub-regions, villages and named sites).</dd>
+      <dt>Curated region guides (${fmt(cu.length)})</dt><dd>Regions with full plain-English taste, serving, food, history and producer guides.</dd>
+      <dt>Satellite &amp; terrain views (${fmt(nTile)})</dt><dd>Areas with prebuilt Sentinel-2 satellite or 3D terrain tiles (Expert mode).</dd>
+    </dl>
     <h2>Areas by country</h2>
     <table class="cov"><thead><tr><th scope="col">Country</th><th scope="col">Areas</th></tr></thead><tbody>
       ${have.map(([c, k]) => `<tr><td><a class="link" href="#/c/${esc(c)}">${esc(name.get(c) || c)}</a></td><td>${fmt(k)}</td></tr>`).join('')}</tbody></table>
@@ -103,6 +109,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['26 December 2026', '10.197', ['Map and navigation fixes: leaving a country or filtered view now clears stale pins, labels and map highlights; region and globe framing now stay clear of both the desktop side panel and the bottom photo carousel; and grape pages now highlight all regions where that grape is permitted or planted on the map.', 'Plain-English count definitions added on Coverage and Filter, richer empty states for Favourites, Compare, Filter and Search, Champagne included in related-grape search suggestions with principal grapes ranked first, 3D metadata 404s eliminated on non-curated regions, remaining gold disc styles removed, rendered http links upgraded to https, CSV export formula-safe, CSP and referrer headers added, empty ARIA landmarks fixed, satellite blend and label spacing smoothed, and What’s New headings aligned.']],
   ['26 December 2026', '10.196', ['Goes-with filter tags added for 16 more regions whose food guides already name matching dishes; sponsored, editorial and single-producer serving/food rows are now explicitly labelled as general guides.', 'Removed the German “Dornfelder” copy-paste from Austrian glass guidance, cleaned base Rioja and Chianti Classico keeping notes, showed producer source publication years (or “no publication year noted”) on every producer card, deduplicated Champagne and Bourgogne specification rows, spread 218 overlapping map pin groups, and hardened the tile release gate to fail closed.']],
   ['26 December 2026', '10.195', ['Marlborough’s “Keeps for” note now covers Sauvignon Blanc only (removing Pinot Noir and sparkling wine from the Sauvignon Blanc guide).', 'Search fixes: “Pinot Grigio” now ranks Pinot gris first, “Shiraz” finds Syrah without offering Durif, historical grape synonyms for “Champagne” are demoted below direct matches, and “Piedmont” and “Rhône” / “Rhône Valley” rank Piemonte and Côtes du Rhône first.']],
   ['26 December 2026', '10.194', ['Nine more European and Caucasian wine areas now have a full guide: Tsinandali, Mukuzani and Kindzmarauli (Georgia), Samos and Mantineia (Greece), Somló and Szekszárd (Hungary), Vipavska dolina / Vipava (Slovenia) and Dingač (Croatia). Each says how the wine tastes, how to serve it, what to eat with it, where it comes from and what to try next. General advice is labelled as a general guide, and where no official source was found the page says “Not available”.', 'Kindzmarauli (5, National Wine Agency register), Samos (1, EOSS on Wines of Greece), Mantineia (5, Wines of Greece) and Dingač (5 Pelješac members of Udruženje Vino Dalmacije) now list producers for the first time, with source, date status and wider-directory caveats clarified across all nine regions. The lists are not rankings.']],

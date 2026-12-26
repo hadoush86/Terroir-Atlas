@@ -50,13 +50,15 @@ export function makeUTM(crs) {
 
 export function fmt(n, d = 0) { return n == null || Number.isNaN(n) ? '—' : Number(n).toLocaleString('en', { maximumFractionDigits: d, minimumFractionDigits: d }); }
 
+export const httpsUrl = u => (u && /^http:\/\//i.test(u) ? u.replace(/^http:\/\//i, 'https://') : u);
+
 export function srcList(sources) {
   if (!sources?.length) return '';
   const seen = new Set();
   const normKey = s => (s.url ? s.url.replace(/^http:\/\//i, 'https://').replace(/\/+$/, '') : s.title);
   // one source per line, wrapped in full (never cut off), so long official titles stay readable on a phone
   const items = sources.filter(s => { const k = normKey(s); if (seen.has(k)) return false; seen.add(k); return true; })
-    .map(s => `${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.publisher)}</a>` : esc(s.title || s.publisher)}` +
+    .map(s => `${s.url ? `<a href="${esc(httpsUrl(s.url))}" target="_blank" rel="noopener">${esc(s.title || s.publisher)}</a>` : esc(s.title || s.publisher)}` +
       ` (${esc(s.publisher)}${s.accessed ? ', accessed ' + esc(s.accessed) : ''}${s.tier ? ', ' + esc(s.tier) : ''})`);
   return items.length === 1 ? `<div class="src srcs">Source: ${items[0]}</div>`
     : `<div class="src srcs">Sources:<ul>${items.map(x => `<li>${x}</li>`).join('')}</ul></div>`;
