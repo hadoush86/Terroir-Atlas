@@ -44,9 +44,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -98,5 +97,81 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Located in South Australia’s Fleurieu zone south-east of Adelaide, Langhorne Creek is one of South Australia’s largest winegrowing regions (6,069 ha, 8% of South Australia’s vineyards), renowned for Shiraz and Cabernet Sauvignon. It was entered in Australia’s Register of Protected Names in 1998.",
+  "key_dates": [
+   {
+    "year": 1998,
+    "event": "Langhorne Creek is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/getContentAsset/3a99a1dc-3db7-4202-b545-cefe7bf898dd/2a6464f5-7547-4f96-aacf-a0c3da1718f8/MI_Langhorne-Creek-Region-Snapshot-2025-26.pdf?language=en-AU",
+    "title": "Region snapshot 2025-26 — Langhorne Creek",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wineaustralia.com/australias-wine-sector/geographical-indications/langhorne-creek-geographical-indication",
+    "title": "Langhorne Creek Geographical Indication",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the Wine Australia 2025–26 regional snapshot.\n\nCovers 240 km² at low elevation (0–64 m) inside the Fleurieu zone of South Australia with 6,069 ha under vine (85% red varieties). Mean January temperature is 20.9 °C (1961–1990 average) with 385 mm annual rainfall (178 mm growing-season rain).",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.wineaustralia.com/getContentAsset/3a99a1dc-3db7-4202-b545-cefe7bf898dd/2a6464f5-7547-4f96-aacf-a0c3da1718f8/MI_Langhorne-Creek-Region-Snapshot-2025-26.pdf?language=en-AU",
+     "title": "Region snapshot 2025-26 — Langhorne Creek",
+     "publisher": "Wine Australia",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.wineaustralia.com/australias-wine-sector/geographical-indications/langhorne-creek-geographical-indication",
+     "title": "Langhorne Creek Geographical Indication",
+     "publisher": "Wine Australia",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Langhorne Creek” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the registered area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. A blend names its grapes in order of their share, and those named must reach 85% together."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The geographical indication fixes the boundary and label rules, not a grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/getmedia/fb571392-5d0c-4f9e-95fd-b7501076280a/REG_BlendingRules_v2.pdf",
+    "title": "The blending rules (sections 25 to 27 of the Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

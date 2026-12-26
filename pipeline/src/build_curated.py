@@ -6987,6 +6987,127 @@ C['ca-similkameen-valley'] = {
     'producers': NO_TIERS8('Similkameen Valley'),
 }
 
+# Tier 5, fourth list, group 19 (26 Dec 2026): nine regions of Oceania and South Africa
+import t5_oceania4 as t5oc4
+
+C['au-macedon-ranges'] = {
+    'checked': '2026-12-26', 'wine': 'Macedon Ranges GI (cool-climate Pinot Noir, Chardonnay, Riesling and Shiraz)', 'colour': 'Red, white and sparkling', 'grape': 'Pinot Noir, Chardonnay, Riesling',
+    'say': [{'text': 'Macedon Ranges', 'na': 'English place name; no separate dictionary pronunciation needed.', 'src': [t5oc4.MAC_W]}],
+    'taste': {'text': 'Elegant Pinot Noir ranging from light to structured; Riesling with intense lime character (also sparkling); full-flavoured, age-worthy Chardonnay; distinctive cool-climate Shiraz showing pepper and spice.', 'src': [t5oc4.MAC_W]},
+    'style': {'text': 'Mainland Australia’s coolest wine region, producing small-batch still and sparkling wines with bright natural acidity.', 'src': [t5oc4.MAC_W]},
+    'grapes': {'text': 'Led by Pinot Noir, Riesling, Chardonnay and cool-climate Shiraz.', 'src': [t5oc4.MAC_W]},
+    'levels': {'text': 'Macedon Ranges GI (registered 2002, Port Phillip zone, Victoria). Australian GI rules set origin and label thresholds rather than grape or ageing lists.', 'src': [t5oc4.MAC_W, t5oc4.AU_GI]},
+    'area': {'text': '215 ha planted across the Great Dividing Range and Central Victorian Highlands northwest of Melbourne at 211–1,013 m elevation (19.2 °C mean January temperature, 357 mm growing-season rain).', 'src': [t5oc4.MAC_W]},
+    'temp': MIX_TEMP5, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Macedon Ranges'), 'age': NO_AGE9('Macedon Ranges'),
+    'food': NA('Not available: the checked Wine Australia Macedon Ranges page names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'au-yarra-valley', 'why': 'Cool-climate Victorian Pinot Noir and Chardonnay neighbour east of Melbourne'}, {'id': 'au-mornington-peninsula', 'why': 'Maritime Port Phillip Pinot Noir and Chardonnay neighbour'}, {'id': 'au-geelong', 'why': 'Sister Port Phillip cool-climate GI to the south'}],
+    'producers': NO_TIERS8('Macedon Ranges'),
+}
+C['au-grampians'] = {
+    'checked': '2026-12-26', 'wine': 'Grampians GI (Shiraz, Cabernet Sauvignon, Riesling and sparkling)', 'colour': 'Mostly red; also white and sparkling', 'grape': 'Shiraz, Cabernet Sauvignon, Riesling',
+    'say': [{'text': 'Grampians', 'na': 'English place name; no separate dictionary pronunciation needed.', 'src': [t5oc4.GRA_W]}],
+    'taste': {'text': 'Silky, richly coloured Shiraz with red cherry, plum and black pepper; structured Cabernet Sauvignon showing blackcurrant and raspberry; crisp, citrus-driven Riesling.', 'src': [t5oc4.GRA_W]},
+    'style': {'text': 'Western Victorian cool-to-moderate mountain GI famed for peppery Shiraz, traditional sparkling wines, Cabernet Sauvignon and Riesling.', 'src': [t5oc4.GRA_W]},
+    'grapes': {'text': 'Top varieties are Shiraz, Cabernet Sauvignon and Riesling.', 'src': [t5oc4.GRA_W]},
+    'levels': {'text': 'Grampians GI (registered 1997, Western Victoria zone, including the Great Western sub-region). Australian GI rules set origin thresholds rather than grape or ageing lists.', 'src': [t5oc4.GRA_W, t5oc4.AU_GI]},
+    'area': {'text': 'Mountainous western Victoria about three hours west of Melbourne across elevations of 142–1,161 m (20.1 °C mean January temperature, 258 mm growing-season rain).', 'src': [t5oc4.GRA_W]},
+    'temp': MIX_TEMP5, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Grampians'), 'age': NO_AGE9('Grampians'),
+    'food': NA('Not available: the checked Wine Australia Grampians page names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'au-pyrenees', 'why': 'Immediate eastern Western Victoria neighbour for structured Shiraz and Cabernet'}, {'id': 'au-heathcote', 'why': 'Central Victorian Shiraz benchmark on ancient Cambrian red soils'}, {'id': 'au-barossa-valley', 'why': 'Warmer South Australian Shiraz benchmark to the northwest'}],
+    'producers': NO_TIERS8('Grampians'),
+}
+C['au-langhorne-creek'] = {
+    'checked': '2026-12-26', 'wine': 'Langhorne Creek GI (Shiraz, Cabernet Sauvignon and Chardonnay)', 'colour': 'Mostly red; also white', 'grape': 'Shiraz, Cabernet Sauvignon, Chardonnay',
+    'say': [{'text': 'Langhorne Creek', 'na': 'English place name; no separate dictionary pronunciation needed.', 'src': [t5oc4.LC_GI]}],
+    'taste': NA('Not available: the checked Wine Australia 2025–26 Langhorne Creek snapshot provides vineyard and climate data without listing aroma descriptors.'),
+    'style': {'text': 'Red-dominated South Australian Fleurieu region (85% red varieties) centred on Shiraz and Cabernet Sauvignon alongside smaller volumes of Chardonnay, Riesling and Sauvignon Blanc.', 'src': [t5oc4.LC_S]},
+    'grapes': {'text': '2026 crush led by Shiraz (33%), Cabernet Sauvignon (24%), Chardonnay (13%), Riesling (7%) and Sauvignon Blanc (5%).', 'src': [t5oc4.LC_S]},
+    'levels': {'text': 'Langhorne Creek GI (registered 1998, Fleurieu zone, South Australia). Australian GI rules set origin thresholds rather than grape or ageing lists.', 'src': [t5oc4.LC_GI, t5oc4.AU_GI]},
+    'area': {'text': '240 km² at 0–64 m elevation in South Australia’s Fleurieu zone with 6,069 ha under vine (8% of South Australia’s vineyards; 20.9 °C mean January temperature, 385 mm annual rain).', 'src': [t5oc4.LC_S]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Langhorne Creek'), 'age': NO_AGE9('Langhorne Creek'),
+    'food': NA('Not available: the checked Wine Australia Langhorne Creek snapshot names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'au-mclaren-vale', 'why': 'Adjacent Fleurieu maritime neighbour famous for Shiraz and Grenache'}, {'id': 'au-coonawarra', 'why': 'South Australian terra rossa Cabernet Sauvignon benchmark'}, {'id': 'au-adelaide-hills', 'why': 'Cooler, higher-elevation neighbour immediately northwest'}],
+    'producers': NO_TIERS8('Langhorne Creek'),
+}
+C['au-tumbarumba'] = {
+    'checked': '2026-12-26', 'wine': 'Tumbarumba GI (subalpine Chardonnay, Pinot Noir and sparkling)', 'colour': 'White, red and sparkling', 'grape': 'Chardonnay, Pinot Noir',
+    'say': [{'text': 'Tumbarumba', 'na': 'English/Wiradjuri place name; no separate dictionary pronunciation needed.', 'src': [t5oc4.TUM_W]}],
+    'taste': {'text': 'Chardonnay shows fresh acidity with restrained peach and citrus flavours; Pinot Noir yields delicate, finely framed reds and crisp sparkling base wines.', 'src': [t5oc4.TUM_W]},
+    'style': {'text': 'Subalpine New South Wales GI specialising in taut still Chardonnay, delicate Pinot Noir and traditional-method sparkling wines.', 'src': [t5oc4.TUM_W]},
+    'grapes': {'text': 'Top varieties are Chardonnay and Pinot Noir.', 'src': [t5oc4.TUM_W]},
+    'levels': {'text': 'Tumbarumba GI (registered 1998, Southern New South Wales zone). Australian GI rules set origin thresholds rather than grape or ageing lists.', 'src': [t5oc4.TUM_W, t5oc4.AU_GI]},
+    'area': {'text': '214 ha planted in the Snowy Mountains foothills of southern New South Wales (21.4 °C mean January temperature, 469 mm growing-season rain, cold nights and occasional winter snow).', 'src': [t5oc4.TUM_W]},
+    'temp': MIX_TEMP5, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Tumbarumba'), 'age': NO_AGE9('Tumbarumba'),
+    'food': NA('Not available: the checked Wine Australia Tumbarumba page names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'au-canberra-district', 'why': 'High-altitude Southern NSW neighbour to the northeast'}, {'id': 'au-orange', 'why': 'Volcanic high-elevation NSW cool-climate neighbour'}, {'id': 'au-tasmania', 'why': 'Australia’s premier island cool-climate benchmark for Pinot Noir, Chardonnay and sparkling'}],
+    'producers': NO_TIERS8('Tumbarumba'),
+}
+C['au-pemberton'] = {
+    'checked': '2026-12-26', 'wine': 'Pemberton GI (Chardonnay, Pinot Noir, Merlot and sparkling)', 'colour': 'White, red and sparkling', 'grape': 'Chardonnay, Pinot Noir, Merlot',
+    'say': [{'text': 'Pemberton', 'na': 'English place name; no separate dictionary pronunciation needed.', 'src': [t5oc4.PEM_W]}],
+    'taste': {'text': 'Rich, full-flavoured Chardonnay, vibrant single-varietal and sparkling Pinot Noir, and supple Merlot (solo or blended with Cabernet Sauvignon).', 'src': [t5oc4.PEM_W]},
+    'style': {'text': 'Forest-ringed cool-temperate Western Australian GI producing still Chardonnay, Pinot Noir, Merlot and sparkling wines.', 'src': [t5oc4.PEM_W]},
+    'grapes': {'text': 'Chardonnay is the most widely planted variety, alongside Pinot Noir and Merlot.', 'src': [t5oc4.PEM_W]},
+    'levels': {'text': 'Pemberton GI (registered 2006, South West Australia zone). Australian GI rules set origin thresholds rather than grape or ageing lists.', 'src': [t5oc4.PEM_W, t5oc4.AU_GI]},
+    'area': {'text': '466 ha among karri forests and misty valleys in southwestern Western Australia at 6–317 m elevation (20.3 °C mean January temperature, 276 mm growing-season rain).', 'src': [t5oc4.PEM_W]},
+    'temp': MIX_TEMP5, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Pemberton'), 'age': NO_AGE9('Pemberton'),
+    'food': NA('Not available: the checked Wine Australia Pemberton page names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'au-margaret-river', 'why': 'Maritime South West Australia neighbour to the northwest'}, {'id': 'au-great-southern', 'why': 'Cool coastal-to-inland Western Australian neighbour to the east'}, {'id': 'au-manjimup', 'why': 'Immediate northern forest-belt neighbour'}],
+    'producers': NO_TIERS8('Pemberton'),
+}
+C['nz-north-canterbury'] = {
+    'checked': '2026-12-26', 'wine': 'North Canterbury GI (Pinot Noir, Riesling, Chardonnay and Sauvignon Blanc)', 'colour': 'Red and white', 'grape': 'Pinot Noir, Riesling, Chardonnay',
+    'say': [{'text': 'North Canterbury', 'na': 'English place name; no separate dictionary pronunciation needed.', 'src': [t5oc4.NZ_NC]}],
+    'taste': {'text': 'Pinot Noir spans perfumed to dark, brooding styles with supple structure; Riesling ranges from bright, dry styles to dessert wines; Chardonnay has poised acidity and citrus fruit; Sauvignon Blanc is crisp and mineral; Pinot Gris shows pear, stone fruit and spice.', 'src': [t5oc4.NZ_NC]},
+    'style': {'text': 'Cool, dry South Island GI anchored by Waipara Valley, producing expressive Pinot Noir, structured Chardonnay and vivid aromatics.', 'src': [t5oc4.NZ_NC]},
+    'grapes': {'text': 'Pinot Noir, Riesling, Chardonnay, Sauvignon Blanc and Pinot Gris.', 'src': [t5oc4.NZ_NC]},
+    'levels': {'text': 'North Canterbury Registered GI (registered 2020), encompassing the Waipara Valley sub-region.', 'src': [t5oc4.NZ_NC]},
+    'area': {'text': 'North of Christchurch where the Southern Alps meet the plains: stony alluvial soils on the plains and sheltered gravels and clays in Waipara Valley.', 'src': [t5oc4.NZ_NC]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('North Canterbury'), 'age': NO_AGE9('North Canterbury'),
+    'food': NA('Not available: the checked New Zealand Winegrowers North Canterbury page names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'nz-canterbury', 'why': 'Broader Canterbury GI surrounding Christchurch'}, {'id': 'nz-waipara-valley', 'why': 'Sheltered gravel-and-clay sub-region inside North Canterbury'}, {'id': 'nz-marlborough', 'why': 'New Zealand’s flagship South Island region immediately north'}],
+    'producers': NO_TIERS8('North Canterbury'),
+}
+C['nz-waitaki-valley-north-otago'] = {
+    'checked': '2026-12-26', 'wine': 'Waitaki Valley North Otago GI (Pinot Noir, Pinot Gris, Riesling and Chardonnay)', 'colour': 'Red and white', 'grape': 'Pinot Noir, Pinot Gris, Riesling',
+    'say': [{'text': 'Waitaki Valley', 'na': 'The checked New Zealand Winegrowers page gives no pronunciation for this Māori river name.', 'src': [t5oc4.NZ_WV]}],
+    'taste': {'text': 'Pinot Noir is fine-bodied and pure with red cherry, raspberry, strawberry, wild herbs, fresh acidity and fine tannins; Pinot Gris shows pear, apple, stone fruit, citrus and gingerbread spice; Riesling is crisp, floral and mineral; Chardonnay shows green apple, citrus, melon, biscuit and flint.', 'src': [t5oc4.NZ_WV]},
+    'style': {'text': 'Marginal, cool, rain-shadow South Island river valley GI making delicately framed Pinot Noir and razor-sharp aromatic whites.', 'src': [t5oc4.NZ_WV]},
+    'grapes': {'text': 'Pinot Noir is the most planted variety, alongside Pinot Gris, Riesling and Chardonnay.', 'src': [t5oc4.NZ_WV]},
+    'levels': {'text': 'Waitaki Valley North Otago Registered GI (registered 2018).', 'src': [t5oc4.NZ_WV]},
+    'area': {'text': 'Along the Waitaki River between the Southern Alps and the South Pacific Ocean, in a very dry rain-shadow climate with regular spring and autumn frost risk.', 'src': [t5oc4.NZ_WV]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Waitaki Valley North Otago'), 'age': NO_AGE9('Waitaki Valley North Otago'),
+    'food': NA('Not available: the checked New Zealand Winegrowers Waitaki Valley page names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'nz-central-otago', 'why': 'Inland continental Pinot Noir neighbour to the southwest'}, {'id': 'nz-north-canterbury', 'why': 'Cool, dry South Island neighbour to the north'}, {'id': 'nz-nelson', 'why': 'Boutique South Island Pinot Noir and aromatic white region'}],
+    'producers': NO_TIERS8('Waitaki Valley North Otago'),
+}
+C['za-piekenierskloof'] = {
+    'checked': '2026-12-26', 'wine': 'Piekenierskloof WO (old-vine Grenache and Chenin Blanc)', 'colour': 'Red and white', 'grape': 'Grenache, Chenin Blanc',
+    'say': [{'text': 'Piekenierskloof', 'na': 'The checked Wines of South Africa pages give no pronunciation for this Afrikaans mountain pass name.', 'src': [t5oc4.WOSA_OR]}],
+    'taste': NA('Not available: the checked Wines of South Africa Piekenierskloof articles describe its mountain diurnal climate and old bush vines without listing standardised tasting notes.'),
+    'style': {'text': 'High-elevation Western Cape mountain ward producing fresh, terroir-driven old-vine dry reds and whites.', 'src': [t5oc4.WOSA_TD, t5oc4.WOSA_GG]},
+    'grapes': {'text': 'Noted by WOSA for old-vine Grenache alongside Chenin Blanc and Mediterranean varieties.', 'src': [t5oc4.WOSA_GG, t5oc4.WOSA_TD]},
+    'levels': {'text': 'Piekenierskloof Wine of Origin ward within the Citrusdal Mountain district, Olifants River region.', 'src': [t5oc4.WOSA_OR]},
+    'area': {'text': 'Elevated mountain plateau in the Citrusdal Mountain district (Olifants River, Western Cape) with warm days and cold nights.', 'src': [t5oc4.WOSA_OR, t5oc4.WOSA_TD]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Piekenierskloof'), 'age': NO_AGE9('Piekenierskloof'),
+    'food': NA('Not available: the checked Wines of South Africa Piekenierskloof pages name no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'za-swartland', 'why': 'Neighbouring dry-farmed old-vine Chenin Blanc and Grenache benchmark to the south'}, {'id': 'za-cederberg', 'why': 'High-altitude mountain ward further east in the Cederberg range'}, {'id': 'za-olifants-river', 'why': 'Overarching Olifants River Wine of Origin region'}],
+    'producers': NO_TIERS8('Piekenierskloof'),
+}
+C['za-calitzdorp'] = {
+    'checked': '2026-12-26', 'wine': 'Calitzdorp WO (Cape fortified Port-style and Portuguese-variety reds)', 'colour': 'Fortified sweet and dry red', 'grape': 'Touriga Nacional, Tinta Barocca, Chenin Blanc',
+    'say': [{'text': 'Calitzdorp', 'na': 'The checked Wines of South Africa pages give no pronunciation for this Klein Karoo town name.', 'src': [t5oc4.WOSA_KK]}],
+    'taste': NA('Not available: the checked Wines of South Africa Calitzdorp articles highlight Port-style fortifieds and Touriga Nacional reds without listing standardised aroma descriptors.'),
+    'style': {'text': 'South Africa’s historic centre for Cape Port-style fortified wines alongside structured dry reds from Portuguese varieties.', 'src': [t5oc4.WOSA_KK, t5oc4.WOSA_TK]},
+    'grapes': {'text': 'Led by Touriga Nacional and other Portuguese red varieties alongside Klein Karoo Chenin Blanc.', 'src': [t5oc4.WOSA_KK]},
+    'levels': {'text': 'Calitzdorp Wine of Origin district inside the Klein Karoo region (Western Cape).', 'src': [t5oc4.WOSA_WL, t5oc4.WOSA_KK]},
+    'area': {'text': 'Along Route 62 in the Klein Karoo beneath the Swartberg and Outeniqua mountains, on fynbos clay, sandstone shale and calcium-carbonate soils.', 'src': [t5oc4.WOSA_WL, t5oc4.WOSA_KK]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Calitzdorp'), 'age': NO_AGE9('Calitzdorp'),
+    'food': NA('Not available: the checked Wines of South Africa Calitzdorp regional pages name no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'za-klein-karoo', 'why': 'Overarching Klein Karoo Wine of Origin region'}, {'id': 'za-robertson', 'why': 'Western neighbour along Route 62 known for limestone-soil wines'}, {'id': 'pt-porto', 'why': 'Original Douro home of Touriga Nacional and fortified Port'}],
+    'producers': NO_TIERS8('Calitzdorp'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))

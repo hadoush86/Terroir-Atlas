@@ -44,9 +44,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -98,5 +97,74 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "A young subalpine wine region in the foothills of the Snowy Mountains in southern New South Wales, Tumbarumba established its name for crisp cool-climate Chardonnay, delicate Pinot Noir and sparkling base wines. It was registered as an Australian Geographical Indication in 1998.",
+  "key_dates": [
+   {
+    "year": 1998,
+    "event": "Tumbarumba is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.australianwine.com/our-places/new-south-wales/tumbarumba-wine-region",
+    "title": "Tumbarumba wine region",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wineaustralia.com/australias-wine-sector/geographical-indications",
+    "title": "Australian Geographical Indications",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the Wine Australia region guide.\n\nNestled in the Snowy Mountains foothills of New South Wales halfway between Sydney and Melbourne, with 214 ha planted. Its subalpine mountain climate pairs crisp, sunny days with cold nights, warm summers and occasional winter snow (21.4 °C mean January temperature, 469 mm growing-season rain).",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.australianwine.com/our-places/new-south-wales/tumbarumba-wine-region",
+     "title": "Tumbarumba wine region",
+     "publisher": "Wine Australia",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Tumbarumba” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the registered area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. A blend names its grapes in order of their share, and those named must reach 85% together."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The geographical indication fixes the boundary and label rules, not a grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/getmedia/fb571392-5d0c-4f9e-95fd-b7501076280a/REG_BlendingRules_v2.pdf",
+    "title": "The blending rules (sections 25 to 27 of the Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -41,8 +41,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
@@ -80,5 +80,108 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Piekenierskloof, FRM); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "High in the Citrusdal Mountain district of South Africa’s Olifants River region, Piekenierskloof is a defined Wine of Origin ward prized for old bush-vine Grenache and Chenin Blanc.",
+  "key_dates": [],
+  "sources": [
+   {
+    "url": "https://wine.wosa.co.za/russia/origin_areas.php",
+    "title": "Wine of Origin production areas",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wosa.co.za/WOSA-News/Blogs/Cape-Chatter/Terroir-Driven-Wines/",
+    "title": "Terroir Driven Wines (Piekenierskloof)",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wosa.co.za/WOSA-News/Blogs/Cape-Chatter/The-Godfather-of-Grenache/",
+    "title": "The Godfather of Grenache (Piekenierskloof)",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the Wines of South Africa origin area guide and regional notes.\n\nAn elevated mountain ward in the Citrusdal Mountain district of Olifants River, characterised by warm days and cold nights that preserve freshness in old-vine reds and whites.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://wine.wosa.co.za/russia/origin_areas.php",
+     "title": "Wine of Origin production areas",
+     "publisher": "Wines of South Africa (WOSA)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.wosa.co.za/WOSA-News/Blogs/Cape-Chatter/Terroir-Driven-Wines/",
+     "title": "Terroir Driven Wines (Piekenierskloof)",
+     "publisher": "Wines of South Africa (WOSA)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“W.O. Piekenierskloof” on the label",
+     "rule": "All of the grapes (100%) must come from the district."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest, and the wine must be certified."
+    },
+    {
+     "term": "The seal on the bottle",
+     "rule": "It shows that the wine was certified: what the label says about origin, grape and vintage has been checked."
+    }
+   ],
+   "note": "The geographical indication fixes the boundary and label rules, not a grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_scheme.php",
+    "title": "Wine of Origin scheme",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_cultivar.php",
+    "title": "Wine of Origin: cultivar",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_vintage.php",
+    "title": "Wine of Origin: vintage",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_seal.php",
+    "title": "The certification seal",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
  }
 }
