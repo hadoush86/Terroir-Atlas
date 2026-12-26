@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0752",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1993,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.tn.camcom.it/sites/default/files/uploads/documents/ControlliDOCIGT/16DisciplinareDOCTRENTO.pdf",
+     "title": "Disciplinare di produzione DOC Trento (DM 09.07.1993, in Italian)",
+     "publisher": "Camera di Commercio di Trento / MASAF",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised by Ministerial Decree of 9 July 1993 (G.U. 169), Italy’s first Metodo Classico-only DOC."
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -206,13 +213,41 @@
      "Trento riserva"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Following decades of mountain traditional-method sparkling winemaking supported by the Fondazione Edmund Mach and early protection under Trentino DOC, Trento DOC was recognised on 9 July 1993 — the first Italian DOC reserved exclusively for bottle-fermented Metodo Classico sparkling wine.",
+  "key_dates": [
+   {
+    "year": 1993,
+    "event": "Trento DOC recognised (9 July), Italy’s first Metodo Classico-only DOC"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.trentodoc.com/it/il-metodo-classico/",
+    "title": "Il Metodo Classico (in Italian)",
+    "publisher": "Istituto Trento DOC",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.trentodoc.com/it/glossario/",
+    "title": "Glossario Trentodoc (in Italian)",
+    "publisher": "Istituto Trento DOC",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.tn.camcom.it/sites/default/files/uploads/documents/ControlliDOCIGT/16DisciplinareDOCTRENTO.pdf",
+    "title": "Disciplinare di produzione DOC Trento (DM 09.07.1993, in Italian)",
+    "publisher": "Camera di Commercio di Trento / MASAF",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

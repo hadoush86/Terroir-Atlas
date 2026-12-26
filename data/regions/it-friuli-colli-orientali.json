@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0953",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1970,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.colliorientali.com/en/the-territory/",
+     "title": "The territory — Friuli Colli Orientali",
+     "publisher": "Consorzio Tutela Vini Friuli Colli Orientali e Ramandolo",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Colli Orientali del Friuli DOC production regulations and consortium established in 1970."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -264,13 +271,34 @@
      "Friuli Colli Orientali Refosco di Faedis: Refosco"
     ],
     "why": "The specification names them for that wine, but each fits no single variety in VIVC."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Viticulture in the eastern hills of Friuli was preserved through the Middle Ages by Benedictine and Dominican monasteries such as Rosazzo Abbey (founded around the year 1000). The Friuli Colli Orientali DOC and its protection consortium — among the first in Italy — were both established in 1970.",
+  "key_dates": [
+   {
+    "year": 1970,
+    "event": "Friuli Colli Orientali DOC and protection consortium established"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.colliorientali.com/en/the-territory/",
+    "title": "The territory — Friuli Colli Orientali",
+    "publisher": "Consorzio Tutela Vini Friuli Colli Orientali e Ramandolo",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.colliorientali.com/en/the-consortium/",
+    "title": "The Consortium — Friuli Colli Orientali e Ramandolo",
+    "publisher": "Consorzio Tutela Vini Friuli Colli Orientali e Ramandolo",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

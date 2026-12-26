@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A1068",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1970,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.langhevini.it/wp-content/uploads/2019/05/Barbera-dAlba.pdf",
+     "title": "Disciplinare di produzione Barbera d’Alba DOC (DPR 27.05.1970, in Italian)",
+     "publisher": "Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised by D.P.R. of 27 May 1970 (G.U. 228, 9 September 1970)."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -173,12 +180,7 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
  },
@@ -212,5 +214,30 @@
     }
    ]
   }
- ]
+ ],
+ "history": {
+  "text": "Barbera reached the Alba area in the second half of the 17th century, introduced from Asti by Count Francesco Cotti, and expanded widely during post-phylloxera replanting on American rootstocks. Barbera d’Alba was recognised as a DOC by presidential decree on 27 May 1970, covering Alba and surrounding Langhe and Roero communes.",
+  "key_dates": [
+   {
+    "year": 1970,
+    "event": "Barbera d’Alba recognised as a DOC (27 May)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.langhevini.it/wp-content/uploads/2019/05/Barbera-dAlba.pdf",
+    "title": "Disciplinare di produzione Barbera d’Alba DOC (DPR 27.05.1970, in Italian)",
+    "publisher": "Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.langhevini.it/wp-content/uploads/2022/07/Check-in.pdf",
+    "title": "Check-in: Langhe, Roero and Alba denominations (in Italian)",
+    "publisher": "Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ }
 }

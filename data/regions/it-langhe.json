@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A1189",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1994,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.langhevini.it/wp-content/uploads/2019/05/Disciplinare-LANGHE-EN.pdf",
+     "title": "Production regulations for Langhe DOC (DM 22.11.1994)",
+     "publisher": "Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised by Ministerial Decree of 22 November 1994 (G.U. 283, 3 December 1994)."
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -337,13 +344,34 @@
      "Bonarda"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Created by ministerial decree on 22 November 1994 to unite the diverse hill terroirs of the Langhe and Roero around Alba, Langhe DOC grew out of the traditional local practice of selecting vineyard parcels by grape quality. From a flexible territorial fallback, it has become one of Piedmont’s key appellations for both native varieties (led by Nebbiolo, Barbera, Arneis and Nascetta) and international grapes.",
+  "key_dates": [
+   {
+    "year": 1994,
+    "event": "Langhe DOC created by Ministerial Decree (22 November)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.langhevini.it/en/le-denominazioni-tutelate-dal-consorzio/langhe-doc/",
+    "title": "Langhe DOC",
+    "publisher": "Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.langhevini.it/wp-content/uploads/2019/05/Disciplinare-LANGHE-EN.pdf",
+    "title": "Production regulations for Langhe DOC (DM 22.11.1994)",
+    "publisher": "Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

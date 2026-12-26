@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0481",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1967,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Verdicchio di Matelica (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised by D.P.R. of 21 July 1967 (G.U. 211, 23 August 1967), the first DOC in the Marche."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -191,13 +198,33 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Grape pips found in a 7th-century BC Picene tomb near Matelica attest to ancient viticulture in the upper Esino valley. Verdicchio di Matelica was recognised by presidential decree on 21 July 1967, becoming the very first DOC in the Marche region.",
+  "key_dates": [
+   {
+    "year": 1967,
+    "event": "Verdicchio di Matelica becomes the Marche’s first DOC (21 July)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://imtdoc.it/vino/verdicchio-di-matelica/",
+    "title": "Verdicchio di Matelica DOC (in Italian)",
+    "publisher": "Istituto Marchigiano di Tutela Vini (IMT)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Verdicchio di Matelica (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

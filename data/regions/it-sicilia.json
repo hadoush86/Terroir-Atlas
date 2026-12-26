@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0801",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2011,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://siciliadoc.wine/en/the-consortium/",
+     "title": "The Consortium — Sicilia DOC",
+     "publisher": "Consorzio di Tutela Vini DOC Sicilia",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Established by Ministerial Decree of 22 November 2011 (Consorzio di Tutela Vini DOC Sicilia)."
   },
   "governing_body": null,
   "eu_protection_date": "1999-02-19",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -297,10 +304,6 @@
      "Sicilia Catarratto: Catarratto"
     ],
     "why": "The specification names them for that wine, but each fits no single variety in VIVC."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
@@ -336,5 +339,34 @@
     }
    ]
   }
- ]
+ ],
+ "history": {
+  "text": "Drawing on indigenous Sicilian varieties documented for centuries — including Nero d’Avola (cited by Cupani in 1696), Catarratto, and Grillo (a Catarratto × Zibibbo cross cultivated since the late 19th century) — the island-wide Sicilia DOC was established by ministerial decree on 22 November 2011, with its Consorzio di Tutela founded in June 2012.",
+  "key_dates": [
+   {
+    "year": 2011,
+    "event": "Sicilia DOC established by Ministerial Decree (22 November)"
+   },
+   {
+    "year": 2012,
+    "event": "Consorzio di Tutela Vini DOC Sicilia founded (June)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://siciliadoc.wine/en/the-consortium/",
+    "title": "The Consortium — Sicilia DOC",
+    "publisher": "Consorzio di Tutela Vini DOC Sicilia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://siciliadoc.wine/i-vitigni/",
+    "title": "I vitigni — Sicilia DOC (in Italian)",
+    "publisher": "Consorzio di Tutela Vini DOC Sicilia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ }
 }
