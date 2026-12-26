@@ -67,12 +67,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -227,5 +224,42 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Phocaean Greeks founded Alalia (modern Aléria) on Corsica’s east coast in 565 BC, leaving pottery and wine remains from 2,600 years of viticulture. After phylloxera and the two world wars shifted the island toward bulk wine, ampelographers and growers began conserving native varieties in the 1950s and 1960s — including collections at Domaine de Vassal (1959) and Domaine Comte Abbatucci (1966). Patrimonio gained AOC status in 1968, and AOC Corse (Vin de Corse) was recognised by decree of 22 December 1972 (with its five village denominations confirmed in 1976).",
+  "key_dates": [
+   {
+    "year": 1959,
+    "event": "First native Corsican varieties collected at Domaine de Vassal"
+   },
+   {
+    "year": 1968,
+    "event": "Patrimonio becomes Corsica’s first AOC"
+   },
+   {
+    "year": 1972,
+    "event": "AOC Corse / Vin de Corse recognised (22 December)"
+   },
+   {
+    "year": 1976,
+    "event": "Vin de Corse and its five village denominations confirmed"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.vinsdecorse.com/fr/bande-originale/une-histoire-millenaire",
+    "title": "Une histoire millénaire (in French)",
+    "publisher": "Conseil Interprofessionnel des Vins de Corse (CIV Corse)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vinsdecorse.com/fr/naturellement-singulier/aop-igp-et-vsig",
+    "title": "Vins de Corse – AOP, IGP et VSIG (in French)",
+    "publisher": "Conseil Interprofessionnel des Vins de Corse (CIV Corse)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

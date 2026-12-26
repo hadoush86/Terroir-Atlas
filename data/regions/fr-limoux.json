@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -253,5 +250,35 @@
     }
    ]
   }
+ },
+ "history": {
+  "text": "Mentioned by the Roman historian Livy, the Limoux vineyards became famous when Benedictine monks at Saint-Hilaire Abbey mastered bottle-fermented sparkling wine, making Blanquette de Limoux the oldest sparkling wine documented in France. It became Languedoc’s earliest AOC in 1938 (for Blanquette de Limoux and Méthode Ancestrale), followed by still AOC Limoux blanc on 21 February 1959, Crémant de Limoux in 1990 and Limoux rouge in 2004.",
+  "key_dates": [
+   {
+    "year": 1938,
+    "event": "Blanquette de Limoux and Méthode Ancestrale recognised as AOC"
+   },
+   {
+    "year": 1959,
+    "event": "Still AOC Limoux blanc recognised (21 February)"
+   },
+   {
+    "year": 1990,
+    "event": "AOC Crémant de Limoux recognised"
+   },
+   {
+    "year": 2004,
+    "event": "AOC Limoux rouge recognised"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.limoux-aoc.com/en/vineyards",
+    "title": "The vineyards – AOC Limoux",
+    "publisher": "Syndicat des vins AOC de Limoux",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

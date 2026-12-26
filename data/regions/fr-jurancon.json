@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A0827",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000021207365",
+     "title": "Cahier des charges AOC Jurançon (décret du 8 décembre 1936) (in French)",
+     "publisher": "Légifrance (French official legal database)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 8 December 1936 (for sweet wines); dry Jurançon sec added in 1975."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -186,5 +193,45 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Vines have grown on the Pyrenean foothills of Béarn since at least the Middle Ages, trained high on steep terraced slopes to suit local late-ripening white grapes. Sweet and moelleux Jurançon wines were recognised as an AOC by decree of 8 December 1936; dry Jurançon sec gained AOC recognition in 1975. In 1986 independent growers formed the Association Sur la Route des Vins du Jurançon.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "Sweet Jurançon recognised as an AOC (8 December)"
+   },
+   {
+    "year": 1975,
+    "event": "Dry Jurançon sec recognised in the AOC"
+   },
+   {
+    "year": 1986,
+    "event": "Route des Vins du Jurançon association founded"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.inao.gouv.fr/produit/jurancon-vendanges-tardives-23321",
+    "title": "Jurançon vendanges tardives (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000021207365",
+    "title": "Cahier des charges AOC Jurançon (décret du 8 décembre 1936) (in French)",
+    "publisher": "Légifrance (French official legal database)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vins-jurancon.fr/vignerons",
+    "title": "Les vignerons du Jurançon (in French)",
+    "publisher": "Association Sur la Route des Vins du Jurançon (Vignerons du Jurançon)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

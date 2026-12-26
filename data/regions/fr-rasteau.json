@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -295,5 +292,57 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Roman remains point to viticulture around Rasteau from antiquity, and from the late 13th century the bishops of Vaison-la-Romaine made the village a major wine supplier. After frosts damaged olives and phylloxera destroyed the vineyards in 1870, growers replanted on American rootstocks and founded Rasteau’s first cooperative cellar and private estates in 1925. They began making Vin Doux Naturel again in 1935, winning AOC status on 5 January 1944. Dry reds became Côtes du Rhône Villages Rasteau in 1966 and gained Cru status within AOC Rasteau on 24 November 2010.",
+  "key_dates": [
+   {
+    "year": 1870,
+    "event": "Phylloxera destroys Rasteau’s vineyards"
+   },
+   {
+    "year": 1925,
+    "event": "First cooperative cellar and private estates are founded"
+   },
+   {
+    "year": 1935,
+    "event": "Growers revive Vin Doux Naturel production"
+   },
+   {
+    "year": 1944,
+    "event": "Rasteau Vin Doux Naturel becomes an AOC (5 January)"
+   },
+   {
+    "year": 1966,
+    "event": "Dry reds enter Côtes du Rhône Villages Rasteau"
+   },
+   {
+    "year": 2010,
+    "event": "Rasteau dry reds gain AOC Cru status (24 November)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.vins-rasteau.com/fr/histoire",
+    "title": "L’histoire de Rasteau (in French)",
+    "publisher": "Syndicat des vignerons de Rasteau (Vins de Rasteau)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vins-rhone.com/fr/aoc-cru-des-cotes-du-rhone-rasteau",
+    "title": "AOC Cru des Côtes du Rhône Rasteau (in French)",
+    "publisher": "Inter Rhône (Interprofession des Vins AOC Côtes du Rhône et Vallée du Rhône)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/rasteau-rouge-sec-17650",
+    "title": "Rasteau rouge sec (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

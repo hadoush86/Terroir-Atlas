@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -326,5 +323,38 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Vines were planted around Tavel by Greeks in the 5th century BC and expanded by the Romans along the route between Roquemaure and Nîmes. “Villa Tavellis” appears in 13th-century documents, and in the 14th century Pope Innocent VI served Tavel wines from Prieuré de Montézargues at the papal court. Growers formed a syndicat in 1902, petitioned the Gard civil court in 1927 to delimit the area at the urging of Baron Pierre Le Roy de Boiseaumarié, and won AOC recognition on 15 May 1936 as France’s first rosé appellation.",
+  "key_dates": [
+   {
+    "year": 1902,
+    "event": "Tavel winegrowers form a syndicat"
+   },
+   {
+    "year": 1927,
+    "event": "Forty growers petition the Gard court to delimit the production area"
+   },
+   {
+    "year": 1936,
+    "event": "Tavel becomes an AOC (15 May), France’s first rosé AOC"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.vins-rhone.com/en/cotes-du-rhone-cru-aoc-tavel",
+    "title": "Côtes du Rhône Cru AOC Tavel",
+    "publisher": "Inter Rhône (Interprofession des Vins AOC Côtes du Rhône et Vallée du Rhône)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/tavel-18167",
+    "title": "Tavel (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

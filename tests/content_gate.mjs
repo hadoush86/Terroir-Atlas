@@ -1253,7 +1253,7 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
         if (name === 'White' && sweetWhite) continue;
         for (const s of serve) if (!s.includes(`<dt>${name}</dt>`)) hits.push(`clean:${id}: Serving leaves out ${name}`);
       }
-      if (id === 'fr-bandol' && (serve.length !== 2 || !/vinsdeprovence\.com/.test(full))) hits.push('clean:fr-bandol: Serving is not in both Beginner and Expert with its rosé source');
+      if (id === 'fr-coteaux-d-aix-en-provence' && (serve.length !== 2 || !/vinsdeprovence\.com/.test(full))) hits.push('clean:fr-coteaux-d-aix-en-provence: Serving is not in both Beginner and Expert with its rosé source');
     }
     if (r.official_texts?.wine && !new RegExp((r.official_texts.wine.summary ? 'Summed up in English' : 'Translated') + ' from the (older )?official').test(exp)) hits.push(`clean:${id}: Expert does not show the new text with its note`);
   }
@@ -1262,7 +1262,7 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
 // the rosé line of the Provence wine board is local advice in Provence only; elsewhere it says that it is a general guide
 {
   const Panel = await import(`${ROOT}/app/panel.js`);
-  for (const [id, far] of [['fr-bandol', false], ['fr-palette', false], ['fr-saint-mont', true], ['fr-ventoux', true]]) {
+  for (const [id, far] of [['fr-coteaux-d-aix-en-provence', false], ['fr-palette', false], ['fr-saint-mont', true], ['fr-ventoux', true]]) {
     const h = await Panel.regionSheet(id, null), all = h.split('as the Provence wine board advises').length - 1, said = h.split('General guide, not a local rule: 8–10 °C').length - 1;
     if (all !== 2 || said !== (far ? 2 : 0)) hits.push(`rose:${id}: the rosé line ${far ? 'does not say that it is a general guide' : 'is not the local one'}`);
   }

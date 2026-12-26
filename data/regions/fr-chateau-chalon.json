@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -194,5 +191,38 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Legend credits the Abbesses of Château-Chalon with inventing Vin Jaune on the steep marl slopes below the medieval cliff-top village. Château-Chalon was recognised as an AOC by decree of 29 May 1936 exclusively for Vin Jaune from Savagnin. Since 1958 a special pre-harvest commission inspects the vineyards every year to decide whether the vintage may carry the appellation; the 62 cl clavelin bottle won official European protection on 21 October 1993.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "Château-Chalon becomes an AOC for Vin Jaune (29 May)"
+   },
+   {
+    "year": 1958,
+    "event": "Annual pre-harvest vineyard inspection commission established"
+   },
+   {
+    "year": 1993,
+    "event": "The 62 cl clavelin bottle receives official European recognition (21 October)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.jura-vins.com/aoc-chateau-chalon.htm",
+    "title": "AOC Château-Chalon (in French)",
+    "publisher": "Comité Interprofessionnel des Vins du Jura (CIVJ)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/chateau-chalon-25656",
+    "title": "Château-Chalon (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

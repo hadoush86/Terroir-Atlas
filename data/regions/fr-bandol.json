@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -337,5 +334,34 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Viticulture took root on Bandol’s coastal hills in antiquity, and maritime wine trade later spurred construction of the port of Bandol. Vineyard area peaked around 1870 before phylloxera destroyed the vines. Growers rebuilt around traditional varieties — led by late-ripening Mourvèdre — and pioneers including Comtesse Portalis and the Peyraud, de Pissy and Roethlisberger families pressed for strict quality rules. Bandol was recognised as an AOC by decree of 11 November 1941.",
+  "key_dates": [
+   {
+    "year": 1870,
+    "event": "Bandol vineyard area reaches its pre-phylloxera peak"
+   },
+   {
+    "year": 1941,
+    "event": "Bandol becomes an AOC (11 November)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://vinsdebandol.com/vins-vignobles-histoire",
+    "title": "Vins & vignobles – Histoire (in French)",
+    "publisher": "ODG Les Vins de Bandol (Maison des Vins de Bandol)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://vinsdebandol.com/img/cms/CDC%20AOC%20BANDOL%20Bandol_2022.pdf",
+    "title": "Cahier des charges de l’AOC Bandol (arrêté du 20 juin 2022) (in French)",
+    "publisher": "ODG Les Vins de Bandol (Maison des Vins de Bandol)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }
