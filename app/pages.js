@@ -109,6 +109,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['26 December 2026', '10.205', ['3D vineyard and terrain study audit fixes: clean map recovery if terrain tiles fail to load, non-overlapping phone elevation profile placement with auto-folding map key, wrapped desktop terrain toolbar so Contours and Profile stay unclipped at 1280px, and delayed lateral shoot emergence so no detached leaves float at Budbreak.']],
   ['26 December 2026', '10.204', ['Group 14 curated European guides (374 total, completing Groups 8–14): Leithaberg, Mittelburgenland, Carnuntum, Vaud, Neuchâtel, English PDO, Codru, Malta and Côtes de Sambre et Meuse — with official DAC, AOC, PDO and PGI rules, history and clarified producer directory notes.']],
   ['26 December 2026', '10.203', ['Group 13 curated South America & South Africa guides (365 total): Río Negro, Tupungato, Paraje Altamira, Valle de San Antonio, Valle de Curicó, Elim, Bot River, Hemel-en-Aarde Ridge and Cederberg — with official IG, Chilean D.O. and South African Wine of Origin terroir summaries and label rules.']],
   ['26 December 2026', '10.202', ['Group 12 curated Australia & New Zealand guides (356 total): Canberra District, Beechworth, King Valley, Geelong, Orange, Frankland River, Canterbury, Nelson and Gisborne — with official GI registration history, terroir summaries, label rules and clarified Nelson producer directory notes.']],

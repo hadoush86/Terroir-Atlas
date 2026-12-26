@@ -196,6 +196,8 @@ body.idle #hero .sub, body.idle #hero .eb { opacity: .35; }
   #dock { right: calc(max(320px, 38%) + 22px + var(--safe-r)); left: calc(16px + var(--safe-l)); }
   #hero { left: calc(20px + var(--safe-l)); max-width: calc(100% - max(320px, 38%) - var(--rail-w) - 80px); }
   #toolbar { left: calc(16px + var(--safe-l)); max-width: calc(100% - max(320px, 38%) - var(--rail-w) - 70px); right: auto !important; }
+  #toolbar:not(.map):not(.mini) { flex-wrap: wrap; border-radius: 20px; }
+  #toolbar:not(.map) .chip { padding: 0 11px; font-size: 13px; }
   #stage::before { right: max(320px, 38%); }
 }
 /* phone sideways and other short screens */

@@ -1125,7 +1125,7 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
   if (vUI) vUI.root.hidden = true;
   statusEl.textContent = 'Loading terrain layers…';
   let tile;
-  try { tile = await tiles.get(r.tile); } catch (e) { console.error('Terrain failed', r.tile, e); showError('The terrain layers did not load. Check your connection and try again.'); return false; }
+  try { tile = await tiles.get(r.tile); } catch (e) { console.error('Terrain failed', r.tile, e); statusEl.textContent = ''; await exitStudy(); showError('The terrain layers did not load. Check your connection and try again.'); return false; }
   statusEl.textContent = '';
   if (ep !== studyEpoch || state.region !== id || !isExpert()) return false;
   state.tile = tile; state.study = true; state.studyKind = 'terrain';
@@ -1682,7 +1682,7 @@ document.addEventListener('click', e => { if (!e.target.closest('#search')) { re
 
 // ---------------------------------------------------------------- elevation profile (tap two points on the terrain)
 const profEl = $('#profile'), profBody = $('#profile-body');
-let profGroup = null;
+let profGroup = null, profFoldedLegend = false;
 /** The profile card sits just under the map's toolbar, however many rows the toolbar wraps to (clear of the legend
  *  in the bottom corner and of the side panel or bottom sheet). */
 function placeProfile() {
@@ -1695,9 +1695,16 @@ function placeProfile() {
     const sh = $('#sheet'), sr = sh?.getBoundingClientRect();
     const overlay = sh && getComputedStyle(sh).position === 'fixed';
     const dk = $('#dock'), dkr = dk && !dk.hidden && !dk.classList.contains('off') && dk.offsetHeight ? dk.getBoundingClientRect() : null;
-    const lg = $('#legend'), lgr = lg && !lg.hidden && lg.offsetHeight ? lg.getBoundingClientRect() : null;
+    const lg = $('#legend');
+    let lgr = lg && !lg.hidden && lg.offsetHeight ? lg.getBoundingClientRect() : null;
+    if (lgr && !lg.classList.contains('mini') && lgr.top - par.top <= topPx + 148) {
+      lg.classList.add('mini');
+      lg.querySelector('.key-fold')?.setAttribute('aria-expanded', 'false');
+      profFoldedLegend = true;
+      lgr = lg.getBoundingClientRect();
+    }
     let limit = overlay && sr ? sr.top - par.top - 8 : dkr ? dkr.top - par.top - 8 : par.height - 12;
-    if (lgr && lgr.top - par.top > topPx + 128) limit = Math.min(limit, lgr.top - par.top - 8);
+    if (lgr && lgr.top - par.top > topPx + 88) limit = Math.min(limit, lgr.top - par.top - 8);
     profEl.style.maxHeight = `${Math.max(120, Math.round(limit - topPx))}px`;
     profEl.style.overflow = 'auto';
   }
@@ -1713,6 +1720,11 @@ function endProfile() {
   state.tool = null; state.prof = [];
   document.querySelector('[data-tool="profile"]')?.setAttribute('aria-pressed', 'false');
   profEl.hidden = true;
+  if (profFoldedLegend) {
+    profFoldedLegend = false;
+    const lg = $('#legend');
+    if (lg && !lg.hidden) { lg.classList.remove('mini'); lg.querySelector('.key-fold')?.setAttribute('aria-expanded', 'true'); }
+  }
   if (profGroup) { profGroup.parent?.remove(profGroup); profGroup.traverse(o => { o.geometry?.dispose(); o.material?.dispose(); }); profGroup = null; requestRender(); }
 }
 $('#profile-close').addEventListener('click', endProfile);

@@ -1273,7 +1273,8 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
     // 2. Shoots, dense non-black layered 3D leaves, tendrils, peduncles, floral panicles & smooth bunches
     for (const sh of shoots) {
       const sr = rng(sh.seed);
-      const effLen = st.pruned ? 0 : sh.len * st.shootGrow;
+      const grow = sh.isLateral ? smooth(0.32, 0.78, st.shootGrow) : st.shootGrow;
+      const effLen = st.pruned ? 0 : sh.len * grow;
       const segLen = sh.len / NODES;
       const activeNodes = st.pruned ? 0 : Math.ceil(effLen / segLen);
       let pos = new THREE.Vector3(sh.x, sh.y, sh.z);
