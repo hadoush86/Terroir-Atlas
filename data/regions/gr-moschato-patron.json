@@ -34,12 +34,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -168,5 +165,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Moschato Patron is a sweet white Muscat PDO in Achaea around Patras in the northern Peloponnese (EU PDO-GR-A1087). It encompasses fortified vin doux naturel (including Grand Cru selected vineyards), mistelle-style liqueur wine and naturally sweet wine from sun-dried grapes.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Greek PDO registered on EU eAmbrosia (PDO-GR-A1087)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Μοσχάτο Πατρών (Moschato Patron) (PDO-GR-A1087, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

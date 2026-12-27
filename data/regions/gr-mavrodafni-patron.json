@@ -34,12 +34,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -174,5 +171,23 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Mavrodafni Patron is a fortified red liqueur-wine PDO in Achaea around Patras in the northern Peloponnese (EU PDO-GR-A1048). Made predominantly from Mavrodafni (over 51%, optionally blended with Mavri Korinthiaki), wines age at least 12 months in oak and up to seven years for Grand Reserve.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Greek PDO registered on EU eAmbrosia (PDO-GR-A1048)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Μαυροδάφνη Πατρών (Mavrodafni Patron) (PDO-GR-A1048, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
