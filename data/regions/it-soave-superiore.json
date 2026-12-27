@@ -43,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -203,5 +200,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Soave Superiore is a Verona-province Veneto white-wine DOCG built on at least 70% Garganega (EU PDO-IT-A0473). It produces full floral dry whites with a bitterish finish and a deeper Riserva.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Italian DOCG registered on EU eAmbrosia (PDO-IT-A0473)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Soave Superiore (PDO-IT-A0473, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
