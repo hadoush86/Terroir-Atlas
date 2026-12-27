@@ -43,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -221,5 +218,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Matino is a Salento red and rosé DOC in southern Lecce Province, Puglia (EU PDO-IT-A0554). Based on Negroamaro with Malvasia Nera and Sangiovese, it produces dry reds and deep-pink rosati.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Italian DOC registered on EU eAmbrosia (PDO-IT-A0554)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Matino (PDO-IT-A0554, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
