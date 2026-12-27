@@ -165,7 +165,8 @@
   "cheese",
   "meat",
   "poultry",
-  "veg"
+  "veg",
+  "dessert"
  ],
  "try": [
   {
@@ -183,5 +184,17 @@
  },
  "age": {
   "na": "Not available: no checked source gives one keeping time for all the wines of Bourgogne."
+ },
+ "levels": {
+  "text": "Regional AOC/AOP at the base of Burgundy’s four-tier appellation pyramid (Régionale, Village, Premier Cru, Grand Cru), including named geographical denominations (DGC).",
+  "src": [
+   {
+    "url": "https://www.bourgogne-wines.com/our-expertise/a-story-of-terroir/the-appellations/",
+    "title": "The appellations of Bourgogne",
+    "publisher": "BIVB (Bureau Interprofessionnel des Vins de Bourgogne)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -3,7 +3,7 @@
  "kind": "typical",
  "checked": "2026-12-16",
  "wine": "Champagne",
- "colour": "sparkling",
+ "colour": "Sparkling",
  "grape": "Pinot Noir, Chardonnay, Meunier",
  "say": [
   {
@@ -175,7 +175,8 @@
   "seafood",
   "poultry",
   "meat",
-  "cheese"
+  "cheese",
+  "dessert"
  ],
  "try": [
   {
@@ -219,5 +220,17 @@
    }
   ],
   "note": "Shown as producer types, from the Comité Champagne’s own figures; no source that ranks individual houses has been checked. The houses under “Producers to know” are members listed by the Union des Maisons de Champagne, unranked."
+ },
+ "levels": {
+  "text": "Single AOC/AOP covering the delimited Champagne zone; individual villages are historically rated on the échelle des crus (Grand Cru and Premier Cru), though all wines share the Champagne appellation.",
+  "src": [
+   {
+    "url": "https://www.champagne.fr/en/about-champagne/the-champagne-appellation",
+    "title": "The Champagne appellation",
+    "publisher": "Comité Champagne",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
