@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -197,5 +194,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Crémant d’Alsace is the traditional-method sparkling wine AOC of Alsace in northeastern France. Initially recognised by decree on 24 August 1976 (EU PDO-FR-A0917), it is produced predominantly from Pinot Blanc, Pinot Gris, Riesling, Auxerrois, Chardonnay and Pinot Noir.",
+  "key_dates": [
+   {
+    "year": 1976,
+    "event": "Recognised as an AOC by decree of 24 August 1976 (EU PDO-FR-A0917)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Crémant d'Alsace (PDO-FR-A0917, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

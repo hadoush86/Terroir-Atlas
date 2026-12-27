@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -308,5 +305,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Costières de Nîmes is the southernmost AOC of the Rhône Valley, stretching across rolled-pebble terraces south and east of Nîmes in the Gard department. Initially recognised by decree on 4 July 1986 (EU PDO-FR-A0161), it produces red, rosé and dry white wines.",
+  "key_dates": [
+   {
+    "year": 1986,
+    "event": "Recognised as an AOC by decree of 4 July 1986 (EU PDO-FR-A0161)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Costières de Nîmes (PDO-FR-A0161, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

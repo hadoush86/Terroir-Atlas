@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -312,5 +309,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Les Baux de Provence is a Provence AOC spanning the limestone hillsides of the Alpilles massif south of Avignon. Initially recognised by decree on 20 April 1995 (EU PDO-FR-A0272), it produces Grenache-, Mourvèdre- and Syrah-led reds alongside dry rosés and whites.",
+  "key_dates": [
+   {
+    "year": 1995,
+    "event": "Recognised as an AOC by decree of 20 April 1995 (EU PDO-FR-A0272)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Les Baux de Provence (PDO-FR-A0272, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -241,5 +238,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Fitou is a red-only Languedoc AOC split between inland schist-rich hills around Tuchan and coastal limestone terraces overlooking the Mediterranean. Initially recognised by decree on 28 April 1948 (EU PDO-FR-A0195), it is one of Languedoc’s oldest AOCs and centres on Carignan and Grenache.",
+  "key_dates": [
+   {
+    "year": 1948,
+    "event": "Recognised as an AOC by decree of 28 April 1948 (EU PDO-FR-A0195)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Fitou (PDO-FR-A0195, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

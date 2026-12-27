@@ -79,12 +79,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -633,5 +630,23 @@
    ],
    "checked": "2026-12-23"
   }
- ]
+ ],
+ "history": {
+  "text": "Côtes du Rhône Villages is a southern Rhône AOC tier sitting above regional Côtes du Rhône with stricter yield and grape-proportion rules. Initially recognised by decree on 2 November 1966 (EU PDO-FR-A0664), it produces Grenache-, Syrah- and Mourvèdre-based reds alongside rosés and dry whites.",
+  "key_dates": [
+   {
+    "year": 1966,
+    "event": "Recognised as an AOC by decree of 2 November 1966 (EU PDO-FR-A0664)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Côtes du Rhône Villages (PDO-FR-A0664, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
+ }
 }

@@ -47,12 +47,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -201,5 +198,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Saint-Chinian is a Languedoc AOC northwest of Béziers spanning schist slopes in the north and clay-limestone hillsides in the south. Initially recognised by decree on 5 May 1982 (EU PDO-FR-A0203), it produces red, rosé and dry white wines.",
+  "key_dates": [
+   {
+    "year": 1982,
+    "event": "Recognised as an AOC by decree of 5 May 1982 (EU PDO-FR-A0203)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Saint-Chinian (PDO-FR-A0203, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

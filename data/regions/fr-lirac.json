@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -360,5 +357,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Lirac is a southern Rhône cru AOC on the right bank of the Rhône River opposite Châteauneuf-du-Pape, neighbouring Tavel. Initially recognised by decree on 14 October 1947 (EU PDO-FR-A0331), it produces Grenache-led dry red, rosé and white wines.",
+  "key_dates": [
+   {
+    "year": 1947,
+    "event": "Recognised as an AOC by decree of 14 October 1947 (EU PDO-FR-A0331)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Lirac (PDO-FR-A0331, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

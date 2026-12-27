@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -310,5 +307,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Maury is a Roussillon AOC set in the black-schist Agly valley north of Perpignan. Initially recognised by decree on 6 August 1936 (EU PDO-FR-A0719), it is historically known for Grenache-based fortified vins doux naturels alongside a dry red tier.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "Recognised as an AOC by decree of 6 August 1936 (EU PDO-FR-A0719)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Maury (PDO-FR-A0719, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A0929",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1973,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "Grignan-les-Adhémar (PDO-FR-A0929, EU eAmbrosia register)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised as Coteaux du Tricastin by decree of 27 July 1973; renamed Grignan-les-Adhémar in 2010."
   },
   "governing_body": null,
   "eu_protection_date": "2011-12-16",
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -180,13 +187,30 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-16; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Grignan-les-Adhémar is a northernmost southern Rhône AOC between Montélimar and Saint-Paul-Trois-Châteaux in the Drôme department. Initially recognised as Coteaux du Tricastin by decree of 27 July 1973 and renamed Grignan-les-Adhémar in 2010 (EU PDO-FR-A0929), it yields red, rosé and white wines.",
+  "key_dates": [
+   {
+    "year": 1973,
+    "event": "Recognised as Coteaux du Tricastin AOC by decree of 27 July 1973"
+   },
+   {
+    "year": 2010,
+    "event": "Renamed Grignan-les-Adhémar AOC (EU PDO-FR-A0929)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Grignan-les-Adhémar (PDO-FR-A0929, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

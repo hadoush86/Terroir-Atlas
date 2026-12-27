@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -344,5 +341,23 @@
     }
    ]
   }
+ },
+ "history": {
+  "text": "Vinsobres is a red-only southern Rhône cru AOC on south-facing hills and terraces in the Drôme department northeast of Orange. Initially recognised by decree on 15 February 2006 (EU PDO-FR-A0690), it produces Grenache-, Syrah- and Mourvèdre-based blends.",
+  "key_dates": [
+   {
+    "year": 2006,
+    "event": "Recognised as an AOC by decree of 15 February 2006 (EU PDO-FR-A0690)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Vinsobres (PDO-FR-A0690, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

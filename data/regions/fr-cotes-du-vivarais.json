@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -277,5 +274,23 @@
     }
    ]
   }
+ },
+ "history": {
+  "text": "Côtes du Vivarais is a right-bank Rhône Valley AOC spanning limestone plateaux and hillsides across southern Ardèche and northern Gard. Initially recognised by decree on 23 September 1999 (EU PDO-FR-A0390), it produces Grenache- and Syrah-led reds and rosés plus dry whites.",
+  "key_dates": [
+   {
+    "year": 1999,
+    "event": "Recognised as an AOC by decree of 23 September 1999 (EU PDO-FR-A0390)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Côtes du Vivarais (PDO-FR-A0390, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

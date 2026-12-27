@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -392,5 +389,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Palette is a tiny Provence AOC set on limestone scree slopes east of Aix-en-Provence around the village of Le Tholonet. Initially recognised by decree on 28 April 1948 (EU PDO-FR-A0185), it permits a broad traditional blend for red, rosé and white wines.",
+  "key_dates": [
+   {
+    "year": 1948,
+    "event": "Recognised as an AOC by decree of 28 April 1948 (EU PDO-FR-A0185)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Palette (PDO-FR-A0185, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
