@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -245,5 +242,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Grand Roussillon is a fortified vin doux naturel AOC spanning the Roussillon plain and foothills in Pyrénées-Orientales. Initially recognised by decree on 23 October 1957 (EU PDO-FR-A0721), it covers oxidatively aged red, rosé and white sweet fortified wines made from Grenache Noir, Gris and Blanc, Macabeu and Tourbat with up to 20% Muscat.",
+  "key_dates": [
+   {
+    "year": "1957",
+    "event": "AOC initially recognised by decree of 23 October 1957 (EU PDO-FR-A0721)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Grand Roussillon (PDO-FR-A0721, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

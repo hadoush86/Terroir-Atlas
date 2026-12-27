@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['27 December 2026', '10.246', ['Group 51 curated French Aveyron, Languedoc-Roussillon, Muscats, Provence & Corsica guides (860 curated total — Ninth List France 132, 4/7).']],
   ['27 December 2026', '10.245', ['Group 50 curated French Bordeaux, Charentes & South-West guides (842 curated total — Ninth List France 132, 3/7).']],
   ['27 December 2026', '10.244', ['Group 49 curated French Loire Valley & Centre guides including 3 Muscadet Sèvre et Maine crus (821 curated total — Ninth List France 132, 2/7).']],
   ['27 December 2026', '10.243', ['Group 48 curated French Burgundy, Champagne, Jura/Savoie, Lyonnais & Die guides (799 curated total — Ninth List France 132, 1/7): Bourgogne aligoté, Bourgogne mousseux, Bourgogne Passe-tout-grains, Côte de Beaune, Côte de Beaune-Villages, Côte de Nuits-Villages, Petit Chablis, Saint-Bris, Rosé des Riceys, Crémant du Jura, Roussette du Bugey, Seyssel, Coteaux du Lyonnais, Côte Roannaise, Côtes du Forez, Saint-Pourçain, Châtillon-en-Diois, Coteaux de Die, Crémant de Die, Duché d’Uzès.']],

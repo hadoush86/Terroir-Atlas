@@ -70,12 +70,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -209,5 +206,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Clairette du Languedoc is a white-only AOC along the Hérault valley north of Pézenas. Initially recognised by decree on 28 September 1948 (EU PDO-FR-A0486), it is crafted exclusively from Clairette across dry, medium-sweet (moelleux), oxidatively aged rancio (at least three years) and fortified vin de liqueur styles.",
+  "key_dates": [
+   {
+    "year": "1948",
+    "event": "AOC initially recognised by decree of 28 September 1948 (EU PDO-FR-A0486)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Clairette du Languedoc (PDO-FR-A0486, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
