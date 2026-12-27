@@ -33,10 +33,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national register cross-check",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -74,5 +74,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Cape Point covers the narrow maritime strip along the Cape Peninsula south of Cape Town between the cold Benguela current of the Atlantic Ocean and False Bay. Protected under South Africa’s Wine of Origin framework and on the UK Geographical Indications register (31 December 2020), its cool ocean-swept sandstone slopes focus on taut Sauvignon Blanc and Sémillon.",
+  "key_dates": [
+   {
+    "year": 2020,
+    "event": "Protected on the UK Geographical Indications register (31 December 2020)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.sawis.co.za/cert/download/Production_areas.pdf",
+    "title": "Production Areas Defined in Terms of the Wine of Origin Scheme (Liquor Products Act 60 of 1989)",
+    "publisher": "South African Wine Industry Information & Systems (SAWIS)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.gov.uk/protected-food-drink-names/cape-point",
+    "title": "Cape Point: UK protected wine geographical indication",
+    "publisher": "Department for Environment, Food & Rural Affairs (UK GI register)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

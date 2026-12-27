@@ -8917,6 +8917,126 @@ C['us-leelanau-peninsula'] = {
     'producers': NO_TIERS8('Leelanau Peninsula'),
 }
 
+import t6_south6 as t6sh6
+
+C['au-gippsland'] = {
+    'checked': '2026-12-27', 'wine': 'Gippsland (cool south-eastern Victoria Pinot Noir and Chardonnay)', 'colour': 'Red, white and sparkling', 'grape': 'Pinot Noir, Chardonnay, Sauvignon Blanc',
+    'say': [{'text': 'Gippsland', 'na': 'The checked Wine Australia GI Register gives no pronunciation guide.', 'src': [t6sh6.AU_GI]}],
+    'taste': {'text': 'Savoury, earthy, red-cherry Pinot Noir with fine acidity, taut citrus-and-stone-fruit Chardonnay, and brisk cool-climate sparkling wines shaped by Bass Strait breezes.', 'general': True, 'src': [t6sh6.AU_GI, t6sh6.AU_BLEND]},
+    'style': {'text': 'Cool maritime Victorian dry Pinot Noir, crisp Chardonnay, Sauvignon Blanc and sparkling wines.', 'general': True, 'src': [t6sh6.AU_GI, t6sh6.AU_BLEND]},
+    'grapes': {'text': 'An Australian GI sets no legal grape list (Wine Australia blending rules apply). Plantings centre on Pinot Noir, Chardonnay, Sauvignon Blanc, Riesling and Shiraz.', 'src': [t6sh6.AU_BLEND, t6sh6.AU_GI]},
+    'levels': {'text': 'Gippsland GI Zone (entered 1 May 1996; Victoria): ≥85% grapes grown in the GI under Wine Australia Regulations.', 'src': [t6sh6.AU_GI, t6sh6.AU_BLEND]},
+    'area': {'text': 'Cool maritime hills and valleys across south-eastern Victoria (Australia) between Bass Strait, Phillip Island and the Victorian Alps.', 'src': [t6sh6.AU_GI]},
+    'temp': AU_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Gippsland wines'), 'age': NO_AGE9('Gippsland'),
+    'food': NA('Not available: the checked Wine Australia GI Register names no specific dish pairings.'), 'foods': ['poultry', 'seafood', 'pork', 'cheese'],
+    'try': [{'id': 'au-mornington-peninsula', 'why': 'Adjacent cool-maritime Victorian Pinot Noir and Chardonnay GI to the west'}, {'id': 'au-yarra-valley', 'why': 'Neighbouring cool-climate Victorian GI to the north-west'}, {'id': 'au-tasmania', 'why': 'Cooler island GI across Bass Strait sharing Pinot Noir and sparkling focus'}],
+    'producers': NO_TIERS8('Gippsland'),
+}
+C['au-granite-belt'] = {
+    'checked': '2026-12-27', 'wine': 'Granite Belt (high-altitude Queensland Shiraz and alternative varieties)', 'colour': 'Red and white', 'grape': 'Shiraz, Cabernet Sauvignon, Verdelho',
+    'say': [{'text': 'Granite Belt', 'na': 'The checked Wine Australia GI Register gives no pronunciation guide.', 'src': [t6sh6.AU_GI]}],
+    'taste': {'text': 'Medium-to-full-bodied, peppery high-elevation Shiraz, structured Cabernet Sauvignon, and fresh Mediterranean-variety reds and whites (Tempranillo, Nebbiolo, Verdelho, Fiano) with bright acidity from cool mountain nights.', 'general': True, 'src': [t6sh6.AU_GI, t6sh6.AU_BLEND]},
+    'style': {'text': 'High-altitude continental dry reds (Shiraz, Cabernet, alternative Iberian/Italian varieties) and crisp dry whites.', 'general': True, 'src': [t6sh6.AU_GI, t6sh6.AU_BLEND]},
+    'grapes': {'text': 'An Australian GI sets no legal grape list (Wine Australia blending rules apply). Plantings centre on Shiraz, Cabernet Sauvignon, Merlot, Verdelho, Chardonnay, Tempranillo and Saperavi.', 'src': [t6sh6.AU_BLEND, t6sh6.AU_GI]},
+    'levels': {'text': 'Granite Belt GI Region (entered 25 March 2002; Queensland Zone): ≥85% grapes grown in the GI under Wine Australia Regulations.', 'src': [t6sh6.AU_GI, t6sh6.AU_BLEND]},
+    'area': {'text': 'Decomposed granite highlands at 700–1,000 m altitude around Stanthorpe and Ballandean on the Great Dividing Range in southern Queensland (Australia).', 'src': [t6sh6.AU_GI]},
+    'temp': AU_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Granite Belt wines'), 'age': NO_AGE9('Granite Belt'),
+    'food': NA('Not available: the checked Wine Australia GI Register names no specific dish pairings.'), 'foods': ['meat', 'poultry', 'cheese'],
+    'try': [{'id': 'au-new-england-australia', 'why': 'Immediate southern high-elevation granite neighbour across the NSW border'}, {'id': 'au-orange', 'why': 'High-altitude New South Wales cool-climate GI further south'}, {'id': 'au-mudgee', 'why': 'Fellow continental Great Dividing Range highland GI in NSW'}],
+    'producers': NO_TIERS8('Granite Belt'),
+}
+C['nz-bannockburn'] = {
+    'checked': '2026-12-27', 'wine': 'Bannockburn (Central Otago ripe dark-fruit Pinot Noir and Chardonnay)', 'colour': 'Red and white', 'grape': 'Pinot Noir, Chardonnay, Riesling',
+    'say': [{'text': 'Bannockburn', 'na': 'The checked IPONZ Bannockburn GI register entry gives no pronunciation guide.', 'src': [t6sh6.NZ_BAN]}],
+    'taste': {'text': 'Opulent, dark-cherry and plum Central Otago Pinot Noir with plush, silky tannins alongside mineral Chardonnay, dry-to-off-dry Riesling and textured Pinot Gris from warm continental schist slopes.', 'general': True, 'src': [t6sh6.NZ_BAN]},
+    'style': {'text': 'Warm-site continental dry Pinot Noir, crisp mineral Chardonnay, Riesling and Pinot Gris.', 'general': True, 'src': [t6sh6.NZ_BAN]},
+    'grapes': {'text': 'A New Zealand GI sets no fixed grape list (≥85% origin rule). Per IPONZ registration evidence, plantings centre on Pinot Noir (dominant), Pinot Gris, Riesling and Chardonnay.', 'src': [t6sh6.NZ_BAN]},
+    'levels': {'text': 'Bannockburn GI (IPONZ IP 1028, registered 2022): sub-region nested within Central Otago GI; ≥85% grapes grown in Bannockburn.', 'src': [t6sh6.NZ_BAN]},
+    'area': {'text': 'North-facing schist-and-silt terraces (220–370 m) south of the Kawarau River in the Cromwell Basin of Central Otago (South Island, New Zealand).', 'src': [t6sh6.NZ_BAN]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Bannockburn wines'), 'age': NO_AGE9('Bannockburn'),
+    'food': NA('Not available: the checked IPONZ Bannockburn GI register entry names no specific dish pairings.'), 'foods': ['poultry', 'meat', 'pork', 'cheese'],
+    'try': [{'id': 'nz-central-otago', 'why': 'Parent South Island continental GI encompassing Bannockburn'}, {'id': 'nz-waitaki-valley-north-otago', 'why': 'Cooler limestone-rich Otago neighbour to the north-east'}, {'id': 'nz-marlborough', 'why': 'New Zealand’s largest maritime South Island GI for contrast'}],
+    'producers': NO_TIERS8('Bannockburn'),
+}
+C['za-cape-point'] = {
+    'checked': '2026-12-27', 'wine': 'Cape Point (ocean-swept Cape Peninsula Sauvignon Blanc and Sémillon)', 'colour': 'White and red', 'grape': 'Sauvignon Blanc, Sémillon, Syrah',
+    'say': [{'text': 'Cape Point', 'na': 'The checked SAWIS / UK GI Cape Point records give no pronunciation guide.', 'src': [t6sh6.ZA_SAWIS]}],
+    'taste': {'text': 'Taut, saline, mineral Sauvignon Blanc and Sémillon blends with citrus, white-peach and sea-spray tension, plus small lots of cool-maritime Syrah and Cabernet Sauvignon.', 'general': True, 'src': [t6sh6.ZA_SAWIS, t6sh6.UK_CP]},
+    'style': {'text': 'Cool Atlantic-cooled dry whites (Sauvignon Blanc and Sémillon blends) and small-volume maritime reds.', 'general': True, 'src': [t6sh6.ZA_SAWIS, t6sh6.UK_CP]},
+    'grapes': {'text': 'South Africa’s Wine of Origin scheme sets no fixed grape list per district (100% origin rule). Plantings centre on Sauvignon Blanc, Sémillon, Chardonnay and Syrah.', 'src': [t6sh6.ZA_SAWIS]},
+    'levels': {'text': 'Cape Point (South African Wine of Origin framework, Liquor Products Act 60 of 1989; UK GI registered 31 December 2020): 100% grapes from the demarcated area.', 'src': [t6sh6.ZA_SAWIS, t6sh6.UK_CP]},
+    'area': {'text': 'Narrow sandstone slopes of the southern Cape Peninsula (Western Cape, South Africa) cooled by both the cold Atlantic Ocean and False Bay.', 'src': [t6sh6.ZA_SAWIS, t6sh6.UK_CP]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Cape Point wines'), 'age': NO_AGE9('Cape Point'),
+    'food': NA('Not available: the checked SAWIS / UK GI Cape Point records name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'za-constantia', 'why': 'Adjacent historic Cape Peninsula ward just north along Table Mountain'}, {'id': 'za-cape-agulhas', 'why': 'Fellow cold-ocean South African coastal Sauvignon Blanc district'}, {'id': 'za-elgin', 'why': 'Cool high-altitude Western Cape neighbour across False Bay'}],
+    'producers': NO_TIERS8('Cape Point'),
+}
+C['za-ceres-plateau'] = {
+    'checked': '2026-12-27', 'wine': 'Ceres Plateau (high-altitude Western Cape Chardonnay, Pinot Noir and Syrah)', 'colour': 'White and red', 'grape': 'Chardonnay, Pinot Noir, Syrah',
+    'say': [{'text': 'Ceres Plateau', 'na': 'The checked SAWIS Wine of Origin records give no pronunciation guide.', 'src': [t6sh6.ZA_SAWIS]}],
+    'taste': {'text': 'Crisp, linear high-altitude Chardonnay with citrus and wet-stone tension, bright-acid Pinot Noir, and peppery cool-climate Syrah shaped by cold snowy winters and large diurnal swings.', 'general': True, 'src': [t6sh6.ZA_SAWIS]},
+    'style': {'text': 'High-elevation continental-mountain dry whites (Chardonnay, Riesling) and cool-climate reds.', 'general': True, 'src': [t6sh6.ZA_SAWIS]},
+    'grapes': {'text': 'South Africa’s Wine of Origin scheme sets no fixed grape list per district (100% origin rule). Plantings centre on Chardonnay, Pinot Noir, Syrah, Riesling and Sauvignon Blanc.', 'src': [t6sh6.ZA_SAWIS]},
+    'levels': {'text': 'Ceres Plateau WO District (Liquor Products Act 60 of 1989; UK GI registered 31 December 2020): 100% grapes grown in the district.', 'src': [t6sh6.ZA_SAWIS]},
+    'area': {'text': 'High mountain plateau above 900 m in the Warm Bokkeveld basin of the Western Cape (South Africa), ringed by the Skurweberg and Hex River mountains.', 'src': [t6sh6.ZA_SAWIS]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Ceres Plateau wines'), 'age': NO_AGE9('Ceres Plateau'),
+    'food': NA('Not available: the checked SAWIS Wine of Origin records name no specific dish pairings.'), 'foods': ['poultry', 'seafood', 'meat', 'cheese'],
+    'try': [{'id': 'za-elgin', 'why': 'Fellow cool high-elevation Western Cape district for Chardonnay and Pinot Noir'}, {'id': 'za-tulbagh', 'why': 'Neighbouring mountain-ringed Western Cape district just west of Ceres'}, {'id': 'za-breedekloof', 'why': 'Adjacent Breede River valley district immediately south'}],
+    'producers': NO_TIERS8('Ceres Plateau'),
+}
+C['cl-peumo'] = {
+    'checked': '2026-12-27', 'wine': 'Peumo (Cachapoal clay-terrace Carménère benchmark)', 'colour': 'Red only', 'grape': 'Carménère, Cabernet Sauvignon, Syrah',
+    'say': [{'text': 'Peumo', 'na': 'The checked Chilean Decreto 464 gives no pronunciation guide.', 'src': [t6sh6.CL_464]}],
+    'taste': {'text': 'Plush, deeply coloured Carménère with ripe blackberry, dark plum, roasted red pepper and velvety tannins, alongside structured Cabernet Sauvignon and Syrah from deep clay terraces.', 'general': True, 'src': [t6sh6.CL_464]},
+    'style': {'text': 'Warm Entre Cordilleras full-bodied dry reds led by ripe Carménère.', 'general': True, 'src': [t6sh6.CL_464]},
+    'grapes': {'text': 'Decreto 464 sets no fixed variety list per Área (≥75% origin rule; ≥85% for Entre Cordilleras term). Plantings centre on Carménère, Cabernet Sauvignon and Syrah.', 'src': [t6sh6.CL_464]},
+    'levels': {'text': 'Área Peumo (Decreto 464 de 1994, updated Decreto 56 de 2018; Valle del Cachapoal, Valle Central; eligible for "Entre Cordilleras" label term at ≥85% origin).', 'src': [t6sh6.CL_464]},
+    'area': {'text': 'Deep alluvial clay terraces along the Cachapoal River across Peumo, Pichidegua, Las Cabras and San Vicente communes in Chile’s Central Valley.', 'src': [t6sh6.CL_464]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Peumo wines'), 'age': NO_AGE9('Peumo'),
+    'food': NA('Not available: the checked Chilean Decreto 464 names no specific dish pairings.'), 'foods': ['meat', 'pork', 'cheese'],
+    'try': [{'id': 'cl-valle-de-colchagua', 'why': 'Adjacent Rapel neighbour immediately south sharing ripe Carménère'}, {'id': 'cl-puente-alto', 'why': 'Andean-foothill Maipo Área to the north focused on Cabernet Sauvignon'}, {'id': 'cl-valle-del-itata', 'why': 'Cooler southern Chilean valley for contrast'}],
+    'producers': NO_TIERS8('Peumo'),
+}
+C['cl-valle-de-osorno'] = {
+    'checked': '2026-12-27', 'wine': 'Valle de Osorno (southern Chile volcanic cool-climate Pinot Noir and whites)', 'colour': 'White, red and sparkling', 'grape': 'Pinot Noir, Chardonnay, Sauvignon Blanc',
+    'say': [{'text': 'Valle de Osorno', 'na': 'The checked Chilean Decreto 464 gives no pronunciation guide.', 'src': [t6sh6.CL_464]}],
+    'taste': {'text': 'Racy, low-alcohol, volcanic-mineral Pinot Noir with tart red-berry lift alongside brisk, high-acid Chardonnay, Sauvignon Blanc, Riesling and traditional-method sparkling wines.', 'general': True, 'src': [t6sh6.CL_464]},
+    'style': {'text': 'Cool extreme-south Chilean dry whites, light crisp Pinot Noir and high-acid sparkling wines.', 'general': True, 'src': [t6sh6.CL_464]},
+    'grapes': {'text': 'Decreto 464 sets no fixed variety list per Subregión (≥75% origin rule). Plantings centre on Pinot Noir, Chardonnay, Sauvignon Blanc and Riesling.', 'src': [t6sh6.CL_464]},
+    'levels': {'text': 'Subregión Valle de Osorno (Decreto 464 de 1994, updated Decreto 27 de 2025; Región Vitícola Austral): covers Osorno, San Pablo, Purranque, La Unión and Futrono.', 'src': [t6sh6.CL_464]},
+    'area': {'text': 'Cool volcanic-ash (trumao) hills around 40–41° S in Chile’s Los Lagos and Los Ríos regions at the southern frontier of Chilean viticulture.', 'src': [t6sh6.CL_464]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Valle de Osorno wines'), 'age': NO_AGE9('Valle de Osorno'),
+    'food': NA('Not available: the checked Chilean Decreto 464 names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'cl-valle-del-malleco', 'why': 'Immediate northern Región Austral neighbour also famed for Pinot Noir and Chardonnay'}, {'id': 'cl-valle-del-itata', 'why': 'Historic southern Chilean valley further north'}, {'id': 'ar-patagonia', 'why': 'Cool southern Argentine counterpart across the Andes'}],
+    'producers': NO_TIERS8('Valle de Osorno'),
+}
+C['ar-cachi'] = {
+    'checked': '2026-12-27', 'wine': 'Cachi (extreme-altitude Salta Malbec, Cabernet and Torrontés)', 'colour': 'Red and white', 'grape': 'Malbec, Cabernet Sauvignon, Torrontés Riojano',
+    'say': [{'text': 'Cachi', 'na': 'The checked Argentine INV IG register gives no pronunciation guide.', 'src': [t6sh6.AR_INV]}],
+    'taste': {'text': 'Deeply coloured, floral, firm-tannin high-Andes Malbec and herbal-cassis Cabernet Sauvignon with brisk natural acidity, alongside intensely aromatic dry Torrontés Riojano.', 'general': True, 'src': [t6sh6.AR_INV]},
+    'style': {'text': 'Extreme-altitude dry Andean reds with vivid freshness and aromatic high-mountain dry whites.', 'general': True, 'src': [t6sh6.AR_INV]},
+    'grapes': {'text': 'INV IG rules permit authorised Vitis vinifera varieties grown and vinified within the IG. Plantings centre on Malbec, Cabernet Sauvignon, Merlot, Syrah and Torrontés Riojano.', 'src': [t6sh6.AR_INV]},
+    'levels': {'text': 'Indicación Geográfica (I.G.) Cachi (INV Resolución C.32/2002; Salta province): 100% grapes from Cachi.', 'src': [t6sh6.AR_INV]},
+    'area': {'text': 'Extreme-altitude alluvial desert valleys (2,200–3,000+ m) in the northern Calchaquí Valleys of Salta, north-western Argentina.', 'src': [t6sh6.AR_INV]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Cachi wines'), 'age': NO_AGE9('Cachi'),
+    'food': NA('Not available: the checked Argentine INV IG register names no specific dish pairings.'), 'foods': ['meat', 'poultry', 'cheese'],
+    'try': [{'id': 'ar-cafayate', 'why': 'Lower-elevation southern Calchaquí Valley Salta IG neighbour'}, {'id': 'ar-salta', 'why': 'Provincial IG encompassing Cachi and the Calchaquí Valleys'}, {'id': 'ar-calingasta', 'why': 'Fellow high-altitude Andean valley IG in San Juan'}],
+    'producers': NO_TIERS8('Cachi'),
+}
+C['br-santa-catarina'] = {
+    'checked': '2026-12-27', 'wine': 'Vinhos de Altitude de Santa Catarina (Brazilian highland whites, reds and sparkling)', 'colour': 'White, red, sparkling and fortified', 'grape': 'Sauvignon Blanc, Chardonnay, Cabernet Sauvignon',
+    'say': [{'text': 'Santa Catarina', 'na': 'The checked Brazilian INPI technical sheet gives no pronunciation guide.', 'src': [t6sh6.BR_SC]}],
+    'taste': {'text': 'Crisp, aromatic highland Sauvignon Blanc and Chardonnay, fresh medium-bodied Pinot Noir, Merlot and Cabernet Sauvignon, and bright-acid traditional-method and Moscatel sparkling wines.', 'general': True, 'src': [t6sh6.BR_SC]},
+    'style': {'text': 'Cool Brazilian mountain plateau dry whites, structured reds, natural and Moscatel sparkling wines and liqueur wines.', 'general': True, 'src': [t6sh6.BR_SC]},
+    'grapes': {'text': 'Per INPI technical sheet (BR402020000008-6), Vitis vinifera varieties grown above 900 m in the demarcated municipalities—led by Sauvignon Blanc, Chardonnay, Cabernet Sauvignon, Merlot and Pinot Noir.', 'src': [t6sh6.BR_SC]},
+    'levels': {'text': 'IP Vinhos de Altitude de Santa Catarina (INPI BR402020000008-6, granted 29 June 2021): vinho fino, vinho nobre, vinho licoroso, espumante natural and espumante moscatel.', 'src': [t6sh6.BR_SC]},
+    'area': {'text': 'High-altitude basalt plateaus (900–1,400 m) of Santa Catarina state in southern Brazil, centred on São Joaquim in the Serra Catarinense.', 'src': [t6sh6.BR_SC]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Santa Catarina wines'), 'age': NO_AGE9('Santa Catarina'),
+    'food': NA('Not available: the checked Brazilian INPI technical sheet names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'br-pinto-bandeira', 'why': 'High-altitude Rio Grande do Sul DO benchmark for Brazilian sparkling wine'}, {'id': 'br-vale-dos-vinhedos', 'why': 'Brazil’s first Denominação de Origem in neighbouring Serra Gaúcha'}, {'id': 'br-campanha-gaucha', 'why': 'Southern Brazilian Pampa IP along the Uruguayan border'}],
+    'producers': NO_TIERS8('Santa Catarina'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))

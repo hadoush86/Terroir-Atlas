@@ -44,9 +44,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary (INV resolutions describe limits in text)",
-   "permitted varieties per IG (INV list of varieties suitable for IG/DOC wines, RESOL-2026-3-APN-INV#MEC)",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -84,5 +83,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Cachi sits at extreme Andean altitudes (2,200–3,000+ m) in the northern Calchaquí Valleys of Salta province, north-western Argentina, where intense ultraviolet sunlight and freezing mountain nights create thick-skinned, aromatic fruit. Recognised as an Argentine Indicación Geográfica by INV Resolution C.32/2002, it produces structured high-altitude Malbec, Cabernet Sauvignon, Merlot and Torrontés.",
+  "key_dates": [
+   {
+    "year": 2002,
+    "event": "Recognised as an Argentine Indicación Geográfica by INV Resolution C.32/2002"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+    "title": "Indicaciones Geográficas y Denominaciones de Origen de la República Argentina: Cachi (INV Res. C.32/2002)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

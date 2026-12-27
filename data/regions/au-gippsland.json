@@ -44,8 +44,8 @@
   "expert_reviewed": false,
   "missing": [
    "boundary",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -98,5 +98,30 @@
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Gippsland, RGN); position approximate, no defined boundary in the data.",
   "photo_note": "The photo shows the land around one point in this area, not all of it."
+ },
+ "history": {
+  "text": "Gippsland is a sprawling cool-maritime Australian Geographical Indication Zone across south-eastern Victoria from Bass Strait and Phillip Island to the Victorian Alps. Entered on the Wine Australia Register of Protected GIs on 1 May 1996, its rolling green hills and cool southerly breezes produce taut, savoury Pinot Noir and Chardonnay alongside crisp sparkling wines.",
+  "key_dates": [
+   {
+    "year": 1996,
+    "event": "Entered on the Wine Australia Register of Protected GIs as a Zone (1 May 1996)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+    "title": "Register of Protected GIs and Other Terms: Australian geographical indications",
+    "publisher": "Wine Australia (Geographical Indications Committee register)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wineaustralia.com/labelling/further-information/the-blending-rules",
+    "title": "The blending rules (Wine Australia Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

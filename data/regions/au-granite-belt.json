@@ -45,8 +45,8 @@
   "expert_reviewed": false,
   "missing": [
    "boundary",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -98,5 +98,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Granite Belt is Queensland’s premier high-elevation wine region, centred around Stanthorpe and Ballandean on the Great Dividing Range at 700–1,000 m altitude near the New South Wales border. Entered on the Wine Australia Register of Protected GIs on 25 March 2002, its decomposed granite soils and crisp winter nights support Shiraz, Cabernet Sauvignon and a wide range of Mediterranean alternative varieties.",
+  "key_dates": [
+   {
+    "year": 2002,
+    "event": "Entered on the Wine Australia Register of Protected GIs as a Region (25 March 2002)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+    "title": "Register of Protected GIs and Other Terms: Australian geographical indications",
+    "publisher": "Wine Australia (Geographical Indications Committee register)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wineaustralia.com/labelling/further-information/the-blending-rules",
+    "title": "The blending rules (Wine Australia Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

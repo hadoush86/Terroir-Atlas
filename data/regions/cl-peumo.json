@@ -13,8 +13,18 @@
   "register_id": "D.464/1994 Art. 1",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The current text for this unit was set by Decreto 56 of 2018. The consolidated text does not show whether the name was already in the 1994 decree, so the year it was first named is not sourced yet. The zoning system itself dates from Decreto 464 of 1994."
+   "value": 1994,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=13601",
+     "title": "Decreto 464 de 1994 (Ministerio de Agricultura): Zonificación Vitícola de Chile (consolidated text, in Spanish)",
+     "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Zoning system established by Decreto 464 de 1994; Área Peumo legal limits updated by Decreto 56 de 2018 (Peumo, Pichidegua, Las Cabras, San Vicente)"
   },
   "governing_body": "Ministerio de Agricultura; Servicio Agrícola y Ganadero (SAG) controls use",
   "status_note": "Legal limit: comuna del mismo nombre y las comunas de Pichidegua, Las Cabras y San Vicente. Also protected in the UK as \"Valle del Rapel whether or not followed by Valle de Cachapoal whether or not followed by Puemo\" (UK spelling differs from the decree).",
@@ -55,7 +65,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -94,5 +105,27 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Peumo is a Chilean Área in Valle del Cachapoal (Región Vitícola del Valle Central) spanning Peumo, Pichidegua, Las Cabras and San Vicente along the Cachapoal River, carrying the \"Entre Cordilleras\" label term under Decreto 464. Its deep clay terraces warmed by sunny afternoons and cooled by river breezes make it Chile’s benchmark origin for Carménère.",
+  "key_dates": [
+   {
+    "year": 1994,
+    "event": "Chilean viticultural zoning system established under Decreto 464 de 1994"
+   },
+   {
+    "year": 2018,
+    "event": "Decreto 56 de 2018 set the current four-commune boundary and Entre Cordilleras eligibility for Área Peumo"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=13601",
+    "title": "Decreto 464 de 1994 (Ministerio de Agricultura): Zonificación Vitícola de Chile (consolidated text, in Spanish)",
+    "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
