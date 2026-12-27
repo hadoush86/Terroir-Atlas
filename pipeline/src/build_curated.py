@@ -8194,6 +8194,127 @@ C['ar-famatina'] = {
     'producers': NO_TIERS8('Famatina'),
 }
 
+# ---------------------------------------------------------------- Tier 6, sixth list, group 29: France 9 (509 curated, 27 Dec 2026)
+import t6_france6 as t6fr6
+
+C['fr-patrimonio'] = {
+    'checked': '2026-12-27', 'wine': 'Patrimonio (Corsican Niellucciu red, rosé and Vermentinu white)', 'colour': 'Red, rosé and white', 'grape': 'Niellucciu, Vermentinu',
+    'say': [{'text': 'Patrimonio', 'na': 'The checked INAO / eAmbrosia Patrimonio specifications give no pronunciation guide.', 'src': [t6fr6.CDC_PAT]}],
+    'taste': {'text': 'Per the INAO / eAmbrosia specification: deeply coloured Niellucciu reds with red-fruit, spice, toasted and balsamic notes and firm tannins; bright dry raspberry-and-redcurrant rosés; and floral, white-blossom-and-broom-scented Vermentinu whites.', 'src': [t6fr6.CDC_PAT, t6fr6.EU_PAT]},
+    'style': {'text': 'Structured Mediterranean reds, crisp dry rosés and aromatic dry whites from northern Corsica’s limestone amphitheatre.', 'src': [t6fr6.CDC_PAT, t6fr6.EU_PAT]},
+    'grapes': {'text': 'Niellucciu (≥90% in reds; ≥75% in rosés) and Vermentinu (100% in whites), with Grenache, Sciaccarellu and Barbarossa permitted as minor blending grapes in reds/rosés.', 'src': [t6fr6.CDC_PAT, t6fr6.EU_PAT]},
+    'levels': {'text': 'Patrimonio AOC (recognised 13 March 1968; EU PDO-FR-A0157): single-tier village appellation covering dry red, rosé and white wines.', 'src': [t6fr6.CDC_PAT, t6fr6.EU_PAT]},
+    'area': {'text': 'Seven communes in the Nebbio amphitheatre at the base of Cap Corse facing the Gulf of Saint-Florent, on Miocene limestone, clay-limestone and schist hillsides.', 'src': [t6fr6.CDC_PAT, t6fr6.EU_PAT]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Patrimonio wines'), 'age': NO_AGE9('Patrimonio'),
+    'food': NA('Not available: the checked INAO / eAmbrosia Patrimonio specifications name no specific dish pairings.'), 'foods': ['meat', 'seafood', 'cheese'],
+    'try': [{'id': 'fr-ajaccio', 'why': 'Western Corsican appellation built on Sciaccarellu and granite slopes'}, {'id': 'it-chianti-classico', 'why': 'Tuscan Sangiovese benchmark sharing the same genetic grape as Niellucciu'}, {'id': 'it-vermentino-di-gallura', 'why': 'Neighbouring Sardinian island DOCG showcasing Vermentino across the Strait of Bonifacio'}],
+    'producers': NO_TIERS8('Patrimonio'),
+}
+C['fr-irouleguy'] = {
+    'checked': '2026-12-27', 'wine': 'Irouléguy (Basque Pyrenees red, rosé and white)', 'colour': 'Red, rosé and white', 'grape': 'Tannat, Cabernet Franc, Gros Manseng',
+    'say': [{'text': 'Irouléguy', 'na': 'The checked INAO / eAmbrosia Irouléguy specifications give no pronunciation guide.', 'src': [t6fr6.CDC_IRO]}],
+    'taste': {'text': 'Per the INAO / eAmbrosia specification: deeply coloured, structured Tannat and Cabernet Franc reds developing candied-fruit and spice notes with ageing; crisp fruity rosés; and aromatic, high-acid whites with exotic-fruit notes.', 'src': [t6fr6.CDC_IRO, t6fr6.EU_IRO]},
+    'style': {'text': 'Dry still red, rosé and white wines grown on steep terraced Pyrenean slopes in the French Basque Country.', 'src': [t6fr6.CDC_IRO, t6fr6.EU_IRO]},
+    'grapes': {'text': 'Reds: Tannat and Cabernet Franc (principal) with Cabernet Sauvignon (accessory). Rosés: Cabernet Franc, Cabernet Sauvignon and Tannat. Whites: Gros Manseng, Petit Manseng, Courbu and Petit Courbu.', 'src': [t6fr6.CDC_IRO, t6fr6.EU_IRO]},
+    'levels': {'text': 'Irouléguy AOC (recognised 29 October 1970; EU PDO-FR-A0708; cahier des charges updated 27 February 2024): single-tier AOC for dry still red, rosé and white wines.', 'src': [t6fr6.CDC_IRO, t6fr6.EU_IRO]},
+    'area': {'text': 'Fifteen communes in Pyrénées-Atlantiques around Irouléguy, Saint-Étienne-de-Baïgorry and Saint-Jean-Pied-de-Port, on steep terraced slopes of red sandstone, ophite and limestone at the foot of the western Pyrenees.', 'src': [t6fr6.CDC_IRO, t6fr6.EU_IRO]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Irouléguy wines'), 'age': NO_AGE9('Irouléguy'),
+    'food': NA('Not available: the checked INAO / eAmbrosia Irouléguy specifications name no specific dish pairings.'), 'foods': ['meat', 'pork', 'cheese'],
+    'try': [{'id': 'fr-madiran', 'why': 'Nearby South-West French appellation led by Tannat'}, {'id': 'fr-jurancon', 'why': 'Pyrenean white appellation built on Gros Manseng and Petit Manseng'}, {'id': 'es-getariako-txakolina', 'why': 'Atlantic Basque wine region just across the Pyrenees in Spain'}],
+    'producers': NO_TIERS8('Irouléguy'),
+}
+C['fr-gaillac'] = {
+    'checked': '2026-12-27', 'wine': 'Gaillac (South-West native-grape dry, sweet and sparkling)', 'colour': 'Red, white, rosé and sparkling', 'grape': 'Mauzac, Braucol, Duras',
+    'say': [{'text': 'Gaillac', 'na': 'The checked INAO / eAmbrosia Gaillac specifications give no pronunciation guide.', 'src': [t6fr6.CDC_GAI]}],
+    'taste': {'text': 'Per the INAO / eAmbrosia specification: floral, crisp dry whites; ripe apple-and-pear sweet whites; honeyed late-harvest wines; red-berry and spicy reds; fresh cherry-red rosés; and apple-scented méthode ancestrale sparkling whites.', 'src': [t6fr6.CDC_GAI, t6fr6.EU_GAI]},
+    'style': {'text': 'Multi-style Tarn valley appellation spanning dry and sweet whites, late-harvest Vendanges Tardives, reds, rosés, primeur reds, and traditional- or ancestral-method sparkling whites.', 'src': [t6fr6.CDC_GAI, t6fr6.EU_GAI]},
+    'grapes': {'text': 'Whites and sparkling: Mauzac, Len de l’El (Loin de l’Œil), Muscadelle, Ondenc and Sauvignon Blanc. Reds and rosés: Braucol (Fer Servadou), Duras, Prunelart, Syrah, Gamay, Merlot and Cabernet.', 'src': [t6fr6.CDC_GAI, t6fr6.EU_GAI]},
+    'levels': {'text': 'Gaillac AOC (recognised 21 March 1938 for whites and 23 October 1970 for reds/rosés; EU PDO-FR-A0502; cahier des charges updated 5 September 2025): covers still dry, doux, vendanges tardives, primeur, mousseux and méthode ancestrale (natural in-bottle fermentation without liqueur de tirage, ≥2 months on lees).', 'src': [t6fr6.CDC_GAI, t6fr6.EU_GAI]},
+    'area': {'text': 'Tarn river valley north-east of Toulouse across limestone slopes on the right bank, stony alluvial terraces on the left bank, and the Cordes limestone plateau.', 'src': [t6fr6.CDC_GAI, t6fr6.EU_GAI]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Gaillac wines'), 'age': NO_AGE9('Gaillac'),
+    'food': NA('Not available: the checked INAO / eAmbrosia Gaillac specifications name no specific dish pairings.'), 'foods': ['poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-cahors', 'why': 'Neighbouring South-West red appellation built on Malbec along the Lot river'}, {'id': 'fr-limoux', 'why': 'Languedoc appellation also making Mauzac-driven ancestral-method sparkling wine'}, {'id': 'fr-bergerac', 'why': 'Multi-style South-West appellation further north-west along the Dordogne'}],
+    'producers': NO_TIERS8('Gaillac'),
+}
+C['fr-faugeres'] = {
+    'checked': '2026-12-27', 'wine': 'Faugères (Languedoc schist red, rosé and white)', 'colour': 'Red, rosé and white', 'grape': 'Syrah, Grenache, Mourvèdre',
+    'say': [{'text': 'Faugères', 'na': 'The checked INAO / eAmbrosia Faugères specifications give no pronunciation guide.', 'src': [t6fr6.CDC_FAU]}],
+    'taste': {'text': 'Per the INAO / eAmbrosia specification: dark, silky-tannined reds with ripe fruit, warm spice and a liquorice finish; pale, fresh rosés; and ripe-apricot and dried-almond dry whites.', 'src': [t6fr6.CDC_FAU, t6fr6.EU_FAU]},
+    'style': {'text': 'Dry still reds (predominant), rosés and whites unified by fractured Paleozoic schist soils in the Languedoc foothills.', 'src': [t6fr6.CDC_FAU, t6fr6.EU_FAU]},
+    'grapes': {'text': 'Reds and rosés: Grenache, Syrah, Mourvèdre, Carignan and Cinsaut. Whites: Grenache Blanc, Marsanne, Roussanne, Rolle (Vermentino) and Clairette.', 'src': [t6fr6.CDC_FAU, t6fr6.EU_FAU]},
+    'levels': {'text': 'Faugères AOC (recognised 5 May 1982; EU PDO-FR-A0996): single-tier Languedoc cru appellation for blended dry reds, rosés and whites.', 'src': [t6fr6.CDC_FAU, t6fr6.EU_FAU]},
+    'area': {'text': 'Seven Hérault communes on the southern foothills of the Montagne Noire north of Béziers, sitting almost entirely on acidic, free-draining fractured schist slopes.', 'src': [t6fr6.CDC_FAU, t6fr6.EU_FAU]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Faugères wines'), 'age': {'text': 'The checked INAO / eAmbrosia Faugères specification notes reds keep 5 to 10 years or more, while rosés are made to drink within the year.', 'src': [t6fr6.CDC_FAU, t6fr6.EU_FAU]},
+    'food': NA('Not available: the checked INAO / eAmbrosia Faugères specifications name no specific dish pairings.'), 'foods': ['meat', 'poultry', 'cheese'],
+    'try': [{'id': 'fr-terrasses-du-larzac', 'why': 'Neighbouring Languedoc foothill cru to the east on limestone-and-gravel terraces'}, {'id': 'fr-saint-chinian', 'why': 'Immediate western Languedoc neighbour sharing schist slopes and Mediterranean blends'}, {'id': 'es-priorat', 'why': 'Catalan schist-slope benchmark for Grenache and Carignan blends'}],
+    'producers': NO_TIERS8('Faugères'),
+}
+C['fr-terrasses-du-larzac'] = {
+    'checked': '2026-12-27', 'wine': 'Terrasses du Larzac (cool-foothill Languedoc red and white)', 'colour': 'Red and white', 'grape': 'Syrah, Grenache, Mourvèdre',
+    'say': [{'text': 'Terrasses du Larzac', 'na': 'The checked INAO / BO Agri Terrasses du Larzac specification gives no pronunciation guide.', 'src': [t6fr6.CDC_TDL]}],
+    'taste': {'text': 'Per the INAO / BO Agri specification: structured, ripe-fruited and spicy reds balancing Mediterranean richness with cool-night freshness, alongside mineral, complex blended whites aged at least six months.', 'src': [t6fr6.CDC_TDL, t6fr6.EU_TDL]},
+    'style': {'text': 'Blended dry reds built for ageing and (from the 2026 specification) blended dry whites grown below the limestone Larzac plateau.', 'src': [t6fr6.CDC_TDL, t6fr6.EU_TDL]},
+    'grapes': {'text': 'Reds: blend of at least 3 grapes with ≥75% from at least 2 principal varieties (Grenache, Mourvèdre, Syrah, Carignan; accessories Cinsaut, Counoise, Lledoner Pelut, Morrastel, Terret Noir). Whites: blend of at least 3 grapes, >70% from Carignan Blanc, Chenin, Grenache Blanc, Rolle or Roussanne.', 'src': [t6fr6.CDC_TDL, t6fr6.EU_TDL]},
+    'levels': {'text': 'Terrasses du Larzac AOC (standalone AOC by Décret n° 2014-1200 of 17 October 2014; EU PDO-FR-02084; updated 3 November 2026 to add whites): red yield cap 45 hl/ha (35 hl/ha in 5th leaf), red ageing required until at least 15 August after harvest; whites require ≥6 months ageing.', 'src': [t6fr6.CDC_TDL, t6fr6.EU_TDL]},
+    'area': {'text': 'Thirty-two Hérault communes north-west of Montpellier at the base of the Larzac limestone plateau, with wide day-to-night temperature swings on ruffes (red Permian sandstone), limestone scree and rolled-pebble terraces.', 'src': [t6fr6.CDC_TDL, t6fr6.EU_TDL]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Terrasses du Larzac wines'), 'age': {'text': 'The checked INAO / BO Agri specification notes Terrasses du Larzac reds are wines for keeping, with some bottles continuing to develop beyond 15 years.', 'src': [t6fr6.CDC_TDL]},
+    'food': NA('Not available: the checked INAO / BO Agri Terrasses du Larzac specification names no specific dish pairings.'), 'foods': ['meat', 'poultry', 'cheese'],
+    'try': [{'id': 'fr-faugeres', 'why': 'Western Languedoc neighbour on fractured schist soils'}, {'id': 'fr-corbieres', 'why': 'Southern Languedoc appellation sharing Syrah, Grenache, Mourvèdre and Carignan'}, {'id': 'fr-chateauneuf-du-pape', 'why': 'Southern Rhône benchmark for multi-grape Grenache–Syrah–Mourvèdre blends'}],
+    'producers': NO_TIERS8('Terrasses du Larzac'),
+}
+C['fr-quarts-de-chaume'] = {
+    'checked': '2026-12-27', 'wine': 'Quarts de Chaume (Loire Grand Cru botrytised sweet white)', 'colour': 'Sweet white', 'grape': 'Chenin Blanc',
+    'say': [{'text': 'Quarts de Chaume', 'na': 'The checked INAO / eAmbrosia Quarts de Chaume specifications give no pronunciation guide.', 'src': [t6fr6.CDC_QDC]}],
+    'taste': {'text': 'Per the INAO / eAmbrosia specification: powerful yet delicate, aromatically complex sweet Chenin Blanc balancing concentrated honeyed richness against vivid nervosity and a fine bitter edge.', 'src': [t6fr6.CDC_QDC, t6fr6.EU_QDC]},
+    'style': {'text': 'Botrytised and late-harvest sweet white wine made exclusively from hand-picked Chenin Blanc in successive selective passes (tries).', 'src': [t6fr6.CDC_QDC, t6fr6.EU_QDC]},
+    'grapes': {'text': '100% Chenin Blanc.', 'src': [t6fr6.CDC_QDC, t6fr6.EU_QDC]},
+    'levels': {'text': 'Quarts de Chaume Grand Cru AOC (recognised 10 August 1954; EU PDO-FR-A0829; Grand Cru status recognised 2011): strict manual tries, low maximum yield and minimum ageing before release.', 'src': [t6fr6.CDC_QDC, t6fr6.EU_QDC]},
+    'area': {'text': 'Small south-facing hillside enclave in the commune of Rochefort-sur-Loire above the Layon river in Anjou, on shallow, stony schist and Carboniferous sandstone soils where autumn mists promote noble rot.', 'src': [t6fr6.CDC_QDC, t6fr6.EU_QDC]},
+    'temp': SWEET_TEMP22, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Quarts de Chaume wines'), 'age': {'text': 'The checked INAO / eAmbrosia specification notes remarkable ageing capacity, without fixing a single year range.', 'src': [t6fr6.CDC_QDC, t6fr6.EU_QDC]},
+    'food': NA('Not available: the checked INAO / eAmbrosia Quarts de Chaume specifications name no specific dish pairings.'), 'foods': ['dessert', 'cheese'],
+    'try': [{'id': 'fr-bonnezeaux', 'why': 'Neighbouring Layon hillside sweet Chenin Blanc enclave'}, {'id': 'fr-coteaux-du-layon', 'why': 'The broader Layon valley sweet Chenin Blanc appellation surrounding Quarts de Chaume'}, {'id': 'fr-savennieres', 'why': 'Across the Loire, dry schist-grown Chenin Blanc for stark stylistic contrast'}],
+    'producers': NO_TIERS8('Quarts de Chaume'),
+}
+C['fr-mercurey'] = {
+    'checked': '2026-12-27', 'wine': 'Mercurey (Côte Chalonnaise Burgundy red and white)', 'colour': 'Red and white', 'grape': 'Pinot Noir, Chardonnay',
+    'say': [{'text': 'Mercurey', 'na': 'The checked INAO / eAmbrosia Mercurey specifications give no pronunciation guide.', 'src': [t6fr6.CDC_MER]}],
+    'taste': {'text': 'Per the INAO / eAmbrosia specification: structured, red-fruited Pinot Noir reds whose tannins round out with age (mostly cask-aged, especially Premier Cru) alongside rich, mineral-edged dry Chardonnay whites with dried-fruit notes.', 'src': [t6fr6.CDC_MER, t6fr6.EU_MER]},
+    'style': {'text': 'Dry still Burgundy reds (predominant) and dry whites from the largest village appellation of the Côte Chalonnaise.', 'src': [t6fr6.CDC_MER, t6fr6.EU_MER]},
+    'grapes': {'text': 'Reds: Pinot Noir (up to 15% Chardonnay, Pinot Blanc and Pinot Gris permitted as accessory vines). Whites: 100% Chardonnay.', 'src': [t6fr6.CDC_MER, t6fr6.EU_MER]},
+    'levels': {'text': 'Mercurey AOC (recognised 11 September 1936; EU PDO-FR-A0404): Village and Premier Cru (32 named Premier Cru climats) for both red and white wines.', 'src': [t6fr6.CDC_MER, t6fr6.EU_MER]},
+    'area': {'text': 'Two communes—Mercurey and Saint-Martin-sous-Montaigu—in the Côte Chalonnaise (Saône-et-Loire) south of the Côte de Beaune, on Jurassic limestone and clay-marl slopes.', 'src': [t6fr6.CDC_MER, t6fr6.EU_MER]},
+    'temp': BU_BOTH_T, 'glass': BU_BOTH_GL, 'decant': NO_DEC9('Mercurey wines'), 'age': NO_AGE9('Mercurey'),
+    'food': BU_BOTH_F, 'foods': ['meat', 'poultry', 'seafood', 'cheese'],
+    'try': [{'id': 'fr-beaune', 'why': 'Côte de Beaune neighbour to the north with Premier Cru Pinot Noir and Chardonnay'}, {'id': 'fr-saint-veran', 'why': 'Southern Burgundy Mâconnais Chardonnay appellation further south'}, {'id': 'fr-pommard', 'why': 'Structured Côte de Beaune Pinot Noir for side-by-side comparison'}],
+    'producers': NO_TIERS8('Mercurey'),
+}
+C['fr-irancy'] = {
+    'checked': '2026-12-27', 'wine': 'Irancy (Northern Burgundy Pinot Noir and César red)', 'colour': 'Red only', 'grape': 'Pinot Noir, César',
+    'say': [{'text': 'Irancy', 'na': 'The checked INAO / eAmbrosia Irancy specifications give no pronunciation guide.', 'src': [t6fr6.CDC_IRA]}],
+    'taste': {'text': 'Per the INAO / eAmbrosia specification: ruby-coloured, fresh and lively northern Pinot Noir with intense morello-cherry and occasional violet notes; small additions of César deepen colour and tannin.', 'src': [t6fr6.CDC_IRA, t6fr6.EU_IRA]},
+    'style': {'text': 'Cool-climate, red-only dry village Burgundy from the Yonne valley south-west of Chablis.', 'src': [t6fr6.CDC_IRA, t6fr6.EU_IRA]},
+    'grapes': {'text': 'Pinot Noir (≥90%) with up to 10% César (an ancient local Yonne red variety) permitted.', 'src': [t6fr6.CDC_IRA, t6fr6.EU_IRA]},
+    'levels': {'text': 'Irancy AOC (recognised 26 February 1999; EU PDO-FR-A0591): single-tier village red AOC (no Premier Cru tier, though single-vineyard lieux-dits such as Palotte and Mazelots are often named on labels).', 'src': [t6fr6.CDC_IRA, t6fr6.EU_IRA]},
+    'area': {'text': 'Three Yonne communes (Irancy, Cravant and Vincelottes) in a sheltered, south-facing amphitheatre of Kimmeridgian limestone and marl slopes south-west of Chablis.', 'src': [t6fr6.CDC_IRA, t6fr6.EU_IRA]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Irancy wines'), 'age': {'text': 'The checked INAO / eAmbrosia Irancy specification notes the wines can age beyond 10 years.', 'src': [t6fr6.CDC_IRA, t6fr6.EU_IRA]},
+    'food': BU_RED_F, 'foods': ['meat', 'poultry', 'cheese'],
+    'try': [{'id': 'fr-chablis', 'why': 'Immediate Yonne neighbour on the same Kimmeridgian limestone, planted to Chardonnay'}, {'id': 'fr-sancerre', 'why': 'Loire limestone Pinot Noir for cool-climate comparison'}, {'id': 'fr-mercurey', 'why': 'Warmer southern Burgundy Côte Chalonnaise Pinot Noir'}],
+    'producers': NO_TIERS8('Irancy'),
+}
+C['fr-bugey'] = {
+    'checked': '2026-12-27', 'wine': 'Bugey (Alpine still wines and Cerdon sparkling rosé)', 'colour': 'White, red, rosé and sparkling', 'grape': 'Chardonnay, Gamay, Poulsard',
+    'say': [{'text': 'Bugey', 'na': 'The checked Légifrance / eAmbrosia Bugey specifications give no pronunciation guide.', 'src': [t6fr6.LEG_BUG]}],
+    'taste': {'text': 'Per the eAmbrosia specification: lively, supple dry whites; light, fresh rosés; bright Gamay and Pinot Noir reds alongside firmly tannic, black-fruited Mondeuse; floral sparkling whites; and low-alcohol, sweet-leaning red-fruited Cerdon sparkling rosé.', 'src': [t6fr6.LEG_BUG, t6fr6.EU_BUG]},
+    'style': {'text': 'Alpine multi-style appellation covering crisp still whites, light and structured reds, traditional-method sparkling wines, and ancestral-method sparkling rosé (Cerdon).', 'src': [t6fr6.LEG_BUG, t6fr6.EU_BUG]},
+    'grapes': {'text': 'Whites: Chardonnay, Jacquère, Aligoté, Altesse, Pinot Gris. Reds: Gamay, Pinot Noir, Mondeuse. Cerdon sparkling rosé: Gamay and Poulsard.', 'src': [t6fr6.LEG_BUG, t6fr6.EU_BUG]},
+    'levels': {'text': 'Bugey AOC (promoted from VDQS by Décret n° 2009-1275 of 20 October 2009; EU PDO-FR-A0174): includes geographical designations Manicle, Montagnieu and Cerdon (ancestral-method sparkling rosé).', 'src': [t6fr6.LEG_BUG, t6fr6.EU_BUG]},
+    'area': {'text': 'Scattered limestone-scree and glacial-moraine hillsides across the Ain department between Lyon, the Jura and Savoie.', 'src': [t6fr6.LEG_BUG, t6fr6.EU_BUG]},
+    'temp': {'text': 'General guide: 6–8 °C for Bugey sparkling and Cerdon; 10–12 °C for still whites and rosés; 14–16 °C for reds.', 'general': True, 'src': [BIVB_TEMP]}, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Bugey wines'), 'age': NO_AGE9('Bugey'),
+    'food': NA('Not available: the checked Légifrance / eAmbrosia Bugey specifications name no specific dish pairings.'), 'foods': ['cheese', 'poultry', 'dessert'],
+    'try': [{'id': 'fr-vin-de-savoie', 'why': 'Immediate eastern Alpine neighbour sharing Jacquère, Altesse and Mondeuse'}, {'id': 'fr-arbois', 'why': 'Northern Jura neighbour sharing Poulsard, Chardonnay and Pinot Noir'}, {'id': 'fr-clairette-de-die', 'why': 'Rhône-Alpine ancestral-method sweet sparkling wine made from Muscat'}],
+    'producers': NO_TIERS8('Bugey'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))

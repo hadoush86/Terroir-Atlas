@@ -44,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -252,5 +249,34 @@
     }
    ]
   }
+ },
+ "history": {
+  "text": "Patrimonio sits in the Nebbio amphitheatre at the base of Cap Corse in northern Corsica, where limestone and clay-schist hillsides face the Gulf of Saint-Florent. Recognised in 1968 as Corsica’s first AOC, it centres on structured Niellucciu reds and rosés alongside dry, floral Vermentinu whites.",
+  "key_dates": [
+   {
+    "year": 1968,
+    "event": "Patrimonio AOC recognised by decree of 13 March 1968"
+   },
+   {
+    "year": 1973,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-FR-A0157)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2088",
+    "title": "Cahier des charges Patrimonio (PDO-FR-A0157, eAmbrosia attachment 2088)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Patrimonio (PDO-FR-A0157, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

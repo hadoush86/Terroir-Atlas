@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-02084",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2014,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0b718982-98da-4a75-aad8-fb637d9707b9/telechargement",
+     "title": "Cahier des charges de l’AOC Terrasses du Larzac (in French)",
+     "publisher": "INAO / Ministère de l’Agriculture (BO Agri)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised as an autonomous AOC by Décret n° 2014-1200 of 17 October 2014"
   },
   "governing_body": null,
   "eu_protection_date": "2017-05-17",
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -130,13 +137,38 @@
    {
     "what": "Wine types",
     "why": "No single document for this appellation in the EU register, so its styles are not listed here yet."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2017-05-17; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Terrasses du Larzac spans 32 Hérault communes at the foot of the limestone Larzac plateau north-west of Montpellier, where cool night air descending from the causse slows ripening and preserves freshness. Elevated from a Languedoc sub-denomination to a standalone AOC in 2014 for blended reds, its 2026 specification added blended white wines.",
+  "key_dates": [
+   {
+    "year": 2014,
+    "event": "Terrasses du Larzac recognised as a standalone AOC (Décret n° 2014-1200, 17 October 2014)"
+   },
+   {
+    "year": 2026,
+    "event": "Updated cahier des charges approved by order of 3 November 2026 adding white wines"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0b718982-98da-4a75-aad8-fb637d9707b9/telechargement",
+    "title": "Cahier des charges de l’AOC Terrasses du Larzac (in French)",
+    "publisher": "INAO / Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Terrasses du Larzac (PDO-FR-02084, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

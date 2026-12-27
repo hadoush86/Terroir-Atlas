@@ -92,12 +92,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -291,5 +288,34 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Mercurey is the largest and most established village appellation of Burgundy’s Côte Chalonnaise, centred on the communes of Mercurey and Saint-Martin-sous-Montaigu on Jurassic limestone and marl hills. Recognised in 1936, it includes 32 Premier Cru climats producing predominantly structured Pinot Noir reds alongside rich Chardonnay whites.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "Mercurey AOC recognised by decree of 11 September 1936"
+   },
+   {
+    "year": 1973,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-FR-A0404)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4013",
+    "title": "Cahier des charges Mercurey (PDO-FR-A0404, eAmbrosia attachment 4013)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Mercurey (PDO-FR-A0404, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

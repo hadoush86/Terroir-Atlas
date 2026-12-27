@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -203,5 +200,38 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Quarts de Chaume is a tiny, south-facing hillside enclave of about 40 hectares in Rochefort-sur-Loire above the Layon river in Anjou, historically named after the lord’s fourth share (le quart) of the best harvest. Recognised in 1954 and granted Grand Cru status in 2011, it produces botrytised sweet Chenin Blanc harvested strictly by successive hand passes.",
+  "key_dates": [
+   {
+    "year": 1954,
+    "event": "Quarts de Chaume AOC recognised by decree of 10 August 1954"
+   },
+   {
+    "year": 1973,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-FR-A0829)"
+   },
+   {
+    "year": 2011,
+    "event": "Grand Cru status recognised in the Loire Valley"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5491",
+    "title": "Cahier des charges Quarts de Chaume (PDO-FR-A0829, eAmbrosia attachment 5491)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Quarts de Chaume (PDO-FR-A0829, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

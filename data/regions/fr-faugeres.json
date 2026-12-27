@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -314,5 +311,34 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Faugères occupies seven communes on the southern foothills of the Montagne Noire north of Béziers in Languedoc, distinguished by a homogeneous bedrock of fractured Paleozoic schist. Recognised as an AOC in 1982, its dry-farmed hillside vineyards produce supple, spice-and-liquorice-scented Grenache, Syrah, Mourvèdre and Carignan reds alongside rosés and whites.",
+  "key_dates": [
+   {
+    "year": 1982,
+    "event": "Faugères AOC recognised by decree of 5 May 1982"
+   },
+   {
+    "year": 1986,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-FR-A0996)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6402",
+    "title": "Cahier des charges Faugères (PDO-FR-A0996, eAmbrosia attachment 6402)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Faugères (PDO-FR-A0996, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

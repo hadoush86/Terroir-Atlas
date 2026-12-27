@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A0502",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1938,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b13c44bb-b1f8-4c56-8b41-5fd2d69659cb/telechargement",
+     "title": "Cahier des charges de l’AOC Gaillac (in French)",
+     "publisher": "INAO / Ministère de l’Agriculture (BO Agri)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decrees of 21 March 1938 (white) and 23 October 1970 (red and rosé)"
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -302,13 +309,41 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Gaillac lies along the Tarn valley north-east of Toulouse, one of France’s oldest documented vineyard areas with Roman-era roots and medieval Benedictine abbey links. Recognised in 1938 for whites and 1970 for reds and rosés, it preserves local grapes—Mauzac, Len de l’El, Braucol (Fer Servadou) and Duras—across dry, sweet, late-harvest and ancestral-method sparkling wines.",
+  "key_dates": [
+   {
+    "year": 1938,
+    "event": "Gaillac AOC recognised for white wines by decree of 21 March 1938"
+   },
+   {
+    "year": 1970,
+    "event": "Gaillac AOC extended to red and rosé wines by decree of 23 October 1970"
+   },
+   {
+    "year": 2025,
+    "event": "Updated cahier des charges approved by order of 5 September 2025"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b13c44bb-b1f8-4c56-8b41-5fd2d69659cb/telechargement",
+    "title": "Cahier des charges de l’AOC Gaillac (in French)",
+    "publisher": "INAO / Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Gaillac (PDO-FR-A0502, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

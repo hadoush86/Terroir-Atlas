@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A0708",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1970,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-90b99013-a98c-483b-8dd1-07c72e57536b/telechargement",
+     "title": "Cahier des charges de l’AOC Irouléguy (in French)",
+     "publisher": "INAO / Ministère de l’Agriculture (BO Agri)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 29 October 1970 (cahier des charges, chapter I)"
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -170,13 +177,41 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Irouléguy is the wine appellation of the French Basque Country in Pyrénées-Atlantiques, planted on steep terraced slopes around Saint-Étienne-de-Baïgorry and Saint-Jean-Pied-de-Port at the foot of the Pyrenees. Recognised in 1970, it produces structured Tannat and Cabernet Franc reds, dry rosés, and crisp Gros Manseng, Petit Manseng and Courbu whites.",
+  "key_dates": [
+   {
+    "year": 1970,
+    "event": "Irouléguy AOC recognised by decree of 29 October 1970"
+   },
+   {
+    "year": 1973,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-FR-A0708)"
+   },
+   {
+    "year": 2024,
+    "event": "Updated cahier des charges approved by order of 27 February 2024"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-90b99013-a98c-483b-8dd1-07c72e57536b/telechargement",
+    "title": "Cahier des charges de l’AOC Irouléguy (in French)",
+    "publisher": "INAO / Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Irouléguy (PDO-FR-A0708, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

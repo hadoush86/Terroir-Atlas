@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -243,5 +240,34 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Irancy sits in a sheltered, south-facing amphitheatre of Kimmeridgian limestone and marl slopes south-west of Chablis in the Yonne department of northern Burgundy. Recognised as a village-level red-only AOC in 1999, it makes brisk, cherry-scented Pinot Noir that may include up to 10% of the historic local red variety César.",
+  "key_dates": [
+   {
+    "year": 1999,
+    "event": "Irancy AOC recognised as a village appellation by decree of 26 February 1999"
+   },
+   {
+    "year": 2000,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-FR-A0591)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4603",
+    "title": "Cahier des charges Irancy (PDO-FR-A0591, eAmbrosia attachment 4603)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Irancy (PDO-FR-A0591, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
