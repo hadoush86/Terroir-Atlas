@@ -8315,6 +8315,127 @@ C['fr-bugey'] = {
     'producers': NO_TIERS8('Bugey'),
 }
 
+# ---------------------------------------------------------------- Tier 6, sixth list, group 30: Italy 9 (518 curated, 27 Dec 2026)
+import t6_italy6 as t6it6
+
+C['it-alta-langa'] = {
+    'checked': '2026-12-27', 'wine': 'Alta Langa (Piedmont vintage classic-method sparkling)', 'colour': 'Sparkling white and rosé', 'grape': 'Pinot Nero, Chardonnay',
+    'say': [{'text': 'Alta Langa', 'na': 'The checked MASAF / eAmbrosia Alta Langa specifications give no pronunciation guide.', 'src': [t6it6.MASAF_ALA]}],
+    'taste': {'text': 'Per the MASAF disciplinare: fragrant, complex classic-method sparkling white and rosé with fine persistent perlage, savoury tautness and harmonious lees-aged depth.', 'src': [t6it6.MASAF_ALA, t6it6.EU_ALA]},
+    'style': {'text': 'Vintage-only (millesimato) traditional-method dry sparkling white and rosé (brut nature to extra dry; never demi-sec or sweeter) from high-elevation Piedmont hills.', 'src': [t6it6.MASAF_ALA, t6it6.EU_ALA]},
+    'grapes': {'text': 'Pinot Nero and/or Chardonnay (90–100%), with up to 10% other non-aromatic Piedmont varieties permitted.', 'src': [t6it6.MASAF_ALA, t6it6.EU_ALA]},
+    'levels': {'text': 'Alta Langa DOCG (DOC DM 31 October 2002; DOCG DM 21 February 2011; EU PDO-IT-A1252): mandatory vintage on every bottle; minimum 30 months elaboration on lees (36 months for Riserva); vineyards strictly ≥250 m elevation.', 'src': [t6it6.MASAF_ALA, t6it6.EU_ALA]},
+    'area': {'text': 'High hillside belt on the right bank of the Tanaro across the provinces of Cuneo, Asti and Alessandria in southern Piedmont, on calcareous marl soils above 250 m.', 'src': [t6it6.MASAF_ALA, t6it6.EU_ALA]},
+    'temp': SPARK_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Alta Langa wines'), 'age': NO_AGE9('Alta Langa'),
+    'food': NA('Not available: the checked MASAF Alta Langa disciplinare names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'it-franciacorta', 'why': 'Lombardy’s classic-method Pinot Nero and Chardonnay sparkling DOCG'}, {'id': 'it-trento', 'why': 'Alpine Trentino mountain classic-method sparkling DOC'}, {'id': 'fr-champagne', 'why': 'The French benchmark for bottle-fermented Pinot Noir and Chardonnay'}],
+    'producers': NO_TIERS8('Alta Langa'),
+}
+C['it-colli-tortonesi'] = {
+    'checked': '2026-12-27', 'wine': 'Colli Tortonesi (Timorasso white and Barbera red)', 'colour': 'White, red and rosé', 'grape': 'Timorasso, Barbera, Cortese',
+    'say': [{'text': 'Colli Tortonesi', 'na': 'The checked MASAF / eAmbrosia Colli Tortonesi specifications give no pronunciation guide.', 'src': [t6it6.MASAF_CTO]}],
+    'taste': {'text': 'Per the MASAF disciplinare: fragrant, well-structured, mineral Timorasso whites built to develop with age; crisp almond-tinged Cortese; savoury Barbera turning garnet with age; firm Croatina; and fresh Chiaretto rosé.', 'src': [t6it6.MASAF_CTO, t6it6.EU_CTO]},
+    'style': {'text': 'Dry still whites (led by structured Timorasso / Derthona and crisp Cortese), structured Piedmont reds and fresh rosés from the Tortona hills.', 'src': [t6it6.MASAF_CTO, t6it6.EU_CTO]},
+    'grapes': {'text': 'Timorasso, Cortese, Barbera, Croatina, Dolcetto, Freisa and Moscato.', 'src': [t6it6.MASAF_CTO, t6it6.EU_CTO]},
+    'levels': {'text': 'Colli Tortonesi DOC (DPR 9 October 1973; EU PDO-IT-A1097): includes subzones Derthona (Timorasso), Monleale (Barbera) and Terre di Libarna, plus Riserva tiers aged 12–24 months.', 'src': [t6it6.MASAF_CTO, t6it6.EU_CTO]},
+    'area': {'text': 'Calcareous clay-marl hills around Tortona in south-eastern Piedmont (province of Alessandria), rising toward the Ligurian Apennines.', 'src': [t6it6.MASAF_CTO, t6it6.EU_CTO]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Colli Tortonesi wines'), 'age': NO_AGE9('Colli Tortonesi'),
+    'food': NA('Not available: the checked MASAF Colli Tortonesi disciplinare names no specific dish pairings.'), 'foods': ['seafood', 'pasta', 'meat', 'cheese'],
+    'try': [{'id': 'it-gavi', 'why': 'Immediate western Piedmont neighbour dedicated to Cortese whites'}, {'id': 'it-barbera-d-asti', 'why': 'Piedmont’s flagship Barbera DOCG to the west'}, {'id': 'it-verdicchio-dei-castelli-di-jesi', 'why': 'Another age-worthy, mineral Italian white grape benchmark'}],
+    'producers': NO_TIERS8('Colli Tortonesi'),
+}
+C['it-valle-d-aosta'] = {
+    'checked': '2026-12-27', 'wine': 'Valle d’Aosta / Vallée d’Aoste (Alpine mountain whites and reds)', 'colour': 'Red, white and sweet', 'grape': 'Petit Rouge, Petite Arvine, Prié Blanc',
+    'say': [{'text': 'Valle d’Aosta', 'na': 'The checked MASAF / eAmbrosia Valle d’Aosta specifications give no pronunciation guide.', 'src': [t6it6.MASAF_VDA]}],
+    'taste': {'text': 'Per the MASAF disciplinare: crisp, mountain-herb-scented alpine whites (including high-altitude Blanc de Morgex), velvety ruby reds from Petit Rouge, Nebbiolo and Fumin with wild-rose and spice notes, and warm passito sweet wines.', 'src': [t6it6.MASAF_VDA, t6it6.EU_VDA]},
+    'style': {'text': 'High-altitude alpine dry whites, light-to-structured mountain reds and late-harvest/passito sweet wines along the Dora Baltea valley.', 'src': [t6it6.MASAF_VDA, t6it6.EU_VDA]},
+    'grapes': {'text': 'Prié Blanc, Petite Arvine, Petit Rouge, Fumin, Nebbiolo (Picotendro), Cornalin, Vien de Nus, Mayolet, Moscato Bianco, Pinot Noir, Chardonnay and Syrah.', 'src': [t6it6.MASAF_VDA, t6it6.EU_VDA]},
+    'levels': {'text': 'Valle d’Aosta / Vallée d’Aoste DOC (initial DOCs DPR 8 February 1971; unified regional DOC DPR 30 July 1985; EU PDO-IT-A0296): seven geographic subzones (Arnad-Montjovet, Blanc de Morgex et de La Salle, Chambave, Donnas, Enfer d’Arvier, Nus, Torrette) plus varietal bottlings.', 'src': [t6it6.MASAF_VDA, t6it6.EU_VDA]},
+    'area': {'text': 'Steep terraced glacial-moraine and schist slopes along the Dora Baltea valley in north-western Italy, climbing from 300 m at Donnas to over 1,200 m at Morgex and La Salle below Mont Blanc.', 'src': [t6it6.MASAF_VDA, t6it6.EU_VDA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Valle d’Aosta wines'), 'age': NO_AGE9('Valle d’Aosta'),
+    'food': NA('Not available: the checked MASAF Valle d’Aosta disciplinare names no specific dish pairings.'), 'foods': ['cheese', 'meat', 'poultry'],
+    'try': [{'id': 'ch-valais-wallis', 'why': 'Neighbouring Swiss alpine valley across the Great St Bernard Pass sharing Petite Arvine and Cornalin'}, {'id': 'fr-vin-de-savoie', 'why': 'French alpine neighbour across Mont Blanc'}, {'id': 'it-carema', 'why': 'Piedmontese Nebbiolo pergola enclave immediately down-valley from Donnas'}],
+    'producers': NO_TIERS8('Valle d’Aosta'),
+}
+C['it-cinque-terre'] = {
+    'checked': '2026-12-27', 'wine': 'Cinque Terre (Ligurian coastal dry white and Sciacchetrà passito)', 'colour': 'White and sweet white', 'grape': 'Bosco, Albarola, Vermentino',
+    'say': [{'text': 'Cinque Terre', 'na': 'The checked MASAF / eAmbrosia Cinque Terre specifications give no pronunciation guide.', 'src': [t6it6.MASAF_CT]}],
+    'taste': {'text': 'Per the MASAF disciplinare: clean, intense, dry, savoury and mineral-edged Cinque Terre whites; and amber, structured, persistent Sciacchetrà passito with honey, spice, dried-fruit notes and a light bitter-almond finish.', 'src': [t6it6.MASAF_CT, t6it6.EU_CT]},
+    'style': {'text': 'White-only coastal appellation producing crisp saline dry whites and air-dried sweet Sciacchetrà passito from steep terraced cliffs.', 'src': [t6it6.MASAF_CT, t6it6.EU_CT]},
+    'grapes': {'text': 'Bosco (≥40%), Albarola and/or Vermentino (together ≥40%), with up to 20% other authorised Ligurian white varieties.', 'src': [t6it6.MASAF_CT, t6it6.EU_CT]},
+    'levels': {'text': 'Cinque Terre / Cinque Terre Sciacchetrà DOC (DPR 29 May 1973; EU PDO-IT-A0352): includes dry white (with Riomaggiore subzones Costa de Sera, Costa de Campu, Costa de Posa), Sciacchetrà passito (released after 1 November of year 1) and Sciacchetrà Riserva (released after 1 November of year 3).', 'src': [t6it6.MASAF_CT, t6it6.EU_CT]},
+    'area': {'text': 'Narrow dry-stone-walled coastal terraces on steep sandstone cliffs overlooking the Ligurian Sea across Riomaggiore, Vernazza, Monterosso al Mare and the Tramonti slopes of La Spezia.', 'src': [t6it6.MASAF_CT, t6it6.EU_CT]},
+    'temp': {'text': 'General guide: 10–12 °C for dry Cinque Terre whites; 12–14 °C for amber Sciacchetrà passito.', 'general': True, 'src': [BIVB_TEMP]}, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Cinque Terre wines'), 'age': NO_AGE9('Cinque Terre'),
+    'food': NA('Not available: the checked MASAF Cinque Terre disciplinare names no specific dish pairings.'), 'foods': ['seafood', 'dessert', 'cheese'],
+    'try': [{'id': 'it-vermentino-di-gallura', 'why': 'Sardinian granite-grown Vermentino DOCG across the Tyrrhenian Sea'}, {'id': 'it-pantelleria', 'why': 'Sicilian island passito sweet white for dried-grape comparison'}, {'id': 'it-colli-di-luni', 'why': 'Neighbouring Liguria–Tuscany Vermentino white appellation to the east'}],
+    'producers': NO_TIERS8('Cinque Terre'),
+}
+C['it-romagna-albana'] = {
+    'checked': '2026-12-27', 'wine': 'Romagna Albana (Emilia-Romagna dry, sweet and passito white DOCG)', 'colour': 'White and sweet white', 'grape': 'Albana',
+    'say': [{'text': 'Romagna Albana', 'na': 'The checked MASAF / eAmbrosia Romagna Albana specifications give no pronunciation guide.', 'src': [t6it6.MASAF_RAL]}],
+    'taste': {'text': 'Per the MASAF disciplinare: straw-to-golden Albana whites—Secco is dry, warm, harmonious and slightly tannic; Amabile and Dolce are fruity; Passito and Passito Riserva are golden-to-amber, sweet and intense, with noble-rot notes in Riserva.', 'src': [t6it6.MASAF_RAL, t6it6.EU_RAL]},
+    'style': {'text': 'White-only DOCG spanning structured, slightly phenolic dry whites (Secco), off-dry/sweet styles and concentrated air-dried or botrytised Passito.', 'src': [t6it6.MASAF_RAL, t6it6.EU_RAL]},
+    'grapes': {'text': 'Albana (≥95%), with up to 5% other non-aromatic Emilia-Romagna white grapes permitted.', 'src': [t6it6.MASAF_RAL, t6it6.EU_RAL]},
+    'levels': {'text': 'Romagna Albana DOCG (DOC DPR 21 July 1967; DOCG DPR 13 April 1987 — Italy’s first white DOCG; EU PDO-IT-A0285): Secco, Amabile, Dolce, Passito and Passito Riserva.', 'src': [t6it6.MASAF_RAL, t6it6.EU_RAL]},
+    'area': {'text': 'Clay-limestone and sandy Apennine foothills across the Romagna provinces of Bologna, Ravenna, Forlì-Cesena and Rimini.', 'src': [t6it6.MASAF_RAL, t6it6.EU_RAL]},
+    'temp': {'text': 'General guide: 10–12 °C for dry Romagna Albana Secco; 10–14 °C for Passito.', 'general': True, 'src': [BIVB_TEMP]}, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Romagna Albana wines'), 'age': NO_AGE9('Romagna Albana'),
+    'food': NA('Not available: the checked MASAF Romagna Albana disciplinare names no specific dish pairings.'), 'foods': ['pasta', 'poultry', 'cheese', 'dessert'],
+    'try': [{'id': 'it-verdicchio-dei-castelli-di-jesi', 'why': 'Adriatic-side Marche dry white benchmark to the south-east'}, {'id': 'it-soave-superiore', 'why': 'Veneto volcanic white DOCG with both dry and Recioto passito traditions'}, {'id': 'it-colli-bolognesi-pignoletto', 'why': 'Neighbouring Emilia hillside white appellation around Bologna'}],
+    'producers': NO_TIERS8('Romagna Albana'),
+}
+C['it-offida'] = {
+    'checked': '2026-12-27', 'wine': 'Offida (Marche Pecorino, Passerina and Montepulciano DOCG)', 'colour': 'White and red', 'grape': 'Pecorino, Passerina, Montepulciano',
+    'say': [{'text': 'Offida', 'na': 'The checked MASAF / eAmbrosia Offida specifications give no pronunciation guide.', 'src': [t6it6.MASAF_OFF]}],
+    'taste': {'text': 'Per the MASAF disciplinare: crisp, dry, straw-yellow Pecorino and Passerina whites with bright acidity, alongside complex, ruby-turning-garnet Montepulciano reds aged at least 24 months including 12 months in wood.', 'src': [t6it6.MASAF_OFF, t6it6.EU_OFF]},
+    'style': {'text': 'Dry coastal-hill whites from native Marche grapes and structured, wood-aged Montepulciano reds.', 'src': [t6it6.MASAF_OFF, t6it6.EU_OFF]},
+    'grapes': {'text': 'Offida Pecorino (≥85% Pecorino), Offida Passerina (≥85% Passerina), and Offida Rosso (≥85% Montepulciano).', 'src': [t6it6.MASAF_OFF, t6it6.EU_OFF]},
+    'levels': {'text': 'Offida DOCG (DOC DM 23 May 2001; DOCG DM 15 June 2011; EU PDO-IT-A0477): three DOCG styles—Pecorino, Passerina and Rosso (minimum 24 months ageing, at least 12 in wood and 3 in bottle).', 'src': [t6it6.MASAF_OFF, t6it6.EU_OFF]},
+    'area': {'text': 'Clay-limestone hills of the southern Marche across the provinces of Ascoli Piceno and Fermo, between the Sibillini mountains and the Adriatic coast.', 'src': [t6it6.MASAF_OFF, t6it6.EU_OFF]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Offida wines'), 'age': NO_AGE9('Offida'),
+    'food': NA('Not available: the checked MASAF Offida disciplinare names no specific dish pairings.'), 'foods': ['seafood', 'meat', 'pasta', 'cheese'],
+    'try': [{'id': 'it-verdicchio-dei-castelli-di-jesi', 'why': 'Northern Marche’s signature crisp white appellation'}, {'id': 'it-montepulciano-d-abruzzo', 'why': 'Neighbouring Abruzzo red benchmark built on Montepulciano just to the south'}, {'id': 'it-conero', 'why': 'Central Marche coastal Montepulciano DOCG'}],
+    'producers': NO_TIERS8('Offida'),
+}
+C['it-campi-flegrei'] = {
+    'checked': '2026-12-27', 'wine': 'Campi Flegrei (volcanic caldera Falanghina and Piedirosso)', 'colour': 'White, red, rosé and sparkling', 'grape': 'Falanghina, Piedirosso, Aglianico',
+    'say': [{'text': 'Campi Flegrei', 'na': 'The checked MASAF / eAmbrosia Campi Flegrei specifications give no pronunciation guide.', 'src': [t6it6.MASAF_CFL]}],
+    'taste': {'text': 'Per the MASAF disciplinare: fresh, dry, supple volcanic Falanghina whites; harmonious Piedirosso reds turning garnet with age; savoury fruity rosés; dry spumante; and warm, soft passiti.', 'src': [t6it6.MASAF_CFL, t6it6.EU_CFL]},
+    'style': {'text': 'Volcanic coastal whites, medium-bodied reds, dry rosés, sparkling Falanghina and passito wines from the Phlegraean caldera west of Naples.', 'src': [t6it6.MASAF_CFL, t6it6.EU_CFL]},
+    'grapes': {'text': 'Falanghina (≥90% in varietal Falanghina; 50–70% in Bianco), Piedirosso / Pèr ’e Palummo (≥90% in varietal; ≥50% in Rosso) and Aglianico (≥30% in Rosso).', 'src': [t6it6.MASAF_CFL, t6it6.EU_CFL]},
+    'levels': {'text': 'Campi Flegrei DOC (DM 3 October 1994; EU PDO-IT-A0239): Bianco, Rosso, Falanghina (still, Spumante, Passito), Piedirosso (still, Rosato, Riserva, Passito); vintage mandatory on non-sparkling bottles.', 'src': [t6it6.MASAF_CFL, t6it6.EU_CFL]},
+    'area': {'text': 'Volcanic caldera complex west of Naples (Pozzuoli, Bacoli, Monte di Procida, Quarto, Procida and western Naples), rooted in sandy volcanic ash and yellow tuff where ungrafted vines still survive.', 'src': [t6it6.MASAF_CFL, t6it6.EU_CFL]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Campi Flegrei wines'), 'age': NO_AGE9('Campi Flegrei'),
+    'food': NA('Not available: the checked MASAF Campi Flegrei disciplinare names no specific dish pairings.'), 'foods': ['seafood', 'pasta', 'poultry'],
+    'try': [{'id': 'it-fiano-di-avellino', 'why': 'Inland Campania volcanic-ash white DOCG'}, {'id': 'it-greco-di-tufo', 'why': 'Campania mineral white DOCG on sulphur-rich tuff'}, {'id': 'it-etna', 'why': 'Sicily’s high-elevation volcanic wine benchmark'}],
+    'producers': NO_TIERS8('Campi Flegrei'),
+}
+C['it-faro'] = {
+    'checked': '2026-12-27', 'wine': 'Faro (north-east Sicily Nerello Mascalese and Nocera red)', 'colour': 'Red only', 'grape': 'Nerello Mascalese, Nerello Cappuccio, Nocera',
+    'say': [{'text': 'Faro', 'na': 'The checked MASAF / eAmbrosia Faro specifications give no pronunciation guide.', 'src': [t6it6.MASAF_FAR]}],
+    'taste': {'text': 'Per the MASAF disciplinare: ruby-turning-brick-red dry wine, delicate, ethereal and persistent on the nose, harmonious and medium-bodied after at least one year of ageing.', 'src': [t6it6.MASAF_FAR, t6it6.EU_FAR]},
+    'style': {'text': 'Dry, medium-bodied, aromatic Sicilian red from steep hills overlooking the Strait of Messina.', 'src': [t6it6.MASAF_FAR, t6it6.EU_FAR]},
+    'grapes': {'text': 'Nerello Mascalese (45–60%), Nerello Cappuccio (15–30%) and Nocera (5–10%), with up to 15% Nero d’Avola (Calabrese) and Gaglioppo permitted.', 'src': [t6it6.MASAF_FAR, t6it6.EU_FAR]},
+    'levels': {'text': 'Faro DOC (DPR 3 December 1976; EU PDO-IT-A0781): single-tier red-only DOC restricted to the commune of Messina; minimum 1 year ageing before release, max yield 10 t/ha.', 'src': [t6it6.MASAF_FAR, t6it6.EU_FAR]},
+    'area': {'text': 'Hilly Peloritani coastal slopes within the commune of Messina at the north-eastern tip of Sicily overlooking the Strait of Messina, cooled by twin Ionian and Tyrrhenian sea breezes.', 'src': [t6it6.MASAF_FAR, t6it6.EU_FAR]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Faro wines'), 'age': NO_AGE9('Faro'),
+    'food': NA('Not available: the checked MASAF Faro disciplinare names no specific dish pairings.'), 'foods': ['meat', 'pasta', 'cheese'],
+    'try': [{'id': 'it-etna', 'why': 'Volcanic Sicilian neighbour sharing Nerello Mascalese and Nerello Cappuccio'}, {'id': 'it-cerasuolo-di-vittoria', 'why': 'Southern Sicily’s Nero d’Avola and Frappato DOCG red'}, {'id': 'it-ciro', 'why': 'Calabrian Gaglioppo red just across the Strait of Messina'}],
+    'producers': NO_TIERS8('Faro'),
+}
+C['it-vernaccia-di-oristano'] = {
+    'checked': '2026-12-27', 'wine': 'Vernaccia di Oristano (Sardinian flor-aged amber and fortified white)', 'colour': 'White and fortified', 'grape': 'Vernaccia di Oristano',
+    'say': [{'text': 'Vernaccia di Oristano', 'na': 'The checked MASAF / eAmbrosia Vernaccia di Oristano specifications give no pronunciation guide.', 'src': [t6it6.MASAF_VOR]}],
+    'taste': {'text': 'Per the MASAF disciplinare: luminous golden-to-amber wine with delicate almond-blossom and peach-flower aromatics, dry, warm and subtle on the palate with a signature light bitter-almond finish.', 'src': [t6it6.MASAF_VOR, t6it6.EU_VOR]},
+    'style': {'text': 'Unfortified biological/oxidative amber wines aged in ullaged oak or chestnut casks under a natural flor yeast veil, plus fortified Liquoroso (dry to sweet).', 'src': [t6it6.MASAF_VOR, t6it6.EU_VOR]},
+    'grapes': {'text': '100% Vernaccia di Oristano (distinct from Tuscan Vernaccia di San Gimignano and Marche Vernaccia Nera).', 'src': [t6it6.MASAF_VOR, t6it6.EU_VOR]},
+    'levels': {'text': 'Vernaccia di Oristano DOC (DPR 11 August 1971 — Sardinia’s first DOC; EU PDO-IT-A1170): Base (≥15% abv, ≥2 years cask ageing), Superiore (≥15.5% abv, ≥3 years), Riserva (≥15.5% abv, ≥4 years) and Liquoroso (fortified, ≥16.5% abv, ≥2 years).', 'src': [t6it6.MASAF_VOR, t6it6.EU_VOR]},
+    'area': {'text': 'Lower Tirso river alluvial plains (Bennaxi and Gregori soils) across 17 communes around Oristano and Cabras in central-western Sardinia.', 'src': [t6it6.MASAF_VOR, t6it6.EU_VOR]},
+    'temp': {'text': 'General guide: 12–14 °C for dry flor-aged Vernaccia di Oristano; 14–16 °C for older Riserva and Liquoroso.', 'general': True, 'src': [BIVB_TEMP]}, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Vernaccia di Oristano wines'), 'age': NO_AGE9('Vernaccia di Oristano'),
+    'food': NA('Not available: the checked MASAF Vernaccia di Oristano disciplinare names no specific dish pairings.'), 'foods': ['seafood', 'cheese', 'dessert'],
+    'try': [{'id': 'es-jerez-xeres-sherry', 'why': 'Andalusian benchmark for flor-aged biological and oxidative wines'}, {'id': 'fr-chateau-chalon', 'why': 'Jura Savagnin aged under a natural yeast veil (sous voile)'}, {'id': 'it-carignano-del-sulcis', 'why': 'South-western Sardinian red DOC for regional island contrast'}],
+    'producers': NO_TIERS8('Vernaccia di Oristano'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
