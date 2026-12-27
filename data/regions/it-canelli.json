@@ -43,10 +43,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -105,5 +105,23 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Canelli, ADM3); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "Canelli (Canelli Moscato) is a Piedmontese DOCG centred on Canelli across Asti and Cuneo provinces (EU PDO-IT-02810). Dedicated solely to Moscato Bianco, it yields fragrant aromatic whites including a 30-month-aged Riserva.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Italian DOCG registered on EU eAmbrosia (PDO-IT-02810)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Canelli (PDO-IT-02810, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

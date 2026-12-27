@@ -33,10 +33,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -328,5 +328,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Campania is the region-wide IGT of Campania in southern Italy (EU PGI-IT-A0253). It spans dry and sweet wines from regional grapes including Aglianico, Piedirosso, Primitivo, Greco, Falanghina, Fiano and Moscato.",
+  "key_dates": [
+   {
+    "year": "EU PGI",
+    "event": "Italian IGT registered on EU eAmbrosia (PGI-IT-A0253)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Campania (PGI-IT-A0253, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
