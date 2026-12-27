@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -244,5 +241,34 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "L’Étoile is a small white-only Jura appellation centred on four communes in the Revermont foothills, named both for the five surrounding hills and for the star-shaped crinoid fossils (pentacrines) found in its Jurassic marls. Recognised in 1937, it produces dry Chardonnay and Savagnin whites alongside traditional Vin Jaune and Vin de Paille.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "L’Étoile AOC recognised by decree of 31 July 1937"
+   },
+   {
+    "year": 1973,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-FR-A0598)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2083",
+    "title": "Cahier des charges L’Étoile (PDO-FR-A0598, eAmbrosia attachment 2083)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "L’Étoile (PDO-FR-A0598, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

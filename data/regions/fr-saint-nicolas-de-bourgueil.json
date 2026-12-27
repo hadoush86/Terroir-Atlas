@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -241,5 +238,34 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Saint-Nicolas-de-Bourgueil covers a single commune on the north bank of the Loire in western Touraine, sheltered from northerly winds by forest above the slopes. Its Cabernet Franc vineyards span sandy-gravel alluvial terraces near the river and tuffeau chalk-limestone slopes further uphill.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Saint-Nicolas-de-Bourgueil AOC recognised by decree of 31 July 1937"
+   },
+   {
+    "year": 1973,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-FR-A0585)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5283",
+    "title": "Cahier des charges Saint-Nicolas-de-Bourgueil (PDO-FR-A0585, eAmbrosia attachment 5283)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Saint-Nicolas-de-Bourgueil (PDO-FR-A0585, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

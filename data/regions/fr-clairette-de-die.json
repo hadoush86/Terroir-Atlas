@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A0301",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1942,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e690900b-1ff8-4820-8c8b-a0abdc1acad2/telechargement",
+     "title": "Cahier des charges de l’AOC Clairette de Die (in French)",
+     "publisher": "INAO / Ministère de l’Agriculture (BO Agri)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree in 1942 (cahier des charges, chapter I)"
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -48,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -241,13 +248,41 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Clairette de Die grows in the Drôme valley at the southern foothills of the Vercors Alps, where vineyards climb high limestone-scree terraces up to 700 m. Its signature sparkling wine is made by the ancestral Diois method (méthode dioise ancestrale): partially fermented Muscat à Petits Grains and Clairette must is chilled, bottled without liqueur de tirage, and finishes fermentation naturally in bottle for at least four months on lees.",
+  "key_dates": [
+   {
+    "year": 1942,
+    "event": "Clairette de Die AOC recognised by decree in 1942"
+   },
+   {
+    "year": 1973,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-FR-A0301)"
+   },
+   {
+    "year": 2024,
+    "event": "Updated cahier des charges approved by order of 27 February 2024"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e690900b-1ff8-4820-8c8b-a0abdc1acad2/telechargement",
+    "title": "Cahier des charges de l’AOC Clairette de Die (in French)",
+    "publisher": "INAO / Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Clairette de Die (PDO-FR-A0301, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

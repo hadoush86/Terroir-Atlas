@@ -60,12 +60,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -282,5 +279,34 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Bellet (or Vin de Bellet) is an urban hillside appellation entirely within the commune of Nice, perched at 200–400 m above the left bank of the Var river on Pliocene puddingstone pebbles (galets roulés) and sand. Recognised in 1941, it preserves rare Niçois varieties—Rolle for whites, and Folle Noire and Braquet for reds and rosés—cooled by sea breezes and Alpine valley air.",
+  "key_dates": [
+   {
+    "year": 1941,
+    "event": "Bellet AOC recognised by decree of 11 November 1941"
+   },
+   {
+    "year": 1973,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-FR-A0663)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0e0995d5-16d4-4508-9220-58c47e3609a6/telechargement",
+    "title": "Cahier des charges de l’AOC Bellet (in French)",
+    "publisher": "INAO / Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Bellet (PDO-FR-A0663, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

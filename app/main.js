@@ -1830,6 +1830,10 @@ sheetBody.addEventListener('click', async e => {
   const jp = e.target.closest('[data-jump]');
   if (jp) {
     const key = jp.dataset.jump.toLowerCase();
+    if (key === 'at a glance') {
+      sheetBody.scrollTo({ top: 0, behavior: reducedMotion() ? 'auto' : 'smooth' });
+      return;
+    }
     const visible = el => el && el.offsetParent !== null;
     const tgt = [...sheetBody.querySelectorAll('.expert-only h2')].find(h => visible(h) && h.textContent.trim().toLowerCase().startsWith(key))
       || [...sheetBody.querySelectorAll('h2')].find(h => visible(h) && h.textContent.trim().toLowerCase().startsWith(key));

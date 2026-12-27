@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -262,5 +259,34 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Canon Fronsac sits on the asteriated-limestone plateau and clay-limestone slopes overlooking the confluence of the Dordogne and Isle rivers west of Libourne. Historically shipped under the Côte de Canon name from the eighteenth century, it was recognised as a distinct Right Bank red AOC in 1939.",
+  "key_dates": [
+   {
+    "year": 1939,
+    "event": "Canon Fronsac AOC recognised by decree of 1 July 1939"
+   },
+   {
+    "year": 2011,
+    "event": "EU PDO register update recorded for PDO-FR-A0924"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2595",
+    "title": "Cahier des charges Canon Fronsac (PDO-FR-A0924, eAmbrosia attachment 2595)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Canon Fronsac (PDO-FR-A0924, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

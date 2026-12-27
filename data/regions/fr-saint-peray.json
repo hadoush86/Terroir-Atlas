@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -182,5 +179,34 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Saint-Péray occupies two Ardèche communes on the right bank of the Rhône opposite Valence, forming the southernmost cru of the Northern Rhône. Recognised in 1936 exclusively for white wines from Marsanne and Roussanne, it produces both still dry whites and bottle-fermented sparkling wines on granite, limestone and colluvial slope soils.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "Saint-Péray AOC recognised by decree of 8 December 1936"
+   },
+   {
+    "year": 1973,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-FR-A0398)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3713",
+    "title": "Cahier des charges Saint-Péray (PDO-FR-A0398, eAmbrosia attachment 3713)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Saint-Péray (PDO-FR-A0398, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

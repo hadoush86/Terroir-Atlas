@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A0186",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1a477297-6fbd-4fc0-a606-c32c25b2450d/telechargement",
+     "title": "Cahier des charges de l’AOC Barsac (in French)",
+     "publisher": "INAO / Ministère de l’Agriculture (BO Agri)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 11 September 1936 (cahier des charges, chapter I)"
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -176,13 +183,41 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Barsac lies on the left bank of the Garonne where the cold Ciron stream meets the warmer river, creating autumn morning mists followed by sunny afternoons that favour Botrytis cinerea (noble rot). The historical Prévôté de Barsac traded sweet white wines through Bordeaux from the seventeenth century, and Barsac wines may be declared under either the Barsac or Sauternes AOC on its fractured asteriated-limestone plateau.",
+  "key_dates": [
+   {
+    "year": 1647,
+    "event": "Prévôté de Barsac sweet whites recorded in Bordeaux trade taxation"
+   },
+   {
+    "year": 1936,
+    "event": "Barsac AOC recognised by decree of 11 September 1936"
+   },
+   {
+    "year": 1973,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-FR-A0186)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1a477297-6fbd-4fc0-a606-c32c25b2450d/telechargement",
+    "title": "Cahier des charges de l’AOC Barsac (in French)",
+    "publisher": "INAO / Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Barsac (PDO-FR-A0186, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

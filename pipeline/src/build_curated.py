@@ -7354,6 +7354,129 @@ C['gb-welsh'] = {
     'producers': NO_TIERS8('Welsh'),
 }
 
+# ---------------------------------------------------------------- Fifth list, Group 22 (27 Dec 2026): France 9
+import t5_france5 as t5fr5
+
+SWEET_TEMP22 = {'text': 'General guide for sweet white wine: 8–10 °C, chilled to balance sweetness and acidity.', 'general': True, 'src': [BIVB_TEMP]}
+
+C['fr-barsac'] = {
+    'checked': '2026-12-27', 'wine': 'Barsac (botrytised sweet white Bordeaux)', 'colour': 'Sweet white', 'grape': 'Sémillon, Sauvignon Blanc, Muscadelle',
+    'say': [{'text': 'Barsac', 'na': 'The checked INAO / eAmbrosia Barsac specifications give no pronunciation guide.', 'src': [t5fr5.CDC_BAR]}],
+    'taste': {'text': 'Per the INAO / eAmbrosia specification: rich, golden sweet white wines concentrated by Botrytis cinerea (noble rot), balancing honeyed stone-fruit and citrus-marmalade richness with fresh limestone-driven acidity.', 'src': [t5fr5.CDC_BAR, t5fr5.EU_BAR]},
+    'style': {'text': 'Sweet white wines harvested exclusively by hand in successive passes (tries) of botrytised grapes on the left bank of the Garonne and Ciron.', 'src': [t5fr5.CDC_BAR, t5fr5.EU_BAR]},
+    'grapes': {'text': 'Sémillon, Sauvignon Blanc, Sauvignon Gris and Muscadelle.', 'src': [t5fr5.CDC_BAR, t5fr5.EU_BAR]},
+    'levels': {'text': 'Barsac AOC (recognised 11 September 1936; EU PDO-FR-A0186): base maximum yield 25 hl/ha (butoir 28 hl/ha), manual selective tries required; Barsac wines may also be declared under Sauternes AOC.', 'src': [t5fr5.CDC_BAR, t5fr5.EU_BAR]},
+    'area': {'text': 'Commune of Barsac on the left bank of the Garonne where the cold Ciron river enters, sitting on a flat, fissured asteriated-limestone plateau topped with thin red clayey-sand soils.', 'src': [t5fr5.CDC_BAR, t5fr5.EU_BAR]},
+    'temp': SWEET_TEMP22, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Barsac wines'), 'age': NO_AGE9('Barsac'),
+    'food': NA('Not available: the checked INAO / eAmbrosia Barsac specifications name no specific dish pairings.'), 'foods': ['dessert'],
+    'try': [{'id': 'fr-sauternes', 'why': 'Neighbouring Bordeaux sweet white appellation sharing the same Ciron microclimate and grapes'}, {'id': 'fr-bonnezeaux', 'why': 'Loire botrytised sweet white appellation made from Chenin Blanc'}, {'id': 'fr-monbazillac', 'why': 'South-West French botrytised Sémillon–Sauvignon–Muscadelle sweet white'}],
+    'producers': NO_TIERS8('Barsac'),
+}
+C['fr-bonnezeaux'] = {
+    'checked': '2026-12-27', 'wine': 'Bonnezeaux (botrytised sweet white Loire)', 'colour': 'Sweet white', 'grape': 'Chenin Blanc',
+    'say': [{'text': 'Bonnezeaux', 'na': 'The checked INAO / eAmbrosia Bonnezeaux specifications give no pronunciation guide.', 'src': [t5fr5.CDC_BON]}],
+    'taste': {'text': 'Per the INAO / eAmbrosia specification: concentrated, unctuous sweet Chenin Blanc with candied-fruit, quince and floral aromatics supported by taut, vivid acidity.', 'src': [t5fr5.CDC_BON, t5fr5.EU_BON]},
+    'style': {'text': 'Late-harvested and botrytised sweet white wines from Chenin Blanc, hand-picked in successive selective passes (tries).', 'src': [t5fr5.CDC_BON, t5fr5.EU_BON]},
+    'grapes': {'text': '100% Chenin Blanc (Pineau de la Loire).', 'src': [t5fr5.CDC_BON, t5fr5.EU_BON]},
+    'levels': {'text': 'Bonnezeaux AOC (recognised 6 November 1951; EU PDO-FR-A0926): maximum yield 25 hl/ha (butoir 30 hl/ha), manual tries required, minimum residual sugar and ageing specified in the cahier des charges.', 'src': [t5fr5.CDC_BON, t5fr5.EU_BON]},
+    'area': {'text': 'Three steep south-west-facing hillside slopes above the Layon valley in Anjou (commune of Bellevigne-en-Layon), on shallow, stony schist and quartz soils.', 'src': [t5fr5.CDC_BON, t5fr5.EU_BON]},
+    'temp': SWEET_TEMP22, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Bonnezeaux wines'), 'age': NO_AGE9('Bonnezeaux'),
+    'food': NA('Not available: the checked INAO / eAmbrosia Bonnezeaux specifications name no specific dish pairings.'), 'foods': ['dessert'],
+    'try': [{'id': 'fr-quarts-de-chaume', 'why': 'Neighbouring Layon Grand Cru sweet Chenin Blanc enclave'}, {'id': 'fr-coteaux-du-layon', 'why': 'The broader Layon valley sweet Chenin Blanc appellation surrounding Bonnezeaux'}, {'id': 'fr-barsac', 'why': 'Bordeaux botrytised sweet white on limestone'}],
+    'producers': NO_TIERS8('Bonnezeaux'),
+}
+C['fr-saint-veran'] = {
+    'checked': '2026-12-27', 'wine': 'Saint-Véran (dry white Mâconnais Burgundy)', 'colour': 'White', 'grape': 'Chardonnay',
+    'say': [{'text': 'Saint-Véran', 'na': 'The checked INAO / eAmbrosia Saint-Véran specifications give no pronunciation guide.', 'src': [t5fr5.CDC_STV]}],
+    'taste': {'text': 'Per the INAO / eAmbrosia specification: dry, golden-tinged Chardonnay with white-fleshed fruit, citrus, white-blossom and hazelnut notes, combining roundness with crisp mineral freshness.', 'src': [t5fr5.CDC_STV, t5fr5.EU_STV]},
+    'style': {'text': 'Dry still white Burgundy made exclusively from Chardonnay in the southern Mâconnais.', 'src': [t5fr5.CDC_STV, t5fr5.EU_STV]},
+    'grapes': {'text': '100% Chardonnay.', 'src': [t5fr5.CDC_STV, t5fr5.EU_STV]},
+    'levels': {'text': 'Saint-Véran AOC (recognised 6 January 1971; EU PDO-FR-A0577): village-level white Burgundy AOC, max yield 64 hl/ha (butoir 70 hl/ha).', 'src': [t5fr5.CDC_STV, t5fr5.EU_STV]},
+    'area': {'text': 'Eight communes in southern Saône-et-Loire about 10 km south-west of Mâcon, flanking Pouilly-Fuissé around the Jurassic limestone escarpments of Solutré and Vergisson.', 'src': [t5fr5.CDC_STV, t5fr5.EU_STV]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Saint-Véran wines'), 'age': NO_AGE9('Saint-Véran'),
+    'food': NA('Not available: the checked INAO / eAmbrosia Saint-Véran specifications name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'fr-pouilly-fuisse', 'why': 'Immediately adjacent Mâconnais Chardonnay appellation on the same limestone escarpments'}, {'id': 'fr-macon', 'why': 'The broader Mâconnais regional appellation for Chardonnay'}, {'id': 'fr-chablis', 'why': 'Northern Burgundy limestone Chardonnay for cooler-climate contrast'}],
+    'producers': NO_TIERS8('Saint-Véran'),
+}
+C['fr-saint-nicolas-de-bourgueil'] = {
+    'checked': '2026-12-27', 'wine': 'Saint-Nicolas-de-Bourgueil (Loire Cabernet Franc red and rosé)', 'colour': 'Red and rosé', 'grape': 'Cabernet Franc',
+    'say': [{'text': 'Saint-Nicolas-de-Bourgueil', 'na': 'The checked INAO / eAmbrosia Saint-Nicolas-de-Bourgueil specifications give no pronunciation guide.', 'src': [t5fr5.CDC_SNB]}],
+    'taste': {'text': 'Per the INAO / eAmbrosia specification: supple, red-berry-scented Cabernet Franc reds (lighter and fruit-forward from sandy gravel terraces, more structured from tuffeau slopes) alongside dry, crisp rosés.', 'src': [t5fr5.CDC_SNB, t5fr5.EU_SNB]},
+    'style': {'text': 'Dry still reds (predominant) and dry rosés driven by Cabernet Franc on the north bank of the Loire.', 'src': [t5fr5.CDC_SNB, t5fr5.EU_SNB]},
+    'grapes': {'text': 'Cabernet Franc (principal, ≥90%) with up to 10% Cabernet Sauvignon permitted.', 'src': [t5fr5.CDC_SNB, t5fr5.EU_SNB]},
+    'levels': {'text': 'Saint-Nicolas-de-Bourgueil AOC (recognised 31 July 1937; EU PDO-FR-A0585): single-commune Touraine red and rosé AOC, max yield 55 hl/ha (butoir 67 hl/ha).', 'src': [t5fr5.CDC_SNB, t5fr5.EU_SNB]},
+    'area': {'text': 'Single commune of Saint-Nicolas-de-Bourgueil in western Touraine on the north bank of the Loire, sheltered by forest to the north, with sandy-gravel alluvial terraces and tuffeau limestone hillsides.', 'src': [t5fr5.CDC_SNB, t5fr5.EU_SNB]},
+    'temp': MIX_TEMP9, 'glass': RED_GLASS, 'decant': NO_DEC9('Saint-Nicolas-de-Bourgueil wines'), 'age': NO_AGE9('Saint-Nicolas-de-Bourgueil'),
+    'food': NA('Not available: the checked INAO / eAmbrosia Saint-Nicolas-de-Bourgueil specifications name no specific dish pairings.'), 'foods': ['poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-bourgueil', 'why': 'Immediate eastern neighbour sharing Cabernet Franc and tuffeau-gravel soils'}, {'id': 'fr-chinon', 'why': 'Across the Loire and Vienne, Loire’s largest Cabernet Franc red appellation'}, {'id': 'fr-saumur-champigny', 'why': 'Upstream Anjou–Saumur Cabernet Franc on tuffeau chalk'}],
+    'producers': NO_TIERS8('Saint-Nicolas-de-Bourgueil'),
+}
+C['fr-saint-peray'] = {
+    'checked': '2026-12-27', 'wine': 'Saint-Péray (Northern Rhône still and sparkling white)', 'colour': 'White and sparkling', 'grape': 'Marsanne, Roussanne',
+    'say': [{'text': 'Saint-Péray', 'na': 'The checked INAO / eAmbrosia Saint-Péray specifications give no pronunciation guide.', 'src': [t5fr5.CDC_STP]}],
+    'taste': {'text': 'Per the INAO / eAmbrosia specification: floral, textured dry whites showing white blossom, ripe stone fruit and almond notes with balanced freshness, alongside fine-bubbled traditional-method sparkling whites.', 'src': [t5fr5.CDC_STP, t5fr5.EU_STP]},
+    'style': {'text': 'White-only Northern Rhône cru producing both dry still whites and bottle-fermented sparkling whites (mousseux).', 'src': [t5fr5.CDC_STP, t5fr5.EU_STP]},
+    'grapes': {'text': 'Marsanne and Roussanne (varietal or blended).', 'src': [t5fr5.CDC_STP, t5fr5.EU_STP]},
+    'levels': {'text': 'Saint-Péray AOC (recognised 8 December 1936; EU PDO-FR-A0398): covers still white and traditional-method sparkling white (minimum 9 months on lees in bottle), max yield 45 hl/ha (butoir 60 hl/ha).', 'src': [t5fr5.CDC_STP, t5fr5.EU_STP]},
+    'area': {'text': 'Two Ardèche communes (Saint-Péray and Toulaud) on the right bank of the Rhône opposite Valence—the southernmost cru of the Northern Rhône, on granite, limestone and colluvial slopes.', 'src': [t5fr5.CDC_STP, t5fr5.EU_STP]},
+    'temp': {'text': 'General guide: 6–8 °C for sparkling Saint-Péray; 10–12 °C for lively still whites and 12–14 °C for fuller barrel-aged whites.', 'general': True, 'src': [BIVB_TEMP]}, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Saint-Péray wines'), 'age': NO_AGE9('Saint-Péray'),
+    'food': NA('Not available: the checked INAO / eAmbrosia Saint-Péray specifications name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'fr-hermitage', 'why': 'Northern Rhône benchmark for age-worthy Marsanne and Roussanne whites'}, {'id': 'fr-saint-joseph', 'why': 'Neighbouring right-bank Northern Rhône appellation producing Marsanne–Roussanne whites'}, {'id': 'fr-crozes-hermitage', 'why': 'Across the Rhône, offering accessible Marsanne–Roussanne dry whites'}],
+    'producers': NO_TIERS8('Saint-Péray'),
+}
+C['fr-clairette-de-die'] = {
+    'checked': '2026-12-27', 'wine': 'Clairette de Die (aromatic ancestral-method sparkling wine)', 'colour': 'Sparkling', 'grape': 'Muscat à Petits Grains, Clairette',
+    'say': [{'text': 'Clairette de Die', 'na': 'The checked INAO / eAmbrosia Clairette de Die specifications give no pronunciation guide.', 'src': [t5fr5.CDC_CDD]}],
+    'taste': {'text': 'Per the 2024 INAO cahier des charges: intensely aromatic, low-alcohol (7–9% actual abv) sweet sparkling wine (~50 g/l residual sugar) with primary citrus, honey, blossom and lychee notes (plus red-berry notes in rosé) and fine natural bubbles.', 'src': [t5fr5.CDC_CDD, t5fr5.EU_CDD]},
+    'style': {'text': 'Aromatic sparkling white and rosé made by the méthode dioise ancestrale—fermentation arrested by cold and completed naturally in bottle with no liqueur de tirage or dosage.', 'src': [t5fr5.CDC_CDD, t5fr5.EU_CDD]},
+    'grapes': {'text': 'Muscat à Petits Grains (Blancs and Rouges) and Clairette (Blanche and Rose), with small amounts of Gamay permitted in rosé.', 'src': [t5fr5.CDC_CDD, t5fr5.EU_CDD]},
+    'levels': {'text': 'Clairette de Die AOC (recognised 1942; EU PDO-FR-A0301; cahier des charges updated 27 February 2024): Methode Dioise Ancestrale requires ≥4 months on lees in bottle and forbids liqueur de tirage and liqueur d’expédition; max yield 55 hl/ha (butoir 70 hl/ha).', 'src': [t5fr5.CDC_CDD, t5fr5.EU_CDD]},
+    'area': {'text': 'Upper Drôme valley south-east of Valence in the southern foothills of the Vercors and Glandasse Alps, with sunny limestone-scree slopes and terraces climbing up to 700 m.', 'src': [t5fr5.CDC_CDD, t5fr5.EU_CDD]},
+    'temp': SPARK_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Clairette de Die wines'), 'age': NO_AGE9('Clairette de Die'),
+    'food': NA('Not available: the checked INAO / eAmbrosia Clairette de Die specifications name no specific dish pairings.'), 'foods': ['dessert'],
+    'try': [{'id': 'it-asti', 'why': 'Piedmont’s aromatic, low-alcohol sweet sparkling Muscat benchmark'}, {'id': 'fr-limoux', 'why': 'Languedoc ancestral-method sparkling appellation (Blanquette méthode ancestrale)'}, {'id': 'fr-saint-peray', 'why': 'Neighbouring Rhône-valley sparkling white appellation to the north-west'}],
+    'producers': NO_TIERS8('Clairette de Die'),
+}
+C['fr-l-etoile'] = {
+    'checked': '2026-12-27', 'wine': 'L’Étoile (Jura white, Vin Jaune and Vin de Paille)', 'colour': 'White and sweet white', 'grape': 'Chardonnay, Savagnin',
+    'say': [{'text': 'L’Étoile', 'na': 'The checked INAO / eAmbrosia L’Étoile specifications give no pronunciation guide.', 'src': [t5fr5.CDC_ETO]}],
+    'taste': {'text': 'Per the INAO / eAmbrosia specification: tense, mineral-driven dry Chardonnay and Savagnin whites (topped-up or sous voile), intensely savoury walnut-and-curry-scented Vin Jaune, and concentrated sweet Vin de Paille.', 'src': [t5fr5.CDC_ETO, t5fr5.EU_ETO]},
+    'style': {'text': 'White-only Jura appellation covering dry whites, oxidative Vin Jaune (aged over six years under flor veil in oak) and dried-grape sweet Vin de Paille.', 'src': [t5fr5.CDC_ETO, t5fr5.EU_ETO]},
+    'grapes': {'text': 'Chardonnay, Savagnin Blanc and Poulsard (used only for white and Vin de Paille); Vin Jaune is 100% Savagnin.', 'src': [t5fr5.CDC_ETO, t5fr5.EU_ETO]},
+    'levels': {'text': 'L’Étoile AOC (recognised 31 July 1937; EU PDO-FR-A0598): dry white (max yield 60 hl/ha, butoir 72 hl/ha), Vin Jaune (100% Savagnin aged in barrel until 15 December of the sixth year after harvest without topping up), and Vin de Paille (air-dried grapes, ≥6 weeks drying, ≥3 years ageing).', 'src': [t5fr5.CDC_ETO, t5fr5.EU_ETO]},
+    'area': {'text': 'Four communes on the western Revermont edge of the Jura mountains, on fossil-rich Jurassic marls studded with star-shaped crinoid (pentacrine) fossils overlooking the Bresse plain.', 'src': [t5fr5.CDC_ETO, t5fr5.EU_ETO]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('L’Étoile wines'), 'age': NO_AGE9('L’Étoile'),
+    'food': NA('Not available: the checked INAO / eAmbrosia L’Étoile specifications name no specific dish pairings.'), 'foods': ['cheese', 'poultry', 'seafood'],
+    'try': [{'id': 'fr-chateau-chalon', 'why': 'Neighbouring Jura enclave dedicated exclusively to Savagnin Vin Jaune'}, {'id': 'fr-arbois', 'why': 'Jura’s largest appellation covering whites, reds, Vin Jaune and Vin de Paille'}, {'id': 'fr-cotes-du-jura', 'why': 'The broader Jura appellation surrounding L’Étoile'}],
+    'producers': NO_TIERS8('L’Étoile'),
+}
+C['fr-canon-fronsac'] = {
+    'checked': '2026-12-27', 'wine': 'Canon Fronsac (Right Bank Bordeaux red)', 'colour': 'Red', 'grape': 'Merlot, Cabernet Franc',
+    'say': [{'text': 'Canon Fronsac', 'na': 'The checked INAO / eAmbrosia Canon Fronsac specifications give no pronunciation guide.', 'src': [t5fr5.CDC_CFR]}],
+    'taste': {'text': 'Per the INAO / eAmbrosia specification: deep-coloured, structured Right Bank reds with ripe dark-berry fruit, spice and firm yet fine-grained limestone tannins built for bottle development.', 'src': [t5fr5.CDC_CFR, t5fr5.EU_CFR]},
+    'style': {'text': 'Dry still Right Bank Bordeaux reds led by Merlot and Cabernet Franc on elevated limestone-clay hillsides.', 'src': [t5fr5.CDC_CFR, t5fr5.EU_CFR]},
+    'grapes': {'text': 'Merlot, Cabernet Franc, Cabernet Sauvignon, Malbec (Cot), Carménère and Petit Verdot.', 'src': [t5fr5.CDC_CFR, t5fr5.EU_CFR]},
+    'levels': {'text': 'Canon Fronsac AOC (recognised 1 July 1939; EU PDO-FR-A0924): red-only Right Bank AOC, max yield 53 hl/ha (butoir 65 hl/ha), elevated ageing required before release.', 'src': [t5fr5.CDC_CFR, t5fr5.EU_CFR]},
+    'area': {'text': 'South-western core of Fronsac across the communes of Fronsac and Saint-Michel-de-Fronsac on the right bank of the Dordogne where the Isle joins it, on an asteriated-limestone plateau and clay-limestone slopes.', 'src': [t5fr5.CDC_CFR, t5fr5.EU_CFR]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Canon Fronsac wines'), 'age': NO_AGE9('Canon Fronsac'),
+    'food': NA('Not available: the checked INAO / eAmbrosia Canon Fronsac specifications name no specific dish pairings.'), 'foods': ['meat', 'cheese'],
+    'try': [{'id': 'fr-fronsac', 'why': 'Surrounding Right Bank appellation sharing clay-limestone hills and Merlot–Cabernet Franc blends'}, {'id': 'fr-saint-emilion', 'why': 'Neighbouring Libournais limestone plateau benchmark across the Isle river'}, {'id': 'fr-pomerol', 'why': 'Immediate eastern Right Bank neighbour dominated by Merlot'}],
+    'producers': NO_TIERS8('Canon Fronsac'),
+}
+C['fr-bellet'] = {
+    'checked': '2026-12-27', 'wine': 'Bellet (Nice coastal hillside white, rosé and red)', 'colour': 'White, rosé and red', 'grape': 'Rolle, Folle Noire, Braquet',
+    'say': [{'text': 'Bellet', 'na': 'The checked INAO / eAmbrosia Bellet specifications give no pronunciation guide.', 'src': [t5fr5.CDC_BEL]}],
+    'taste': {'text': 'Per the INAO / eAmbrosia specification: aromatic, crisp Rolle whites; floral, delicate Braquet-driven rosés; and structured, spice-and-dark-fruit reds from Folle Noire aged in barrel.', 'src': [t5fr5.CDC_BEL, t5fr5.EU_BEL]},
+    'style': {'text': 'Small-production Mediterranean hillside whites, rosés and barrel-aged reds made inside the commune of Nice from indigenous Niçois varieties.', 'src': [t5fr5.CDC_BEL, t5fr5.EU_BEL]},
+    'grapes': {'text': 'Whites: Rolle (Vermentino, principal) with Chardonnay and minor local whites (Blanqueiron, Bourboulenc, Clairette, Mayorquin). Reds and rosés: Folle Noire (Fuella Nera) and Braquet (principals), with Grenache and Cinsault as accessories.', 'src': [t5fr5.CDC_BEL, t5fr5.EU_BEL]},
+    'levels': {'text': 'Bellet / Vin de Bellet AOC (recognised 11 November 1941; EU PDO-FR-A0663): still white, rosé and red only; base maximum yield 40 hl/ha (butoir 44 hl/ha), hand harvest in ≤50 kg crates required.', 'src': [t5fr5.CDC_BEL, t5fr5.EU_BEL]},
+    'area': {'text': 'Hillside terraces at 200–400 m on the left bank of the Var river entirely within the commune of Nice (Alpes-Maritimes), on Pliocene puddingstone pebbles (galets roulés) and sand cooled by sea and Alpine valley breezes.', 'src': [t5fr5.CDC_BEL, t5fr5.EU_BEL]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Bellet wines'), 'age': NO_AGE9('Bellet'),
+    'food': NA('Not available: the checked INAO / eAmbrosia Bellet specifications name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'veg'],
+    'try': [{'id': 'fr-palette', 'why': 'Fellow tiny historic Provence enclave preserving rare local grapes on limestone'}, {'id': 'fr-cassis', 'why': 'Coastal Provence white-focused appellation on limestone cliffs'}, {'id': 'fr-bandol', 'why': 'Coastal Mediterranean terraced appellation west along the Provençal shore'}],
+    'producers': NO_TIERS8('Bellet'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
