@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['27 December 2026', '10.247', ['Group 52 curated Alsace Grand Cru I guides — 17 single-vineyard AOCs (877 curated total — Ninth List France 132, 5/7).']],
   ['27 December 2026', '10.246', ['Group 51 curated French Aveyron, Languedoc-Roussillon, Muscats, Provence & Corsica guides (860 curated total — Ninth List France 132, 4/7).']],
   ['27 December 2026', '10.245', ['Group 50 curated French Bordeaux, Charentes & South-West guides (842 curated total — Ninth List France 132, 3/7).']],
   ['27 December 2026', '10.244', ['Group 49 curated French Loire Valley & Centre guides including 3 Muscadet Sèvre et Maine crus (821 curated total — Ninth List France 132, 2/7).']],
