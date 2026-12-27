@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A1313",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2011,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Cagliari DOC (DM 30.11.2011) (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Consolidated as Cagliari DOC in 2011 uniting historic southern Sardinian varietal DOCs (MASAF)"
   },
   "governing_body": null,
   "eu_protection_date": "2011-12-21",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -213,13 +220,38 @@
      "Malvasia"
     ],
     "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-21; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Cagliari DOC covers the Campidano plain and coastal hills around Sardinia’s capital, consolidated in 2011 from historic single-variety appellations (Malvasia, Monica and Moscato di Cagliari) alongside Vermentino. It ranges from dry, salty Vermentino and soft Monica reds to golden, aromatic dessert Malvasia and Moscato.",
+  "key_dates": [
+   {
+    "year": 2011,
+    "event": "Cagliari DOC consolidated by Ministerial Decree (PDO-IT-A1313)"
+   },
+   {
+    "year": 2011,
+    "event": "EU Protected Designation of Origin protection recorded (21 December 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Cagliari DOC (DM 30.11.2011) (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Cagliari (PDO-IT-A1313, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

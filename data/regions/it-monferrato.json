@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A1210",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1994,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Monferrato DOC (DM 22.11.1994) (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised as Monferrato DOC by DM 22 November 1994 (MASAF disciplinare)"
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -281,13 +288,38 @@
      "Riesling Italico"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Monferrato covers the rolling marl and limestone hills of Asti and Alessandria in eastern Piedmont, created in 1994 to unite traditional local varieties—Barbera, Dolcetto, Freisa, Grignolino, Cortese and Nebbiolo—with regional red, white and Chiaretto blends.",
+  "key_dates": [
+   {
+    "year": 1994,
+    "event": "Monferrato DOC recognised by DM 22 November 1994"
+   },
+   {
+    "year": 1996,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-IT-A1210)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Monferrato DOC (DM 22.11.1994) (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Monferrato (PDO-IT-A1210, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

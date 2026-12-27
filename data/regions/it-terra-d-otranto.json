@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0572",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2011,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Terra d’Otranto DOC (DM 04.10.2011) (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised as Terra d’Otranto DOC by DM 4 October 2011 (MASAF disciplinare)"
   },
   "governing_body": null,
   "eu_protection_date": "2011-12-13",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -227,13 +234,38 @@
      "Terra d’Otranto Malvasia nera: Malvasia nera"
     ],
     "why": "The specification names them for that wine, but each fits no single variety in VIVC."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-13; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Terra d’Otranto covers the sun-baked limestone peninsula of Salento across Lecce, Brindisi and Taranto provinces in southern Puglia. Recognised in 2011, it brings together Negroamaro, Primitivo and Malvasia Nera reds and rosés with Fiano, Verdeca and Chardonnay whites.",
+  "key_dates": [
+   {
+    "year": 2011,
+    "event": "Terra d’Otranto DOC recognised by DM 4 October 2011"
+   },
+   {
+    "year": 2011,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-IT-A0572)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Terra d’Otranto DOC (DM 04.10.2011) (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Terra d’Otranto (PDO-IT-A0572, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

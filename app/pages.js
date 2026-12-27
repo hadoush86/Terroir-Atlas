@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['27 December 2026', '10.232', ['Group 37 curated Italian guides (599 curated total — Seventh List 2/6): Piemonte, Monferrato, delle Venezie, Valdadige, Garda, Venezia, Friuli, Riviera Ligure di Ponente, Vin Santo del Chianti, Colli dell’Etruria Centrale, Rosso Piceno, Roma, Cerveteri, Molise, Terra d’Otranto, Matera, Terre di Cosenza and Cagliari.']],
   ['27 December 2026', '10.231', ['Group 36 curated French guides (581 curated total — Seventh List 1/6): Coteaux bourguignons, Coteaux champenois, Côtes de Bordeaux, Blaye, Côtes de Bergerac, Floc de Gascogne, Béarn, Gros Plant du Pays nantais, Muscadet Côtes de Grandlieu, Fiefs Vendéens, Mâcon, Macvin du Jura, Moselle, Côtes d’Auvergne, Luberon, Coteaux d’Aix-en-Provence, Coteaux Varois en Provence and Côtes du Roussillon.']],
   ['27 December 2026', '10.230', ['Group 35 curated Southern Hemisphere guides (563 curated total — Sixth List complete): Gippsland, Granite Belt, Bannockburn, Cape Point, Ceres Plateau, Peumo, Valle de Osorno, Cachi and Vinhos de Altitude de Santa Catarina.']],
   ['27 December 2026', '10.229', ['Group 34 curated North American AVA guides (554 curated total): West Sonoma Coast, Coombsville, Happy Canyon of Santa Barbara, Arroyo Grande Valley, Van Duzer Corridor, Snake River Valley, Texas High Plains, Seneca Lake and Leelanau Peninsula.']],

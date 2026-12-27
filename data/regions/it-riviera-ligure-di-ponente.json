@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0357",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1988,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Riviera Ligure di Ponente DOC (DPR 31.03.1988) (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised as Riviera Ligure di Ponente DOC by DPR 31 March 1988 (MASAF disciplinare)"
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -222,10 +229,6 @@
      "Riviera Ligure di Ponente Sottozona Taggia Moscatello passito: Moscatello"
     ],
     "why": "The specification names them for that wine, but each fits no single variety in VIVC."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [
@@ -239,5 +242,34 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Riviera Ligure di Ponente runs along the terraced coastal hillsides of western Liguria across Imperia, Savona and western Genoa. Recognised in 1988, it is the core home of Ligurian Pigato and coastal Vermentino whites alongside Rossese and Granaccia reds.",
+  "key_dates": [
+   {
+    "year": 1988,
+    "event": "Riviera Ligure di Ponente DOC recognised by DPR 31 March 1988"
+   },
+   {
+    "year": 1996,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-IT-A0357)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Riviera Ligure di Ponente DOC (DPR 31.03.1988) (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Riviera Ligure di Ponente (PDO-IT-A0357, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

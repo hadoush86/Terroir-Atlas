@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0627",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2011,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Terre di Cosenza DOC (DM 18.10.2011) (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised as Terre di Cosenza DOC by DM 18 October 2011 consolidating seven local DOCs (MASAF)"
   },
   "governing_body": null,
   "eu_protection_date": "2011-12-14",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -292,13 +299,38 @@
      "Terre di Cosenza Greco bianco: Greco bianco"
     ],
     "why": "The specification names them for that wine, but each fits no single variety in VIVC."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-14; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Terre di Cosenza was created in 2011 to unify seven historic northern Calabrian appellations—including Donnici, Pollino, San Vito di Luzzi and Verbicaro—as subzones across the province of Cosenza. It showcases indigenous Magliocco Dolce and Greco Bianco from mountain slopes between the Tyrrhenian and Ionian seas.",
+  "key_dates": [
+   {
+    "year": 2011,
+    "event": "Terre di Cosenza DOC recognised by DM 18 October 2011"
+   },
+   {
+    "year": 2011,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-IT-A0627)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Terre di Cosenza DOC (DM 18.10.2011) (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Terre di Cosenza (PDO-IT-A0627, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
