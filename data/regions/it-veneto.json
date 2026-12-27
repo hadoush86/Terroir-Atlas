@@ -33,10 +33,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -473,5 +473,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Veneto is the region-wide Veneto IGT spanning all seven provinces of the Veneto region (EU PGI-IT-A0521). It covers still, frizzante, novello, passito and single- or dual-variety whites, reds and rosés.",
+  "key_dates": [
+   {
+    "year": "EU PGI",
+    "event": "Italian IGT registered on EU eAmbrosia (PGI-IT-A0521)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Veneto (PGI-IT-A0521, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
