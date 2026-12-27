@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Seneca Lake encircles the deepest and largest of New York’s glacial Finger Lakes, whose immense thermal mass moderates winter freezes and extends the autumn growing season on shale-rich glacial till slopes. Established on 2 September 2003 (27 CFR § 9.128) within the Finger Lakes AVA, it anchors dry and off-dry Riesling, Cabernet Franc and Chardonnay.",
+  "key_dates": [
+   {
+    "year": 2003,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.128, effective 2 September 2003)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.128",
+    "title": "27 CFR § 9.128 Seneca Lake",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -8797,6 +8797,126 @@ C['jp-shan-xing'] = {
     'producers': NO_TIERS8('Yamagata GI'),
 }
 
+import t6_na6 as t6na6
+
+C['us-west-sonoma-coast'] = {
+    'checked': '2026-12-27', 'wine': 'West Sonoma Coast (coastal-ridge Pinot Noir, Chardonnay and Syrah)', 'colour': 'Red and white', 'grape': 'Pinot Noir, Chardonnay, Syrah',
+    'say': [{'text': 'West Sonoma Coast', 'na': 'The checked TTB / eCFR 27 CFR § 9.283 rule gives no pronunciation guide.', 'src': [t6na6.ECFR_WSC]}],
+    'taste': {'text': 'Bright-acid, coastal-wind Pinot Noir with red berry, forest floor and savoury spice; taut, saline Chardonnay; and peppery cool-climate Syrah shaped by Pacific fog and marine ridges.', 'general': True, 'src': [t6na6.ECFR_WSC, t6na6.TTB_LIST]},
+    'style': {'text': 'Cool maritime dry Pinot Noir, crisp coastal Chardonnay and savoury cool-climate Syrah.', 'general': True, 'src': [t6na6.ECFR_WSC, t6na6.TTB_LIST]},
+    'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Pinot Noir, Chardonnay and Syrah.', 'src': [t6na6.ECFR_425, t6na6.ECFR_WSC]},
+    'levels': {'text': 'West Sonoma Coast AVA (27 CFR § 9.283, effective 23 May 2022): nested within Sonoma Coast and North Coast AVAs and containing Fort Ross-Seaview; ≥85% grapes grown in the AVA.', 'src': [t6na6.ECFR_WSC, t6na6.ECFR_425]},
+    'area': {'text': 'Steep coastal ridges directly facing the Pacific Ocean across western Sonoma County (California) on fractured sandstone and shale soils.', 'src': [t6na6.ECFR_WSC]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('West Sonoma Coast wines'), 'age': NO_AGE9('West Sonoma Coast'),
+    'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.283 rule names no specific dish pairings.'), 'foods': ['poultry', 'seafood', 'pork', 'cheese'],
+    'try': [{'id': 'us-fort-ross-seaview', 'why': 'High-ridge Pacific AVA nested inside West Sonoma Coast'}, {'id': 'us-sonoma-coast', 'why': 'Parent coastal Sonoma AVA spanning a broader marine corridor'}, {'id': 'us-petaluma-gap', 'why': 'Wind-funnelled Sonoma AVA immediately to the south'}],
+    'producers': NO_TIERS8('West Sonoma Coast'),
+}
+C['us-coombsville'] = {
+    'checked': '2026-12-27', 'wine': 'Coombsville (cool southern Napa volcanic-caldera Cabernet Sauvignon)', 'colour': 'Red and white', 'grape': 'Cabernet Sauvignon, Merlot, Chardonnay',
+    'say': [{'text': 'Coombsville', 'na': 'The checked TTB / eCFR 27 CFR § 9.223 rule gives no pronunciation guide.', 'src': [t6na6.ECFR_CMB]}],
+    'taste': {'text': 'Fresh, finely structured Napa Cabernet Sauvignon and Merlot with dark-fruit purity, volcanic-ash minerality and softer tannins than hotter northern Napa sub-AVAs, plus crisp Chardonnay.', 'general': True, 'src': [t6na6.ECFR_CMB, t6na6.TTB_LIST]},
+    'style': {'text': 'Cool-bay-moderated full-bodied dry Bordeaux-variety reds and bright-acid Chardonnay.', 'general': True, 'src': [t6na6.ECFR_CMB, t6na6.TTB_LIST]},
+    'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Merlot, Cabernet Franc, Syrah and Chardonnay.', 'src': [t6na6.ECFR_425, t6na6.ECFR_CMB]},
+    'levels': {'text': 'Coombsville AVA (27 CFR § 9.223): nested within Napa Valley and North Coast AVAs; ≥85% grapes grown in the AVA.', 'src': [t6na6.ECFR_CMB, t6na6.ECFR_425]},
+    'area': {'text': 'Cupped volcanic caldera east of the city of Napa at the cool southern end of Napa Valley (California) on volcanic ash and alluvial gravel.', 'src': [t6na6.ECFR_CMB]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Coombsville wines'), 'age': NO_AGE9('Coombsville'),
+    'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.223 rule names no specific dish pairings.'), 'foods': ['meat', 'cheese'],
+    'try': [{'id': 'us-oak-knoll-district-of-napa-valley', 'why': 'Neighbouring cool southern Napa Valley floor AVA immediately to the north-west'}, {'id': 'us-atlas-peak', 'why': 'Higher-elevation volcanic Vaca Range AVA immediately north of Coombsville'}, {'id': 'us-los-carneros', 'why': 'Coolest San Pablo Bay-facing Napa/Sonoma neighbour to the south-west'}],
+    'producers': NO_TIERS8('Coombsville'),
+}
+C['us-happy-canyon-of-santa-barbara'] = {
+    'checked': '2026-12-27', 'wine': 'Happy Canyon of Santa Barbara (warm eastern Santa Ynez Bordeaux reds)', 'colour': 'Red and white', 'grape': 'Cabernet Sauvignon, Sauvignon Blanc, Cabernet Franc',
+    'say': [{'text': 'Happy Canyon of Santa Barbara', 'na': 'The checked TTB / eCFR 27 CFR § 9.217 rule gives no pronunciation guide.', 'src': [t6na6.ECFR_HCS]}],
+    'taste': {'text': 'Ripe, full-bodied Cabernet Sauvignon, Cabernet Franc and Merlot with dark plum, cassis and herbal structure, alongside crisp, tropical-citrus Sauvignon Blanc from warm inland hills.', 'general': True, 'src': [t6na6.ECFR_HCS, t6na6.TTB_LIST]},
+    'style': {'text': 'Warm inland Santa Barbara dry Bordeaux-variety reds and aromatic dry Sauvignon Blanc.', 'general': True, 'src': [t6na6.ECFR_HCS, t6na6.TTB_LIST]},
+    'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Sauvignon Blanc, Cabernet Franc, Merlot and Petit Verdot.', 'src': [t6na6.ECFR_425, t6na6.ECFR_HCS]},
+    'levels': {'text': 'Happy Canyon of Santa Barbara AVA (27 CFR § 9.217, effective 9 November 2009): nested within Santa Ynez Valley and Central Coast AVAs; ≥85% grapes grown in the AVA.', 'src': [t6na6.ECFR_HCS, t6na6.ECFR_425]},
+    'area': {'text': 'Warm eastern end of the Santa Ynez Valley in Santa Barbara County (California) on clay-loam and magnesium-rich serpentine soils.', 'src': [t6na6.ECFR_HCS]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Happy Canyon of Santa Barbara wines'), 'age': NO_AGE9('Happy Canyon of Santa Barbara'),
+    'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.217 rule names no specific dish pairings.'), 'foods': ['meat', 'poultry', 'cheese'],
+    'try': [{'id': 'us-ballard-canyon', 'why': 'Cooler mid-Santa Ynez Valley neighbour focused on Syrah'}, {'id': 'us-sta-rita-hills', 'why': 'Cold Pacific-facing western Santa Ynez AVA for Pinot Noir and Chardonnay'}, {'id': 'us-santa-ynez-valley', 'why': 'Parent transverse-valley AVA spanning cool coast to warm inland'}],
+    'producers': NO_TIERS8('Happy Canyon of Santa Barbara'),
+}
+C['us-arroyo-grande-valley'] = {
+    'checked': '2026-12-27', 'wine': 'Arroyo Grande Valley (Central Coast Pinot Noir, Chardonnay and Syrah)', 'colour': 'Red and white', 'grape': 'Pinot Noir, Chardonnay, Syrah',
+    'say': [{'text': 'Arroyo Grande Valley', 'na': 'The checked TTB / eCFR 27 CFR § 9.129 rule gives no pronunciation guide.', 'src': [t6na6.ECFR_AGV]}],
+    'taste': {'text': 'Bright-acid, coastal-influenced Pinot Noir and textured Chardonnay from the cooler western valley, shifting to peppery Syrah and ripe Zinfandel on warmer inland eastern slopes.', 'general': True, 'src': [t6na6.ECFR_AGV, t6na6.TTB_LIST]},
+    'style': {'text': 'Dry coastal-to-inland Central Coast Pinot Noir, Chardonnay, Syrah and sparkling wines.', 'general': True, 'src': [t6na6.ECFR_AGV, t6na6.TTB_LIST]},
+    'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Pinot Noir, Chardonnay, Syrah and Zinfandel.', 'src': [t6na6.ECFR_425, t6na6.ECFR_AGV]},
+    'levels': {'text': 'Arroyo Grande Valley AVA (27 CFR § 9.129, effective 5 February 1990): nested within Central Coast AVA; ≥85% grapes grown in the AVA.', 'src': [t6na6.ECFR_AGV, t6na6.ECFR_425]},
+    'area': {'text': 'Sixteen-mile coastal valley running inland from the Pacific in southern San Luis Obispo County (California) on marine sedimentary and alluvial soils.', 'src': [t6na6.ECFR_AGV]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Arroyo Grande Valley wines'), 'age': NO_AGE9('Arroyo Grande Valley'),
+    'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.129 rule names no specific dish pairings.'), 'foods': ['poultry', 'seafood', 'pork', 'meat'],
+    'try': [{'id': 'us-edna-valley', 'why': 'Immediate northern coastal San Luis Obispo neighbour'}, {'id': 'us-santa-maria-valley', 'why': 'Cool marine Central Coast neighbour immediately to the south'}, {'id': 'us-paso-robles', 'why': 'Warmer inland San Luis Obispo neighbour north-east over the Santa Lucia Range'}],
+    'producers': NO_TIERS8('Arroyo Grande Valley'),
+}
+C['us-van-duzer-corridor'] = {
+    'checked': '2026-12-27', 'wine': 'Van Duzer Corridor (wind-swept Willamette Pinot Noir and Chardonnay)', 'colour': 'Red and white', 'grape': 'Pinot Noir, Chardonnay, Pinot Gris',
+    'say': [{'text': 'Van Duzer Corridor', 'na': 'The checked TTB / eCFR 27 CFR § 9.265 rule gives no pronunciation guide.', 'src': [t6na6.ECFR_VDC]}],
+    'taste': {'text': 'Dark-fruited, firmer-tannin Willamette Valley Pinot Noir from wind-thickened grape skins alongside taut, bright-acid Chardonnay and Pinot Gris shaped by persistent afternoon Pacific breezes.', 'general': True, 'src': [t6na6.ECFR_VDC, t6na6.TTB_LIST]},
+    'style': {'text': 'Cool wind-cooled dry Willamette Valley Pinot Noir, Chardonnay and crisp Pinot Gris.', 'general': True, 'src': [t6na6.ECFR_VDC, t6na6.TTB_LIST]},
+    'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Pinot Noir, Chardonnay and Pinot Gris.', 'src': [t6na6.ECFR_425, t6na6.ECFR_VDC]},
+    'levels': {'text': 'Van Duzer Corridor AVA (27 CFR § 9.265, effective 14 December 2018): nested within Willamette Valley AVA; ≥85% grapes grown in the AVA.', 'src': [t6na6.ECFR_VDC, t6na6.ECFR_425]},
+    'area': {'text': 'Low rolling marine-sedimentary hills in Polk and Yamhill counties (Oregon) directly at the eastern mouth of the Coast Range wind gap.', 'src': [t6na6.ECFR_VDC]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Van Duzer Corridor wines'), 'age': NO_AGE9('Van Duzer Corridor'),
+    'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.265 rule names no specific dish pairings.'), 'foods': ['poultry', 'seafood', 'pork', 'cheese'],
+    'try': [{'id': 'us-eola-amity-hills', 'why': 'Immediate eastern Willamette neighbour also cooled by Van Duzer winds'}, {'id': 'us-mcminnville', 'why': 'Neighbouring western Willamette Coast Range foothill AVA to the north'}, {'id': 'us-dundee-hills', 'why': 'Red-volcanic-soil Willamette benchmark AVA to the north-east'}],
+    'producers': NO_TIERS8('Van Duzer Corridor'),
+}
+C['us-snake-river-valley'] = {
+    'checked': '2026-12-27', 'wine': 'Snake River Valley (high-desert Idaho/Oregon Riesling and Syrah)', 'colour': 'White and red', 'grape': 'Riesling, Syrah, Cabernet Sauvignon',
+    'say': [{'text': 'Snake River Valley', 'na': 'The checked TTB / eCFR 27 CFR § 9.208 rule gives no pronunciation guide.', 'src': [t6na6.ECFR_SRV]}],
+    'taste': {'text': 'Bright-acid, orchard-fruit Riesling and Chardonnay alongside ripe, savoury Syrah and structured Cabernet Sauvignon shaped by high-desert sunshine and cool mountain nights.', 'general': True, 'src': [t6na6.ECFR_SRV, t6na6.TTB_LIST]},
+    'style': {'text': 'High-elevation continental dry and off-dry whites and medium-to-full-bodied dry reds.', 'general': True, 'src': [t6na6.ECFR_SRV, t6na6.TTB_LIST]},
+    'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Riesling, Chardonnay, Syrah, Cabernet Sauvignon, Merlot and Tempranillo.', 'src': [t6na6.ECFR_425, t6na6.ECFR_SRV]},
+    'levels': {'text': 'Snake River Valley AVA (27 CFR § 9.208, effective 9 April 2007): cross-state AVA spanning south-western Idaho and eastern Oregon; ≥85% grapes grown in the AVA.', 'src': [t6na6.ECFR_SRV, t6na6.ECFR_425]},
+    'area': {'text': 'Ancient Lake Idaho sediments, wind-blown loess and basalt benches at 2,200–3,000 feet elevation along the Snake River plain in Idaho and eastern Oregon.', 'src': [t6na6.ECFR_SRV]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Snake River Valley wines'), 'age': NO_AGE9('Snake River Valley'),
+    'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.208 rule names no specific dish pairings.'), 'foods': ['meat', 'poultry', 'pork', 'cheese'],
+    'try': [{'id': 'us-eagle-foothills', 'why': 'Nested Idaho sub-AVA on granitic-sand foothills inside Snake River Valley'}, {'id': 'us-walla-walla-valley', 'why': 'Pacific Northwest neighbour to the north-west spanning Washington and Oregon'}, {'id': 'us-columbia-valley', 'why': 'Larger high-desert basalt-and-loess AVA to the north-west in Washington'}],
+    'producers': NO_TIERS8('Snake River Valley'),
+}
+C['us-texas-high-plains'] = {
+    'checked': '2026-12-27', 'wine': 'Texas High Plains (high-plateau Tempranillo, Rhône reds and Viognier)', 'colour': 'Red, white and rosé', 'grape': 'Tempranillo, Mourvèdre, Viognier',
+    'say': [{'text': 'Texas High Plains', 'na': 'The checked TTB / eCFR 27 CFR § 9.144 rule gives no pronunciation guide.', 'src': [t6na6.ECFR_THP]}],
+    'taste': {'text': 'Sun-ripened, savoury Tempranillo, Mourvèdre and Sangiovese reds tempered by cool high-plateau nights, alongside aromatic dry Viognier, Roussanne and crisp rosés.', 'general': True, 'src': [t6na6.ECFR_THP, t6na6.TTB_LIST]},
+    'style': {'text': 'Warm semi-arid high-altitude dry Mediterranean-variety reds, aromatic whites and dry rosés.', 'general': True, 'src': [t6na6.ECFR_THP, t6na6.TTB_LIST]},
+    'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Tempranillo, Mourvèdre, Sangiovese, Cabernet Sauvignon, Viognier and Roussanne.', 'src': [t6na6.ECFR_425, t6na6.ECFR_THP]},
+    'levels': {'text': 'Texas High Plains AVA (27 CFR § 9.144, effective 2 March 1993): ≥85% grapes grown in the AVA.', 'src': [t6na6.ECFR_THP, t6na6.ECFR_425]},
+    'area': {'text': 'Semi-arid Llano Estacado plateau around Lubbock in north-western Texas at 3,000–4,000 feet elevation on sandy-loam soils over caliche.', 'src': [t6na6.ECFR_THP]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Texas High Plains wines'), 'age': NO_AGE9('Texas High Plains'),
+    'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.144 rule names no specific dish pairings.'), 'foods': ['meat', 'pork', 'poultry', 'cheese'],
+    'try': [{'id': 'us-texas-hill-country', 'why': 'Central Texas limestone-hill AVA to the south-east'}, {'id': 'us-middle-rio-grande-valley', 'why': 'High-desert New Mexico neighbour to the west'}, {'id': 'us-snake-river-valley', 'why': 'Fellow high-elevation continental US AVA'}],
+    'producers': NO_TIERS8('Texas High Plains'),
+}
+C['us-seneca-lake'] = {
+    'checked': '2026-12-27', 'wine': 'Seneca Lake (Finger Lakes crisp Riesling and cool-climate Cabernet Franc)', 'colour': 'White, red and sparkling', 'grape': 'Riesling, Cabernet Franc, Chardonnay',
+    'say': [{'text': 'Seneca Lake', 'na': 'The checked TTB / eCFR 27 CFR § 9.128 rule gives no pronunciation guide.', 'src': [t6na6.ECFR_SEN]}],
+    'taste': {'text': 'Racy, mineral dry and off-dry Riesling with lime, green apple and wet-shale lift, crisp traditional-method sparkling wines, and savoury, bright-berry cool-climate Cabernet Franc.', 'general': True, 'src': [t6na6.ECFR_SEN, t6na6.TTB_LIST]},
+    'style': {'text': 'Cool glacial-lake dry and off-dry Riesling, crisp Chardonnay, sparkling wines and light-to-medium Cabernet Franc.', 'general': True, 'src': [t6na6.ECFR_SEN, t6na6.TTB_LIST]},
+    'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Riesling, Cabernet Franc, Chardonnay, Gewürztraminer and Pinot Noir.', 'src': [t6na6.ECFR_425, t6na6.ECFR_SEN]},
+    'levels': {'text': 'Seneca Lake AVA (27 CFR § 9.128, effective 2 September 2003): nested within Finger Lakes AVA; ≥85% grapes grown in the AVA.', 'src': [t6na6.ECFR_SEN, t6na6.ECFR_425]},
+    'area': {'text': 'Shale-rich glacial-till slopes surrounding deep, lake-moderated Seneca Lake in upstate New York’s Finger Lakes.', 'src': [t6na6.ECFR_SEN]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Seneca Lake wines'), 'age': NO_AGE9('Seneca Lake'),
+    'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.128 rule names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'pork', 'cheese'],
+    'try': [{'id': 'us-cayuga-lake', 'why': 'Neighbouring Finger Lakes sub-AVA immediately to the east'}, {'id': 'us-finger-lakes', 'why': 'Parent upstate New York glacial-lake AVA'}, {'id': 'ca-niagara-peninsula', 'why': 'Cross-border Lake Ontario cool-climate Riesling and Cabernet Franc benchmark'}],
+    'producers': NO_TIERS8('Seneca Lake'),
+}
+C['us-leelanau-peninsula'] = {
+    'checked': '2026-12-27', 'wine': 'Leelanau Peninsula (45th-parallel Lake Michigan Riesling and Pinot Gris)', 'colour': 'White, red and sparkling', 'grape': 'Riesling, Pinot Gris, Cabernet Franc',
+    'say': [{'text': 'Leelanau Peninsula', 'na': 'The checked TTB / eCFR 27 CFR § 9.40 rule gives no pronunciation guide.', 'src': [t6na6.ECFR_LEE]}],
+    'taste': {'text': 'Crisp, aromatic cool-climate Riesling, Pinot Gris and Pinot Blanc with orchard-fruit purity and brisk acidity, alongside light-bodied Cabernet Franc, Pinot Noir and traditional-method sparkling wines.', 'general': True, 'src': [t6na6.ECFR_LEE, t6na6.TTB_LIST]},
+    'style': {'text': 'Lake-effect cool-climate dry and off-dry aromatic whites, crisp sparkling wines and light reds.', 'general': True, 'src': [t6na6.ECFR_LEE, t6na6.TTB_LIST]},
+    'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Riesling, Pinot Gris, Pinot Blanc, Chardonnay, Pinot Noir and Cabernet Franc.', 'src': [t6na6.ECFR_425, t6na6.ECFR_LEE]},
+    'levels': {'text': 'Leelanau Peninsula AVA (27 CFR § 9.40, effective 15 March 1982): ≥85% grapes grown in the AVA.', 'src': [t6na6.ECFR_LEE, t6na6.ECFR_425]},
+    'area': {'text': 'Sandy glacial-moraine peninsula extending into Lake Michigan along the 45th parallel in north-western Michigan.', 'src': [t6na6.ECFR_LEE]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Leelanau Peninsula wines'), 'age': NO_AGE9('Leelanau Peninsula'),
+    'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.40 rule names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'us-old-mission-peninsula', 'why': 'Adjacent northern Michigan Grand Traverse Bay peninsula AVA'}, {'id': 'us-lake-michigan-shore', 'why': 'Southern Michigan lake-effect AVA along Lake Michigan'}, {'id': 'us-seneca-lake', 'why': 'Fellow Great Lakes-belt cool-climate Riesling AVA in New York'}],
+    'producers': NO_TIERS8('Leelanau Peninsula'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))

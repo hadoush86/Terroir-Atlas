@@ -65,8 +65,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -144,5 +144,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "West Sonoma Coast spans 141,846 acres of steep coastal ridges directly facing the Pacific Ocean in western Sonoma County, California, nested within Sonoma Coast and North Coast AVAs and encompassing Fort Ross-Seaview. Established on 23 May 2022 (27 CFR § 9.283), its marine fog, cool coastal winds and fractured sandstone-shale soils define cool-climate Pinot Noir, Chardonnay and Syrah.",
+  "key_dates": [
+   {
+    "year": 2022,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.283, effective 23 May 2022)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.283",
+    "title": "27 CFR § 9.283 West Sonoma Coast",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

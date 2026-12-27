@@ -975,3 +975,4 @@ Terrain progress: stopped at 559 tiles, 12:05 UTC (ta-v8-5). Session part 3 ende
 - **ta-v10-226** (27 Dec 2026): Sixth list, Group 31 (Iberia 9) — Cangas, Sierra de Salamanca, Pla de Bages, Cebreros, La Palma, Óbidos, Alenquer, Lafões, Graciosa (527 curated).
 - **ta-v10-227** (27 Dec 2026): Sixth list, Group 32 (Central & Eastern Europe 9) — Ruster Ausbruch DAC, Genève AOC, Sopron, Etyek-Buda, Bela krajina, Hrvatsko Podunavlje, Mikulovská, Nitrianska, Murfatlar (536 curated).
 - **ta-v10-228** (27 Dec 2026): Sixth list, Group 33 (Mediterranean, Caucasus, N. Europe & Asia 9) — Amyntaio, Dafnes, Pitsilia, Gozo, Manavi, Valul lui Traian, Dolinata na Struma, Darnibole, Yamagata GI (545 curated).
+- **ta-v10-229** (27 Dec 2026): Sixth list, Group 34 (North America 9) — West Sonoma Coast, Coombsville, Happy Canyon of Santa Barbara, Arroyo Grande Valley, Van Duzer Corridor, Snake River Valley, Texas High Plains, Seneca Lake, Leelanau Peninsula (554 curated).

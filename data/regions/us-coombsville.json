@@ -66,8 +66,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -145,5 +145,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Coombsville occupies a horseshoe-shaped volcanic caldera east of the town of Napa at the cool southern end of Napa Valley, where San Pablo Bay breezes moderate afternoon heat over deep volcanic ash and alluvial gravel soils. Established under 27 CFR § 9.223 within Napa Valley and North Coast AVAs, it is noted for structured, fresh-acid Cabernet Sauvignon and Merlot.",
+  "key_dates": [
+   {
+    "year": 2012,
+    "event": "Codified as Coombsville American Viticultural Area under 27 CFR § 9.223 (TTB T.D. TTB-100)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.223",
+    "title": "27 CFR § 9.223 Coombsville",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
