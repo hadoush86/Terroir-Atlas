@@ -7956,6 +7956,125 @@ C['dk-dons'] = {
     'producers': NO_TIERS8('Dons'),
 }
 
+import t5_na5 as t5na5
+C['us-diamond-mountain-district'] = {
+    'checked': '2026-12-27', 'wine': 'Diamond Mountain District (northern Napa hillside Cabernet Sauvignon)', 'colour': 'Red and white', 'grape': 'Cabernet Sauvignon, Cabernet Franc, Merlot',
+    'say': [{'text': 'Diamond Mountain District', 'na': 'The checked TTB / eCFR 27 CFR § 9.166 rule gives no pronunciation guide.', 'src': [t5na5.ECFR_DMD]}],
+    'taste': {'text': 'Structured, firm-tannin hillside Cabernet Sauvignon and Bordeaux-variety reds with dark cassis, graphite and volcanic-tuff minerality, shaped by cooler mountain daytime temperatures than the Napa Valley floor.', 'general': True, 'src': [t5na5.ECFR_DMD, t5na5.TTB_LIST]},
+    'style': {'text': 'Full-bodied mountain dry reds (led by Cabernet Sauvignon), plus small volumes of hillside white wine.', 'general': True, 'src': [t5na5.ECFR_DMD, t5na5.TTB_LIST]},
+    'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Cabernet Franc, Merlot and Petit Verdot.', 'src': [t5na5.ECFR_425, t5na5.ECFR_DMD]},
+    'levels': {'text': 'Diamond Mountain District AVA (27 CFR § 9.166, effective 31 July 2001): nested within Napa Valley and North Coast AVAs; ≥85% grapes grown in the AVA.', 'src': [t5na5.ECFR_DMD, t5na5.ECFR_425]},
+    'area': {'text': 'Steep north-eastern slopes of the Mayacamas Mountains at the northern end of Napa Valley south of Calistoga (California), on weathered volcanic rhyolitic tuff.', 'src': [t5na5.ECFR_DMD]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Diamond Mountain District wines'), 'age': NO_AGE9('Diamond Mountain District'),
+    'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.166 rule names no specific dish pairings.'), 'foods': ['meat', 'cheese'],
+    'try': [{'id': 'us-spring-mountain-district', 'why': 'Adjacent Mayacamas hillside Napa AVA immediately to the south'}, {'id': 'us-howell-mountain', 'why': 'High-elevation volcanic Napa AVA across the valley on the Vaca Range'}, {'id': 'us-calistoga', 'why': 'Warm valley-floor Napa AVA immediately north of Diamond Mountain'}],
+    'producers': NO_TIERS8('Diamond Mountain District'),
+}
+C['us-chalk-hill'] = {
+    'checked': '2026-12-27', 'wine': 'Chalk Hill (north-eastern Sonoma volcanic-ash Chardonnay and reds)', 'colour': 'White and red', 'grape': 'Chardonnay, Sauvignon Blanc, Cabernet Sauvignon',
+    'say': [{'text': 'Chalk Hill', 'na': 'The checked TTB / eCFR 27 CFR § 9.52 rule gives no pronunciation guide.', 'src': [t5na5.ECFR_CHK]}],
+    'taste': {'text': 'Textured, ripe orchard-fruit Chardonnay and citrus-herbal Sauvignon Blanc alongside structured Sonoma hillside Cabernet Sauvignon and Bordeaux blends from pale volcanic-ash soils.', 'general': True, 'src': [t5na5.ECFR_CHK, t5na5.TTB_LIST]},
+    'style': {'text': 'Dry still whites (led by Chardonnay and Sauvignon Blanc) and medium-to-full-bodied dry reds.', 'general': True, 'src': [t5na5.ECFR_CHK, t5na5.TTB_LIST]},
+    'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Chardonnay, Sauvignon Blanc, Cabernet Sauvignon, Merlot and Syrah.', 'src': [t5na5.ECFR_425, t5na5.ECFR_CHK]},
+    'levels': {'text': 'Chalk Hill AVA (27 CFR § 9.52, effective 21 November 1983): nested within Russian River Valley, Northern Sonoma, Sonoma Coast and North Coast AVAs; ≥85% grapes grown in the AVA.', 'src': [t5na5.ECFR_CHK, t5na5.ECFR_425]},
+    'area': {'text': 'Rolling volcanic-ash hillsides in north-eastern Sonoma County (California), warmer and drier than the lower foggy Russian River Valley floor.', 'src': [t5na5.ECFR_CHK]},
+    'temp': CAL_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Chalk Hill wines'), 'age': NO_AGE9('Chalk Hill'),
+    'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.52 rule names no specific dish pairings.'), 'foods': ['poultry', 'seafood', 'meat'],
+    'try': [{'id': 'us-russian-river-valley', 'why': 'Encompassing Sonoma AVA known for cooler fog-draped Pinot Noir and Chardonnay'}, {'id': 'us-alexander-valley', 'why': 'Warmer Sonoma Cabernet Sauvignon neighbour directly to the north'}, {'id': 'us-sonoma-coast', 'why': 'Broader coastal Sonoma AVA overlapping Chalk Hill'}],
+    'producers': NO_TIERS8('Chalk Hill'),
+}
+C['us-chalone'] = {
+    'checked': '2026-12-27', 'wine': 'Chalone (Gabilan Mountains limestone-and-granite Chardonnay and Pinot Noir)', 'colour': 'White and red', 'grape': 'Chardonnay, Pinot Noir, Chenin Blanc',
+    'say': [{'text': 'Chalone', 'na': 'The checked TTB / eCFR 27 CFR § 9.24 rule gives no pronunciation guide.', 'src': [t5na5.ECFR_CHL]}],
+    'taste': {'text': 'Concentrated, stony, mineral-driven mountain Chardonnay and Pinot Noir (plus crisp old-vine Chenin Blanc and Pinot Blanc) shaped by decomposed granite, limestone and wide diurnal swings.', 'general': True, 'src': [t5na5.ECFR_CHL, t5na5.TTB_LIST]},
+    'style': {'text': 'Dry, structured high-elevation whites and reds from an isolated Gabilan Mountains bench.', 'general': True, 'src': [t5na5.ECFR_CHL, t5na5.TTB_LIST]},
+    'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Chardonnay, Pinot Noir, Chenin Blanc, Pinot Blanc and Syrah.', 'src': [t5na5.ECFR_425, t5na5.ECFR_CHL]},
+    'levels': {'text': 'Chalone AVA (27 CFR § 9.24, effective 14 July 1982): nested within Gabilan Mountains and Central Coast AVAs; ≥85% grapes grown in the AVA.', 'src': [t5na5.ECFR_CHL, t5na5.ECFR_425]},
+    'area': {'text': 'High-elevation bench (1,500–2,000 ft) on the western slope of the Gabilan Mountains bordering Pinnacles National Park in Monterey and San Benito counties (California).', 'src': [t5na5.ECFR_CHL]},
+    'temp': CAL_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Chalone wines'), 'age': NO_AGE9('Chalone'),
+    'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.24 rule names no specific dish pairings.'), 'foods': ['poultry', 'seafood', 'pork'],
+    'try': [{'id': 'us-santa-lucia-highlands', 'why': 'Monterey coastal-bench Pinot Noir and Chardonnay AVA across the Salinas Valley'}, {'id': 'us-santa-cruz-mountains', 'why': 'Mountain California AVA further north sharing limestone-influenced Chardonnay and Pinot Noir'}, {'id': 'us-edna-valley', 'why': 'Cool Central Coast AVA to the south'}],
+    'producers': NO_TIERS8('Chalone'),
+}
+C['us-ballard-canyon'] = {
+    'checked': '2026-12-27', 'wine': 'Ballard Canyon (Santa Ynez Valley Rhône-focused Syrah and Grenache)', 'colour': 'Red and white', 'grape': 'Syrah, Grenache, Viognier',
+    'say': [{'text': 'Ballard Canyon', 'na': 'The checked TTB / eCFR 27 CFR § 9.230 rule gives no pronunciation guide.', 'src': [t5na5.ECFR_BAL]}],
+    'taste': {'text': 'Savoury, dark-berry and cracked-pepper Syrah alongside ripe Grenache and aromatic Rhône whites, balanced by cool afternoon ocean breezes funnelled through the Santa Ynez Valley.', 'general': True, 'src': [t5na5.ECFR_BAL, t5na5.TTB_LIST]},
+    'style': {'text': 'Dry Rhône-style reds (led by Syrah) and aromatic whites from a sheltered north–south canyon.', 'general': True, 'src': [t5na5.ECFR_BAL, t5na5.TTB_LIST]},
+    'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Syrah, Grenache, Sangiovese, Viognier and Roussanne.', 'src': [t5na5.ECFR_425, t5na5.ECFR_BAL]},
+    'levels': {'text': 'Ballard Canyon AVA (27 CFR § 9.230, effective 1 November 2013): nested within Santa Ynez Valley and Central Coast AVAs; ≥85% grapes grown in the AVA.', 'src': [t5na5.ECFR_BAL, t5na5.ECFR_425]},
+    'area': {'text': 'Compact north–south canyon between Buellton and Los Olivos in the heart of Santa Ynez Valley, Santa Barbara County (California).', 'src': [t5na5.ECFR_BAL]},
+    'temp': CAL_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Ballard Canyon wines'), 'age': NO_AGE9('Ballard Canyon'),
+    'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.230 rule names no specific dish pairings.'), 'foods': ['meat', 'pork', 'cheese'],
+    'try': [{'id': 'us-santa-ynez-valley', 'why': 'Encompassing Santa Barbara County AVA spanning coastal to warm inland zones'}, {'id': 'us-sta-rita-hills', 'why': 'Cooler western Santa Ynez neighbour focused on Pinot Noir and Chardonnay'}, {'id': 'us-santa-maria-valley', 'why': 'Cool transverse-valley neighbour immediately north in Santa Barbara County'}],
+    'producers': NO_TIERS8('Ballard Canyon'),
+}
+C['us-chehalem-mountains'] = {
+    'checked': '2026-12-27', 'wine': 'Chehalem Mountains (northern Willamette Valley Pinot Noir and Chardonnay)', 'colour': 'Red and white', 'grape': 'Pinot Noir, Chardonnay, Pinot Gris',
+    'say': [{'text': 'Chehalem Mountains', 'na': 'The checked TTB / eCFR 27 CFR § 9.205 rule gives no pronunciation guide.', 'src': [t5na5.ECFR_CHE]}],
+    'taste': {'text': 'Bright red-fruited, earthy Pinot Noir and crisp, mineral Chardonnay and Pinot Gris reflecting three distinct hillside soil families—basalt, marine sediment and loess.', 'general': True, 'src': [t5na5.ECFR_CHE, t5na5.TTB_LIST]},
+    'style': {'text': 'Cool-climate dry reds (led by Pinot Noir) and crisp still and sparkling whites across varied ridge aspects.', 'general': True, 'src': [t5na5.ECFR_CHE, t5na5.TTB_LIST]},
+    'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Pinot Noir, Chardonnay, Pinot Gris, Riesling and Grüner Veltliner.', 'src': [t5na5.ECFR_425, t5na5.ECFR_CHE]},
+    'levels': {'text': 'Chehalem Mountains AVA (27 CFR § 9.205, effective 24 November 2006): nested within Willamette Valley AVA; contains Ribbon Ridge and Laurelwood District sub-AVAs; ≥85% grapes grown in the AVA.', 'src': [t5na5.ECFR_CHE, t5na5.ECFR_425]},
+    'area': {'text': 'Twenty-mile hillside ridge across Washington and Yamhill counties in the northern Willamette Valley (Oregon).', 'src': [t5na5.ECFR_CHE]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Chehalem Mountains wines'), 'age': NO_AGE9('Chehalem Mountains'),
+    'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.205 rule names no specific dish pairings.'), 'foods': ['poultry', 'pork', 'seafood'],
+    'try': [{'id': 'us-ribbon-ridge', 'why': 'Compact marine-sediment AVA nested directly inside Chehalem Mountains'}, {'id': 'us-dundee-hills', 'why': 'Red volcanic Jory-soil Willamette neighbour immediately to the south'}, {'id': 'us-willamette-valley', 'why': 'Parent Oregon AVA encompassing Chehalem Mountains'}],
+    'producers': NO_TIERS8('Chehalem Mountains'),
+}
+C['us-ancient-lakes-of-columbia-valley'] = {
+    'checked': '2026-12-27', 'wine': 'Ancient Lakes of Columbia Valley (cool Washington Riesling and Chardonnay)', 'colour': 'White and red', 'grape': 'Riesling, Chardonnay, Pinot Gris',
+    'say': [{'text': 'Ancient Lakes of Columbia Valley', 'na': 'The checked TTB / eCFR 27 CFR § 9.227 rule gives no pronunciation guide.', 'src': [t5na5.ECFR_ANC]}],
+    'taste': {'text': 'Crisp, high-acid, citrus-and-stone-fruit Riesling, Chardonnay and Pinot Gris with caliche-and-basalt minerality from one of Washington’s coolest, driest northern benches.', 'general': True, 'src': [t5na5.ECFR_ANC, t5na5.TTB_LIST]},
+    'style': {'text': 'Dry and off-dry cool-climate whites (especially Riesling and Chardonnay) alongside smaller volumes of Columbia Valley reds.', 'general': True, 'src': [t5na5.ECFR_ANC, t5na5.TTB_LIST]},
+    'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings lean heavily toward Riesling, Chardonnay, Pinot Gris and Sauvignon Blanc.', 'src': [t5na5.ECFR_425, t5na5.ECFR_ANC]},
+    'levels': {'text': 'Ancient Lakes of Columbia Valley AVA (27 CFR § 9.227, effective 19 November 2012): nested within Columbia Valley AVA; ≥85% grapes grown in the AVA.', 'src': [t5na5.ECFR_ANC, t5na5.ECFR_425]},
+    'area': {'text': 'Northern Columbia River rim across Douglas, Grant and Kittitas counties (Washington), carved by Ice Age Missoula Flood pothole lakes over basalt and caliche.', 'src': [t5na5.ECFR_ANC]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Ancient Lakes of Columbia Valley wines'), 'age': NO_AGE9('Ancient Lakes of Columbia Valley'),
+    'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.227 rule names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'veg'],
+    'try': [{'id': 'us-columbia-valley', 'why': 'Encompassing eastern Washington AVA covering Ancient Lakes'}, {'id': 'us-wahluke-slope', 'why': 'Warmer southern basalt-slope neighbour focused on ripe reds'}, {'id': 'us-yakima-valley', 'why': 'Washington’s oldest AVA located south-west of Ancient Lakes'}],
+    'producers': NO_TIERS8('Ancient Lakes of Columbia Valley'),
+}
+C['us-north-fork-of-long-island'] = {
+    'checked': '2026-12-27', 'wine': 'North Fork of Long Island (maritime New York Merlot, Cabernet Franc and Chardonnay)', 'colour': 'Red, white and rosé', 'grape': 'Merlot, Cabernet Franc, Chardonnay',
+    'say': [{'text': 'North Fork of Long Island', 'na': 'The checked TTB / eCFR 27 CFR § 9.113 rule gives no pronunciation guide.', 'src': [t5na5.ECFR_NFI]}],
+    'taste': {'text': 'Medium-bodied, savoury maritime Merlot and Cabernet Franc with fresh red-plum fruit and herbal lift, alongside crisp Sauvignon Blanc, dry rosés and Chardonnay.', 'general': True, 'src': [t5na5.ECFR_NFI, t5na5.TTB_LIST]},
+    'style': {'text': 'Maritime-climate dry reds, whites, rosés and sparkling wines from eastern Long Island’s northern peninsula.', 'general': True, 'src': [t5na5.ECFR_NFI, t5na5.TTB_LIST]},
+    'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Merlot, Cabernet Franc, Cabernet Sauvignon, Chardonnay and Sauvignon Blanc.', 'src': [t5na5.ECFR_425, t5na5.ECFR_NFI]},
+    'levels': {'text': 'North Fork of Long Island AVA (27 CFR § 9.113, effective 10 October 1986): nested within Long Island AVA; ≥85% grapes grown in the AVA.', 'src': [t5na5.ECFR_NFI, t5na5.ECFR_425]},
+    'area': {'text': 'Maritime peninsula between Long Island Sound and Peconic Bay in Suffolk County (New York) on sandy-loam glacial outwash soils.', 'src': [t5na5.ECFR_NFI]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('North Fork of Long Island wines'), 'age': NO_AGE9('North Fork of Long Island'),
+    'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.113 rule names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat'],
+    'try': [{'id': 'us-long-island', 'why': 'Parent AVA encompassing both the North Fork and the Hamptons'}, {'id': 'us-finger-lakes', 'why': 'Upstate New York glacial-lake AVA anchored by cool-climate Riesling'}, {'id': 'us-monticello', 'why': 'East Coast Virginia AVA also centred on Cabernet Franc and Bordeaux blends'}],
+    'producers': NO_TIERS8('North Fork of Long Island'),
+}
+C['us-california-shenandoah-valley'] = {
+    'checked': '2026-12-27', 'wine': 'California Shenandoah Valley (Sierra Foothills old-vine Zinfandel and Barbera)', 'colour': 'Red and white', 'grape': 'Zinfandel, Barbera, Syrah',
+    'say': [{'text': 'California Shenandoah Valley', 'na': 'The checked TTB / eCFR 27 CFR § 9.37 rule gives no pronunciation guide.', 'src': [t5na5.ECFR_SHN]}],
+    'taste': {'text': 'Ripe, brambly, spice-laced Sierra Foothills Zinfandel and bright-acid Barbera alongside structured Rhône reds from warm granitic upland soils.', 'general': True, 'src': [t5na5.ECFR_SHN, t5na5.TTB_LIST]},
+    'style': {'text': 'Full-bodied foothill dry reds (led by old-vine Zinfandel and Barbera), plus Mediterranean whites and rosés.', 'general': True, 'src': [t5na5.ECFR_SHN, t5na5.TTB_LIST]},
+    'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Zinfandel, Barbera, Syrah, Grenache, Sangiovese and Viognier.', 'src': [t5na5.ECFR_425, t5na5.ECFR_SHN]},
+    'levels': {'text': 'California Shenandoah Valley AVA (27 CFR § 9.37, effective 27 January 1983): nested within Sierra Foothills AVA across Amador and El Dorado counties; ≥85% grapes grown in the AVA.', 'src': [t5na5.ECFR_SHN, t5na5.ECFR_425]},
+    'area': {'text': 'Granitic upland valley (1,200–2,000 ft) in Amador and El Dorado counties inside California’s Sierra Foothills.', 'src': [t5na5.ECFR_SHN]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('California Shenandoah Valley wines'), 'age': NO_AGE9('California Shenandoah Valley'),
+    'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.37 rule names no specific dish pairings.'), 'foods': ['meat', 'pork', 'pasta'],
+    'try': [{'id': 'us-sierra-foothills', 'why': 'Parent mountain AVA encompassing California Shenandoah Valley'}, {'id': 'us-lodi', 'why': 'Central Valley old-vine Zinfandel neighbour immediately to the west'}, {'id': 'us-dry-creek-valley', 'why': 'Sonoma County Zinfandel benchmark in California’s North Coast'}],
+    'producers': NO_TIERS8('California Shenandoah Valley'),
+}
+C['ca-pelee-island'] = {
+    'checked': '2026-12-27', 'wine': 'Pelee Island (southernmost Canadian Lake Erie still and Icewine)', 'colour': 'White, red and sweet', 'grape': 'Chardonnay, Riesling, Cabernet Franc',
+    'say': [{'text': 'Pelee Island', 'na': 'The checked Ontario VQA Regulations 406/00 and 403/12 give no pronunciation guide.', 'src': [t5na5.ON_406]}],
+    'taste': {'text': 'Ripe, lake-moderated Ontario Chardonnay, Riesling, Pinot Grigio and Cabernet Franc reds, plus late-harvest and Vidal/Riesling Icewine from Canada’s southernmost vineyard island.', 'general': True, 'src': [t5na5.ON_406, t5na5.ON_403]},
+    'style': {'text': 'Dry still whites and reds, sparkling wines and VQA Icewine from a warm Lake Erie island.', 'general': True, 'src': [t5na5.ON_406, t5na5.ON_403]},
+    'grapes': {'text': 'VQA Ontario rules require approved Vitis vinifera varieties (plus Vidal Blanc for Icewine), notably Chardonnay, Riesling, Sauvignon Blanc, Cabernet Franc, Merlot and Pinot Noir.', 'src': [t5na5.ON_406]},
+    'levels': {'text': 'Pelee Island (codified as a VQA Viticultural Area in O. Reg. 406/00, 2000; incorporated into Lake Erie North Shore under O. Reg. 403/12, 2013; UK GI registered 2021): ≥85% grapes from the named VQA area.', 'src': [t5na5.ON_406, t5na5.ON_403]},
+    'area': {'text': 'Limestone-bedrock island in western Lake Erie (41.7° N), Ontario’s and Canada’s southernmost inhabited wine-growing area.', 'src': [t5na5.ON_406, t5na5.ON_403]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Pelee Island wines'), 'age': NO_AGE9('Pelee Island'),
+    'food': NA('Not available: the checked Ontario VQA Regulations 406/00 and 403/12 name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'ca-lake-erie-north-shore', 'why': 'Parent Ontario VQA Viticultural Area encompassing Pelee Island since 2013'}, {'id': 'ca-niagara-peninsula', 'why': 'Ontario’s largest VQA region along Lake Ontario'}, {'id': 'ca-prince-edward-county', 'why': 'Cool limestone-soil Ontario VQA island-peninsula to the north-east'}],
+    'producers': NO_TIERS8('Pelee Island'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))

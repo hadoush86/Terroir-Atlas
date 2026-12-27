@@ -66,8 +66,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -145,5 +145,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Diamond Mountain District occupies the steep north-eastern slopes of the Mayacamas Mountains at the northern end of Napa Valley south of Calistoga, named for glistening volcanic quartz crystals in its weathered rhyolitic tuff soils. Established as an AVA on 31 July 2001 (27 CFR § 9.166), its hillside vineyards rise from 400 to 2,200 feet above valley-floor fog.",
+  "key_dates": [
+   {
+    "year": 2001,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.166, effective 31 July 2001)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.166",
+    "title": "27 CFR § 9.166 Diamond Mountain District",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

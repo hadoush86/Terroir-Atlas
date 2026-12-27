@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['27 December 2026', '10.222', ['Group 27 curated North American guides (491 total): Diamond Mountain District, Chalk Hill, Chalone, Ballard Canyon, Chehalem Mountains, Ancient Lakes of Columbia Valley, North Fork of Long Island, California Shenandoah Valley and Pelee Island — with official TTB 27 CFR Part 9, Ontario VQA Regulation 406/00 & 403/12 records, history and search names.']],
   ['27 December 2026', '10.221', ['Group 26 curated Mediterranean, Caucasus & Northern Europe guides (482 total): Goumenissa, Paros, Krasochoria Lemesou, Drăgășani, Recaș, Melnik, Napareuli, Mergelland and Dons — with official national registers, EU eAmbrosia records, recognition years, history and search names.']],
   ['27 December 2026', '10.220', ['Group 25 curated Central & Eastern European guides (473 total): Eisenberg DAC, Vulkanland Steiermark DAC, Nagy-Somló, Balatonfüred-Csopak, Slovenska Istra, Štajerska Slovenija, Znojmo (VOC Znojmo), Vinohradnícka oblasť Tokaj and Plešivica — with official national decrees, EU eAmbrosia records, recognition years, history and search names.']],
   ['27 December 2026', '10.219', ['Group 24 curated Iberian guides (464 total): Monterrei, Arabako Txakolina, Alella, El Hierro, Sierras de Málaga, Biscoitos, Carcavelos, Távora-Varosa and Palmela — with official BOE, Diário da República and EU eAmbrosia specifications, recognition years, history and search names.']],

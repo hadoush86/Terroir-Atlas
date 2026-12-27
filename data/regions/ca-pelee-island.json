@@ -13,8 +13,18 @@
   "register_id": "UK pelee-island",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The national creation date is not in the sources loaded so far."
+   "value": 2000,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.ontario.ca/laws/regulation/r00406",
+     "title": "O. Reg. 406/00: Rules of Vintners Quality Alliance Ontario (VQA Act, 1999)",
+     "publisher": "Government of Ontario (e-Laws), Canada",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Codified as a VQA Ontario Viticultural Area in O. Reg. 406/00 (filed 30 June 2000); folded into Lake Erie North Shore under O. Reg. 403/12 (effective 1 January 2013)"
   },
   "governing_body": null,
   "status_note": "UK registration 2021-04-01"
@@ -33,10 +43,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national register cross-check",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
@@ -74,5 +84,38 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Pelee Island, AREA); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "Pelee Island lies in western Lake Erie at 41.7° N—Canada’s southernmost inhabited point—where shallow lake waters create Ontario’s longest frost-free growing season over limestone bedrock and clay-loam soils. Commercial winemaking began here in the 1860s; codified under Ontario’s VQA Regulation 406/00 in 2000 and incorporated into Lake Erie North Shore under O. Reg. 403/12 (2013).",
+  "key_dates": [
+   {
+    "year": 2000,
+    "event": "Codified as a VQA Ontario Viticultural Area under O. Reg. 406/00 (filed 30 June 2000)"
+   },
+   {
+    "year": 2013,
+    "event": "Incorporated into Lake Erie North Shore VQA Viticultural Area under O. Reg. 403/12 (1 January 2013)"
+   },
+   {
+    "year": 2021,
+    "event": "Protected on the UK Geographical Indications register (1 April 2021)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ontario.ca/laws/regulation/r00406",
+    "title": "O. Reg. 406/00: Rules of Vintners Quality Alliance Ontario (VQA Act, 1999)",
+    "publisher": "Government of Ontario (e-Laws), Canada",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/regulation/r12403",
+    "title": "O. Reg. 403/12: Amending O. Reg. 406/00 (Lake Erie North Shore & Town of Pelee Island)",
+    "publisher": "Government of Ontario (e-Laws), Canada",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
