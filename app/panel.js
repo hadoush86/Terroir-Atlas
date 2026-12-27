@@ -912,10 +912,26 @@ export async function regionSheet(id, meta) {
         <button type="button" class="chip sm" data-jump="Sources">Sources</button>
       </nav>
       ${(() => {
-        const alt = r.topography?.elevation_m ? `${fmt(r.topography.elevation_m.min)}–${fmt(r.topography.elevation_m.max)} m` : 'Not available';
-        const gdd = r.climate?.gdd_base10_c?.value != null ? `${fmt(Math.round(r.climate.gdd_base10_c.value))} GDD` : 'Not available';
-        const rain = r.climate?.annual_precip_mm?.value != null ? `${fmt(Math.round(r.climate.annual_precip_mm.value))} mm/yr` : 'Not available';
-        const domSoil = r.soil?.dominant_wrb?.[0]?.group || r.soil?.summary_en?.split(/[.,;]/)[0] || 'Not available';
+        const m = !meta?.flat ? meta?.members?.[id] : null;
+        const mc = m?.climate && !m.climate.na ? m.climate : null;
+        const meEl = m?.elevation_stats;
+        const mv = meEl?.vineyard && meEl.vineyard.alt_min_m != null ? meEl.vineyard : meEl;
+        const offC = r.climate?.official_reference;
+        const alt = mv?.alt_min_m != null ? `${fmt(mv.alt_min_m)}–${fmt(mv.alt_max_m)} m`
+          : r.topography?.alt_min_m != null ? `${fmt(r.topography.alt_min_m)}–${fmt(r.topography.alt_max_m)} m`
+          : 'Not available';
+        const gdd = mc?.gdd_winkler != null ? `${fmt(Math.round(mc.gdd_winkler))} GDD`
+          : offC?.growing_season_mean_c != null ? `${offC.growing_season_mean_c} °C (GS)`
+          : offC?.annual_mean_c != null ? `${offC.annual_mean_c} °C/yr`
+          : 'Not available';
+        const rain = mc?.rain_official?.text ? mc.rain_official.text
+          : (!mc?.rain_na && mc?.rain_annual_mm != null) ? `${fmt(Math.round(mc.rain_annual_mm))} mm/yr`
+          : offC?.rain_annual_mm != null ? `${fmt(Math.round(offC.rain_annual_mm))} mm/yr`
+          : offC?.rain_annual_mm_range ? `${offC.rain_annual_mm_range.join('–')} mm/yr`
+          : 'Not available';
+        const topWrb = m?.soil_summary?.wrb_shares?.find(x => x.share_pct >= 1);
+        const domSoil = r.soil?.main?.[0]?.plain
+          || (topWrb ? `${topWrb.class} (${topWrb.share_pct}%)` : 'Not available');
         return `<div class="kpi-grid" aria-label="Key terroir metrics">
           <div class="kpi-card"><span class="kpi-k">Altitude</span><b class="kpi-v">${esc(alt)}</b></div>
           <div class="kpi-card"><span class="kpi-k">Heat sum</span><b class="kpi-v">${esc(gdd)}</b></div>
@@ -1239,7 +1255,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-215';
+export const APP_VERSION = 'ta-v10-216';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

@@ -1588,6 +1588,8 @@ function setMode(m) {
     const wb = $('#btn-window'); if (wb) wb.hidden = !state.hasTile || !hasWebGL || !expert;
   }
   document.querySelectorAll('#mode [data-mode]').forEach(x => x.setAttribute('aria-checked', String(x.dataset.mode === m)));
+  if (sheetBody) sheetBody.scrollTop = 0;
+  if (sheet) sheet.scrollTop = 0;
   try { localStorage.setItem('ta-mode', m); } catch {}
 }
 setMode((() => { try { return localStorage.getItem('ta-mode') || 'beginner'; } catch { return 'beginner'; } })());
@@ -1828,10 +1830,12 @@ sheetBody.addEventListener('click', async e => {
   const jp = e.target.closest('[data-jump]');
   if (jp) {
     const key = jp.dataset.jump.toLowerCase();
-    const tgt = sheetBody.querySelector(`[data-sec="${jp.dataset.jump}"]`) || [...sheetBody.querySelectorAll('.expert-only h2, h2')].find(h => h.textContent.trim().toLowerCase().startsWith(key));
+    const visible = el => el && el.offsetParent !== null;
+    const tgt = [...sheetBody.querySelectorAll('.expert-only h2')].find(h => visible(h) && h.textContent.trim().toLowerCase().startsWith(key))
+      || [...sheetBody.querySelectorAll('h2')].find(h => visible(h) && h.textContent.trim().toLowerCase().startsWith(key));
     if (tgt) {
-      if (tgt.tagName === 'DETAILS') tgt.open = true;
-      const top = tgt.getBoundingClientRect().top - sheetBody.getBoundingClientRect().top + sheetBody.scrollTop - 52;
+      const barH = sheetBody.querySelector('.sec-jump')?.getBoundingClientRect().height || 0;
+      const top = tgt.getBoundingClientRect().top - sheetBody.getBoundingClientRect().top + sheetBody.scrollTop - barH - 12;
       sheetBody.scrollTo({ top: Math.max(0, top), behavior: reducedMotion() ? 'auto' : 'smooth' });
     }
     return;
