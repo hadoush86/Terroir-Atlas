@@ -67,12 +67,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -242,5 +239,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Blagny is a high-slope village AOC straddling the border between Meursault and Puligny-Montrachet in the Côte de Beaune. Initially recognised by decree on 31 July 1937 (EU PDO-FR-A1023), the Blagny name applies to its red Pinot Noir wines, while white Chardonnay from the same hamlet is sold as Meursault or Puligny-Montrachet.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Recognised as an AOC by decree of 31 July 1937 (EU PDO-FR-A1023)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Blagny (PDO-FR-A1023, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

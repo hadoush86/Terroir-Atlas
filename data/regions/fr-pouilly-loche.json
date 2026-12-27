@@ -61,12 +61,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -190,5 +187,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Pouilly-Loché is a small white village AOC in the southern Mâconnais bordering Pouilly-Fuissé and Pouilly-Vinzelles. Initially recognised by decree on 27 April 1940 (EU PDO-FR-A0652), it produces dry white Chardonnay on east-facing clay-limestone slopes.",
+  "key_dates": [
+   {
+    "year": 1940,
+    "event": "Recognised as an AOC by decree of 27 April 1940 (EU PDO-FR-A0652)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Pouilly-Loché (PDO-FR-A0652, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

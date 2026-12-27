@@ -73,12 +73,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -249,5 +246,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Santenay is a village AOC at the southern end of the Côte de Beaune directly below Chassagne-Montrachet. Initially recognised by decree on 8 December 1936 (EU PDO-FR-A0589), it yields firm dry red Pinot Noir alongside a smaller share of dry white Chardonnay.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "Recognised as an AOC by decree of 8 December 1936 (EU PDO-FR-A0589)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Santenay (PDO-FR-A0589, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

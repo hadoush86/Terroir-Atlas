@@ -63,12 +63,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -203,5 +200,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Pouilly-Vinzelles is a white village AOC in the southern Mâconnais immediately north of Pouilly-Loché and east of Pouilly-Fuissé. Initially recognised by decree on 27 April 1940 (EU PDO-FR-A0936), it yields rounded, mineral dry white Chardonnay.",
+  "key_dates": [
+   {
+    "year": 1940,
+    "event": "Recognised as an AOC by decree of 27 April 1940 (EU PDO-FR-A0936)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Pouilly-Vinzelles (PDO-FR-A0936, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

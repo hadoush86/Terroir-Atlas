@@ -60,12 +60,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -236,5 +233,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Saint-Romain is an elevated village AOC tucked beneath limestone cliffs behind Auxey-Duresses in the Côte de Beaune. Initially recognised by decree on 14 October 1947 (EU PDO-FR-A0167), its cooler marl-limestone slopes yield crisp dry white Chardonnay and bright dry red Pinot Noir.",
+  "key_dates": [
+   {
+    "year": 1947,
+    "event": "Recognised as an AOC by decree of 14 October 1947 (EU PDO-FR-A0167)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Saint-Romain (PDO-FR-A0167, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

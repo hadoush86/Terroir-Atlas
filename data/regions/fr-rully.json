@@ -83,12 +83,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -269,5 +266,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Rully is a village AOC in the northern Côte Chalonnaise between Bouzeron and Mercurey. Initially recognised by decree on 13 June 1939 (EU PDO-FR-A0937), it produces crisp dry white Chardonnay and supple dry red Pinot Noir on limestone and clay-marl slopes.",
+  "key_dates": [
+   {
+    "year": 1939,
+    "event": "Recognised as an AOC by decree of 13 June 1939 (EU PDO-FR-A0937)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Rully (PDO-FR-A0937, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

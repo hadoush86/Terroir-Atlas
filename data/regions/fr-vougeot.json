@@ -64,12 +64,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -239,5 +236,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Vougeot is a small village AOC on Burgundy’s Côte de Nuits surrounding the walled Clos de Vougeot between Chambolle-Musigny and Vosne-Romanée. Initially recognised by decree on 8 December 1936 (EU PDO-FR-A0176), it covers dry red Pinot Noir and a small volume of dry white Chardonnay.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "Recognised as an AOC by decree of 8 December 1936 (EU PDO-FR-A0176)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Vougeot (PDO-FR-A0176, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
