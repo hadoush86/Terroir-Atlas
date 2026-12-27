@@ -33,12 +33,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -206,5 +203,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Banat is a western Romanian DOC across the hilly foothills of Timiş and Caraş-Severin counties (EU PDO-RO-A0028). It covers varietal whites such as Muscat Ottonel, Sauvignon, Fetească regală and Majarcă alongside structured Cabernet Sauvignon, Merlot, Pinot noir and Burgund mare.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Romanian DOC wine registered on EU eAmbrosia (PDO-RO-A0028)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Banat (PDO-RO-A0028, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -33,12 +33,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -210,5 +207,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Alba Iulia is a Transylvanian white-wine DOC in central Romania along the Mureş corridor (EU PDO-RO-A0368). Its cool continental slopes produce lively varietal whites led by Fetească regală, Sauvignon, Muscat Ottonel, Traminer roz and citrus-toned Neuburger.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Romanian DOC wine registered on EU eAmbrosia (PDO-RO-A0368)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Alba Iulia (PDO-RO-A0368, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
