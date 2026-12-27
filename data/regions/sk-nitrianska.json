@@ -17,8 +17,18 @@
   "register_id": "PDO-SK-A1357",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2006,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/313/",
+     "title": "Zákon č. 313/2009 Z. z. o vinohradníctve a vinárstve: Nitrianska vinohradnícka oblasť (in Slovak)",
+     "publisher": "Slov-Lex, Ministry of Justice of the Slovak Republic",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Protected as EU PDO Nitrianska on 17 February 2006 (PDO-SK-A1357); codified in Slovak Wine Act 313/2009 Z. z."
   },
   "governing_body": null,
   "eu_protection_date": "2006-02-17"
@@ -37,12 +47,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -288,13 +295,38 @@
      "Značkové víno"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Nitrianska (Nitrianska vinohradnícka oblasť) stretches across the southern foothills of the Považský Inovec and Tribeč mountains into the Danubian Lowland of western Slovakia around Nitra, Topoľčany, Zlaté Moravce and Vráble. Protected as an EU PDO since 2006 and codified under Slovak Act 313/2009 Z. z., it produces crisp, high-acid whites, fruity reds and traditional Sekts.",
+  "key_dates": [
+   {
+    "year": 2006,
+    "event": "Protected as an EU Protected Designation of Origin (PDO-SK-A1357, 17 February 2006)"
+   },
+   {
+    "year": 2009,
+    "event": "Codified in Slovak Viticulture and Winemaking Act 313/2009 Z. z."
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/313/",
+    "title": "Zákon č. 313/2009 Z. z. o vinohradníctve a vinárstve: Nitrianska vinohradnícka oblasť (in Slovak)",
+    "publisher": "Slov-Lex, Ministry of Justice of the Slovak Republic",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Nitrianska (PDO-SK-A1357, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

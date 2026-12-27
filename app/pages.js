@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['27 December 2026', '10.227', ['Group 32 curated Central & Eastern European guides (536 curated total): Ruster Ausbruch DAC, Genève AOC, Sopron, Etyek-Buda, Bela krajina, Hrvatsko Podunavlje, Mikulovská, Nitrianska and Murfatlar.']],
   ['27 December 2026', '10.226', ['Group 31 curated Iberian guides (527 curated total): Cangas, Sierra de Salamanca, Pla de Bages, Cebreros, La Palma, Óbidos, Alenquer, Lafões and Graciosa.']],
     ['27 December 2026', '10.225', ['Group 30 curated Italian guides (518 curated total): Alta Langa, Colli Tortonesi, Valle d’Aosta, Cinque Terre, Romagna Albana, Offida, Campi Flegrei, Faro and Vernaccia di Oristano.']],
     ['27 December 2026', '10.224', ['Group 29 curated French guides (509 curated total): Patrimonio, Irouléguy, Gaillac, Faugères, Terrasses du Larzac, Quarts de Chaume, Mercurey, Irancy and Bugey.']],

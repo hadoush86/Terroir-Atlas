@@ -13,8 +13,18 @@
   "register_id": "PDO-AT-02769",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2020,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011292",
+     "title": "DAC-Verordnung „Ruster Ausbruch“ (BGBl. II Nr. 431/2020; Gesetzesnummer 20011292)",
+     "publisher": "Rechtsinformationssystem des Bundes (RIS), Austria",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Ruster Ausbruch DAC established by Federal Ordinance BGBl. II Nr. 431/2020 (in force 8 October 2020); EU PDO-AT-02769 registered 30 April 2024"
   },
   "governing_body": null,
   "eu_protection_date": "2024-04-30",
@@ -42,10 +52,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -79,13 +89,38 @@
    {
     "what": "Grape varieties",
     "why": "The EU register (eAmbrosia) holds no single document or product specification file for this name, and the national copy of the rules could not be reached from here."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2024-04-30; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Ruster Ausbruch DAC is a single-town botrytis sweet-wine appellation restricted exclusively to the Free City of Rust (Freistadt Rust) on the western shore of Lake Neusiedl in Burgenland, where autumn lake mist fosters noble rot on east-facing crystalline-slate and limestone slopes. Codified as a DAC in October 2020, it requires selective hand-harvesting of botrytised white Qualitätswein berries at a minimum 30° KMW must weight, vinified and bottled in Rust.",
+  "key_dates": [
+   {
+    "year": 2020,
+    "event": "Ruster Ausbruch DAC established by Federal Ordinance BGBl. II Nr. 431/2020 (in force 8 October 2020)"
+   },
+   {
+    "year": 2024,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-AT-02769, 30 April 2024)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011292",
+    "title": "DAC-Verordnung „Ruster Ausbruch“ (BGBl. II Nr. 431/2020; Gesetzesnummer 20011292)",
+    "publisher": "Rechtsinformationssystem des Bundes (RIS), Austria",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Ruster Ausbruch (PDO-AT-02769, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

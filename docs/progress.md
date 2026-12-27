@@ -973,3 +973,4 @@ Terrain progress: stopped at 559 tiles, 12:05 UTC (ta-v8-5). Session part 3 ende
 - **ta-v10-224** (27 Dec 2026): Sixth list, Group 29 (France 9) — Patrimonio, Irouléguy, Gaillac, Faugères, Terrasses du Larzac, Quarts de Chaume, Mercurey, Irancy, Bugey (509 curated).
 - **ta-v10-225** (27 Dec 2026): Sixth list, Group 30 (Italy 9) — Alta Langa, Colli Tortonesi, Valle d’Aosta, Cinque Terre, Romagna Albana, Offida, Campi Flegrei, Faro, Vernaccia di Oristano (518 curated).
 - **ta-v10-226** (27 Dec 2026): Sixth list, Group 31 (Iberia 9) — Cangas, Sierra de Salamanca, Pla de Bages, Cebreros, La Palma, Óbidos, Alenquer, Lafões, Graciosa (527 curated).
+- **ta-v10-227** (27 Dec 2026): Sixth list, Group 32 (Central & Eastern Europe 9) — Ruster Ausbruch DAC, Genève AOC, Sopron, Etyek-Buda, Bela krajina, Hrvatsko Podunavlje, Mikulovská, Nitrianska, Murfatlar (536 curated).

@@ -8557,6 +8557,126 @@ C['pt-graciosa'] = {
     'producers': NO_TIERS8('Graciosa'),
 }
 
+import t6_cee6 as t6ce6
+
+C['at-ruster-ausbruch'] = {
+    'checked': '2026-12-27', 'wine': 'Ruster Ausbruch DAC (botrytis sweet white of Rust)', 'colour': 'Sweet white only', 'grape': 'Furmint, Welschriesling, Gelber Muskateller',
+    'say': [{'text': 'Ruster Ausbruch', 'na': 'The checked Austrian RIS DAC ordinance gives no pronunciation guide.', 'src': [t6ce6.RIS_RUS]}],
+    'taste': {'text': 'Per the Austrian DAC-Verordnung „Ruster Ausbruch“ (BGBl. II Nr. 431/2020): sweet Trockenbeerenauslese-grade botrytis white wine made exclusively from naturally shrivelled, noble-rot-affected berries hand-harvested in Freistadt Rust at a minimum 30° KMW must weight.', 'src': [t6ce6.RIS_RUS, t6ce6.EU_RUS]},
+    'style': {'text': 'Concentrated, botrytis-affected sweet white dessert wine from a single lakeside town in Burgenland.', 'src': [t6ce6.RIS_RUS, t6ce6.EU_RUS]},
+    'grapes': {'text': 'One or more Austrian white Qualitätswein varieties (§ 1 Z 3)—traditionally Furmint, Welschriesling, Gelber Muskateller, Weißburgunder and Chardonnay.', 'src': [t6ce6.RIS_RUS, t6ce6.EU_RUS]},
+    'levels': {'text': 'Ruster Ausbruch DAC (BGBl. II Nr. 431/2020; EU PDO-AT-02769): must meet Trockenbeerenauslese requirements, minimum 30° KMW, sweet, vinified and bottled in Freistadt Rust, submitted for state inspection no earlier than 1 April following harvest.', 'src': [t6ce6.RIS_RUS, t6ce6.EU_RUS]},
+    'area': {'text': 'Crystalline-slate and limestone slopes of the Free City of Rust (Freistadt Rust) overlooking the western shore of Lake Neusiedl in Burgenland.', 'src': [t6ce6.RIS_RUS, t6ce6.EU_RUS]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Ruster Ausbruch DAC wines'), 'age': NO_AGE9('Ruster Ausbruch DAC'),
+    'food': NA('Not available: the checked Austrian RIS DAC ordinance names no specific dish pairings.'), 'foods': ['dessert', 'cheese'],
+    'try': [{'id': 'at-neusiedlersee', 'why': 'Eastern-shore Lake Neusiedl DAC also producing botrytis Trockenbeerenauslese'}, {'id': 'at-leithaberg', 'why': 'Surrounding western-shore Burgenland DAC for dry slate and limestone wines'}, {'id': 'hu-tokaj', 'why': 'Historic Central European botrytis Furmint sweet-wine benchmark'}],
+    'producers': NO_TIERS8('Ruster Ausbruch DAC'),
+}
+C['ch-geneve'] = {
+    'checked': '2026-12-27', 'wine': 'Genève AOC (Lake Geneva crisp whites and supple reds)', 'colour': 'White, red and rosé', 'grape': 'Chasselas, Gamay, Pinot Noir',
+    'say': [{'text': 'Genève', 'na': 'The checked Canton of Geneva RVV and OFAG/BLW records give no pronunciation guide.', 'src': [t6ce6.CH_GE_RVV]}],
+    'taste': {'text': 'Per the Canton of Geneva Règlement sur la vigne et les vins (rsGE M 2 50.05) and OFAG/BLW AOC directory: dry still whites, reds and rosés plus late-harvest sweet wines inspected by the cantonal AOC tasting commission, with oak chips and must sweetening of still AOC wines prohibited.', 'src': [t6ce6.CH_GE_RVV, t6ce6.CH_BLW]},
+    'style': {'text': 'Fresh alpine-lake dry whites, supple Gamay and Pinot Noir reds, rosés and selected Premier Cru bottlings across three Geneva subzones.', 'src': [t6ce6.CH_GE_RVV, t6ce6.CH_BLW]},
+    'grapes': {'text': 'Whites: Chasselas, Chardonnay, Pinot Blanc, Pinot Gris, Sauvignon Blanc, Aligoté, Viognier. Reds: Gamay, Pinot Noir, Gamaret, Garanoir, Merlot, Cabernet Sauvignon, Syrah (per cantonal RVV annex).', 'src': [t6ce6.CH_GE_RVV, t6ce6.CH_BLW]},
+    'levels': {'text': 'AOC Genève (established 1988, Switzerland’s first cantonal AOC; rsGE M 2 50.05) and AOC Genève Premier Cru (requiring stricter cantonal parcel, yield and tasting approval).', 'src': [t6ce6.CH_GE_RVV, t6ce6.CH_BLW]},
+    'area': {'text': 'Three vineyard subzones in Canton Geneva—Mandement, Entre Arve et Rhône and Entre Arve et Lac—on glacial moraine and molasse slopes at the western end of Lake Geneva.', 'src': [t6ce6.CH_GE_RVV, t6ce6.CH_BLW]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Genève AOC wines'), 'age': NO_AGE9('Genève AOC'),
+    'food': NA('Not available: the checked Canton of Geneva RVV and OFAG/BLW records name no specific dish pairings.'), 'foods': ['seafood', 'cheese', 'poultry', 'meat'],
+    'try': [{'id': 'ch-la-cote', 'why': 'Adjacent Lake Geneva Vaud appellation immediately north-east along the shore'}, {'id': 'ch-lavaux', 'why': 'Terraced Lake Geneva Chasselas AOC further east in Vaud'}, {'id': 'fr-vin-de-savoie', 'why': 'Cross-border French alpine neighbour just south of Geneva'}],
+    'producers': NO_TIERS8('Genève AOC'),
+}
+C['hu-sopron'] = {
+    'checked': '2026-12-27', 'wine': 'Sopron (spicy, mineral Kékfrankos reds and cool-climate whites)', 'colour': 'Red, white, rosé and sparkling', 'grape': 'Kékfrankos, Zweigelt, Zöld Veltelíni',
+    'say': [{'text': 'Sopron', 'na': 'The checked Hungarian Ministry of Agriculture / eAmbrosia Sopron specifications give no pronunciation guide.', 'src': [t6ce6.HU_OEM]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: Sopron’s flagship Kékfrankos is spicy, often smoky, lively and sometimes mineral, keeping 6–8 years; whites are fresh or aromatic, rosés very fruity (rose, raspberry, strawberry), oak-aged reds rich, and late-harvest wines golden, oily and raisiny.', 'src': [t6ce6.HU_OEM, t6ce6.EU_SOP]},
+    'style': {'text': 'Cool Alpine-foothill Kékfrankos reds with bright acidity and spice, plus crisp aromatic whites, fruity rosés, siller, sparkling and late-harvest wines.', 'src': [t6ce6.HU_OEM, t6ce6.EU_SOP]},
+    'grapes': {'text': 'Reds: Kékfrankos (Blaufränkisch), Zweigelt, Cabernet Franc, Cabernet Sauvignon, Merlot, Pinot Noir, Syrah, Blauburger, Dornfelder. Whites: Zöld Veltelíni, Chardonnay, Sauvignon Blanc, Rajnai Rizling, Furmint, Királyleányka, Irsai Olivér, Tramini.', 'src': [t6ce6.HU_OEM, t6ce6.EU_SOP]},
+    'levels': {'text': 'Sopron / Soproni OEM (EU PDO-HU-A1504, protected 2006; FVM Decree 127/2009): still white, rosé, siller, red, late-harvest and sparkling wines; maximum yield 100 hl/ha.', 'src': [t6ce6.HU_NJT, t6ce6.EU_SOP]},
+    'area': {'text': 'Crystalline-schist and gneiss slopes of the Sopron Hills and southern Lake Fertő shore in north-western Hungary on the Austrian Burgenland border.', 'src': [t6ce6.HU_OEM, t6ce6.EU_SOP]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Sopron wines'), 'age': NO_AGE9('Sopron'),
+    'food': NA('Not available: the checked Hungarian Ministry of Agriculture / eAmbrosia Sopron specifications name no specific dish pairings.'), 'foods': ['meat', 'pork', 'poultry', 'cheese'],
+    'try': [{'id': 'at-mittelburgenland', 'why': 'Immediate cross-border Austrian Blaufränkisch (Kékfrankos) DAC neighbour'}, {'id': 'at-leithaberg', 'why': 'Neighbouring Lake Neusiedl DAC sharing schist-and-limestone terroir'}, {'id': 'hu-szekszard', 'why': 'Southern Hungarian red district also anchored by Kékfrankos'}],
+    'producers': NO_TIERS8('Sopron'),
+}
+C['hu-etyek-buda'] = {
+    'checked': '2026-12-27', 'wine': 'Etyek-Buda (crisp aromatic whites and quality sparkling wines)', 'colour': 'White, sparkling, rosé and red', 'grape': 'Chardonnay, Sauvignon Blanc, Olaszrizling',
+    'say': [{'text': 'Etyek-Buda', 'na': 'The checked Hungarian Ministry of Agriculture / eAmbrosia Etyek-Buda specifications give no pronunciation guide.', 'src': [t6ce6.HU_OEM]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: greenish-to-golden whites with elderflower, linden, acacia and white peach over ripe acidity; red-berry rosés and light reds; crisp, steely sparkling wines; and long-aged quality sparkling wines with biscuit, roast and creamy notes.', 'src': [t6ce6.HU_OEM, t6ce6.EU_ETY]},
+    'style': {'text': 'High-acid, cool-breeze dry whites and traditional-method quality sparkling wines (minőségi pezsgő) from limestone hills west of Budapest.', 'src': [t6ce6.HU_OEM, t6ce6.EU_ETY]},
+    'grapes': {'text': 'Main whites: Chardonnay, Sauvignon Blanc, Olaszrizling, Rajnai Rizling, Zöld Veltelíni, Pinot Blanc, Szürkebarát, Királyleányka, Zenit, Irsai Olivér, Ezerjó. Reds: Pinot Noir, Kékfrankos, Zweigelt, Merlot.', 'src': [t6ce6.HU_OEM, t6ce6.EU_ETY]},
+    'levels': {'text': 'Etyek-Buda / Etyek-Budai OEM (EU PDO-HU-A1350, protected 2006; FVM Decree 127/2009): still white, rosé, red, sparkling (pezsgő) and quality sparkling (minőségi pezsgő); maximum yield 100 hl/ha.', 'src': [t6ce6.HU_NJT, t6ce6.EU_ETY]},
+    'area': {'text': 'Wind-swept limestone, marl and loess hills across Etyek, Buda and the Velence hills immediately west of Budapest.', 'src': [t6ce6.HU_OEM, t6ce6.EU_ETY]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Etyek-Buda wines'), 'age': NO_AGE9('Etyek-Buda'),
+    'food': NA('Not available: the checked Hungarian Ministry of Agriculture / eAmbrosia Etyek-Buda specifications name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'hu-balatonfured-csopak', 'why': 'Lake Balaton limestone-and-red-sandstone district led by Olaszrizling'}, {'id': 'hu-nagy-somlo', 'why': 'Western Hungarian volcanic white-wine district with high acidity'}, {'id': 'hu-badacsony', 'why': 'Volcanic northern-Balaton white district known for aromatic, crisp wines'}],
+    'producers': NO_TIERS8('Etyek-Buda'),
+}
+C['si-bela-krajina'] = {
+    'checked': '2026-12-27', 'wine': 'Bela krajina (karst-limestone white blends, Modra Frankinja and predikats)', 'colour': 'White, red and sparkling', 'grape': 'Laški Rizling, Modra Frankinja, Portugalka',
+    'say': [{'text': 'Bela krajina', 'na': 'The checked GOV.SI / eAmbrosia Bela krajina specifications give no pronunciation guide.', 'src': [t6ce6.SI_GOV]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: mostly blends—fruity, fresh, light-yellow whites; fuller aromatic varietal whites often with a touch of residual sugar; ruby reds with moderate astringent tannin; fresh fruity young Portugalka; and sweet late-harvest to ice wines.', 'src': [t6ce6.SI_GOV, t6ce6.EU_BEL]},
+    'style': {'text': 'Light, drinkable white blends, aromatic varietal whites, ruby-red Modra Frankinja blends, fresh young Portugalka and sweet predikat wines.', 'src': [t6ce6.SI_GOV, t6ce6.EU_BEL]},
+    'grapes': {'text': 'Whites: Laški Rizling, Kraljevina, Chardonnay, Beli Pinot, Sivi Pinot, Sauvignon, Renski Rizling, Rumeni Muškat, Dišeči Traminec. Reds: Modra Frankinja, Žametovka, Portugalka, Modri Pinot, Šentlovrenka, Zweigelt.', 'src': [t6ce6.SI_GOV, t6ce6.EU_BEL]},
+    'levels': {'text': 'Bela krajina ZOP (EU PDO-SI-A0878, protected 2006): white and red blends (including Belokranjec and Metliška črnina), varietal wines, young Portugalka, sparkling and late-harvest to ice wines; maximum yield 80 hl/ha.', 'src': [t6ce6.SI_GOV, t6ce6.EU_BEL]},
+    'area': {'text': 'Karst-limestone slopes of south-eastern Slovenia (Posavje) between the Gorjanci hills and the Kolpa river around Metlika, Črnomelj and Semič.', 'src': [t6ce6.SI_GOV, t6ce6.EU_BEL]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Bela krajina wines'), 'age': NO_AGE9('Bela krajina'),
+    'food': NA('Not available: the checked GOV.SI / eAmbrosia Bela krajina specifications name no specific dish pairings.'), 'foods': ['poultry', 'pork', 'cheese', 'dessert'],
+    'try': [{'id': 'si-dolenjska', 'why': 'Adjacent Posavje neighbour home to Cviček and Modra Frankinja blends'}, {'id': 'si-stajerska-slovenija', 'why': 'Northern Slovenian Podravje white-and-sparkling district'}, {'id': 'hr-plesivica', 'why': 'Cross-border Croatian upland neighbour just east of Bela krajina'}],
+    'producers': NO_TIERS8('Bela krajina'),
+}
+C['hr-hrvatsko-podunavlje'] = {
+    'checked': '2026-12-27', 'wine': 'Hrvatsko Podunavlje (Danube loess Graševina, aromatic whites and reds)', 'colour': 'White, red and sparkling', 'grape': 'Graševina, Traminac, Frankovka',
+    'say': [{'text': 'Hrvatsko Podunavlje', 'na': 'The checked Croatian Ministry of Agriculture / eAmbrosia specifications give no pronunciation guide.', 'src': [t6ce6.HR_AGR]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: crystal-clear yellow-green-to-golden whites with pronounced fruity, floral and spicy aromas and balanced acidity; clear ruby fruity reds; and golden, dense, viscous predikat wines from late harvest to ice wine.', 'src': [t6ce6.HR_AGR, t6ce6.EU_POD]},
+    'style': {'text': 'Crisp to rich Danube-valley dry whites led by Graševina and Traminac, fruity ruby reds, sparkling wines and concentrated late-harvest to ice wines.', 'src': [t6ce6.HR_AGR, t6ce6.EU_POD]},
+    'grapes': {'text': 'Whites: Graševina (Welschriesling), Traminac (Gewürztraminer), Chardonnay, Pinot Bijeli, Pinot Sivi, Rajnski Rizling, Sauvignon, Silvanac Zeleni, Furmint. Reds: Frankovka, Cabernet Sauvignon, Merlot, Pinot Crni, Zweigelt, Kadarka.', 'src': [t6ce6.HR_AGR, t6ce6.EU_POD]},
+    'levels': {'text': 'Hrvatsko Podunavlje ZOI (Pravilnik NN 141/2010; EU PDO-HR-A1655, 2013): Kvalitetno and Vrhunsko still white and red wines, predikat ladder (Kasna berba through Ledeno vino) and sparkling wines; maximum yield 84 hl/ha.', 'src': [t6ce6.HR_NN, t6ce6.EU_POD]},
+    'area': {'text': 'Thick Danube-side loess plateaus and river terraces across Baranja, Erdut and Srijem (Ilok) in eastern Croatia.', 'src': [t6ce6.HR_AGR, t6ce6.EU_POD]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Hrvatsko Podunavlje wines'), 'age': NO_AGE9('Hrvatsko Podunavlje'),
+    'food': NA('Not available: the checked Croatian Ministry of Agriculture / eAmbrosia specifications name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'dessert'],
+    'try': [{'id': 'hr-slavonija', 'why': 'Immediate western Croatian neighbour also anchored by Graševina'}, {'id': 'hu-villany', 'why': 'Cross-border Hungarian neighbour just north of Baranja'}, {'id': 'hr-plesivica', 'why': 'Cooler western Croatian upland ZOI for Riesling and sparkling wines'}],
+    'producers': NO_TIERS8('Hrvatsko Podunavlje'),
+}
+C['cz-mikulovska'] = {
+    'checked': '2026-12-27', 'wine': 'Mikulovská (Pálava limestone crisp whites and aromatic late harvests)', 'colour': 'White, rosé, red and sparkling', 'grape': 'Ryzlink Vlašský, Pálava, Veltlínské Zelené',
+    'say': [{'text': 'Mikulovská', 'na': 'The checked Czech Ministry of Agriculture / eAmbrosia specifications give no pronunciation guide.', 'src': [t6ce6.CZ_AGR]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: floral-fruity whites with green apple, pear, quince, meadow flowers and piquant acidity—fuller and richer at late harvest (pozdní sběr); fresh red- and forest-fruit rosés; and light ruby reds with cherry, redcurrant and delicate tannins.', 'src': [t6ce6.CZ_AGR, t6ce6.EU_MIK]},
+    'style': {'text': 'Limestone-driven Moravian dry and late-harvest whites with piquant acidity, alongside fresh rosés, light ruby reds and sparkling wines.', 'src': [t6ce6.CZ_AGR, t6ce6.EU_MIK]},
+    'grapes': {'text': 'Whites: Ryzlink Vlašský (Welschriesling), Pálava, Veltlínské Zelené, Ryzlink Rýnský, Chardonnay, Rulandské Bílé, Rulandské Šedé, Sauvignon, Tramín Červený. Reds: Rulandské Modré, Frankovka, Svatovavřinecké, Zweigeltrebe, Cabernet Moravia.', 'src': [t6ce6.CZ_AGR, t6ce6.EU_MIK]},
+    'levels': {'text': 'Mikulovská PDO (EU PDO-CZ-A0897, protected 2006): Jakostní víno and Czech Prívlastek ripeness ladder (Kabinetní through Ledové and Slámové víno), plus sparkling and liqueur wines; maximum yield 14,000 kg/ha.', 'src': [t6ce6.CZ_AGR, t6ce6.EU_MIK]},
+    'area': {'text': 'Jurassic limestone slopes of the Pálava Hills and surrounding loess plains around Mikulov, Valtice and Pavlov in southern Moravia.', 'src': [t6ce6.CZ_AGR, t6ce6.EU_MIK]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Mikulovská wines'), 'age': NO_AGE9('Mikulovská'),
+    'food': NA('Not available: the checked Czech Ministry of Agriculture / eAmbrosia specifications name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'cz-znojmo', 'why': 'Western Moravian neighbour with granitic soils and VOC Znojmo'}, {'id': 'cz-velkopavlovicka', 'why': 'Adjacent Moravian sub-region to the north-east known for reds and whites'}, {'id': 'cz-slovacka', 'why': 'Eastern Moravian neighbour bordering Slovakia'}],
+    'producers': NO_TIERS8('Mikulovská'),
+}
+C['sk-nitrianska'] = {
+    'checked': '2026-12-27', 'wine': 'Nitrianska (crisp high-acid Slovak whites, reds and Sekts)', 'colour': 'White, red and sparkling', 'grape': 'Rizling Vlašský, Veltlínské Zelené, Frankovka Modrá',
+    'say': [{'text': 'Nitrianska', 'na': 'The checked Slov-Lex / eAmbrosia Nitrianska specifications give no pronunciation guide.', 'src': [t6ce6.SK_SLX]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: balanced, harmonious, ripe and pronounced fruity wines lifted by higher natural acidity, alongside fresh, higher-acidity traditional Sekts.', 'src': [t6ce6.SK_SLX, t6ce6.EU_NIT]},
+    'style': {'text': 'Crisp, higher-acidity dry and predicate whites, fruity reds and fresh sparkling wines (Sekt V.O.) from western Slovak foothills.', 'src': [t6ce6.SK_SLX, t6ce6.EU_NIT]},
+    'grapes': {'text': 'Principal whites: Rizling Vlašský, Veltlínské Zelené, Rizling Rýnsky, Rulandské Biele, Müller Thurgau, Dievčie Hrozno, Tramín Červený, Devín. Reds: Frankovka Modrá, Svatovavřinecké, Cabernet Sauvignon, Dunaj, Alibernet.', 'src': [t6ce6.SK_SLX, t6ce6.EU_NIT]},
+    'levels': {'text': 'Nitrianska CHOP (EU PDO-SK-A1357, protected 2006; Slovak Act 313/2009 Z. z.): Víno CHOP, Akostné víno, Akostné víno s prívlastkom, Sekt V.O. and liqueur wines; maximum yield 18,000 kg/ha.', 'src': [t6ce6.SK_SLX, t6ce6.EU_NIT]},
+    'area': {'text': 'Southern foothills of the Považský Inovec and Tribeč mountains extending into the Danubian Lowland around Nitra, Topoľčany, Zlaté Moravce and Vráble.', 'src': [t6ce6.SK_SLX, t6ce6.EU_NIT]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Nitrianska wines'), 'age': NO_AGE9('Nitrianska'),
+    'food': NA('Not available: the checked Slov-Lex / eAmbrosia Nitrianska specifications name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'pork', 'cheese'],
+    'try': [{'id': 'sk-malokarpatska', 'why': 'Western Slovak neighbour along the Little Carpathians'}, {'id': 'sk-juznoslovenska', 'why': 'Warmer Danubian plain neighbour to the south'}, {'id': 'sk-vinohradnicka-oblast-tokaj', 'why': 'Eastern Slovak volcanic Tokaj PDO for comparison'}],
+    'producers': NO_TIERS8('Nitrianska'),
+}
+C['ro-murfatlar'] = {
+    'checked': '2026-12-27', 'wine': 'Murfatlar (Dobrogea chalk-plateau whites, reds and liqueur wines)', 'colour': 'White, red, rosé and fortified', 'grape': 'Chardonnay, Pinot Gris, Fetească Neagră',
+    'say': [{'text': 'Murfatlar', 'na': 'The checked Romanian ONVPV / eAmbrosia Murfatlar specifications give no pronunciation guide.', 'src': [t6ce6.RO_MUR]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: golden white liqueur wines with ripe fruit, white flowers and a creamy, velvety palate; violet-to-brick red liqueur wines with black fruit, a touch of maderisation and ageing bouquet; alongside dry to late-harvest still wines.', 'src': [t6ce6.RO_MUR, t6ce6.EU_MUR]},
+    'style': {'text': 'Sun-ripened Black Sea chalk-plateau dry, late-harvest and traditional liqueur wines in white, rosé and red.', 'src': [t6ce6.RO_MUR, t6ce6.EU_MUR]},
+    'grapes': {'text': 'Whites: Chardonnay, Pinot Gris, Muscat Ottonel, Tămâioasă Românească. Reds: Cabernet Sauvignon, Merlot, Pinot Noir, Fetească Neagră.', 'src': [t6ce6.RO_MUR, t6ce6.EU_MUR]},
+    'levels': {'text': 'DOC Murfatlar (EU PDO-RO-A0624, protected 2007; ONVPV specification amended per Reg. (EU) 2024/2042): DOC-CMD, DOC-CT (late harvest), DOC-CIB (noble rot/raisined) and Vin licoros; maximum yield 95 hl/ha.', 'src': [t6ce6.RO_MUR, t6ce6.EU_MUR]},
+    'area': {'text': 'Chalky limestone plateaus of central Dobrogea between the Danube and the Black Sea coast inland from Constanța in south-eastern Romania.', 'src': [t6ce6.RO_MUR, t6ce6.EU_MUR]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Murfatlar wines'), 'age': NO_AGE9('Murfatlar'),
+    'food': NA('Not available: the checked Romanian ONVPV / eAmbrosia Murfatlar specifications name no specific dish pairings.'), 'foods': ['meat', 'poultry', 'cheese', 'dessert'],
+    'try': [{'id': 'ro-dealu-mare', 'why': 'Sub-Carpathian Romanian red-wine DOC led by Fetească Neagră'}, {'id': 'ro-cotnari', 'why': 'Moldavian Romanian sweet-wine DOC benchmark'}, {'id': 'ro-tarnave', 'why': 'Cooler Transylvanian Romanian white-wine DOC'}],
+    'producers': NO_TIERS8('Murfatlar'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))

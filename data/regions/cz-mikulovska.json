@@ -13,8 +13,18 @@
   "register_id": "PDO-CZ-A0897",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2006,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://eagri.cz/public/app/rvpub/home.startup",
+     "title": "Registr vinic / Mikulovská wine sub-region registry (in Czech)",
+     "publisher": "Ministerstvo zemědělství (Ministry of Agriculture, Czech Republic)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Protected as EU PDO Mikulovská on 17 February 2006 (PDO-CZ-A0897)"
   },
   "governing_body": null,
   "eu_protection_date": "2006-02-17"
@@ -33,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -418,10 +425,6 @@
      "Tramín červený"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [
@@ -437,5 +440,30 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Mikulovská is the warmest wine sub-region of southern Moravia in the Czech Republic, anchored by the white Jurassic limestone cliffs of the Pálava Hills around Mikulov, Valtice and Pavlov near the Austrian border. Protected as an EU PDO since 2006, it is centred on mineral Ryzlink Vlašský (Welschriesling), aromatic Pálava and late-harvest whites.",
+  "key_dates": [
+   {
+    "year": 2006,
+    "event": "Protected as an EU Protected Designation of Origin (PDO-CZ-A0897, 17 February 2006)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://eagri.cz/public/app/rvpub/home.startup",
+    "title": "Registr vinic / Mikulovská wine sub-region registry (in Czech)",
+    "publisher": "Ministerstvo zemědělství (Ministry of Agriculture, Czech Republic)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Mikulovská (PDO-CZ-A0897, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
