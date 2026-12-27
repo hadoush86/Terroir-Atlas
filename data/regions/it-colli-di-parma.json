@@ -43,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -227,5 +224,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Colli di Parma is an Emilia-Romagna hillside DOC south of Parma (EU PDO-IT-A0292). It spans dry to sweet aromatic Malvasia, Sauvignon, Chardonnay and Pinot whites (still and spumante), slightly fizzy Rosso and varietal reds.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Italian DOC registered on EU eAmbrosia (PDO-IT-A0292)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Colli di Parma (PDO-IT-A0292, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
