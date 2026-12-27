@@ -43,10 +43,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -108,5 +108,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Casauria is an Abruzzo red-wine DOCG in the Pescara valley foothills of central Italy (EU PDO-IT-02972). Dedicated to Montepulciano, it produces dry, full, tannic reds aged at least 18 months (24 months for Riserva).",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Italian DOCG registered on EU eAmbrosia (PDO-IT-02972)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Casauria (PDO-IT-02972, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
