@@ -61,12 +61,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -281,5 +278,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Marsannay is the northernmost village AOC of the Côte de Nuits, immediately south of Dijon across Marsannay-la-Côte, Couchey and Chenôve. Initially recognised by decree on 19 May 1987 (EU PDO-FR-A0175), it uniquely permits red, white and rosé wines under the same village name.",
+  "key_dates": [
+   {
+    "year": 1987,
+    "event": "Recognised as an AOC by decree of 19 May 1987 (EU PDO-FR-A0175)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Marsannay (PDO-FR-A0175, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

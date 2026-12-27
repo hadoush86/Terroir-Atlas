@@ -80,12 +80,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -270,5 +267,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Morey-Saint-Denis is a village AOC on the Côte de Nuits positioned between Gevrey-Chambertin and Chambolle-Musigny. Initially recognised by decree on 8 December 1936 (EU PDO-FR-A0913), it produces structured dry red Pinot Noir and a small share of dry white Chardonnay.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "Recognised as an AOC by decree of 8 December 1936 (EU PDO-FR-A0913)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Morey-Saint-Denis (PDO-FR-A0913, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

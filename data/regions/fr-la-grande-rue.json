@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -249,5 +246,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "La Grande Rue is a narrow monopole Grand Cru AOC running between La Tâche and Romanée-Conti in Vosne-Romanée. Elevated to Grand Cru AOC by decree on 2 July 1992 (EU PDO-FR-A0581), it produces fragrant, finely balanced dry red Pinot Noir wines.",
+  "key_dates": [
+   {
+    "year": 1992,
+    "event": "Recognised as a Grand Cru AOC by decree of 2 July 1992 (EU PDO-FR-A0581)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "La Grande Rue (PDO-FR-A0581, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

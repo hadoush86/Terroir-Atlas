@@ -83,12 +83,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -275,5 +272,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Corton is the largest Grand Cru AOC in the Côte de Beaune, wrapping around the hill of Corton across Aloxe-Corton, Pernand-Vergelesses and Ladoix-Serrigny. Initially recognised by decree on 31 July 1937 (EU PDO-FR-A0319), it covers structured red Pinot Noir alongside a smaller volume of dry white Chardonnay.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Recognised as an AOC by decree of 31 July 1937 (EU PDO-FR-A0319)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Corton (PDO-FR-A0319, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
