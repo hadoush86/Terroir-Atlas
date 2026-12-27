@@ -3,7 +3,7 @@
  "kind": "typical",
  "checked": "2026-12-16",
  "wine": "Napa Valley Cabernet Sauvignon",
- "colour": "red",
+ "colour": "Red",
  "grape": "Cabernet Sauvignon",
  "say": [
   {
@@ -140,7 +140,8 @@
  "foods": [
   "meat",
   "cheese",
-  "pasta"
+  "pasta",
+  "dessert"
  ],
  "try": [
   {
@@ -191,6 +192,30 @@
       "tier": "reliable"
      }
     ]
+   }
+  ]
+ },
+ "grapes": {
+  "text": "Cabernet Sauvignon leads plantings, followed by Chardonnay, Merlot, Sauvignon Blanc, Pinot Noir and Zinfandel; US AVA rules govern geographic origin (≥85% from Napa Valley) rather than permitted grape varieties.",
+  "src": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.23",
+    "title": "27 CFR § 9.23 Napa Valley",
+    "publisher": "Electronic Code of Federal Regulations (TTB)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
+ },
+ "levels": {
+  "text": "American Viticultural Area (AVA, 27 CFR § 9.23, established 1981) containing 17 nested sub-AVAs; US AVA law certifies geographic origin (≥85% grapes from the AVA) rather than quality tiers.",
+  "src": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.23",
+    "title": "27 CFR § 9.23 Napa Valley",
+    "publisher": "Electronic Code of Federal Regulations (TTB)",
+    "accessed": "2026-12-27",
+    "tier": "official"
    }
   ]
  }
