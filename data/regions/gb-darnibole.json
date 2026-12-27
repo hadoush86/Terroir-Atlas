@@ -13,8 +13,18 @@
   "register_id": "PDO-GB-N1636",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2017,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/protected-food-drink-names/darnibole",
+     "title": "Darnibole: UK Protected Designation of Origin (PDO) specification",
+     "publisher": "Department for Environment, Food & Rural Affairs (UK GI register)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Registered as EU PDO Darnibole on 19 May 2017 (PDO-GB-N1636); UK GI scheme registered 10 March 2021"
   },
   "governing_body": null,
   "eu_protection_date": "2017-05-19"
@@ -33,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -109,13 +116,37 @@
   ]
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2017-05-19; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Darnibole is a single-vineyard Protected Designation of Origin covering five hectares of Devonian slate slopes in northern Cornwall, south-west England. Registered as an EU PDO in May 2017 (and carried into the UK GI register in 2021), it is dedicated strictly to bone-dry, still white wine made 100% from Bacchus.",
+  "key_dates": [
+   {
+    "year": 2017,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-GB-N1636, 19 May 2017)"
+   },
+   {
+    "year": 2021,
+    "event": "Registered under the UK Protected Geographical Food and Drink Names scheme (10 March 2021)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.uk/protected-food-drink-names/darnibole",
+    "title": "Darnibole: UK Protected Designation of Origin (PDO) specification",
+    "publisher": "Department for Environment, Food & Rural Affairs (UK GI register)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Darnibole (PDO-GB-N1636, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

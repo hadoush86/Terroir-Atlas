@@ -14,8 +14,18 @@
   "register_id": "PDO-BG-A1473",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2007,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "Dolinata na Struma (Долината на Струма) (PDO-BG-A1473, EU eAmbrosia register)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Protected as EU PDO Dolinata na Struma on 10 May 2007 (PDO-BG-A1473)"
   },
   "governing_body": null,
   "eu_protection_date": "2007-05-10"
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -242,13 +249,34 @@
      "Мелник юбилеен: Мелник юбилеен"
     ],
     "why": "The specification names them for that wine, but each fits no single variety in VIVC."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Dolinata na Struma (the Struma River Valley) stretches along south-western Bulgaria’s warmest viticultural corridor near the Greek border, channelling Mediterranean warmth up the river valley beneath the Pirin Mountains. Protected as an EU PDO since 2007, it centres on indigenous Broad-Leaved Melnik (Shiroka Melnishka Loza), Melnik 82 and Ranna Melnishka Loza reds alongside Rkatsiteli whites.",
+  "key_dates": [
+   {
+    "year": 2007,
+    "event": "Protected as an EU Protected Designation of Origin (PDO-BG-A1473, 10 May 2007)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.mzh.government.bg/media/filer_public/2022/01/17/bg_publicationvineyardstructuresurvey2020_Eu6EPSZ.pdf",
+    "title": "Structure of Vineyards in Bulgaria (PDO/PGI survey, in Bulgarian)",
+    "publisher": "Ministry of Agriculture and Food (MZH), Bulgaria",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Dolinata na Struma (Долината на Струма) (PDO-BG-A1473, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

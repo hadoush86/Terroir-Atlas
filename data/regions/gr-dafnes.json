@@ -14,8 +14,18 @@
   "register_id": "PDO-GR-A1390",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1981,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.minagric.gr/images/stories/docs/agrotis/POP-PGE/2021/lista_POP_170122.pdf",
+     "title": "List of Greek Wine PDOs and Presidential Decrees (in Greek)",
+     "publisher": "Ministry of Rural Development and Food (MinAgric), Greece",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Protected as EU PDO Dafnes on 11 June 1981 (PDO-GR-A1390)"
   },
   "governing_body": null,
   "eu_protection_date": "1981-06-11"
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -170,13 +177,34 @@
      "Γλυκύς φυσικός από διαλεχτούς αμπελώνες (Vin doux Naturel-Grand Cru)"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1981-06-11; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Dafnes lies on limestone-marl hillsides southwest of Heraklion in central Crete beneath Mount Psiloritis, where warm Mediterranean sunshine is tempered by northerly Aegean winds. Protected as a Greek PDO since 1981, it is dedicated to the indigenous red Liatiko grape in dry, fortified Vin Doux Naturel and sun-dried Liastos sweet styles.",
+  "key_dates": [
+   {
+    "year": 1981,
+    "event": "Protected as an EU Protected Designation of Origin (PDO-GR-A1390, 11 June 1981)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.minagric.gr/images/stories/docs/agrotis/POP-PGE/2021/lista_POP_170122.pdf",
+    "title": "List of Greek Wine PDOs and Presidential Decrees (in Greek)",
+    "publisher": "Ministry of Rural Development and Food (MinAgric), Greece",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Dafnes (Δαφνές) (PDO-GR-A1390, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

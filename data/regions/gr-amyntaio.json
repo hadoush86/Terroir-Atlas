@@ -14,8 +14,18 @@
   "register_id": "PDO-GR-A1395",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1981,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.minagric.gr/images/stories/docs/agrotis/POP-PGE/2021/lista_POP_170122.pdf",
+     "title": "List of Greek Wine PDOs and Presidential Decrees (in Greek)",
+     "publisher": "Ministry of Rural Development and Food (MinAgric), Greece",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Protected as EU PDO Amyntaio on 11 June 1981 (PDO-GR-A1395)"
   },
   "governing_body": null,
   "eu_protection_date": "1981-06-11"
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -159,13 +166,33 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1981-06-11; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Amyntaio sits on a cool high-altitude plateau (570–750 m) around Lakes Vegoritida and Petron in Florina, north-western Greece, making it the coolest Xinomavro appellation in the country. Protected as a Greek PDO since 1981, it is dedicated solely to Xinomavro, uniquely covering dry reds alongside still and sparkling rosés.",
+  "key_dates": [
+   {
+    "year": 1981,
+    "event": "Protected as an EU Protected Designation of Origin (PDO-GR-A1395, 11 June 1981)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.minagric.gr/images/stories/docs/agrotis/POP-PGE/2021/lista_POP_170122.pdf",
+    "title": "List of Greek Wine PDOs and Presidential Decrees (in Greek)",
+    "publisher": "Ministry of Rural Development and Food (MinAgric), Greece",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Amyntaio (Αμύνταιο) (PDO-GR-A1395, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

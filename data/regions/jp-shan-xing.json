@@ -17,8 +17,18 @@
   "register_id": "UK shan-xing-slash-yamagata-wine",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The national creation date is not in the sources loaded so far."
+   "value": 2021,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.nta.go.jp/english/taxes/liquor_administration/geographical/02.htm",
+     "title": "Information on Geographical Indications (GIs) protected in Japan: Yamagata (designated 30 June 2021)",
+     "publisher": "National Tax Agency (NTA), Japan",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Designated as Japanese Geographical Indication GI “山形 (Yamagata)” for wine by the National Tax Agency on 30 June 2021"
   },
   "governing_body": null,
   "status_note": "UK registration 2024-12-20"
@@ -37,10 +47,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national register cross-check",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
@@ -79,5 +89,34 @@
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Yamagata-ken, ADM1); position approximate, no defined boundary in the data.",
   "photo_note": "The photo shows the land around one point in this area, not all of it."
+ },
+ "history": {
+  "text": "Yamagata (山形) is a cool northern-Honshu wine prefecture in the Tohoku region along the Sea of Japan, framed by heavy-snow mountain basins and alluvial fans. Designated by Japan’s National Tax Agency as Geographical Indication GI Yamagata for wine on 30 June 2021, it covers crisp, high-acid dry, sweet and sparkling white, red and rosé wines.",
+  "key_dates": [
+   {
+    "year": 2021,
+    "event": "Designated as Japanese Geographical Indication GI “山形 (Yamagata)” for wine (NTA, 30 June 2021)"
+   },
+   {
+    "year": 2024,
+    "event": "Protected in the UK geographical indications register (20 December 2024)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.nta.go.jp/english/taxes/liquor_administration/02_3.htm",
+    "title": "Product Specification of Geographical Indication “山形 (Yamagata)” (Wine)",
+    "publisher": "National Tax Agency (NTA), Japan",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.nta.go.jp/english/taxes/liquor_administration/geographical/02.htm",
+    "title": "Information on Geographical Indications (GIs) protected in Japan: Yamagata (designated 30 June 2021)",
+    "publisher": "National Tax Agency (NTA), Japan",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

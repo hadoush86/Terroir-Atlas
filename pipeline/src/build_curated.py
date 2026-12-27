@@ -8677,6 +8677,126 @@ C['ro-murfatlar'] = {
     'producers': NO_TIERS8('Murfatlar'),
 }
 
+import t6_med6 as t6md6
+
+C['gr-amyntaio'] = {
+    'checked': '2026-12-27', 'wine': 'Amyntaio (cool-plateau Xinomavro reds, rosés and sparkling rosé)', 'colour': 'Red, rosé and sparkling rosé', 'grape': 'Xinomavro',
+    'say': [{'text': 'Amyntaio', 'na': 'The checked Greek MinAgric / eAmbrosia Amyntaio specifications give no pronunciation guide.', 'src': [t6md6.GR_MIN]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: bright, deep-ruby dry reds shifting with age from forest fruits, sour cherry and plum toward dried fruit, dried tomato and fig with ripe tannins and a very long finish; plus fruity dry rosés and dry or semi-dry sparkling rosés.', 'src': [t6md6.GR_MIN, t6md6.EU_AMY]},
+    'style': {'text': 'High-altitude northern Greek Xinomavro in structured dry red, crisp dry rosé and sparkling rosé styles.', 'src': [t6md6.GR_MIN, t6md6.EU_AMY]},
+    'grapes': {'text': '100% Xinomavro.', 'src': [t6md6.GR_MIN, t6md6.EU_AMY]},
+    'levels': {'text': 'PDO Amyntaio (EU PDO-GR-A1395, protected 1981): dry red, dry rosé, and dry or semi-dry sparkling rosé; maximum yield 80 hl/ha.', 'src': [t6md6.GR_MIN, t6md6.EU_AMY]},
+    'area': {'text': 'Cool sandy-loam and limestone plateau (570–750 m) around Lakes Vegoritida and Petron in Florina, north-western Greece.', 'src': [t6md6.GR_MIN, t6md6.EU_AMY]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Amyntaio wines'), 'age': NO_AGE9('Amyntaio'),
+    'food': NA('Not available: the checked Greek MinAgric / eAmbrosia Amyntaio specifications name no specific dish pairings.'), 'foods': ['meat', 'poultry', 'cheese'],
+    'try': [{'id': 'gr-goumenissa', 'why': 'Northern Greek neighbour blending Xinomavro with Negoska'}, {'id': 'gr-nemea', 'why': 'Peloponnese benchmark red PDO built on Agiorgitiko'}, {'id': 'gr-drama', 'why': 'Fellow northern Greek continental appellation to the east'}],
+    'producers': NO_TIERS8('Amyntaio'),
+}
+C['gr-dafnes'] = {
+    'checked': '2026-12-27', 'wine': 'Dafnes (Cretan Liatiko dry, fortified and sun-dried sweet reds)', 'colour': 'Red and sweet red', 'grape': 'Liatiko',
+    'say': [{'text': 'Dafnes', 'na': 'The checked Greek MinAgric / eAmbrosia Dafnes specifications give no pronunciation guide.', 'src': [t6md6.GR_MIN]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: lively red dry wines intense with ripe red fruit and sweet spice, full and high in alcohol with very soft tannins; and dark-caramel sweet liqueur and sun-dried Liastos reds with chocolate, coffee and dried fruit.', 'src': [t6md6.GR_MIN, t6md6.EU_DAF]},
+    'style': {'text': 'Mediterranean Cretan Liatiko reds spanning dry table wines, fortified Vin Doux Naturel and sun-dried Liastos sweet wines.', 'src': [t6md6.GR_MIN, t6md6.EU_DAF]},
+    'grapes': {'text': 'Liatiko (primary) with Mandilaria permitted in the specification.', 'src': [t6md6.GR_MIN, t6md6.EU_DAF]},
+    'levels': {'text': 'PDO Dafnes (EU PDO-GR-A1390, protected 1981): dry red, Vin Doux, Vin Doux Naturel and naturally sweet sun-dried Liastos; maximum yield 95.37 hl/ha.', 'src': [t6md6.GR_MIN, t6md6.EU_DAF]},
+    'area': {'text': 'Limestone-marl slopes around Dafnes southwest of Heraklion in central Crete beneath Mount Psiloritis.', 'src': [t6md6.GR_MIN, t6md6.EU_DAF]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Dafnes wines'), 'age': NO_AGE9('Dafnes'),
+    'food': NA('Not available: the checked Greek MinAgric / eAmbrosia Dafnes specifications name no specific dish pairings.'), 'foods': ['meat', 'cheese', 'dessert'],
+    'try': [{'id': 'gr-peza', 'why': 'Adjacent central Crete PDO pairing Kotsifali with Mandilaria'}, {'id': 'gr-archanes', 'why': 'Neighbouring Heraklion red-only PDO in central Crete'}, {'id': 'gr-santorini', 'why': 'Aegean island benchmark also producing sun-dried sweet wines'}],
+    'producers': NO_TIERS8('Dafnes'),
+}
+C['cy-pitsilia'] = {
+    'checked': '2026-12-27', 'wine': 'Pitsilia (high-altitude Troodos citrus whites and sturdy reds)', 'colour': 'White and red', 'grape': 'Xynisteri, Maratheftiko, Mavro',
+    'say': [{'text': 'Pitsilia', 'na': 'The checked EU eAmbrosia Pitsilia specification gives no pronunciation guide.', 'src': [t6md6.EU_PIT]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: whites with citrus aromas, rich body, lemony acidity and an intense aftertaste; reds with an intense bouquet, rich concentration, full body and sturdy tannins.', 'src': [t6md6.EU_PIT]},
+    'style': {'text': 'High-elevation mountain dry whites with brisk citrus acidity and concentrated, oak- and bottle-aged reds.', 'src': [t6md6.EU_PIT]},
+    'grapes': {'text': 'Principal whites: Xynisteri, Chardonnay, Sauvignon Blanc, Sémillon. Principal reds: Maratheftiko, Mavro, Ofthalmo, Cabernet Sauvignon, Cabernet Franc, Merlot, Syrah, Monastrell.', 'src': [t6md6.EU_PIT]},
+    'levels': {'text': 'PDO Pitsilia (EU PDO-CY-A1627, protected 2006): dry white and red wines; reds require 6 months bottle ageing (Maratheftiko also 6 months in oak); maximum yield 10,000 kg/ha.', 'src': [t6md6.EU_PIT]},
+    'area': {'text': 'Steep terraced volcanic igneous slopes of the eastern Troodos Mountains in Cyprus, reaching above 1,200 m elevation.', 'src': [t6md6.EU_PIT]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Pitsilia wines'), 'age': NO_AGE9('Pitsilia'),
+    'food': NA('Not available: the checked EU eAmbrosia Pitsilia specification names no specific dish pairings.'), 'foods': ['seafood', 'meat', 'poultry', 'cheese'],
+    'try': [{'id': 'cy-krasochoria-lemesou', 'why': 'Neighbouring Troodos-slope Cypriot PDO on limestone soils'}, {'id': 'gr-santorini', 'why': 'Eastern Mediterranean volcanic island appellation with high-acid whites'}, {'id': 'gr-dafnes', 'why': 'Fellow eastern Mediterranean island PDO'}],
+    'producers': NO_TIERS8('Pitsilia'),
+}
+C['mt-gozo'] = {
+    'checked': '2026-12-27', 'wine': 'Gozo (Mediterranean island DOK whites, rosés and reds)', 'colour': 'White, rosé, red and sparkling', 'grape': 'Girgentina, Ġellewża, Merlot',
+    'say': [{'text': 'Gozo', 'na': 'The checked EU eAmbrosia Gozo specification gives no pronunciation guide.', 'src': [t6md6.EU_GOZ]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: clear, harmonious varietal and blended wines—light-straw to golden oaked whites, pale-to-intense pink rosés and ruby-to-deep reds, with Riżerva aged in barrique and bottle.', 'src': [t6md6.EU_GOZ]},
+    'style': {'text': 'Sea-breeze-moderated Maltese island dry whites, rosés, structured reds, sparkling and late-harvest wines.', 'src': [t6md6.EU_GOZ]},
+    'grapes': {'text': 'Indigenous Girgentina (white) and Ġellewża (red) alongside Merlot, Cabernet Sauvignon, Cabernet Franc, Syrah, Grenache, Chardonnay, Sauvignon Blanc and Vermentino.', 'src': [t6md6.EU_GOZ]},
+    'levels': {'text': 'DOK Gozo / Għawdex (EU PDO-MT-A1629, protected 2009): still white, rosé, red (including Riżerva), sparkling and late-harvest wines; maximum yield 91 hl/ha.', 'src': [t6md6.EU_GOZ]},
+    'area': {'text': 'Limestone and clay hillsides across the island of Gozo (Għawdex), the second-largest island of the Maltese archipelago.', 'src': [t6md6.EU_GOZ]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Gozo wines'), 'age': NO_AGE9('Gozo'),
+    'food': NA('Not available: the checked EU eAmbrosia Gozo specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'mt-malta', 'why': 'Sister Maltese archipelago DOK on the main island of Malta'}, {'id': 'it-sicilia', 'why': 'Nearby central Mediterranean island appellation just north across the Malta Channel'}, {'id': 'it-pantelleria', 'why': 'Neighbouring small central Mediterranean island DOC'}],
+    'producers': NO_TIERS8('Gozo'),
+}
+C['ge-manavi'] = {
+    'checked': '2026-12-27', 'wine': 'Manavi (Kakheti dry Kakhuri Mtsvane white)', 'colour': 'White only', 'grape': 'Kakhuri Mtsvane',
+    'say': [{'text': 'Manavi', 'na': 'The checked National Wine Agency of Georgia / UK GI Manavi specifications give no pronunciation guide.', 'src': [t6md6.GE_MAN]}],
+    'taste': {'text': 'Per the National Wine Agency of Georgia / UK GI specification: dry white wine (≤ 4 g/l residual sugar) made from Kakhuri Mtsvane in Outer Kakheti, harvested at up to 10 tonnes/ha.', 'src': [t6md6.GE_MAN, t6md6.UK_MAN]},
+    'style': {'text': 'White-only Georgian appellation devoted strictly to dry Kakhuri Mtsvane.', 'src': [t6md6.GE_MAN, t6md6.UK_MAN]},
+    'grapes': {'text': 'Kakhuri Mtsvane.', 'src': [t6md6.GE_MAN, t6md6.UK_MAN]},
+    'levels': {'text': 'Manavi Appellation of Origin (Sakpatenti AO No. 788, registered 21 August 2006): dry white wine only (≤ 4 g/l sugar), maximum yield 10,000 kg/ha and 650 l/t.', 'src': [t6md6.GE_MAN, t6md6.UK_MAN]},
+    'area': {'text': 'South-western foothills of the Gombori Range around the village of Manavi in Outer Kakheti, eastern Georgia.', 'src': [t6md6.GE_MAN, t6md6.UK_MAN]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Manavi wines'), 'age': NO_AGE9('Manavi'),
+    'food': NA('Not available: the checked National Wine Agency of Georgia / UK GI Manavi specifications name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'ge-tsinandali', 'why': 'Fellow Kakheti dry white appellation pairing Rkatsiteli and Kakhuri Mtsvane'}, {'id': 'ge-napareuli', 'why': 'Left-bank Alazani Kakheti appellation covering dry white and Saperavi red'}, {'id': 'ge-vazisubani', 'why': 'Neighbouring Kakheti dry white appellation'}],
+    'producers': NO_TIERS8('Manavi'),
+}
+C['md-valul-lui-traian'] = {
+    'checked': '2026-12-27', 'wine': 'Valul lui Traian (southern Moldovan dry reds, whites and liqueur wines)', 'colour': 'Red, white, rosé, sparkling and fortified', 'grape': 'Fetească Neagră, Cabernet Sauvignon, Fetească Albă',
+    'say': [{'text': 'Valul lui Traian', 'na': 'The checked AGEPI / ONVV Valul lui Traian records give no pronunciation guide.', 'src': [t6md6.MD_AGEPI]}],
+    'taste': {'text': 'Per the Moldovan ONVV / AGEPI IGP specification: full-ripened southern steppe dry whites, rosés and reds alongside quality sparkling wines and rich liqueur wines showing nutmeg, dried fruit and honey in whites and plum and chocolate in reds.', 'src': [t6md6.MD_AGEPI, t6md6.MD_ONVV]},
+    'style': {'text': 'Warm Black Sea-influenced southern Moldovan dry still wines, quality sparkling wines and sweet liqueur wines.', 'src': [t6md6.MD_AGEPI, t6md6.MD_ONVV]},
+    'grapes': {'text': 'Reds: Fetească Neagră, Cabernet Sauvignon, Cabernet Franc, Merlot, Rara Neagră. Whites: Fetească Albă, Fetească Regală, Riesling, Muscat Ottonel, Muscat Blanc, Sukholimanskii Belyi.', 'src': [t6md6.MD_AGEPI, t6md6.MD_ONVV]},
+    'levels': {'text': 'IGP Valul lui Traian (AGEPI IG-3, registered 1 November 2013; UK GI registered): still white, rosé and red, quality sparkling and aromatic sparkling, and fortified/dessert liqueur wines.', 'src': [t6md6.MD_AGEPI, t6md6.UK_VLT]},
+    'area': {'text': 'Carbonate chernozem plains of the Bugeac Steppe and Tigheci Hills across seven southern Moldovan districts from Leova and Cantemir to Cahul, Comrat and Vulcănești.', 'src': [t6md6.MD_AGEPI, t6md6.MD_ONVV]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Valul lui Traian wines'), 'age': NO_AGE9('Valul lui Traian'),
+    'food': NA('Not available: the checked AGEPI / ONVV Valul lui Traian specifications name no specific dish pairings.'), 'foods': ['meat', 'poultry', 'cheese', 'dessert'],
+    'try': [{'id': 'md-codru', 'why': 'Cooler forested central Moldovan IGP known for whites and sparkling'}, {'id': 'md-stefan-voda', 'why': 'South-eastern Moldovan IGP near the Dniester estuary'}, {'id': 'ro-murfatlar', 'why': 'Black Sea Dobrogea neighbour across the Romanian border'}],
+    'producers': NO_TIERS8('Valul lui Traian'),
+}
+C['bg-dolinata-na-struma'] = {
+    'checked': '2026-12-27', 'wine': 'Dolinata na Struma (warm Struma Valley Melnik reds and Rkatsiteli whites)', 'colour': 'Red and white', 'grape': 'Shiroka Melnishka Loza, Melnik 82, Rkatsiteli',
+    'say': [{'text': 'Dolinata na Struma', 'na': 'The checked Bulgarian MZH / eAmbrosia Dolinata na Struma specifications give no pronunciation guide.', 'src': [t6md6.EU_STR]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: mostly reds from Melnik varieties and Rubin showing ripe cherry, black fruit, plum, tobacco and spice with soft or velvety bodies and long finishes; plus fresh, fruity Rkatsiteli whites with peach and melon.', 'src': [t6md6.BG_MZH, t6md6.EU_STR]},
+    'style': {'text': 'Sun-drenched south-western Bulgarian dry reds led by indigenous Melnik varieties, plus crisp aromatic whites.', 'src': [t6md6.BG_MZH, t6md6.EU_STR]},
+    'grapes': {'text': 'Reds: Shiroka Melnishka Loza (Broad-Leaved Melnik), Melnik 82, Ranna Melnishka Loza, Melnishki Rubin, Pamid, Cabernet Sauvignon, Merlot. Whites: Rkatsiteli, Keratsuda, Chardonnay, Dimyat, Misket Cherven, Muscat Ottonel.', 'src': [t6md6.BG_MZH, t6md6.EU_STR]},
+    'levels': {'text': 'PDO Dolinata na Struma (EU PDO-BG-A1473, protected 2007): still red and white PDO wines; maximum yield 9,000 kg/ha.', 'src': [t6md6.BG_MZH, t6md6.EU_STR]},
+    'area': {'text': 'Warm alluvial and sandy-clay terraces along the Struma River valley beneath the Pirin Mountains in south-western Bulgaria.', 'src': [t6md6.BG_MZH, t6md6.EU_STR]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Dolinata na Struma wines'), 'age': NO_AGE9('Dolinata na Struma'),
+    'food': NA('Not available: the checked Bulgarian MZH / eAmbrosia specifications name no specific dish pairings.'), 'foods': ['meat', 'pork', 'cheese'],
+    'try': [{'id': 'bg-melnik', 'why': 'Historic town PDO nested within the Struma Valley corridor'}, {'id': 'bg-trakiyska-nizina', 'why': 'Southern Bulgarian PGI spanning the Thracian Lowlands'}, {'id': 'gr-drama', 'why': 'Cross-border northern Greek neighbour immediately south-east'}],
+    'producers': NO_TIERS8('Dolinata na Struma'),
+}
+C['gb-darnibole'] = {
+    'checked': '2026-12-27', 'wine': 'Darnibole (Cornish single-vineyard dry mineral Bacchus)', 'colour': 'White only', 'grape': 'Bacchus',
+    'say': [{'text': 'Darnibole', 'na': 'The checked DEFRA / EU eAmbrosia Darnibole specifications give no pronunciation guide.', 'src': [t6md6.UK_DAR]}],
+    'taste': {'text': 'Per the EU eAmbrosia / DEFRA specification: bone-dry, very pale still Bacchus—clean and fresh with a fine, mineral, almost smoky aroma, white-pepper edge, and apple, gooseberry, cumquat and white-peach notes.', 'src': [t6md6.UK_DAR, t6md6.EU_DAR]},
+    'style': {'text': 'Single-vineyard, bone-dry, mineral still English white wine made 100% from Bacchus.', 'src': [t6md6.UK_DAR, t6md6.EU_DAR]},
+    'grapes': {'text': '100% Bacchus.', 'src': [t6md6.UK_DAR, t6md6.EU_DAR]},
+    'levels': {'text': 'PDO Darnibole (EU PDO-GB-N1636, 2017; UK GI scheme 2021): single-vineyard still white wine only; maximum yield 56 hl/ha (8,000 kg/ha).', 'src': [t6md6.UK_DAR, t6md6.EU_DAR]},
+    'area': {'text': 'Five-hectare south-facing Devonian slate vineyard near Wadebridge in northern Cornwall, south-west England.', 'src': [t6md6.UK_DAR, t6md6.EU_DAR]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Darnibole wines'), 'age': NO_AGE9('Darnibole'),
+    'food': NA('Not available: the checked DEFRA / EU eAmbrosia Darnibole specifications name no specific dish pairings.'), 'foods': ['seafood', 'cheese'],
+    'try': [{'id': 'gb-sussex', 'why': 'South-east England PDO focused on chalk-slope sparkling and still wines'}, {'id': 'gb-english', 'why': 'National English wine PDO covering still and sparkling styles'}, {'id': 'gb-welsh', 'why': 'Neighbouring UK cool-climate PDO across the Bristol Channel'}],
+    'producers': NO_TIERS8('Darnibole'),
+}
+C['jp-shan-xing'] = {
+    'checked': '2026-12-27', 'wine': 'Yamagata GI (cool Tohoku crisp whites, reds and rosés)', 'colour': 'White, red, rosé and sparkling', 'grape': 'Delaware, Chardonnay, Merlot',
+    'say': [{'text': 'Yamagata', 'na': 'The checked National Tax Agency GI Yamagata specification gives no pronunciation guide.', 'src': [t6md6.JP_NTA]}],
+    'taste': {'text': 'Per the Japanese National Tax Agency GI Yamagata specification: whites with clear grape-derived flower and citrus aromas and rich, refreshing acidity; bright-to-deep red wines with refreshing acidity and mild astringency; and fruity, crisp rosés.', 'src': [t6md6.JP_NTA, t6md6.JP_LIST]},
+    'style': {'text': 'Cool northern-Honshu dry, sweet and effervescent white, red and rosé wines marked by bright acidity and pure grape aromatics.', 'src': [t6md6.JP_NTA, t6md6.JP_LIST]},
+    'grapes': {'text': 'Grapes harvested solely within Yamagata Prefecture per NTA GI rules, led by Delaware, Chardonnay, Merlot, Cabernet Sauvignon and Muscat Bailey A.', 'src': [t6md6.JP_NTA, t6md6.JP_LIST]},
+    'levels': {'text': 'GI “山形 (Yamagata)” (designated by Japan’s National Tax Agency on 30 June 2021): still and effervescent white, red and rosé wines; minimum total acidity 4.0 g/l.', 'src': [t6md6.JP_NTA, t6md6.JP_LIST]},
+    'area': {'text': 'Snow-fed mountain basins and alluvial fans across Yamagata Prefecture in northern Honshu’s Tohoku region along the Sea of Japan.', 'src': [t6md6.JP_NTA, t6md6.JP_LIST]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Yamagata GI wines'), 'age': NO_AGE9('Yamagata GI'),
+    'food': NA('Not available: the checked National Tax Agency GI Yamagata specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'pork'],
+    'try': [{'id': 'jp-hokkaido', 'why': 'Northernmost Japanese GI wine prefecture with even cooler maritime climate'}, {'id': 'jp-osaka', 'why': 'Western Honshu Japanese GI wine prefecture also featuring Delaware'}, {'id': 'gb-darnibole', 'why': 'Cool maritime single-origin white-wine counterpart'}],
+    'producers': NO_TIERS8('Yamagata GI'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))

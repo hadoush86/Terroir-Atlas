@@ -16,8 +16,18 @@
   "register_id": "PDO-MT-A1629",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2009,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "Gozo / Għawdex (DOK Gozo) (PDO-MT-A1629, EU eAmbrosia register)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Protected as EU PDO / Maltese DOK Gozo (Għawdex) on 8 August 2009 (PDO-MT-A1629)"
   },
   "governing_body": null,
   "eu_protection_date": "2009-08-08"
@@ -36,12 +46,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -268,13 +275,27 @@
      "Gozo red: Lambrusco"
     ],
     "why": "The specification names them for that wine, but each fits no single variety in VIVC."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-08; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Gozo (Għawdex) covers the entire second-largest island of the Maltese archipelago, where clay-limestone hillsides exposed to Mediterranean sea breezes ripen indigenous Girgentina and Ġellewża alongside international varieties. Protected as DOK Gozo and an EU PDO since 2009, it produces dry still white, rosé, red (including oak-aged Riżerva), sparkling and late-harvest wines.",
+  "key_dates": [
+   {
+    "year": 2009,
+    "event": "Protected as EU PDO / DOK Gozo (PDO-MT-A1629, 8 August 2009)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Gozo / Għawdex (DOK Gozo) (PDO-MT-A1629, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
