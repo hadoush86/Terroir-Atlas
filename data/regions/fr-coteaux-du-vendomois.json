@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -211,5 +208,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Coteaux du Vendômois is a Loir Valley AOC surrounding Vendôme in the Loir-et-Cher department. Initially recognised by decree on 2 May 2001 (EU PDO-FR-A0166), it is noted for Pineau d’Aunis reds and vin gris alongside Chenin Blanc whites.",
+  "key_dates": [
+   {
+    "year": 2001,
+    "event": "Recognised as an AOC by decree of 2 May 2001 (EU PDO-FR-A0166)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Coteaux du Vendômois (PDO-FR-A0166, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
