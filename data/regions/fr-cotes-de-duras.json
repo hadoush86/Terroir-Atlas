@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -278,5 +275,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Côtes de Duras is a South-West France AOC in Lot-et-Garonne immediately east of Bordeaux and south of Bergerac. Initially recognised by decree on 16 February 1937 (EU PDO-FR-A0165), it produces Bordeaux-variety dry reds, rosés and dry or sweet whites.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Recognised as an AOC by decree of 16 February 1937 (EU PDO-FR-A0165)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Côtes de Duras (PDO-FR-A0165, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

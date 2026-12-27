@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -239,5 +236,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Haut-Montravel is a sweet white-only AOC on elevated limestone plateaux in the western Bergerac region. Initially recognised by decree on 31 July 1937 (EU PDO-FR-A0152), it produces late-harvest and botrytised Sémillon, Sauvignon Blanc and Muscadelle.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Recognised as an AOC by decree of 31 July 1937 (EU PDO-FR-A0152)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Haut-Montravel (PDO-FR-A0152, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

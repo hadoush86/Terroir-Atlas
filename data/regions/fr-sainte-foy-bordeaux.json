@@ -57,12 +57,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -198,5 +195,23 @@
     }
    ]
   }
+ },
+ "history": {
+  "text": "Sainte-Foy-Bordeaux is a Bordeaux AOC on the eastern edge of the Gironde bordering Bergerac along the Dordogne valley. Initially recognised by decree on 31 July 1937 (EU PDO-FR-A0407), it produces Merlot-led reds plus dry and sweet white wines.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Recognised as an AOC by decree of 31 July 1937 (EU PDO-FR-A0407)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Sainte-Foy-Bordeaux (PDO-FR-A0407, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

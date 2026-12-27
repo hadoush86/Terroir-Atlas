@@ -57,12 +57,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -228,5 +225,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Pineau des Charentes is a fortified mistelle (vin de liqueur) AOC produced across the Cognac region of Charente and Charente-Maritime by arresting fresh grape must with Cognac eau-de-vie. Initially recognised by decree on 12 October 1945 (EU PDO-FR-A0489), it is made in white, rosé and red styles.",
+  "key_dates": [
+   {
+    "year": 1945,
+    "event": "Recognised as an AOC by decree of 12 October 1945 (EU PDO-FR-A0489)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Pineau des Charentes (PDO-FR-A0489, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
