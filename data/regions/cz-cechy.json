@@ -33,12 +33,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -419,5 +416,23 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Čechy (Bohemia) is the northern Czech wine-region PDO along the Elbe and Vltava valleys (EU PDO-CZ-A0888). Cool continental slopes yield delicate, piquant-acid whites, wild-strawberry rosés and cherry-and-plum reds across quality and predicate tiers.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Czech wine-region PDO registered on EU eAmbrosia (PDO-CZ-A0888)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Čechy (PDO-CZ-A0888, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

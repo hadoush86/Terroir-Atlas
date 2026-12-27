@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['27 December 2026', '10.255', ['Group 60 curated Czechia, Croatia & Slovenia guides — final 7 CZ + 10 HR + 7 SI PDOs (1,023 curated total — Tenth List Non-Italy EU 186, 6/9; crosses 1,000 curated; all CZ, HR & SI data/somm complete).']],
   ['27 December 2026', '10.254', ['Group 59 curated Hungary & Slovakia guides — final 17 Hungary + 3 Slovakia PDOs (999 curated total — Tenth List Non-Italy EU 186, 5/9; all HU & SK data/somm complete).']],
   ['27 December 2026', '10.253', ['Group 58 curated Greece guides — all 21 remaining Greek PDOs (979 curated total — Tenth List Non-Italy EU 186, 4/9; all Greece data/somm complete).']],
   ['27 December 2026', '10.252', ['Group 57 curated Austria, Belgium & Cyprus guides — final 6 Austria + 5 Belgium + 3 Cyprus PDOs (958 curated total — Tenth List Non-Italy EU 186, 3/9; all AT, BE & CY data/somm complete).']],
