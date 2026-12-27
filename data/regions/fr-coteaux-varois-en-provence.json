@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -310,5 +307,41 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Coteaux Varois en Provence occupies an elevated, limestone-rimmed amphitheatre in central Var around Brignoles, where cooler continental nights delay harvest relative to coastal Provence. Recognised as an AOC in 1993, it produces vivid dry rosés alongside structured Grenache-Syrah-Mourvèdre reds and aromatic Vermentino whites.",
+  "key_dates": [
+   {
+    "year": 1993,
+    "event": "Coteaux Varois AOC recognised in 1993 (renamed Coteaux Varois en Provence in 2005)"
+   },
+   {
+    "year": 2011,
+    "event": "Updated cahier des charges homologated by decree of 5 December 2011 (PDO-FR-A0725)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5886",
+    "title": "Cahier des charges Coteaux Varois en Provence (PDO-FR-A0725, eAmbrosia attachment 5886)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/coteaux-varois-en-provence-rose-24575",
+    "title": "Coteaux Varois en Provence — Fiche produit INAO",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Coteaux Varois en Provence (PDO-FR-A0725, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

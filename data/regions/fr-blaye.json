@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A0712",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/15394",
+     "title": "Cahier des charges Blaye (PDO-FR-A0712, eAmbrosia attachment 15394)",
+     "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Blaye AOC recognised by decree of 11 September 1936 (cahier des charges homologated 2011)"
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -44,12 +54,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -258,13 +265,37 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Blaye is a Right Bank red-only Bordeaux appellation occupying clay-limestone slopes on the northern side of the Gironde estuary opposite the Médoc. Recognised in 1936, it requires higher planting density and lower base yields than the wider Côtes de Bordeaux umbrella, producing structured Merlot-led reds.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "Blaye AOC recognised by decree of 11 September 1936"
+   },
+   {
+    "year": 2011,
+    "event": "Updated cahier des charges homologated by decree of 2 December 2011 (PDO-FR-A0712)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/15394",
+    "title": "Cahier des charges Blaye (PDO-FR-A0712, eAmbrosia attachment 15394)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Blaye (PDO-FR-A0712, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

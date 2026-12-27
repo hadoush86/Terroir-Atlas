@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -290,5 +287,34 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Côtes de Bergerac covers the same Dordogne communes as Bergerac in South-West France but enforces stricter ripeness and yield rules. Recognised in 1936, it produces deeper, oak-aged Merlot and Cabernet reds alongside off-dry to sweet moelleux whites from Sémillon, Sauvignon Blanc and Muscadelle.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "Côtes de Bergerac AOC recognised by decree of 11 September 1936"
+   },
+   {
+    "year": 2011,
+    "event": "Updated cahier des charges homologated by decree of 7 October 2011 (PDO-FR-A0191)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2635",
+    "title": "Cahier des charges Côtes de Bergerac (PDO-FR-A0191, eAmbrosia attachment 2635)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Côtes de Bergerac (PDO-FR-A0191, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

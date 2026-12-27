@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A0733",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2011,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000024546774/",
+     "title": "Décret n° 2011-1094 du 9 septembre 2011 relatif à l’appellation d’origine contrôlée « Fiefs vendéens »",
+     "publisher": "Légifrance / République française",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Promoted from VDQS (1965) to AOC by Décret n° 2011-1094 of 9 September 2011"
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -48,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -410,13 +417,44 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Fiefs Vendéens stretches across five coastal and inland terroirs in Vendée south of the Loire estuary—Brem, Mareuil, Pissotte, Chantonnay and Vix—on schist, rhyolite and Jurassic limestone soils. Recognised as a VDQS in 1965 and promoted to AOC in 2011, it makes dry whites, rosés and reds led by Chenin Blanc, Pinot Noir and Négrette.",
+  "key_dates": [
+   {
+    "year": 1965,
+    "event": "Fiefs Vendéens recognised as VDQS"
+   },
+   {
+    "year": 2011,
+    "event": "Promoted to AOC by Décret n° 2011-1094 of 9 September 2011 (PDO-FR-A0733)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000024546774/",
+    "title": "Décret n° 2011-1094 du 9 septembre 2011 relatif à l’appellation d’origine contrôlée « Fiefs vendéens »",
+    "publisher": "Légifrance / République française",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4518",
+    "title": "Cahier des charges Fiefs Vendéens (PDO-FR-A0733, eAmbrosia attachment 4518)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Fiefs Vendéens (PDO-FR-A0733, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

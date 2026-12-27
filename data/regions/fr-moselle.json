@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A0669",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2011,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.inao.gouv.fr/produit/moselle-blanc-22311",
+     "title": "Moselle — Fiche produit INAO",
+     "publisher": "Institut national de l’origine et de la qualité (INAO)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Moselle promoted from VDQS (1951) to AOC in 2011 (INAO / EU PDO-FR-A0669)"
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -246,13 +253,44 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Moselle is France’s north-easternmost Lorraine appellation, planted on south-east-facing limestone-marl hillsides along the Moselle river valley near Metz and Sierck-les-Bains. Recognised as VDQS in 1951 and promoted to AOC in 2011, it specialises in crisp, floral Auxerrois and Pinot Gris whites alongside light Pinot Noir reds and rosés.",
+  "key_dates": [
+   {
+    "year": 1951,
+    "event": "Vins de Moselle recognised as VDQS (9 August 1951)"
+   },
+   {
+    "year": 2011,
+    "event": "Moselle promoted to AOC (EU PDO-FR-A0669)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5214",
+    "title": "Cahier des charges Moselle (PDO-FR-A0669, eAmbrosia attachment 5214)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/moselle-blanc-22311",
+    "title": "Moselle — Fiche produit INAO",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Moselle (PDO-FR-A0669, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A0597",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1975,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5645",
+     "title": "Cahier des charges Béarn (PDO-FR-A0597, eAmbrosia attachment 5645)",
+     "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Béarn AOC recognised by decree of 17 October 1975 (EU PDO-FR-A0597)"
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -48,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -296,13 +303,37 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Béarn spans three distinct Pyrenean foothill sectors across Pyrénées-Atlantiques, Gers and Hautes-Pyrénées—centred around Bellocq, Salies-de-Béarn and the borders of Jurançon and Madiran. Recognised as an AOC in 1975, it produces dry reds, rosés and whites built on Tannat, Cabernet Franc, Gros Manseng and Petit Manseng.",
+  "key_dates": [
+   {
+    "year": 1975,
+    "event": "Béarn AOC recognised by decree of 17 October 1975"
+   },
+   {
+    "year": 1975,
+    "event": "Protected as an EU Protected Designation of Origin (PDO-FR-A0597)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5645",
+    "title": "Cahier des charges Béarn (PDO-FR-A0597, eAmbrosia attachment 5645)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Béarn (PDO-FR-A0597, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

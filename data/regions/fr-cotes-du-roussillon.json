@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -357,5 +354,34 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Côtes du Roussillon spans the sun-drenched Pyrenean amphitheatre of Pyrénées-Orientales bordering Catalonia, cooled by the Tramontane wind across schist, granite, gneiss and alluvial terraces. Recognised as an AOC on 28 March 1977, it makes deeply coloured Mediterranean reds and rosés from Carignan, Grenache, Syrah and Mourvèdre plus dry whites.",
+  "key_dates": [
+   {
+    "year": 1977,
+    "event": "Côtes du Roussillon AOC recognised by decree of 28 March 1977"
+   },
+   {
+    "year": 1977,
+    "event": "Protected as an EU Protected Designation of Origin (PDO-FR-A0919)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6399",
+    "title": "Cahier des charges Côtes du Roussillon (PDO-FR-A0919, eAmbrosia attachment 6399)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Côtes du Roussillon (PDO-FR-A0919, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

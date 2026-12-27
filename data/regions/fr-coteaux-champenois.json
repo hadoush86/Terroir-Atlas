@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A1364",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1974,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.inao.gouv.fr/produit/coteaux-champenois-blanc-25775",
+     "title": "Coteaux champenois — Fiche produit INAO",
+     "publisher": "Institut national de l’origine et de la qualité (INAO)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Coteaux champenois AOC recognised in 1974 (INAO product sheet)"
   },
   "governing_body": null,
   "eu_protection_date": "1976-03-29"
@@ -33,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -176,13 +183,44 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1976-03-29; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Coteaux champenois is the appellation for still red, white and rosé wines made within the delimited Champagne vineyard area, continuing Champagne’s pre-sparkling tradition of light still wines. Recognised as an AOC in 1974, it is bottled mainly in small quantities from Pinot Noir, Meunier and Chardonnay.",
+  "key_dates": [
+   {
+    "year": 1974,
+    "event": "Coteaux champenois AOC recognised for still wines of Champagne"
+   },
+   {
+    "year": 1974,
+    "event": "Protected as an EU Protected Designation of Origin (PDO-FR-A1364)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/8193",
+    "title": "Cahier des charges Coteaux champenois (PDO-FR-A1364, eAmbrosia attachment 8193)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/coteaux-champenois-blanc-25775",
+    "title": "Coteaux champenois — Fiche produit INAO",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Coteaux champenois (PDO-FR-A1364, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

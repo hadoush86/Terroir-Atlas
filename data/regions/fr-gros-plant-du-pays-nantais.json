@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A0275",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1954,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3648",
+     "title": "Cahier des charges Gros Plant du Pays nantais (PDO-FR-A0275, eAmbrosia attachment 3648)",
+     "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised as VDQS in 1954 and promoted to AOC by decree of 16 November 2011 (PDO-FR-A0275)"
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -48,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -235,13 +242,44 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Gros Plant du Pays nantais is the Atlantic-coastal dry white appellation surrounding Nantes in the far west of the Loire Valley, dedicated to Folle Blanche (known locally as Gros Plant). Recognised as a VDQS in 1954 and elevated to AOC in 2011, it yields pale, razor-crisp, saline whites often aged sur lie.",
+  "key_dates": [
+   {
+    "year": 1954,
+    "event": "Gros Plant du Pays nantais recognised as VDQS"
+   },
+   {
+    "year": 2011,
+    "event": "Promoted to AOC by decree of 16 November 2011 (PDO-FR-A0275)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3648",
+    "title": "Cahier des charges Gros Plant du Pays nantais (PDO-FR-A0275, eAmbrosia attachment 3648)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/gros-plant-du-pays-nantais-23352",
+    "title": "Gros Plant du Pays nantais — Fiche produit INAO",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Gros Plant du Pays nantais (PDO-FR-A0275, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

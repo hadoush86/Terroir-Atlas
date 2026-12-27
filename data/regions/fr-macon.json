@@ -99,12 +99,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -243,5 +240,34 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Mâcon is the broad southern Burgundy appellation covering the limestone hills of the Mâconnais between Tournus and the Beaujolais border. Recognised in 1937, it encompasses Mâcon, Mâcon-Villages and 27 named village geographical denominations—dominated by crisp, ripe Chardonnay alongside Gamay and Pinot Noir reds and rosés.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Mâcon AOC recognised by decree of 31 July 1937"
+   },
+   {
+    "year": 1973,
+    "event": "Protected as an EU Protected Designation of Origin (PDO-FR-A0649)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5725",
+    "title": "Cahier des charges Mâcon (PDO-FR-A0649, eAmbrosia attachment 5725)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Mâcon (PDO-FR-A0649, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

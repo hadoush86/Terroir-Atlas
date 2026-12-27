@@ -57,12 +57,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -209,5 +206,34 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Floc de Gascogne is a traditional Gascon vin de liqueur (mistelle) from the Armagnac production zone in Gers, Landes and Lot-et-Garonne, made by blending fresh local grape must with young Armagnac brandy before fermentation. Recognised as an AOC in 1990, it is produced in both white and rosé styles at 16–18% alcohol.",
+  "key_dates": [
+   {
+    "year": 1990,
+    "event": "Floc de Gascogne AOC recognised for white and rosé liqueur wines"
+   },
+   {
+    "year": 1990,
+    "event": "Protected as an EU Protected Designation of Origin (PDO-FR-A0503)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.inao.gouv.fr/produit/floc-de-gascogne-blanc-9020",
+    "title": "Floc de Gascogne — Fiche produit INAO",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Floc de Gascogne (PDO-FR-A0503, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

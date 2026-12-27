@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A0920",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1988,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.inao.gouv.fr/produit/luberon-rouge-25538",
+     "title": "Luberon — Fiche produit INAO",
+     "publisher": "Institut national de l’origine et de la qualité (INAO)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Luberon AOC recognised in 1988 (originally Côtes du Luberon; INAO)"
   },
   "governing_body": null,
   "eu_protection_date": "2011-12-16",
@@ -48,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -306,13 +313,44 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-16; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Luberon spans 36 Vaucluse communes on the limestone foothills of the Luberon massif inside the Luberon Regional Natural Park, marking the transition between the southern Rhône and Provence. Recognised as an AOC in 1988, its elevated, alpine-influenced slopes yield bright Grenache-Syrah rosés and reds plus fresh Vermentino and Grenache Blanc whites.",
+  "key_dates": [
+   {
+    "year": 1988,
+    "event": "Côtes du Luberon AOC recognised by decree of 26 February 1988"
+   },
+   {
+    "year": 2009,
+    "event": "Appellation name shortened to Luberon (EU PDO-FR-A0920)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2942",
+    "title": "Cahier des charges Luberon (PDO-FR-A0920, eAmbrosia attachment 2942)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/luberon-rouge-25538",
+    "title": "Luberon — Fiche produit INAO",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Luberon (PDO-FR-A0920, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

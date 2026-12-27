@@ -1268,7 +1268,7 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
         if (name === 'White' && sweetWhite) continue;
         for (const s of serve) if (!s.includes(`<dt>${name}</dt>`)) hits.push(`clean:${id}: Serving leaves out ${name}`);
       }
-      if (id === 'fr-coteaux-d-aix-en-provence' && (serve.length !== 2 || !/vinsdeprovence\.com/.test(full))) hits.push('clean:fr-coteaux-d-aix-en-provence: Serving is not in both Beginner and Expert with its rosé source');
+      if (id === 'fr-coteaux-d-aix-en-provence' && ((serve.length || (full.match(/<dt>Serve at<\/dt>/g) || []).length) !== 2 || !/vinsdeprovence\.com/.test(full))) hits.push('clean:fr-coteaux-d-aix-en-provence: Serving is not in both Beginner and Expert with its rosé source');
     }
     if (r.official_texts?.wine && !new RegExp((r.official_texts.wine.summary ? 'Summed up in English' : 'Translated') + ' from the (older )?official').test(exp)) hits.push(`clean:${id}: Expert does not show the new text with its note`);
   }

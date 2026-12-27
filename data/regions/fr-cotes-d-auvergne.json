@@ -19,8 +19,18 @@
   "register_id": "PDO-FR-A0925",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2011,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "Côtes d’Auvergne (PDO-FR-A0925, EU eAmbrosia register)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Côtes d’Auvergne promoted from VDQS (1977) to AOC in 2011 (EU PDO-FR-A0925)"
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -40,12 +50,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -168,13 +175,30 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Côtes d’Auvergne occupies volcanic basalt, peperite and clay-limestone slopes along the Chaîne des Puys and Allier valley around Clermont-Ferrand in the Massif Central. Recognised as VDQS in 1977 and elevated to AOC in 2011, it includes five named cru denominations—Boudes, Chanturgue, Châteaugay, Corent and Madargue—led by Gamay, Pinot Noir and Chardonnay.",
+  "key_dates": [
+   {
+    "year": 1977,
+    "event": "Côtes d’Auvergne recognised as VDQS (14 March 1977)"
+   },
+   {
+    "year": 2011,
+    "event": "Côtes d’Auvergne promoted to AOC with five local denominations (PDO-FR-A0925)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Côtes d’Auvergne (PDO-FR-A0925, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

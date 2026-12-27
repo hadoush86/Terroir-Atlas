@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -330,5 +327,41 @@
    ],
    "checked": "2026-12-23"
   }
- ]
+ ],
+ "history": {
+  "text": "Coteaux bourguignons is a Burgundy-wide regional AOC spanning from the Yonne to the Beaujolais border, created in 2011 as the modern name for Bourgogne Grand Ordinaire (originally recognised in 1937). It allows both single-varietal wines and blends across Burgundy’s red and white grapes.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Bourgogne Grand Ordinaire / Bourgogne Ordinaire AOC recognised by decree of 31 July 1937"
+   },
+   {
+    "year": 2011,
+    "event": "Appellation renamed Coteaux bourguignons (EU PDO-FR-A0931)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5437",
+    "title": "Cahier des charges Coteaux bourguignons (PDO-FR-A0931, eAmbrosia attachment 5437)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/coteaux-bourguignons-ou-bourgogne-grand-ordinaire-ou-bourgogne-ordinaire-blanc-nouveau-ou-0",
+    "title": "Coteaux bourguignons — Fiche produit INAO",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Coteaux bourguignons (PDO-FR-A0931, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
+ }
 }

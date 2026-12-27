@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -340,5 +337,41 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Coteaux d’Aix-en-Provence covers western Provence from the Durance river to the Mediterranean around Aix-en-Provence, buffeted by the dry Mistral wind on stony clay-limestone slopes. Recognised as an AOC on 24 December 1985, it is predominantly a pale dry rosé appellation complemented by structured Mediterranean reds and crisp whites.",
+  "key_dates": [
+   {
+    "year": 1985,
+    "event": "Coteaux d’Aix-en-Provence AOC recognised by decree of 24 December 1985"
+   },
+   {
+    "year": 2011,
+    "event": "Updated cahier des charges homologated by decree of 11 October 2011 (PDO-FR-A0159)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2337",
+    "title": "Cahier des charges Coteaux d’Aix-en-Provence (PDO-FR-A0159, eAmbrosia attachment 2337)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/coteaux-daix-en-provence-rouge-25294",
+    "title": "Coteaux d’Aix-en-Provence — Fiche produit INAO",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Coteaux d’Aix-en-Provence (PDO-FR-A0159, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

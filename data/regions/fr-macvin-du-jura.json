@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -186,5 +183,27 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Macvin du Jura is a Jura liqueur wine (mistelle) with roots documented since the 14th century, made by muting unfermented Jura grape must with marc du Jura brandy aged in oak and maturing the blend in wood. Recognised as an AOC on 14 November 1991, it is produced in white, rosé and red styles.",
+  "key_dates": [
+   {
+    "year": 1991,
+    "event": "Macvin du Jura AOC recognised by decree of 14 November 1991"
+   },
+   {
+    "year": 1991,
+    "event": "Protected as an EU Protected Designation of Origin (PDO-FR-A0192)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Macvin du Jura (PDO-FR-A0192, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
