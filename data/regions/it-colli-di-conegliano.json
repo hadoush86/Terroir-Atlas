@@ -43,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -241,5 +238,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Colli di Conegliano is a Veneto DOCG in the Treviso hills around Conegliano (EU PDO-IT-A0453). It covers dry whites, two-year-aged tannic reds, golden Torchiato di Fregona and Marzemino-based Refrontolo passito.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Italian DOCG registered on EU eAmbrosia (PDO-IT-A0453)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Colli di Conegliano (PDO-IT-A0453, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
