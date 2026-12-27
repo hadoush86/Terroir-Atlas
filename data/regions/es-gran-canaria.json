@@ -35,9 +35,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -276,5 +275,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Gran Canaria is an island-wide volcanic DO across Gran Canaria in the Canary Islands (EU PDO-ES-A0112). Terraced volcanic slopes yield dry whites, rosés and reds from Listán Negro, Listán Blanco, Malvasía and Albillo, alongside fortified sweet and sparkling wines.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Spanish DO registered on EU eAmbrosia (PDO-ES-A0112)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Gran Canaria (PDO-ES-A0112, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

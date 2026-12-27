@@ -35,9 +35,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -168,5 +167,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Dominio de Valdepusa is a single-estate Vino de Pago PDO in Malpica de Tajo, Toledo, Castilla-La Mancha (EU PDO-ES-A0052). Limestone-clay estate vineyards produce aged single-varietal and blended dry reds from Cabernet Sauvignon, Syrah, Petit Verdot and Graciano.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Spanish Vino de Pago registered on EU eAmbrosia (PDO-ES-A0052)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Dominio de Valdepusa (PDO-ES-A0052, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
