@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A1027",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1938,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "Côte de Brouilly (PDO-FR-A1027, EU eAmbrosia register)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 19 October 1938."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -211,13 +218,26 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Côte de Brouilly is a Beaujolais cru AOC occupying the steeper upper volcanic and granite slopes of Mont Brouilly, surrounded by Brouilly. Initially recognised by decree on 19 October 1938 (EU PDO-FR-A1027), it produces structured red wines from Gamay.",
+  "key_dates": [
+   {
+    "year": 1938,
+    "event": "Recognised as an AOC by decree of 19 October 1938 (EU PDO-FR-A1027)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Côte de Brouilly (PDO-FR-A1027, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

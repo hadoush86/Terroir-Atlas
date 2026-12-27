@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A0300",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1959,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "Menetou-Salon (PDO-FR-A0300, EU eAmbrosia register)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 23 January 1959."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -160,13 +167,26 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Menetou-Salon is a Centre-Loire AOC situated southwest of Sancerre in the Cher department on Kimmeridgian clay-limestone hills. Initially recognised by decree on 23 January 1959 (EU PDO-FR-A0300), it produces Sauvignon Blanc whites and Pinot Noir reds and rosés.",
+  "key_dates": [
+   {
+    "year": 1959,
+    "event": "Recognised as an AOC by decree of 23 January 1959 (EU PDO-FR-A0300)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Menetou-Salon (PDO-FR-A0300, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A0982",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1952,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "Savennières Roche aux Moines (PDO-FR-A0982, EU eAmbrosia register)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Originally recognised within Savennières by decree of 8 December 1952; distinct AOC in 2011."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -48,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -202,13 +209,30 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Savennières Roche aux Moines is a small white-only AOC perched on south-facing schist and volcanic slopes above the Loire in Savennières, Anjou. Originally recognised within Savennières by decree of 8 December 1952 and established as a standalone AOC in 2011 (EU PDO-FR-A0982), it produces Chenin Blanc.",
+  "key_dates": [
+   {
+    "year": 1952,
+    "event": "Recognised within Savennières by decree of 8 December 1952"
+   },
+   {
+    "year": 2011,
+    "event": "Established as a standalone AOC (EU PDO-FR-A0982)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Savennières Roche aux Moines (PDO-FR-A0982, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

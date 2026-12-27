@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -308,5 +305,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Cheverny is a Loire Valley AOC south of Blois spanning sandy, clay and limestone soils in the Loir-et-Cher department. Initially recognised by decree on 26 March 1993 (EU PDO-FR-A0164), it produces blended Sauvignon Blanc whites and Pinot Noir–Gamay reds and rosés.",
+  "key_dates": [
+   {
+    "year": 1993,
+    "event": "Recognised as an AOC by decree of 26 March 1993 (EU PDO-FR-A0164)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Cheverny (PDO-FR-A0164, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

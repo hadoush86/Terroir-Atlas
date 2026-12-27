@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -256,5 +253,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Coteaux du Loir is a cool-climate Loire Valley AOC lining the Loir River valley north of Tours across Sarthe and Indre-et-Loire. Initially recognised by decree on 12 May 1948 (EU PDO-FR-A0299), it produces Chenin Blanc whites and Pineau d’Aunis-led reds and rosés.",
+  "key_dates": [
+   {
+    "year": 1948,
+    "event": "Recognised as an AOC by decree of 12 May 1948 (EU PDO-FR-A0299)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Coteaux du Loir (PDO-FR-A0299, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

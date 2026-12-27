@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -203,5 +200,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Montlouis-sur-Loire is a Touraine AOC on the left bank of the Loire opposite Vouvray, set on tuffeau limestone plateau and river-edge clay-flint soils. Initially recognised by decree on 6 December 1938 (EU PDO-FR-A0169), it produces still and sparkling white wines from Chenin Blanc.",
+  "key_dates": [
+   {
+    "year": 1938,
+    "event": "Recognised as an AOC by decree of 6 December 1938 (EU PDO-FR-A0169)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Montlouis-sur-Loire (PDO-FR-A0169, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

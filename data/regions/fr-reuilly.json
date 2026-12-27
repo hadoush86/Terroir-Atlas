@@ -44,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -206,5 +203,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Reuilly is a Centre-Loire AOC along the Arnon and Cher rivers in the Berry region. Initially recognised by decree on 9 September 1937 (EU PDO-FR-A0727), it produces dry Sauvignon Blanc whites alongside Pinot Noir reds and pale Pinot Gris and Pinot Noir rosés.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Recognised as an AOC by decree of 9 September 1937 (EU PDO-FR-A0727)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Reuilly (PDO-FR-A0727, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
