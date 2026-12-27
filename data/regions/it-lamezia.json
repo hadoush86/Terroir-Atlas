@@ -43,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -261,5 +258,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Lamezia is a Calabrian DOC on the hills and plain around Lamezia Terme in Catanzaro Province (EU PDO-IT-A0618). It spans dry whites, Gaglioppo and Greco Nero reds (18-month Riserva), sweet passito and traditional-method spumante.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Italian DOC registered on EU eAmbrosia (PDO-IT-A0618)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Lamezia (PDO-IT-A0618, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

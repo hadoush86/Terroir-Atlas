@@ -43,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -242,5 +239,23 @@
     }
    ]
   }
- ]
+ ],
+ "history": {
+  "text": "Lambrusco Grasparossa di Castelvetro is an Emilia-Romagna sparkling-wine DOC in southern Modena Province (EU PDO-IT-A0337). Built on Lambrusco Grasparossa, it covers dry-to-sweet frizzante and spumante reds and rosés.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Italian DOC registered on EU eAmbrosia (PDO-IT-A0337)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Lambrusco Grasparossa di Castelvetro (PDO-IT-A0337, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
+ }
 }
