@@ -17,8 +17,18 @@
   "register_id": "PDO-ES-A0732",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 2001,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2002-16730",
+     "title": "Orden APA/2059/2002 (ratificando Orden de 2 de abril de 2001): DO Arabako Txakolina (in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE), Spain",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Approved as DO Arabako Txakolina by Basque Government Order of 2 April 2001 (ratified BOE-A-2002-16730)"
   },
   "governing_body": null,
   "eu_protection_date": "2004-04-14"
@@ -39,9 +49,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -185,13 +194,41 @@
   "boundary_note": "Centre of the main cluster of the 5 municipalities placed from the product specification's list. This is a marker, not the boundary."
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Arabako Txakolina (Txakoli de Álava) is the inland Basque txakoli appellation, centred on the Ayala (Aiara) valley in north-western Álava (Amurrio, Artziniega, Ayala, Laudio and Okondo). Approved in 2001, its Atlantic-influenced marl and clay slopes focus on brisk Hondarrabi Zuri whites.",
+  "key_dates": [
+   {
+    "year": 2001,
+    "event": "DO Arabako Txakolina approved by Basque Government Order of 2 April 2001"
+   },
+   {
+    "year": 2002,
+    "event": "National ratification published in BOE (Orden APA/2059/2002)"
+   },
+   {
+    "year": 2004,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-ES-A0732)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2002-16730",
+    "title": "Orden APA/2059/2002 (ratificando Orden de 2 de abril de 2001): DO Arabako Txakolina (in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE), Spain",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Arabako Txakolina / Txakoli de Álava (PDO-ES-A0732, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

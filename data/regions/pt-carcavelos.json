@@ -13,8 +13,18 @@
   "register_id": "PDO-PT-A1462",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1908,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-1994-609310",
+     "title": "Decreto-Lei n.º 246/94, de 29 de setembro (citando Decreto de 18 de setembro de 1908): Carcavelos (in Portuguese)",
+     "publisher": "Diário da República, Portugal",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Demarcated by Decree of 18 September 1908 (restated in Decreto-Lei n.º 246/94 of 29 September 1994)"
   },
   "governing_body": null,
   "eu_protection_date": "1991-12-24",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -188,13 +195,41 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1991-12-24; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Carcavelos is a tiny historic coastal appellation just west of Lisbon across Oeiras and Cascais, demarcated in 1908 after centuries of royal and Marques de Pombal estate winemaking. Urban expansion shrank its limestone-clay vineyards to a handful of surviving parcels dedicated to amber, cask-aged fortified wine.",
+  "key_dates": [
+   {
+    "year": 1908,
+    "event": "Carcavelos demarcated by Decree of 18 September 1908"
+   },
+   {
+    "year": 1991,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-PT-A1462)"
+   },
+   {
+    "year": 1994,
+    "event": "Modern DOC statute approved by Decreto-Lei n.º 246/94 of 29 September 1994"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-1994-609310",
+    "title": "Decreto-Lei n.º 246/94, de 29 de setembro (citando Decreto de 18 de setembro de 1908): Carcavelos (in Portuguese)",
+    "publisher": "Diário da República, Portugal",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Carcavelos (PDO-PT-A1462, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

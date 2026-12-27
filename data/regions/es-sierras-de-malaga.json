@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A1480",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 2001,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2001-23250",
+     "title": "Orden de 22 de noviembre de 2001: Reglamento de la DO Sierras de Málaga (in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE), Spain",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Ratified as DO Sierras de Málaga by Orden de 22 de noviembre de 2001 (BOE-A-2001-23250)"
   },
   "governing_body": null,
   "eu_protection_date": "2004-04-14"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -266,13 +275,38 @@
      "Moscatel Negro"
     ],
     "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Sierras de Málaga was established in 2001 as the sister appellation to historic fortified DO Málaga to cover dry and unfortified still reds, whites and rosés grown across five sub-zones—including the high-elevation Serranía de Ronda, Axarquía, Montes de Málaga, Norte and Manilva.",
+  "key_dates": [
+   {
+    "year": 2001,
+    "event": "DO Sierras de Málaga ratified by Ministerial Order of 22 November 2001 (BOE-A-2001-23250)"
+   },
+   {
+    "year": 2004,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-ES-A1480)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2001-23250",
+    "title": "Orden de 22 de noviembre de 2001: Reglamento de la DO Sierras de Málaga (in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE), Spain",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Sierras de Málaga (PDO-ES-A1480, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

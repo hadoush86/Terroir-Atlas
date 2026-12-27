@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A1250",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1995,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1995-11707",
+     "title": "Orden de 3 de mayo de 1995: Reglamento de la DO El Hierro (in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE), Spain",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Ratified as DO El Hierro by Orden de 3 de mayo de 1995 (BOE-A-1995-11707)"
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -274,10 +283,6 @@
      "Dulce Clásico: Listán"
     ],
     "why": "The specification names them for that wine, but each fits no single variety in VIVC."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [
@@ -290,5 +295,34 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "El Hierro is the westernmost Canary Island, where steep terraced vineyards climb basaltic volcanic slopes in El Golfo, El Pinar and Echedo under Atlantic trade winds. Ratified as a Denominación de Origen in May 1995, it preserves ungrafted local varieties including Vijariego Blanco, Baboso (Vijariego Negro) and Listán Blanco.",
+  "key_dates": [
+   {
+    "year": 1995,
+    "event": "DO El Hierro ratified by Ministerial Order of 3 May 1995 (BOE-A-1995-11707)"
+   },
+   {
+    "year": 1996,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-ES-A1250)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1995-11707",
+    "title": "Orden de 3 de mayo de 1995: Reglamento de la DO El Hierro (in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE), Spain",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "El Hierro (PDO-ES-A1250, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

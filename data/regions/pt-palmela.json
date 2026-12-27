@@ -13,8 +13,18 @@
   "register_id": "PDO-PT-A1460",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1989,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-1989-548782",
+     "title": "Decreto-Lei n.º 340/89, de 7 de outubro: Estatutos das Zonas Vitivinícolas de Arrábida e Palmela (in Portuguese)",
+     "publisher": "Diário da República, Portugal",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Established as a regulated wine zone by Decreto-Lei n.º 340/89 of 7 October 1989 (later elevated to DOC)"
   },
   "governing_body": null,
   "eu_protection_date": "1991-12-24",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -236,13 +243,38 @@
      "Vinho licoroso"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1991-12-24; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Palmela spans the sandy coastal plains and limestone foothills of the Serra da Arrábida on the Península de Setúbal south of Lisbon. Regulated since 1989, its dry reds are anchored by old-vine Castelão (Periquita), complemented by Fernão Pires and Arinto whites, sparkling and liqueur wines.",
+  "key_dates": [
+   {
+    "year": 1989,
+    "event": "Palmela wine zone regulated by Decreto-Lei n.º 340/89 of 7 October 1989"
+   },
+   {
+    "year": 1991,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-PT-A1460)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-1989-548782",
+    "title": "Decreto-Lei n.º 340/89, de 7 de outubro: Estatutos das Zonas Vitivinícolas de Arrábida e Palmela (in Portuguese)",
+    "publisher": "Diário da República, Portugal",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Palmela (PDO-PT-A1460, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

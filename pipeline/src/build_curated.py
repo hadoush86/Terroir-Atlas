@@ -7598,6 +7598,126 @@ C['it-greco-di-bianco'] = {
     'producers': NO_TIERS8('Greco di Bianco'),
 }
 
+import t5_iberia5 as t5ib5
+FORT_TEMP24 = {'text': 'General guide for fortified liqueur wine: 12–16 °C, served slightly cool in a small stemmed glass.', 'general': True, 'src': [BIVB_TEMP]}
+C['es-monterrei'] = {
+    'checked': '2026-12-27', 'wine': 'Monterrei (south-eastern Galician Godello white and Mencía red)', 'colour': 'White and red', 'grape': 'Godello, Treixadura, Mencía',
+    'say': [{'text': 'Monterrei', 'na': 'The checked BOE / eAmbrosia Monterrei specifications give no pronunciation guide.', 'src': [t5ib5.BOE_MON]}],
+    'taste': {'text': 'Per the BOE / eAmbrosia specification: crisp, orchard-fruit and mineral Godello and Treixadura whites with balanced acidity, alongside medium-bodied, red-berry and herbal Mencía and Merenzao reds.', 'src': [t5ib5.BOE_MON, t5ib5.EU_MON]},
+    'style': {'text': 'Dry still whites and reds from the Támega valley and surrounding slopes in south-eastern Galicia.', 'src': [t5ib5.BOE_MON, t5ib5.EU_MON]},
+    'grapes': {'text': 'Principal whites: Godello and Treixadura (plus Doña Blanca, Albariño, Loureira, Caiño Blanco). Principal reds: Mencía and Merenzao (plus Araúxa/Tempranillo, Sousón, Caiño Tinto).', 'src': [t5ib5.BOE_MON, t5ib5.EU_MON]},
+    'levels': {'text': 'DO Monterrei (Orden de 19 de enero de 1996, BOE-A-1996-2390; EU PDO-ES-A1114): covers Monterrei Blanco and Monterrei Tinto across valley and hillside sub-zones; max yield 12,000 kg/ha (84.36 hl/ha).', 'src': [t5ib5.BOE_MON, t5ib5.EU_MON]},
+    'area': {'text': 'Támega river valley and adjacent slate and granite slopes in south-eastern Ourense (Galicia), bordering northern Portugal.', 'src': [t5ib5.BOE_MON, t5ib5.EU_MON]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Monterrei wines'), 'age': NO_AGE9('Monterrei'),
+    'food': NA('Not available: the checked BOE / eAmbrosia Monterrei specifications name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'pork'],
+    'try': [{'id': 'es-valdeorras', 'why': 'Neighbouring eastern Galician DO centred on slate-grown Godello and Mencía'}, {'id': 'es-ribeiro', 'why': 'Western Ourense DO built around Treixadura white blends'}, {'id': 'es-ribeira-sacra', 'why': 'Steep Galician river-canyon appellation focused on Mencía reds'}],
+    'producers': NO_TIERS8('Monterrei'),
+}
+C['es-arabako-txakolina'] = {
+    'checked': '2026-12-27', 'wine': 'Arabako Txakolina (inland Basque Hondarrabi Zuri white)', 'colour': 'White, rosé and red', 'grape': 'Hondarrabi Zuri, Hondarrabi Beltza',
+    'say': [{'text': 'Arabako Txakolina', 'na': 'The checked BOE / eAmbrosia Arabako Txakolina specifications give no pronunciation guide.', 'src': [t5ib5.BOE_ARA]}],
+    'taste': {'text': 'Per the BOE / eAmbrosia specification: pale, crisp, citrus-and-green-apple whites with brisk Atlantic acidity and occasional light natural carbonation, plus lean rosés and reds.', 'src': [t5ib5.BOE_ARA, t5ib5.EU_ARA]},
+    'style': {'text': 'Dry, high-acid Basque txakoli whites (plus small volumes of rosé, red and late-harvest styles) from the inland Ayala valley.', 'src': [t5ib5.BOE_ARA, t5ib5.EU_ARA]},
+    'grapes': {'text': 'Principal grapes: Hondarrabi Zuri (Courbu Blanc) for whites and Hondarrabi Beltza for reds/rosés; Gros Manseng, Petit Manseng, Petit Courbu and others permitted in smaller shares.', 'src': [t5ib5.BOE_ARA, t5ib5.EU_ARA]},
+    'levels': {'text': 'DO Arabako Txakolina / Txakoli de Álava (Basque Order of 2 April 2001, ratified BOE-A-2002-16730; EU PDO-ES-A0732): max yield 13,000 kg/ha (70 hl/ha).', 'src': [t5ib5.BOE_ARA, t5ib5.EU_ARA]},
+    'area': {'text': 'Five municipalities in the Ayala (Aiara) valley of north-western Álava (Amurrio, Artziniega, Ayala, Laudio and Okondo) in the Basque Country.', 'src': [t5ib5.BOE_ARA, t5ib5.EU_ARA]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Arabako Txakolina wines'), 'age': NO_AGE9('Arabako Txakolina'),
+    'food': NA('Not available: the checked BOE / eAmbrosia Arabako Txakolina specifications name no specific dish pairings.'), 'foods': ['seafood', 'veg', 'cheese'],
+    'try': [{'id': 'es-getariako-txakolina', 'why': 'Coastal Gipuzkoa txakoli DO with maritime Atlantic influence'}, {'id': 'es-bizkaiko-txakolina', 'why': 'Neighbouring Biscay txakoli DO immediately to the north'}, {'id': 'es-rioja', 'why': 'Southern Álava (Rioja Alavesa) lies just across the Cantabrian mountains'}],
+    'producers': NO_TIERS8('Arabako Txakolina'),
+}
+C['es-alella'] = {
+    'checked': '2026-12-27', 'wine': 'Alella (coastal Catalan Pansa Blanca white and Mediterranean red)', 'colour': 'White, red, rosé and sweet', 'grape': 'Xarel·lo (Pansa Blanca), Garnacha Blanca, Garnacha Tinta',
+    'say': [{'text': 'Alella', 'na': 'The checked BOE / eAmbrosia Alella specifications give no pronunciation guide.', 'src': [t5ib5.BOE_ALE]}],
+    'taste': {'text': 'Per the BOE / eAmbrosia specification: fresh, saline, white-fleshed fruit and almond-scented Pansa Blanca whites from granitic sauló soils, alongside Mediterranean reds, rosés and traditional sweet/rancio wines.', 'src': [t5ib5.BOE_ALE, t5ib5.EU_ALE]},
+    'style': {'text': 'Dry still whites, reds and rosés, plus traditional sweet, sparkling and liqueur wines from coastal hills north of Barcelona.', 'src': [t5ib5.BOE_ALE, t5ib5.EU_ALE]},
+    'grapes': {'text': 'Principal grapes: Xarel·lo (locally Pansa Blanca), Garnacha Tinta and Syrah, alongside Garnacha Blanca, Macabeo, Parellada, Picapoll Blanco, Mataró (Monastrell), Sumoll and Moscatel.', 'src': [t5ib5.BOE_ALE, t5ib5.EU_ALE]},
+    'levels': {'text': 'DO Alella (Orden de 22 de diciembre de 1955, BOE 6 January 1956; EU PDO-ES-A1423): covers still, sparkling, semi-sparkling and liqueur wines; max yield 12,000 kg/ha (78 hl/ha).', 'src': [t5ib5.BOE_ALE, t5ib5.EU_ALE]},
+    'area': {'text': 'Coastal Maresme and inland Vallès Oriental hills immediately north of Barcelona (Catalonia), rooted in decomposed granitic sand (sauló).', 'src': [t5ib5.BOE_ALE, t5ib5.EU_ALE]},
+    'temp': MIX_TEMP5, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Alella wines'), 'age': NO_AGE9('Alella'),
+    'food': NA('Not available: the checked BOE / eAmbrosia Alella specifications name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'veg'],
+    'try': [{'id': 'es-penedes', 'why': 'Larger coastal Catalan DO just south of Barcelona also centred on Xarel·lo'}, {'id': 'es-emporda', 'why': 'Northern Catalan coastal appellation with granitic soils and Garnacha'}, {'id': 'es-cava', 'why': 'Traditional-method Spanish sparkling DO sharing Xarel·lo, Macabeo and Parellada'}],
+    'producers': NO_TIERS8('Alella'),
+}
+C['es-el-hierro'] = {
+    'checked': '2026-12-27', 'wine': 'El Hierro (westernmost Canary Island volcanic white and red)', 'colour': 'White, red, rosé and sweet', 'grape': 'Vijariego Blanco, Vijariego Negro (Baboso), Listán Blanco',
+    'say': [{'text': 'El Hierro', 'na': 'The checked BOE / eAmbrosia El Hierro specifications give no pronunciation guide.', 'src': [t5ib5.BOE_HIE]}],
+    'taste': {'text': 'Per the BOE / eAmbrosia specification: taut, saline, volcanic-mineral whites from Vijariego Blanco and Listán Blanco, alongside peppery, dark-fruited Atlantic reds from Baboso Negro and Listán Negro.', 'src': [t5ib5.BOE_HIE, t5ib5.EU_HIE]},
+    'style': {'text': 'Dry volcanic whites, rosés and reds, plus small volumes of overripe sweet, sparkling and liqueur wines from ungrafted island vineyards.', 'src': [t5ib5.BOE_HIE, t5ib5.EU_HIE]},
+    'grapes': {'text': 'Vijariego Blanco, Vijariego Negro (Baboso), Listán Blanco (Palomino Fino), Listán Negro, Bermejuela, Gual (Malvasía Fina), Malvasía Volcánica, Negramoll and Pedro Ximénez.', 'src': [t5ib5.BOE_HIE, t5ib5.EU_HIE]},
+    'levels': {'text': 'DO El Hierro (Orden de 3 de mayo de 1995, BOE-A-1995-11707; EU PDO-ES-A1250): covers Blanco, Rosado, Tinto, Espumoso, Licor and Vendimia Tardía across El Golfo, El Pinar and Echedo.', 'src': [t5ib5.BOE_HIE, t5ib5.EU_HIE]},
+    'area': {'text': 'Steep basaltic volcanic slopes across El Golfo, El Pinar and Echedo on El Hierro, the westernmost Canary Island.', 'src': [t5ib5.BOE_HIE, t5ib5.EU_HIE]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('El Hierro wines'), 'age': NO_AGE9('El Hierro'),
+    'food': NA('Not available: the checked BOE / eAmbrosia El Hierro specifications name no specific dish pairings.'), 'foods': ['seafood', 'cheese', 'meat'],
+    'try': [{'id': 'es-valle-de-la-orotava', 'why': 'Tenerife volcanic DO with braided cordón trenzado Listán vines'}, {'id': 'es-lanzarote', 'why': 'Eastern Canary Island volcanic appellation built around ash-pit Malvasía Volcánica'}, {'id': 'pt-madeira', 'why': 'Fellow Macaronesian volcanic island wine region in the Atlantic'}],
+    'producers': NO_TIERS8('El Hierro'),
+}
+C['es-sierras-de-malaga'] = {
+    'checked': '2026-12-27', 'wine': 'Sierras de Málaga (Andalusian mountain dry red, white and rosé)', 'colour': 'Red, white and rosé', 'grape': 'Romé, Moscatel de Alejandría, Syrah',
+    'say': [{'text': 'Sierras de Málaga', 'na': 'The checked BOE / eAmbrosia Sierras de Málaga specifications give no pronunciation guide.', 'src': [t5ib5.BOE_SDM]}],
+    'taste': {'text': 'Per the BOE / eAmbrosia specification: aromatic, floral dry Moscatel and Doradilla whites from steep slate hills, alongside structured, dark-fruited mountain reds from Serranía de Ronda and local Romé.', 'src': [t5ib5.BOE_SDM, t5ib5.EU_SDM]},
+    'style': {'text': 'Unfortified dry reds, whites and rosés (plus late-harvest overripe wines) from Málaga’s mountain and coastal sub-zones, distinct from fortified DO Málaga.', 'src': [t5ib5.BOE_SDM, t5ib5.EU_SDM]},
+    'grapes': {'text': 'Reds: Romé, Syrah, Cabernet Sauvignon, Merlot, Garnacha Tinta, Tempranillo, Petit Verdot, Graciano, Pinot Noir. Whites: Moscatel de Alejandría, Pedro Ximénez, Doradilla, Chardonnay, Sauvignon Blanc.', 'src': [t5ib5.BOE_SDM, t5ib5.EU_SDM]},
+    'levels': {'text': 'DO Sierras de Málaga (Orden de 22 de noviembre de 2001, BOE-A-2001-23250; EU PDO-ES-A1480): five production sub-zones (Serranía de Ronda, Axarquía, Montes de Málaga, Norte, Manilva); max yield 12,000 kg/ha (84 hl/ha).', 'src': [t5ib5.BOE_SDM, t5ib5.EU_SDM]},
+    'area': {'text': 'Mountain and coastal vineyard zones across the province of Málaga (Andalusia), including high-altitude Serranía de Ronda and steep schist slopes of Axarquía.', 'src': [t5ib5.BOE_SDM, t5ib5.EU_SDM]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Sierras de Málaga wines'), 'age': NO_AGE9('Sierras de Málaga'),
+    'food': NA('Not available: the checked BOE / eAmbrosia Sierras de Málaga specifications name no specific dish pairings.'), 'foods': ['meat', 'seafood', 'cheese'],
+    'try': [{'id': 'es-malaga', 'why': 'Sister fortified appellation sharing the same Consejo Regulador and Moscatel/PX vineyards'}, {'id': 'es-jerez-xeres-sherry', 'why': 'Western Andalusian limestone-soil appellation on the Atlantic side'}, {'id': 'es-montilla-moriles', 'why': 'Inland Andalusian Pedro Ximénez heartland in neighbouring Córdoba'}],
+    'producers': NO_TIERS8('Sierras de Málaga'),
+}
+C['pt-biscoitos'] = {
+    'checked': '2026-12-27', 'wine': 'Biscoitos (Terceira Island basalt-lava fortified white)', 'colour': 'Fortified white', 'grape': 'Verdelho, Arinto dos Açores, Terrantez',
+    'say': [{'text': 'Biscoitos', 'na': 'The checked Diário da República / eAmbrosia Biscoitos specifications give no pronunciation guide.', 'src': [t5ib5.DR_BIS]}],
+    'taste': {'text': 'Per the eAmbrosia / Diário da República specification: amber-to-golden fortified liqueur wines combining dried-apricot, toasted-nut and caramel notes with sharp volcanic salinity and brisk Atlantic acidity.', 'src': [t5ib5.DR_BIS, t5ib5.EU_BIS]},
+    'style': {'text': 'Fortified Atlantic liqueur wine (VLQPRD / DOC) grown inside dry-stone basalt enclosures (currais) on Terceira Island.', 'src': [t5ib5.DR_BIS, t5ib5.EU_BIS]},
+    'grapes': {'text': 'Verdelho, Arinto (Arinto dos Açores), Terrantez, Boal Branco, Fernão Pires, Galego Dourado, Generosa, Malvasia and Sercial.', 'src': [t5ib5.DR_BIS, t5ib5.EU_BIS]},
+    'levels': {'text': 'DOC Biscoitos (Decreto-Lei n.º 17/94 of 25 January 1994; EU PDO-PT-A1444): fortified liqueur wine only; max yield 50 hl/ha.', 'src': [t5ib5.DR_BIS, t5ib5.EU_BIS]},
+    'area': {'text': 'Coastal basalt lava fields (biscoitos) of Biscoitos parish on the north shore of Terceira Island in the Azores (Portugal).', 'src': [t5ib5.DR_BIS, t5ib5.EU_BIS]},
+    'temp': FORT_TEMP24, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Biscoitos wines'), 'age': NO_AGE9('Biscoitos'),
+    'food': NA('Not available: the checked Diário da República / eAmbrosia Biscoitos specifications name no specific dish pairings.'), 'foods': ['cheese', 'dessert'],
+    'try': [{'id': 'pt-pico', 'why': 'Sister Azores basalt-currais DOC on neighbouring Pico Island'}, {'id': 'pt-madeira', 'why': 'Atlantic volcanic island fortified benchmark using Verdelho and Sercial'}, {'id': 'pt-colares', 'why': 'Coastal Portuguese Atlantic DOC where vines also grow low against sea winds'}],
+    'producers': NO_TIERS8('Biscoitos'),
+}
+C['pt-carcavelos'] = {
+    'checked': '2026-12-27', 'wine': 'Carcavelos (historic Lisbon-coast cask-aged fortified wine)', 'colour': 'Fortified', 'grape': 'Galego Dourado, Arinto, Castelão',
+    'say': [{'text': 'Carcavelos', 'na': 'The checked Diário da República / eAmbrosia Carcavelos specifications give no pronunciation guide.', 'src': [t5ib5.DR_CAR]}],
+    'taste': {'text': 'Per the eAmbrosia / Diário da República specification: topaz-to-amber cask-aged fortified wine with toasted almond, dried fig, orange peel and spice aromatics, balanced by fresh coastal acidity and a dry-to-medium-sweet finish.', 'src': [t5ib5.DR_CAR, t5ib5.EU_CAR]},
+    'style': {'text': 'Oxidative, oak-aged fortified liqueur wine (VLQPRD / DOC) from one of Portugal’s smallest surviving demarcated regions.', 'src': [t5ib5.DR_CAR, t5ib5.EU_CAR]},
+    'grapes': {'text': 'White varieties: Galego Dourado, Arinto, Ratinho, Boal Branco, Malvasia Fina, Rabo de Ovelha, Seara Nova. Red varieties: Castelão, Preto Martinho, Trincadeira, Negra Mole, Amostrinha.', 'src': [t5ib5.DR_CAR, t5ib5.EU_CAR]},
+    'levels': {'text': 'DOC Carcavelos (demarcated 18 September 1908; modern statute Decreto-Lei n.º 246/94; EU PDO-PT-A1462): fortified liqueur wine only; max yield 55 hl/ha, min 3,300 vines/ha.', 'src': [t5ib5.DR_CAR, t5ib5.EU_CAR]},
+    'area': {'text': 'Tiny coastal enclave across the municipalities of Oeiras and Cascais immediately west of Lisbon (Portugal).', 'src': [t5ib5.DR_CAR, t5ib5.EU_CAR]},
+    'temp': FORT_TEMP24, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Carcavelos wines'), 'age': NO_AGE9('Carcavelos'),
+    'food': NA('Not available: the checked Diário da República / eAmbrosia Carcavelos specifications name no specific dish pairings.'), 'foods': ['dessert', 'cheese'],
+    'try': [{'id': 'pt-colares', 'why': 'Neighbouring 1908-demarcated coastal Lisbon DOC sharing the same 1994 statute'}, {'id': 'pt-bucelas', 'why': 'Small historic Lisbon-area white DOC dedicated to Arinto'}, {'id': 'pt-setubal', 'why': 'Lisbon-south fortified DOC built around Moscatel de Setúbal'}],
+    'producers': NO_TIERS8('Carcavelos'),
+}
+C['pt-tavora-varosa'] = {
+    'checked': '2026-12-27', 'wine': 'Távora-Varosa (high-altitude Beira traditional-method sparkling and still)', 'colour': 'Sparkling, white and red', 'grape': 'Malvasia Fina, Cerceal, Gouveio',
+    'say': [{'text': 'Távora-Varosa', 'na': 'The checked Diário da República / eAmbrosia Távora-Varosa specifications give no pronunciation guide.', 'src': [t5ib5.DR_TAV]}],
+    'taste': {'text': 'Per the eAmbrosia / Diário da República specification: taut, fine-bubbled traditional-method sparkling wines with green-apple, citrus and lees-aged brioche notes, plus crisp high-altitude still whites and fresh reds.', 'src': [t5ib5.DR_TAV, t5ib5.EU_TAV]},
+    'style': {'text': 'Traditional-method sparkling wines (Espumante) alongside dry still whites, rosés and reds from cool granitic plateaux.', 'src': [t5ib5.DR_TAV, t5ib5.EU_TAV]},
+    'grapes': {'text': 'Whites: Malvasia Fina, Cerceal, Gouveio, Arinto, Bical, Chardonnay, Pinot Blanc, Fernão Pires. Reds: Pinot Noir, Touriga Nacional, Touriga Franca, Aragonez, Tinta Barroca, Alvarelhão.', 'src': [t5ib5.DR_TAV, t5ib5.EU_TAV]},
+    'levels': {'text': 'DOC Távora-Varosa (Decreto-Lei n.º 443/99 of 2 November 1999; EU PDO-PT-A1541): covers Espumante (sparkling) and still Branco, Rosado and Tinto; max yield 60 hl/ha.', 'src': [t5ib5.DR_TAV, t5ib5.EU_TAV]},
+    'area': {'text': 'High-elevation granitic plateaux (500–800 m) in the Távora and Varosa river valleys between the Douro and Dão regions (northern Beira, Portugal).', 'src': [t5ib5.DR_TAV, t5ib5.EU_TAV]},
+    'temp': TEMP_ALL, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Távora-Varosa wines'), 'age': NO_AGE9('Távora-Varosa'),
+    'food': NA('Not available: the checked Diário da República / eAmbrosia Távora-Varosa specifications name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'pt-bairrada', 'why': 'Atlantic Portuguese DOC also noted for traditional-method sparkling wine'}, {'id': 'pt-dao', 'why': 'Granitic highland neighbour immediately to the south'}, {'id': 'pt-douro', 'why': 'River-valley neighbour directly to the north'}],
+    'producers': NO_TIERS8('Távora-Varosa'),
+}
+C['pt-palmela'] = {
+    'checked': '2026-12-27', 'wine': 'Palmela (Península de Setúbal sandy-soil Castelão red and white)', 'colour': 'Red, white, rosé, sparkling and fortified', 'grape': 'Castelão, Fernão Pires, Arinto',
+    'say': [{'text': 'Palmela', 'na': 'The checked Diário da República / eAmbrosia Palmela specifications give no pronunciation guide.', 'src': [t5ib5.DR_PAL]}],
+    'taste': {'text': 'Per the eAmbrosia / Diário da República specification: ripe red-berry, plum and pine-resin Castelão reds with soft sandy-soil tannins, plus floral Fernão Pires and crisp Arinto whites.', 'src': [t5ib5.DR_PAL, t5ib5.EU_PAL]},
+    'style': {'text': 'Dry still reds (anchored by Castelão), whites and rosés, plus sparkling, semi-sparkling and fortified liqueur wines.', 'src': [t5ib5.DR_PAL, t5ib5.EU_PAL]},
+    'grapes': {'text': 'Reds: Castelão (historically Periquita, leading the blend), Touriga Nacional, Touriga Franca, Aragonez, Trincadeira, Alicante Bouschet, Syrah. Whites: Fernão Pires, Arinto, Moscatel Graúdo, Antão Vaz, Verdelho.', 'src': [t5ib5.DR_PAL, t5ib5.EU_PAL]},
+    'levels': {'text': 'DOC Palmela (Decreto-Lei n.º 340/89 of 7 October 1989; EU PDO-PT-A1460): covers Tinto, Branco, Rosado, Espumante, Frisante and Licoroso; max yield 120 hl/ha.', 'src': [t5ib5.DR_PAL, t5ib5.EU_PAL]},
+    'area': {'text': 'Sandy coastal plains and limestone foothills of the Serra da Arrábida across Palmela, Setúbal, Montijo and Sesimbra on the Península de Setúbal (Portugal).', 'src': [t5ib5.DR_PAL, t5ib5.EU_PAL]},
+    'temp': MIX_TEMP5, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Palmela wines'), 'age': NO_AGE9('Palmela'),
+    'food': NA('Not available: the checked Diário da República / eAmbrosia Palmela specifications name no specific dish pairings.'), 'foods': ['meat', 'pork', 'seafood'],
+    'try': [{'id': 'pt-setubal', 'why': 'Overlapping Península de Setúbal DOC dedicated to fortified Moscatel'}, {'id': 'pt-alentejo', 'why': 'Warm southern Portuguese red-wine neighbour to the east'}, {'id': 'pt-tejo', 'why': 'Tagus river-valley wine region immediately north across the estuary'}],
+    'producers': NO_TIERS8('Palmela'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))

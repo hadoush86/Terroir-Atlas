@@ -13,8 +13,18 @@
   "register_id": "PDO-PT-A1541",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1999,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/443-1999-694227",
+     "title": "Decreto-Lei n.º 443/99, de 2 de novembro: Estatuto da Região Vitivinícola Távora-Varosa (in Portuguese)",
+     "publisher": "Diário da República, Portugal",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Távora-Varosa DOC statute approved by Decreto-Lei n.º 443/99 of 2 November 1999"
   },
   "governing_body": null,
   "eu_protection_date": "2004-04-14",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -235,13 +242,38 @@
      "Vinho espumante"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Távora-Varosa lies on cool granitic plateaux (500–800 m) between the Douro and Dão rivers in northern Beira, where Cistercian monasteries cultivated vines from the twelfth century. Elevated to DOC in 1999, it is Portugal’s first demarcated region built primarily around traditional-method sparkling wine from Malvasia Fina, Cerceal, Gouveio, Chardonnay and Pinot Noir.",
+  "key_dates": [
+   {
+    "year": 1999,
+    "event": "Távora-Varosa DOC statute approved by Decreto-Lei n.º 443/99 of 2 November 1999"
+   },
+   {
+    "year": 2004,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-PT-A1541)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/443-1999-694227",
+    "title": "Decreto-Lei n.º 443/99, de 2 de novembro: Estatuto da Região Vitivinícola Távora-Varosa (in Portuguese)",
+    "publisher": "Diário da República, Portugal",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Távora-Varosa (PDO-PT-A1541, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

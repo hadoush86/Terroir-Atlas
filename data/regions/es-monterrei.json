@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A1114",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1996,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1996-2390",
+     "title": "Orden de 19 de enero de 1996: Reglamento de la DO Monterrei (in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE), Spain",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Ratified as DO Monterrei by Orden de 19 de enero de 1996 (BOE-A-1996-2390)"
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -204,13 +213,38 @@
      "Caíño Tinto"
     ],
     "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Monterrei lies in the Támega river valley in south-eastern Ourense along the Galician border with Portugal, split between the valley floor and steeper slate and granite slopes. Ratified as a Denominación de Origen in January 1996, it centres on crisp Godello and Treixadura whites alongside Mencía and Merenzao reds.",
+  "key_dates": [
+   {
+    "year": 1996,
+    "event": "DO Monterrei ratified by Ministerial Order of 19 January 1996 (BOE-A-1996-2390)"
+   },
+   {
+    "year": 1996,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-ES-A1114)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1996-2390",
+    "title": "Orden de 19 de enero de 1996: Reglamento de la DO Monterrei (in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE), Spain",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Monterrei (PDO-ES-A1114, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A1423",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1955,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2007-1333",
+     "title": "Orden APA/4251/2006 (citando Orden de 22 de diciembre de 1955): DO Alella (in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE), Spain",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Created as DO Alella by Orden de 22 de diciembre de 1955 (BOE 6 January 1956, cited in BOE-A-2007-1333)"
   },
   "governing_body": null,
   "eu_protection_date": "1986-06-13"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -229,13 +238,38 @@
      "Vino de aguja"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1986-06-13; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Alella sits on coastal and inland hills immediately north of Barcelona across Maresme and Vallès Oriental, where vineyards root in decomposed granitic sand known locally as sauló. One of Catalonia’s earliest Denominaciones de Origen (created in December 1955), it is anchored by Pansa Blanca (Xarel·lo).",
+  "key_dates": [
+   {
+    "year": 1955,
+    "event": "DO Alella created by Ministerial Order of 22 December 1955 (BOE 6 January 1956)"
+   },
+   {
+    "year": 1986,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-ES-A1423)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2007-1333",
+    "title": "Orden APA/4251/2006 (citando Orden de 22 de diciembre de 1955): DO Alella (in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE), Spain",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Alella (PDO-ES-A1423, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
