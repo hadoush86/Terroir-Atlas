@@ -43,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -198,5 +195,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Dolcetto d'Alba is a Piedmontese red-wine DOC across the Langhe and Roero hills around Alba in Cuneo and Asti provinces (EU PDO-IT-A1142). Dedicated to Dolcetto, it yields dry, fruity, almond-finished reds including a 12-month Superiore.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Italian DOC registered on EU eAmbrosia (PDO-IT-A1142)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Dolcetto d'Alba (PDO-IT-A1142, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
