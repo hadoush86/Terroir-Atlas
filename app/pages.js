@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['27 December 2026', '10.268', ['Group 73 curated Italy X guides — tenth 25 of 413 remaining Italian PDOs/PGIs (1,347 curated total — Eleventh List Italy 413, 10/17).']],
   ['27 December 2026', '10.267', ['Group 72 curated Italy IX guides — ninth 25 of 413 remaining Italian PDOs/PGIs (1,322 curated total — crosses 1,300 curated; Eleventh List Italy 413, 9/17).']],
   ['27 December 2026', '10.266', ['Group 71 curated Italy VIII guides — eighth 25 of 413 remaining Italian PDOs/PGIs (1,297 curated total — Eleventh List Italy 413, 8/17).']],
   ['27 December 2026', '10.265', ['Group 70 curated Italy VII guides — seventh 25 of 413 remaining Italian PDOs/PGIs (1,272 curated total — Eleventh List Italy 413, 7/17).']],
