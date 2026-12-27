@@ -45,8 +45,8 @@
   "expert_reviewed": false,
   "missing": [
    "boundary",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -98,5 +98,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Mudgee sits in a high-elevation valley (450–600 m) on the western side of the Great Dividing Range in New South Wales’s Central Ranges Zone, where vines have been grown continuously since the 1850s. Entered on the Wine Australia Register of Protected GIs on 24 August 2000, its sunny continental days and cool nights ripen structured Cabernet Sauvignon, Shiraz and Chardonnay.",
+  "key_dates": [
+   {
+    "year": 2000,
+    "event": "Entered on the Wine Australia Register of Protected GIs (24 August 2000)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+    "title": "Register of Protected GIs and Other Terms: Australian geographical indications",
+    "publisher": "Wine Australia (Geographical Indications Committee register)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wineaustralia.com/labelling/further-information/the-blending-rules",
+    "title": "The blending rules (Wine Australia Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

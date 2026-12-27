@@ -46,9 +46,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary (INV resolutions describe limits in text)",
-   "permitted varieties per IG (INV list of varieties suitable for IG/DOC wines, RESOL-2026-3-APN-INV#MEC)",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -86,5 +85,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Famatina lies in the high desert valleys of La Rioja province in north-western Argentina between the Sierra de Velasco and the snow-capped Sierra de Famatina (roughly 900–1,400 m elevation), irrigated by Andean snowmelt. Recognised as an Argentine Indicación Geográfica by INV Resolution C.32/2002, it is a heartland for aromatic Torrontés Riojano alongside Malbec and Syrah.",
+  "key_dates": [
+   {
+    "year": 2002,
+    "event": "Recognised as an Argentine Indicación Geográfica by INV Resolution C.32/2002"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.argentina.gob.ar/normativa/nacional/norma-79896/texto",
+    "title": "Resolución INV C.32/2002: Reconocimiento de oficio de la Indicación Geográfica Famatina (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

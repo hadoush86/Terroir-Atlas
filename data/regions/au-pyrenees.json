@@ -45,8 +45,8 @@
   "expert_reviewed": false,
   "missing": [
    "boundary",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -98,5 +98,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Pyrenees lies in Western Victoria around Avoca, Moonambel and Redbank on the eastern flank of the Pyrenees Ranges (named by explorer Thomas Mitchell in 1836), where rocky quartz-and-shale slopes rise to 450 m. Entered on the Wine Australia Register of Protected GIs on 29 June 2000, it is known for savoury, eucalyptus-tinged Shiraz and Cabernet Sauvignon alongside traditional-method sparkling wine.",
+  "key_dates": [
+   {
+    "year": 2000,
+    "event": "Entered on the Wine Australia Register of Protected GIs (29 June 2000)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+    "title": "Register of Protected GIs and Other Terms: Australian geographical indications",
+    "publisher": "Wine Australia (Geographical Indications Committee register)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wineaustralia.com/labelling/further-information/the-blending-rules",
+    "title": "The blending rules (Wine Australia Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

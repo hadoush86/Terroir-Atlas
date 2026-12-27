@@ -8075,6 +8075,125 @@ C['ca-pelee-island'] = {
     'producers': NO_TIERS8('Pelee Island'),
 }
 
+import t5_south5 as t5sh5
+C['au-pyrenees'] = {
+    'checked': '2026-12-27', 'wine': 'Pyrenees (Western Victoria savoury Shiraz, Cabernet Sauvignon and sparkling)', 'colour': 'Red, sparkling and white', 'grape': 'Shiraz, Cabernet Sauvignon, Chardonnay',
+    'say': [{'text': 'Pyrenees', 'na': 'The checked Wine Australia GI Register gives no pronunciation guide.', 'src': [t5sh5.AU_GI]}],
+    'taste': {'text': 'Savoury, medium-to-full-bodied Shiraz and Cabernet Sauvignon with dark plum, cracked pepper and eucalyptus-mint lift, alongside crisp traditional-method sparkling wines and Sauvignon Blanc.', 'general': True, 'src': [t5sh5.AU_GI, t5sh5.AU_BLEND]},
+    'style': {'text': 'Dry still reds (led by Shiraz and Cabernet Sauvignon), traditional-method sparkling wines and cool-upland whites.', 'general': True, 'src': [t5sh5.AU_GI, t5sh5.AU_BLEND]},
+    'grapes': {'text': 'An Australian GI sets no legal grape list (Wine Australia blending rules apply). Plantings centre on Shiraz, Cabernet Sauvignon, Merlot, Sauvignon Blanc and Chardonnay.', 'src': [t5sh5.AU_BLEND, t5sh5.AU_GI]},
+    'levels': {'text': 'Pyrenees GI (entered 29 June 2000; Western Victoria Zone): ≥85% grapes grown in the GI under Wine Australia Regulations.', 'src': [t5sh5.AU_GI, t5sh5.AU_BLEND]},
+    'area': {'text': 'Eastern slopes of the Pyrenees Ranges around Avoca, Moonambel and Redbank in Western Victoria (Australia) on quartz and shale soils.', 'src': [t5sh5.AU_GI]},
+    'temp': AU_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Pyrenees wines'), 'age': NO_AGE9('Pyrenees'),
+    'food': NA('Not available: the checked Wine Australia GI Register names no specific dish pairings.'), 'foods': ['meat', 'pork', 'cheese'],
+    'try': [{'id': 'au-grampians', 'why': 'Adjacent Western Victoria GI sharing savoury cool-upland Shiraz'}, {'id': 'au-heathcote', 'why': 'Central Victorian Cambrian-soil Shiraz benchmark to the north-east'}, {'id': 'au-macedon-ranges', 'why': 'Cool high-elevation Victorian GI for sparkling wine and Pinot Noir'}],
+    'producers': NO_TIERS8('Pyrenees'),
+}
+C['au-mudgee'] = {
+    'checked': '2026-12-27', 'wine': 'Mudgee (New South Wales highland Cabernet Sauvignon, Shiraz and Chardonnay)', 'colour': 'Red and white', 'grape': 'Cabernet Sauvignon, Shiraz, Chardonnay',
+    'say': [{'text': 'Mudgee', 'na': 'The checked Wine Australia GI Register gives no pronunciation guide.', 'src': [t5sh5.AU_GI]}],
+    'taste': {'text': 'Ripe, structured highland Cabernet Sauvignon and Shiraz with dark-berry fruit and firm tannins, alongside textured Chardonnay and Italian-variety reds from sunny continental slopes.', 'general': True, 'src': [t5sh5.AU_GI, t5sh5.AU_BLEND]},
+    'style': {'text': 'Dry still reds (led by Cabernet Sauvignon and Shiraz) and medium-to-full-bodied whites from elevated Central Ranges vineyards.', 'general': True, 'src': [t5sh5.AU_GI, t5sh5.AU_BLEND]},
+    'grapes': {'text': 'An Australian GI sets no legal grape list (Wine Australia blending rules apply). Plantings centre on Cabernet Sauvignon, Shiraz, Chardonnay, Merlot and Sangiovese.', 'src': [t5sh5.AU_BLEND, t5sh5.AU_GI]},
+    'levels': {'text': 'Mudgee GI (entered 24 August 2000; Central Ranges Zone, New South Wales): ≥85% grapes grown in the GI under Wine Australia Regulations.', 'src': [t5sh5.AU_GI, t5sh5.AU_BLEND]},
+    'area': {'text': 'High-elevation valley (450–600 m) west of the Great Dividing Range around Mudgee in New South Wales’s Central Ranges Zone (Australia).', 'src': [t5sh5.AU_GI]},
+    'temp': AU_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Mudgee wines'), 'age': NO_AGE9('Mudgee'),
+    'food': NA('Not available: the checked Wine Australia GI Register names no specific dish pairings.'), 'foods': ['meat', 'poultry', 'cheese'],
+    'try': [{'id': 'au-orange', 'why': 'Higher-elevation volcanic-soil neighbour in the same Central Ranges Zone'}, {'id': 'au-hunter-valley', 'why': 'Coastal New South Wales wine region east across the Great Dividing Range'}, {'id': 'au-canberra-district', 'why': 'Cool highland New South Wales / ACT Shiraz and Riesling neighbour to the south'}],
+    'producers': NO_TIERS8('Mudgee'),
+}
+C['au-wrattonbully'] = {
+    'checked': '2026-12-27', 'wine': 'Wrattonbully (Limestone Coast terra rossa Cabernet Sauvignon and Shiraz)', 'colour': 'Red and white', 'grape': 'Cabernet Sauvignon, Shiraz, Merlot',
+    'say': [{'text': 'Wrattonbully', 'na': 'The checked Wine Australia GI Register gives no pronunciation guide.', 'src': [t5sh5.AU_GI]}],
+    'taste': {'text': 'Structured, cassis-and-bay-leaf Cabernet Sauvignon and plush dark-fruited Shiraz and Merlot grown on terra rossa over ancient coastal limestone ridges.', 'general': True, 'src': [t5sh5.AU_GI, t5sh5.AU_BLEND]},
+    'style': {'text': 'Dry still reds (led by Cabernet Sauvignon and Shiraz), plus smaller volumes of crisp Limestone Coast whites.', 'general': True, 'src': [t5sh5.AU_GI, t5sh5.AU_BLEND]},
+    'grapes': {'text': 'An Australian GI sets no legal grape list (Wine Australia blending rules apply). Plantings centre on Cabernet Sauvignon, Shiraz, Merlot, Pinot Gris and Chardonnay.', 'src': [t5sh5.AU_BLEND, t5sh5.AU_GI]},
+    'levels': {'text': 'Wrattonbully GI (entered 5 July 2005; Limestone Coast Zone, South Australia): ≥85% grapes grown in the GI under Wine Australia Regulations.', 'src': [t5sh5.AU_GI, t5sh5.AU_BLEND]},
+    'area': {'text': 'Ancient limestone ridges topped with iron-rich terra rossa clay loam immediately north of Coonawarra in South Australia’s Limestone Coast Zone.', 'src': [t5sh5.AU_GI]},
+    'temp': AU_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Wrattonbully wines'), 'age': NO_AGE9('Wrattonbully'),
+    'food': NA('Not available: the checked Wine Australia GI Register names no specific dish pairings.'), 'foods': ['meat', 'pork', 'cheese'],
+    'try': [{'id': 'au-coonawarra', 'why': 'Direct southern Limestone Coast neighbour sharing terra rossa over limestone'}, {'id': 'au-adelaide-hills', 'why': 'Cool elevated South Australian GI to the north-west'}, {'id': 'au-langhorne-creek', 'why': 'South Australian Cabernet Sauvignon and Shiraz floodplain GI'}],
+    'producers': NO_TIERS8('Wrattonbully'),
+}
+C['nz-waipara-valley'] = {
+    'checked': '2026-12-27', 'wine': 'Waipara Valley (North Canterbury limestone-slope Pinot Noir and Riesling)', 'colour': 'Red and white', 'grape': 'Pinot Noir, Riesling, Pinot Gris',
+    'say': [{'text': 'Waipara Valley', 'na': 'The checked IPONZ GI Register gives no pronunciation guide.', 'src': [t5sh5.NZ_IPONZ]}],
+    'taste': {'text': 'Savoury, dark-cherry and spice-inflected Pinot Noir alongside lime-and-slate-mineral dry and off-dry Riesling, Pinot Gris and Chardonnay from sheltered limestone and gravel soils.', 'general': True, 'src': [t5sh5.NZ_IPONZ]},
+    'style': {'text': 'Cool-climate dry reds (led by Pinot Noir) and crisp aromatic dry and off-dry whites.', 'general': True, 'src': [t5sh5.NZ_IPONZ]},
+    'grapes': {'text': 'A New Zealand Registered GI sets no legal grape list (85% origin rule applies). Plantings centre on Pinot Noir, Riesling, Pinot Gris, Chardonnay and Sauvignon Blanc.', 'src': [t5sh5.NZ_IPONZ]},
+    'levels': {'text': 'Waipara Valley / Waipara Registered GI (IPONZ IP 1010, registered 2018; nested within North Canterbury GI): ≥85% grapes grown in the GI.', 'src': [t5sh5.NZ_IPONZ]},
+    'area': {'text': 'Sheltered valley floor and limestone-rich Omihi hillsides north of Christchurch in North Canterbury, South Island (New Zealand).', 'src': [t5sh5.NZ_IPONZ]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Waipara Valley wines'), 'age': NO_AGE9('Waipara Valley'),
+    'food': NA('Not available: the checked IPONZ GI Register names no specific dish pairings.'), 'foods': ['poultry', 'pork', 'seafood'],
+    'try': [{'id': 'nz-north-canterbury', 'why': 'Encompassing South Island GI covering Waipara Valley'}, {'id': 'nz-canterbury', 'why': 'Wider Canterbury provincial GI to the south'}, {'id': 'nz-marlborough', 'why': 'New Zealand’s largest wine GI directly north along the South Island coast'}],
+    'producers': NO_TIERS8('Waipara Valley'),
+}
+C['nz-kumeu'] = {
+    'checked': '2026-12-27', 'wine': 'Kumeu (maritime Auckland clay-soil Chardonnay and Pinot Gris)', 'colour': 'White and red', 'grape': 'Chardonnay, Pinot Gris, Pinot Noir',
+    'say': [{'text': 'Kumeu', 'na': 'The checked IPONZ GI Register gives no pronunciation guide.', 'src': [t5sh5.NZ_IPONZ]}],
+    'taste': {'text': 'Taut, citrus-and-white-peach maritime Chardonnay with flinty lees complexity and fresh acidity, alongside crisp Pinot Gris and light-to-medium reds.', 'general': True, 'src': [t5sh5.NZ_IPONZ]},
+    'style': {'text': 'Cool-maritime dry whites (led by barrel-fermented Chardonnay and Pinot Gris) plus smaller volumes of red and sparkling wine.', 'general': True, 'src': [t5sh5.NZ_IPONZ]},
+    'grapes': {'text': 'A New Zealand Registered GI sets no legal grape list (85% origin rule applies). Plantings centre on Chardonnay, Pinot Gris, Pinot Noir and Merlot.', 'src': [t5sh5.NZ_IPONZ]},
+    'levels': {'text': 'Kumeu Registered GI (IPONZ IP 1013, registered 2018; nested within Auckland GI): ≥85% grapes grown in the GI.', 'src': [t5sh5.NZ_IPONZ]},
+    'area': {'text': 'Rolling clay hillsides north-west of Auckland between the Tasman Sea and Waitematā Harbour on New Zealand’s North Island.', 'src': [t5sh5.NZ_IPONZ]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Kumeu wines'), 'age': NO_AGE9('Kumeu'),
+    'food': NA('Not available: the checked IPONZ GI Register names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'veg'],
+    'try': [{'id': 'nz-waiheke-island', 'why': 'Fellow Auckland-region maritime GI across the Hauraki Gulf'}, {'id': 'nz-gisborne', 'why': 'East-coast North Island Chardonnay hub'}, {'id': 'nz-hawke-s-bay', 'why': 'Major North Island GI south of Auckland for Chardonnay and reds'}],
+    'producers': NO_TIERS8('Kumeu'),
+}
+C['za-cape-agulhas'] = {
+    'checked': '2026-12-27', 'wine': 'Cape Agulhas (southernmost African cool-ocean Sauvignon Blanc and Syrah)', 'colour': 'White and red', 'grape': 'Sauvignon Blanc, Sémillon, Syrah',
+    'say': [{'text': 'Cape Agulhas', 'na': 'The checked SAWIS Wine of Origin list gives no pronunciation guide.', 'src': [t5sh5.ZA_SAWIS]}],
+    'taste': {'text': 'Laser-sharp, saline, green-fig and citrus Sauvignon Blanc and Sémillon blends alongside peppery cool-climate Syrah shaped by relentless Southern Ocean winds.', 'general': True, 'src': [t5sh5.ZA_SAWIS]},
+    'style': {'text': 'Cool-maritime dry whites (led by Sauvignon Blanc and Sémillon) and savoury cool-climate reds.', 'general': True, 'src': [t5sh5.ZA_SAWIS]},
+    'grapes': {'text': 'South Africa’s Wine of Origin scheme sets no fixed grape list per district. Plantings centre on Sauvignon Blanc, Sémillon, Syrah and Pinot Noir.', 'src': [t5sh5.ZA_SAWIS]},
+    'levels': {'text': 'WO District Cape Agulhas (Cape South Coast Region, Western Cape; Liquor Products Act 60 of 1989): encompasses Elim ward; 100% of grapes must come from the district.', 'src': [t5sh5.ZA_SAWIS]},
+    'area': {'text': 'Southernmost coastal plain of Africa in Western Cape (South Africa), on iron-rich ferricrete (koffieklip) and slate soils.', 'src': [t5sh5.ZA_SAWIS]},
+    'temp': ZA_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Cape Agulhas wines'), 'age': NO_AGE9('Cape Agulhas'),
+    'food': NA('Not available: the checked SAWIS Wine of Origin list names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'veg'],
+    'try': [{'id': 'za-elim', 'why': 'Flagship WO ward nested inside Cape Agulhas district'}, {'id': 'za-walker-bay', 'why': 'Cool coastal neighbour to the west along the Cape South Coast'}, {'id': 'za-elgin', 'why': 'Cool high-altitude Cape South Coast neighbour inland to the north-west'}],
+    'producers': NO_TIERS8('Cape Agulhas'),
+}
+C['za-simonsberg-stellenbosch'] = {
+    'checked': '2026-12-27', 'wine': 'Simonsberg-Stellenbosch (mountain-slope Cabernet Sauvignon and Bordeaux blends)', 'colour': 'Red and white', 'grape': 'Cabernet Sauvignon, Syrah, Chenin Blanc',
+    'say': [{'text': 'Simonsberg-Stellenbosch', 'na': 'The checked SAWIS Wine of Origin list gives no pronunciation guide.', 'src': [t5sh5.ZA_SAWIS]}],
+    'taste': {'text': 'Structured, cassis-and-cedar Cabernet Sauvignon and Cape/Bordeaux red blends with granitic minerality, alongside concentrated old-vine Chenin Blanc and Chardonnay.', 'general': True, 'src': [t5sh5.ZA_SAWIS]},
+    'style': {'text': 'Full-bodied mountain-slope dry reds (led by Cabernet Sauvignon and blends) and textured dry whites.', 'general': True, 'src': [t5sh5.ZA_SAWIS]},
+    'grapes': {'text': 'South Africa’s Wine of Origin scheme sets no fixed grape list per ward. Plantings centre on Cabernet Sauvignon, Merlot, Syrah, Pinotage, Chenin Blanc and Chardonnay.', 'src': [t5sh5.ZA_SAWIS]},
+    'levels': {'text': 'WO Ward Simonsberg-Stellenbosch (Stellenbosch District, Coastal Region, Western Cape; Liquor Products Act 60 of 1989): 100% of grapes must come from the ward.', 'src': [t5sh5.ZA_SAWIS]},
+    'area': {'text': 'Weathered granite and sandstone foothills on the western and southern flanks of the Simonsberg massif north-east of Stellenbosch (Western Cape, South Africa).', 'src': [t5sh5.ZA_SAWIS]},
+    'temp': ZA_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Simonsberg-Stellenbosch wines'), 'age': NO_AGE9('Simonsberg-Stellenbosch'),
+    'food': NA('Not available: the checked SAWIS Wine of Origin list names no specific dish pairings.'), 'foods': ['meat', 'pork', 'cheese'],
+    'try': [{'id': 'za-stellenbosch', 'why': 'Encompassing WO District covering Simonsberg-Stellenbosch and neighbouring wards'}, {'id': 'za-paarl', 'why': 'Adjacent Coastal Region district directly over the northern flank of the Simonsberg'}, {'id': 'za-franschhoek-valley-franschhoek', 'why': 'Mountain-ringed Coastal Region valley just south-east of the Simonsberg'}],
+    'producers': NO_TIERS8('Simonsberg-Stellenbosch'),
+}
+C['cl-puente-alto'] = {
+    'checked': '2026-12-27', 'wine': 'Puente Alto (Andean-foothill Maipo gravel-terrace Cabernet Sauvignon)', 'colour': 'Red only', 'grape': 'Cabernet Sauvignon, Cabernet Franc, Carménère',
+    'say': [{'text': 'Puente Alto', 'na': 'The checked Chilean Decreto 464 gives no pronunciation guide.', 'src': [t5sh5.CL_464]}],
+    'taste': {'text': 'Fine-grained, cassis, black-currant and dried-mint Cabernet Sauvignon and Bordeaux-style blends shaped by poor stony Maipo alluvial terraces and cool nightly Andean down-slope winds.', 'general': True, 'src': [t5sh5.CL_464]},
+    'style': {'text': 'Structured, age-worthy Andean-foothill dry reds led by Cabernet Sauvignon and blends.', 'general': True, 'src': [t5sh5.CL_464]},
+    'grapes': {'text': 'Decreto 464 sets no fixed variety list per Área (≥75% origin rule for domestic, ≥85% for Andes term). Plantings centre on Cabernet Sauvignon, Cabernet Franc, Carménère and Petit Verdot.', 'src': [t5sh5.CL_464]},
+    'levels': {'text': 'Área Puente Alto (Decreto 464 de 1994, Valle del Maipo, Región Vitícola del Valle Central; eligible for the "Andes" label term at ≥85% origin).', 'src': [t5sh5.CL_464_ORIG, t5sh5.CL_464]},
+    'area': {'text': 'Rocky alluvial terraces (~650 m) on the north bank of the Maipo River across Puente Alto and La Pintana communes south-east of Santiago (Chile).', 'src': [t5sh5.CL_464]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Puente Alto wines'), 'age': NO_AGE9('Puente Alto'),
+    'food': NA('Not available: the checked Chilean Decreto 464 names no specific dish pairings.'), 'foods': ['meat', 'cheese'],
+    'try': [{'id': 'cl-valle-del-maipo', 'why': 'Parent Chilean Subregión encompassing Puente Alto'}, {'id': 'cl-valle-del-cachapoal', 'why': 'Andean-foothill Central Valley neighbour immediately south of Maipo'}, {'id': 'cl-valle-de-colchagua', 'why': 'Central Valley red-wine benchmark further south'}],
+    'producers': NO_TIERS8('Puente Alto'),
+}
+C['ar-famatina'] = {
+    'checked': '2026-12-27', 'wine': 'Famatina (La Rioja high-Andes aromatic Torrontés and Malbec)', 'colour': 'White and red', 'grape': 'Torrontés Riojano, Malbec, Syrah',
+    'say': [{'text': 'Famatina', 'na': 'The checked INV Argentina Resolution C.32/2002 gives no pronunciation guide.', 'src': [t5sh5.AR_INV]}],
+    'taste': {'text': 'Intensely aromatic, orange-blossom, peach and citrus-zest dry Torrontés Riojano whites alongside ripe, sun-drenched high-valley Malbec, Bonarda and Syrah reds.', 'general': True, 'src': [t5sh5.AR_INV]},
+    'style': {'text': 'Aromatic dry whites (anchored by Torrontés Riojano) and ripe Andean-valley dry reds.', 'general': True, 'src': [t5sh5.AR_INV]},
+    'grapes': {'text': 'An Argentine IG sets no fixed grape list beyond approved Vitis vinifera varieties. Plantings centre on Torrontés Riojano, Malbec, Bonarda, Syrah and Cabernet Sauvignon.', 'src': [t5sh5.AR_INV]},
+    'levels': {'text': 'IG Famatina (INV Resolution C.32/2002, La Rioja province, under Argentine Law 25.163).', 'src': [t5sh5.AR_INV]},
+    'area': {'text': 'High-altitude desert valleys (900–1,400 m) between the Sierra de Velasco and Sierra de Famatina in La Rioja province (north-western Argentina).', 'src': [t5sh5.AR_INV]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Famatina wines'), 'age': NO_AGE9('Famatina'),
+    'food': NA('Not available: the checked INV Argentina Resolution C.32/2002 names no specific dish pairings.'), 'foods': ['poultry', 'meat', 'veg'],
+    'try': [{'id': 'ar-la-rioja-argentina', 'why': 'Parent provincial Argentine IG encompassing Famatina'}, {'id': 'ar-cafayate', 'why': 'High-altitude Salta Torrontés and Malbec neighbour further north'}, {'id': 'ar-valle-del-pedernal', 'why': 'High-elevation San Juan Andean IG to the south-west'}],
+    'producers': NO_TIERS8('Famatina'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
