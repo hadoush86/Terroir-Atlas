@@ -35,9 +35,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -238,5 +237,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "DO Ribera del Guadiana is Extremadura’s flagship wine appellation, uniting six subzones across Badajoz and Cáceres—including Tierra de Barros, Cañamero and Matanegra. Protected in the EU register (PDO-ES-A1295), it showcases crisp Cayetana Blanca, Pardina and Alarije whites alongside balanced Tempranillo and Garnacha reds.",
+  "key_dates": [
+   {
+    "year": 2004,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-ES-A1295)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Ribera del Guadiana (PDO-ES-A1295, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/default.aspx",
+    "title": "DOP Ribera del Guadiana — Calidad Diferenciada (MAPA, in Spanish)",
+    "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA), Spain",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

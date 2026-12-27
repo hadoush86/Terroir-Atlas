@@ -43,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -226,5 +223,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "DOP Madeirense governs the unfortified still table wines of the islands of Madeira and Porto Santo in the Atlantic, complementing the island’s historic fortified Madeira DOC. Protected in the EU register (PDO-PT-A0039), its volcanic-basalt slopes produce high-acid, mineral whites, crisp rosés and fresh Atlantic reds.",
+  "key_dates": [
+   {
+    "year": 2007,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-PT-A0039)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Madeirense (PDO-PT-A0039, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ivv.gov.pt/np4/home.html",
+    "title": "DOP Madeirense — Regiões Vitivinícolas (IVV, in Portuguese)",
+    "publisher": "Instituto da Vinha e do Vinho (IVV), Portugal",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

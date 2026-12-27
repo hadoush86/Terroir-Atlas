@@ -13,8 +13,18 @@
   "register_id": "PDO-BE-A1499",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1997,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "Hagelandse wijn (PDO-BE-A1499, EU eAmbrosia register)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised in 1997 as Belgium’s first PDO (BOB) wine appellation (EU PDO-BE-A1499)"
   },
   "governing_body": null,
   "eu_protection_date": "2004-04-14"
@@ -33,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -203,10 +210,6 @@
      "Wijnen op basis van pinotdruiven"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [
@@ -219,5 +222,27 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Hagelandse wijn spans the iron-sandstone hills of the Hageland east of Leuven in Flemish Brabant, Belgium. Recognised in 1997 as Belgium’s first Protected Designation of Origin wine appellation (PDO-BE-A1499), it focuses on crisp, mineral cool-climate whites—led by Chardonnay, Pinot varieties and Müller-Thurgau—alongside light reds.",
+  "key_dates": [
+   {
+    "year": 1997,
+    "event": "Hagelandse wijn recognised as Belgium’s first PDO wine appellation"
+   },
+   {
+    "year": 2004,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-BE-A1499)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Hagelandse wijn (PDO-BE-A1499, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

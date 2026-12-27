@@ -43,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -252,5 +249,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "DOP Encostas d’Aire spans the northern interior hills of the Lisboa wine region around Alcobaça and Ourém, sheltered from Atlantic storms by the Serra de Aire limestone ridge. Protected in the EU register (PDO-PT-A1470), it makes light, citrine dry whites and fresh, approachable reds from indigenous Portuguese varieties.",
+  "key_dates": [
+   {
+    "year": 1991,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-PT-A1470)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Encostas d’Aire (PDO-PT-A1470, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ivv.gov.pt/np4/home.html",
+    "title": "DOP Encostas d’Aire — Regiões Vitivinícolas (IVV, in Portuguese)",
+    "publisher": "Instituto da Vinha e do Vinho (IVV), Portugal",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

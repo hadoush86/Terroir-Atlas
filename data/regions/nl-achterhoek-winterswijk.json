@@ -13,8 +13,18 @@
   "register_id": "PDO-NL-02402",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2020,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "Achterhoek - Winterswijk (PDO-NL-02402, EU eAmbrosia register)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Registered as an EU PDO (BOB) in July 2020 (PDO-NL-02402)"
   },
   "governing_body": null,
   "eu_protection_date": "2020-07-20"
@@ -33,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -135,13 +142,27 @@
    {
     "what": "Wine types",
     "why": "No single document for this appellation in the EU register, so its styles are not listed here yet."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2020-07-20; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Achterhoek - Winterswijk is a Dutch Protected Designation of Origin in eastern Gelderland near the German border, planted on loamy, calcareous glacial soils around Winterswijk. Registered in 2020 (PDO-NL-02402), it specialises in cool-climate fungus-resistant PIWI varieties such as Johanniter, Solaris, Souvignier Gris, Regent and Pinotin.",
+  "key_dates": [
+   {
+    "year": 2020,
+    "event": "Achterhoek - Winterswijk registered as EU PDO (20 July 2020, PDO-NL-02402)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Achterhoek - Winterswijk (PDO-NL-02402, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

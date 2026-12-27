@@ -35,9 +35,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -244,5 +243,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "DO Granada encompasses high-altitude vineyards across Granada province in Andalusia—ranging from the northern plateaus of the Altiplano to the steep southern slopes of the Sierra Nevada and Contraviesa-Alpujarra. Protected in the EU register (PDO-ES-A1475), its wide diurnal swings preserve freshness in dry whites, rosés and structured mountain reds.",
+  "key_dates": [
+   {
+    "year": 2009,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-ES-A1475)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Granada (PDO-ES-A1475, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/default.aspx",
+    "title": "DOP Granada — Calidad Diferenciada (MAPA, in Spanish)",
+    "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA), Spain",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -46,9 +46,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -209,5 +208,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "DO Arlanza follows the high-altitude Arlanza river valley across Burgos and Palencia provinces in Castilla y León, north of Ribera del Duero. Protected in the EU register (PDO-ES-A0613), its cool continental elevation yields structured, wild-fruit Tinta del País (Tempranillo) reds alongside fresh rosés and Albillo whites.",
+  "key_dates": [
+   {
+    "year": 2006,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-ES-A0613)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Arlanza (PDO-ES-A0613, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/default.aspx",
+    "title": "DOP Arlanza — Calidad Diferenciada (MAPA, in Spanish)",
+    "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA), Spain",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

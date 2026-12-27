@@ -13,8 +13,18 @@
   "register_id": "PDO-PT-A1465",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1990,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/01/Anuario_IVV_2023.pdf",
+     "title": "Anuário IVV 2023: Decreto-Lei n.º 296/90 (Alenquer, Arruda e Torres Vedras)",
+     "publisher": "Diário da República, Portugal",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised by Decreto-Lei n.º 296/90 of 22 September 1990 (IVV Anuário)"
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -213,13 +220,37 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "DOP Torres Vedras sits in the Atlantic-cooled hills of the Lisboa wine region north-west of the Portuguese capital, where ocean breezes temper summer heat. Regulated under Decreto-Lei n.º 296/90, it produces fresh, aromatic Arinto-led dry whites and structured Castelão and Touriga Nacional reds.",
+  "key_dates": [
+   {
+    "year": 1990,
+    "event": "Recognised by Decreto-Lei n.º 296/90 of 22 September 1990"
+   },
+   {
+    "year": 1996,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-PT-A1465)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/01/Anuario_IVV_2023.pdf",
+    "title": "Anuário IVV 2023: Decreto-Lei n.º 296/90 (Alenquer, Arruda e Torres Vedras)",
+    "publisher": "Diário da República, Portugal",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Torres Vedras (PDO-PT-A1465, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

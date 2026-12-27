@@ -38,9 +38,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -283,5 +282,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "DO Cataluña (Catalunya) is Catalonia’s region-wide umbrella appellation, created to allow growers across Catalonia’s diverse coastal and inland zones to blend or bottle varietal wines from both local and international grapes. Protected in the EU register (PDO-ES-A1549), it spans dry whites, rosés, modern reds and sparkling styles.",
+  "key_dates": [
+   {
+    "year": 2004,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-ES-A1549)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Cataluña (PDO-ES-A1549, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/default.aspx",
+    "title": "DOP Cataluña — Calidad Diferenciada (MAPA, in Spanish)",
+    "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA), Spain",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

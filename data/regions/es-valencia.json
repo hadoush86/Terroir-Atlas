@@ -46,9 +46,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -297,5 +296,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "DO Valencia covers four Mediterranean subzones across the province of Valencia—Valentino, Alto Turia, Clariano and Moscatel de Valencia—spanning from coastal plains to inland limestone uplands. Protected in the EU register since 1986 (PDO-ES-A0872), it produces fresh whites, aromatic Moscatel, bright rosés, fruit-forward Monastrell and Bobal reds and traditional liqueur wines.",
+  "key_dates": [
+   {
+    "year": 1986,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-ES-A0872)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Valencia (PDO-ES-A0872, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/default.aspx",
+    "title": "DOP Valencia — Calidad Diferenciada (MAPA, in Spanish)",
+    "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA), Spain",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

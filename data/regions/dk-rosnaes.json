@@ -32,10 +32,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
@@ -77,5 +77,23 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Røsnæs, PEN); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "Røsnæs occupies a sun-exposed coastal peninsula on western Zealand (Sjælland), Denmark, covering the parishes of Røsnæs and Raklev on calcareous moraine over plastic clay. Its EU Protected Designation of Origin application (PDO-DK-03048, status: published) positions it to become Denmark’s second wine PDO after Dons, focused on cool-climate PIWI hybrids and Pinot Noir.",
+  "key_dates": [
+   {
+    "year": 2026,
+    "event": "EU PDO application published for objection period (PDO-DK-03048)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Røsnæs (PDO-DK-03048, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

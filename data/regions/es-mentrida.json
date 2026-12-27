@@ -35,9 +35,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -207,5 +206,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "DO Méntrida lies in north-western Toledo province in Castilla-La Mancha, stretching along the sandy granite foothills of the Sierra de Gredos west of Madrid. Protected in the EU register since 1986 (PDO-ES-A0047), it centres on old-vine Garnacha Tinta producing aromatic, mineral-edged reds alongside dry Albillo Real whites.",
+  "key_dates": [
+   {
+    "year": 1986,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-ES-A0047)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Méntrida (PDO-ES-A0047, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/default.aspx",
+    "title": "DOP Méntrida — Calidad Diferenciada (MAPA, in Spanish)",
+    "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA), Spain",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

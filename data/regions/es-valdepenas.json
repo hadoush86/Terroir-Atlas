@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A0051",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1932,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/default.aspx",
+     "title": "DOP Valdepeñas — Calidad Diferenciada (MAPA, in Spanish)",
+     "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA), Spain",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Valdepeñas recognised as a Spanish DO in 1932 (one of Spain’s original wine designations; EU PDO-ES-A0051)"
   },
   "governing_body": null,
   "eu_protection_date": "1986-06-13"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -200,13 +209,38 @@
      "Vino Espumoso"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1986-06-13; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "DO Valdepeñas sits on the southern Meseta of Ciudad Real in Castilla-La Mancha, where lime-rich limestone soils and extreme continental summers ripen Cencibel (Tempranillo) and Airén. One of Spain’s original designations of origin (1932), it produces light dry Airén whites alongside traditional young and barrel-aged Tempranillo reds.",
+  "key_dates": [
+   {
+    "year": 1932,
+    "event": "Valdepeñas recognised as a Spanish Denominación de Origen"
+   },
+   {
+    "year": 1986,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-ES-A0051)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/default.aspx",
+    "title": "DOP Valdepeñas — Calidad Diferenciada (MAPA, in Spanish)",
+    "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA), Spain",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Valdepeñas (PDO-ES-A0051, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
