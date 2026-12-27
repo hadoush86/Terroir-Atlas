@@ -13,8 +13,18 @@
   "register_id": "PDO-HR-A1654",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2010,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2010_12_141_3583.html",
+     "title": "Pravilnik o zaštićenim oznakama izvornosti i zaštićenim oznakama zemljopisnog podrijetla vina (NN 141/2010)",
+     "publisher": "Narodne novine, Republic of Croatia",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Listed as Croatian ZOI Plešivica under Pravilnik NN 141/2010 (EU PDO-HR-A1654 upon accession on 1 July 2013)"
   },
   "governing_body": null,
   "eu_protection_date": "2013-07-01"
@@ -33,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -279,13 +286,45 @@
      "Kvalitetno biser vino"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2013-07-01; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Plešivica lies on the steep southern amphitheatre slopes of the Samobor Hills southwest of Zagreb in Uplands Croatia (Središnja bregovita Hrvatska). Recognised as a Croatian ZOI in 2010 and EU PDO on Croatia’s 2013 accession, its cool limestone-marl hillsides anchor traditional-method sparkling wines, Riesling, Pinot Noir and amphora-macerated whites.",
+  "key_dates": [
+   {
+    "year": 2010,
+    "event": "Plešivica listed as Croatian ZOI under Pravilnik NN 141/2010"
+   },
+   {
+    "year": 2013,
+    "event": "Protected as an EU Protected Designation of Origin (PDO-HR-A1654)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2010_12_141_3583.html",
+    "title": "Pravilnik o zaštićenim oznakama izvornosti i zaštićenim oznakama zemljopisnog podrijetla vina (NN 141/2010)",
+    "publisher": "Narodne novine, Republic of Croatia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://poljoprivreda.gov.hr/istaknute-teme/hrana-111/oznake-kvalitete/oznake-izvornosti-vina/229",
+    "title": "Oznake izvornosti vina: Plešivica ZOI (in Croatian)",
+    "publisher": "Ministarstvo poljoprivrede (Ministry of Agriculture, Croatia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Plešivica (PDO-HR-A1654, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

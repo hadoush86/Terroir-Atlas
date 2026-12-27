@@ -7718,6 +7718,125 @@ C['pt-palmela'] = {
     'producers': NO_TIERS8('Palmela'),
 }
 
+import t5_cee5 as t5ce5
+C['at-eisenberg'] = {
+    'checked': '2026-12-27', 'wine': 'Eisenberg DAC (southern Burgenland green-schist Blaufränkisch)', 'colour': 'Red and white', 'grape': 'Blaufränkisch, Welschriesling',
+    'say': [{'text': 'Eisenberg', 'na': 'The checked RIS / eAmbrosia Eisenberg DAC specifications give no pronunciation guide.', 'src': [t5ce5.RIS_EIS]}],
+    'taste': {'text': 'Per the RIS DAC ordinance: taut, dark-berry, peppery and iron-mineral Blaufränkisch reds from green-schist slopes, joined in the 2023 revision by crisp Ortswein and Riedenwein Welschriesling whites.', 'src': [t5ce5.RIS_EIS, t5ce5.EU_EIS]},
+    'style': {'text': 'Dry, regionally typical Blaufränkisch reds (Gebietswein, Ortswein, Riedenwein) plus Welschriesling whites under the 2023 DAC revision.', 'src': [t5ce5.RIS_EIS, t5ce5.EU_EIS]},
+    'grapes': {'text': 'Blaufränkisch (the founding DAC variety); Welschriesling added for Ortswein and Riedenwein in the 2023 DAC-Verordnung revision.', 'src': [t5ce5.RIS_EIS, t5ce5.EU_EIS]},
+    'levels': {'text': 'Eisenberg DAC (BGBl. II Nr. 57/2010; revised 2023, Gesetzesnummer 20012292; EU PDO-AT-A0215): Gebietswein, Ortswein (Deutsch Schützen, Eisenberg, Kohfidisch, Rechnitz, Gaas) and single-vineyard Riedenwein; max yield 10,000 kg/ha.', 'src': [t5ce5.RIS_EIS, t5ce5.EU_EIS]},
+    'area': {'text': 'Southern Burgenland (Südburgenland) iron-rich green-schist and clay slopes along the Hungarian border around Eisenberg an der Pinka, Deutsch Schützen, Rechnitz and Kohfidisch.', 'src': [t5ce5.RIS_EIS, t5ce5.EU_EIS]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': DE_DECANT('Eisenberg wines'), 'age': NO_AGE9('Eisenberg'),
+    'food': NA('Not available: the checked RIS / eAmbrosia Eisenberg DAC specifications name no specific dish pairings.'), 'foods': ['meat', 'pork', 'cheese'],
+    'try': [{'id': 'at-mittelburgenland', 'why': 'Central Burgenland Blaufränkisch DAC on deeper clay-loam soils'}, {'id': 'at-leithaberg', 'why': 'Northern Burgenland slate-and-limestone DAC for Blaufränkisch and whites'}, {'id': 'at-burgenland', 'why': 'Wider Burgenland provincial PDO covering all southern and northern districts'}],
+    'producers': NO_TIERS8('Eisenberg'),
+}
+C['at-vulkanland-steiermark'] = {
+    'checked': '2026-12-27', 'wine': 'Vulkanland Steiermark DAC (volcanic Styrian aromatic white and sparkling)', 'colour': 'White, sparkling and red', 'grape': 'Welschriesling, Sauvignon Blanc, Traminer',
+    'say': [{'text': 'Vulkanland Steiermark', 'na': 'The checked RIS / eAmbrosia Vulkanland Steiermark DAC specifications give no pronunciation guide.', 'src': [t5ce5.RIS_VUL]}],
+    'taste': {'text': 'Per the RIS DAC ordinance: crisp, aromatic, basalt-inflected whites—especially spicy Traminer from Klöch, elderflower Sauvignon Blanc, Welschriesling, Morillon and Pinot varieties—plus quality sparkling wines.', 'src': [t5ce5.RIS_VUL, t5ce5.EU_VUL]},
+    'style': {'text': 'Dry, aromatic Styrian whites across Gebietswein, Ortswein and single-vineyard Riedenwein tiers, alongside quality sparkling wines.', 'src': [t5ce5.RIS_VUL, t5ce5.EU_VUL]},
+    'grapes': {'text': 'Welschriesling, Sauvignon Blanc, Weißburgunder, Morillon (Chardonnay), Grauburgunder, Gelber Muskateller, Traminer, Riesling and Scheurebe for DAC whites; Zweigelt and others in the wider PDO.', 'src': [t5ce5.RIS_VUL, t5ce5.EU_VUL]},
+    'levels': {'text': 'Vulkanland Steiermark DAC (BGBl. II Nr. 184/2018; EU PDO-AT-A0226): three-tier origin pyramid (Gebietswein, Ortswein, Riedenwein) from vintage 2018; max yield 67.5 hl/ha (9,000 kg/ha).', 'src': [t5ce5.RIS_VUL, t5ce5.EU_VUL]},
+    'area': {'text': 'Extinct volcanic basalt and tuff hills of south-eastern Styria (Austria) around Riegersburg, Klöch, Kapfenstein, Straden and St. Anna am Aigen.', 'src': [t5ce5.RIS_VUL, t5ce5.EU_VUL]},
+    'temp': AT_TEMP, 'glass': AT_GLASS, 'decant': DE_DECANT('Vulkanland Steiermark wines'), 'age': NO_AGE9('Vulkanland Steiermark'),
+    'food': NA('Not available: the checked RIS / eAmbrosia Vulkanland Steiermark DAC specifications name no specific dish pairings.'), 'foods': ['poultry', 'seafood', 'veg'],
+    'try': [{'id': 'at-sudsteiermark', 'why': 'Neighbouring southern Styrian DAC on steep marl and opok slopes'}, {'id': 'at-weststeiermark', 'why': 'Western Styrian DAC centred on Schilcher rosé from Blauer Wildbacher'}, {'id': 'si-stajerska-slovenija', 'why': 'Cross-border Slovenian Styrian PDO sharing the same hillside geology'}],
+    'producers': NO_TIERS8('Vulkanland Steiermark'),
+}
+C['hu-nagy-somlo'] = {
+    'checked': '2026-12-27', 'wine': 'Nagy-Somló (western Hungarian volcanic basalt-hill white)', 'colour': 'White and red', 'grape': 'Juhfark, Olaszrizling, Furmint',
+    'say': [{'text': 'Nagy-Somló', 'na': 'The checked Hungarian Ministry / eAmbrosia Nagy-Somló specifications give no pronunciation guide.', 'src': [t5ce5.HU_OEM]}],
+    'taste': {'text': 'Per the Hungarian OEM / eAmbrosia specification: taut, saline, smoky-mineral volcanic whites with firm acidity and dry savoury extract from basalt slopes around Somló, Kissomlyó and Ság.', 'src': [t5ce5.HU_OEM, t5ce5.EU_NSO]},
+    'style': {'text': 'Dry still whites (with small volumes of late-harvest and red wines) from the Nagy-Somló volcanic wine district.', 'src': [t5ce5.HU_OEM, t5ce5.EU_NSO]},
+    'grapes': {'text': 'Traditional volcanic whites: Juhfark, Olaszrizling (Welschriesling), Furmint, Hárslevelű and Tramini, alongside Chardonnay, Pinot Gris, Sauvignon Blanc, Riesling and others permitted in the OEM.', 'src': [t5ce5.HU_OEM, t5ce5.EU_NSO]},
+    'levels': {'text': 'Nagy-Somló OEM (EU PDO-HU-A1501, protected 10 May 2007; FVM Decree 127/2009): max yield 100 hl/ha (13,100 kg/ha), min 3,700 vines/ha.', 'src': [t5ce5.HU_NJT, t5ce5.EU_NSO]},
+    'area': {'text': 'Basalt-capped volcanic hills of Somló, Kissomlyó and Ság in western Transdanubia (Veszprém and Vas counties, Hungary).', 'src': [t5ce5.HU_NJT, t5ce5.EU_NSO]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Nagy-Somló wines'), 'age': NO_AGE9('Nagy-Somló'),
+    'food': NA('Not available: the checked Hungarian Ministry / eAmbrosia Nagy-Somló specifications name no specific dish pairings.'), 'foods': ['poultry', 'pork', 'cheese'],
+    'try': [{'id': 'hu-somloi', 'why': 'Core Somló Hill PDO at the heart of the Nagy-Somló district'}, {'id': 'hu-badacsony', 'why': 'Lake Balaton basalt-butte white-wine neighbour to the south'}, {'id': 'hu-tokaj', 'why': 'Eastern Hungarian volcanic PDO sharing Furmint and Hárslevelű'}],
+    'producers': NO_TIERS8('Nagy-Somló'),
+}
+C['hu-balatonfured-csopak'] = {
+    'checked': '2026-12-27', 'wine': 'Balatonfüred-Csopak (northern Lake Balaton Olaszrizling white)', 'colour': 'White and red', 'grape': 'Olaszrizling, Furmint, Sauvignon Blanc',
+    'say': [{'text': 'Balatonfüred-Csopak', 'na': 'The checked Hungarian Ministry / eAmbrosia Balatonfüred-Csopak specifications give no pronunciation guide.', 'src': [t5ce5.HU_OEM]}],
+    'taste': {'text': 'Per the Hungarian OEM / eAmbrosia specification: crisp, dry, bitter-almond and white-blossom Olaszrizling whites with stony limestone-and-red-sandstone minerality, plus fresh Furmint and aromatic whites.', 'src': [t5ce5.HU_OEM, t5ce5.EU_BCS]},
+    'style': {'text': 'Dry still whites (anchored by Olaszrizling), alongside rosés and reds from the northern shore of Lake Balaton.', 'src': [t5ce5.HU_OEM, t5ce5.EU_BCS]},
+    'grapes': {'text': 'Olaszrizling (Welschriesling) leads, supported by Furmint, Hárslevelű, Sauvignon Blanc, Chardonnay, Pinot Gris, Riesling, Szürkebarát, Kékfrankos, Cabernet Franc and Merlot.', 'src': [t5ce5.HU_OEM, t5ce5.EU_BCS]},
+    'levels': {'text': 'Balatonfüred-Csopak OEM (EU PDO-HU-A1516, protected 17 February 2006; FVM Decree 127/2009): max yield 10,000 kg/ha, min 3,300 vines/ha.', 'src': [t5ce5.HU_NJT, t5ce5.EU_BCS]},
+    'area': {'text': 'South-facing Permian red sandstone, limestone and dolomite slopes along the northern shore of Lake Balaton around Balatonfüred, Csopak, Paloznak and Tihany (Hungary).', 'src': [t5ce5.HU_NJT, t5ce5.EU_BCS]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Balatonfüred-Csopak wines'), 'age': NO_AGE9('Balatonfüred-Csopak'),
+    'food': NA('Not available: the checked Hungarian Ministry / eAmbrosia Balatonfüred-Csopak specifications name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'veg'],
+    'try': [{'id': 'hu-badacsony', 'why': 'Volcanic basalt-hill neighbour further west along Lake Balaton’s north shore'}, {'id': 'hu-somloi', 'why': 'Inland Transdanubian volcanic white-wine district to the north-west'}, {'id': 'hu-tokaj', 'why': 'Hungary’s north-eastern volcanic Furmint benchmark'}],
+    'producers': NO_TIERS8('Balatonfüred-Csopak'),
+}
+C['si-slovenska-istra'] = {
+    'checked': '2026-12-27', 'wine': 'Slovenska Istra (Adriatic coastal Refošk red and Malvazija white)', 'colour': 'Red, white and sparkling', 'grape': 'Refošk, Malvazija, Merlot',
+    'say': [{'text': 'Slovenska Istra', 'na': 'The checked GOV.SI / eAmbrosia Slovenska Istra specifications give no pronunciation guide.', 'src': [t5ce5.SI_GOV]}],
+    'taste': {'text': 'Per the GOV.SI ZOP / eAmbrosia specification: deeply coloured, brisk sour-cherry and blackberry Refošk reds with lively acidity, alongside saline, stone-fruit and Mediterranean-herb Malvazija whites.', 'src': [t5ce5.SI_GOV, t5ce5.EU_IST]},
+    'style': {'text': 'Dry Mediterranean coastal reds, whites (including skin-macerated styles) and sparkling wines from Slovenia’s Adriatic littoral.', 'src': [t5ce5.SI_GOV, t5ce5.EU_IST]},
+    'grapes': {'text': 'Refošk (Refosco dal Peduncolo Rosso), Malvazija (Malvasia Istriana), Merlot, Cabernet Sauvignon, Cabernet Franc, Syrah, Chardonnay, Pinot Gris and Yellow Muscat.', 'src': [t5ce5.SI_GOV, t5ce5.EU_IST]},
+    'levels': {'text': 'ZOP Slovenska Istra (EU PDO-SI-A0609, protected 8 August 2009): covers still and sparkling wines across Primorska’s coastal hills; max yield 80 hl/ha.', 'src': [t5ce5.SI_GOV, t5ce5.EU_IST]},
+    'area': {'text': 'Coastal flysch marl and sandstone hills of Slovenia’s Adriatic Istrian peninsula around Koper, Izola and Piran (Primorska).', 'src': [t5ce5.SI_GOV, t5ce5.EU_IST]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Slovenska Istra wines'), 'age': NO_AGE9('Slovenska Istra'),
+    'food': NA('Not available: the checked GOV.SI / eAmbrosia Slovenska Istra specifications name no specific dish pairings.'), 'foods': ['seafood', 'meat', 'pasta'],
+    'try': [{'id': 'si-kras', 'why': 'Limestone karst plateau immediately inland known for Teran (from Refošk)'}, {'id': 'si-vipavska-dolina', 'why': 'Neighbouring Primorska valley to the north-east'}, {'id': 'hr-hrvatska-istra', 'why': 'Croatian southern half of the Istrian peninsula sharing Malvazija and Refošk'}],
+    'producers': NO_TIERS8('Slovenska Istra'),
+}
+C['si-stajerska-slovenija'] = {
+    'checked': '2026-12-27', 'wine': 'Štajerska Slovenija (hillside Podravje aromatic white and sparkling)', 'colour': 'White, sparkling and red', 'grape': 'Šipon (Furmint), Laški Rizling, Sauvignon Blanc',
+    'say': [{'text': 'Štajerska Slovenija', 'na': 'The checked GOV.SI / eAmbrosia Štajerska Slovenija specifications give no pronunciation guide.', 'src': [t5ce5.SI_GOV]}],
+    'taste': {'text': 'Per the GOV.SI ZOP / eAmbrosia specification: brisk, cool-climate aromatic whites—citrus-and-quince Šipon (Furmint), herbal Sauvignon Blanc, crisp Laški Rizling and Riesling—plus fine sparkling wines.', 'src': [t5ce5.SI_GOV, t5ce5.EU_STA]},
+    'style': {'text': 'Dry and off-dry cool-climate whites, traditional-method sparkling wines and light-to-medium reds across Slovenia’s largest wine district.', 'src': [t5ce5.SI_GOV, t5ce5.EU_STA]},
+    'grapes': {'text': 'Šipon (Furmint), Laški Rizling (Welschriesling), Sauvignon Blanc, Renski Rizling (Riesling), Chardonnay, Pinot Gris, Pinot Blanc, Traminec, Rumeni Muškat and Modra Frankinja (Blaufränkisch).', 'src': [t5ce5.SI_GOV, t5ce5.EU_STA]},
+    'levels': {'text': 'ZOP Štajerska Slovenija (EU PDO-SI-A0639, protected 8 August 2009): covers still and sparkling wines across Maribor, Jeruzalem-Ljutomer, Radgona-Kapela and Haloze; max yield 80 hl/ha.', 'src': [t5ce5.SI_GOV, t5ce5.EU_STA]},
+    'area': {'text': 'Steep marl and sandstone hills of north-eastern Slovenia (Podravje) bordering Austrian Styria around Maribor, Ptuj, Ljutomer and Haloze.', 'src': [t5ce5.SI_GOV, t5ce5.EU_STA]},
+    'temp': MIX_TEMP5, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Štajerska Slovenija wines'), 'age': NO_AGE9('Štajerska Slovenija'),
+    'food': NA('Not available: the checked GOV.SI / eAmbrosia Štajerska Slovenija specifications name no specific dish pairings.'), 'foods': ['poultry', 'seafood', 'veg'],
+    'try': [{'id': 'at-sudsteiermark', 'why': 'Adjacent Austrian Styrian DAC immediately across the border'}, {'id': 'at-vulkanland-steiermark', 'why': 'Volcanic Austrian Styrian neighbour to the north-east'}, {'id': 'si-goriska-brda', 'why': 'Western Slovenian hillside PDO on the Italian Friuli border'}],
+    'producers': NO_TIERS8('Štajerska Slovenija'),
+}
+C['cz-znojmo'] = {
+    'checked': '2026-12-27', 'wine': 'Znojmo (south-western Moravian VOC aromatic dry white)', 'colour': 'White only', 'grape': 'Sauvignon Blanc, Riesling, Grüner Veltliner',
+    'say': [{'text': 'Znojmo', 'na': 'The checked VOC Znojmo / eAmbrosia specifications give no pronunciation guide.', 'src': [t5ce5.CZ_VOC]}],
+    'taste': {'text': 'Per the VOC Znojmo / eAmbrosia specification: crisp, cool-climate aromatic whites—elderflower-and-gooseberry Sauvignon Blanc, stony citrus Riesling and peppery Grüner Veltliner—shaped by cool highland winds.', 'src': [t5ce5.CZ_VOC, t5ce5.EU_ZNO]},
+    'style': {'text': 'Dry (and select off-dry) single-varietal whites certified under VOC Znojmo, the Czech Republic’s first appellation system.', 'src': [t5ce5.CZ_VOC, t5ce5.EU_ZNO]},
+    'grapes': {'text': 'Strictly three varieties under VOC Znojmo: Sauvignon Blanc, Ryzlink rýnský (Riesling) and Veltlínské zelené (Grüner Veltliner).', 'src': [t5ce5.CZ_VOC, t5ce5.EU_ZNO]},
+    'levels': {'text': 'VOC Znojmo (approved 2009; EU PDO-CZ-A1086 registered 20 December 2011): max yield 12,000 kg/ha; sensory panel certification required for VOC Znojmo and Královská řada bottlings.', 'src': [t5ce5.CZ_VOC, t5ce5.CZ_AGR, t5ce5.EU_ZNO]},
+    'area': {'text': 'Znojmo wine sub-region of south-western Moravia along the Dyje (Thaya) river on granitic, gneiss and loess slopes bordering Austria’s Weinviertel.', 'src': [t5ce5.CZ_VOC, t5ce5.EU_ZNO]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Znojmo wines'), 'age': NO_AGE9('Znojmo'),
+    'food': NA('Not available: the checked VOC Znojmo / eAmbrosia specifications name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'veg'],
+    'try': [{'id': 'cz-morava', 'why': 'Wider Moravian wine region encompassing Znojmo and three other sub-regions'}, {'id': 'at-weinviertel', 'why': 'Direct Austrian neighbour across the border sharing Grüner Veltliner'}, {'id': 'at-wachau', 'why': 'Danube-valley Austrian benchmark for granitic Riesling and Grüner Veltliner'}],
+    'producers': NO_TIERS8('Znojmo'),
+}
+C['sk-vinohradnicka-oblast-tokaj'] = {
+    'checked': '2026-12-27', 'wine': 'Vinohradnícka oblasť Tokaj (Slovak volcanic botrytis sweet and dry white)', 'colour': 'White, sweet and sparkling', 'grape': 'Furmint, Lipovina (Hárslevelű), Muškát žltý',
+    'say': [{'text': 'Vinohradnícka oblasť Tokaj', 'na': 'The checked Slov-Lex / eAmbrosia Tokaj specifications give no pronunciation guide.', 'src': [t5ce5.SK_SLX]}],
+    'taste': {'text': 'Per the Slovak Wine Act / eAmbrosia specification: volcanic-mineral dry Furmint and Lipovina whites alongside honeyed, apricot-and-saffron botrytised Tokajský výber (3–6 putňový) and Samorodné sweet wines aged in tuff cellars.', 'src': [t5ce5.SK_SLX, t5ce5.EU_SKT]},
+    'style': {'text': 'Dry volcanic whites, traditional oxidative/botrytised sweet wines (Samorodné, Výber 3–6 putňový, Esencia) and sparkling whites.', 'src': [t5ce5.SK_SLX, t5ce5.EU_SKT]},
+    'grapes': {'text': 'Strictly three permitted varieties: Furmint, Lipovina (Hárslevelű) and Muškát žltý (Muscat Blanc à Petits Grains).', 'src': [t5ce5.SK_SLX, t5ce5.EU_SKT]},
+    'levels': {'text': 'Vinohradnícka oblasť Tokaj (Decree 237/2005 Z. z.; Act 313/2009 Z. z.; EU PDO-SK-A0120): seven demarcated municipalities; max yield 14,000 kg/ha.', 'src': [t5ce5.SK_DEC, t5ce5.SK_SLX, t5ce5.EU_SKT]},
+    'area': {'text': 'Seven volcanic-soil municipalities (Bara, Čerhov, Černochov, Malá Tŕňa, Slovenské Nové Mesto, Veľká Tŕňa, Viničky) in south-eastern Slovakia bordering Hungarian Tokaj.', 'src': [t5ce5.SK_DEC, t5ce5.EU_SKT]},
+    'temp': SWEET_TEMP22, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Slovak Tokaj wines'), 'age': NO_AGE9('Vinohradnícka oblasť Tokaj'),
+    'food': NA('Not available: the checked Slov-Lex / eAmbrosia Tokaj specifications name no specific dish pairings.'), 'foods': ['dessert', 'cheese', 'poultry'],
+    'try': [{'id': 'hu-tokaj', 'why': 'Hungarian southern continuation of the same historical volcanic Tokaj region'}, {'id': 'sk-malokarpatska', 'why': 'Western Slovak PDO on the Little Carpathians hills near Bratislava'}, {'id': 'hu-eger', 'why': 'Nearby northern Hungarian volcanic wine region'}],
+    'producers': NO_TIERS8('Vinohradnícka oblasť Tokaj'),
+}
+C['hr-plesivica'] = {
+    'checked': '2026-12-27', 'wine': 'Plešivica (Zagreb-hills cool-climate sparkling, white and Pinot Noir)', 'colour': 'Sparkling, white and red', 'grape': 'Riesling, Chardonnay, Pinot Noir',
+    'say': [{'text': 'Plešivica', 'na': 'The checked Croatian Ministry / eAmbrosia Plešivica specifications give no pronunciation guide.', 'src': [t5ce5.HR_AGR]}],
+    'taste': {'text': 'Per the Croatian ZOI / eAmbrosia specification: taut, chalky traditional-method sparkling wines, crisp orchard-fruit Riesling and Portuguese/local white blends (including amphora styles), and savoury cool-climate Pinot Noir.', 'src': [t5ce5.HR_AGR, t5ce5.EU_PLE]},
+    'style': {'text': 'Traditional-method sparkling wines (pjenušci), dry still whites (including skin-macerated amphora bottlings) and cool-climate reds.', 'src': [t5ce5.HR_AGR, t5ce5.EU_PLE]},
+    'grapes': {'text': 'Rajnski Rizling (Riesling), Chardonnay, Pinot Crni (Pinot Noir), Pinot Sivi, Graševina, Sauvignon Blanc, Portugizac and traditional local varieties such as Šipelj and Kraljevina.', 'src': [t5ce5.HR_AGR, t5ce5.EU_PLE]},
+    'levels': {'text': 'ZOI Plešivica (Pravilnik NN 141/2010; EU PDO-HR-A1654, protected 1 July 2013): covers still, sparkling and semi-sparkling wines; max yield 77 hl/ha (11,000 kg/ha).', 'src': [t5ce5.HR_NN, t5ce5.HR_AGR, t5ce5.EU_PLE]},
+    'area': {'text': 'Steep south-facing limestone-marl amphitheatre slopes of the Samobor Hills around Jastrebarsko southwest of Zagreb (Croatia).', 'src': [t5ce5.HR_AGR, t5ce5.EU_PLE]},
+    'temp': TEMP_ALL, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Plešivica wines'), 'age': NO_AGE9('Plešivica'),
+    'food': NA('Not available: the checked Croatian Ministry / eAmbrosia Plešivica specifications name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'pork'],
+    'try': [{'id': 'hr-slavonija', 'why': 'Eastern Croatian continental ZOI anchored by Graševina'}, {'id': 'hr-hrvatska-istra', 'why': 'Adriatic Croatian peninsula ZOI focused on Malvazija Istarska and Teran'}, {'id': 'si-stajerska-slovenija', 'why': 'Nearby Slovenian hillside PDO sharing cool-climate white and sparkling styles'}],
+    'producers': NO_TIERS8('Plešivica'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))

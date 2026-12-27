@@ -13,8 +13,18 @@
   "register_id": "PDO-AT-A0215",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2010,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012292",
+     "title": "DAC-Verordnung „Eisenberg“ (BGBl. II Nr. 57/2010; revised 2023, Gesetzesnummer 20012292)",
+     "publisher": "Rechtsinformationssystem des Bundes (RIS), Austria",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Eisenberg DAC established by BGBl. II Nr. 57/2010 (from the 2009 vintage; updated 2023 to include Welschriesling)"
   },
   "governing_body": null,
   "eu_protection_date": "2011-12-05",
@@ -42,12 +52,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -182,13 +189,42 @@
      "Eisenberg DAC Reserve"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-05; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Eisenberg is Austria’s southernmost Burgenland DAC, stretching along steep iron-rich green-schist and clay slopes facing the Hungarian border around Eisenberg an der Pinka, Deutsch Schützen, Rechnitz and Kohfidisch. Established as a Blaufränkisch DAC in 2010 (from the 2009 vintage), the 2023 revision added Welschriesling for Ortswein and Riedenwein.",
+  "key_dates": [
+   {
+    "year": 2010,
+    "event": "Eisenberg DAC established by Federal Ordinance BGBl. II Nr. 57/2010 (from vintage 2009)"
+   },
+   {
+    "year": 2011,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-AT-A0215)"
+   },
+   {
+    "year": 2023,
+    "event": "Revised DAC ordinance (Gesetzesnummer 20012292) added Welschriesling alongside Blaufränkisch"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012292",
+    "title": "DAC-Verordnung „Eisenberg“ (BGBl. II Nr. 57/2010; revised 2023, Gesetzesnummer 20012292)",
+    "publisher": "Rechtsinformationssystem des Bundes (RIS), Austria",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Eisenberg (PDO-AT-A0215, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

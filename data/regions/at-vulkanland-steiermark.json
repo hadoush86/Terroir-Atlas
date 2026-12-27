@@ -13,8 +13,18 @@
   "register_id": "PDO-AT-A0226",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2018,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010439",
+     "title": "DAC-Verordnung „Vulkanland Steiermark“ (BGBl. II Nr. 184/2018; Gesetzesnummer 20010439)",
+     "publisher": "Rechtsinformationssystem des Bundes (RIS), Austria",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Vulkanland Steiermark DAC established by BGBl. II Nr. 184/2018 (from the 2018 vintage)"
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -42,12 +52,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -264,13 +271,38 @@
      "Reserve"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Vulkanland Steiermark (formerly Südoststeiermark) occupies the hilly volcanic cones of south-eastern Styria around Riegersburg, Klöch, Kapfenstein, Straden and St. Anna am Aigen, where basalt and volcanic tuff meet Pannonian warmth. Established as a three-tier DAC (Gebietswein, Ortswein, Riedenwein) in 2018.",
+  "key_dates": [
+   {
+    "year": 1996,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-AT-A0226)"
+   },
+   {
+    "year": 2018,
+    "event": "Vulkanland Steiermark DAC established by BGBl. II Nr. 184/2018 (from vintage 2018)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010439",
+    "title": "DAC-Verordnung „Vulkanland Steiermark“ (BGBl. II Nr. 184/2018; Gesetzesnummer 20010439)",
+    "publisher": "Rechtsinformationssystem des Bundes (RIS), Austria",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Vulkanland Steiermark (PDO-AT-A0226, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

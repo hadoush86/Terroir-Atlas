@@ -13,8 +13,18 @@
   "register_id": "PDO-CZ-A1086",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2009,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.vocznojmo.cz/",
+     "title": "VOC Znojmo: Czech Republic’s first appellation system (in Czech)",
+     "publisher": "VOC Znojmo, z.s. (official appellation association)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "VOC Znojmo approved in 2009 as the Czech Republic’s first appellation system (EU PDO-CZ-A1086 registered 2011)"
   },
   "governing_body": null,
   "eu_protection_date": "2011-12-20"
@@ -33,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -178,13 +185,44 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-20; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Znojmo sits in south-western Moravia along the Dyje (Thaya) river immediately north of Austria’s Weinviertel, where granitic and gneiss bedrock meets cool Bohemian-Moravian Highlands winds. Approved in 2009 as VOC Znojmo—the Czech Republic’s first origin-certified appellation—it focuses strictly on Sauvignon Blanc, Riesling and Grüner Veltliner.",
+  "key_dates": [
+   {
+    "year": 2009,
+    "event": "VOC Znojmo approved as the Czech Republic’s first appellation system"
+   },
+   {
+    "year": 2011,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-CZ-A1086)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.vocznojmo.cz/",
+    "title": "VOC Znojmo: Czech Republic’s first appellation system (in Czech)",
+    "publisher": "VOC Znojmo, z.s. (official appellation association)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://eagri.cz/public/app/rvpub/home.startup",
+    "title": "Registr vinic / VOC Znojmo registry (in Czech)",
+    "publisher": "Ministerstvo zemědělství (Ministry of Agriculture, Czech Republic)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Znojmo (PDO-CZ-A1086, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -16,8 +16,18 @@
   "register_id": "PDO-HU-A1501",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2007,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://njt.hu/jogszabaly/2009-127-20-82",
+     "title": "127/2009. (IX. 29.) FVM rendelet: Hungarian wine districts and PDO rules (in Hungarian)",
+     "publisher": "Nemzeti Jogszabálytár (NJT), Hungary",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Protected as EU PDO Nagy-Somló on 10 May 2007 (PDO-HU-A1501); regulated under Hungarian FVM Decree 127/2009"
   },
   "governing_body": null,
   "eu_protection_date": "2007-05-10"
@@ -36,12 +46,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -290,13 +297,45 @@
      "Rozália"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Nagy-Somló encompasses the wider volcanic basalt-butte wine district of western Transdanubia—centred on Somló Hill alongside the neighbouring volcanic hills of Kissomlyó and Ság. Protected as an EU PDO since 2007, it produces mineral, high-acid whites from Juhfark, Olaszrizling, Furmint and Hárslevelű.",
+  "key_dates": [
+   {
+    "year": 2007,
+    "event": "Protected as an EU Protected Designation of Origin (PDO-HU-A1501)"
+   },
+   {
+    "year": 2009,
+    "event": "Wine district boundaries codified under Hungarian FVM Decree 127/2009"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://boraszat.kormany.hu/termekleirasok2",
+    "title": "Termékleírások (Hungarian Wine PDO/PGI Product Specifications, in Hungarian)",
+    "publisher": "Agrárminisztérium (Hungarian Ministry of Agriculture)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://njt.hu/jogszabaly/2009-127-20-82",
+    "title": "127/2009. (IX. 29.) FVM rendelet: Hungarian wine districts and PDO rules (in Hungarian)",
+    "publisher": "Nemzeti Jogszabálytár (NJT), Hungary",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Nagy-Somló (PDO-HU-A1501, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

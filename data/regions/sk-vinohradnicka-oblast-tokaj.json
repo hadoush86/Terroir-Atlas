@@ -13,8 +13,18 @@
   "register_id": "PDO-SK-A0120",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2005,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2005/237/20070315",
+     "title": "Vyhláška č. 237/2005 Z. z.: Vinohradnícka oblasť Tokaj municipalities (in Slovak)",
+     "publisher": "Slov-Lex, Ministry of Justice of the Slovak Republic",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Demarcated in Slovakia by Decree 237/2005 Z. z. (and Wine Act 313/2009 Z. z.); EU PDO-SK-A0120 registered 2006"
   },
   "governing_body": null,
   "eu_protection_date": "2006-02-17"
@@ -33,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -173,13 +180,49 @@
      "Pestovateľský sekt"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Vinohradnícka oblasť Tokaj is the Slovak northern section of the historical cross-border Tokaj volcanic region, covering seven demarcated municipalities (Bara, Čerhov, Černochov, Malá Tŕňa, Slovenské Nové Mesto, Veľká Tŕňa and Viničky) in eastern Slovakia. Regulated under Slovak Decree 237/2005 and Act 313/2009 for Furmint, Lipovina (Hárslevelű) and Muškát žltý.",
+  "key_dates": [
+   {
+    "year": 2005,
+    "event": "Seven Tokaj municipalities demarcated under Slovak Decree 237/2005 Z. z."
+   },
+   {
+    "year": 2006,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-SK-A0120)"
+   },
+   {
+    "year": 2009,
+    "event": "Codified in Slovak Viticulture and Winemaking Act 313/2009 Z. z."
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2005/237/20070315",
+    "title": "Vyhláška č. 237/2005 Z. z.: Vinohradnícka oblasť Tokaj municipalities (in Slovak)",
+    "publisher": "Slov-Lex, Ministry of Justice of the Slovak Republic",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/313/",
+    "title": "Zákon č. 313/2009 Z. z. o vinohradníctve a vinárstve: Vinohradnícka oblasť Tokaj (in Slovak)",
+    "publisher": "Slov-Lex, Ministry of Justice of the Slovak Republic",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Vinohradnícka oblasť Tokaj (PDO-SK-A0120, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

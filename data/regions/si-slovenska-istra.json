@@ -13,8 +13,18 @@
   "register_id": "PDO-SI-A0609",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2009,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.gov.si/teme/kakovost-in-oznacevanje-vina/",
+     "title": "Kakovost in označevanje vina: ZOP Product Specifications (in Slovenian)",
+     "publisher": "Ministrstvo za kmetijstvo, gozdarstvo in prehrano (GOV.SI), Slovenia",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Protected as EU PDO / Slovenian ZOP Slovenska Istra on 8 August 2009 (PDO-SI-A0609)"
   },
   "governing_body": null,
   "eu_protection_date": "2009-08-08"
@@ -33,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -220,13 +227,34 @@
      "Belo vino: malvazija"
     ],
     "why": "The specification names them for that wine, but each fits no single variety in VIVC."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-08; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Slovenska Istra is Slovenia’s coastal Adriatic wine district in Primorska, covering flysch marl and sandstone hills behind Koper, Izola and Piran. Protected as an EU PDO (ZOP) since 2009, it centres on Refošk (Refosco dal Peduncolo Rosso) reds and Malvazija (Malvasia Istriana) whites.",
+  "key_dates": [
+   {
+    "year": 2009,
+    "event": "Protected as an EU Protected Designation of Origin / ZOP (PDO-SI-A0609)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.si/teme/kakovost-in-oznacevanje-vina/",
+    "title": "Kakovost in označevanje vina: ZOP Product Specifications (in Slovenian)",
+    "publisher": "Ministrstvo za kmetijstvo, gozdarstvo in prehrano (GOV.SI), Slovenia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Slovenska Istra (PDO-SI-A0609, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
