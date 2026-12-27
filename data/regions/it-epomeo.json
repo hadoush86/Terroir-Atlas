@@ -33,10 +33,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -243,5 +243,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Epomeo is a Campania IGT named after Mount Epomeo on the island of Ischia in Naples Province (EU PGI-IT-A0258). It covers dry whites, reds, rosés and sweet passito wines.",
+  "key_dates": [
+   {
+    "year": "EU PGI",
+    "event": "Italian IGT registered on EU eAmbrosia (PGI-IT-A0258)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Epomeo (PGI-IT-A0258, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

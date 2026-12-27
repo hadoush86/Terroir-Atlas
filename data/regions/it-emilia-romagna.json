@@ -43,10 +43,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -108,5 +108,23 @@
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Emilia-Romagna, ADM1); position approximate, no defined boundary in the data.",
   "photo_note": "The photo shows the land around one point in this area, not all of it."
+ },
+ "history": {
+  "text": "Emilia-Romagna is a regional DOC centred on Pignoletto across Emilia-Romagna (EU PDO-IT-02770). Its specification covers still, frizzante and spumante whites plus passito and late-harvest styles.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Italian DOC registered on EU eAmbrosia (PDO-IT-02770)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Emilia-Romagna (PDO-IT-02770, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
