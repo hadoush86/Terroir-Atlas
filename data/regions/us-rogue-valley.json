@@ -65,8 +65,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -144,5 +144,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Rogue Valley is the southernmost AVA in Oregon, spanning Jackson and Josephine counties within Southern Oregon AVA along the Rogue River and its tributaries. Established on 22 February 1991 (27 CFR § 9.132), varied microclimates from warm eastern valleys to cooler western slopes grow Syrah, Merlot, Cabernet Sauvignon, Pinot Noir and Viognier.",
+  "key_dates": [
+   {
+    "year": 1991,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.132, effective 22 February 1991)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.132",
+    "title": "27 CFR § 9.132 Rogue Valley",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

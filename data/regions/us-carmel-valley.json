@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Carmel Valley occupies the elevated mountain valley inland of Carmel-by-the-Sea in Monterey County, California, nestled within the Central Coast AVA. Established on 13 January 1983 (27 CFR § 9.58), hillsides rising above the coastal fog layer ripen Bordeaux varieties including Cabernet Sauvignon and Merlot alongside Syrah.",
+  "key_dates": [
+   {
+    "year": 1983,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.58, effective 13 January 1983)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.58",
+    "title": "27 CFR § 9.58 Carmel Valley",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

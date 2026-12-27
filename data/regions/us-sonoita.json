@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Sonoita occupies high-desert rolling grasslands in Santa Cruz and Pima counties, southern Arizona, at elevations around 4,500 to 5,200 feet. Established on 26 November 1984 (27 CFR § 9.97), it was Arizona’s first AVA, growing Tempranillo, Syrah, Graciano, Cabernet Sauvignon and Sauvignon Blanc on sandy-loam and limestone soils.",
+  "key_dates": [
+   {
+    "year": 1984,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.97, effective 26 November 1984)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.97",
+    "title": "27 CFR § 9.97 Sonoita",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
