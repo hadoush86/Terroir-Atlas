@@ -44,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -279,5 +276,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Pécs is a warm southern Transdanubian PDO on the southern slopes of the Mecsek Mountains in Hungary (EU PDO-HU-A1385). Sun-drenched hillsides produce full-bodied whites—including local Cirfandli and Furmint—fresh rosés and lively, Mediterranean-toned reds.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Hungarian PDO registered on EU eAmbrosia (PDO-HU-A1385)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Pécs (PDO-HU-A1385, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

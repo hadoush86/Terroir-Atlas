@@ -33,12 +33,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -240,5 +237,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Pannon is a southern Transdanubian regional PDO encompassing the warmer wine hills of southwestern Hungary (EU PDO-HU-A1380). Permitted varieties span Kékfrankos, Kadarka, Cabernet, Merlot, Olaszrizling, Rajnai Rizling and Cirfandli.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Hungarian PDO registered on EU eAmbrosia (PDO-HU-A1380)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Pannon (PDO-HU-A1380, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

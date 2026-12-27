@@ -36,12 +36,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -222,5 +219,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Zala is a hilly western Hungarian PDO west of Lake Balaton (EU PDO-HU-A1502). Vineyards yield light, fresh whites and fuller cellar-aged whites, fruity rosés and siller, cherry-and-plum to barrel-aged reds, plus sparkling and semi-sparkling wines.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Hungarian PDO registered on EU eAmbrosia (PDO-HU-A1502)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Zala (PDO-HU-A1502, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

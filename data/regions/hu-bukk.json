@@ -47,12 +47,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -310,5 +307,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Bükk is a northern Hungarian foothill PDO along the southern slopes of the Bükk Mountains east of Eger (EU PDO-HU-A1500). Cool foothill vineyards yield fresh, lively whites (dry to sweet), crisp rosés and velvety, spiced Kékfrankos, Zweigelt and Cabernet reds.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Hungarian PDO registered on EU eAmbrosia (PDO-HU-A1500)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Bükk (PDO-HU-A1500, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
