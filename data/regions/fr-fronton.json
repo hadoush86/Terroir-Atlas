@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -264,5 +261,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Fronton is a red and rosé AOC situated along the Tarn River terraces north of Toulouse in South-West France. Initially recognised by decree on 7 February 1975 (EU PDO-FR-A0595), it is defined by the local Négrette grape blended with Syrah, Cabernet Franc and Cabernet Sauvignon.",
+  "key_dates": [
+   {
+    "year": 1975,
+    "event": "Recognised as an AOC by decree of 7 February 1975 (EU PDO-FR-A0595)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Fronton (PDO-FR-A0595, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

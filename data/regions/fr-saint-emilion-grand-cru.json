@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -265,5 +262,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Saint-Emilion Grand Cru shares the geographical area of Saint-Emilion on Bordeaux’s Right Bank while applying stricter yield, minimum alcohol and ageing rules. Initially recognised by decree on 7 October 1954 (EU PDO-FR-A0993), it covers Merlot-led dry red wines.",
+  "key_dates": [
+   {
+    "year": 1954,
+    "event": "Recognised as an AOC by decree of 7 October 1954 (EU PDO-FR-A0993)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Saint-Emilion Grand Cru (PDO-FR-A0993, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

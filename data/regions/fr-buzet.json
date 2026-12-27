@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -322,5 +319,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Buzet is an AOC along the left bank of the Garonne River between Bordeaux and Agen in South-West France. Initially recognised by decree on 19 April 1973 (EU PDO-FR-A0148), it produces predominantly Merlot, Cabernet Sauvignon and Cabernet Franc reds alongside rosé and dry white wines.",
+  "key_dates": [
+   {
+    "year": 1973,
+    "event": "Recognised as an AOC by decree of 19 April 1973 (EU PDO-FR-A0148)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Buzet (PDO-FR-A0148, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -262,5 +259,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Puisseguin Saint-Emilion is a satellite AOC northeast of Saint-Emilion on Bordeaux’s Right Bank. Initially recognised by decree on 14 November 1936 (EU PDO-FR-A0992), its elevated limestone plateau and clay slopes support Merlot-led dry red blends.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "Recognised as an AOC by decree of 14 November 1936 (EU PDO-FR-A0992)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Puisseguin Saint-Emilion (PDO-FR-A0992, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

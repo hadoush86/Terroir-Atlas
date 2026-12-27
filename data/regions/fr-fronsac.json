@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -262,5 +259,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Fronsac is a Right Bank Bordeaux AOC on the hills overlooking the confluence of the Dordogne and Isle rivers west of Libourne. Initially recognised by decree on 4 March 1937 (EU PDO-FR-A1103), its clay-limestone slopes yield structured Merlot-led dry red wines.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Recognised as an AOC by decree of 4 March 1937 (EU PDO-FR-A1103)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Fronsac (PDO-FR-A1103, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
