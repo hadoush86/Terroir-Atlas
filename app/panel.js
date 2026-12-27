@@ -640,7 +640,7 @@ function producerCard(p, dates) {
   const host = p.website ? (() => { try { return new URL(p.website).hostname.replace(/^www\./, ''); } catch { return null; } })() : null;
   const ph = p.photo;
   const pic = ph ? `<img src="${esc(ph.src)}" width="${ph.w || 120}" height="${ph.h || 90}" loading="lazy" decoding="async" referrerpolicy="no-referrer"
-      alt="${esc(ph.alt || 'Photo of ' + p.name)}" onerror="this.closest('.prod-pic').hidden=true">` : '';
+      alt="${esc(ph.alt || 'Photo of ' + p.name)}" data-err="hide-prod">` : '';
   const pubYear = p.source ? (dates?.[p.source.url] || p.source.year || '') : '';
   const srcMeta = p.source ? [pubYear ? `published ${pubYear}` : 'no publication year noted', p.source.accessed ? `checked ${p.source.accessed}` : ''].filter(Boolean).join(', ') : '';
   return `<li class="producer">${ph ? `<figure class="prod-pic">${pic}<figcaption>${ph.author ? `${esc(ph.author)} · ` : ''}
@@ -682,7 +682,7 @@ const vitaceae = () => (vitP ||= getJSON('data/web/vitaceae.json').catch(() => n
 function vitaceaeBlock(vit, entry) {
   if (!vit || !entry) return '';
   const pic = entry.pilot
-    ? `<figure class="grape-pic"><img src="${esc(entry.pilot.img)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').hidden=true" alt="${esc(entry.pilot.alt)}"><figcaption>${esc(entry.pilot.commune)} lieux-dits map — Maps © <a href="${esc(entry.pilot.url)}" target="_blank" rel="noopener">Vitaceae Observatory</a> (vitaceae.fr), <a href="${esc(vit.licence_url)}" rel="license noopener" target="_blank">CC BY 4.0</a>.</figcaption></figure>`
+    ? `<figure class="grape-pic"><img src="${esc(entry.pilot.img)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-err="hide-fig" alt="${esc(entry.pilot.alt)}"><figcaption>${esc(entry.pilot.commune)} lieux-dits map — Maps © <a href="${esc(entry.pilot.url)}" target="_blank" rel="noopener">Vitaceae Observatory</a> (vitaceae.fr), <a href="${esc(vit.licence_url)}" rel="license noopener" target="_blank">CC BY 4.0</a>.</figcaption></figure>`
     : '';
   const list = entry.communes?.length
     ? `<p>Selected commune pages: ${entry.communes.map(x => `<a class="link" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`).join(', ')}.</p>`
@@ -899,10 +899,32 @@ export async function regionSheet(id, meta) {
     <div class="beginner-only">
       ${begBody}
       ${vitEntry ? `<p class="note">Detailed commune vineyard maps are available under Expert (Maps © <a href="${esc(vitEntry.url)}" target="_blank" rel="noopener">Vitaceae Observatory</a>, <a href="${esc(vit.licence_url)}" rel="license noopener" target="_blank">${esc(vit.licence)}</a>).</p>` : ''}
-      <p class="note">Producers, vintages, soil, climate and the legal rules are under Expert (top of this panel).</p>
+      <p class="mode-nudge"><button type="button" class="chip sm" data-switch-mode="expert">Switch to Expert for rules, climate &amp; terrain</button></p>
       <details class="fold"><summary>Sources for this page</summary>${srcList(begSources)}</details>
     </div>
-    <div class="expert-only">${expBody}</div>
+    <div class="expert-only">
+      <nav class="sec-jump" aria-label="Jump to section">
+        <button type="button" class="chip sm" data-jump="At a glance">Overview</button>
+        <button type="button" class="chip sm" data-jump="Grapes and planting">Grapes</button>
+        <button type="button" class="chip sm" data-jump="Legal rules and ageing">Rules</button>
+        <button type="button" class="chip sm" data-jump="Climate, topography and soil">Climate</button>
+        <button type="button" class="chip sm" data-jump="Wines and producers">Producers</button>
+        <button type="button" class="chip sm" data-jump="Sources">Sources</button>
+      </nav>
+      ${(() => {
+        const alt = r.topography?.elevation_m ? `${fmt(r.topography.elevation_m.min)}–${fmt(r.topography.elevation_m.max)} m` : 'Not available';
+        const gdd = r.climate?.gdd_base10_c?.value != null ? `${fmt(Math.round(r.climate.gdd_base10_c.value))} GDD` : 'Not available';
+        const rain = r.climate?.annual_precip_mm?.value != null ? `${fmt(Math.round(r.climate.annual_precip_mm.value))} mm/yr` : 'Not available';
+        const domSoil = r.soil?.dominant_wrb?.[0]?.group || r.soil?.summary_en?.split(/[.,;]/)[0] || 'Not available';
+        return `<div class="kpi-grid" aria-label="Key terroir metrics">
+          <div class="kpi-card"><span class="kpi-k">Altitude</span><b class="kpi-v">${esc(alt)}</b></div>
+          <div class="kpi-card"><span class="kpi-k">Heat sum</span><b class="kpi-v">${esc(gdd)}</b></div>
+          <div class="kpi-card"><span class="kpi-k">Rainfall</span><b class="kpi-v">${esc(rain)}</b></div>
+          <div class="kpi-card"><span class="kpi-k">Dominant soil</span><b class="kpi-v">${esc(domSoil)}</b></div>
+        </div>`;
+      })()}
+      ${expBody}
+    </div>
   </div>`;
 }
 
@@ -966,7 +988,7 @@ function platePic({ mod, id, own, skin }, name, colour) {
   const link = x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a> (checked ${esc(x.checked)})`;
   const src = `${own.s.length ? ` Shape from: ${own.s.map(link).join('; ')}.` : ''}${skin ? ` Colour from: ${link(skin)}; VIVC lists ${esc(SKIN_WORD[colour] || 'no colour')}.` : ''}`;
   return `<figure class="grape-pic plate-pic"><img src="app/img/plates/${esc(id)}.webp" width="${wide}" height="${high}" decoding="async" alt="${esc(mod.plateAlt(name, tint, own.t))}"
-      onerror="this.closest('figure').classList.add('no-pic')">
+      data-err="no-pic">
     <p class="plate-missing" role="status">The illustration could not be loaded. It shows the next time you open this page with a connection.</p>
     <p class="plate-name"><i>${esc(name)}</i> <span>Illustration</span></p>
     <figcaption><span>${esc(w.begin)}</span><span class="expert-only"> ${esc(w.expert)}${w.typical ? ` ${esc(w.typical)}` : ''}${src}</span></figcaption></figure>`;
@@ -986,7 +1008,7 @@ function grapePic(p, name, colour, search, plate) {
   const what = p.kind === 'illustration' ? 'Illustration' : 'Photo';
   const lic = p.licence_url ? `<a href="${esc(p.licence_url)}" rel="license noopener" target="_blank">${esc(p.licence)}</a>` : esc(p.licence);
   return `<figure class="grape-pic"><img src="${esc(p.src)}" srcset="${esc(p.src)} 1x, ${esc(p.src2x)} 2x" width="${p.w}" height="${p.h}"
-      loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').hidden=true"
+      loading="lazy" decoding="async" referrerpolicy="no-referrer" data-err="hide-fig"
       alt="${esc(what)} of ${esc(name)} grapes">
     <figcaption>${p.via?.startsWith('JKI') ? 'Reference photo (JKI grapevine collection)' : p.via?.startsWith('Viala') ? 'Plate from Viala &amp; Vermorel, <i>Ampélographie</i>' : what}: ${esc(p.title)}${p.author ? ` · ${esc(p.author)}` : ''} · ${lic} ·
       <a href="${esc(p.source_url)}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>`;
@@ -1217,7 +1239,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-214';
+export const APP_VERSION = 'ta-v10-215';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

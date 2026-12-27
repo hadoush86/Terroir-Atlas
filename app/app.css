@@ -319,7 +319,7 @@ details.fold > summary { cursor: pointer; min-height: var(--tap); display: flex;
   opacity: 0; animation: ta-in calc(var(--T) * .18) ease-out calc(var(--T) * .2) forwards; }
 @keyframes ta-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 #entry svg { width: 100%; height: auto; display: block; overflow: visible; }
-#entry text { font-family: "Snell Roundhand", "Apple Chancery", "Segoe Script", "URW Chancery L", "Z003", cursive;
+#entry text { font-family: var(--serif);
   font-style: italic; fill: var(--gold); fill-opacity: 0; stroke: var(--gold); stroke-width: 1.1; stroke-dasharray: 1600; stroke-dashoffset: 1600;
   animation: ta-write calc(var(--T) * .38) ease-in-out calc(var(--T) * .26) forwards, ta-ink calc(var(--T) * .14) ease-out calc(var(--T) * .55) forwards; }
 @keyframes ta-write { to { stroke-dashoffset: 0; } }

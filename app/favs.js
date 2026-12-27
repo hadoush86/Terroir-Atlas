@@ -40,8 +40,8 @@ export function rows(l = read()) {
 export function favSheet() {
   const l = read();
   return `<h1>Favourites</h1><p class="sub">Saved on this device only.</p>
-    ${l.length ? rows(l) : `<p class="empty-fav">${STAR(false)}<br>No favourites saved yet. Tap the star on any country, region or grape to keep it here.</p>
-      <p><a class="rowbtn" href="#/regions" style="text-decoration:none"><b>Browse curated regions</b> · 311 plain-English guides ›</a></p>
+    ${l.length ? rows(l) : `<div class="empty-fav">${STAR(false)}<p>No favourites saved yet. Star any country, region or grape to keep it here.</p><p class="empty-chips"><a class="chip sm" href="#/r/fr-champagne">Champagne</a> <a class="chip sm" href="#/r/it-barolo">Barolo</a> <a class="chip sm" href="#/r/us-napa-valley">Napa Valley</a></p></div>
+      <p><a class="rowbtn" href="#/regions" style="text-decoration:none"><b>Browse curated regions</b> · 437 plain-English guides ›</a></p>
       <p><a class="rowbtn" href="#/s" style="text-decoration:none"><b>Explore by wine style</b> · red, white, sparkling, sweet… ›</a></p>
       <p><a class="rowbtn" href="#/f" style="text-decoration:none"><b>Filter all wine areas</b> · grape, food, climate, altitude ›</a></p>`}`;
 }

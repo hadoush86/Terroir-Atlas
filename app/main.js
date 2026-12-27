@@ -10,7 +10,7 @@ import { countrySheet, regionSheet, grapeSheet, grapeMapBox, corePointsBox, lege
 import * as Somm from './somm.js';
 import { plainId, storedId, getJSON, esc, makeUTM, reducedMotion, rname, localAlt, lvlName, norm, fmt, nearestArea, placed } from './util.js';
 import { themePref, setTheme, onTheme, sceneBg } from './theme.js';
-import { maybeTour, startTour, guideHTML } from './guide.js';
+import { maybeTour, startTour, guideHTML, maybeCoachmark } from './guide.js';
 import * as X from './explore.js';
 import * as Fav from './favs.js';
 import { cancelEntry } from './entry.js';
@@ -111,7 +111,9 @@ function frameVisible() {
   state.dirty = true;
   return { w, h, top, bottom, side };
 }
-const requestRender = () => { state.dirty = true; };
+let loopRaf = 0;
+function scheduleLoop() { if (!loopRaf && !state.paused && !state.contextLost) loopRaf = requestAnimationFrame(loop); }
+const requestRender = () => { state.dirty = true; scheduleLoop(); };
 
 camera = new THREE.PerspectiveCamera(40, 1, 0.001, 100);
 // opening: start far out over the Atlantic and sweep in to Europe on the first globe view
@@ -131,20 +133,21 @@ function setupControls() {
 // ---------------------------------------------------------------- render loop (on demand, paused when hidden)
 let frames = [], last = performance.now(), ctlAcc = 0, ctlLast = performance.now();
 function loop(t) {
-  requestAnimationFrame(loop);
+  loopRaf = 0;
   if (state.paused || state.contextLost || !renderer) return;
-  if (state.anim) { state.anim(t); state.dirty = true; }
-  if (FX.tick(t)) state.dirty = true;
-  if (grab.step(t)) state.dirty = true;
-  if (vineOpen() && controls && vineMotion.busy) { vineMotion.step(Math.min(t - vineT, 50), camera.position, controls.target, reducedMotion()); state.dirty = true; }
+  let keepGoing = false;
+  if (state.anim) { state.anim(t); state.dirty = true; keepGoing = true; }
+  if (FX.tick(t)) { state.dirty = true; keepGoing = true; }
+  if (grab.step(t)) { state.dirty = true; keepGoing = true; }
+  if (vineOpen() && controls && vineMotion.busy) { vineMotion.step(Math.min(t - vineT, 50), camera.position, controls.target, reducedMotion()); state.dirty = true; keepGoing = true; }
   vineT = t;
-  if (controls?.enableDamping) {
+  if (controls?.enableDamping && state.study) {
     ctlAcc = Math.min(ctlAcc + (t - ctlLast), 100); ctlLast = t;
-    while (ctlAcc >= 16.67) { if (controls.update()) state.dirty = true; ctlAcc -= 16.67; }
+    while (ctlAcc >= 16.67) { if (controls.update()) { state.dirty = true; keepGoing = true; } ctlAcc -= 16.67; }
   }
   const win = Win.on && state.level === 'region' && state.terrainScene;
-  if (win && Win.frame(t)) state.dirty = true;
-  if (!state.dirty) { last = t; return; }
+  if (win && Win.frame(t)) { state.dirty = true; keepGoing = true; }
+  if (!state.dirty) { last = t; if (keepGoing) scheduleLoop(); return; }
   state.dirty = false;
   const isVine = state.level === 'region' && state.study && state.studyKind === 'vineyard' && state.vine?.scene;
   const scene = isVine ? state.vine.scene : (state.level === 'region' && state.study && state.terrainScene);
@@ -161,6 +164,7 @@ function loop(t) {
     if (avg > 34 && pr > 1) { pr = Math.max(1, pr - 0.25); renderer.setPixelRatio(pr); resize(); frames = []; }
     else if (!isVine && avg < 12 && pr < maxPR) { pr = Math.min(maxPR, pr + 0.25); renderer.setPixelRatio(pr); resize(); frames = []; }
   }
+  if (keepGoing || state.dirty || win) scheduleLoop();
 }
 document.addEventListener('visibilitychange', () => {
   state.paused = document.hidden;
@@ -517,7 +521,7 @@ const KNOWN_PAGES = new Set(['#/', '#', '', '#/help', '#/fav', '#/fam', '#/f', '
 {
   const btn = $('#btn-menu'), menu = $('#navmenu');
   menu.innerHTML = Nav.NAV.map(([h, t]) => `<a href="${h}">${t}</a>`).join('')
-    + '<span class="sep" aria-hidden="true"></span><a href="#/glossary">Glossary</a><a href="#/coverage">Coverage</a><a href="#/sources">Sources</a>';
+    + '<span class="sep" aria-hidden="true"></span><a href="#/offline">Offline library</a><a href="#/glossary">Glossary</a><a href="#/coverage">Coverage</a><a href="#/sources">Sources</a>';
   const close = () => { menu.hidden = true; btn.setAttribute('aria-expanded', 'false'); };
   btn.addEventListener('click', e => { e.stopPropagation(); menu.hidden = !menu.hidden; btn.setAttribute('aria-expanded', String(!menu.hidden)); if (!menu.hidden) menu.querySelector('a')?.focus(); });
   menu.addEventListener('click', close);
@@ -562,6 +566,7 @@ async function showRegion(id) {
   if (state.region !== id) return;
   crumbs([[cn, `#/c/${r.c}`], [rname(r), `#/r/${id}`]]);
   setPins([...(at === r ? [{ id, label: `${rname(r)} (current region)` }] : at ? [{ id: at.id, label: rname(at) }] : []), ...r.kids.map(k => ({ id: k, label: rname(regs.find(x => x.id === k)) || k }))]);
+  if (!isExpert()) maybeCoachmark('region', 'Switch to Expert at the top of this panel for wine law, climate numbers and terrain layers.');
   await flight.catch(e => console.warn('Map region flight skipped', e));
 }
 
@@ -1545,18 +1550,25 @@ $('#btn-fav').addEventListener('click', () => { location.hash = location.hash ==
 const sheet = $('#sheet');
 new ResizeObserver(() => frameVisible()).observe(sheet);
 sheet.addEventListener('transitionend', frameVisible);
+function setDetent(d) {
+  sheet.classList.toggle('collapsed', d === 'peek');
+  sheet.classList.toggle('expanded', d === 'full');
+  sheet.dataset.detent = d;
+  $('#sheet-handle').setAttribute('aria-expanded', String(d === 'full'));
+  frameVisible();
+  M.syncPad?.();
+}
 $('#sheet-handle').addEventListener('click', () => {
-  // tap cycles peek -> half -> full -> half
-  const wasCollapsed = sheet.classList.contains('collapsed');
-  const exp = wasCollapsed ? false : sheet.classList.toggle('expanded'); sheet.classList.remove('collapsed');
-  $('#sheet-handle').setAttribute('aria-expanded', String(exp));
+  // tap cycles peek -> mid -> full -> mid
+  const d = sheet.classList.contains('collapsed') ? 'mid' : sheet.classList.contains('expanded') ? 'mid' : 'full';
+  setDetent(d);
 });
 let sy = null;
 $('#sheet-handle').addEventListener('touchstart', e => { sy = e.touches[0].clientY; }, { passive: true });
 $('#sheet-handle').addEventListener('touchend', e => {
   if (sy == null) return; const dy = e.changedTouches[0].clientY - sy; sy = null;
-  if (dy < -30) { sheet.classList.add('expanded'); sheet.classList.remove('collapsed'); }
-  else if (dy > 30) { if (sheet.classList.contains('expanded')) sheet.classList.remove('expanded'); else sheet.classList.add('collapsed'); }
+  if (dy < -30) setDetent(sheet.classList.contains('collapsed') ? 'mid' : 'full');
+  else if (dy > 30) setDetent(sheet.classList.contains('expanded') ? 'mid' : 'peek');
 });
 $('#mode').addEventListener('click', e => {
   const b = e.target.closest('[data-mode]'); if (!b) return;
@@ -1799,8 +1811,47 @@ sheetBody.addEventListener('input', e => {
   const out = sheetBody.querySelector('[data-find-count]');
   if (out) { out.hidden = !n; out.textContent = shown ? `${fmt(shown)} region${shown === 1 ? '' : 's'} match “${f.value.trim()}”.` : `No region matches “${f.value.trim()}”.`; }
 });
-sheetBody.addEventListener('click', e => {
+// CSP-clean delegated handlers (zero inline onerror/onsubmit attributes)
+document.addEventListener('error', e => {
+  const img = e.target; if (!img?.dataset?.err) return;
+  const k = img.dataset.err;
+  if (k === 'hide-prod') { const b = img.closest('.prod-card,.prod-img'); if (b) b.style.display = 'none'; else img.style.display = 'none'; }
+  else if (k === 'hide-fig') { const f = img.closest('figure'); if (f) f.style.display = 'none'; else img.style.display = 'none'; }
+  else if (k === 'no-pic') { img.parentElement?.classList.add('nopic'); img.remove(); }
+}, true);
+document.addEventListener('submit', e => { if (e.target?.matches?.('[data-no-submit]')) e.preventDefault(); });
+
+sheetBody.addEventListener('click', async e => {
   if (e.target.closest('[data-open-study]')) { if (isExpert()) enterStudy('vineyard'); return; }
+  const sm = e.target.closest('[data-switch-mode]');
+  if (sm) { setMode(sm.dataset.switchMode); sheetBody.scrollTo?.({ top: 0, behavior: reducedMotion() ? 'auto' : 'smooth' }); return; }
+  const jp = e.target.closest('[data-jump]');
+  if (jp) {
+    const key = jp.dataset.jump.toLowerCase();
+    const tgt = sheetBody.querySelector(`[data-sec="${jp.dataset.jump}"]`) || [...sheetBody.querySelectorAll('.expert-only h2, h2')].find(h => h.textContent.trim().toLowerCase().startsWith(key));
+    if (tgt) {
+      if (tgt.tagName === 'DETAILS') tgt.open = true;
+      const top = tgt.getBoundingClientRect().top - sheetBody.getBoundingClientRect().top + sheetBody.scrollTop - 52;
+      sheetBody.scrollTo({ top: Math.max(0, top), behavior: reducedMotion() ? 'auto' : 'smooth' });
+    }
+    return;
+  }
+  const cp = e.target.closest('[data-cmp-pair]');
+  if (cp) {
+    for (const id of cp.dataset.cmpPair.split(',')) { if (!X.compareList().includes(id)) X.toggleCompare(id); }
+    syncMarks(); route(); return;
+  }
+  const ro = e.target.closest('[data-remove-offline]');
+  if (ro) {
+    const id = ro.dataset.removeOffline;
+    ro.disabled = true; ro.textContent = 'Removing…';
+    try {
+      const regs = await getJSON('data/web/regions.json');
+      const r = regs.find(x => x.id === id);
+      await Off.remove(id, r ? areaBox(r) : null);
+    } catch {}
+    route(); return;
+  }
   const c = e.target.closest('[data-compare]');
   if (c) { X.toggleCompare(c.dataset.compare); syncMarks(); const keep = [...c.parentElement.querySelectorAll('[data-save-offline], [data-unsave-offline]')].map(b => b.outerHTML).join('');
     c.parentElement.outerHTML = compareBtn(c.dataset.compare, keep); return; }
@@ -1961,7 +2012,9 @@ async function route() {
       endProfile(); leaveTerrain();
       const [, title] = Pages.PAGE_SEARCH.find(p => p[0] === h);
       const html = h === '#/glossary' ? Pages.glossarySheet() : h === '#/coverage' ? await Pages.coverageSheet()
-        : h === '#/changes' ? Pages.changesSheet() : Pages.sourcesSheet();
+        : h === '#/changes' ? Pages.changesSheet()
+        : h === '#/offline' ? await Pages.offlineSheet(Off.flags(), await getJSON('data/web/regions.json').catch(() => []))
+        : Pages.sourcesSheet();
       if (seq !== routeSeq) return;
       setSheet(html, title); crumbs([[title, h]]); showPanel(); setMapFilter(null); M.toWorld();
       sheet.classList.remove('expanded', 'collapsed');
@@ -2086,7 +2139,7 @@ $('#map').addEventListener('keydown', e => {
     if (!isExpert()) return;
     if ((state.study && state.studyKind === 'terrain') || await enterStudy('terrain')) Win.enter();
   });
-  requestAnimationFrame(loop);
+  scheduleLoop();
   await route();
   window.__ta = { state, camera, Win, map: M.get };
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {

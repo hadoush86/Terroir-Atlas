@@ -17,48 +17,29 @@ const I = {
 const icon = k => `<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
 
 function steps() {
-  const t = !fine(), tap = t ? 'Tap' : 'Click';
+  const isExp = document.getElementById('app')?.classList.contains('mode-expert');
   return [
-    { ill: 'glass', kicker: 'Welcome', title: 'Terroir Atlas',
-      body: `<p class="pts">Every wine region on the ground it comes from: satellite imagery over measured elevation, with the climate,
-        soils and wine law behind each name.</p>` },
-    { ill: 'globe', kicker: 'The map', title: 'One map, from the globe to the vineyard',
-      body: `<ul class="pts">
-        <li><b>Drag</b> to move, <b>${t ? 'pinch' : 'scroll'}</b> to come closer${t ? ', and two fingers to tilt and turn' : '; right-drag tilts and turns'}. ${tap} a country, a name or an area to open it.</li>
-        <li>Each area is marked with a pin. In <b>Expert</b>, the <b>Borders</b> button draws the outlines, with a key saying which are official maps and which are estimated.</li>
-        <li>The relief is real everywhere: tilt the map and the slopes stand up.</li>
-        <li>The photo strip at the bottom lists every country, then every area inside it.</li></ul>` },
-    { ill: 'terrain', kicker: 'The land', title: 'Read the terrain',
-      body: `<ul class="pts beginner-only">
-        <li>Tilt the map and the hills stand up, so you can see which vineyards sit on a slope and which on flat land.</li>
-        <li>Each region page describes the place and its weather in plain words.</li>
-        <li>Switch to <b>Expert</b> when you want the soil, slope and aspect maps.</li></ul>
-      <ul class="pts expert-only">
-        <li>In <b>Expert</b> mode, every region opens a <b>3D study</b>: a human-scale vineyard row moving through the seven principal BBCH growing-season stages (00–97), plus terrain layers where elevation data exist.</li>
-        <li>Its terrain layers show <b>vineyards</b>, <b>soil</b>, <b>slope</b> and <b>aspect</b>, the four things a grower reads first.</li>
-        <li><b>Profile</b> cuts a cross-section between two points; <b>Window</b> shows the terrain at eye level, in its own light (Expert).</li></ul>` },
-    { ill: 'search', kicker: 'Find', title: 'Search, filter, compare',
-      body: `<ul class="pts">
-        <li>Search knows regions, villages and grapes under all their names: try Spätburgunder, Cannonau or Bekaa.</li>
-        <li>Filter by grape, soil, warmth, altitude or classification, then sort the list or save it as a spreadsheet.</li>
-        <li>The <b>Explore</b> menu at the top opens countries, wine styles, grape families and the glossary.</li>
-        <li>Put regions side by side with <b>Compare</b>: climate, terrain and the grapes each one allows.</li></ul>` },
-    { ill: 'hand', kicker: 'Yours', title: 'Make room for the map',
-      body: `<ul class="pts">
-        <li>${tap} the <b>‹</b> on any panel to fold it into a small pill; ${tap.toLowerCase()} the pill to open it again. The atlas remembers.</li>
-        <li><b>Beginner</b> keeps pages short; <b>Expert</b> adds rule texts, raw values and sources.</li>
-        <li>Add it to your Home Screen to use it like an app. Places you save for offline work with no signal.</li></ul>` },
+    { ill: 'globe', kicker: 'Welcome', title: 'Terroir Atlas',
+      body: `<p class="pts">Explore 3,688 official wine regions on real satellite terrain, backed by sourced grapes, soils, climate and wine law.</p>` },
+    { ill: 'terrain', kicker: 'Your view', title: 'Choose Beginner or Expert',
+      body: `<p class="pts">Pick your starting depth — you can switch anytime at the top of any panel.</p>
+        <div class="tour-modes" role="group" aria-label="Starting depth">
+          <button type="button" class="tour-mode${!isExp ? ' on' : ''}" data-tour-mode="beginner" aria-pressed="${!isExp}"><b>Beginner</b><span>Taste, serving, food &amp; key grapes</span></button>
+          <button type="button" class="tour-mode${isExp ? ' on' : ''}" data-tour-mode="expert" aria-pressed="${!!isExp}"><b>Expert</b><span>Legal rules, climate, soils &amp; producers</span></button>
+        </div>` },
+    { ill: 'search', kicker: 'Ready', title: 'Search, compare &amp; save offline',
+      body: `<p class="pts">Search regions, villages and grape synonyms, compare terroirs side by side, and save areas for offline reading.</p>` },
   ];
 }
 
 let dlg, i = 0;
 function render() {
   const s = steps(), st = s[i];
-  dlg.innerHTML = `<div class="ill" aria-hidden="true">${icon(st.ill)}</div><p class="kick">${esc(st.kicker)}</p><h2 id="tour-title" class="dt">${esc(st.title)}</h2>${st.body}
+  dlg.innerHTML = `<div class="ill" aria-hidden="true">${icon(st.ill)}</div><p class="kick">${esc(st.kicker)}</p><h1>${esc(st.title)}</h1>${st.body}
     <div class="dots" aria-hidden="true">${s.map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).join('')}</div>
     <p class="sr-only" aria-live="polite">Step ${i + 1} of ${s.length}</p>
     <div class="nav"><button class="btn" data-t="skip">${i === s.length - 1 ? 'Close' : 'Skip'}</button>
-    <span>${i > 0 ? '<button class="btn" data-t="prev">Back</button> ' : ''}<button class="btn primary" data-t="next">${i === s.length - 1 ? 'Start exploring' : 'Continue'}</button></span></div>`;
+    <span>${i > 0 ? '<button class="btn" data-t="prev">Back</button> ' : ''}<button class="btn primary" data-t="next">${i === s.length - 1 ? 'Start exploring' : 'Next'}</button></span></div>`;
   dlg.querySelector('[data-t="next"]').focus();
 }
 function done() { try { localStorage.setItem('ta-onboarded', '1'); } catch {} dlg.close(); }
@@ -74,7 +55,34 @@ export function maybeTour() {
   let seen = false; try { seen = !!localStorage.getItem('ta-onboarded'); } catch {}
   if (!seen) startTour();
 }
+/** Dismissible one-time contextual coachmark pill (just-in-time tip, never a blocking modal). */
+export function maybeCoachmark(key, msg) {
+  const sk = `ta-tip-${key}`;
+  try { if (localStorage.getItem(sk)) return; } catch { return; }
+  let el = document.getElementById('coachmark');
+  if (!el) {
+    el = document.createElement('div');
+    el.id = 'coachmark';
+    el.className = 'gl coachmark';
+    el.setAttribute('role', 'status');
+    document.getElementById('stage')?.appendChild(el);
+  }
+  el.innerHTML = `<span>${esc(msg)}</span><button type="button" class="coach-x" aria-label="Dismiss tip">Got it</button>`;
+  el.hidden = false;
+  el.querySelector('.coach-x').onclick = () => { el.hidden = true; try { localStorage.setItem(sk, '1'); } catch {} };
+}
 document.addEventListener('click', e => {
+  const tm = e.target.closest('#tour [data-tour-mode]');
+  if (tm) {
+    const mode = tm.dataset.tourMode;
+    document.querySelector(`#mode [data-mode="${mode}"]`)?.click();
+    dlg.querySelectorAll('[data-tour-mode]').forEach(b => {
+      const on = b.dataset.tourMode === mode;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', String(on));
+    });
+    return;
+  }
   const b = e.target.closest('#tour [data-t]'); if (!b) return;
   const n = steps().length, a = b.dataset.t;
   if (a === 'skip' || (a === 'next' && i === n - 1)) return done();
@@ -194,7 +202,7 @@ export function guideHTML() {
   ${sec('How the atlas is made', `
   <p><b>The map</b> is one MapLibre GL map drawn in your browser:</p>
   <ul class="list">
-    <li><b>Imagery</b>: EOxCloudless 2016, a cloud-free Sentinel-2 mosaic of the whole Earth at 10 m. In France and the United States the
+    <li><b>Imagery</b>: EOxCloudless 2024, a cloud-free Sentinel-2 mosaic of the whole Earth at 10 m. In France and the United States the
       national aerial photographs take over as you come close (IGN BD ORTHO at 20 cm; USGS National Map), sharp enough to see the vine rows.</li>
     <li><b>Relief</b>: AWS Terrain Tiles (SRTM, GMTED, ETOPO1 and national elevation models), shaded, and raised wherever you tilt.</li>
     <li><b>Borders</b>: every official outline in the atlas in one layer, simplified for each zoom and loaded in one-degree squares as you move,

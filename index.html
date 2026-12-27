@@ -8,12 +8,9 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Terroir Atlas">
-<script>/* appearance before first paint: stored choice, else the device setting */
-(function(){var p='system';try{p=localStorage.getItem('ta-theme')||'system'}catch(e){}
-var t=p==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):p;
-document.documentElement.dataset.theme=t;document.querySelector('meta[name=theme-color]').content=t==='dark'?'#07080c':'#f2eee7';})();</script>
+<script src="app/init-theme.js"></script>
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data: https:; connect-src 'self' https: data: blob:; worker-src 'self' blob:; media-src 'self' https:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-nf8cWmldpdgSyWqm45MB1r3mYsGsUGvl8HGeeRQkc9M='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data: https:; connect-src 'self' https: data: blob:; worker-src 'self' blob:; media-src 'self' https:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="description" content="Terroir Atlas: the world's wine regions on real 3D terrain, with sourced data on grapes, soils, climate and wine law.">
 <title>Terroir Atlas</title>
 <link rel="manifest" href="manifest.webmanifest">
@@ -89,7 +86,7 @@ document.documentElement.dataset.theme=t;document.querySelector('meta[name=theme
     <div id="about-body"></div>
   </dialog>
 </div>
-<noscript>Terroir Atlas needs JavaScript and WebGL.</noscript>
+<noscript>Terroir Atlas requires JavaScript to load its interactive wine atlas, search index, and map views. Enable JavaScript in your browser settings and reload.</noscript>
 <script src="vendor/maplibre/maplibre-gl.js" defer></script>
 <script type="module" src="app/main.js"></script>
 <script type="module" src="app/look.js"></script>

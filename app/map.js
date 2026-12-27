@@ -1,6 +1,6 @@
 // Terroir Atlas: the map (v10.17). One continuous MapLibre GL map, from the globe down to single vineyards, instead
 // of a globe photo with a separate baked block per region. Everything on it is free to use and credited in Settings:
-//   imagery   EOxCloudless 2016 (Sentinel-2, CC BY 4.0) from EOX's tile service
+//   imagery   EOxCloudless 2024 (Sentinel-2, CC BY 4.0) from EOX's tile service
 //   relief    AWS Terrain Tiles (Mapzen terrarium encoding; SRTM, GMTED, ETOPO1 and national models)
 //   context   rivers, towns, roads and country borders from OpenStreetMap (ODbL) via OpenFreeMap vector tiles
 //   borders   every official appellation outline in the atlas, one layer (pipeline/src/build_borders.py)
@@ -9,7 +9,7 @@
 import { getJSON } from './util.js';
 
 const EARTH = new URL('app/img/earth/{z}/{y}/{x}.jpg', document.baseURI).href.replace('%7Bz%7D', '{z}').replace('%7By%7D', '{y}').replace('%7Bx%7D', '{x}');
-const EOX = 'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg';
+const EOX = 'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpg';
 const DEM = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png';
 const OFM = 'https://tiles.openfreemap.org/planet';
 // sharper national aerial photography where it is open data and safe to overlay (it returns nothing outside its
@@ -19,7 +19,7 @@ const IGN = 'https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0
 const USGS = 'https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}';
 const CREDIT = {
   earth: '<a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/" target="_blank" rel="noopener">Blue Marble: Next Generation</a> with shaded relief and bathymetry, NASA Earth Observatory (Reto Stöckli), via NASA GIBS',
-  sat: '<a href="https://cloudless.eox.at" target="_blank" rel="noopener">EOxCloudless 2016</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016)',
+  sat: '<a href="https://cloudless.eox.at" target="_blank" rel="noopener">EOxCloudless 2024</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016)',
   dem: 'Elevation: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">AWS Terrain Tiles</a>',
   ign: 'Aerial photos of France: <a href="https://geoservices.ign.fr/bdortho" target="_blank" rel="noopener">IGN BD ORTHO</a> (Licence Ouverte 2.0)',
   usgs: 'Aerial photos of the US: <a href="https://www.usgs.gov/programs/national-geospatial-program/national-map" target="_blank" rel="noopener">USGS The National Map</a>',
@@ -613,7 +613,7 @@ const motion = () => !matchMedia('(prefers-reduced-motion: reduce)').matches;
 // setPadding is a jumpTo, which cancels a flight: while the camera moves (Safari resizes the page as its toolbar settles
 // and the title loads), keep the change for when it stops, or every flight ended halfway
 let padLater = false;
-function syncPad(now) {
+export function syncPad(now) {
   if (!map) return;
   if (!now && map.isMoving()) {
     if (!padLater) { padLater = true; map.once('moveend', () => { padLater = false; if (map) syncPad(); }); }

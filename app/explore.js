@@ -112,7 +112,7 @@ export async function filterSheet() {
     <div><dt>Regions in the atlas</dt><dd>${fmt(total)}</dd></div>
     ${nodata ? `<div><dt>Left out: no climate, soil or altitude data</dt><dd>${fmt(nodata)}</dd></div>` : ''}
     <div><dt>Filters on</dt><dd>${activeCount() || 'None'}</dd></div></dl>
-  <form id="filters" class="filters" onsubmit="return false">
+  <form id="filters" class="filters" data-no-submit="1">
     <label for="f-grape">Grape (permitted by the rules)</label>
       <input id="f-grape" value="${esc(gname)}" placeholder="Type a grape, e.g. Nebbiolo" autocomplete="off" autocapitalize="off" spellcheck="false"
         role="combobox" aria-autocomplete="list" aria-controls="f-sugg" aria-expanded="false">
@@ -306,6 +306,11 @@ export async function compareSheet(ids) {
   if (R.length < 2) return `<h1>Compare</h1><p>Add two or three regions with the <b>+ Compare</b> button on a region page.
     ${R.length ? `You have chosen ${R.length === 1 ? 'one' : R.length} so far — add one more to see them side by side.` : 'None chosen yet.'}</p>
     ${R.map(x => `<div class="cmp-item"><a class="rowbtn" href="#/r/${esc(x.id)}">${esc(rname(x.r))} <span class="src">${esc(cn[x.r.c] || x.r.c)}</span></a>${rm(x)}</div>`).join('')}
+    ${R.length === 0 ? `<div class="empty-chips" role="group" aria-label="Try a starter comparison">
+      <button type="button" class="chip sm" data-cmp-pair="fr-champagne,it-franciacorta">Champagne vs Franciacorta</button>
+      <button type="button" class="chip sm" data-cmp-pair="it-barolo,it-barbaresco">Barolo vs Barbaresco</button>
+      <button type="button" class="chip sm" data-cmp-pair="fr-bordeaux,us-napa-valley">Bordeaux vs Napa Valley</button>
+    </div>` : ''}
     <p><a class="rowbtn" href="#/regions" style="text-decoration:none"><b>Browse curated regions</b> to pick areas to compare ›</a></p>
     <p><a class="rowbtn" href="#/f" style="text-decoration:none"><b>Filter wine areas</b> by grape, style, climate or altitude ›</a></p>`;
   const rules = x => x.rec?.styles?.rules || {};

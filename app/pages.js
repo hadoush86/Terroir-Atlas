@@ -62,6 +62,7 @@ export const PAGE_SEARCH = [
   ['#/coverage', 'Coverage', 'What the atlas covers, and what not yet', ['coverage', 'missing countries', 'which countries', 'limits']],
   ['#/changes', 'What’s new', 'Change log', ['changes', 'change log', 'whats new', 'updates', 'version']],
   ['#/sources', 'How sources are kept up to date', 'Source refresh policy', ['sources', 'refresh', 'data policy', 'how up to date']],
+  ['#/offline', 'Offline library', 'Saved wine areas on this device', ['offline', 'saved', 'downloads', 'cellar', 'airplane']],
 ];
 export const PAGES = new Set(PAGE_SEARCH.map(p => p[0]));
 
@@ -109,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['27 December 2026', '10.215', ['QA R3 engineering, 3D, performance and UX: removed CSP script-src unsafe-inline via external pre-paint theme script and SHA-256 importmap hash, added upgrade-insecure-requests, replaced all inline DOM handlers with delegated listeners, and upgraded noscript fallback copy.', 'Upgraded satellite basemap to verified EOxCloudless 2024; reduced service-worker precache by >3.2 MB (lazy-caching world.json while precaching offline search, curated, facets, styles and wines JSON); converted 3D render loop to demand-driven rAF (0 Hz idle); fixed 3D HUD subtitle/badge/Harvest-Sept clipping, coarse-pointer touch hints and 44 px tap targets.', 'Added 3-detent mobile bottom sheet with live map padding sync, 2-tier Liquid Glass tokens, adaptive hero scrim and clear-glass contrast floor, soft idle dimming (never hiding controls), single-row scrollable toolbar, 84 px 2-line carousel cards, sticky mode bar and Expert section-jump strip with 2×2 terroir KPI grid, 1-tap Beginner→Expert switch, 3-card onboarding with mode picker, contextual coachmarks, actionable empty states and unified Offline library (#/offline).']],
   ['27 December 2026', '10.214', ['QA R2 wine and data audit: completed flagship history on 8 regions (Mosel, Rioja, Bordeaux, Hermitage, Chianti, Chianti Classico, Marino, Prosecco), missing area on Prosecco and Marlborough, grapes on 10 flagships, levels on 22 flagships, and foods tags across all 437 curated guides (including Valle del Cachapoal and a new “Desserts and pastries” food tag).', 'Normalised curated colour labels from 167 variants to a clean canonical vocabulary, neutralised all 29 fame-adjective lines with a release gate, tagged remaining general serving guidance, disambiguated identical-subtitle duplicate region names in search, ranked curated Côtes du Jura #1 for “Jura” alongside Switzerland’s Jura canton, added a 70-query exact search regression, upgraded 94 data files from http:// to verified https:// with an HTTP gate, and tightened thin-region copy.']],
   ['26 December 2026', '10.213', ['QA R1 UI, design and UX polish: raised Light-mode glass contrast across toolbar, rail and hero cards; eradicated all gold/yellow accents in favour of burgundy and ivory; removed Mosel legal boilerplate and empty Not-available walls from Beginner while keeping honest Not available in Expert; guarded map loadCells/resize null states and stale pins; repositioned offline banner clear of safe areas; widened carousel items to stop mid-word breaks; synced hero level labels (DAC/DOCG/AOC); upgraded phone tap targets to 44 px; added a share/copy-link button; stopped first-run tour hijacking deep links; gated Fold settings to foldable devices; and removed duplicate Borders/3D controls.']],
   ['26 December 2026', '10.212', ['Group 21 final 9 curated European guides (437 total, completing Groups 15–21): Thermenregion, Weststeiermark, Graubünden / Grigioni, Badacsony, Kras, Slavonija, Rapsani, Khvanchkara and Welsh PDO — with official Austrian Wine, RIS, Swiss Wine, Wines of Hungary (bor.hu), GOV.SI, Croatian Ministry of Agriculture, Wines of Greece, National Wine Agency of Georgia, DEFRA/GOV.UK and eAmbrosia sources.']],
@@ -411,4 +413,27 @@ export function sourcesSheet() {
     <h2>What is never published</h2>
     <p>Guesses, invented tasting notes and working notes. When no reliable source exists, the page says “Not available” and gives the reason. A check runs before every release and stops it if working notes or placeholders are found.</p>
     <p><a class="link" href="#/changes">What’s new ›</a> · <a class="link" href="#/coverage">Coverage ›</a></p>`;
+}
+
+export async function offlineSheet(flagsObj, regs) {
+  const entries = Object.entries(flagsObj || {});
+  const byId = new Map((regs || []).map(r => [r.id, r]));
+  const rows = entries.map(([id, meta]) => {
+    const r = byId.get(id);
+    const name = r ? (r.name || id) : id;
+    const at = meta?.at ? new Date(meta.at).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+    const detail = [meta?.pics ? 'Map tiles + guide' : 'Guide data', at ? `saved ${at}` : ''].filter(Boolean).join(' · ');
+    return `<div class="cmp-item"><a class="rowbtn" href="#/r/${esc(id)}">${esc(name)} <span class="src">${esc(detail)}</span></a><button type="button" class="chip sm" data-remove-offline="${esc(id)}" aria-label="Remove ${esc(name)} from offline storage">Remove</button></div>`;
+  }).join('');
+  return `<h1>Offline library</h1><p class="sub">Wine areas saved on this device for cellars and flights</p>
+    ${entries.length
+      ? `<p class="note">${entries.length} area${entries.length === 1 ? '' : 's'} saved locally. Saved areas stay on this device across app updates until you remove them.</p>${rows}`
+      : `<p class="note">No wine areas saved for offline reading yet. Open any region and tap <b>Save for offline</b> to keep its guide and map tiles on this device.</p>
+         <div class="empty-chips" role="group" aria-label="Popular regions to save">
+           <a class="chip sm" href="#/r/fr-champagne">Champagne</a>
+           <a class="chip sm" href="#/r/it-barolo">Barolo</a>
+           <a class="chip sm" href="#/r/us-napa-valley">Napa Valley</a>
+           <a class="chip sm" href="#/r/es-rioja">Rioja</a>
+         </div>`}
+    <p><a class="link" href="#/regions">Browse curated regions ›</a> · <a class="link" href="#/fav">Favourites ›</a></p>`;
 }
