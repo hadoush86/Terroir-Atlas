@@ -45,8 +45,8 @@
   "expert_reviewed": false,
   "missing": [
    "boundary",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -98,5 +98,30 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Hilltops, ADM2); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "Hilltops occupies elevated undulating country around the town of Young in the South West Slopes of New South Wales, at roughly 450–600 m altitude. Entered on the Wine Australia Register of Protected GIs on 9 February 1998, deep red granite-derived soils and wide diurnal shifts produce structured Cabernet Sauvignon, Shiraz and Nebbiolo.",
+  "key_dates": [
+   {
+    "year": 1998,
+    "event": "Entered on the Wine Australia Register of Protected GIs (9 February 1998)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+    "title": "Register of Protected GIs and Other Terms: Australian geographical indications",
+    "publisher": "Wine Australia (Geographical Indications Committee register)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wineaustralia.com/labelling/further-information/the-blending-rules",
+    "title": "The blending rules (Wine Australia Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
