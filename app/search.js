@@ -3,11 +3,12 @@ import { getJSON, norm } from './util.js';
 import { STYLE_SEARCH } from './styles.js';
 import { PAGE_SEARCH, GLOSS_SEARCH } from './pages.js';
 
-let items = null, byId = null;
+let items = null, byId = null, curatedIds = new Set();
 const tri = s => { const t = new Set(), p = `  ${s} `; for (let i = 0; i < p.length - 2; i++) t.add(p.slice(i, i + 3)); return t; };
 
 export async function load() {
   if (items) return items;
+  curatedIds = new Set(await getJSON('data/web/curated.json').catch(() => []));
   const raw = (await getJSON('data/web/search.json'))
     .concat(STYLE_SEARCH.map(([id, t, n]) => ({ k: 'style', id, t, s: 'Wine style', n: n.map(norm) })),
       PAGE_SEARCH.map(([id, t, s, n]) => ({ k: 'page', id, t, s, n: n.map(norm) })),
@@ -89,12 +90,14 @@ export function query(q, limit = 12) {
     const isSyn = it.k === 'grape' && synCap > own;
     const base = it.k === 'grape' ? (isSyn ? synCap : own) : best;
     if (!base) continue;
-    const r = { ...it, tris: undefined, tt: undefined, idTri: undefined, idNorm: undefined, al: undefined, score: base + kindBoost, why: isSyn ? `also called “${capName(via)}”` : aka ? `also called “${aka}”` : it.via || null };
+    const aliasWhy = it.k === 'region' && via && best > own && best >= 100 ? `also called “${capName(via)}”` : null;
+    const r = { ...it, tris: undefined, tt: undefined, idTri: undefined, idNorm: undefined, al: undefined, score: base + kindBoost, why: isSyn ? `also called “${capName(via)}”` : aka ? `also called “${aka}”` : aliasWhy || it.via || null };
     (isSyn ? syn : direct).push(r);
   }
   // at the same score, the place that carries the name itself comes before one that only lists it ("Znojmo" before Moravia)
-  const ownName = x => x.k === 'region' && x.nt === nq ? 1 : 0;
-  const order = (a, b) => b.score - a.score || ownName(b) - ownName(a) || (b.w || 0) - (a.w || 0) || a.nt.length - b.nt.length || a.t.localeCompare(b.t) || a.id.length - b.id.length;
+  const ownName = x => x.k === 'region' && (x.nt === nq || (curatedIds.has(x.id) && (x.nt.endsWith(' ' + nq) || x.nt.startsWith(nq + ' ')))) ? 1 : 0;
+  const isCur = x => x.k === 'region' && curatedIds.has(x.id) ? 1 : 0;
+  const order = (a, b) => b.score - a.score || ownName(b) - ownName(a) || isCur(b) - isCur(a) || (b.w || 0) - (a.w || 0) || a.nt.length - b.nt.length || a.t.localeCompare(b.t) || a.id.length - b.id.length;
   direct.sort(order); syn.sort(order);
   // If an exact direct match already owns the query (e.g. region "Champagne", grape "Syrah" via "Shiraz",
   // or "Pinot gris" via "Pinot Grigio"), demote historical VIVC grape synonyms strictly below all direct hits.

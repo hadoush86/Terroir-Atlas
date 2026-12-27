@@ -650,7 +650,7 @@ function producerCard(p, dates) {
     ${p.source ? `<br><span class="src">Listed by <a href="${esc(httpsUrl(p.source.url))}" target="_blank" rel="noopener">${esc(p.source.publisher || p.source.title)}</a>${srcMeta ? ` (${esc(srcMeta)})` : ''}</span>` : ''}</li>`;
 }
 function winesBlock(w, gn, r, t, heading = 'h3') {
-  if (!w) return `<p class="note na">Not available: ${t ? 'the rules for this area do not define wine styles, and the atlas has no official or reviewed source naming its producers. What is planted is shown under Grapes and planting.' : 'no official or reviewed source describing wine styles and producers has been added for this area yet.'}</p>`;
+  if (!w) return `<p class="note na">Not available: ${t ? 'the rules for this area do not define wine styles, and the atlas has no official or reviewed source naming its producers. What is planted is shown under Grapes and planting.' : 'no official or reviewed source describing wine styles or producers is published for this area.'}</p>`;
   const st = w.styles, pr = w.producers;
   const out = [];
   if (st?.list?.length) {
@@ -1217,7 +1217,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-213';
+export const APP_VERSION = 'ta-v10-214';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
