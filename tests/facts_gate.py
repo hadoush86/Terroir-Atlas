@@ -172,6 +172,22 @@ def main():
                 if k not in known.get(s, {}).get(p, ()):
                     bad.append(f'{where}: {s or "no site"} as "{k}" source{" for keeping, decanting or producers" if p == "key" else ""} was never reviewed (see --site)')
     for r in sorted(weak - set(R['weak'])): bad.append(f'{r}: a new row that uses a shop, producer or wine guide')
+    # R2 (ta-v10-214) HTTP gate: no new plain-http:// URLs in data/{curated,regions,wines,web} outside verified legacy hosts
+    _KEEP_HTTP = {
+        'www.w3.org', 'catalogoviti.politicheagricole.it', 'dspace.aua.gr', 'winesofroussillon.com',
+        'www.andreperret.com', 'www.arpepe.com', 'www.chateau-climens.fr', 'www.chateaudangles.com',
+        'www.costador.net', 'www.domaine-capmartin.com', 'www.domaine-faury.fr', 'www.domainebousquet.com',
+        'www.domainejlchave.fr', 'www.domainelaulan.com', 'www.domainelesbruyeres.fr', 'www.fincalomasblancas.com',
+        'www.galoupet.com', 'www.hirtzberger.com', 'www.lebensministerium.at', 'www.mccaycellars.com',
+        'www.ninofranco.it', 'www.pech-redon.com', 'www.scacciadiavoli.it', 'www.stonier.com.au',
+        'www.terrevieille.com', 'www.vallechiesa.it', 'www.vinhosbatalha.com.br', 'www.wdce.com.au',
+    }
+    for _dir in ('data/curated', 'data/regions', 'data/wines', 'data/web'):
+        for _p in sorted((ROOT / _dir).glob('*.json')):
+            if _p.name == 'tile_sites.json': continue
+            for _u in re.findall(r'http://([A-Za-z0-9.-]+)', _p.read_text('utf8')):
+                if _u.lower() not in _KEEP_HTTP:
+                    bad.append(f'{_dir}/{_p.name}: unapproved plain http:// host {_u}')
     if bad:
         print(*bad[:40], sep='\n'); print(f'facts gate: {len(bad)} problems'); sys.exit(1)
     print(f'facts gate: {n["guide"]} guide rows match the reviewed figures and name every main grape; {n["sources"]} sources complete, {len(used)} sites reviewed; '

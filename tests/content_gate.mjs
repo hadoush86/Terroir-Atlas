@@ -1385,6 +1385,108 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
   console.log(`Areas per wine style, the same on the list, the page and the Filter: ${shown.join(', ')}; older originals marked as such: ${olds}`);
 }
 
+// R2 (ta-v10-214) Wine/Data gates: fame adjectives, 437 curated template parity + flagship history, and 70-query exact search regression
+{
+  const FAME_RE = /\b(famous|famed|renowned|legendary|iconic|prestigious|celebrated|world-famous|acclaimed|revered|storied|illustrious|world-renowned|beloved|coveted|prized|fabulous)\b/i;
+  const curatedList = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/curated.json'), 'utf8'));
+  let fameHits = 0, parityMiss = 0, histMiss = 0;
+  for (const id of curatedList) {
+    const c = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${id}.json`), 'utf8'));
+    for (const k of ['area', 'grapes', 'levels', 'foods']) {
+      if (!(k in c)) { hits.push(`r2-parity:${id}: missing required key "${k}"`); parityMiss++; }
+    }
+    for (const [k, v] of Object.entries(c)) {
+      if (k === 'id' || k === 'kind' || k === 'checked') continue;
+      const t = typeof v === 'string' ? v : (v && typeof v.text === 'string' ? v.text : '');
+      const m = t.match(FAME_RE);
+      if (m) { hits.push(`r2-fame:${id}.${k}: fame adjective "${m[0]}" not allowed`); fameHits++; }
+    }
+    const reg = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${id}.json`), 'utf8'));
+    if (!reg.history || !reg.history.text) { hits.push(`r2-history:${id}: curated region missing history in data/regions`); histMiss++; }
+  }
+  const Search = await import(`${ROOT}/app/search.js`);
+  await Search.load();
+  const R2_SEARCH_70 = [
+    ['Jura', 'region', 'fr-cotes-du-jura'],
+    ['Znojmo', 'region', 'cz-znojmo'],
+    ['San Rafael', 'region', 'ar-san-rafael-doc'],
+    ['Río Negro', 'region', 'ar-rio-negro'],
+    ['Luján de Cuyo', 'region', 'ar-lujan-de-cuyo'],
+    ['Vale dos Vinhedos', 'region', 'br-vale-dos-vinhedos'],
+    ['Burgundy', 'region', 'fr-bourgogne'],
+    ['Champagne', 'region', 'fr-champagne'],
+    ['Barolo', 'region', 'it-barolo'],
+    ['Chablis', 'region', 'fr-chablis'],
+    ['Napa Valley', 'region', 'us-napa-valley'],
+    ['Napa', 'region', 'us-napa-valley'],
+    ['Barossa Valley', 'region', 'au-barossa-valley'],
+    ['Marlborough', 'region', 'nz-marlborough'],
+    ['Mendoza', 'region', 'ar-mendoza'],
+    ['Stellenbosch', 'region', 'za-stellenbosch'],
+    ['Rioja', 'region', 'es-rioja'],
+    ['Mosel', 'region', 'de-mosel'],
+    ['Bordeaux', 'region', 'fr-bordeaux'],
+    ['Hermitage', 'region', 'fr-hermitage'],
+    ['Prosecco', 'region', 'it-prosecco'],
+    ['Chianti Classico', 'region', 'it-chianti-classico'],
+    ['Chianti', 'region', 'it-chianti'],
+    ['Sancerre', 'region', 'fr-sancerre'],
+    ['Pauillac', 'region', 'fr-pauillac'],
+    ['Sauternes', 'region', 'fr-sauternes'],
+    ['Tokaj', 'region', 'hu-tokaj'],
+    ['Priorat', 'region', 'es-priorat'],
+    ['Vouvray', 'region', 'fr-vouvray'],
+    ['Cahors', 'region', 'fr-cahors'],
+    ['Bandol', 'region', 'fr-bandol'],
+    ['Tavel', 'region', 'fr-tavel'],
+    ['Morgon', 'region', 'fr-morgon'],
+    ['Condrieu', 'region', 'fr-condrieu'],
+    ['Cornas', 'region', 'fr-cornas'],
+    ['Gattinara', 'region', 'it-gattinara'],
+    ['Taurasi', 'region', 'it-taurasi'],
+    ['Wachau', 'region', 'at-wachau'],
+    ['Kamptal', 'region', 'at-kamptal'],
+    ['Kremstal', 'region', 'at-kremstal'],
+    ['Rheingau', 'region', 'de-rheingau'],
+    ['Pfalz', 'region', 'de-pfalz'],
+    ['Nahe', 'region', 'de-nahe'],
+    ['Bairrada', 'region', 'pt-bairrada'],
+    ['Douro', 'region', 'pt-douro'],
+    ['Ribera del Duero', 'region', 'es-ribera-del-duero'],
+    ['Rías Baixas', 'region', 'es-rias-baixas'],
+    ['Cava', 'region', 'es-cava'],
+    ['Okanagan Valley', 'region', 'ca-okanagan-valley'],
+    ['Swartland', 'region', 'za-swartland'],
+    ['Central Otago', 'region', 'nz-central-otago'],
+    ['Sherry', 'region', 'es-jerez-xeres-sherry'],
+    ['Jerez', 'region', 'es-jerez-xeres-sherry'],
+    ['Porto', 'region', 'pt-porto'],
+    ['Madeira', 'region', 'pt-madeira'],
+    ['Meursault', 'region', 'fr-meursault'],
+    ['Margaux', 'region', 'fr-margaux'],
+    ['Saint-Julien', 'region', 'fr-saint-julien'],
+    ['Saint-Estèphe', 'region', 'fr-saint-estephe'],
+    ['Pessac-Léognan', 'region', 'fr-pessac-leognan'],
+    ['Côte-Rôtie', 'region', 'fr-cote-rotie'],
+    ['Châteauneuf-du-Pape', 'region', 'fr-chateauneuf-du-pape'],
+    ['Savennières', 'region', 'fr-savennieres'],
+    ['Chinon', 'region', 'fr-chinon'],
+    ['Sauvignon Blanc', 'grape', 'sauvignon-blanc'],
+    ['Shiraz', 'grape', 'syrah'],
+    ['Pinot Grigio', 'grape', 'pinot-gris'],
+    ['Garnacha', 'grape', 'garnacha-tinta'],
+    ['Cot', 'grape', 'cot'],
+    ['Nebbiolo', 'grape', 'nebbiolo'],
+  ];
+  for (const [q, k, id] of R2_SEARCH_70) {
+    const res = Search.query(q, 5);
+    if (!res[0] || res[0].k !== k || res[0].id !== id) {
+      hits.push(`r2-search:${q}: expected ${k}:${id} #1, got ${res[0] ? `${res[0].k}:${res[0].id} (${res[0].t})` : 'none'}`);
+    }
+  }
+  console.log(`R2 gates: ${curatedList.length} curated parity/fame/history checked (fame=${fameHits}, parity=${parityMiss}, hist=${histMiss}), ${R2_SEARCH_70.length} exact search checks`);
+}
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);

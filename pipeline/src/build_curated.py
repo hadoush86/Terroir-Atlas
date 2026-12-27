@@ -4224,7 +4224,7 @@ C['fr-cote-rotie'] = {
 }
 
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
-             'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
+             'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese', 'dessert': 'Desserts and pastries'}
 
 # ---------------------------------------------------------------- Tier 5, second nine: villages of the Côte d'Or in Burgundy (24 Dec 2026)
 import t5_burgundy as t5b
@@ -7372,6 +7372,8 @@ if __name__ == '__main__':
         elif isinstance(o, list):
             for i, v in enumerate(o):
                 no_price(v, f'{where}[{i}]')
+    import r2_curated_parity
+    r2_curated_parity.apply(C)
     for rid, c in C.items():
         no_price(c, rid)
     pages = {}  # everything is checked before the first file is written
