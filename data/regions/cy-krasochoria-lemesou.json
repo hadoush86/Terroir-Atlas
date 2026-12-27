@@ -14,8 +14,18 @@
   "register_id": "PDO-CY-A1628",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2006,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "Krasochoria Lemesou (Κρασοχώρια Λεμεσού) (PDO-CY-A1628, EU eAmbrosia register)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Protected as EU PDO Krasochoria Lemesou on 17 February 2006 (PDO-CY-A1628)"
   },
   "governing_body": null,
   "eu_protection_date": "2006-02-17"
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -221,13 +228,26 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Krasochoria Lemesou (\"the wine villages of Limassol\") covers twenty high-altitude limestone and chalk villages on the southern slopes of the Troodos Mountains in Cyprus, including the sub-zones of Afames and Laona-Akamas. Protected as an EU PDO since 2006, its dry whites centre on Xynisteri and its reds on indigenous Maratheftiko and Mavro alongside international varieties.",
+  "key_dates": [
+   {
+    "year": 2006,
+    "event": "Protected as an EU Protected Designation of Origin (PDO-CY-A1628)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Krasochoria Lemesou (Κρασοχώρια Λεμεσού) (PDO-CY-A1628, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

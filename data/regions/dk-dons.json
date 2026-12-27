@@ -13,8 +13,18 @@
   "register_id": "PDO-DK-N1635",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2018,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "Dons (PDO-DK-N1635, EU eAmbrosia register)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Registered as EU PDO Dons on 20 April 2018 (PDO-DK-N1635), Denmark’s first wine PDO"
   },
   "governing_body": null,
   "eu_protection_date": "2018-04-20"
@@ -33,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -127,10 +134,6 @@
    {
     "what": "Wine types",
     "why": "No single document for this appellation in the EU register, so its styles are not listed here yet."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2018-04-20; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [
@@ -143,5 +146,23 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Dons is a tiny village near Kolding in southern Jutland, registered in April 2018 as Denmark’s first EU Protected Designation of Origin for wine. Set on sandy-clay glacial moraine at 55° N, the specification is dedicated exclusively to traditional-method quality sparkling wine with a strict 30 hl/ha maximum yield.",
+  "key_dates": [
+   {
+    "year": 2018,
+    "event": "Registered as Denmark’s first EU wine PDO (PDO-DK-N1635, 20 April 2018)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Dons (PDO-DK-N1635, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

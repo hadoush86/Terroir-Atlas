@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['27 December 2026', '10.221', ['Group 26 curated Mediterranean, Caucasus & Northern Europe guides (482 total): Goumenissa, Paros, Krasochoria Lemesou, Drăgășani, Recaș, Melnik, Napareuli, Mergelland and Dons — with official national registers, EU eAmbrosia records, recognition years, history and search names.']],
   ['27 December 2026', '10.220', ['Group 25 curated Central & Eastern European guides (473 total): Eisenberg DAC, Vulkanland Steiermark DAC, Nagy-Somló, Balatonfüred-Csopak, Slovenska Istra, Štajerska Slovenija, Znojmo (VOC Znojmo), Vinohradnícka oblasť Tokaj and Plešivica — with official national decrees, EU eAmbrosia records, recognition years, history and search names.']],
   ['27 December 2026', '10.219', ['Group 24 curated Iberian guides (464 total): Monterrei, Arabako Txakolina, Alella, El Hierro, Sierras de Málaga, Biscoitos, Carcavelos, Távora-Varosa and Palmela — with official BOE, Diário da República and EU eAmbrosia specifications, recognition years, history and search names.']],
   ['27 December 2026', '10.218', ['Group 23 curated Italian guides (455 total): Teroldego Rotaliano, Boca, Bramaterra, Verduno Pelaverga, Carignano del Sulcis, Aglianico del Taburno, Cerasuolo d’Abruzzo, Castel del Monte and Greco di Bianco — with official MASAF disciplinari, DOC/DOCG recognition years, history and search names.']],

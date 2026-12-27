@@ -13,8 +13,18 @@
   "register_id": "PDO-NL-02114",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2018,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.rvo.nl/onderwerpen/landbouwproducten-verwerken-verhandelen-produceren/kwaliteitsaanduidingen/wijn",
+     "title": "Kwaliteitsaanduidingen voor wijn: BOB Mergelland (in Dutch)",
+     "publisher": "Rijksdienst voor Ondernemend Nederland (RVO), Netherlands",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Registered as EU PDO / Dutch BOB Mergelland on 14 February 2018 (PDO-NL-02114)"
   },
   "governing_body": null,
   "eu_protection_date": "2018-02-14"
@@ -33,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -131,13 +138,34 @@
    {
     "what": "Wine types",
     "why": "No single document for this appellation in the EU register, so its styles are not listed here yet."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2018-02-14; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Mergelland covers the hilly chalk-marl (mergel) and loess landscape of South Limburg in the southern Netherlands around Maastricht, Valkenburg and Gulpen. Registered as a Dutch BOB and EU PDO in February 2018, it produces crisp cool-climate still and quality sparkling wines from Pinot Blanc, Auxerrois, Pinot Gris, Chardonnay, Riesling and Pinot Noir.",
+  "key_dates": [
+   {
+    "year": 2018,
+    "event": "Registered as an EU Protected Designation of Origin / BOB (PDO-NL-02114, 14 February 2018)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.rvo.nl/onderwerpen/landbouwproducten-verwerken-verhandelen-produceren/kwaliteitsaanduidingen/wijn",
+    "title": "Kwaliteitsaanduidingen voor wijn: BOB Mergelland (in Dutch)",
+    "publisher": "Rijksdienst voor Ondernemend Nederland (RVO), Netherlands",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Mergelland (PDO-NL-02114, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

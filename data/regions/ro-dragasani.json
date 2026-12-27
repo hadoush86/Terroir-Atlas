@@ -13,8 +13,18 @@
   "register_id": "PDO-RO-A0286",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2007,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.onvpv.ro/ro/doc/dragasani",
+     "title": "Caiet de sarcini DOC Drăgășani (in Romanian)",
+     "publisher": "Oficiul Național al Viei și Produselor Vitivinicole (ONVPV), Romania",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Protected as EU PDO Drăgășani on 10 May 2007 (PDO-RO-A0286); ONVPV DOC caiet de sarcini"
   },
   "governing_body": null,
   "eu_protection_date": "2007-05-10"
@@ -33,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -202,10 +209,6 @@
      "D.O.C.-C.T."
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [
@@ -223,5 +226,34 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Drăgășani stretches along the clay-and-gravel hills overlooking the Olt river in Oltenia (southern Romania), where viticulture has been documented since antiquity. Protected as a Romanian DOC and EU PDO since 2007, it is the home of the native Crâmpoșie Selecționată white grape and the Negru de Drăgășani and Novac red crossings.",
+  "key_dates": [
+   {
+    "year": 2007,
+    "event": "Protected as an EU Protected Designation of Origin (PDO-RO-A0286)"
+   },
+   {
+    "year": 2021,
+    "event": "Amended ONVPV DOC Drăgășani specification published in the EU Official Journal"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.onvpv.ro/ro/doc/dragasani",
+    "title": "Caiet de sarcini DOC Drăgășani (in Romanian)",
+    "publisher": "Oficiul Național al Viei și Produselor Vitivinicole (ONVPV), Romania",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Drăgășani (PDO-RO-A0286, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -14,8 +14,18 @@
   "register_id": "PDO-GR-A1570",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1982,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.minagric.gr/images/stories/docs/agrotis/POP-PGE/2021/lista_POP_170122.pdf",
+     "title": "List of Greek Wine PDOs and Presidential Decrees (in Greek)",
+     "publisher": "Ministry of Rural Development and Food (MinAgric), Greece",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Protected as EU PDO Paros on 20 February 1982 (PDO-GR-A1570; updated Greek PD 93/2011)"
   },
   "governing_body": null,
   "eu_protection_date": "1982-02-20"
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -161,13 +168,37 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1982-02-20; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Paros is a Cycladic Aegean island where bush-trained vines grow on terraced granite and limestone hillsides buffeted by Meltemi winds. Protected as a PDO since 1982, it is unusual among Greek appellations for producing both dry Monemvasia whites and dry red blends combining red Mandilaria with white Monemvasia.",
+  "key_dates": [
+   {
+    "year": 1982,
+    "event": "Paros protected as EU PDO (PDO-GR-A1570)"
+   },
+   {
+    "year": 2011,
+    "event": "Updated Greek PDO specification published under PD 93/7.10.2011"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.minagric.gr/images/stories/docs/agrotis/POP-PGE/2021/lista_POP_170122.pdf",
+    "title": "List of Greek Wine PDOs and Presidential Decrees (in Greek)",
+    "publisher": "Ministry of Rural Development and Food (MinAgric), Greece",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Paros (Πάρος) (PDO-GR-A1570, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

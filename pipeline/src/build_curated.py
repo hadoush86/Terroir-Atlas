@@ -7837,6 +7837,125 @@ C['hr-plesivica'] = {
     'producers': NO_TIERS8('Plešivica'),
 }
 
+import t5_med5 as t5md5
+C['gr-goumenissa'] = {
+    'checked': '2026-12-27', 'wine': 'Goumenissa (northern Greek Xinomavro and Negoska dry red)', 'colour': 'Red only', 'grape': 'Xinomavro, Negoska',
+    'say': [{'text': 'Goumenissa', 'na': 'The checked Greek Ministry / eAmbrosia Goumenissa specifications give no pronunciation guide.', 'src': [t5md5.GR_MIN]}],
+    'taste': {'text': 'Per the Greek PDO / eAmbrosia specification: medium-to-full-bodied dry reds combining Xinomavro’s sour-cherry, tomato-leaf and firm tannic structure with Negoska’s softer plum fruit and lower acidity.', 'src': [t5md5.GR_MIN, t5md5.EU_GOU]},
+    'style': {'text': 'Dry red blend only (minimum 20% Negoska with Xinomavro) from the Mount Paiko foothills of Central Macedonia.', 'src': [t5md5.GR_MIN, t5md5.EU_GOU]},
+    'grapes': {'text': 'Strictly two varieties: Xinomavro and Negoska.', 'src': [t5md5.GR_MIN, t5md5.EU_GOU]},
+    'levels': {'text': 'PDO Goumenissa (Greek PD 13/28.12.1981; EU PDO-GR-A1251, protected 11 June 1981): dry red only; max yield 80 hl/ha (10,000 kg/ha), irrigation prohibited.', 'src': [t5md5.GR_MIN, t5md5.EU_GOU]},
+    'area': {'text': 'South-eastern foothills of Mount Paiko around Goumenissa in Kilkis, Central Macedonia (northern Greece).', 'src': [t5md5.GR_MIN, t5md5.EU_GOU]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Goumenissa wines'), 'age': NO_AGE9('Goumenissa'),
+    'food': NA('Not available: the checked Greek Ministry / eAmbrosia Goumenissa specifications name no specific dish pairings.'), 'foods': ['meat', 'pasta', 'cheese'],
+    'try': [{'id': 'gr-naousa', 'why': 'Neighbouring Macedonian PDO dedicated to 100% Xinomavro'}, {'id': 'gr-rapsani', 'why': 'Mount Olympus Xinomavro blend with Krassato and Stavroto'}, {'id': 'gr-nemea', 'why': 'Peloponnese dry red PDO centred on Agiorgitiko'}],
+    'producers': NO_TIERS8('Goumenissa'),
+}
+C['gr-paros'] = {
+    'checked': '2026-12-27', 'wine': 'Paros (Cycladic island Monemvasia white and Mandilaria red)', 'colour': 'White and red', 'grape': 'Monemvasia, Mandilaria',
+    'say': [{'text': 'Paros', 'na': 'The checked Greek Ministry / eAmbrosia Paros specifications give no pronunciation guide.', 'src': [t5md5.GR_MIN]}],
+    'taste': {'text': 'Per the Greek PDO / eAmbrosia specification: floral, citrus-and-stone-fruit dry Monemvasia whites alongside earthy, savoury island reds softened by co-blending white Monemvasia with tannic Mandilaria.', 'src': [t5md5.GR_MIN, t5md5.EU_PAR]},
+    'style': {'text': 'Dry island whites (100% Monemvasia) and dry reds (Mandilaria blended with Monemvasia) from wind-swept Cycladic terraces.', 'src': [t5md5.GR_MIN, t5md5.EU_PAR]},
+    'grapes': {'text': 'Strictly two varieties: Monemvasia (white) and Mandilaria (red).', 'src': [t5md5.GR_MIN, t5md5.EU_PAR]},
+    'levels': {'text': 'PDO Paros (EU PDO-GR-A1570, protected 20 February 1982; updated Greek PD 93/2011): max yield 77 hl/ha (11,000 kg/ha), irrigation prohibited.', 'src': [t5md5.GR_MIN, t5md5.EU_PAR]},
+    'area': {'text': 'Granite and limestone terraced slopes across the Cycladic island of Paros in the Aegean Sea (Greece).', 'src': [t5md5.GR_MIN, t5md5.EU_PAR]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Paros wines'), 'age': NO_AGE9('Paros'),
+    'food': NA('Not available: the checked Greek Ministry / eAmbrosia Paros specifications name no specific dish pairings.'), 'foods': ['seafood', 'meat', 'cheese'],
+    'try': [{'id': 'gr-santorini', 'why': 'Volcanic Cycladic island neighbour centred on Assyrtiko'}, {'id': 'gr-kriti', 'why': 'Southern Aegean island wine region sharing Mandilaria'}, {'id': 'gr-samos', 'why': 'Eastern Aegean island PDO dedicated to Muscat Blanc à Petits Grains'}],
+    'producers': NO_TIERS8('Paros'),
+}
+C['cy-krasochoria-lemesou'] = {
+    'checked': '2026-12-27', 'wine': 'Krasochoria Lemesou (Troodos-mountain Cyprus Xynisteri white and Maratheftiko red)', 'colour': 'White, red and rosé', 'grape': 'Xynisteri, Maratheftiko, Mavro',
+    'say': [{'text': 'Krasochoria Lemesou', 'na': 'The checked eAmbrosia Krasochoria Lemesou specifications give no pronunciation guide.', 'src': [t5md5.EU_KRA]}],
+    'taste': {'text': 'Per the eAmbrosia specification: crisp, citrus-and-white-peach mountain Xynisteri whites with chalky minerality, alongside deeply coloured, violet-and-dark-berry Maratheftiko and Mavro reds.', 'src': [t5md5.EU_KRA]},
+    'style': {'text': 'Dry mountain whites, rosés and reds from the southern limestone slopes of the Troodos Mountains.', 'src': [t5md5.EU_KRA]},
+    'grapes': {'text': 'Xynisteri, Maratheftiko, Mavro, Ophthalmo, Promara, Morokanella and Lefkada (Vertzami), plus Cabernet Sauvignon, Cabernet Franc, Merlot, Syrah and Chardonnay.', 'src': [t5md5.EU_KRA]},
+    'levels': {'text': 'PDO Krasochoria Lemesou (EU PDO-CY-A1628, protected 17 February 2006): covers 20 mountain wine villages including Afames and Laona-Akamas; max yield 10,000 kg/ha, min 2,200 vines/ha.', 'src': [t5md5.EU_KRA]},
+    'area': {'text': 'High-altitude limestone and chalk villages on the southern slopes of the Troodos Mountains in Limassol District (Cyprus).', 'src': [t5md5.EU_KRA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Krasochoria Lemesou wines'), 'age': NO_AGE9('Krasochoria Lemesou'),
+    'food': NA('Not available: the checked eAmbrosia Krasochoria Lemesou specifications name no specific dish pairings.'), 'foods': ['meat', 'seafood', 'cheese'],
+    'try': [{'id': 'cy-koumandaria', 'why': 'Historic sweet sun-dried Cyprus PDO on the neighbouring Troodos slopes'}, {'id': 'gr-kriti', 'why': 'Eastern Mediterranean island neighbour with high-elevation indigenous grapes'}, {'id': 'gr-santorini', 'why': 'Aegean island benchmark for dry Mediterranean whites'}],
+    'producers': NO_TIERS8('Krasochoria Lemesou'),
+}
+C['ro-dragasani'] = {
+    'checked': '2026-12-27', 'wine': 'Drăgășani (Oltenian Olt-valley Crâmpoșie white and Negru de Drăgășani red)', 'colour': 'White, red and rosé', 'grape': 'Crâmpoșie Selecționată, Negru de Drăgășani, Novac',
+    'say': [{'text': 'Drăgășani', 'na': 'The checked ONVPV / eAmbrosia Drăgășani specifications give no pronunciation guide.', 'src': [t5md5.RO_DRA]}],
+    'taste': {'text': 'Per the ONVPV DOC specification: brisk, pear-and-green-apple Crâmpoșie Selecționată whites with bright acidity, alongside dark-cherry, velvety Negru de Drăgășani and spicy Novac reds.', 'src': [t5md5.RO_DRA, t5md5.EU_DRA]},
+    'style': {'text': 'Dry, off-dry and late-harvest whites, rosés and structured reds from the Olt river hills of Oltenia.', 'src': [t5md5.RO_DRA, t5md5.EU_DRA]},
+    'grapes': {'text': 'Local specialities Crâmpoșie Selecționată, Negru de Drăgășani, Novac and Fetească Regală alongside Sauvignon Blanc, Chardonnay, Pinot Gris, Muscat Ottonel, Cabernet Sauvignon, Merlot and Pinot Noir.', 'src': [t5md5.RO_DRA, t5md5.EU_DRA]},
+    'levels': {'text': 'DOC Drăgășani (EU PDO-RO-A0286, protected 10 May 2007; ONVPV caiet de sarcini): CMD, CT and CIB harvest tiers; max yield 65 hl/ha (10,000 kg/ha), min 3,200 vines/ha.', 'src': [t5md5.RO_DRA, t5md5.EU_DRA]},
+    'area': {'text': 'Clay, sand and gravel terraces along the Olt river valley in Vâlcea and Olt counties (Oltenia, southern Romania).', 'src': [t5md5.RO_DRA, t5md5.EU_DRA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Drăgășani wines'), 'age': NO_AGE9('Drăgășani'),
+    'food': NA('Not available: the checked ONVPV / eAmbrosia Drăgășani specifications name no specific dish pairings.'), 'foods': ['meat', 'poultry', 'seafood'],
+    'try': [{'id': 'ro-dealu-mare', 'why': 'Sub-Carpathian Muntenia red-wine DOC to the east'}, {'id': 'ro-cotnari', 'why': 'Historic Moldavian sweet and dry white DOC in north-eastern Romania'}, {'id': 'md-codru', 'why': 'Central Moldovan hillside appellation sharing Fetească varieties'}],
+    'producers': NO_TIERS8('Drăgășani'),
+}
+C['ro-recas'] = {
+    'checked': '2026-12-27', 'wine': 'Recaș (Banat foothill red, white and quality sparkling)', 'colour': 'Red, white, rosé and sparkling', 'grape': 'Fetească Regală, Cadarcă, Cabernet Sauvignon',
+    'say': [{'text': 'Recaș', 'na': 'The checked ONVPV / eAmbrosia Recaș specifications give no pronunciation guide.', 'src': [t5md5.RO_REC]}],
+    'taste': {'text': 'Per the ONVPV DOC specification: ripe, fruit-forward Banat reds from Cadarcă, Negru de Drăgășani and Bordeaux varieties, crisp Fetească Albă/Regală whites and quality sparkling wines.', 'src': [t5md5.RO_REC, t5md5.EU_REC]},
+    'style': {'text': 'Still dry and off-dry reds, whites and rosés plus quality sparkling wines from western Romania’s Banat hills.', 'src': [t5md5.RO_REC, t5md5.EU_REC]},
+    'grapes': {'text': 'Cadarcă, Negru de Drăgășani, Novac, Cabernet Sauvignon, Merlot, Cabernet Franc, Syrah, Fetească Albă, Fetească Regală, Mustoasă de Măderat, Chardonnay and Muscat Ottonel.', 'src': [t5md5.RO_REC, t5md5.EU_REC]},
+    'levels': {'text': 'DOC Recaș (EU PDO-RO-A0027, protected 10 May 2007; updated Reg. (EU) 2021/950): covers still and quality sparkling wines; max yield 120 hl/ha (16,000 kg/ha), min 3,000 vines/ha.', 'src': [t5md5.RO_REC, t5md5.EU_REC]},
+    'area': {'text': 'Rolling foothills around Recaș in Timiș County (Banat, western Romania) east of Timișoara.', 'src': [t5md5.RO_REC, t5md5.EU_REC]},
+    'temp': MIX_TEMP5, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Recaș wines'), 'age': NO_AGE9('Recaș'),
+    'food': NA('Not available: the checked ONVPV / eAmbrosia Recaș specifications name no specific dish pairings.'), 'foods': ['meat', 'pork', 'poultry'],
+    'try': [{'id': 'ro-dealu-mare', 'why': 'Southern Romanian sub-Carpathian DOC focused on structured reds'}, {'id': 'ro-dragasani', 'why': 'Olt-valley Romanian DOC sharing Negru de Drăgășani and Novac'}, {'id': 'hu-villany', 'why': 'Nearby Pannonian red-wine benchmark across the Hungarian border'}],
+    'producers': NO_TIERS8('Recaș'),
+}
+C['bg-melnik'] = {
+    'checked': '2026-12-27', 'wine': 'Melnik (south-western Bulgarian Struma-valley dry red)', 'colour': 'Red only', 'grape': 'Merlot, Shiroka Melnishka Loza',
+    'say': [{'text': 'Melnik', 'na': 'The checked Bulgarian Ministry / eAmbrosia Melnik specifications give no pronunciation guide.', 'src': [t5md5.EU_MEL]}],
+    'taste': {'text': 'Per the eAmbrosia specification: warm-climate, deeply fruited dry reds with dark-cherry, tobacco and spice notes shaped by the sunny, sandy-clay Struma River valley.', 'src': [t5md5.BG_MZH, t5md5.EU_MEL]},
+    'style': {'text': 'Dry red wine from Bulgaria’s warmest Mediterranean-influenced valley near the Greek border.', 'src': [t5md5.BG_MZH, t5md5.EU_MEL]},
+    'grapes': {'text': 'Merlot is the variety listed in the EU eAmbrosia PDO-BG-A1472 snapshot; the wider Melnik area is historically tied to indigenous Broad-Leaved Melnik (Shiroka Melnishka Loza) and Melnik 55.', 'src': [t5md5.BG_MZH, t5md5.EU_MEL]},
+    'levels': {'text': 'PDO Melnik (EU PDO-BG-A1472, protected 10 May 2007): dry red wine; max yield 9,000 kg/ha, min 1,112 vines/ha.', 'src': [t5md5.EU_MEL]},
+    'area': {'text': 'Sandy-clay hillsides around Melnik in the Struma River valley beneath the Pirin Mountains (Blagoevgrad Province, south-western Bulgaria).', 'src': [t5md5.BG_MZH, t5md5.EU_MEL]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Melnik wines'), 'age': NO_AGE9('Melnik'),
+    'food': NA('Not available: the checked Bulgarian Ministry / eAmbrosia Melnik specifications name no specific dish pairings.'), 'foods': ['meat', 'pork', 'cheese'],
+    'try': [{'id': 'bg-trakiyska-nizina', 'why': 'Bulgaria’s major PGI wine plain to the north-east'}, {'id': 'gr-naousa', 'why': 'Greek Macedonian red-wine PDO just across the southern border'}, {'id': 'gr-rapsani', 'why': 'Mountain-slope Greek red PDO on the southern flank of Mount Olympus'}],
+    'producers': NO_TIERS8('Melnik'),
+}
+C['ge-napareuli'] = {
+    'checked': '2026-12-27', 'wine': 'Napareuli (Kakheti left-bank Alazani dry Saperavi red and Rkatsiteli white)', 'colour': 'Red and white', 'grape': 'Saperavi, Rkatsiteli, Kakhuri Mtsvane',
+    'say': [{'text': 'Napareuli', 'na': 'The checked National Wine Agency of Georgia Napareuli specification gives no pronunciation guide.', 'src': [t5md5.GE_NAP]}],
+    'taste': {'text': 'Per the National Wine Agency of Georgia specification: structured, full-bodied, dark-fruited dry Saperavi reds that build complexity with ageing, alongside crisp, light-straw dry Rkatsiteli whites.', 'src': [t5md5.GE_NAP, t5md5.UK_NAP]},
+    'style': {'text': 'Dry red (Saperavi) and dry white (Rkatsiteli with up to 15% Kakhuri Mtsvane) appellation wines from the left bank of the Alazani River.', 'src': [t5md5.GE_NAP, t5md5.UK_NAP]},
+    'grapes': {'text': 'Red: Saperavi (including Saperavi Budeshuriseburi). White: Rkatsiteli with up to 15% Kakhuri Mtsvane from the Napareuli micro-zone.', 'src': [t5md5.GE_NAP, t5md5.UK_NAP]},
+    'levels': {'text': 'Napareuli Appellation of Origin (Sakpatenti AO No. 790, registered 10 December 2007): vineyards at 450–750 m; max yield 10 t/ha (Rkatsiteli/Saperavi) and 8 t/ha (Kakhuri Mtsvane), min 11% ABV, ≤4 g/l residual sugar.', 'src': [t5md5.GE_NAP, t5md5.UK_NAP]},
+    'area': {'text': 'Left bank of the Alazani River (450–750 m) in Telavi Municipality, Kakheti (eastern Georgia), at the foot of the Greater Caucasus.', 'src': [t5md5.GE_NAP, t5md5.UK_NAP]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Napareuli wines'), 'age': NO_AGE9('Napareuli'),
+    'food': NA('Not available: the checked National Wine Agency of Georgia Napareuli specification names no specific dish pairings.'), 'foods': ['meat', 'cheese', 'veg'],
+    'try': [{'id': 'ge-mukuzani', 'why': 'Right-bank Kakheti PDO dedicated to oak-aged dry Saperavi'}, {'id': 'ge-tsinandali', 'why': 'Right-bank Kakheti PDO for Rkatsiteli and Kakhuri Mtsvane whites'}, {'id': 'ge-kakheti-kakhuri', 'why': 'Wider Kakheti regional appellation covering traditional qvevri amber wines'}],
+    'producers': NO_TIERS8('Napareuli'),
+}
+C['nl-mergelland'] = {
+    'checked': '2026-12-27', 'wine': 'Mergelland (South Limburg chalk-marl cool-climate white and sparkling)', 'colour': 'White, sparkling and red', 'grape': 'Pinot Blanc, Auxerrois, Pinot Noir',
+    'say': [{'text': 'Mergelland', 'na': 'The checked RVO / eAmbrosia Mergelland specifications give no pronunciation guide.', 'src': [t5md5.NL_RVO]}],
+    'taste': {'text': 'Per the RVO BOB / eAmbrosia specification: crisp, chalk-mineral cool-climate whites with green-apple and pear fruit, fine traditional-method sparkling wines and light-bodied Pinot Noir reds.', 'src': [t5md5.NL_RVO, t5md5.EU_MER]},
+    'style': {'text': 'Cool-climate dry still whites, quality sparkling wines and light reds from the chalk-marl hills of South Limburg.', 'src': [t5md5.NL_RVO, t5md5.EU_MER]},
+    'grapes': {'text': 'Pinot Blanc, Auxerrois, Pinot Gris, Chardonnay, Riesling, Müller-Thurgau, Gewürztraminer, Pinot Noir, Frühburgunder (Pinot Précoce Noir) and Dornfelder.', 'src': [t5md5.NL_RVO, t5md5.EU_MER]},
+    'levels': {'text': 'BOB Mergelland (EU PDO-NL-02114, registered 14 February 2018): covers still and quality sparkling wines; max yield 85 hl/ha.', 'src': [t5md5.NL_RVO, t5md5.EU_MER]},
+    'area': {'text': 'Loess and Cretaceous chalk-marl (mergel) hills of South Limburg (southern Netherlands) around Maastricht, Valkenburg and Gulpen.', 'src': [t5md5.NL_RVO, t5md5.EU_MER]},
+    'temp': TEMP_ALL, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Mergelland wines'), 'age': NO_AGE9('Mergelland'),
+    'food': NA('Not available: the checked RVO / eAmbrosia Mergelland specifications name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'veg'],
+    'try': [{'id': 'be-cotes-de-sambre-et-meuse', 'why': 'Neighbouring Belgian cool-climate PDO just across the border'}, {'id': 'de-ahr', 'why': 'Nearby northern German red-wine valley across the Rhine-Eifel border'}, {'id': 'gb-sussex', 'why': 'Chalk-soil northern European sparkling PDO in southern England'}],
+    'producers': NO_TIERS8('Mergelland'),
+}
+C['dk-dons'] = {
+    'checked': '2026-12-27', 'wine': 'Dons (Danish northern-latitude traditional-method sparkling wine)', 'colour': 'Sparkling only', 'grape': 'Solaris, Rondo, Pinot Noir',
+    'say': [{'text': 'Dons', 'na': 'The checked eAmbrosia Dons specification gives no pronunciation guide.', 'src': [t5md5.EU_DON]}],
+    'taste': {'text': 'Per the eAmbrosia specification: taut, high-acid northern-latitude quality sparkling wines with crisp green-apple, citrus and red-berry notes from cold-hardy and Pinot varieties.', 'src': [t5md5.EU_DON]},
+    'style': {'text': 'Quality sparkling wine only (Denmark’s first EU wine PDO), made from cool-climate grapes at 55° N.', 'src': [t5md5.EU_DON]},
+    'grapes': {'text': 'Solaris, Rondo, Pinot Noir, Regent, Orion, Cabernet Cortis, Madeleine Angevine and Zala Gyöngye.', 'src': [t5md5.EU_DON]},
+    'levels': {'text': 'PDO Dons (EU PDO-DK-N1635, registered 20 April 2018): quality sparkling wine only; strict max yield 30 hl/ha (5,000 kg/ha).', 'src': [t5md5.EU_DON]},
+    'area': {'text': 'Glacial moraine slopes around the village of Dons near Kolding in southern Jutland (Denmark).', 'src': [t5md5.EU_DON]},
+    'temp': SPK_TEMP20, 'glass': SPK_GLASS20, 'decant': NO_DEC9('Dons sparkling wines'), 'age': NO_AGE9('Dons'),
+    'food': NA('Not available: the checked eAmbrosia Dons specification names no specific dish pairings.'), 'foods': ['seafood', 'cheese', 'veg'],
+    'try': [{'id': 'gb-sussex', 'why': 'Northern European sparkling PDO in southern England'}, {'id': 'gb-kent', 'why': 'South-east English sparkling-wine county'}, {'id': 'nl-mergelland', 'why': 'Fellow northern European EU wine PDO in the southern Netherlands'}],
+    'producers': NO_TIERS8('Dons'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))

@@ -14,8 +14,18 @@
   "register_id": "PDO-GR-A1251",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1981,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.minagric.gr/images/stories/docs/agrotis/POP-PGE/2021/lista_POP_170122.pdf",
+     "title": "List of Greek Wine PDOs and Presidential Decrees (in Greek)",
+     "publisher": "Ministry of Rural Development and Food (MinAgric), Greece",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Protected as EU PDO Goumenissa on 11 June 1981 (PDO-GR-A1251); Greek PD 13/28.12.1981"
   },
   "governing_body": null,
   "eu_protection_date": "1981-06-11"
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -160,13 +167,33 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1981-06-11; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Goumenissa lies on the south-eastern foothills of Mount Paiko in Kilkis, Central Macedonia (northern Greece), where sandy-clay and alluvial slopes carry both Xinomavro and local Negoska. Protected as a Greek PDO since 1981, it is dedicated exclusively to dry red blends pairing Xinomavro’s firm tannin and acidity with Negoska’s softer dark-fruit flesh.",
+  "key_dates": [
+   {
+    "year": 1981,
+    "event": "Goumenissa protected as EU PDO (PDO-GR-A1251) and Greek Presidential Decree 13/28.12.1981"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.minagric.gr/images/stories/docs/agrotis/POP-PGE/2021/lista_POP_170122.pdf",
+    "title": "List of Greek Wine PDOs and Presidential Decrees (in Greek)",
+    "publisher": "Ministry of Rural Development and Food (MinAgric), Greece",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Goumenissa (Γουμένισσα) (PDO-GR-A1251, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
