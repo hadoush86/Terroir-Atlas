@@ -43,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -201,5 +198,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Negroamaro di Terra d’Otranto is a Salento DOC across Lecce, Brindisi and Taranto provinces, Puglia (EU PDO-IT-A0557). Based on at least 90% Negroamaro, it spans dry reds (two-year Riserva), still rosés, frizzante and spumante.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Italian DOC registered on EU eAmbrosia (PDO-IT-A0557)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Negroamaro di Terra d'Otranto (PDO-IT-A0557, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
