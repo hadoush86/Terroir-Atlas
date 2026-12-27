@@ -1418,7 +1418,7 @@ netPill.id = 'netpill'; netPill.setAttribute('role', 'status'); netPill.hidden =
 let netTimer = 0;
 function showNet() {
   clearTimeout(netTimer);
-  if (!navigator.onLine) { netPill.textContent = 'Offline: places you saved still work, and those opened since the last update'; netPill.hidden = false; }
+  if (!navigator.onLine) { netPill.textContent = 'Offline · Saved and recently opened places work'; netPill.hidden = false; }
   else if (!netPill.hidden) { netPill.textContent = 'Back online'; netTimer = setTimeout(() => { netPill.hidden = true; }, 2500); }
 }
 addEventListener('online', showNet); addEventListener('offline', showNet); if (!navigator.onLine) showNet();
@@ -1502,7 +1502,14 @@ function setSheet(html, title, fav) {
   sheetBody.innerHTML = html;
   sheetBody.classList.remove('enter'); void sheetBody.offsetWidth; sheetBody.classList.add('enter'); // content eases in
   // star in the page title: [kind, id, name]
-  if (fav) { const h = sheetBody.querySelector('h1'); if (h) { h.classList.add('with-star'); h.insertAdjacentHTML('beforeend', Fav.starButton(...fav)); } }
+  if (fav) {
+    const h = sheetBody.querySelector('h1');
+    if (h) {
+      h.classList.add('with-star');
+      const shareBtn = `<button class="share-btn" type="button" data-share-link aria-label="Share or copy link to ${esc(fav[2] || title || 'this page')}" title="Share or copy link"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg></button>`;
+      h.insertAdjacentHTML('beforeend', `<span class="h1-acts">${shareBtn}${Fav.starButton(...fav)}</span>`);
+    }
+  }
   sheetBody.scrollTop = 0;
   document.title = title && title !== 'Terroir Atlas' ? `${title} · Terroir Atlas` : 'Terroir Atlas';
 }
@@ -1517,6 +1524,16 @@ sheetBody.addEventListener('click', e => {
     statusEl.textContent = added ? 'Added to favourites' : 'Removed from favourites';
     setTimeout(() => { if (statusEl.textContent.endsWith('favourites')) statusEl.textContent = ''; }, 1800);
     if (location.hash === '#/fav' && !added) setSheet(Fav.favSheet(), 'Favourites');
+    return;
+  }
+  const sh = e.target.closest('[data-share-link]');
+  if (sh) {
+    e.stopPropagation();
+    const url = location.href, ttl = document.title;
+    const done = msg => { sh.classList.add('copied'); statusEl.textContent = msg; setTimeout(() => { sh.classList.remove('copied'); if (statusEl.textContent === msg) statusEl.textContent = ''; }, 1800); };
+    if (navigator.share && matchMedia('(pointer: coarse)').matches) navigator.share({ title: ttl, url }).catch(() => {});
+    else if (navigator.clipboard?.writeText) navigator.clipboard.writeText(url).then(() => done('Link copied')).catch(() => done('Copy the address bar to share'));
+    else done('Copy the address bar to share');
     return;
   }
   const b = e.target.closest('[data-go]'); if (b) location.hash = b.dataset.go;
@@ -1741,14 +1758,14 @@ function profilePick(ndc) {
   const ex = tile.meta.exaggeration, toS = ([gx, gy], lift = 4) => new THREE.Vector3(gx * res - tile.W * res / 2, (tile.height(gx, gy) + lift) * ex, gy * res - tile.H * res / 2);
   const span = Math.max(tile.W, tile.H) * res;
   for (const p of state.prof) {
-    const m = new THREE.Mesh(new THREE.SphereGeometry(span / 260, 12, 8), new THREE.MeshBasicMaterial({ color: 0xf2c862 }));
+    const m = new THREE.Mesh(new THREE.SphereGeometry(span / 260, 12, 8), new THREE.MeshBasicMaterial({ color: 0xd95b7a }));
     m.position.copy(toS(p, 10)); profGroup.add(m);
   }
   if (state.prof.length === 1) { profBody.innerHTML = '<p>Now tap the second point.</p>'; requestRender(); return; }
   const pts = X.sampleProfile(tile, state.prof[0], state.prof[1]);
   const n = pts.length - 1, line = [];
   for (let i = 0; i <= n; i++) { const t = i / n; line.push(toS([state.prof[0][0] + (state.prof[1][0] - state.prof[0][0]) * t, state.prof[0][1] + (state.prof[1][1] - state.prof[0][1]) * t], 6)); }
-  profGroup.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(line), new THREE.LineBasicMaterial({ color: 0xf2c862 })));
+  profGroup.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(line), new THREE.LineBasicMaterial({ color: 0x9b2c4b })));
   profBody.innerHTML = X.profileSVG(pts);
   placeProfile();
   requestRender();
@@ -1758,7 +1775,7 @@ function profilePick(ndc) {
 /** Expert: the border switch, also in the panel where it is easy to find (review: the map button alone was missed). */
 function subRow() {
   const on = !!M.subBorders?.();
-  return `<div class="expert-only sub-row"><span>Map borders</span><span class="sub-acts"><button class="chip sm" type="button" data-subtoggle aria-pressed="${on}">${on ? '✓ Borders shown' : 'Show borders'}</button>${hasWebGL ? ' <button class="chip sm study-open" type="button" data-open-study>3D study</button>' : ''}</span></div>
+  return `<div class="expert-only sub-row"><span>Map borders</span><span class="sub-acts"><button class="chip sm" type="button" data-subtoggle aria-pressed="${on}">${on ? '✓ Borders shown' : 'Show borders'}</button></span></div>
     <p class="expert-only sub-key" ${on ? '' : 'hidden'}><span><i class="lg-o"></i>Legal map</span><span><i class="lg-m"></i>From listed villages</span><span><i class="lg-a"></i>Estimated</span></p>`;
 }
 function setSub(on) {

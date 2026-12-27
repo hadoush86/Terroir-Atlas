@@ -39,8 +39,8 @@ const padFn = () => {
 const cells = new Map(); let cellIndex = null, cellTimer = 0;
 
 const ink = dark => dark
-  ? { l0: '#e9e1d2', l1: '#bdb5a7', l2: '#948d81', line: 'rgba(255,248,236,0.78)', casing: 'rgba(10,8,6,0.55)', label: '#fbf5ea', halo: 'rgba(12,10,8,0.94)', sel: '#f2c862', kid: 'rgba(255,248,236,0.9)', town: '#efe8dc', river: '#8fc3e8' }
-  : { l0: '#f4ede0', l1: '#cdc5b6', l2: '#a39b8e', line: 'rgba(255,250,242,0.86)', casing: 'rgba(20,14,8,0.5)', label: '#fffaf2', halo: 'rgba(20,14,8,0.94)', sel: '#f5cf6e', kid: 'rgba(255,250,242,0.95)', town: '#fffaf2', river: '#a6d3f0' };
+  ? { l0: '#e9e1d2', l1: '#bdb5a7', l2: '#948d81', line: 'rgba(255,248,236,0.78)', casing: 'rgba(10,8,6,0.55)', label: '#fbf5ea', halo: 'rgba(12,10,8,0.94)', sel: '#d95b7a', kid: 'rgba(255,248,236,0.9)', town: '#efe8dc', river: '#8fc3e8' }
+  : { l0: '#f4ede0', l1: '#cdc5b6', l2: '#a39b8e', line: 'rgba(255,250,242,0.86)', casing: 'rgba(20,14,8,0.5)', label: '#fffaf2', halo: 'rgba(20,14,8,0.94)', sel: '#8e223d', kid: 'rgba(255,250,242,0.95)', town: '#fffaf2', river: '#a6d3f0' };
 
 function style(dark) {
   const c = ink(dark);
@@ -148,8 +148,8 @@ function style(dark) {
       { id: 'area-hit-w', type: 'fill', source: 'world', maxzoom: CELL_ZOOM + 0.5, paint: { 'fill-color': '#000', 'fill-opacity': 0 } },
       { id: 'area-hit-d', type: 'fill', source: 'detail', minzoom: CELL_ZOOM, filter: ['!', ['has', 'b']], paint: { 'fill-color': '#000', 'fill-opacity': 0 } },
       { id: 'area-sel-fill', type: 'fill', source: 'detail', minzoom: CELL_ZOOM, filter: ['==', ['get', 'id'], ''],
-        paint: { 'fill-color': '#fff4dc', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 7, 0.26, 13, 0.14] } },
-      { id: 'area-sel-fill-w', type: 'fill', source: 'world', maxzoom: CELL_ZOOM + 0.5, filter: ['==', ['get', 'id'], ''], paint: { 'fill-color': '#fff4dc', 'fill-opacity': 0.26 } },
+        paint: { 'fill-color': '#f4e6ea', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 7, 0.26, 13, 0.14] } },
+      { id: 'area-sel-fill-w', type: 'fill', source: 'world', maxzoom: CELL_ZOOM + 0.5, filter: ['==', ['get', 'id'], ''], paint: { 'fill-color': '#f4e6ea', 'fill-opacity': 0.26 } },
       // borders: hairlines whose weight and brightness carry the hierarchy (appellation, sub-region, climat), a faint
       // shadow for the bright imagery instead of a heavy casing, round joins so parcel-built outlines read as one line
       { id: 'area-line-w', type: 'line', source: 'world', minzoom: 5.6, maxzoom: CELL_ZOOM + 0.5, layout: { 'line-join': 'round', 'line-cap': 'butt' },
@@ -199,13 +199,13 @@ function style(dark) {
         layout: { 'text-field': ['format', ['upcase', ['get', 'name']], { 'font-scale': 1 }, '\n', {}, ['get', 'fr'], { 'font-scale': 0.62, 'text-font': ['literal', FONT_I] }],
           'text-font': FONT_B, 'text-size': ['interpolate', ['linear'], ['zoom'], 7, 11.5, 10, 17], 'text-letter-spacing': 0.3,
           'text-padding': 6, 'text-pitch-alignment': 'viewport' },
-        paint: { 'text-color': 'rgba(255,240,205,.82)', 'text-halo-color': 'rgba(20,16,10,.88)', 'text-halo-width': 1.8,
+        paint: { 'text-color': 'rgba(248,244,240,.88)', 'text-halo-color': 'rgba(20,16,10,.88)', 'text-halo-width': 1.8,
           'text-opacity': ['interpolate', ['linear'], ['zoom'], 7, 0, 7.6, 1, 9.8, 1, 10.5, 0] } },
       // only the 46 wine countries of the atlas are named on the globe (all 200 were clutter), larger ones first
       { id: 'country-name', type: 'symbol', source: 'wineland', maxzoom: 6.5,
         layout: { 'text-field': ['upcase', ['get', 'name']], 'text-font': FONT_B, 'text-size': ['interpolate', ['linear'], ['zoom'], 1, ['max', 11, ['-', 13, ['get', 'r']]], 5, 14], // never under 11 px (review: small labels)
-          'symbol-sort-key': ['get', 'r'], 'text-padding': 6,
-          'text-letter-spacing': 0.18, 'text-max-width': 7 },
+          'symbol-sort-key': ['get', 'r'], 'text-padding': ['interpolate', ['linear'], ['zoom'], 1, 14, 4, 10, 6, 6],
+          'text-letter-spacing': 0.14, 'text-max-width': 7 },
         paint: { 'text-color': 'rgba(255,252,246,0.92)', 'text-halo-color': 'rgba(10,8,6,0.9)', 'text-halo-width': 1.6,
           'text-opacity': ['interpolate', ['linear'], ['zoom'], 5.5, 1, 6.5, 0] } },
       // pins: drawn last, so every other name gives way to a pin and to the open area's name instead of sitting under it
@@ -225,6 +225,7 @@ function style(dark) {
 async function loadCells() {
   if (!map || map.getZoom() < CELL_ZOOM - 0.3) return;
   cellIndex ??= new Set(await getJSON('data/web/borders/cells.json').catch(() => []));
+  if (!map) return;
   const b = map.getBounds();
   const want = [];
   for (let x = Math.floor(b.getWest()); x <= Math.floor(b.getEast()); x++)
@@ -240,6 +241,7 @@ async function loadCells() {
     while (cells.size > 80) cells.delete(cells.keys().next().value);
   }
   for (const k of want) { const v = cells.get(k); cells.delete(k); cells.set(k, v); } // most recent last
+  if (!map) return;
   const keep = [...cells.keys()].slice(-Math.max(want.length, 24));
   map.getSource('detail')?.setData({ type: 'FeatureCollection', features: keep.flatMap(k => cells.get(k) || []) });
 }
@@ -363,7 +365,7 @@ function arc(a, b) {
 // v10.56 (review: compare pins 1 and 2 lay on each other at globe zoom, and a number touched the open area's pin):
 // marks closer than 40 px on screen join into one mark, the open area's pin with every badge of the group above it
 function drawMarks() {
-  const src = map?.getSource('marks'); if (!src || !pts.size) return;
+  const src = map?.getSource('marks'); if (!src) return;
   const ids = [...new Set([...(sel.id ? [sel.id] : []), ...cmpIds, ...favIds])].filter(id => pts.get(id)); // the open area first
   const c = map.getCenter().toArray(), groups = [];
   for (const id of ids) {
@@ -612,8 +614,9 @@ const motion = () => !matchMedia('(prefers-reduced-motion: reduce)').matches;
 // and the title loads), keep the change for when it stops, or every flight ended halfway
 let padLater = false;
 function syncPad(now) {
+  if (!map) return;
   if (!now && map.isMoving()) {
-    if (!padLater) { padLater = true; map.once('moveend', () => { padLater = false; syncPad(); }); }
+    if (!padLater) { padLater = true; map.once('moveend', () => { padLater = false; if (map) syncPad(); }); }
     return;
   }
   const p = padFn(), c = map.getPadding();
@@ -624,15 +627,17 @@ function syncPad(now) {
 // the credit (i) button sits in the corner of the map you can see: left of a side panel, above a bottom sheet, and above
 // the strip of place photos where the two meet (it used to sit under the panel, or on top of the strip)
 function placeCredit(p = padFn()) {
+  if (!map) return;
   const box = map.getContainer(), W = box.clientWidth, H = box.clientHeight;
   let b = Math.max(0, p.bottom - 14);
   const pl = document.querySelector('#places'), r = pl && pl.getBoundingClientRect(), m = box.getBoundingClientRect();
-  if (r && r.width && getComputedStyle(pl).visibility !== 'hidden' && r.right > m.left + W - p.right - 52 && r.bottom > m.top + H - b - 40)
-    b = Math.max(b, m.bottom - r.top + 6);
+  if (r && r.width && getComputedStyle(pl).visibility !== 'hidden' && r.right > m.left + W - p.right - 116 && r.bottom > m.top + H - b - 52)
+    b = Math.max(b, m.bottom - r.top + 8);
   box.style.setProperty('--attr-b', Math.round(b) + 'px');
   box.style.setProperty('--attr-r', p.right + 'px');
 }
 export function refreshCredit() { if (map) placeCredit(); }
+addEventListener('ta:dock', refreshCredit);
 function go(cam, ms) {
   if (!map) return Promise.resolve();
   map.stop(); syncPad(true); // a new flight replaces the old one, so the padding can be set now
@@ -723,7 +728,7 @@ export function resize() {
   if (!map) return;
   const c = map.getContainer();
   if (!c || !c.clientWidth || !c.clientHeight) return;
-  map.resize();
+  try { map.resize(); } catch {}
   syncPad();
 }
 export async function ensureAlive(restoreViewObj) {

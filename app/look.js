@@ -120,11 +120,12 @@ async function renderHero() {
       <p class="sub">${fmt(n)} wine area${n === 1 ? '' : 's'}${n3 ? `<span class="expert-only">, ${fmt(n3)} in 3D</span>` : ''}</p>${place ? '<p class="lt"></p>' : ''}`;
   } else if (w.kind === 'r') {
     const r = BY.get(w.id);
-    key = 'r' + w.id;
+    const tplLvl = $('#sheet-body .sheet-tpl')?.dataset?.level;
+    key = 'r' + w.id + (tplLvl ? ':' + tplLvl : '');
     const chain = []; for (let p = BY.get(r.parent); p && chain.length < 3; p = BY.get(p.parent)) chain.unshift([nameOf(p), `#/r/${p.id}`]);
     const c = CN.get(r.c);
     if (r.xy) place = { iso: r.c, lon: r.xy[0], lat: r.xy[1], name: nameOf(r) };
-    const sub = [lvlName(r.lvl, r.c), r.en && r.en !== nameOf(r) ? r.en : null, r.alt && r.alt !== nameOf(r) ? r.alt : null].filter(Boolean).slice(0, 2).join(' · ');
+    const sub = [tplLvl || lvlName(r.lvl, r.c), r.en && r.en !== nameOf(r) ? r.en : null, r.alt && r.alt !== nameOf(r) ? r.alt : null].filter(Boolean).slice(0, 2).join(' · ');
     html = eyebrow([[c?.name || r.c, `#/c/${r.c}`], ...chain]) + `<p class="ttl">${esc(nameOf(r))}</p>${sub ? `<p class="sub">${esc(sub)}</p>` : ''}${place ? '<p class="lt"></p>' : ''}`;
   } else {
     const t = sheetTitle() || document.title.replace(/ · Terroir Atlas$/, '');
@@ -316,6 +317,7 @@ function placeDock() {
   dock.classList.toggle('off', tall);
   root.style.setProperty('--dock-h', `${dock.hidden ? 0 : dock.offsetHeight}px`);
   edges();
+  dispatchEvent(new Event('ta:dock'));
 }
 let follow = 0;
 function followSheet() { // track the sheet while it animates between heights
@@ -332,7 +334,7 @@ let pend = 0;
 const refresh = () => { cancelAnimationFrame(pend); pend = requestAnimationFrame(() => renderHero().catch(e => console.warn('look', e))); };
 addEventListener('hashchange', refresh);
 new MutationObserver(refresh).observe($('#crumbs'), { childList: true });
-new MutationObserver(() => { if (where().kind === 'page' || where().kind === 'g') refresh(); }).observe($('#sheet-body'), { childList: true });
+new MutationObserver(() => { const k = where().kind; if (k === 'page' || k === 'g' || k === 'r') refresh(); }).observe($('#sheet-body'), { childList: true });
 // Settings > Data and licences: one credit line per country photo (author, licence, source page)
 async function badgeCredits() {
   const li = document.getElementById('badge-credits'); if (!li || li.dataset.done) return;
@@ -466,8 +468,8 @@ function tilesHTML() {
     <p class="eb">Screen</p><div class="tiles">
       ${tile('rest', 'Hide controls', onoff(S.rest), !!S.rest)}${tile('wake', 'Keep screen on', navigator.wakeLock ? onoff(S.wake) : 'Not on this device', !!S.wake)}
       ${tile('clear', 'Clear glass', onoff(S.clear), !!S.clear)}${tile('clock', 'Local time', onoff(S.clock), !!S.clock)}</div>
-    <p class="eb">Fold</p><div class="tiles">
-      ${tile('stand', 'Stand view', cap(S.stand), S.stand !== 'off')}${tile('iris', 'Unfold reveal', onoff(S.iris), !!S.iris)}</div>
+    ${(navigator.devicePosture?.type === 'folded' || (window.visualViewport?.segments?.length || 0) > 1 || (typeof window.getWindowSegments === 'function' && window.getWindowSegments().length > 1) || S.stand === 'on') ? `<p class="eb">Fold</p><div class="tiles">
+      ${tile('stand', 'Stand view', cap(S.stand), S.stand !== 'off')}${tile('iris', 'Unfold reveal', onoff(S.iris), !!S.iris)}</div>` : ''}
     <p class="note" aria-live="polite"></p></div>`;
 }
 function injectTiles() {

@@ -401,7 +401,7 @@ export function profileSVG(pts) {
   const path = pts.map((p, i) => `${i ? 'L' : 'M'}${x(p.d).toFixed(1)},${y(p.z).toFixed(1)}`).join('');
   const km = L >= 1000;
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Elevation profile: ${Math.round(L)} m long, from ${Math.round(pts[0].z)} m to ${Math.round(pts.at(-1).z)} m, lowest ${Math.round(zmin)} m, highest ${Math.round(zmax)} m">
-    <path d="${path}L${x(L)},${H - 18}L${P},${H - 18}Z" fill="#f2c86233"/><path d="${path}" fill="none" stroke="#f2c862" stroke-width="2"/>
+    <path d="${path}L${x(L)},${H - 18}L${P},${H - 18}Z" fill="#9b2c4b33"/><path d="${path}" fill="none" stroke="#c94b6d" stroke-width="2"/>
     <text x="2" y="${y(zmax) + 4}" class="ax">${Math.round(zmax)}</text><text x="2" y="${y(zmin)}" class="ax">${Math.round(zmin)}</text>
     <text x="${P}" y="${H - 4}" class="ax">0</text><text x="${W - 6}" y="${H - 4}" class="ax" text-anchor="end">${km ? (L / 1000).toFixed(1) + ' km' : Math.round(L) + ' m'}</text></svg>
     <p class="pstats">Climb ${Math.round(up)} m · descent ${Math.round(down)} m · steepest ${Math.round(Math.atan(maxg) * 180 / Math.PI)}° · ${tile_res_note}</p>`;

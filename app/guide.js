@@ -70,6 +70,7 @@ export function startTour() {
   dlg.querySelector('[data-t="next"]').focus();
 }
 export function maybeTour() {
+  if (location.hash && location.hash !== '#' && location.hash !== '#/') return;
   let seen = false; try { seen = !!localStorage.getItem('ta-onboarded'); } catch {}
   if (!seen) startTour();
 }

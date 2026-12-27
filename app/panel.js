@@ -558,7 +558,7 @@ async function typicalData(id) {
   return ix.has(id) ? getJSON(`data/typical/${id}.json`).catch(() => null) : null;
 }
 const SKIN = { red: 'Red', white: 'White', pink: 'Pink-skinned' };
-const SKIN_DOT = { red: 'var(--wine-red, #8e2b3a)', white: 'var(--wine-white, #d9c77a)', pink: 'var(--wine-pink, #d58a9a)' };
+const SKIN_DOT = { red: 'var(--wine-red, #8e2b3a)', white: 'var(--wine-white, #9ab08a)', pink: 'var(--wine-pink, #d58a9a)' };
 /** "Mostly red (78%); white 22%" from the planted colour split. */
 function colourWords(cs) {
   const e = Object.entries(cs).filter(([, v]) => v >= 1);
@@ -598,7 +598,7 @@ const srcMini = src => {
 function cuRow(label, v, extraSrc) {
   if (!v) return '';
   if (v.na) return `<dt>${label}</dt><dd class="na">${esc(v.na)}${extraSrc ? `<span class="cu-src">Source: ${srcMini(extraSrc)}</span>` : ''}</dd>`;
-  return `<dt>${label}</dt><dd>${esc(v.text)}${v.general ? '&nbsp;<wbr><span class="typ">general guide</span>' : ''}<span class="cu-src">Source: ${srcMini(v.src)}</span></dd>`;
+  return `<dt>${label}</dt><dd>${esc(v.text)}${v.general ? '&nbsp;<wbr><span class="typ typ-general">general guide</span>' : ''}<span class="cu-src">Source: ${srcMini(v.src)}</span></dd>`;
 }
 const cuGrapeIds = (cu, gn = {}) => (cu?.grape || '').split(/[,;()]| and /).map(Season.grapeKey).filter(Boolean)
   .map(k => Object.keys(gn).find(id => Season.grapeKey(gn[id]?.[0]) === k)).filter(Boolean);
@@ -738,23 +738,21 @@ export async function regionSheet(id, meta) {
   // ---- Pronunciation
   const sayStr = sayRowsHTML(cu);
   const sayNa = (cu?.say || []).filter(x => x.na);
-  const begPron = sayStr ? `<p>${sayStr}</p>`
-    : sayNa.length ? `<p class="note gap-honest">Not available — ${sayNa.map(x => esc(x.na.replace(/^Not available\s*[:—–-]\s*/i, ''))).join(' ')}</p>` : '';
+  const begPron = sayStr ? `<p>${sayStr}</p>` : '';
   const expPron = sayStr ? `<p>${sayStr}</p>`
     : sayNa.length ? `<p class="note na">${sayNa.map(x => esc(x.na)).join(' ')}</p>`
     : '<p class="note na">Not available: no sourced pronunciation has been added for this area yet.</p>';
 
   // ---- Taste
   const begTaste = cu?.taste?.text && !cu.taste.na
-    ? `<p class="typ-label"><span class="typ">${legal ? 'Official rules' : 'Typical, not a rule'}</span> ${legal ? 'Read from the area’s own rule book.' : 'What the region’s wine bodies and named sources say is usual.'}</p>
+    ? `<p class="typ-label"><span class="typ ${legal ? 'typ-official' : 'typ-general'}">${legal ? 'Official rules' : 'Typical, not a rule'}</span> ${legal ? 'Read from the area’s own rule book.' : 'What the region’s wine bodies and named sources say is usual.'}</p>
        <p>${esc(cu.taste.text)}</p>${cu.taste.src?.length ? `<p class="cu-src">Source: ${srcMini(cu.taste.src)}</p>` : ''}`
-    : sd?.summary ? `<p class="typ-label"><span class="typ">Official</span> Plain-English summary of the tasting description in the area’s official rule book.</p>
-       <p>${esc(sd.summary)}</p>${srcList([{ ...sd.source, tier: 'official' }])}`
-    : cu?.taste?.na ? `<p class="note gap-honest">Not available — ${esc(cu.taste.na.replace(/^Not available\s*[:—–-]\s*/i, ''))}</p>` : '';
+    : sd?.summary ? `<p class="typ-label"><span class="typ typ-official">Official</span> Plain-English summary of the tasting description in the area’s official rule book.</p>
+       <p>${esc(sd.summary)}</p>${srcList([{ ...sd.source, tier: 'official' }])}` : '';
   const expTasteParts = [];
   if (cu && (cu.taste || cu.style || cu.oak)) {
     const rows = [cuRow('Taste', cu.taste), cuRow('Style', cu.style), cuRow('Oak', cu.oak)].filter(Boolean).join('');
-    if (rows) expTasteParts.push(`<p class="typ-label"><span class="typ">${legal ? 'Official rules' : 'Typical, not a rule'}</span></p><dl class="cu">${rows}</dl>`);
+    if (rows) expTasteParts.push(`<p class="typ-label"><span class="typ ${legal ? 'typ-official' : 'typ-general'}">${legal ? 'Official rules' : 'Typical, not a rule'}</span></p><dl class="cu">${rows}</dl>`);
   }
   if (!cu?.taste && sd?.summary) expTasteParts.push(`<p>${esc(sd.summary)}</p>${srcList([{ ...sd.source, tier: 'official' }])}`);
   let hasSommTaste = false;
@@ -776,13 +774,12 @@ export async function regionSheet(id, meta) {
   const cuBegServe = cu ? [cu.temp?.text && !cu.temp.na ? cuRow('Serve at', cu.temp) : '', cu.glass?.text && !cu.glass.na ? cuRow('Glass', cu.glass) : ''].filter(Boolean).join('') : '';
   const genServe = generalServeRows(r, sd);
   const begServing = cuBegServe ? `<dl class="cu">${cuBegServe}</dl>`
-    : (cu?.temp?.na || cu?.glass?.na) ? `<p class="note gap-honest">Not available — ${esc((cu.temp?.na || cu.glass.na).replace(/^Not available\s*[:—–-]\s*/i, ''))}</p>`
-    : (!cu && genServe) ? `<p class="typ-label"><span class="typ">General guide</span> By wine colour, not specific to this area. Fill the glass to about a third and hold it by the foot.</p>${genServe}` : '';
+    : (!cu && genServe) ? `<p class="typ-label"><span class="typ typ-general">General guide</span> By wine colour, not specific to this area. Fill the glass to about a third and hold it by the foot.</p>${genServe}` : '';
   const expServingParts = [];
   if (cu && (cu.temp || cu.glass || cu.decant || cu.age)) {
     const rows = [cuRow('Serve at', cu.temp), cuRow('Glass', cu.glass), cuRow('Decanting', cu.decant), cuRow('Keeps for', cu.age, cu.age_src)].filter(Boolean).join('');
     if (rows) expServingParts.push(`<dl class="cu">${rows}</dl>`);
-  } else if (genServe) expServingParts.push(`<p class="typ-label"><span class="typ">General guide</span> By wine colour, not specific to this area.</p>${genServe}`);
+  } else if (genServe) expServingParts.push(`<p class="typ-label"><span class="typ typ-general">General guide</span> By wine colour, not specific to this area.</p>${genServe}`);
   if (sm?.service && (sm.service.windows?.length || sm.service.temp_c || sm.service.glass || sm.service.decant_minutes != null)) {
     const sv = sm.service, TIER = { entry: 'Entry level', village_regional: 'Village / regional', premier_grand_top: 'Premier, grand cru or top' };
     expServingParts.push(`<h3>Service (official specification)</h3><dl>${sv.temp_c ? `<dt>Serving temperature</dt><dd>${sv.temp_c[0]}–${sv.temp_c[1]} °C</dd>` : ''}
@@ -793,9 +790,8 @@ export async function regionSheet(id, meta) {
 
   // ---- Food pairings
   const begFood = cu?.food?.text && !cu.food.na
-    ? `<p class="typ-label"><span class="typ">${cu.food.general ? 'General food guide' : 'Typical, not a rule'}</span></p><p>${esc(cu.food.text)}</p><p class="cu-src">Source: ${srcMini(cu.food.src)}</p>`
-    : sd?.pairings?.length ? `<p class="typ-label"><span class="typ">Official</span> Food pairings named in the area’s official specification.</p><ul class="list">${sd.pairings.map(p => `<li>${esc(p.dish)}</li>`).join('')}</ul>${srcList([{ ...sd.source, tier: 'official' }])}`
-    : cu?.food?.na ? `<p class="note gap-honest">Not available — ${esc(cu.food.na.replace(/^Not available\s*[:—–-]\s*/i, ''))}${cu.food.src?.length ? ` <span class="cu-src">Checked: ${srcMini(cu.food.src)}</span>` : ''}</p>` : '';
+    ? `<p class="typ-label"><span class="typ typ-general">${cu.food.general ? 'General food guide' : 'Typical, not a rule'}</span></p><p>${esc(cu.food.text)}</p><p class="cu-src">Source: ${srcMini(cu.food.src)}</p>`
+    : sd?.pairings?.length ? `<p class="typ-label"><span class="typ typ-official">Official</span> Food pairings named in the area’s official specification.</p><ul class="list">${sd.pairings.map(p => `<li>${esc(p.dish)}</li>`).join('')}</ul>${srcList([{ ...sd.source, tier: 'official' }])}` : '';
   const expFoodParts = [];
   if (cu?.food) expFoodParts.push(`<dl class="cu">${cuRow('With food', cu.food)}</dl>`);
   if (sd?.pairings?.length) expFoodParts.push(`<h3>Food the specification names</h3><ul class="list">${sd.pairings.map(p => `<li>${esc(p.dish)}</li>`).join('')}</ul>${srcList([{ ...sd.source, tier: 'official' }])}`);
@@ -804,8 +800,8 @@ export async function regionSheet(id, meta) {
   // ---- Story and history
   const hiHTML = hi ? `<p>${esc(hi.text)}</p>${hi.key_dates ? `<ul class="list">${hi.key_dates.map(k => `<li><b>${k.year}</b> ${esc(k.event)}</li>`).join('')}</ul>` : ''}` : '';
   const hlHTML = hl ? `<p>${(hl.styles || []).map(esc).join('; ')}</p>${hl.note ? `<p class="note">${escN(hl.note)}</p>` : ''}` : '';
-  const otLinkFold = ot?.link ? `<details class="fold"${!hi ? ' open' : ''}><summary>The place and its story${isOfficial(ot.link) ? ' (official text)' : ''}</summary>${officialText(ot.link)}</details>` : '';
-  const begStory = [hiHTML + (hi ? srcList(hi.sources) : ''), hlHTML, otLinkFold].filter(Boolean).join('');
+  const begOtLink = (!hi && ot?.link?.text) ? ot.link.text.split(/\n\n+/).map(x => `<p>${esc(x)}</p>`).join('') : '';
+  const begStory = [hiHTML + (hi ? srcList(hi.sources) : ''), hlHTML, begOtLink].filter(Boolean).join('');
   const expStoryParts = [];
   if (cu && (cu.area || cu.oldvines)) expStoryParts.push(`<dl class="cu">${cuRow('The area', cu.area)}${cuRow('Old vines', cu.oldvines)}</dl>`);
   if (hiHTML) expStoryParts.push(`<h3>History</h3>${hiHTML}${hi.expert_note ? `<p class="note">${escN(hi.expert_note)}</p>` : ''}${srcList(hi.sources)}`);
@@ -887,7 +883,7 @@ export async function regionSheet(id, meta) {
     sec('Sources', expSources),
   ].join('');
 
-  return `<div class="sheet-tpl" data-page-kind="${kind}">
+  return `<div class="sheet-tpl" data-page-kind="${kind}" data-level="${esc(levelLabel(cl, r.country))}">
     <h1>${esc(name)}</h1>
     <p class="sub">${r.name.translit && localAlt(r.name.local, r.country) ? esc(r.name.local) + " · " : r.name.en && !sameName(r.name.en, name) ? esc(r.name.en) + ' · ' : ''}${esc(levelLabel(cl, r.country))} · <a class="link" href="#/c/${esc(r.country)}">${esc(c?.name || r.country)}</a>
       ${r.name.alt?.length ? '<br>Also: ' + r.name.alt.map(esc).join(', ') : ''}</p>
@@ -1119,15 +1115,18 @@ export async function grapeSheet(id) {
   const pronHTML = (gg?.say && !gg.say.na && (gg.say.easy || gg.say.ipa))
     ? `<p><b>${esc(gg.say.text)}</b>${gg.say.easy ? ` “${esc(gg.say.easy)}”` : ''}${gg.say.ipa ? ` <span class="ipa">${esc(gg.say.ipa)}</span>` : ''}<br><span class="cu-src">Source: ${srcMini(gg.say.src)}</span></p>`
     : '';
-  const begPronHTML = pronHTML || (gg?.say?.na ? `<p class="note gap-honest">Not available — ${esc(gg.say.na)}${gg.say.src?.length ? ` <span class="cu-src">Checked: ${srcMini(gg.say.src)}</span>` : ''}</p>` : '');
+  const begPronHTML = pronHTML;
   const expPronHTML = pronHTML
     || (gg?.say?.na ? `<p class="note na">Not available: ${esc(gg.say.na)}${gg.say.src?.length ? ` <span class="cu-src">Source: ${srcMini(gg.say.src)}</span>` : ''}</p>`
     : '<p class="note na">Not available: no sourced pronunciation has been added for this grape yet.</p>');
-  const tasteHTML = gg?.taste?.text ? `<p class="typ-label"><span class="typ">Typical, not a rule</span> What wine bodies say is usual; place, producer and vintage change it.</p><p>${esc(gg.taste.text)}</p><p class="cu-src">Source: ${srcMini(gg.taste.src)}</p>` : (gg?.taste?.na ? `<p class="note gap-honest">Not available — ${esc(gg.taste.na)}${gg.taste.src?.length ? ` <span class="cu-src">Checked: ${srcMini(gg.taste.src)}</span>` : ''}</p>` : '');
-  const servingHTML = gg?.serving?.text ? `<p class="typ-label"><span class="typ">Typical, not a rule</span></p><p>${esc(gg.serving.text)}</p><p class="cu-src">Source: ${srcMini(gg.serving.src)}</p>` : '';
-  const begServingHTML = servingHTML || (gg?.serving?.na ? `<p class="note gap-honest">Not available — ${esc(gg.serving.na.replace(/^Not available\s*[:—–-]\s*/i, ''))}${gg.serving.src?.length ? ` <span class="cu-src">Checked: ${srcMini(gg.serving.src)}</span>` : ''}</p>` : '');
-  const foodHTML = gg?.food?.text ? `<p class="typ-label"><span class="typ">Typical, not a rule</span></p><p>${esc(gg.food.text)}</p><p class="cu-src">Source: ${srcMini(gg.food.src)}</p>` : '';
-  const begFoodHTML = foodHTML || (gg?.food?.na ? `<p class="note gap-honest">Not available — ${esc(gg.food.na)}${gg.food.src?.length ? ` <span class="cu-src">Checked: ${srcMini(gg.food.src)}</span>` : ''}</p>` : '');
+  const begTasteHTML = gg?.taste?.text ? `<p class="typ-label"><span class="typ typ-general">Typical, not a rule</span> What wine bodies say is usual; place, producer and vintage change it.</p><p>${esc(gg.taste.text)}</p><p class="cu-src">Source: ${srcMini(gg.taste.src)}</p>` : '';
+  const expTasteHTML = begTasteHTML || (gg?.taste?.na ? `<p class="note na">Not available: ${esc(gg.taste.na)}${gg.taste.src?.length ? ` <span class="cu-src">Source: ${srcMini(gg.taste.src)}</span>` : ''}</p>` : '');
+  const servingHTML = gg?.serving?.text ? `<p class="typ-label"><span class="typ typ-general">Typical, not a rule</span></p><p>${esc(gg.serving.text)}</p><p class="cu-src">Source: ${srcMini(gg.serving.src)}</p>` : '';
+  const begServingHTML = servingHTML;
+  const expServingHTML = servingHTML || (gg?.serving?.na ? `<p class="note na">Not available: ${esc(gg.serving.na.replace(/^Not available\s*[:—–-]\s*/i, ''))}${gg.serving.src?.length ? ` <span class="cu-src">Source: ${srcMini(gg.serving.src)}</span>` : ''}</p>` : '');
+  const foodHTML = gg?.food?.text ? `<p class="typ-label"><span class="typ typ-general">Typical, not a rule</span></p><p>${esc(gg.food.text)}</p><p class="cu-src">Source: ${srcMini(gg.food.src)}</p>` : '';
+  const begFoodHTML = foodHTML;
+  const expFoodHTML = foodHTML || (gg?.food?.na ? `<p class="note na">Not available: ${esc(gg.food.na)}${gg.food.src?.length ? ` <span class="cu-src">Source: ${srcMini(gg.food.src)}</span>` : ''}</p>` : '');
   const begStory = gg?.history?.text ? `<p>${esc(gg.history.text)}</p><p class="cu-src">Source: ${srcMini(gg.history.src)}</p>` : '';
   const expStory = (gg?.history?.text || gg?.about?.text)
     ? [gg.history?.text ? `<p>${esc(gg.history.text)}</p><p class="cu-src">Source: ${srcMini(gg.history.src)}</p>` : '',
@@ -1146,7 +1145,7 @@ export async function grapeSheet(id) {
   const begBody = [
     sec('At a glance', begGlanceRows ? `<dl>${begGlanceRows}</dl>` : ''),
     sec('Pronunciation', begPronHTML),
-    sec('Taste', tasteHTML),
+    sec('Taste', begTasteHTML),
     sec('Serving', begServingHTML),
     sec('Food pairings', begFoodHTML),
     sec('Story and history', begStory),
@@ -1156,9 +1155,9 @@ export async function grapeSheet(id) {
   const expBody = [
     sec('At a glance', `<dl>${expGlanceRows}</dl>`),
     sec('Pronunciation', expPronHTML),
-    sec('Taste', tasteHTML || '<p class="note na">Not available: no tasting description from an official wine body has been added for this variety yet.</p>'),
-    sec('Serving', begServingHTML || '<p class="note na">Not available: no variety-specific serving guide from an official wine body has been added yet; the region pages where this grape is grown may have one.</p>'),
-    sec('Food pairings', foodHTML || begFoodHTML || '<p class="note na">Not available: no food pairing guide from an official wine body has been added for this variety yet.</p>'),
+    sec('Taste', expTasteHTML || '<p class="note na">Not available: no tasting description from an official wine body has been added for this variety yet.</p>'),
+    sec('Serving', expServingHTML || '<p class="note na">Not available: no variety-specific serving guide from an official wine body has been added yet; the region pages where this grape is grown may have one.</p>'),
+    sec('Food pairings', expFoodHTML || '<p class="note na">Not available: no food pairing guide from an official wine body has been added for this variety yet.</p>'),
     sec('Story and history', expStory),
     sec('Where it is planted', plantedHTML || '<p class="note na">Not available: this variety does not appear in the vineyard planting statistics loaded so far (USDA NASS California, INV Argentina) or in curated main-grape guidance.</p>'),
     sec('If you like this', (tryHTML + famHTML) || '<p class="note na">Not available: no grape family group or curated regional suggestions are recorded for this variety.</p>'),
@@ -1213,12 +1212,12 @@ function legendBase(layers, meta, id) {
   if (layers.slope) return '<b>Slope</b>' + SLOPE_STOPS.map(([d, c]) => `<div class="row" style="white-space:nowrap"><i style="background:rgb(${c})"></i>${d}°+</div>`).join('');
   if (layers.aspect) return '<b>Aspect (facing)</b>' + Object.entries(ASPECT_COLS).map(([k, c]) => `<div class="row"><i style="background:rgb(${c})"></i>${k}</div>`).join('') +
     '<div class="row"><i style="background:rgb(200,200,200)"></i>flat (&lt;2°)</div>';
-  if (layers.vineyards && meta.files.vineyards) return `<div class="row">${VY_SWATCH}Vineyards (OpenStreetMap)</div><div class="row"><i style="background:#f2c862"></i>Appellation boundary</div>`;
-  return '<div class="row"><i style="background:#f2c862"></i>Appellation boundary</div>';
+  if (layers.vineyards && meta.files.vineyards) return `<div class="row">${VY_SWATCH}Vineyards (OpenStreetMap)</div><div class="row"><i style="background:#f4f1ec;border:1px solid rgba(0,0,0,.35)"></i>Appellation boundary</div>`;
+  return '<div class="row"><i style="background:#f4f1ec;border:1px solid rgba(0,0,0,.35)"></i>Appellation boundary</div>';
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-212';
+export const APP_VERSION = 'ta-v10-213';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

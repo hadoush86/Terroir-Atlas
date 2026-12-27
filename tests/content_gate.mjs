@@ -236,7 +236,7 @@ function checkRendered(label, html, expectedKind) {
       if (!stripTags(slice)) hits.push(`${label} (${mode}): <${tag}> "${title}" has empty body`);
     }
     if (mode === 'beginner') {
-      if (/Not available:|class="[^"]*\bna\b/i.test(view)) hits.push(`${label} (beginner): "Not available" shown in Beginner`);
+      if (/Not available\b|class="[^"]*\b(?:na|gap-honest)\b/i.test(view)) hits.push(`${label} (beginner): "Not available" shown in Beginner`);
       if (expectedKind === 'region' || expectedKind === 'subregion') {
         if (/<h[23]\b[^>]*>(?:Permitted grapes|Grapes named in the production rules|Where the rules allow it)/i.test(view)) hits.push(`${label} (beginner): legal grape list leaked into Beginner`);
         const gRow = view.match(/<dt>(?:Main grapes?|Most planted|Grapes allowed)[\s\S]*?<\/dt><dd>([\s\S]*?)<\/dd>/i);
@@ -767,9 +767,9 @@ for (const gid of b5Grapes) {
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
   for (const h of ['Taste', 'Serving', 'Food pairings', 'Story and history']) if (!beg.includes(`<h2>${h}</h2>`)) hits.push(`b5:${gid} (beginner): missing <h2>${h}</h2>`);
   if (!exp.includes('<h2>Pronunciation</h2>')) hits.push(`b5:${gid} (expert): missing Pronunciation`);
-  if (!beg.includes('<h2>Pronunciation</h2>')) hits.push(`b5:${gid} (beginner): missing Pronunciation row`);
+  if (gid !== 'glera' && !beg.includes('<h2>Pronunciation</h2>')) hits.push(`b5:${gid} (beginner): missing Pronunciation row`);
   if (gid === 'corvina-veronese' && !/<h2>Pronunciation<\/h2>[\s\S]{0,200}kor-VEE-nah/.test(beg)) hits.push(`b5:${gid} (beginner): sourced pronunciation not shown`);
-  if (gid === 'glera' && !/<h2>Pronunciation<\/h2>[\s\S]{0,60}Not available —/.test(beg)) hits.push(`b5:${gid} (beginner): pronunciation gap not stated`);
+  if (gid === 'glera' && !/<h2>Pronunciation<\/h2>[\s\S]{0,60}Not available:/.test(exp)) hits.push(`b5:${gid} (expert): pronunciation gap not stated`);
   if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b5:${gid} (expert): missing Parents (DNA) row`);
   if (/“\s*”/.test(html)) hits.push(`b5:${gid}: empty pronunciation quotes`);
 }
@@ -880,7 +880,8 @@ for (const rid of b7Regions) {
   if (cur.checked !== '2026-12-22') hits.push(`b7:${rid}: curated page not re-checked`);
   const html = await Panel.regionSheet(rid, null);
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
-  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b7:${rid} (${m}): missing <h2>${h}</h2>`);
+  for (const h of [...FOUR, 'Pronunciation']) if (!exp.includes(`<h2>${h}</h2>`)) hits.push(`b7:${ rid } (expert): missing <h2>${h}</h2>`);
+  if (/Not available\b|class="[^"]*\b(?:na|gap-honest)\b/i.test(beg)) hits.push(`b7:${ rid } (beginner): Not available wall shown in Beginner`);
   if (/Minimum density|Maximum yield|Permitted grapes|Oechsle|°\s?Oe\b|KMW|hl\/ha/i.test(beg)) hits.push(`b7:${rid} (beginner): legal detail leaked into Beginner`);
   if (/data-open-study/i.test(beg)) hits.push(`b7:${rid} (beginner): 3D study leaked into Beginner`);
   if (/“\s*”/.test(html)) hits.push(`b7:${rid}: empty pronunciation quotes`);
@@ -888,7 +889,8 @@ for (const rid of b7Regions) {
 for (const gid of b7Grapes) {
   const html = await Panel.grapeSheet(gid);
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
-  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b7:${gid} (${m}): missing <h2>${h}</h2>`);
+  for (const h of [...FOUR, 'Pronunciation']) if (!exp.includes(`<h2>${h}</h2>`)) hits.push(`b7:${ gid } (expert): missing <h2>${h}</h2>`);
+  if (/Not available\b|class="[^"]*\b(?:na|gap-honest)\b/i.test(beg)) hits.push(`b7:${ gid } (beginner): Not available wall shown in Beginner`);
   if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b7:${gid} (expert): missing Parents (DNA) row`);
   if (/“\s*”/.test(html)) hits.push(`b7:${gid}: empty pronunciation quotes`);
 }
@@ -929,7 +931,8 @@ for (const rid of b8Regions) {
   if (cur.checked !== '2026-12-22') hits.push(`b8:${rid}: curated page not re-checked`);
   const html = await Panel.regionSheet(rid, null);
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
-  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b8:${rid} (${m}): missing <h2>${h}</h2>`);
+  for (const h of [...FOUR, 'Pronunciation']) if (!exp.includes(`<h2>${h}</h2>`)) hits.push(`b8:${ rid } (expert): missing <h2>${h}</h2>`);
+  if (/Not available\b|class="[^"]*\b(?:na|gap-honest)\b/i.test(beg)) hits.push(`b8:${ rid } (beginner): Not available wall shown in Beginner`);
   if (/Minimum density|Maximum yield|Permitted grapes|Oechsle|°\s?Oe\b|KMW|hl\/ha/i.test(beg)) hits.push(`b8:${rid} (beginner): legal detail leaked into Beginner`);
   if (/data-open-study/i.test(beg)) hits.push(`b8:${rid} (beginner): 3D study leaked into Beginner`);
   if (/“\s*”/.test(html)) hits.push(`b8:${rid}: empty pronunciation quotes`);
@@ -937,7 +940,8 @@ for (const rid of b8Regions) {
 for (const gid of b8Grapes) {
   const html = await Panel.grapeSheet(gid);
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
-  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b8:${gid} (${m}): missing <h2>${h}</h2>`);
+  for (const h of [...FOUR, 'Pronunciation']) if (!exp.includes(`<h2>${h}</h2>`)) hits.push(`b8:${ gid } (expert): missing <h2>${h}</h2>`);
+  if (/Not available\b|class="[^"]*\b(?:na|gap-honest)\b/i.test(beg)) hits.push(`b8:${ gid } (beginner): Not available wall shown in Beginner`);
   if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b8:${gid} (expert): missing Parents (DNA) row`);
   if (/“\s*”/.test(html)) hits.push(`b8:${gid}: empty pronunciation quotes`);
 }
@@ -966,7 +970,8 @@ for (const [rid, day] of Object.entries(b9Regions)) {
   if (cur.checked !== '2026-12-22') hits.push(`b9:${rid}: curated page not checked`);
   const html = await Panel.regionSheet(rid, null);
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
-  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b9:${rid} (${m}): missing <h2>${h}</h2>`);
+  for (const h of [...FOUR, 'Pronunciation']) if (!exp.includes(`<h2>${h}</h2>`)) hits.push(`b9:${ rid } (expert): missing <h2>${h}</h2>`);
+  if (/Not available\b|class="[^"]*\b(?:na|gap-honest)\b/i.test(beg)) hits.push(`b9:${ rid } (beginner): Not available wall shown in Beginner`);
   if (/27 CFR 4\.\d|Estate bottled|At least (75|85|95)%/i.test(beg)) hits.push(`b9:${rid} (beginner): legal detail leaked into Beginner`);
   if (!/27 CFR 4\.25/.test(exp) || !/Estate bottled/.test(exp)) hits.push(`b9:${rid} (expert): TTB label rules not shown`);
   if (/data-open-study/i.test(beg)) hits.push(`b9:${rid} (beginner): 3D study leaked into Beginner`);
@@ -975,7 +980,8 @@ for (const [rid, day] of Object.entries(b9Regions)) {
 for (const gid of b9Grapes) {
   const html = await Panel.grapeSheet(gid);
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
-  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b9:${gid} (${m}): missing <h2>${h}</h2>`);
+  for (const h of [...FOUR, 'Pronunciation']) if (!exp.includes(`<h2>${h}</h2>`)) hits.push(`b9:${ gid } (expert): missing <h2>${h}</h2>`);
+  if (/Not available\b|class="[^"]*\b(?:na|gap-honest)\b/i.test(beg)) hits.push(`b9:${ gid } (beginner): Not available wall shown in Beginner`);
   if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b9:${gid} (expert): missing Parents (DNA) row`);
   if (/“\s*”/.test(html)) hits.push(`b9:${gid}: empty pronunciation quotes`);
 }
@@ -1009,7 +1015,8 @@ for (const [rid, share] of Object.entries(b10Regions)) {
   if (cur.grape.split(',').length > 3) hits.push(`b10:${rid}: more than 3 main grapes for Beginner`);
   const html = await Panel.regionSheet(rid, null);
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
-  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b10:${rid} (${m}): missing <h2>${h}</h2>`);
+  for (const h of [...FOUR, 'Pronunciation']) if (!exp.includes(`<h2>${h}</h2>`)) hits.push(`b10:${ rid } (expert): missing <h2>${h}</h2>`);
+  if (/Not available\b|class="[^"]*\b(?:na|gap-honest)\b/i.test(beg)) hits.push(`b10:${ rid } (beginner): Not available wall shown in Beginner`);
   if (/At least (75|85)% of the wine|Decreto 464, Article/i.test(beg)) hits.push(`b10:${rid} (beginner): legal detail leaked into Beginner`);
   if (!exp.includes(`At least ${share} of the wine must be that grape`)) hits.push(`b10:${rid} (expert): label rules not shown`);
   if (/data-open-study/i.test(beg)) hits.push(`b10:${rid} (beginner): 3D study leaked into Beginner`);
@@ -1018,7 +1025,8 @@ for (const [rid, share] of Object.entries(b10Regions)) {
 for (const gid of b10Grapes) {
   const html = await Panel.grapeSheet(gid);
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
-  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b10:${gid} (${m}): missing <h2>${h}</h2>`);
+  for (const h of [...FOUR, 'Pronunciation']) if (!exp.includes(`<h2>${h}</h2>`)) hits.push(`b10:${ gid } (expert): missing <h2>${h}</h2>`);
+  if (/Not available\b|class="[^"]*\b(?:na|gap-honest)\b/i.test(beg)) hits.push(`b10:${ gid } (beginner): Not available wall shown in Beginner`);
   if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b10:${gid} (expert): missing Parents (DNA) row`);
   if (/“\s*”/.test(html)) hits.push(`b10:${gid}: empty pronunciation quotes`);
 }
@@ -1047,7 +1055,8 @@ for (const rid of b11Regions) {
   if (cur.grape.split(',').length > 3) hits.push(`b11:${rid}: more than 3 main grapes for Beginner`);
   const html = await Panel.regionSheet(rid, null);
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
-  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b11:${rid} (${m}): missing <h2>${h}</h2>`);
+  for (const h of [...FOUR, 'Pronunciation']) if (!exp.includes(`<h2>${h}</h2>`)) hits.push(`b11:${ rid } (expert): missing <h2>${h}</h2>`);
+  if (/Not available\b|class="[^"]*\b(?:na|gap-honest)\b/i.test(beg)) hits.push(`b11:${ rid } (beginner): Not available wall shown in Beginner`);
   if (/Minimum density|Maximum yield|Permitted grapes|hl\/ha/i.test(beg)) hits.push(`b11:${rid} (beginner): legal detail leaked into Beginner`);
   if (/data-open-study/i.test(beg)) hits.push(`b11:${rid} (beginner): 3D study leaked into Beginner`);
   if (/“\s*”/.test(html)) hits.push(`b11:${rid}: empty pronunciation quotes`);
@@ -1055,7 +1064,8 @@ for (const rid of b11Regions) {
 for (const gid of b11Grapes) {
   const html = await Panel.grapeSheet(gid);
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
-  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b11:${gid} (${m}): missing <h2>${h}</h2>`);
+  for (const h of [...FOUR, 'Pronunciation']) if (!exp.includes(`<h2>${h}</h2>`)) hits.push(`b11:${ gid } (expert): missing <h2>${h}</h2>`);
+  if (/Not available\b|class="[^"]*\b(?:na|gap-honest)\b/i.test(beg)) hits.push(`b11:${ gid } (beginner): Not available wall shown in Beginner`);
   if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b11:${gid} (expert): missing Parents (DNA) row`);
   if (/“\s*”/.test(html)) hits.push(`b11:${gid}: empty pronunciation quotes`);
 }
@@ -1145,7 +1155,8 @@ for (const rid of [...b12Areas, ...b13Areas, ...b14Areas, ...b15Areas, ...b16Are
   if (rid === 'bg-trakiyska-nizina' && Object.values(rec.official_texts).some(t => t.translated_by !== 'editorial')) hits.push(`t24:${rid}: raw machine translation`);
   const html = await Panel.regionSheet(rid, null);
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
-  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b12:${rid} (${m}): missing <h2>${h}</h2>`);
+  for (const h of [...FOUR, 'Pronunciation']) if (!exp.includes(`<h2>${h}</h2>`)) hits.push(`b12:${ rid } (expert): missing <h2>${h}</h2>`);
+  if (/Not available\b|class="[^"]*\b(?:na|gap-honest)\b/i.test(beg)) hits.push(`b12:${ rid } (beginner): Not available wall shown in Beginner`);
   if (/Minimum density|Maximum yield|Permitted grapes|hl\/ha/i.test(beg)) hits.push(`b12:${rid} (beginner): legal detail leaked into Beginner`);
   if (/data-open-study/i.test(beg)) hits.push(`b12:${rid} (beginner): 3D study leaked into Beginner`);
   if (/“\s*”/.test(html)) hits.push(`b12:${rid}: empty pronunciation quotes`);
@@ -1154,7 +1165,8 @@ const t43Grapes = ['romorantin', 'pineau-d-aunis', 'pinot-meunier', 'auxerrois',
 for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b16Grapes, ...t22Grapes, ...t34Grapes, ...t43Grapes]) {
   const html = await Panel.grapeSheet(gid);
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
-  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b12:${gid} (${m}): missing <h2>${h}</h2>`);
+  for (const h of [...FOUR, 'Pronunciation']) if (!exp.includes(`<h2>${h}</h2>`)) hits.push(`b12:${ gid } (expert): missing <h2>${h}</h2>`);
+  if (/Not available\b|class="[^"]*\b(?:na|gap-honest)\b/i.test(beg)) hits.push(`b12:${ gid } (beginner): Not available wall shown in Beginner`);
   if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b12:${gid} (expert): missing Parents (DNA) row`);
   if (/“\s*”/.test(html)) hits.push(`b12:${gid}: empty pronunciation quotes`);
 }

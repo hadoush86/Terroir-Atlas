@@ -162,7 +162,7 @@ export function border(tile, geom, kind) {
   grp.userData.generalised = frag;
   if (kind === 'main') {
     grp.add(lineLayer(pos, 0x0d0905, 5, 0.55, 11));          // dark casing: reads on bright and dark ground
-    grp.add(lineLayer(pos, 0xf4cd76, 2.4, 1, 12));           // champagne-gold core
+    grp.add(lineLayer(pos, 0xf4f1ec, 2.4, 1, 12));           // crisp ivory core
   } else if (kind === 'kid') {
     grp.add(lineLayer(pos, 0x0c0a08, 3.4, 0.4, 8));
     grp.add(lineLayer(pos, 0xfffaf0, 1.6, 0.92, 9));
