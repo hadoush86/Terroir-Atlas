@@ -46,12 +46,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -207,5 +204,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Val di Cornia Rosso (also Rosso della Val di Cornia) is a coastal Tuscan red-wine DOCG across Livorno and Pisa provinces (EU PDO-IT-A1262). Built on at least 40% Sangiovese with Cabernet Sauvignon and Merlot, it includes an 18-month wood-aged Riserva.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Italian DOCG registered on EU eAmbrosia (PDO-IT-A1262)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Val di Cornia Rosso (PDO-IT-A1262, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
