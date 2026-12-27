@@ -35,9 +35,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -176,5 +175,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Pago Florentino is a red-only single-estate Vino de Pago PDO in Malagón, Ciudad Real, Castilla-La Mancha (EU PDO-ES-A0057). Stony hillside soils yield estate-aged dry reds from Cencibel (Tempranillo), Syrah and Petit Verdot.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Spanish Vino de Pago registered on EU eAmbrosia (PDO-ES-A0057)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Pago Florentino (PDO-ES-A0057, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -43,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -197,5 +194,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Lagos is a western Algarve DOC along the sunny southern coast of Portugal (EU PDO-PT-A1454). Warm maritime slopes yield soft, ripe Castelão, Negra Mole and Touriga Nacional reds alongside aromatic Arinto and Síria dry whites.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Portuguese DOC registered on EU eAmbrosia (PDO-PT-A1454)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Lagos (PDO-PT-A1454, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

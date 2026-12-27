@@ -43,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -207,5 +204,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Tavira is an eastern Algarve DOC bordering the Guadiana coastal plains in southern Portugal (EU PDO-PT-A1449). Sun-drenched slopes yield ripe Castelão, Aragonez, Syrah and Touriga Nacional reds alongside fresh Arinto, Síria and Manteúdo whites.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Portuguese DOC registered on EU eAmbrosia (PDO-PT-A1449)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Tavira (PDO-PT-A1449, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
