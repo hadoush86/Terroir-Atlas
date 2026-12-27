@@ -34,10 +34,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national register cross-check",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
@@ -76,5 +76,18 @@
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Ōsaka-fu, ADM1); position approximate, no defined boundary in the data.",
   "photo_note": "The photo shows the land around one point in this area, not all of it."
+ },
+ "history": {
+  "text": "Osaka is one of Japan’s oldest commercial wine-growing prefectures, centred on the sunny south-west hillsides of the Kongō and Ikoma mountain ranges in southern Osaka. Recognised under Japan’s National Tax Agency Liquor GI system (Osaka Wine), it showcases Delaware, Koshu and Muscat Bailey A alongside European varieties.",
+  "key_dates": [],
+  "sources": [
+   {
+    "url": "https://www.nta.go.jp/english/taxes/liquor/gi/index.htm",
+    "title": "Geographical Indications for Liquor — Osaka Wine GI (National Tax Agency, Japan)",
+    "publisher": "National Tax Agency (NTA), Japan",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

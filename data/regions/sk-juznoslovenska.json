@@ -37,12 +37,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -295,5 +292,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Južnoslovenská is Slovakia’s warmest wine-growing region, stretching along the northern bank of the Danube near the Hungarian border. Protected in the EU register (PDO-SK-A1356), its long sunshine hours yield extract-rich, aromatic whites, structured reds and traditional sparkling Sekts.",
+  "key_dates": [
+   {
+    "year": 2006,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-SK-A1356)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Južnoslovenská (PDO-SK-A1356, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

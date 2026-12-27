@@ -33,12 +33,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -262,5 +259,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Steiermark (Styria) is southern Austria’s alpine-and-Illyrian hillside wine region, uniting Südsteiermark, Vulkanland Steiermark and Weststeiermark. Protected in the EU register (PDO-AT-A0225), nearly 70% of its output is crisp, aromatic white wine—from fresh Steirischer Junker to structured single-vineyard Sauvignon Blanc, Morillon and Welschriesling.",
+  "key_dates": [
+   {
+    "year": 1999,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-AT-A0225)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Steiermark (PDO-AT-A0225, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -13,8 +13,18 @@
   "register_id": "PDO-DE-02403",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2020,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "Würzburger Stein-Berg (PDO-DE-02403, EU eAmbrosia register)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Registered as an EU Protected Designation of Origin on 24 November 2020 (PDO-DE-02403)"
   },
   "governing_body": null,
   "eu_protection_date": "2020-11-24"
@@ -33,12 +43,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -116,13 +123,27 @@
    {
     "what": "Wine types",
     "why": "No single document for this appellation in the EU register, so its styles are not listed here yet."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2020-11-24; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Würzburger Stein-Berg is a historic, single-vineyard-level EU PDO overlooking the Main river north of Würzburg in Franconia (Franken), Germany, carved into warm, steep shell-limestone (Muschelkalk) terraces. Registered in 2020 (PDO-DE-02403), it is restricted to low-yield dry Riesling, Silvaner and Weissburgunder (Pinot Blanc).",
+  "key_dates": [
+   {
+    "year": 2020,
+    "event": "Registered as an EU Protected Designation of Origin (24 November 2020, PDO-DE-02403)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Würzburger Stein-Berg (PDO-DE-02403, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

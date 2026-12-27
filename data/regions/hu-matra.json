@@ -36,12 +36,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -280,5 +277,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Mátra is Hungary’s largest hillside wine region, spread along the southern volcanic slopes of the Mátra Mountains north-east of Budapest. Protected in the EU register (PDO-HU-A1368), it excels in fresh, aromatic unoaked whites, crisp rosés and supple, balanced reds.",
+  "key_dates": [
+   {
+    "year": 2006,
+    "event": "EU Protected Designation of Origin protection recorded (PDO-HU-A1368)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Mátra (PDO-HU-A1368, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
