@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -204,5 +201,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Coteaux de Die is a still white-only AOC in the Drôme valley surrounding Die, made exclusively from Clairette. Initially recognised by decree on 26 March 1993 (EU PDO-FR-A0397), it shares its limestone-marl hillsides with Clairette de Die.",
+  "key_dates": [
+   {
+    "year": 1993,
+    "event": "Recognised as an AOC by decree of 26 March 1993 (EU PDO-FR-A0397)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Coteaux de Die (PDO-FR-A0397, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

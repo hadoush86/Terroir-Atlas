@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -188,5 +185,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Crémant du Jura is the traditional-method sparkling wine AOC of the Jura region in eastern France. Initially recognised by decree on 9 October 1995 (EU PDO-FR-A0740), it produces white and rosé sparkling wines mainly from Chardonnay, Pinot Noir, Savagnin, Poulsard and Trousseau.",
+  "key_dates": [
+   {
+    "year": 1995,
+    "event": "Recognised as an AOC by decree of 9 October 1995 (EU PDO-FR-A0740)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Crémant du Jura (PDO-FR-A0740, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

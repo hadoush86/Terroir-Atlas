@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A1165",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2013,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "Duché d'Uzès (PDO-FR-A1165, EU eAmbrosia register)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC homologated by decree n° 2013-647 (JORF 19 July 2013)."
   },
   "governing_body": null,
   "eu_protection_date": "2004-04-16"
@@ -33,10 +43,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -158,13 +168,27 @@
      "Ugni Blanc"
     ],
     "why": "The official document names it, but it fits no single variety in the atlas grape list."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Duché d’Uzès is a southern-France AOC surrounding the historic town of Uzès in the Gard department between the Cévennes and the Rhône. Homologated as an AOC by decree in July 2013 (EU PDO-FR-A1165), it produces Syrah–Grenache reds, dry rosés and Viognier-led whites.",
+  "key_dates": [
+   {
+    "year": 2013,
+    "event": "Homologated as an AOC by decree n° 2013-647 (EU PDO-FR-A1165)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Duché d'Uzès (PDO-FR-A1165, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

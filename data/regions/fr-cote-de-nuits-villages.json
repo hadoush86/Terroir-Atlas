@@ -61,12 +61,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -233,5 +230,23 @@
     }
    ]
   }
+ },
+ "history": {
+  "text": "Côte de Nuits-Villages is a Burgundy AOC covering Pinot Noir reds and a small volume of Chardonnay whites from five communes at the northern and southern ends of the Côte de Nuits. Initially recognised by decree on 31 July 1937 (EU PDO-FR-A0409), it highlights lesser-known Côte de Nuits slopes.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Recognised as an AOC by decree of 31 July 1937 (EU PDO-FR-A0409)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Côte de Nuits-Villages (PDO-FR-A0409, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

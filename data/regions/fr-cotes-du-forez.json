@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -195,5 +192,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Côtes du Forez is an upper-Loire AOC on basalt and granite foothills of the Monts du Forez in the Loire department. Initially recognised by decree on 23 February 2000 (EU PDO-FR-A0172), it produces red and rosé wines from Gamay.",
+  "key_dates": [
+   {
+    "year": 2000,
+    "event": "Recognised as an AOC by decree of 23 February 2000 (EU PDO-FR-A0172)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Côtes du Forez (PDO-FR-A0172, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

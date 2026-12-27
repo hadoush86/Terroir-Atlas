@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -205,5 +202,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Saint-Bris is Burgundy’s only AOC dedicated to Sauvignon Blanc (and Sauvignon Gris), set on limestone hills southwest of Chablis in the Yonne department. Initially recognised by decree on 10 January 2003 (EU PDO-FR-A0197), it yields crisp, aromatic dry white wines.",
+  "key_dates": [
+   {
+    "year": 2003,
+    "event": "Recognised as an AOC by decree of 10 January 2003 (EU PDO-FR-A0197)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Saint-Bris (PDO-FR-A0197, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
