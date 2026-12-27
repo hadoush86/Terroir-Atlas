@@ -7477,6 +7477,127 @@ C['fr-bellet'] = {
     'producers': NO_TIERS8('Bellet'),
 }
 
+# ---------------------------------------------------------------- Fifth list, Group 23 (27 Dec 2026): Italy 9
+import t5_italy5 as t5it5
+
+C['it-teroldego-rotaliano'] = {
+    'checked': '2026-12-27', 'wine': 'Teroldego Rotaliano (Trentino Alpine-valley red and rosé)', 'colour': 'Red and rosé', 'grape': 'Teroldego',
+    'say': [{'text': 'Teroldego Rotaliano', 'na': 'The checked MASAF / eAmbrosia Teroldego Rotaliano specifications give no pronunciation guide.', 'src': [t5it5.MASAF_TER]}],
+    'taste': {'text': 'Per the MASAF disciplinare: deep ruby red (Rubino) with intense dark-berry fruit, dry savoury palate, bright Alpine acidity and a subtle bitter-almond finish; plus dry cherry-tinted Kretzer rosé and structured Superiore Riserva.', 'src': [t5it5.MASAF_TER, t5it5.EU_TER]},
+    'style': {'text': 'Varietal Trentino red (Rubino, Superiore, Superiore Riserva) and traditional Kretzer rosé made exclusively from Teroldego.', 'src': [t5it5.MASAF_TER, t5it5.EU_TER]},
+    'grapes': {'text': '100% Teroldego.', 'src': [t5it5.MASAF_TER, t5it5.EU_TER]},
+    'levels': {'text': 'Teroldego Rotaliano DOC (DPR 18 February 1971; EU PDO-IT-A0749): covers Rosso/Rubino, Rosato/Kretzer, Superiore and Superiore Riserva (minimum 24 months ageing).', 'src': [t5it5.MASAF_TER, t5it5.EU_TER]},
+    'area': {'text': 'Alluvial gravel and limestone-silt fan of the Campo Rotaliano where the Noce meets the Adige across Mezzolombardo, Mezzocorona and Grumo (San Michele all’Adige), sheltered by steep Dolomite rock walls.', 'src': [t5it5.MASAF_TER, t5it5.EU_TER]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Teroldego Rotaliano wines'), 'age': NO_AGE9('Teroldego Rotaliano'),
+    'food': NA('Not available: the checked MASAF / eAmbrosia Teroldego Rotaliano specifications name no specific dish pairings.'), 'foods': ['meat', 'pork', 'cheese'],
+    'try': [{'id': 'it-alto-adige', 'why': 'Immediate northern Alpine neighbour known for Lagrein, a genetic relative of Teroldego'}, {'id': 'it-trentino', 'why': 'Surrounding provincial DOC covering Trentino reds and whites'}, {'id': 'it-valpolicella', 'why': 'Southern Alpine-foothill red appellation along the Adige corridor'}],
+    'producers': NO_TIERS8('Teroldego Rotaliano'),
+}
+C['it-boca'] = {
+    'checked': '2026-12-27', 'wine': 'Boca (Alto Piemonte volcanic Nebbiolo red)', 'colour': 'Red', 'grape': 'Nebbiolo, Vespolina, Uva Rara',
+    'say': [{'text': 'Boca', 'na': 'The checked MASAF / eAmbrosia Boca specifications give no pronunciation guide.', 'src': [t5it5.MASAF_BOC]}],
+    'taste': {'text': 'Per the MASAF disciplinare: garnet-edged ruby red with floral violet and pomegranate aromatics, dry, taut acidity, fine volcanic-mineral grip and long ageing capacity.', 'src': [t5it5.MASAF_BOC, t5it5.EU_BOC]},
+    'style': {'text': 'Age-worthy Alto Piemonte mountain-foothill red blending Nebbiolo (Spanna) with local Vespolina and Uva Rara.', 'src': [t5it5.MASAF_BOC, t5it5.EU_BOC]},
+    'grapes': {'text': 'Nebbiolo (locally Spanna, 70–90%) with Vespolina and/or Uva Rara (Bonarda Novarese, 10–30%).', 'src': [t5it5.MASAF_BOC, t5it5.EU_BOC]},
+    'levels': {'text': 'Boca DOC (DPR 18 July 1969; EU PDO-IT-A1074): max yield 56 hl/ha; requires minimum 34 months ageing (at least 18 months in wood), and Riserva minimum 46 months (at least 24 months in wood).', 'src': [t5it5.MASAF_BOC, t5it5.EU_BOC]},
+    'area': {'text': 'Hillside vineyards at 300–550 m on the left bank of the Sesia river in Boca and parts of Maggiora, Cavallirio, Prato Sesia and Grignasco (Novara), on acidic red volcanic porphyry soils.', 'src': [t5it5.MASAF_BOC, t5it5.EU_BOC]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Boca wines'), 'age': NO_AGE9('Boca'),
+    'food': NA('Not available: the checked MASAF / eAmbrosia Boca specifications name no specific dish pairings.'), 'foods': ['meat', 'pasta', 'cheese'],
+    'try': [{'id': 'it-bramaterra', 'why': 'Neighbouring Alto Piemonte volcanic porphyry Nebbiolo blend across the Sesia'}, {'id': 'it-gattinara', 'why': 'Alto Piemonte DOCG Nebbiolo on volcanic soils just across the Sesia river'}, {'id': 'it-ghemme', 'why': 'Adjacent Novara hills Nebbiolo–Vespolina DOCG on glacial moraine'}],
+    'producers': NO_TIERS8('Boca'),
+}
+C['it-bramaterra'] = {
+    'checked': '2026-12-27', 'wine': 'Bramaterra (Alto Piemonte volcanic Nebbiolo blend)', 'colour': 'Red', 'grape': 'Nebbiolo, Croatina, Vespolina',
+    'say': [{'text': 'Bramaterra', 'na': 'The checked MASAF / eAmbrosia Bramaterra specifications give no pronunciation guide.', 'src': [t5it5.MASAF_BRA]}],
+    'taste': {'text': 'Per the MASAF disciplinare: garnet-tinged ruby red with red-berry, spice and wild-herb aromas, dry, vibrant acidity and firm, savoury tannins built for cellar ageing.', 'src': [t5it5.MASAF_BRA, t5it5.EU_BRA]},
+    'style': {'text': 'Traditional Alto Piemonte red led by Nebbiolo (Spanna) softened by Croatina, Vespolina and Uva Rara.', 'src': [t5it5.MASAF_BRA, t5it5.EU_BRA]},
+    'grapes': {'text': 'Nebbiolo (Spanna, 50–80%), Croatina (up to 30%), and Uva Rara and/or Vespolina (up to 20%).', 'src': [t5it5.MASAF_BRA, t5it5.EU_BRA]},
+    'levels': {'text': 'Bramaterra DOC (DPR 9 April 1979; EU PDO-IT-A1075): max yield 52.5 hl/ha (47 hl/ha for Riserva/Vigna); minimum 22 months ageing (at least 18 in wood), Riserva 34 months (at least 24 in wood).', 'src': [t5it5.MASAF_BRA, t5it5.EU_BRA]},
+    'area': {'text': 'Seven hillside communes in Vercelli and Biella (Masserano, Brusnengo, Curino, Roasio, Villa del Bosco, Sostegno and Lozzolo) at 200–600 m, on acidic volcanic porphyry and marine sand soils.', 'src': [t5it5.MASAF_BRA, t5it5.EU_BRA]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Bramaterra wines'), 'age': NO_AGE9('Bramaterra'),
+    'food': NA('Not available: the checked MASAF / eAmbrosia Bramaterra specifications name no specific dish pairings.'), 'foods': ['meat', 'pasta', 'cheese'],
+    'try': [{'id': 'it-boca', 'why': 'Alto Piemonte porphyry-soil Nebbiolo neighbour across the Sesia river'}, {'id': 'it-lessona', 'why': 'Adjacent Biella marine-sand Nebbiolo DOC'}, {'id': 'it-gattinara', 'why': 'Neighbouring Vercelli volcanic Nebbiolo DOCG'}],
+    'producers': NO_TIERS8('Bramaterra'),
+}
+C['it-verduno-pelaverga'] = {
+    'checked': '2026-12-27', 'wine': 'Verduno Pelaverga (aromatic peppery Langhe red)', 'colour': 'Red', 'grape': 'Pelaverga Piccolo',
+    'say': [{'text': 'Verduno Pelaverga', 'na': 'The checked MASAF / eAmbrosia Verduno Pelaverga specifications give no pronunciation guide.', 'src': [t5it5.MASAF_VER]}],
+    'taste': {'text': 'Per the MASAF disciplinare: pale ruby to cherry red with unmistakable cracked white-pepper, strawberry and rose-petal spice, dry, light-to-medium bodied and briskly fresh.', 'src': [t5it5.MASAF_VER, t5it5.EU_VER]},
+    'style': {'text': 'Fragrant, lightly structured dry red made in a tiny Langhe enclave from rare indigenous Pelaverga Piccolo.', 'src': [t5it5.MASAF_VER, t5it5.EU_VER]},
+    'grapes': {'text': 'Pelaverga Piccolo (minimum 85%), with up to 15% other non-aromatic red grapes permitted in Piedmont.', 'src': [t5it5.MASAF_VER, t5it5.EU_VER]},
+    'levels': {'text': 'Verduno Pelaverga / Verduno DOC (DM 20 October 1995; EU PDO-IT-A1244): single dry red typology.', 'src': [t5it5.MASAF_VER, t5it5.EU_VER]},
+    'area': {'text': 'Commune of Verduno and adjacent parcels of La Morra and Roddi on the northern edge of the Barolo zone in Cuneo, on calcareous-marl Langhe hills.', 'src': [t5it5.MASAF_VER, t5it5.EU_VER]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Verduno Pelaverga wines'), 'age': NO_AGE9('Verduno Pelaverga'),
+    'food': NA('Not available: the checked MASAF / eAmbrosia Verduno Pelaverga specifications name no specific dish pairings.'), 'foods': ['poultry', 'pork', 'pasta'],
+    'try': [{'id': 'it-barolo', 'why': 'Overlapping Langhe DOCG sharing the commune of Verduno'}, {'id': 'it-dolcetto-d-alba', 'why': 'Everyday Langhe red for fresh, approachable contrast'}, {'id': 'it-ruche-di-castagnole-monferrato', 'why': 'Another highly aromatic, spice-driven Piedmont indigenous red'}],
+    'producers': NO_TIERS8('Verduno Pelaverga'),
+}
+C['it-carignano-del-sulcis'] = {
+    'checked': '2026-12-27', 'wine': 'Carignano del Sulcis (Sardinian coastal red, rosé and passito)', 'colour': 'Red, rosé and sweet red', 'grape': 'Carignano',
+    'say': [{'text': 'Carignano del Sulcis', 'na': 'The checked MASAF / eAmbrosia Carignano del Sulcis specifications give no pronunciation guide.', 'src': [t5it5.MASAF_CAR]}],
+    'taste': {'text': 'Per the MASAF disciplinare: deep ruby, warm Mediterranean reds with dark plum, myrtle and savoury saline depth; plus crisp coastal rosés, old-vine alberello Superiore and sweet Passito.', 'src': [t5it5.MASAF_CAR, t5it5.EU_CAR]},
+    'style': {'text': 'Sun-drenched south-western Sardinian reds (Rosso, Riserva, bush-trained Superiore), Rosato and Passito driven by Carignano.', 'src': [t5it5.MASAF_CAR, t5it5.EU_CAR]},
+    'grapes': {'text': 'Carignano (minimum 85%), with up to 15% other non-aromatic red varieties authorised in Sardinia.', 'src': [t5it5.MASAF_CAR, t5it5.EU_CAR]},
+    'levels': {'text': 'Carignano del Sulcis DOC (DPR 1 June 1977; EU PDO-IT-A1172): Rosso, Rosato, Novello, Riserva (≥2 years ageing, ≥6 months in bottle), Superiore (bush-trained alberello vines, max 7.5 t/ha, ≥2 years ageing) and Passito.', 'src': [t5it5.MASAF_CAR, t5it5.EU_CAR]},
+    'area': {'text': 'Historic Sulcis region of south-western Sardinia across 17 communes including Santadi and the island of Sant’Antioco, where coastal sands preserve ungrafted old vines over granite and volcanic bedrock.', 'src': [t5it5.MASAF_CAR, t5it5.EU_CAR]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Carignano del Sulcis wines'), 'age': NO_AGE9('Carignano del Sulcis'),
+    'food': NA('Not available: the checked MASAF / eAmbrosia Carignano del Sulcis specifications name no specific dish pairings.'), 'foods': ['meat', 'pork', 'cheese'],
+    'try': [{'id': 'it-cannonau-di-sardegna', 'why': 'Sardinia’s island-wide flagship red appellation made from Cannonau (Grenache)'}, {'id': 'es-priorat', 'why': 'Mediterranean slate-hill red where old-vine Cariñena (Carignano) plays a major role'}, {'id': 'fr-corbieres', 'why': 'Mediterranean Languedoc red blending Carignan with Grenache'}],
+    'producers': NO_TIERS8('Carignano del Sulcis'),
+}
+C['it-aglianico-del-taburno'] = {
+    'checked': '2026-12-27', 'wine': 'Aglianico del Taburno (Campania mountain Aglianico DOCG)', 'colour': 'Red and rosé', 'grape': 'Aglianico',
+    'say': [{'text': 'Aglianico del Taburno', 'na': 'The checked MASAF / eAmbrosia Aglianico del Taburno specifications give no pronunciation guide.', 'src': [t5it5.MASAF_AGL]}],
+    'taste': {'text': 'Per the MASAF disciplinare: deep ruby-to-garnet red with dark cherry, blackberry, smoke and firm, dry tannins supported by crisp mountain acidity; plus dry cherry-tinted Rosato.', 'src': [t5it5.MASAF_AGL, t5it5.EU_AGL]},
+    'style': {'text': 'Structured, long-lived southern Italian red (Rosso and Riserva) and dry rosé from high calcareous-volcanic slopes.', 'src': [t5it5.MASAF_AGL, t5it5.EU_AGL]},
+    'grapes': {'text': 'Aglianico (minimum 85%), with up to 15% other non-aromatic red grapes permitted in Benevento.', 'src': [t5it5.MASAF_AGL, t5it5.EU_AGL]},
+    'levels': {'text': 'Aglianico del Taburno DOCG (originally DOC DPR 29 October 1986; elevated to DOCG DM 21 September 2011; EU PDO-IT-A0277): max yield 63 hl/ha; Rosso aged ≥24 months, Riserva ≥36 months (at least 12 in wood and 6 in bottle).', 'src': [t5it5.MASAF_AGL, t5it5.EU_AGL]},
+    'area': {'text': 'South- and south-east-facing calcareous-marl and volcanic-ash slopes of the Monte Taburno massif in the province of Benevento (Campania).', 'src': [t5it5.MASAF_AGL, t5it5.EU_AGL]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Aglianico del Taburno wines'), 'age': NO_AGE9('Aglianico del Taburno'),
+    'food': NA('Not available: the checked MASAF / eAmbrosia Aglianico del Taburno specifications name no specific dish pairings.'), 'foods': ['meat', 'pasta', 'cheese'],
+    'try': [{'id': 'it-taurasi', 'why': 'Campania’s neighbouring Irpinia Aglianico DOCG across the Apennine hills'}, {'id': 'it-aglianico-del-vulture', 'why': 'Basilicata’s volcanic-slope Aglianico benchmark'}, {'id': 'it-falanghina-del-sannio', 'why': 'Overlapping Benevento white appellation from the same Taburno slopes'}],
+    'producers': NO_TIERS8('Aglianico del Taburno'),
+}
+C['it-cerasuolo-d-abruzzo'] = {
+    'checked': '2026-12-27', 'wine': 'Cerasuolo d’Abruzzo (dedicated Montepulciano cherry-red rosé)', 'colour': 'Rosé', 'grape': 'Montepulciano',
+    'say': [{'text': 'Cerasuolo d’Abruzzo', 'na': 'The checked MASAF / eAmbrosia Cerasuolo d’Abruzzo specifications give no pronunciation guide.', 'src': [t5it5.MASAF_CER]}],
+    'taste': {'text': 'Per the MASAF disciplinare: vivid cherry-pink to light-ruby dry rosé with red-cherry, wild-strawberry and floral aromatics, supple texture, refreshing acidity and a gentle almond-savoury finish.', 'src': [t5it5.MASAF_CER, t5it5.EU_CER]},
+    'style': {'text': 'Dedicated gastronomic rosé DOC made from brief skin contact on Montepulciano grapes between the Adriatic and the Apennines.', 'src': [t5it5.MASAF_CER, t5it5.EU_CER]},
+    'grapes': {'text': 'Montepulciano (minimum 85%), with up to 15% other non-aromatic red varieties authorised in Abruzzo.', 'src': [t5it5.MASAF_CER, t5it5.EU_CER]},
+    'levels': {'text': 'Cerasuolo d’Abruzzo DOC (autonomous DOC by DM 18 October 2010; EU PDO-IT-A0743): Rosato and Superiore, max yield 98 hl/ha.', 'src': [t5it5.MASAF_CER, t5it5.EU_CER]},
+    'area': {'text': 'Hilly coastal and inland corridor of Abruzzo across Chieti, L’Aquila, Pescara and Teramo, cooled by the Gran Sasso and Maiella massifs and Adriatic breezes.', 'src': [t5it5.MASAF_CER, t5it5.EU_CER]},
+    'temp': {'text': 'General guide for rosé wine: 8–10 °C, served chilled in a stemmed glass.', 'general': True, 'src': [BIVB_TEMP]}, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Cerasuolo d’Abruzzo wines'), 'age': NO_AGE9('Cerasuolo d’Abruzzo'),
+    'food': NA('Not available: the checked MASAF / eAmbrosia Cerasuolo d’Abruzzo specifications name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'pasta'],
+    'try': [{'id': 'it-montepulciano-d-abruzzo', 'why': 'The sibling Abruzzo red appellation sharing the same grape and territory'}, {'id': 'fr-tavel', 'why': 'Southern Rhône’s dedicated deeply coloured gastronomic rosé AOC'}, {'id': 'fr-cotes-de-provence', 'why': 'Paler Mediterranean rosé benchmark for stylistic contrast'}],
+    'producers': NO_TIERS8('Cerasuolo d’Abruzzo'),
+}
+C['it-castel-del-monte'] = {
+    'checked': '2026-12-27', 'wine': 'Castel del Monte (Puglia Murgia limestone red, rosé and white)', 'colour': 'Red, rosé and white', 'grape': 'Nero di Troia, Bombino Nero, Bombino Bianco',
+    'say': [{'text': 'Castel del Monte', 'na': 'The checked MASAF / eAmbrosia Castel del Monte specifications give no pronunciation guide.', 'src': [t5it5.MASAF_CDM]}],
+    'taste': {'text': 'Per the MASAF disciplinare: savoury, violet-and-dark-berry Nero di Troia reds with firm limestone structure, crisp Bombino Nero rosés, and fresh citrus-driven Bombino Bianco and Chardonnay whites.', 'src': [t5it5.MASAF_CDM, t5it5.EU_CDM]},
+    'style': {'text': 'Dry reds, rosés, still whites and sparkling whites from the elevated karst limestone Murgia plateau of northern Puglia.', 'src': [t5it5.MASAF_CDM, t5it5.EU_CDM]},
+    'grapes': {'text': 'Nero di Troia (Uva di Troia), Montepulciano, Aglianico and Bombino Nero for reds/rosés; Bombino Bianco, Pampanuto and Chardonnay for whites.', 'src': [t5it5.MASAF_CDM, t5it5.EU_CDM]},
+    'levels': {'text': 'Castel del Monte DOC (DPR 19 May 1971; EU PDO-IT-A0545): covers Rosso, Rosato, Bianco, Frizzante, Spumante and varietal bottlings across the central Murgia.', 'src': [t5it5.MASAF_CDM, t5it5.EU_CDM]},
+    'area': {'text': 'Central Murgia limestone plateau surrounding the thirteenth-century Castel del Monte fortress in the provinces of Barletta-Andria-Trani and Bari (Puglia).', 'src': [t5it5.MASAF_CDM, t5it5.EU_CDM]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Castel del Monte wines'), 'age': NO_AGE9('Castel del Monte'),
+    'food': NA('Not available: the checked MASAF / eAmbrosia Castel del Monte specifications name no specific dish pairings.'), 'foods': ['meat', 'pasta', 'seafood'],
+    'try': [{'id': 'it-salice-salentino', 'why': 'Southern Puglia Negroamaro benchmark on the Salento peninsula'}, {'id': 'it-primitivo-di-manduria', 'why': 'Warm-climate Puglia red appellation further south'}, {'id': 'it-aglianico-del-vulture', 'why': 'Neighbouring Basilicata volcanic red just inland across the border'}],
+    'producers': NO_TIERS8('Castel del Monte'),
+}
+C['it-greco-di-bianco'] = {
+    'checked': '2026-12-27', 'wine': 'Greco di Bianco (Calabrian Ionian-coast passito sweet white)', 'colour': 'Sweet white', 'grape': 'Greco Bianco',
+    'say': [{'text': 'Greco di Bianco', 'na': 'The checked MASAF / eAmbrosia Greco di Bianco specifications give no pronunciation guide.', 'src': [t5it5.MASAF_GDB]}],
+    'taste': {'text': 'Per the MASAF disciplinare: golden-to-amber sweet passito with ethereal orange-blossom, dried-fig, bergamot and honey aromatics, rich velvety palate and balanced bright acidity (≥6 g/l).', 'src': [t5it5.MASAF_GDB, t5it5.EU_GDB]},
+    'style': {'text': 'Historic southern Italian sun-dried passito sweet white wine made on the Ionian coast of Calabria.', 'src': [t5it5.MASAF_GDB, t5it5.EU_GDB]},
+    'grapes': {'text': 'Greco Bianco (minimum 95%, genetically identical to Malvasia di Lipari / Malvasia Dubrovačka), with up to 5% other non-aromatic white grapes permitted in Calabria.', 'src': [t5it5.MASAF_GDB, t5it5.EU_GDB]},
+    'levels': {'text': 'Greco di Bianco DOC (DPR 18 June 1980; EU PDO-IT-A0617): passito only; max yield 45 hl/ha (10 t/ha), minimum 17% total alcohol (≥14% actual), minimum 6.0 g/l total acidity.', 'src': [t5it5.MASAF_GDB, t5it5.EU_GDB]},
+    'area': {'text': 'Coastal hills of the commune of Bianco and part of Casignana in Reggio Calabria facing the Ionian Sea.', 'src': [t5it5.MASAF_GDB, t5it5.EU_GDB]},
+    'temp': SWEET_TEMP22, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Greco di Bianco wines'), 'age': NO_AGE9('Greco di Bianco'),
+    'food': NA('Not available: the checked MASAF / eAmbrosia Greco di Bianco specifications name no specific dish pairings.'), 'foods': ['dessert', 'cheese'],
+    'try': [{'id': 'it-malvasia-delle-lipari', 'why': 'Sicilian volcanic-island passito made from the same genetic grape variety'}, {'id': 'it-pantelleria', 'why': 'Southern Italian sun-dried sweet white benchmark from Zibibbo'}, {'id': 'it-ciro', 'why': 'Calabria’s flagship coastal appellation further north along the Ionian shore'}],
+    'producers': NO_TIERS8('Greco di Bianco'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))

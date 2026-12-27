@@ -16,8 +16,18 @@
   "register_id": "PDO-IT-A1244",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1995,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Verduno Pelaverga o Verduno DOC (DM 20.10.1995) (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised as Verduno Pelaverga DOC by DM 20 October 1995 (MASAF disciplinare)"
   },
   "governing_body": null,
   "eu_protection_date": "2004-04-14",
@@ -46,12 +56,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -174,13 +181,37 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Verduno Pelaverga (or Verduno DOC) is centred on the Barolo-zone commune of Verduno and adjacent parcels of La Morra and Roddi, where nineteenth-century cellar trials at the Castle of Verduno helped define modern Langhe winemaking. Recognised as a DOC in 1995, it is dedicated to the rare indigenous Pelaverga Piccolo grape.",
+  "key_dates": [
+   {
+    "year": 1995,
+    "event": "Verduno Pelaverga DOC recognised by DM 20 October 1995"
+   },
+   {
+    "year": 2004,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-IT-A1244)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Verduno Pelaverga o Verduno DOC (DM 20.10.1995) (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Verduno Pelaverga (PDO-IT-A1244, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
