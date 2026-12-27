@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A0631",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 2011,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-20517",
+     "title": "Resolución publicada en BOE núm. 313 de 29 de diciembre de 2011: Sierra de Salamanca (in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE), Spain",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised as Vino de Calidad de Sierra de Salamanca (BOE-A-2011-20517; EU PDO-ES-A0631)"
   },
   "governing_body": null,
   "eu_protection_date": "2011-12-14"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -188,13 +197,38 @@
      "Rufete Serrano Blanco"
     ],
     "why": "VIVC, the international variety catalogue, has no variety by this name."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-14; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Sierra de Salamanca lies in the Alagón river valley and foothills of the Sierra de Francia in southern Salamanca (Castilla y León), where old bush-trained vineyards sit on terraced granite and slate soils at 400–900 m. Recognised in 2011, it is anchored by the indigenous red grape Rufete alongside Rufete Serrano Blanco and Aragonez.",
+  "key_dates": [
+   {
+    "year": 2011,
+    "event": "Sierra de Salamanca PDO regulation published in BOE (BOE-A-2011-20517)"
+   },
+   {
+    "year": 2011,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-ES-A0631)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-20517",
+    "title": "Resolución publicada en BOE núm. 313 de 29 de diciembre de 2011: Sierra de Salamanca (in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE), Spain",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Sierra de Salamanca (PDO-ES-A0631, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

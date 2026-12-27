@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A0510",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1994,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-15711",
+     "title": "Orden de 17 de junio de 1994: Reglamento de la DO La Palma (in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE), Spain",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Ratified as DO La Palma by Orden de 17 de junio de 1994 (BOE-A-1994-15711)"
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -272,10 +281,6 @@
      "Vino naturalmente dulce"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [
@@ -285,5 +290,34 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "La Palma is a steep volcanic Canary Island split into three subzones—Hoyo de Mazo, Fuencaliente and Norte de La Palma—where ungrafted vines grow on black basalt ash up to 1,400 m. Ratified as a DO in 1994, it produces dry volcanic whites and reds, historic sweet Malvasía Aromática, and pine-cask-aged Vinos de Tea.",
+  "key_dates": [
+   {
+    "year": 1994,
+    "event": "DO La Palma ratified by Ministerial Order of 17 June 1994 (BOE-A-1994-15711)"
+   },
+   {
+    "year": 1996,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-ES-A0510)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-15711",
+    "title": "Orden de 17 de junio de 1994: Reglamento de la DO La Palma (in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE), Spain",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "La Palma (PDO-ES-A0510, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

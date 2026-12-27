@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-02348",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 2017,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2017-30219",
+     "title": "Anuncio BOE núm. 117 de 17 de mayo de 2017: DOP Vino de Calidad de Cebreros (in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE), Spain",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised as DOP Vino de Calidad de Cebreros in 2017 (BOE-B-2017-30219); EU PDO-ES-02348"
   },
   "governing_body": null,
   "eu_protection_date": "2019-04-11"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -126,13 +135,45 @@
    {
     "what": "Wine types",
     "why": "No single document for this appellation in the EU register, so its styles are not listed here yet."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2019-04-11; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Cebreros spans high-elevation granitic and slate slopes (650–1,200 m) across the Alberche and Tiétar valleys in the Sierra de Gredos of southern Ávila. Recognised in 2017 and registered as an EU PDO in 2019–2021, it showcases old-vine bush-trained Garnacha Tinta and Albillo Real.",
+  "key_dates": [
+   {
+    "year": 2017,
+    "event": "DOP Vino de Calidad de Cebreros published in BOE (BOE-B-2017-30219)"
+   },
+   {
+    "year": 2021,
+    "event": "EU single document published for PDO-ES-02348 (OJ C 12, 12 January 2021)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2017-30219",
+    "title": "Anuncio BOE núm. 117 de 17 de mayo de 2017: DOP Vino de Calidad de Cebreros (in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE), Spain",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:52021XC0112(01)",
+    "title": "Single document publication for PDO Cebreros (OJ C 12, 12 January 2021)",
+    "publisher": "EUR-Lex / Official Journal of the European Union",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Cebreros (PDO-ES-02348, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

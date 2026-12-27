@@ -8436,6 +8436,127 @@ C['it-vernaccia-di-oristano'] = {
     'producers': NO_TIERS8('Vernaccia di Oristano'),
 }
 
+# ---------------------------------------------------------------- Tier 6, sixth list, group 31: Iberia 9 (527 curated, 27 Dec 2026)
+import t6_iberia6 as t6ib6
+
+C['es-cangas'] = {
+    'checked': '2026-12-27', 'wine': 'Cangas (Asturian mountain slate reds and whites)', 'colour': 'Red and white', 'grape': 'Albarín Blanco, Albarín Negro, Carrasquín',
+    'say': [{'text': 'Cangas', 'na': 'The checked BOE / eAmbrosia Cangas specifications give no pronunciation guide.', 'src': [t6ib6.BOE_CAN]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: fresh, mineral-edged Asturian mountain wines—ruby-to-cherry reds with bright fruit and floral notes (adding balsamic, spice and toast in oak-aged bottlings) and crisp, aromatic whites.', 'src': [t6ib6.BOE_CAN, t6ib6.EU_CAN]},
+    'style': {'text': 'Cool-climate Atlantic mountain dry reds and whites from steep hand-harvested slate slopes in Asturias.', 'src': [t6ib6.BOE_CAN, t6ib6.EU_CAN]},
+    'grapes': {'text': 'Whites: Albarín Blanco, Albillo, Picapoll Blanco, Moscatel de Grano Menudo. Reds: Albarín Negro, Carrasquín, Verdejo Negro and Mencía.', 'src': [t6ib6.BOE_CAN, t6ib6.EU_CAN]},
+    'levels': {'text': 'DOP Cangas / DO Vinos de Cangas (Vino de Calidad BOE-A-2009-9529; EU PDO-ES-A0119): covers young and barrel-aged reds and whites from steep mountain vineyards.', 'src': [t6ib6.BOE_CAN, t6ib6.EU_CAN]},
+    'area': {'text': 'Steep slate and quartzite hillsides along the Narcea river valley in south-western Asturias (centred on Cangas del Narcea, Allande, Grandas de Salime, Ibias, Illano, Pesoz and Tineo).', 'src': [t6ib6.BOE_CAN, t6ib6.EU_CAN]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Cangas wines'), 'age': NO_AGE9('Cangas'),
+    'food': NA('Not available: the checked BOE / eAmbrosia Cangas specifications name no specific dish pairings.'), 'foods': ['seafood', 'meat', 'cheese'],
+    'try': [{'id': 'es-ribeira-sacra', 'why': 'Neighbouring Galician heroic-viticulture slate canyon appellation'}, {'id': 'es-bierzo', 'why': 'Across the Cantabrian mountains, sharing Mencía and Atlantic-mountain freshness'}, {'id': 'es-valdeorras', 'why': 'Galician slate-slope appellation known for crisp mountain whites and reds'}],
+    'producers': NO_TIERS8('Cangas'),
+}
+C['es-sierra-de-salamanca'] = {
+    'checked': '2026-12-27', 'wine': 'Sierra de Salamanca (Rufete mountain reds, whites and rosés)', 'colour': 'Red, white and rosé', 'grape': 'Rufete, Tempranillo, Garnacha',
+    'say': [{'text': 'Sierra de Salamanca', 'na': 'The checked BOE / eAmbrosia Sierra de Salamanca specifications give no pronunciation guide.', 'src': [t6ib6.BOE_SDS]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: picota-red Rufete-led reds with wild-fruit, undergrowth-herb and mineral hints and medium-high structure; lively green-apple whites; and berry-scented strawberry-pink rosés.', 'src': [t6ib6.BOE_SDS, t6ib6.EU_SDS]},
+    'style': {'text': 'Dry mountain reds (led by native Rufete), crisp whites and fresh rosés from terraced granite and slate slopes.', 'src': [t6ib6.BOE_SDS, t6ib6.EU_SDS]},
+    'grapes': {'text': 'Reds and rosés: Rufete (principal), Aragonés (Tempranillo), Calabrés (Garnacha). Whites: Rufete Serrano Blanco, Viura, Palomino, Moscatel de Grano Menudo.', 'src': [t6ib6.BOE_SDS, t6ib6.EU_SDS]},
+    'levels': {'text': 'DOP Sierra de Salamanca (BOE-A-2011-20517; EU PDO-ES-A0631): covers young and aged reds, whites and rosés.', 'src': [t6ib6.BOE_SDS, t6ib6.EU_SDS]},
+    'area': {'text': 'Twenty-six municipalities in the Alagón river valley and Sierra de Francia foothills of southern Salamanca (400–900 m), on terraced granite and slate soils.', 'src': [t6ib6.BOE_SDS, t6ib6.EU_SDS]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Sierra de Salamanca wines'), 'age': NO_AGE9('Sierra de Salamanca'),
+    'food': NA('Not available: the checked BOE / eAmbrosia Sierra de Salamanca specifications name no specific dish pairings.'), 'foods': ['meat', 'pork', 'cheese'],
+    'try': [{'id': 'es-cebreros', 'why': 'Neighbouring Sierra de Gredos granitic mountain appellation to the east'}, {'id': 'es-toro', 'why': 'Warmer Castilla y León Duero plain red benchmark to the north'}, {'id': 'pt-dao', 'why': 'Portuguese granite highland neighbour across the border to the west'}],
+    'producers': NO_TIERS8('Sierra de Salamanca'),
+}
+C['es-pla-de-bages'] = {
+    'checked': '2026-12-27', 'wine': 'Pla de Bages (Catalan Picapoll whites, reds and sparkling)', 'colour': 'White, red, rosé and sparkling', 'grape': 'Picapoll Blanc, Garnacha, Mandó',
+    'say': [{'text': 'Pla de Bages', 'na': 'The checked BOE / eAmbrosia Pla de Bages specifications give no pronunciation guide.', 'src': [t6ib6.BOE_PDB]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: cool, Pyrenean-influenced wines—pale, floral, herbal whites with tart fruit; unctuous rosés; deeply coloured structured reds; fine-bubbled sparkling; and raisined or honeyed liqueur wines.', 'src': [t6ib6.BOE_PDB, t6ib6.EU_PDB]},
+    'style': {'text': 'Inland Catalan dry whites (anchored by Picapoll Blanc), structured reds, rosés, traditional-method sparkling and historic sweet liqueur wines.', 'src': [t6ib6.BOE_PDB, t6ib6.EU_PDB]},
+    'grapes': {'text': 'Whites: Picapoll Blanc, Macabeu, Parellada, Chardonnay, Sauvignon Blanc, Gewürztraminer. Reds: Mandó, Picapoll Negre, Sumoll, Garnatxa, Ull de Llebre (Tempranillo), Cabernet Sauvignon, Merlot, Syrah.', 'src': [t6ib6.BOE_PDB, t6ib6.EU_PDB]},
+    'levels': {'text': 'DO Pla de Bages (Orden de 20 de junio de 1997, BOE-A-1997-15175; EU PDO-ES-A1557): still dry, sparkling and traditional sweet/liqueur wines.', 'src': [t6ib6.BOE_PDB, t6ib6.EU_PDB]},
+    'area': {'text': 'Inland basin of the Bages county north-west of Barcelona (200–550 m), ringed by Montserrat and the pre-Pyrenees on clay-limestone and marl soils.', 'src': [t6ib6.BOE_PDB, t6ib6.EU_PDB]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Pla de Bages wines'), 'age': NO_AGE9('Pla de Bages'),
+    'food': NA('Not available: the checked BOE / eAmbrosia Pla de Bages specifications name no specific dish pairings.'), 'foods': ['seafood', 'meat', 'poultry', 'cheese'],
+    'try': [{'id': 'es-alella', 'why': 'Coastal Catalan DO just east toward Barcelona built on Pansa Blanca'}, {'id': 'es-penedes', 'why': 'Larger Catalan neighbour to the south for still whites and sparkling'}, {'id': 'es-costers-del-segre', 'why': 'Inland continental Catalan DO to the west'}],
+    'producers': NO_TIERS8('Pla de Bages'),
+}
+C['es-cebreros'] = {
+    'checked': '2026-12-27', 'wine': 'Cebreros (Sierra de Gredos old-vine Garnacha and Albillo Real)', 'colour': 'Red, white and rosé', 'grape': 'Garnacha, Albillo Real',
+    'say': [{'text': 'Cebreros', 'na': 'The checked BOE / EUR-Lex Cebreros specifications give no pronunciation guide.', 'src': [t6ib6.EUR_CEB]}],
+    'taste': {'text': 'Per the EUR-Lex / BOE specifications: aromatic, high-elevation Sierra de Gredos Garnacha reds and rosés with bright red fruit, mountain herbs and fine granitic tension, alongside textured dry Albillo Real whites.', 'src': [t6ib6.BOE_CEB, t6ib6.EUR_CEB, t6ib6.EU_CEB]},
+    'style': {'text': 'High-altitude, dry still reds and rosés from old-vine bush Garnacha Tinta and dry whites from Albillo Real.', 'src': [t6ib6.BOE_CEB, t6ib6.EUR_CEB, t6ib6.EU_CEB]},
+    'grapes': {'text': 'Reds and rosés: Garnacha Tinta (principal). Whites: Albillo Real.', 'src': [t6ib6.BOE_CEB, t6ib6.EUR_CEB, t6ib6.EU_CEB]},
+    'levels': {'text': 'DOP Cebreros (BOE-B-2017-30219; EU PDO-ES-02348, OJ C 12 of 12 January 2021): covers red, white and rosé wines across the Alberche and Tiétar valleys.', 'src': [t6ib6.BOE_CEB, t6ib6.EUR_CEB, t6ib6.EU_CEB]},
+    'area': {'text': 'Thirty-five municipalities in southern Ávila across the Alberche and Tiétar valleys of the Sierra de Gredos (650–1,200 m), on weathered granite sand and slate soils.', 'src': [t6ib6.BOE_CEB, t6ib6.EUR_CEB, t6ib6.EU_CEB]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Cebreros wines'), 'age': NO_AGE9('Cebreros'),
+    'food': NA('Not available: the checked BOE / EUR-Lex Cebreros specifications name no specific dish pairings.'), 'foods': ['meat', 'poultry', 'cheese'],
+    'try': [{'id': 'es-sierra-de-salamanca', 'why': 'Western Castilla y León mountain neighbour rooted in granite and slate'}, {'id': 'es-campo-de-borja', 'why': 'Aragón Garnacha benchmark for warmer-climate contrast'}, {'id': 'es-priorat', 'why': 'Catalan slate-slope Garnacha benchmark'}],
+    'producers': NO_TIERS8('Cebreros'),
+}
+C['es-la-palma'] = {
+    'checked': '2026-12-27', 'wine': 'La Palma (Canary Island volcanic wines and Vinos de Tea)', 'colour': 'White, red, rosé and sweet', 'grape': 'Listán Blanco, Malvasía Aromática, Negramoll',
+    'say': [{'text': 'La Palma', 'na': 'The checked BOE / eAmbrosia La Palma specifications give no pronunciation guide.', 'src': [t6ib6.BOE_LPA]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: fresh, balanced volcanic whites, rosés, claretes and reds (including resinous pine-cask Vinos de Tea), fruity traditional-method sparkling, and velvety, golden-to-iodine sweet Malvasía and late-harvest wines.', 'src': [t6ib6.BOE_LPA, t6ib6.EU_LPA]},
+    'style': {'text': 'Volcanic island dry whites, reds and rosés, resinous Canary-pine-aged Vinos de Tea, traditional-method sparkling and naturally sweet Malvasía.', 'src': [t6ib6.BOE_LPA, t6ib6.EU_LPA]},
+    'grapes': {'text': 'Whites: Listán Blanco, Malvasía Aromática, Albillo Criollo, Vijariego Blanco, Gual, Sabro, Verdello. Reds: Negramoll, Listán Prieto, Almuñeco (Listán Negro), Vijariego Negro.', 'src': [t6ib6.BOE_LPA, t6ib6.EU_LPA]},
+    'levels': {'text': 'DO La Palma (Orden de 17 de junio de 1994, BOE-A-1994-15711; EU PDO-ES-A0510): three subzones—Hoyo de Mazo, Fuencaliente and Norte de La Palma—covering still, Vino de Tea, sparkling, liqueur and naturally sweet Malvasía.', 'src': [t6ib6.BOE_LPA, t6ib6.EU_LPA]},
+    'area': {'text': 'Steep volcanic basalt slopes across the island of La Palma in the western Canary Islands, climbing from coastal terraces to 1,400 m elevation.', 'src': [t6ib6.BOE_LPA, t6ib6.EU_LPA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('La Palma wines'), 'age': NO_AGE9('La Palma'),
+    'food': NA('Not available: the checked BOE / eAmbrosia La Palma specifications name no specific dish pairings.'), 'foods': ['seafood', 'meat', 'dessert', 'cheese'],
+    'try': [{'id': 'es-el-hierro', 'why': 'Neighbouring western Canary Island volcanic appellation'}, {'id': 'es-lanzarote', 'why': 'Eastern Canary Island Malvasía Volcánica benchmark grown in ash pits'}, {'id': 'pt-madeira', 'why': 'Fellow Macaronesian volcanic island famed for long-lived Malvasia sweet wines'}],
+    'producers': NO_TIERS8('La Palma'),
+}
+C['pt-obidos'] = {
+    'checked': '2026-12-27', 'wine': 'Óbidos (Atlantic-cooled Lisboa whites, reds and sparkling)', 'colour': 'White, red and sparkling', 'grape': 'Arinto, Fernão Pires, Castelão',
+    'say': [{'text': 'Óbidos', 'na': 'The checked Diário da República / eAmbrosia Óbidos specifications give no pronunciation guide.', 'src': [t6ib6.DR_OBI]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: fresh, citrine whites with fruity, floral and light mineral aromas; light-coloured, smooth ruby reds; and classic-method sparkling whites with fine mousse and brisk acidity.', 'src': [t6ib6.DR_OBI, t6ib6.EU_OBI]},
+    'style': {'text': 'Cool maritime Lisboa dry whites, light ruby reds and traditional-method sparkling wines.', 'src': [t6ib6.DR_OBI, t6ib6.EU_OBI]},
+    'grapes': {'text': 'Whites: Arinto, Fernão Pires, Vital, Rabo de Ovelha, Chardonnay, Alvarinho. Reds: Castelão, Aragonez, Touriga Nacional, Touriga Franca, Tinta Miúda, Pinot Noir, Cabernet Sauvignon.', 'src': [t6ib6.DR_OBI, t6ib6.EU_OBI]},
+    'levels': {'text': 'DOC Óbidos (Decreto-Lei n.º 342/89; VQPRD/DOC Decreto-Lei n.º 116/99; EU PDO-PT-A1469): still white, red, rosé and traditional-method Espumante.', 'src': [t6ib6.DR_OBI, t6ib6.EU_OBI]},
+    'area': {'text': 'Cool coastal hills of northern Lisboa around Óbidos, Caldas da Rainha, Bombarral and Cadaval, exposed to Atlantic breezes on clay-limestone and sandy soils.', 'src': [t6ib6.DR_OBI, t6ib6.EU_OBI]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Óbidos wines'), 'age': NO_AGE9('Óbidos'),
+    'food': NA('Not available: the checked Diário da República / eAmbrosia Óbidos specifications name no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'pt-alenquer', 'why': 'Warmer inland Lisboa DOC sheltered behind the Serra de Montejunto'}, {'id': 'pt-bucelas', 'why': 'Lisboa white-only Arinto DOC to the south'}, {'id': 'pt-colares', 'why': 'Atlantic sandy-soil Lisboa coastal DOC further south'}],
+    'producers': NO_TIERS8('Óbidos'),
+}
+C['pt-alenquer'] = {
+    'checked': '2026-12-27', 'wine': 'Alenquer (sheltered Lisboa structured reds and ripe whites)', 'colour': 'Red and white', 'grape': 'Touriga Nacional, Aragonez, Arinto',
+    'say': [{'text': 'Alenquer', 'na': 'The checked Diário da República / eAmbrosia Alenquer specifications give no pronunciation guide.', 'src': [t6ib6.DR_ALE]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: full, persistent aromatic whites with Mediterranean ripeness, alongside bright ruby-to-garnet reds that gain intensity and complex bouquet with ageing.', 'src': [t6ib6.DR_ALE, t6ib6.EU_ALE]},
+    'style': {'text': 'Dry, fuller-bodied Lisboa reds built for bottle ageing and ripe, aromatic dry whites from sheltered inland slopes.', 'src': [t6ib6.DR_ALE, t6ib6.EU_ALE]},
+    'grapes': {'text': 'Reds: Aragonez, Castelão, Touriga Nacional, Touriga Franca, Tinta Miúda, Trincadeira, Cabernet Sauvignon, Syrah. Whites: Arinto, Fernão Pires, Vital, Jampal, Chardonnay.', 'src': [t6ib6.DR_ALE, t6ib6.EU_ALE]},
+    'levels': {'text': 'DOC Alenquer (Estremadura zone 1989; VQPRD/DOC Decreto-Lei n.º 116/99; EU PDO-PT-A1468): dry still red, white and rosé wines.', 'src': [t6ib6.DR_ALE, t6ib6.EU_ALE]},
+    'area': {'text': 'Clay-limestone hills around Alenquer north of Lisbon, shielded from cold Atlantic winds by the Serra de Montejunto massif.', 'src': [t6ib6.DR_ALE, t6ib6.EU_ALE]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Alenquer wines'), 'age': NO_AGE9('Alenquer'),
+    'food': NA('Not available: the checked Diário da República / eAmbrosia Alenquer specifications name no specific dish pairings.'), 'foods': ['meat', 'poultry', 'cheese'],
+    'try': [{'id': 'pt-obidos', 'why': 'Cooler coastal Lisboa DOC on the Atlantic side of the Serra de Montejunto'}, {'id': 'pt-palmela', 'why': 'South-of-Lisbon Setúbal DOC led by Castelão'}, {'id': 'pt-bucelas', 'why': 'Adjacent Lisboa white DOC dedicated to crisp Arinto'}],
+    'producers': NO_TIERS8('Alenquer'),
+}
+C['pt-lafoes'] = {
+    'checked': '2026-12-27', 'wine': 'Lafões (crisp granitic Beira whites and brisk reds)', 'colour': 'White and red', 'grape': 'Arinto, Dona Branca, Amaral',
+    'say': [{'text': 'Lafões', 'na': 'The checked Diário da República / eAmbrosia Lafões specifications give no pronunciation guide.', 'src': [t6ib6.DR_LAF]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: low-alcohol, very fruity, high-acid wines sometimes showing a light natural prickle (agulha)—very aromatic citrine whites and ruby-to-violet reds with brisk astringency and ageing potential.', 'src': [t6ib6.DR_LAF, t6ib6.EU_LAF]},
+    'style': {'text': 'Light-bodied, high-acid dry whites and brisk, structured reds from granite terraces along the Vouga valley.', 'src': [t6ib6.DR_LAF, t6ib6.EU_LAF]},
+    'grapes': {'text': 'Whites: Arinto, Cercial, Dona Branca, Esgana Cão, Rabo de Ovelha. Reds: Amaral, Jaen (Mencía) and Touriga Nacional.', 'src': [t6ib6.DR_LAF, t6ib6.EU_LAF]},
+    'levels': {'text': 'DOC Lafões (Decreto-Lei n.º 296/90 of 22 September 1990; EU PDO-PT-A1455): certified by the Comissão Vitivinícola Regional do Dão for dry white and red wines.', 'src': [t6ib6.DR_LAF, t6ib6.EU_LAF]},
+    'area': {'text': 'Granitic slopes of the Vouga river valley across São Pedro do Sul, Oliveira de Frades and Vouzela in northern Beira, bridging Vinho Verde and the Dão.', 'src': [t6ib6.DR_LAF, t6ib6.EU_LAF]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Lafões wines'), 'age': NO_AGE9('Lafões'),
+    'food': NA('Not available: the checked Diário da República / eAmbrosia Lafões specifications name no specific dish pairings.'), 'foods': ['seafood', 'pork', 'poultry'],
+    'try': [{'id': 'pt-vinho-verde', 'why': 'Northern Atlantic neighbour sharing low-alcohol, high-acid spritzy style'}, {'id': 'pt-dao', 'why': 'Immediate southern granite plateau neighbour certifying Lafões'}, {'id': 'pt-bairrada', 'why': 'Coastal Beira neighbour to the south-west known for high-acid wines'}],
+    'producers': NO_TIERS8('Lafões'),
+}
+C['pt-graciosa'] = {
+    'checked': '2026-12-27', 'wine': 'Graciosa (Azores volcanic dry white)', 'colour': 'White only', 'grape': 'Verdelho, Arinto dos Açores, Terrantez do Pico',
+    'say': [{'text': 'Graciosa', 'na': 'The checked Diário da República / eAmbrosia Graciosa specifications give no pronunciation guide.', 'src': [t6ib6.DR_GRA]}],
+    'taste': {'text': 'Per the EU eAmbrosia specification: light, fresh, fruity volcanic dry white wines from the Azores island of Graciosa, matured for at least nine months.', 'src': [t6ib6.DR_GRA, t6ib6.EU_GRA]},
+    'style': {'text': 'White-only volcanic island appellation producing crisp, Atlantic-saline dry whites sheltered behind basalt stone walls.', 'src': [t6ib6.DR_GRA, t6ib6.EU_GRA]},
+    'grapes': {'text': 'Verdelho, Arinto dos Açores, Terrantez do Pico, Boal and Fernão Pires.', 'src': [t6ib6.DR_GRA, t6ib6.EU_GRA]},
+    'levels': {'text': 'DOC Graciosa (Decreto-Lei n.º 17/94 of 25 January 1994; EU PDO-PT-A1446): dry white wines requiring a minimum of 9 months ageing before release.', 'src': [t6ib6.DR_GRA, t6ib6.EU_GRA]},
+    'area': {'text': 'Low-lying coastal volcanic basalt vineyards sheltered by stone currais on the island of Graciosa in the central Azores archipelago.', 'src': [t6ib6.DR_GRA, t6ib6.EU_GRA]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Graciosa wines'), 'age': NO_AGE9('Graciosa'),
+    'food': NA('Not available: the checked Diário da República / eAmbrosia Graciosa specifications name no specific dish pairings.'), 'foods': ['seafood', 'cheese'],
+    'try': [{'id': 'pt-pico', 'why': 'Neighbouring Azores basalt-curral island famous for Verdelho and Arinto dos Açores'}, {'id': 'pt-biscoitos', 'why': 'Nearby Terceira Island Azores volcanic DOC'}, {'id': 'es-la-palma', 'why': 'Canary Island Atlantic volcanic counterpart'}],
+    'producers': NO_TIERS8('Graciosa'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))

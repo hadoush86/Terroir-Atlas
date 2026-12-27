@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A0119",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 2009,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-9529",
+     "title": "Resolución de 4 de mayo de 2009: Reglamento del Vino de Calidad de Cangas (in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE), Spain",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised as Vino de Calidad de Cangas in 2009 (BOE-A-2009-9529); later elevated to DO Vinos de Cangas"
   },
   "governing_body": null,
   "eu_protection_date": "2004-04-16"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -206,13 +215,38 @@
      "Verdejo Negro"
     ],
     "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Cangas occupies steep, hand-worked slate mountain slopes along the Narcea river valley in south-western Asturias, where Benedictine monasteries documented viticulture from the Middle Ages. Recognised as a Vino de Calidad in 2009 and subsequently promoted to Denominación de Origen, it preserves native Asturian grapes including Albarín Blanco, Albarín Negro, Carrasquín and Verdejo Negro.",
+  "key_dates": [
+   {
+    "year": 2009,
+    "event": "Vino de Calidad de Cangas regulated (BOE-A-2009-9529)"
+   },
+   {
+    "year": 2009,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-ES-A0119)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-9529",
+    "title": "Resolución de 4 de mayo de 2009: Reglamento del Vino de Calidad de Cangas (in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE), Spain",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Cangas (PDO-ES-A0119, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

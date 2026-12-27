@@ -13,8 +13,18 @@
   "register_id": "PDO-PT-A1469",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1989,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://diariodarepublica.pt/dr/detalhe/diario-republica/233-1989-95073",
+     "title": "Decreto-Lei n.º 342/89, de 10 de outubro: Estatutos da Zona Vitivinícola de Óbidos (in Portuguese)",
+     "publisher": "Diário da República, Portugal",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Statutes of Zona Vitivinícola de Óbidos approved by Decreto-Lei n.º 342/89 of 10 October 1989 (elevated to VQPRD/DOC in 1999)"
   },
   "governing_body": null,
   "eu_protection_date": "1991-12-24",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -248,13 +255,38 @@
      "Vinho espumante"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1991-12-24; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Óbidos lies on the cool, wind-swept Atlantic coast of the Lisboa wine region around the medieval walled town of Óbidos, Caldas da Rainha and Bombarral. Regulated since 1989 and elevated to DOC in 1999, its maritime climate favours crisp, high-acid whites, light ruby reds and traditional-method sparkling wines.",
+  "key_dates": [
+   {
+    "year": 1989,
+    "event": "Zona Vitivinícola de Óbidos statutes approved (Decreto-Lei n.º 342/89, 10 October 1989)"
+   },
+   {
+    "year": 1999,
+    "event": "Elevated to VQPRD / DOC under Decreto-Lei n.º 116/99 of 14 April 1999"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://diariodarepublica.pt/dr/detalhe/diario-republica/233-1989-95073",
+    "title": "Decreto-Lei n.º 342/89, de 10 de outubro: Estatutos da Zona Vitivinícola de Óbidos (in Portuguese)",
+    "publisher": "Diário da República, Portugal",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Óbidos (PDO-PT-A1469, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

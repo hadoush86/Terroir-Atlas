@@ -13,8 +13,18 @@
   "register_id": "PDO-PT-A1446",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1994,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-1994-496135",
+     "title": "Decreto-Lei n.º 17/94, de 25 de janeiro: Região Vitivinícola dos Açores / Graciosa (in Portuguese)",
+     "publisher": "Diário da República, Portugal",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised by Decreto-Lei n.º 17/94 of 25 January 1994 (EU PDO-PT-A1446)"
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -194,13 +201,38 @@
      "Malvasia"
     ],
     "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Graciosa is the northernmost of the central Azores islands, where low basalt-stone walls (currais) protect coastal vineyards from Atlantic salt winds on volcanic soils. Regulated since 1994, DOC Graciosa is dedicated to fresh, saline dry white wines aged at least nine months, led by Verdelho, Arinto dos Açores and Terrantez do Pico.",
+  "key_dates": [
+   {
+    "year": 1994,
+    "event": "Graciosa regulated as an Azores wine zone (Decreto-Lei n.º 17/94, 25 January 1994)"
+   },
+   {
+    "year": 1996,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-PT-A1446)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-1994-496135",
+    "title": "Decreto-Lei n.º 17/94, de 25 de janeiro: Região Vitivinícola dos Açores / Graciosa (in Portuguese)",
+    "publisher": "Diário da República, Portugal",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Graciosa (PDO-PT-A1446, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

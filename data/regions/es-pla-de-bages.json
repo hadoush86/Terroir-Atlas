@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A1557",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1997,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1997-15175",
+     "title": "Orden de 20 de junio de 1997: Reglamento de la DO Pla de Bages (in Spanish)",
+     "publisher": "Boletín Oficial del Estado (BOE), Spain",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Ratified as DO Pla de Bages by Orden de 20 de junio de 1997 (BOE-A-1997-15175)"
   },
   "governing_body": null,
   "eu_protection_date": "2004-04-14"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -212,13 +221,38 @@
      "Vinos de licor"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Pla de Bages sits in an inland basin north-west of Barcelona ringed by Montserrat and the pre-Pyrenees, dotted with historic dry-stone vineyard huts (barraques de vinya) and stone fermentation vats (tines). Ratified as a Denominación de Origen in 1997, it champions the native white Picapoll Blanc and recovered red Mandó.",
+  "key_dates": [
+   {
+    "year": 1997,
+    "event": "DO Pla de Bages ratified by Ministerial Order of 20 June 1997 (BOE-A-1997-15175)"
+   },
+   {
+    "year": 1998,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-ES-A1557)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1997-15175",
+    "title": "Orden de 20 de junio de 1997: Reglamento de la DO Pla de Bages (in Spanish)",
+    "publisher": "Boletín Oficial del Estado (BOE), Spain",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Pla de Bages (PDO-ES-A1557, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

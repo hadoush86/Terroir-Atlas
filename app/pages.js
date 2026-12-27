@@ -110,7 +110,8 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
-  ['27 December 2026', '10.225', ['Group 30 curated Italian guides (518 curated total): Alta Langa, Colli Tortonesi, Valle d’Aosta, Cinque Terre, Romagna Albana, Offida, Campi Flegrei, Faro and Vernaccia di Oristano.']],
+  ['27 December 2026', '10.226', ['Group 31 curated Iberian guides (527 curated total): Cangas, Sierra de Salamanca, Pla de Bages, Cebreros, La Palma, Óbidos, Alenquer, Lafões and Graciosa.']],
+    ['27 December 2026', '10.225', ['Group 30 curated Italian guides (518 curated total): Alta Langa, Colli Tortonesi, Valle d’Aosta, Cinque Terre, Romagna Albana, Offida, Campi Flegrei, Faro and Vernaccia di Oristano.']],
     ['27 December 2026', '10.224', ['Group 29 curated French guides (509 curated total): Patrimonio, Irouléguy, Gaillac, Faugères, Terrasses du Larzac, Quarts de Chaume, Mercurey, Irancy and Bugey.']],
   ['27 December 2026', '10.223', ['Group 28 curated Southern Hemisphere guides (500 curated total — completing Groups 22–28): Pyrenees, Mudgee, Wrattonbully, Waipara Valley, Kumeu, Cape Agulhas, Simonsberg-Stellenbosch, Puente Alto and Famatina — with official Wine Australia, IPONZ, SAWIS, Decreto 464 and INV Argentina records, history and search names.']],
   ['27 December 2026', '10.222', ['Group 27 curated North American guides (491 total): Diamond Mountain District, Chalk Hill, Chalone, Ballard Canyon, Chehalem Mountains, Ancient Lakes of Columbia Valley, North Fork of Long Island, California Shenandoah Valley and Pelee Island — with official TTB 27 CFR Part 9, Ontario VQA Regulation 406/00 & 403/12 records, history and search names.']],
