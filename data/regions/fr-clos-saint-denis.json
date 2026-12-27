@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -249,5 +246,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Clos Saint-Denis is a Grand Cru AOC in Morey-Saint-Denis lying immediately south of Clos de la Roche on the mid-slope of the Côte de Nuits. Initially recognised by decree on 8 December 1936 (EU PDO-FR-A0323), it covers aromatic, finely textured dry red wines from Pinot Noir.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "Recognised as an AOC by decree of 8 December 1936 (EU PDO-FR-A0323)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Clos Saint-Denis (PDO-FR-A0323, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

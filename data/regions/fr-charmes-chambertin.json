@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -249,5 +246,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Charmes-Chambertin is a Grand Cru AOC in Gevrey-Chambertin positioned directly east and downslope of Chambertin on the Côte de Nuits. Initially recognised by decree on 31 July 1937 (EU PDO-FR-A0560), it produces supple, aromatic dry red Pinot Noir wines.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Recognised as an AOC by decree of 31 July 1937 (EU PDO-FR-A0560)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Charmes-Chambertin (PDO-FR-A0560, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

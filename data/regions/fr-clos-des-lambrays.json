@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -249,5 +246,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Clos des Lambrays is a Grand Cru AOC in Morey-Saint-Denis sitting south of Clos Saint-Denis and immediately north of Clos de Tart. Initially recognised by decree on 27 April 1981 (EU PDO-FR-A0324), it produces structured, spiced dry red Pinot Noir wines on clay-limestone marls.",
+  "key_dates": [
+   {
+    "year": 1981,
+    "event": "Recognised as an AOC by decree of 27 April 1981 (EU PDO-FR-A0324)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Clos des Lambrays (PDO-FR-A0324, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

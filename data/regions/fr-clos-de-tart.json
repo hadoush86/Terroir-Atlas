@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -249,5 +246,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Clos de Tart is a walled monopole Grand Cru AOC in Morey-Saint-Denis lying between Clos des Lambrays and Bonnes-Mares. Initially recognised by decree on 4 January 1939 (EU PDO-FR-A0491), its south- and east-facing limestone-marl slopes produce concentrated dry red Pinot Noir wines.",
+  "key_dates": [
+   {
+    "year": 1939,
+    "event": "Recognised as an AOC by decree of 4 January 1939 (EU PDO-FR-A0491)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Clos de Tart (PDO-FR-A0491, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
