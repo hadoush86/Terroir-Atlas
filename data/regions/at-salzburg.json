@@ -33,12 +33,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -269,5 +266,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Salzburg is a small Alpine Austrian federal-state PDO composed of scattered cool-climate parcels (EU PDO-AT-A0224). Wide day-to-night temperature swings build crisp acidity across Qualitätswein, Prädikatswein and Qualitätsschaumwein.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Austrian Qualitätswein PDO registered on EU eAmbrosia (PDO-AT-A0224)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Salzburg (PDO-AT-A0224, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

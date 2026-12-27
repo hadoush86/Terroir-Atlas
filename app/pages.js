@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['27 December 2026', '10.252', ['Group 57 curated Austria, Belgium & Cyprus guides — final 6 Austria + 5 Belgium + 3 Cyprus PDOs (958 curated total — Tenth List Non-Italy EU 186, 3/9; all AT, BE & CY data/somm complete).']],
   ['27 December 2026', '10.251', ['Group 56 curated Iberia II guides — final 12 Spain + 4 Portugal PDOs (944 curated total — Tenth List Non-Italy EU 186, 2/9; all Iberia data/somm complete).']],
   ['27 December 2026', '10.250', ['Group 55 curated Spanish DO & Vino de Pago guides — 17 appellations (928 curated total — Tenth List Non-Italy EU 186, 1/9).']],
   ['27 December 2026', '10.249', ['Group 54 curated Alsace Grand Cru III guides — final 17 single-vineyard AOCs (911 curated total — Ninth List France 132, 7/7 COMPLETE).']],

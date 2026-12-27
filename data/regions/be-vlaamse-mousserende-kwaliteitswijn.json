@@ -33,12 +33,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -183,5 +180,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Vlaamse mousserende kwaliteitswijn is Flanders’ bottle-fermented quality sparkling PDO across northern Belgium (EU PDO-BE-A1430). Chardonnay, Pinot varieties, Riesling, Auxerrois and Kerner yield fresh, fruit-driven sparkling wines.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Belgian quality sparkling PDO registered on EU eAmbrosia (PDO-BE-A1430)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Vlaamse mousserende kwaliteitswijn (PDO-BE-A1430, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

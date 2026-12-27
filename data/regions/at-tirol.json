@@ -33,12 +33,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -263,5 +260,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Tirol (Tyrol) is an Alpine Austrian federal-state PDO covering small mountain-valley vineyard plots (EU PDO-AT-A0230). Its specification spans Qualitätswein, Kabinett, Prädikatswein and Qualitätsschaumwein with Grüner Veltliner listed as a main variety.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Austrian Qualitätswein PDO registered on EU eAmbrosia (PDO-AT-A0230)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Tirol (PDO-AT-A0230, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

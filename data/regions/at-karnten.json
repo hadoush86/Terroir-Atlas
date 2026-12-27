@@ -33,12 +33,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -308,5 +305,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Kärnten (Carinthia) is a southern Austrian federal-state PDO covering Alpine valley and hillside vineyards (EU PDO-AT-A0218). The specification centres on fruity, dry and aromatic Qualitätswein alongside Kabinett, Prädikatswein and Qualitätsschaumwein.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Austrian Qualitätswein PDO registered on EU eAmbrosia (PDO-AT-A0218)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Kärnten (PDO-AT-A0218, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

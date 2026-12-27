@@ -33,12 +33,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -191,5 +188,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Vin mousseux de qualité de Wallonie is Wallonia’s traditional-method quality sparkling PDO in southern Belgium (EU PDO-BE-A0011). Cool northern vineyards produce lively white and rosé brut, sec and demi-sec sparkling wines with fine bubbles and mineral finish.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Belgian quality sparkling PDO registered on EU eAmbrosia (PDO-BE-A0011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Vin mousseux de qualité de Wallonie (PDO-BE-A0011, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

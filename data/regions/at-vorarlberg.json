@@ -33,12 +33,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -263,5 +260,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Vorarlberg is Austria’s westernmost federal-state PDO near Lake Constance and the Rhine valley (EU PDO-AT-A0231). Small sheltered plots produce Qualitätswein, Kabinett, Prädikatswein and Qualitätsschaumwein under national quality-wine rules.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Austrian Qualitätswein PDO registered on EU eAmbrosia (PDO-AT-A0231)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Vorarlberg (PDO-AT-A0231, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }

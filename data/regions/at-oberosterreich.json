@@ -33,12 +33,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -293,5 +290,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Oberösterreich (Upper Austria) is an Austrian federal-state PDO spanning small vineyard sites along the Danube and northern Alpine foothills (EU PDO-AT-A0223). It covers Qualitätswein, Kabinett, Prädikatswein and Qualitätsschaumwein with Grüner Veltliner and Zweigelt named as main varieties.",
+  "key_dates": [
+   {
+    "year": "EU PDO",
+    "event": "Austrian Qualitätswein PDO registered on EU eAmbrosia (PDO-AT-A0223)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Oberösterreich (PDO-AT-A0223, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
  }
 }
