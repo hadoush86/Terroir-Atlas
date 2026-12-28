@@ -24212,6 +24212,7 @@ C['gr-irakleio'] = {
 
 import t12_eu10_g90 as t12g90
 import t12_eu11_g91 as t12g91
+import t12_eu12_g92 as t12g92
 
 C['gr-ismaros'] = {
     'beginner': {'taste': 'Coastal Thracian dry, semi-dry and semi-sweet whites, reds and rosés.', 'style': 'Rhodope coastal PGI in Thrace for still white, red and rosé wines.', 'grape': 'Cabernet Sauvignon, Roditis', 'food': 'Grilled seafood, roast lamb, sheep cheese'},
@@ -24911,6 +24912,261 @@ C['gr-rethymno'] = {
     'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Rethymno'), 'age': NO_AGE9('Rethymno'),
     'food': NA('Not available: the checked EU eAmbrosia Rethymno specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
     'try': [{'id': 'gr-kriti', 'why': 'Overlapping island-wide Crete PGI'}, {'id': 'gr-chania', 'why': 'Adjacent western Crete PGI'}, {'id': 'gr-irakleio', 'why': 'Adjacent central Crete PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+# --- Twelfth List Group 92 (EU XII: GR 25 -> 1,810 curated) ---
+def _retsina(greek, eng, code, src_var, area_txt, style_txt, try_list, white_only=False):
+    styles_str = 'dry white Retsina only' if white_only else 'dry white and dry rosé Retsina'
+    return {
+        'beginner': {
+            'taste': 'Crisp Greek dry wine infused during fermentation with fresh Aleppo pine resin, citrus and herbs.',
+            'style': style_txt,
+            'grape': 'Savatiano, Roditis',
+            'food': 'Fried calamari, grilled sardines, tzatziki and meze',
+        },
+        'say': [{'text': f'{greek} ({eng})', 'na': f'The checked EU eAmbrosia {eng} specification gives no pronunciation guide.', 'src': [src_var]}],
+        'taste': {'text': f'Crisp {styles_str} carrying pine-resin aromatics (Aleppo pine resin added up to 1 kg per 100 L before or early in fermentation) over dry citrus and herbal fruit.', 'general': True, 'src': [src_var]},
+        'style': {'text': style_txt, 'src': [src_var]},
+        'grapes': {'text': 'Main varieties: Savatiano and Roditis, alongside other permitted regional grapes.', 'src': [src_var]},
+        'levels': {'text': f'{eng} PGI (EU {code}): {styles_str}.', 'src': [src_var]},
+        'area': {'text': area_txt, 'src': [src_var]},
+        'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9(eng), 'age': NO_AGE9(eng),
+        'food': NA(f'Not available: the checked EU eAmbrosia {eng} specification names no specific dish pairings.'),
+        'foods': ['seafood', 'poultry', 'cheese'],
+        'try': try_list,
+        'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+    }
+
+C['gr-retsina-attikis'] = _retsina(
+    'Ρετσίνα Αττικής', 'Retsina Attikis', 'PGI-GR-A1428', t12g92.EU_RATT,
+    'Attica, Greece, covering resinated wine production across the region.',
+    'Regional Attica PGI for dry white and dry rosé Retsina fermented with Aleppo pine resin.',
+    [{'id': 'gr-attiki', 'why': 'Overlapping unresinated Attica PGI'}, {'id': 'gr-retsina-mesogeion-attikis', 'why': 'Sub-regional Mesogeia white Retsina PGI'}, {'id': 'gr-retsina-voiotias', 'why': 'Neighbouring Boeotia Retsina PGI'}],
+)
+C['gr-retsina-chalkidas-evvoias'] = _retsina(
+    'Ρετσίνα Χαλκίδας (Ευβοίας)', 'Retsina Chalkidas', 'PGI-GR-A1420', t12g92.EU_RCHA,
+    'Chalkida zone in the prefecture of Evia, Greece, above 10 m.',
+    'Evia PGI around Halkida for dry white and dry rosé Retsina fermented with Aleppo pine resin.',
+    [{'id': 'gr-retsina-evvoias', 'why': 'Overlapping island-wide Evia Retsina PGI'}, {'id': 'gr-evvoia', 'why': 'Overlapping unresinated Evia PGI'}, {'id': 'gr-lilantio-pedio', 'why': 'Adjacent central Evia PGI'}],
+)
+C['gr-retsina-evvoias'] = _retsina(
+    'Ρετσίνα Εύβοιας', 'Retsina Evvoias', 'PGI-GR-A1476', t12g92.EU_REVV,
+    'Island of Evia, Central Greece.',
+    'Island-wide Evia PGI for dry white and dry rosé Retsina fermented with Aleppo pine resin.',
+    [{'id': 'gr-evvoia', 'why': 'Overlapping unresinated Evia PGI'}, {'id': 'gr-retsina-chalkidas-evvoias', 'why': 'Sub-regional Halkida Retsina PGI'}, {'id': 'gr-retsina-karystou', 'why': 'Sub-regional southern Evia Retsina PGI'}],
+)
+C['gr-retsina-gialtron'] = _retsina(
+    'Ρετσίνα Γιάλτρων', 'Retsina Gialtron', 'PGI-GR-A1052', t12g92.EU_RGIA,
+    'Gialtra in northern Evia, Greece, above 10 m on sandy-to-clay neutral soils.',
+    'Northern Evia PGI for dry white and dry rosé Retsina fermented with Aleppo pine resin.',
+    [{'id': 'gr-retsina-evvoias', 'why': 'Overlapping island-wide Evia Retsina PGI'}, {'id': 'gr-evvoia', 'why': 'Overlapping unresinated Evia PGI'}, {'id': 'gr-retsina-chalkidas-evvoias', 'why': 'Fellow Evia Retsina PGI'}],
+)
+C['gr-retsina-karystou'] = _retsina(
+    'Ρετσίνα Καρύστου', 'Retsina Karystou', 'PGI-GR-A1020', t12g92.EU_RKAR,
+    'Former province of Karystia in southern Evia, Greece, above 10 m.',
+    'Southern Evia PGI for dry white and dry rosé Retsina fermented with Aleppo pine resin.',
+    [{'id': 'gr-karystos', 'why': 'Overlapping unresinated Karystos PGI'}, {'id': 'gr-retsina-evvoias', 'why': 'Overlapping island-wide Evia Retsina PGI'}, {'id': 'gr-evvoia', 'why': 'Overlapping unresinated Evia PGI'}],
+)
+C['gr-retsina-koropiou'] = _retsina(
+    'Ρετσίνα Κορωπίου', 'Retsina Koropiou', 'PGI-GR-A1595', t12g92.EU_RKOR,
+    'Limestone hills of Koropi in eastern Attica, Greece, up to 350 m.',
+    'Eastern Attica PGI around Koropi for dry white and dry rosé Retsina fermented with Aleppo pine resin.',
+    [{'id': 'gr-retsina-attikis', 'why': 'Overlapping regional Attica Retsina PGI'}, {'id': 'gr-retsina-mesogeion-attikis', 'why': 'Overlapping Mesogeia Retsina PGI'}, {'id': 'gr-retsina-markopoulou-attikis', 'why': 'Adjacent Mesogeia Retsina PGI'}],
+)
+C['gr-retsina-markopoulou-attikis'] = _retsina(
+    'Ρετσίνα Μαρκόπουλου (Αττικής)', 'Retsina Markopoulou', 'PGI-GR-A1226', t12g92.EU_RMAR,
+    'Limestone hills of Markopoulo in southeastern Attica, Greece, up to 350 m.',
+    'Southeastern Attica PGI for dry white and dry rosé Retsina fermented with Aleppo pine resin.',
+    [{'id': 'gr-markopoulo', 'why': 'Overlapping unresinated Markopoulo dry-white PGI'}, {'id': 'gr-retsina-mesogeion-attikis', 'why': 'Overlapping Mesogeia Retsina PGI'}, {'id': 'gr-retsina-attikis', 'why': 'Overlapping regional Attica Retsina PGI'}],
+)
+C['gr-retsina-megaron'] = _retsina(
+    'Ρετσίνα Μεγάρων', 'Retsina Megaron', 'PGI-GR-A1596', t12g92.EU_RMEG,
+    'Limestone hills of Megara in western Attica, Greece, up to 350 m.',
+    'Western Attica PGI around Megara for dry white and dry rosé Retsina fermented with Aleppo pine resin.',
+    [{'id': 'gr-retsina-attikis', 'why': 'Overlapping regional Attica Retsina PGI'}, {'id': 'gr-attiki', 'why': 'Overlapping unresinated Attica PGI'}, {'id': 'gr-geraneia', 'why': 'Adjacent western Attica mountain PGI'}],
+)
+C['gr-retsina-mesogeion-attikis'] = _retsina(
+    'Ρετσίνα Μεσογείων (Αττικής)', 'Retsina Mesogeion', 'PGI-GR-A1091', t12g92.EU_RMES,
+    'Mesogeia plain in eastern Attica, Greece.',
+    'Eastern Attica Mesogeia PGI dedicated strictly to dry white Retsina fermented with Aleppo pine resin.',
+    [{'id': 'gr-retsina-attikis', 'why': 'Overlapping regional Attica Retsina PGI'}, {'id': 'gr-retsina-markopoulou-attikis', 'why': 'Sub-regional Markopoulo Retsina PGI'}, {'id': 'gr-retsina-spaton', 'why': 'Sub-regional Spata Retsina PGI'}],
+    white_only=True,
+)
+C['gr-retsina-paianias'] = _retsina(
+    'Ρετσίνα Παιανίας', 'Retsina Paianias', 'PGI-GR-A1597', t12g92.EU_RPAI,
+    'Limestone hills of Paiania in eastern Attica, Greece, up to 350 m.',
+    'Eastern Attica PGI around Paiania for dry white and dry rosé Retsina fermented with Aleppo pine resin.',
+    [{'id': 'gr-retsina-mesogeion-attikis', 'why': 'Overlapping Mesogeia Retsina PGI'}, {'id': 'gr-retsina-spaton', 'why': 'Adjacent Spata Retsina PGI'}, {'id': 'gr-retsina-attikis', 'why': 'Overlapping regional Attica Retsina PGI'}],
+)
+C['gr-retsina-pallinis'] = _retsina(
+    'Ρετσίνα Παλλήνης', 'Retsina Pallinis', 'PGI-GR-A1600', t12g92.EU_RPAL,
+    'Pallini in eastern Attica, Greece, in a mild Mediterranean climate.',
+    'Eastern Attica PGI around Pallini for dry white and dry rosé Retsina fermented with Aleppo pine resin.',
+    [{'id': 'gr-pallini', 'why': 'Overlapping unresinated Pallini dry-white PGI'}, {'id': 'gr-retsina-pikermiou', 'why': 'Adjacent Pikermi Retsina PGI'}, {'id': 'gr-retsina-attikis', 'why': 'Overlapping regional Attica Retsina PGI'}],
+)
+C['gr-retsina-pikermiou'] = _retsina(
+    'Ρετσίνα Πικερμίου', 'Retsina Pikermiou', 'PGI-GR-A1599', t12g92.EU_RPIK,
+    'Pikermi in eastern Attica, Greece.',
+    'Eastern Attica PGI around Pikermi for dry white and dry rosé Retsina fermented with Aleppo pine resin.',
+    [{'id': 'gr-retsina-pallinis', 'why': 'Adjacent Pallini Retsina PGI'}, {'id': 'gr-retsina-spaton', 'why': 'Adjacent Spata Retsina PGI'}, {'id': 'gr-retsina-attikis', 'why': 'Overlapping regional Attica Retsina PGI'}],
+)
+C['gr-retsina-spaton'] = _retsina(
+    'Ρετσίνα Σπάτων', 'Retsina Spaton', 'PGI-GR-A1594', t12g92.EU_RSPA,
+    'Gently rolling pale-marl slopes of Spata up to 200 m in eastern Attica, Greece.',
+    'Eastern Attica PGI around Spata for dry white and dry rosé Retsina fermented with Aleppo pine resin.',
+    [{'id': 'gr-spata', 'why': 'Overlapping unresinated Spata dry-white PGI'}, {'id': 'gr-retsina-mesogeion-attikis', 'why': 'Overlapping Mesogeia Retsina PGI'}, {'id': 'gr-retsina-paianias', 'why': 'Adjacent Paiania Retsina PGI'}],
+)
+C['gr-retsina-thivon-voiotias'] = _retsina(
+    'Ρετσίνα Θηβών (Βοιωτίας)', 'Retsina Thivon', 'PGI-GR-A1004', t12g92.EU_RTHI,
+    'Thebes zone in Boeotia, Central Greece.',
+    'Boeotia PGI around Thebes for dry white and dry rosé Retsina fermented with Aleppo pine resin.',
+    [{'id': 'gr-retsina-voiotias', 'why': 'Overlapping regional Boeotia Retsina PGI'}, {'id': 'gr-sterea-ellada', 'why': 'Overlapping Central Greece PGI'}, {'id': 'gr-retsina-attikis', 'why': 'Neighbouring Attica Retsina PGI'}],
+)
+C['gr-retsina-voiotias'] = _retsina(
+    'Ρετσίνα Βοιωτίας', 'Retsina Voiotias', 'PGI-GR-A1572', t12g92.EU_RVOI,
+    'Boeotia (Voiotia) in Central Greece.',
+    'Regional Boeotia PGI for dry white and dry rosé Retsina fermented with Aleppo pine resin.',
+    [{'id': 'gr-retsina-thivon-voiotias', 'why': 'Sub-regional Thebes Retsina PGI'}, {'id': 'gr-sterea-ellada', 'why': 'Overlapping Central Greece PGI'}, {'id': 'gr-retsina-attikis', 'why': 'Neighbouring Attica Retsina PGI'}],
+)
+
+C['gr-ritsona'] = {
+    'beginner': {'taste': 'Dry-to-semi-sweet mainland Evia whites, reds and rosés.', 'style': 'Avlida/Chalkida PGI covering dry, semi-dry and semi-sweet white, red and rosé.', 'grape': 'Assyrtiko, Savatiano, Roditis', 'food': 'Grilled sea bream, roast chicken, braised lamb'},
+    'say': [{'text': 'Ριτσώνα (Ritsona)', 'na': 'The checked EU eAmbrosia Ritsona specification gives no pronunciation guide.', 'src': [t12g92.EU_RITS]}],
+    'taste': {'text': 'Mediterranean white, red and rosé wines across dry, semi-dry and semi-sweet styles from coastal-inland Evia slopes.', 'general': True, 'src': [t12g92.EU_RITS]},
+    'style': {'text': 'Evia PGI in Avlida covering dry, semi-dry and semi-sweet white, red and rosé wines.', 'src': [t12g92.EU_RITS]},
+    'grapes': {'text': 'No separate main varieties are singled out; permitted grapes include Assyrtiko, Savatiano, Roditis, Malagousia and international varieties.', 'src': [t12g92.EU_RITS]},
+    'levels': {'text': 'Ritsona PGI (EU PGI-GR-A1527): dry, semi-dry and semi-sweet white, red and rosé.', 'src': [t12g92.EU_RITS]},
+    'area': {'text': 'Ritsona in Avlida, municipality of Chalkida, Evia, Greece, above 30 m.', 'src': [t12g92.EU_RITS]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Ritsona'), 'age': NO_AGE9('Ritsona'),
+    'food': NA('Not available: the checked EU eAmbrosia Ritsona specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-evvoia', 'why': 'Overlapping Evia prefecture PGI'}, {'id': 'gr-lilantio-pedio', 'why': 'Adjacent central Evia PGI'}, {'id': 'gr-sterea-ellada', 'why': 'Overlapping Central Greece PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-serres'] = {
+    'beginner': {'taste': 'Dry-to-semi-sweet northern Greek whites, reds and rosés.', 'style': 'Central Macedonia PGI for dry, semi-dry and semi-sweet white, red and rosé.', 'grape': 'Assyrtiko, Roditis, Cabernet Sauvignon', 'food': 'Grilled meats, roast pork, aged sheep cheese'},
+    'say': [{'text': 'Σέρρες (Serres)', 'na': 'The checked EU eAmbrosia Serres specification gives no pronunciation guide.', 'src': [t12g92.EU_SERR]}],
+    'taste': {'text': 'Northern Greek white, red and rosé wines across dry, semi-dry and semi-sweet styles.', 'general': True, 'src': [t12g92.EU_SERR]},
+    'style': {'text': 'Central Macedonia PGI covering dry, semi-dry and semi-sweet white, red and rosé wines.', 'src': [t12g92.EU_SERR]},
+    'grapes': {'text': 'Main varieties: Assyrtiko, Cabernet Sauvignon and Roditis; local Asprouda Serron and Koiniariko are also permitted.', 'src': [t12g92.EU_SERR]},
+    'levels': {'text': 'Serres PGI (EU PGI-GR-A1090): dry, semi-dry and semi-sweet white, red and rosé.', 'src': [t12g92.EU_SERR]},
+    'area': {'text': 'Prefecture of Serres in Central Macedonia, northern Greece.', 'src': [t12g92.EU_SERR]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Serres'), 'age': NO_AGE9('Serres'),
+    'food': NA('Not available: the checked EU eAmbrosia Serres specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-makedonia', 'why': 'Overlapping regional Macedonia PGI'}, {'id': 'gr-drama', 'why': 'Adjacent Eastern Macedonia PGI'}, {'id': 'gr-pangaio', 'why': 'Nearby Mount Pangaio PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-siatista'] = {
+    'beginner': {'taste': 'Crisp highland dry wines and rich Liastos sweet red/rosé from sun-dried grapes.', 'style': 'Western Macedonia PGI for dry white, red, rosé and traditional sweet Liastos.', 'grape': 'Xinomavro, Cabernet Sauvignon', 'food': 'Roast lamb, dark chocolate tarts, aged blue or sheep cheese'},
+    'say': [{'text': 'Σιάτιστα (Siatista)', 'na': 'The checked EU eAmbrosia Siatista specification gives no pronunciation guide.', 'src': [t12g92.EU_SIAT]}],
+    'taste': {'text': 'Mountain dry whites, reds and rosés alongside Liastos, a concentrated sweet red or rosé from sun-dried grapes with at least 164 g/L residual sugar.', 'general': True, 'src': [t12g92.EU_SIAT]},
+    'style': {'text': 'Western Macedonia highland PGI covering dry white, red and rosé plus traditional Liastos sweet sun-dried red or rosé wine.', 'src': [t12g92.EU_SIAT]},
+    'grapes': {'text': 'Main varieties: Cabernet Sauvignon and Xinomavro; Liastos may blend any permitted local white and red varieties.', 'src': [t12g92.EU_SIAT]},
+    'levels': {'text': 'Siatista PGI (EU PGI-GR-A1326): dry white, red and rosé plus Liastos sweet sun-dried red/rosé.', 'src': [t12g92.EU_SIAT]},
+    'area': {'text': 'Siatista in Kozani, Western Macedonia, northern Greece.', 'src': [t12g92.EU_SIAT]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Siatista'), 'age': NO_AGE9('Siatista'),
+    'food': NA('Not available: the checked EU eAmbrosia Siatista specification names no specific dish pairings.'), 'foods': ['poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-kozani', 'why': 'Overlapping Kozani prefecture PGI'}, {'id': 'gr-kastoria', 'why': 'Adjacent Western Macedonia highland PGI'}, {'id': 'gr-makedonia', 'why': 'Overlapping regional Macedonia PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-sithonia'] = {
+    'beginner': {'taste': 'Aromatic Malagousia-led dry white and structured Syrah-led dry red.', 'style': 'Chalkidiki peninsula PGI for 60% Malagousia dry white and 60% Syrah dry red.', 'grape': 'Malagousia, Syrah, Assyrtiko', 'food': 'Grilled sea bass, herb-crusted lamb, aged sheep cheese'},
+    'say': [{'text': 'Σιθωνία (Sithonia)', 'na': 'The checked EU eAmbrosia Sithonia specification gives no pronunciation guide.', 'src': [t12g92.EU_SITH]}],
+    'taste': {'text': 'Aromatic Mediterranean dry white built on 60% Malagousia and full-flavoured dry red built on 60% Syrah from the coastal Sithonia peninsula.', 'general': True, 'src': [t12g92.EU_SITH]},
+    'style': {'text': 'Chalkidiki peninsula PGI covering Malagousia-based dry white (60%) and Syrah-based dry red (60%).', 'src': [t12g92.EU_SITH]},
+    'grapes': {'text': 'Dry white: 60% Malagousia; dry red: 60% Syrah; main listed varieties also include Assyrtiko, Cabernet Sauvignon, Xinomavro and Savatiano, plus Limnio and Athiri.', 'src': [t12g92.EU_SITH]},
+    'levels': {'text': 'Sithonia PGI (EU PGI-GR-A0989): dry white and dry red.', 'src': [t12g92.EU_SITH]},
+    'area': {'text': 'Municipality of Sithonia on the central peninsula of Chalkidiki, Central Macedonia, Greece.', 'src': [t12g92.EU_SITH]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Sithonia'), 'age': NO_AGE9('Sithonia'),
+    'food': NA('Not available: the checked EU eAmbrosia Sithonia specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-chalkidiki', 'why': 'Overlapping Chalkidiki prefecture PGI'}, {'id': 'gr-agio-oros', 'why': 'Neighbouring Mount Athos peninsula PGI'}, {'id': 'gr-makedonia', 'why': 'Overlapping regional Macedonia PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-spata'] = {
+    'beginner': {'taste': 'Crisp Attica dry white anchored by Savatiano.', 'style': 'Eastern Attica Mesogeia PGI dedicated exclusively to dry white wine.', 'grape': 'Savatiano, Assyrtiko, Roditis', 'food': 'Grilled sea bream, calamari, feta salad'},
+    'say': [{'text': 'Σπάτα (Spata)', 'na': 'The checked EU eAmbrosia Spata specification gives no pronunciation guide.', 'src': [t12g92.EU_SPAT]}],
+    'taste': {'text': 'Fresh Mesogeia dry white led by Savatiano, bottled either pure or blended with recommended white varieties.', 'general': True, 'src': [t12g92.EU_SPAT]},
+    'style': {'text': 'Eastern Attica PGI dedicated strictly to Savatiano-based dry white wine.', 'src': [t12g92.EU_SPAT]},
+    'grapes': {'text': 'Based on Savatiano (pure or blended); main varieties listed include Assyrtiko, Roditis and Savatiano, with Malagousia, Athiri, Aidani, Riesling and Chardonnay permitted.', 'src': [t12g92.EU_SPAT]},
+    'levels': {'text': 'Spata PGI (EU PGI-GR-A0831): dry white wine only.', 'src': [t12g92.EU_SPAT]},
+    'area': {'text': 'Spata on the Mesogeia plain in eastern Attica, Greece.', 'src': [t12g92.EU_SPAT]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Spata'), 'age': NO_AGE9('Spata'),
+    'food': NA('Not available: the checked EU eAmbrosia Spata specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'gr-retsina-spaton', 'why': 'Overlapping resinated Spata PGI'}, {'id': 'gr-markopoulo', 'why': 'Adjacent Mesogeia dry-white PGI'}, {'id': 'gr-attiki', 'why': 'Overlapping regional Attica PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-sterea-ellada'] = {
+    'beginner': {'taste': 'Broad Central Greek range from crisp whites and reds to sweet liqueur and sun-dried wines.', 'style': 'Regional Central Greece PGI for dry-to-sweet still, liqueur and sun-dried grape wines.', 'grape': 'Assyrtiko, Savatiano, Agiorgitiko', 'food': 'Grilled fish, roast lamb, aged sheep cheese'},
+    'say': [{'text': 'Στερεά Ελλάδα (Sterea Ellada)', 'na': 'The checked EU eAmbrosia Sterea Ellada specification gives no pronunciation guide.', 'src': [t12g92.EU_STER]}],
+    'taste': {'text': 'Wide Central Greek spectrum spanning dry-to-sweet whites, reds and rosés alongside white and red liqueur wines and sun-dried grape wines.', 'general': True, 'src': [t12g92.EU_STER]},
+    'style': {'text': 'Regional Central Greece PGI covering dry-to-sweet still white, red and rosé wines, liqueur wines and sun-dried grape wine.', 'src': [t12g92.EU_STER]},
+    'grapes': {'text': 'Main varieties: Assyrtiko, Cabernet Sauvignon, Xinomavro, Agiorgitiko, Roditis and Savatiano, plus many permitted Greek and international varieties.', 'src': [t12g92.EU_STER]},
+    'levels': {'text': 'Sterea Ellada PGI (EU PGI-GR-A1609): dry-to-sweet white, red and rosé, liqueur wines and sun-dried grape wine.', 'src': [t12g92.EU_STER]},
+    'area': {'text': 'Central Greece (Sterea Ellada), stretching from Thessaly south to the Gulf of Corinth and Attica.', 'src': [t12g92.EU_STER]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Sterea Ellada'), 'age': NO_AGE9('Sterea Ellada'),
+    'food': NA('Not available: the checked EU eAmbrosia Sterea Ellada specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-attiki', 'why': 'Adjacent regional Attica PGI'}, {'id': 'gr-evvoia', 'why': 'Sub-regional Evia island PGI'}, {'id': 'gr-koilada-atalantis', 'why': 'Sub-regional Fthiotida valley PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-tegea'] = {
+    'beginner': {'taste': 'Arcadian highland dry red with vanilla and ripe forest-fruit aromas.', 'style': 'Central Peloponnese PGI in Arcadia dedicated strictly to dry red wine.', 'grape': 'Cabernet Sauvignon', 'food': 'Roast lamb, grilled beef, aged graviera'},
+    'say': [{'text': 'Τεγέα (Tegea)', 'na': 'The checked EU eAmbrosia Tegea specification gives no pronunciation guide.', 'src': [t12g92.EU_TEGE]}],
+    'taste': {'text': 'Highland Arcadia dry red marked by vanilla and ripe forest-fruit aromas.', 'general': True, 'src': [t12g92.EU_TEGE]},
+    'style': {'text': 'Arcadia highland PGI dedicated exclusively to dry red wine.', 'src': [t12g92.EU_TEGE]},
+    'grapes': {'text': 'Main variety: Cabernet Sauvignon; Cabernet Franc and Merlot are also permitted with no fixed share rule.', 'src': [t12g92.EU_TEGE]},
+    'levels': {'text': 'Tegea PGI (EU PGI-GR-A0123): dry red wine only.', 'src': [t12g92.EU_TEGE]},
+    'area': {'text': 'Tegea plateau near Tripoli in Arcadia, central Peloponnese, bordered by Mantineia and Mounts Parthenio and Parnon.', 'src': [t12g92.EU_TEGE]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Tegea'), 'age': NO_AGE9('Tegea'),
+    'food': NA('Not available: the checked EU eAmbrosia Tegea specification names no specific dish pairings.'), 'foods': ['meat', 'cheese'],
+    'try': [{'id': 'gr-mantineia', 'why': 'Adjacent Arcadia Moschofilero PDO'}, {'id': 'gr-arkadia', 'why': 'Overlapping Arcadia prefecture PGI'}, {'id': 'gr-peloponnisos', 'why': 'Overlapping regional Peloponnese PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-thapsana'] = {
+    'beginner': {'taste': 'Stony highland Paros dry white and dry red from 400–600 m.', 'style': 'Cyclades island PGI on Paros dedicated strictly to dry white and dry red.', 'grape': 'Assyrtiko', 'food': 'Grilled octopus, roast goat, Cycladic sheep cheese'},
+    'say': [{'text': 'Θαψανά (Thapsana)', 'na': 'The checked EU eAmbrosia Thapsana specification gives no pronunciation guide.', 'src': [t12g92.EU_THAP]}],
+    'taste': {'text': 'High-altitude Paros dry white and dry red grown on stony granite, marble, gneiss and mica-schist soils.', 'general': True, 'src': [t12g92.EU_THAP]},
+    'style': {'text': 'Central Paros highland PGI at 400–600 m dedicated exclusively to dry white and dry red wines.', 'src': [t12g92.EU_THAP]},
+    'grapes': {'text': 'Main variety: Assyrtiko, alongside a broad list of permitted Cycladic island white and red varieties.', 'src': [t12g92.EU_THAP]},
+    'levels': {'text': 'Thapsana PGI (EU PGI-GR-A1039): dry white and dry red only.', 'src': [t12g92.EU_THAP]},
+    'area': {'text': 'Central Paros between Paroikia and Lefkes in the Cyclades, Greece, at 400–600 m.', 'src': [t12g92.EU_THAP]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Thapsana'), 'age': NO_AGE9('Thapsana'),
+    'food': NA('Not available: the checked EU eAmbrosia Thapsana specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-paros', 'why': 'Overlapping Paros Monemvasia–Mandilaria PDO'}, {'id': 'gr-kyklades', 'why': 'Overlapping Cyclades archipelago PGI'}, {'id': 'gr-aigaio-pelagos', 'why': 'Overlapping Aegean Sea regional PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-thasos'] = {
+    'beginner': {'taste': 'Crisp North Aegean island dry white, dry red and dry rosé.', 'style': 'Thasos island PGI dedicated strictly to dry white, dry red and dry rosé.', 'grape': 'Assyrtiko, Cabernet Sauvignon', 'food': 'Grilled sea bream, roast goat, island feta'},
+    'say': [{'text': 'Θάσος (Thasos)', 'na': 'The checked EU eAmbrosia Thasos specification gives no pronunciation guide.', 'src': [t12g92.EU_THAS]}],
+    'taste': {'text': 'Dry North Aegean island whites, reds and rosés from one of Greece’s oldest documented wine islands.', 'general': True, 'src': [t12g92.EU_THAS]},
+    'style': {'text': 'North Aegean island PGI dedicated exclusively to dry white, dry red and dry rosé wines.', 'src': [t12g92.EU_THAS]},
+    'grapes': {'text': 'Main varieties: Assyrtiko and Cabernet Sauvignon; Muscat of Alexandria, Limnio, Merlot and Chardonnay are also permitted.', 'src': [t12g92.EU_THAS]},
+    'levels': {'text': 'Thasos PGI (EU PGI-GR-A0121): dry white, dry red and dry rosé only.', 'src': [t12g92.EU_THAS]},
+    'area': {'text': 'Island of Thasos in the North Aegean, off the coast of Kavala, northern Greece.', 'src': [t12g92.EU_THAS]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Thasos'), 'age': NO_AGE9('Thasos'),
+    'food': NA('Not available: the checked EU eAmbrosia Thasos specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-kavala', 'why': 'Adjacent mainland Kavala PGI'}, {'id': 'gr-aigaio-pelagos', 'why': 'Overlapping Aegean Sea regional PGI'}, {'id': 'gr-limnos', 'why': 'Nearby North Aegean island PDO'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-thessalia'] = {
+    'beginner': {'taste': 'Broad Thessaly range from dry-to-sweet still wines to crisp sparkling wines.', 'style': 'Regional Thessaly PGI for dry-to-sweet still and sparkling/semi-sparkling wines.', 'grape': 'Assyrtiko, Xinomavro, Roditis', 'food': 'Grilled trout, roast lamb, Thessalian feta'},
+    'say': [{'text': 'Θεσσαλία (Thessalia)', 'na': 'The checked EU eAmbrosia Thessalia specification gives no pronunciation guide.', 'src': [t12g92.EU_THES]}],
+    'taste': {'text': 'Continental-plain and mountain-slope whites, reds and rosés from dry to sweet alongside quality sparkling, aromatic sparkling and semi-sparkling wines.', 'general': True, 'src': [t12g92.EU_THES]},
+    'style': {'text': 'Regional Thessaly PGI covering dry-to-sweet still white, red and rosé plus quality sparkling, aromatic sparkling and semi-sparkling wines.', 'src': [t12g92.EU_THES]},
+    'grapes': {'text': 'Main varieties: Assyrtiko, Cabernet Sauvignon, Xinomavro, Roditis and Savatiano, plus other permitted regional and international varieties.', 'src': [t12g92.EU_THES]},
+    'levels': {'text': 'Thessalia PGI (EU PGI-GR-A1601): dry-to-sweet still wines plus quality sparkling, aromatic sparkling and semi-sparkling wines.', 'src': [t12g92.EU_THES]},
+    'area': {'text': 'Thessaly in central-northern Greece, spanning the central plain and surrounding mountain slopes.', 'src': [t12g92.EU_THES]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Thessalia'), 'age': NO_AGE9('Thessalia'),
+    'food': NA('Not available: the checked EU eAmbrosia Thessalia specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-rapsani', 'why': 'Overlapping Mount Olympus red PDO'}, {'id': 'gr-meteora', 'why': 'Sub-regional western Thessaly highland PGI'}, {'id': 'gr-magnisia', 'why': 'Sub-regional coastal eastern Thessaly PGI'}],
     'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
 }
 
