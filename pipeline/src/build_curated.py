@@ -29713,6 +29713,83 @@ def _fr_beaujolais_commune(commune, local_name, dept):
 for _rid, _commune, _local, _dept in t13fr114.COMMUNES:
     C[_rid] = _fr_beaujolais_commune(_commune, _local, _dept)
 
+
+import t13_fr11_g115 as t13fr115
+
+# Parent stale fix (Pack 14): reflect Décret n° 2011-1510 mention forms, parcel approval date and dated 2008 area figure
+if 'fr-pommard' in C:
+    C['fr-pommard']['levels'] = {
+        'text': (
+            'Village wine and, one step up, Premier Cru from 28 named sites (Décret n° 2011-1510 of 10 November '
+            '2011, JORF 15 November 2011; general and premier cru parcel areas approved 16 September 1982). Labels '
+            'may use “premier cru” alone, “premier cru” with a listed climat, or a listed climat name alone.'
+        ),
+        'src': [t13fr115.INAO_POM, t13fr115.CDC_POM, t13fr115.JORF_POM],
+    }
+    C['fr-pommard']['area'] = {
+        'text': (
+            'Single commune of Pommard just south of Beaune, about 320 hectares in 2008 (cahier X), on two hills '
+            'with a valley between them. Limestone, marl and a fan of stones.'
+        ),
+        'src': [t13fr115.CDC_POM],
+    }
+
+
+def _fr_pommard_1er(climat, local_name):
+    return {
+        'checked': '2026-12-28',
+        'wine': local_name,
+        'colour': 'Red only',
+        'grape': 'Pinot Noir',
+        'say': [{'text': local_name, 'na': 'No checked official source gives a pronunciation guide for this climat name.', 'src': [t13fr115.INAO_POM]}],
+        'taste': {'na': f'Not available: the checked INAO cahier des charges lists {climat} as a classified premier cru climat without per-climat tasting notes.'},
+        'style': {
+            'text': 'Classified premier cru climat of AOC Pommard (parent AOC rules cover still dry red wine only at both village and premier cru level).',
+            'general': True,
+            'src': [t13fr115.CDC_POM, t13fr115.INAO_POM],
+        },
+        'grapes': {
+            'text': (
+                'Parent AOC Pommard premier cru rules (Décret n° 2011-1510, cahier V): Pinot Noir N principal, with '
+                'Chardonnay B, Pinot Blanc B and Pinot Gris G permitted only as interplanted accessory varieties '
+                '(mélange de plants), max 15% total per parcel (still red wine only).'
+            ),
+            'src': [t13fr115.CDC_POM, t13fr115.JORF_POM],
+        },
+        'levels': {
+            'text': (
+                'Premier cru climat (DGC) of AOC Pommard (Décret n° 2011-1510 of 10 November 2011, JORF 15 November '
+                '2011; general and premier cru parcel areas approved 16 September 1982; 28 classified climats). '
+                'Premier cru minimums: 189 g/l sugar / 11.0% natural alcohol; base yield 48 hl/ha (ceiling 56 hl/ha); '
+                'max 14.0% total alcohol after enrichment; wood pieces, continuous presses and irrigation prohibited; '
+                'min density 9,000 vines/ha; max average parcel load 9,000 kg/ha; élevage until at least 15 June '
+                'after harvest (container temperature ≤25 °C), consumer release from 30 June (ageing before sale, '
+                'not a keeping claim).'
+            ),
+            'src': [t13fr115.CDC_POM, t13fr115.JORF_POM, t13fr115.INAO_POM],
+        },
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) within the delimited premier cru parcel area of AOC Pommard (single commune of Pommard, Côte-d’Or, Burgundy). Per-climat soil details are not stated in the checked official specification.',
+            'src': [t13fr115.CDC_POM, t13fr115.INAO_POM],
+        },
+        'temp': RED_TEMP,
+        'glass': RED_GLASS,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-pommard', 'why': 'Parent village appellation encompassing all 28 premier cru climats'},
+            {'id': 'fr-volnay', 'why': 'Immediate southern Côte de Beaune red-wine neighbour'},
+            {'id': 'fr-beaune', 'why': 'Immediate northern Côte de Beaune neighbour'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _climat, _local in t13fr115.CLIMATS:
+    C[_rid] = _fr_pommard_1er(_climat, _local)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
