@@ -29131,6 +29131,75 @@ def _fr_beaune_1er(climat, local_name):
 for _rid, _climat, _local in t13fr107.CLIMATS:
     C[_rid] = _fr_beaune_1er(_climat, _local)
 
+
+import t13_fr4_g108 as t13fr108
+
+# Parent stale fix (Pack 07): reflect homologated arrêté du 24 décembre 2024 mention forms and June 2024 parcel approval
+if 'fr-nuits-saint-georges' in C:
+    C['fr-nuits-saint-georges']['levels'] = {
+        'text': (
+            'Village wine and, one step up, Premier Cru from 41 named sites (arrêté of 24 December 2024, BO MASA '
+            '27 February 2025; premier cru parcel area approved 25 June 2024). Labels may use “premier cru” alone, '
+            '“premier cru” with a listed climat, or a listed climat name alone.'
+        ),
+        'src': [t13fr108.INAO_NSG, t13fr108.CDC_NSG],
+    }
+
+
+def _fr_nsg_1er(climat, local_name):
+    return {
+        'checked': '2026-12-28',
+        'wine': local_name,
+        'colour': 'Red and white',
+        'grape': 'Pinot Noir, Chardonnay',
+        'say': [{'text': local_name, 'na': 'No checked official source gives a pronunciation guide for this climat name.', 'src': [t13fr108.INAO_NSG]}],
+        'taste': {'na': f'Not available: the checked INAO cahier des charges lists {climat} as a classified premier cru climat without per-climat tasting notes.'},
+        'style': {
+            'text': 'Classified premier cru climat of AOC Nuits-Saint-Georges (parent AOC rules cover still red and still white wines, though whites are rare at parent level; no per-climat colour restriction is stated in the checked cahier des charges).',
+            'general': True,
+            'src': [t13fr108.CDC_NSG, t13fr108.INAO_NSG],
+        },
+        'grapes': {
+            'text': (
+                'Parent AOC Nuits-Saint-Georges premier cru rules (arrêté of 24 December 2024, cahier V): red — Pinot '
+                'Noir N principal, with Chardonnay B, Pinot Blanc B and Pinot Gris G accessory (interplanted only, max '
+                '15% combined per parcel); white — Chardonnay B and Pinot Blanc B (no shares set, no accessory variety).'
+            ),
+            'src': [t13fr108.CDC_NSG],
+        },
+        'levels': {
+            'text': (
+                'Premier cru climat (DGC) of AOC Nuits-Saint-Georges (arrêté of 24 December 2024, BO MASA 27 February '
+                '2025; premier cru parcel area approved 25 June 2024; 41 classified climats). Premier cru minimums: '
+                '189 g/l sugar / 11.0% natural alcohol (red), 187 g/l / 11.5% (white); base yield 48 hl/ha red, '
+                '55 hl/ha white (ceilings 56 / 62 hl/ha); max 14.0% total alcohol after enrichment; wood pieces, '
+                'continuous presses and irrigation prohibited; min density 9,000 vines/ha; élevage until at least '
+                '15 June after harvest, consumer release from 30 June (ageing before sale, not a keeping claim).'
+            ),
+            'src': [t13fr108.CDC_NSG, t13fr108.INAO_NSG],
+        },
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) within the delimited premier cru parcel area of AOC Nuits-Saint-Georges (communes of Nuits-Saint-Georges and Premeaux-Prissey, Côte-d’Or). Per-climat commune and soil details are not stated in the checked official specification.',
+            'src': [t13fr108.CDC_NSG, t13fr108.INAO_NSG],
+        },
+        'temp': _CM_TEMP,
+        'glass': _CM_GLASS,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-nuits-saint-georges', 'why': 'Parent village appellation encompassing all 41 premier cru climats'},
+            {'id': 'fr-vosne-romanee', 'why': 'Immediate northern Côte de Nuits neighbour'},
+            {'id': 'fr-cote-de-nuits-villages', 'why': 'Neighbouring Côte de Nuits appellation on the same slope'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _climat, _local in t13fr108.CLIMATS:
+    C[_rid] = _fr_nsg_1er(_climat, _local)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
