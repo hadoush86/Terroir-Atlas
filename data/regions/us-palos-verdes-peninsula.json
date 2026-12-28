@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Palos Verdes Peninsula covers coastal marine terraces rising above the Pacific Ocean in southwestern Los Angeles County, California. Established on 19 July 2021 (27 CFR § 9.274), persistent ocean breezes and volcanic-influenced coastal soils shape balanced Pinot Noir, Chardonnay, Syrah and Cabernet Sauvignon.",
+  "key_dates": [
+   {
+    "year": 2021,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.274, effective 19 July 2021)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.274",
+    "title": "27 CFR § 9.274 Palos Verdes Peninsula",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

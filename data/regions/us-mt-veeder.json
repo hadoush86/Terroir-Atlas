@@ -66,8 +66,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -145,5 +145,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Mt. Veeder occupies steep, ancient uplifted marine-seabed slopes on the western Mayacamas Mountains above southern Napa Valley in California, nested within Napa Valley and North Coast AVAs. Established on 22 March 1990 (27 CFR § 9.123), cool San Pablo Bay air and shallow rocky soils shape intensely structured Cabernet Sauvignon, Merlot and Chardonnay.",
+  "key_dates": [
+   {
+    "year": 1990,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.123, effective 22 March 1990)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.123",
+    "title": "27 CFR § 9.123 Mt. Veeder",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

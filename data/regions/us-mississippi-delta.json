@@ -68,8 +68,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -147,5 +147,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Mississippi Delta covers the broad alluvial floodplain of the Mississippi and Yazoo rivers across northwestern Mississippi, northeastern Louisiana and southwestern Tennessee. Established on 7 July 1984 (27 CFR § 9.96), long humid summers and deep alluvial silt centre on Muscadine (Carlos, Noble, Scuppernong) and Pierce’s-disease-tolerant hybrids.",
+  "key_dates": [
+   {
+    "year": 1984,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.96, effective 7 July 1984)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.96",
+    "title": "27 CFR § 9.96 Mississippi Delta",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
