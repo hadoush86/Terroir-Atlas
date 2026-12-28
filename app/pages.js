@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['28 December 2026', '10.311', ['Group 116 curated France Pack 15 Gevrey-Chambertin — all 26 named premier cru climats + parent Décret 2011-1381 levels/area fix (generic premier-cru entry flagged non-guide; 2,522 curated total).']],
   ['28 December 2026', '10.310', ['Group 115 curated France Pack 14 Pommard — all 28 named premier cru climats + parent Décret 2011-1510 levels/area fix (generic premier-cru entry flagged non-guide; 2,496 curated total).']],
   ['28 December 2026', '10.309', ['Group 114 curated France Pack 13 Beaujolais — 28 mapped commune-name designations + parent 5 August 2026 cahier update (Villages mention excluded as non-commune; missing Chânes and Saint-Symphorien-d’Ancelles held for separate creation group; 2,468 curated total).']],
   ['28 December 2026', '10.308', ['Group 113 curated France Pack 12 Volnay — all 29 named premier cru climats + parent 20 February 2026 cahier fix (generic premier-cru entry flagged non-guide; 2,440 curated total).']],
