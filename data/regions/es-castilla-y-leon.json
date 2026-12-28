@@ -35,9 +35,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
@@ -84,5 +83,23 @@
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Castilla y León, ADM1); position approximate, no defined boundary in the data.",
   "photo_note": "The photo shows the land around one point in this area, not all of it."
+ },
+ "history": {
+  "text": "Castilla y León (Vino de la Tierra de Castilla y León) is the regional PGI covering the Duero plateau and surrounding provinces of Castilla y León in northwestern Spain (EU PGI-ES-A0948, EU-protected 2004).",
+  "key_dates": [
+   {
+    "year": "2004",
+    "event": "Protected as an EU PGI on 16 April 2004 (PGI-ES-A0948)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Castilla y León (PGI-ES-A0948, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
