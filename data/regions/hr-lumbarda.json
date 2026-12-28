@@ -32,10 +32,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
@@ -77,5 +77,18 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Lumbarda, ADM2); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "Lumbarda is a Korčula island wine designation in Dalmatia, Croatia, entered in the EU eAmbrosia register under PDO-HR-02869 (status: published).",
+  "key_dates": [],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Lumbarda (PDO-HR-02869, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

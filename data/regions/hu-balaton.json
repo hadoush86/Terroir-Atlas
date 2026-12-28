@@ -36,12 +36,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -238,5 +235,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Balaton is the umbrella Lake Balaton wine designation spanning Badacsony, Balatonboglár, Balaton-felvidék, Balatonfüred-Csopak, Nagy-Somló and Zala (EU PGI-HU-A1507, EU-protected 2006).",
+  "key_dates": [
+   {
+    "year": "2006",
+    "event": "Protected in the EU eAmbrosia register on 17 February 2006 (PGI-HU-A1507)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Balaton (PGI-HU-A1507, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
