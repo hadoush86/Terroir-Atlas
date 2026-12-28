@@ -14,7 +14,7 @@
   "status": "national_only",
   "year_created": {
    "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "note": "AOC Chassagne-Montrachet recognised 31 July 1937; premier cru climat list recognised 1943 (eAmbrosia); homologated cahier des charges Décret n° 2011-1753 du 2 décembre 2011. Individual climat decree date is not stated separately in the checked documents."
   },
   "governing_body": "INAO",
   "status_note": "Complementary geographical name within the AOC Chassagne-Montrachet",
@@ -60,7 +60,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -80,6 +81,53 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "Chassagne-Montrachet premier cru La Maltroie is one of 55 classified premier cru climats (dénomination géographique complémentaire) within AOC Chassagne-Montrachet (Côte de Beaune, Burgundy). AOC Chassagne-Montrachet was initially recognised by decree of 31 July 1937, its premier cru climat list was recognised in 1943 (eAmbrosia), and its homologated cahier des charges was approved by Décret n° 2011-1753 of 2 December 2011 (premier cru parcel area approved 9 June 2010). Both still white and still red wines are covered at premier cru level; no per-climat colour restriction is stated in the checked official documents.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "AOC Chassagne-Montrachet initially recognised (decree of 31 July 1937)"
+   },
+   {
+    "year": 1943,
+    "event": "Chassagne-Montrachet premier cru climat list recognised (eAmbrosia)"
+   },
+   {
+    "year": 2011,
+    "event": "Homologated cahier des charges approved (Décret n° 2011-1753, 2 December 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6898",
+    "title": "Cahier des charges de l’AOC Chassagne-Montrachet (homologué par décret n° 2011-1753 du 2 décembre 2011)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11332",
+    "title": "Single document PDO-FR-A1021 Chassagne-Montrachet, Ref. Ares(2011)1378354",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/jo/2011/12/06/0282",
+    "title": "JORF n° 0282 du 6 décembre 2011 — Décret n° 2011-1753 relatif à l’AOC Chassagne-Montrachet",
+    "publisher": "Légifrance, République française",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/chassagne-montrachet-rouge-ou-chassagne-montrachet-cote-de-beaune-9835",
+    "title": "Chassagne-Montrachet rouge ou Chassagne-Montrachet Côte de Beaune (INAO product page)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-28",
+    "tier": "official"
    }
   ]
  }
