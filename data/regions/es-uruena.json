@@ -35,9 +35,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -135,5 +134,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Urueña is a Spanish single-estate Vino de Pago PDO in Urueña, Valladolid, Castilla y León (EU PDO-ES-02485, EU-protected 2021). Its permitted red varieties are Tempranillo, Cabernet Sauvignon, Merlot and Syrah.",
+  "key_dates": [
+   {
+    "year": "2021",
+    "event": "Protected as an EU PDO on 4 November 2021 (PDO-ES-02485)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Urueña (PDO-ES-02485, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
