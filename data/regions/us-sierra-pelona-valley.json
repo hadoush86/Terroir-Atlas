@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Sierra Pelona Valley sits in a high mountain valley at 2,400–3,400 feet in the Sierra Pelona Mountains of northern Los Angeles County, California. Established on 23 August 2010 (27 CFR § 9.218), cooling mountain breezes and wide diurnal swings favour Syrah, Cabernet Sauvignon, Zinfandel and Viognier.",
+  "key_dates": [
+   {
+    "year": 2010,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.218, effective 23 August 2010)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.218",
+    "title": "27 CFR § 9.218 Sierra Pelona Valley",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

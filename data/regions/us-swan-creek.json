@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -147,5 +147,30 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Swan Creek covers rolling foothills of the Brushy Mountains across Yadkin, Wilkes and Iredell counties in western North Carolina, nested within Yadkin Valley AVA. Established on 27 May 2008 (27 CFR § 9.211), cool mountain-breeze evenings and mineral-rich Piedmont soils favour Cabernet Franc, Merlot, Chardonnay and Viognier.",
+  "key_dates": [
+   {
+    "year": 2008,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.211, effective 27 May 2008)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.211",
+    "title": "27 CFR § 9.211 Swan Creek",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

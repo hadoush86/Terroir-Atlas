@@ -66,8 +66,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -145,5 +145,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Snipes Mountain covers a narrow, uplifted rocky anticline ridge rising above the Yakima Valley floor in Yakima County, Washington, nested within Yakima Valley and Columbia Valley AVAs. Established on 20 February 2009 (27 CFR § 9.213), ancient Columbia River cobble deposits and frost-free slopes favour Cabernet Sauvignon, Syrah, Merlot and Muscat.",
+  "key_dates": [
+   {
+    "year": 2009,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.213, effective 20 February 2009)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.213",
+    "title": "27 CFR § 9.213 Snipes Mountain",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

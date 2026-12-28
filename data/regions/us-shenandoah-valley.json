@@ -64,8 +64,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -143,5 +143,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Shenandoah Valley runs between the Blue Ridge and Allegheny mountains across northwestern Virginia and eastern West Virginia. Established on 30 July 1982 (27 CFR § 9.60), rain-shadowed limestone ridges and lower humidity than the Piedmont favour Cabernet Franc, Petit Verdot, Chardonnay, Viognier and Riesling.",
+  "key_dates": [
+   {
+    "year": 1982,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.60, effective 30 July 1982)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.60",
+    "title": "27 CFR § 9.60 Shenandoah Valley",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

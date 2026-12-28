@@ -65,8 +65,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -144,5 +144,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Solano County Green Valley lies in a cool marine-gap valley just east of Napa Valley in southwestern Solano County, California, nested within North Coast AVA. Established on 28 January 1983 (27 CFR § 9.44), coastal fog and breezes off San Pablo Bay favour Pinot Noir, Chardonnay, Cabernet Sauvignon and Syrah.",
+  "key_dates": [
+   {
+    "year": 1983,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.44, effective 28 January 1983)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.44",
+    "title": "27 CFR § 9.44 Solano County Green Valley",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

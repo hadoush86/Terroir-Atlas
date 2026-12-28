@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Sloughhouse occupies rolling foothill terrain along the Cosumnes River in northeastern Lodi AVA, Sacramento County, California. Established on 16 August 2006 (27 CFR § 9.201), warm inland summers and rocky, gravelly soils produce ripe Cabernet Sauvignon, Zinfandel, Syrah and Petite Sirah.",
+  "key_dates": [
+   {
+    "year": 2006,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.201, effective 16 August 2006)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.201",
+    "title": "27 CFR § 9.201 Sloughhouse",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

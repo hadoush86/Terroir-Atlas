@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The Burn of Columbia Valley covers gentle south-facing basalt benches along the Columbia River in Klickitat County, south-central Washington, nested within Columbia Valley AVA. Established on 19 July 2021 (27 CFR § 9.276), long sunny seasons and deep windblown loess over basalt favour Cabernet Sauvignon, Merlot, Syrah and Chardonnay.",
+  "key_dates": [
+   {
+    "year": 2021,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.276, effective 19 July 2021)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.276",
+    "title": "27 CFR § 9.276 The Burn of Columbia Valley",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

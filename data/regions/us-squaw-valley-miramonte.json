@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Squaw Valley-Miramonte covers granitic Sierra Nevada foothill slopes at 1,500–3,500 feet east of Fresno in eastern Fresno County, California. Established on 8 September 2015 (27 CFR § 9.251), mountain elevation above Central Valley heat supports Cabernet Sauvignon, Zinfandel, Syrah and Barbera.",
+  "key_dates": [
+   {
+    "year": 2015,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.251, effective 8 September 2015)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.251",
+    "title": "27 CFR § 9.251 Squaw Valley-Miramonte",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
