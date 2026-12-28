@@ -24216,6 +24216,7 @@ import t12_eu12_g92 as t12g92
 import t12_eu13_g93 as t12g93
 import t12_eu14_g94 as t12g94
 import t12_eu15_g95 as t12g95
+import t12_eu16_g96 as t12g96
 
 C['gr-ismaros'] = {
     'beginner': {'taste': 'Coastal Thracian dry, semi-dry and semi-sweet whites, reds and rosés.', 'style': 'Rhodope coastal PGI in Thrace for still white, red and rosé wines.', 'grape': 'Cabernet Sauvignon, Roditis', 'food': 'Grilled seafood, roast lamb, sheep cheese'},
@@ -26083,6 +26084,168 @@ C['ro-jidvei'] = _eu_nodoc_pdo(
     'Freshwater trout, roast poultry, soft cow cheeses',
     WHITE_TEMP, WHITE_GLASS, ['seafood', 'poultry', 'cheese'],
     [{'id': 'ro-tarnave', 'why': 'Overlapping Târnave valley DOC'}, {'id': 'ro-dealurile-transilvaniei', 'why': 'Overlapping Transylvanian Plateau IG/PGI'}, {'id': 'ro-aiud', 'why': 'Adjacent Alba Transylvanian DOC'}],
+)
+
+# --- Twelfth List Group 96 (EU XVI: RO 4 + SI 3 + SK 4 + UA 2 -> 1,898 curated; 100% of data/wines) ---
+C['ro-strunga'] = _eu_nodoc_pdo(
+    'Strunga', 'Strunga', 'PDO-RO-03446', 'applied', t12g96.EU_STRU,
+    'Strunga hills in Iași county, Moldavia, eastern Romania.',
+    'Aromatic Moldavian hill whites and fruity reds (pending EU PDO specification).',
+    'Romanian DOC/PDO application in Iași county, Moldavia.',
+    'Regional Moldavian varieties',
+    'Roast poultry, stuffed cabbage rolls, soft sheep cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'ro-iasi', 'why': 'Adjacent Iași Moldavian DOC'}, {'id': 'ro-dealurile-moldovei', 'why': 'Overlapping Moldavian regional IG/PGI'}, {'id': 'ro-cotnari', 'why': 'Nearby Moldavian white DOC'}],
+)
+
+C['ro-terasele-dunarii'] = {
+    'beginner': {'taste': 'Sun-warmed Danube-bank whites, fresh rosés and ripe reds (dry to semi-sweet).', 'style': 'Southern Romanian IG/PGI along the left bank of the Danube.', 'grape': 'Fetească Neagră, Tămâioasă Românească, Băbească Neagră', 'food': 'Grilled river carp, roast pork, telemea cheese'},
+    'say': [{'text': 'Terasele Dunării', 'na': 'The checked EU eAmbrosia Terasele Dunării specification gives no pronunciation guide.', 'src': [t12g96.EU_TDUN]}],
+    'taste': {'text': 'Warm river-terrace varietal whites, rosés and reds (including dry to semi-sweet Merlot) along the left bank of the Danube.', 'general': True, 'src': [t12g96.EU_TDUN]},
+    'style': {'text': 'Southern Romanian IG/PGI following the Danube terraces from Zimnicea to Însurăței.', 'src': [t12g96.EU_TDUN]},
+    'grapes': {'text': 'Main varieties include Tămâioasă Românească, Pinot Gris, Fetească Neagră, Băbească Neagră and Muscat Ottonel, alongside Merlot and Negru de Drăgășani.', 'src': [t12g96.EU_TDUN]},
+    'levels': {'text': 'Terasele Dunării IG/PGI (EU PGI-RO-A1077): varietal still wines.', 'src': [t12g96.EU_TDUN]},
+    'area': {'text': 'Left-bank terraces of the Danube from Zimnicea to Însurăței in southern Romania.', 'src': [t12g96.EU_TDUN]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Terasele Dunării'), 'age': NO_AGE9('Terasele Dunării'),
+    'food': NA('Not available: the checked EU eAmbrosia Terasele Dunării specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'ro-insuratei', 'why': 'Overlapping Brăila Danube DOC'}, {'id': 'ro-oltina', 'why': 'Across-river Dobrogea Danube DOC'}, {'id': 'ro-colinele-dobrogei', 'why': 'Adjacent Dobrogea IG/PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['ro-viile-carasului'] = {
+    'beginner': {'taste': 'Fresh Banat hill whites and supple, fruity southwestern Romanian reds.', 'style': 'Banat foothill IG/PGI by the Dognecea mountains at 110–240 m.', 'grape': 'Fetească Neagră, Cabernet Sauvignon, Sauvignon', 'food': 'Roast pork, grilled sausages, aged sheep cheese'},
+    'say': [{'text': 'Viile Caraşului', 'na': 'The checked EU eAmbrosia Viile Caraşului specification gives no pronunciation guide.', 'src': [t12g96.EU_VCAR]}],
+    'taste': {'text': 'Varietal Banat whites (including Italian and Rhine Riesling) and medium-to-full reds from rounded 110–240 m hill ridges.', 'general': True, 'src': [t12g96.EU_VCAR]},
+    'style': {'text': 'Southwestern Romanian IG/PGI in Caraș-Severin covering varietal still white and red wines.', 'src': [t12g96.EU_VCAR]},
+    'grapes': {'text': 'Main varieties include Fetească Neagră, Muscat Ottonel, Cabernet Sauvignon, Sauvignon and Merlot, alongside Riesling.', 'src': [t12g96.EU_VCAR]},
+    'levels': {'text': 'Viile Caraşului IG/PGI (EU PGI-RO-A0032): varietal still wines.', 'src': [t12g96.EU_VCAR]},
+    'area': {'text': 'Doclin hills by the Dognecea mountains in Banat, southwestern Romania, at 110–240 m.', 'src': [t12g96.EU_VCAR]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Viile Caraşului'), 'age': NO_AGE9('Viile Caraşului'),
+    'food': NA('Not available: the checked EU eAmbrosia Viile Caraşului specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'ro-banat', 'why': 'Overlapping Banat DOC'}, {'id': 'ro-viile-timisului', 'why': 'Adjacent Banat IG/PGI'}, {'id': 'ro-recas', 'why': 'Nearby Banat DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['ro-viile-timisului'] = _eu_nodoc_pdo(
+    'Viile Timişului', 'Viile Timişului', 'PGI-RO-A0108', 'registered', t12g96.EU_VTIM,
+    'Timiș county hills in Banat, western Romania.',
+    'Approachable western Romanian Banat whites, rosés and ripe reds.',
+    'Protected Banat regional IG/PGI in western Romania (EU-protected 2007).',
+    'Regional Banat varieties',
+    'Grilled meats, roast chicken, aged cow cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'ro-recas', 'why': 'Overlapping Timiș Banat DOC'}, {'id': 'ro-banat', 'why': 'Overlapping Banat DOC'}, {'id': 'ro-viile-carasului', 'why': 'Adjacent southern Banat IG/PGI'}],
+)
+
+C['si-podravje'] = {
+    'beginner': {'taste': 'Crisp, aromatic northeastern Slovenian whites alongside fresh rosés and light reds.', 'style': 'Northeastern Slovenian Deželno vino PGO/PGI from Pohorje to Lendava.', 'grape': 'Šipon, Rumeni Muškat, Sivi Pinot', 'food': 'Pan-fried trout, roast goose, pumpkin-seed salads'},
+    'say': [{'text': 'Podravje', 'na': 'The checked EU eAmbrosia Podravje specification gives no pronunciation guide.', 'src': [t12g96.EU_PODR]}],
+    'taste': {'text': 'Fresh, aromatic continental whites (plus rosés, reds and Mlado vino) from northeastern Slovenia’s Drava and Mura hill slopes.', 'general': True, 'src': [t12g96.EU_PODR]},
+    'style': {'text': 'Northeastern Slovenian regional Deželno vino PGO/PGI spanning Štajerska Slovenija and Prekmurje.', 'src': [t12g96.EU_PODR]},
+    'grapes': {'text': 'Main varieties include Kraljevina, Rumeni Muškat, Sivi Pinot, Beli Pinot and Šipon (Furmint), alongside other permitted regional grapes.', 'src': [t12g96.EU_PODR]},
+    'levels': {'text': 'Podravje Deželno vino PGO/PGI (EU PGI-SI-A0995): regional still wines and Mlado vino.', 'src': [t12g96.EU_PODR]},
+    'area': {'text': 'Northeastern Slovenia from Pohorje to the Lendava hills between the Austrian and Croatian borders.', 'src': [t12g96.EU_PODR]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Podravje'), 'age': NO_AGE9('Podravje'),
+    'food': NA('Not available: the checked EU eAmbrosia Podravje specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'si-stajerska-slovenija', 'why': 'Overlapping Styrian Slovenia PDO'}, {'id': 'si-prekmurje', 'why': 'Overlapping northeastern Slovenian PDO'}, {'id': 'si-posavje', 'why': 'Adjacent southeastern Slovenian PGO/PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['si-posavje'] = {
+    'beginner': {'taste': 'Lively, light-bodied southeastern Slovenian whites, rosés and crisp reds.', 'style': 'Southeastern Slovenian Deželno vino PGO/PGI uniting Bela Krajina, Bizeljsko-Sremič and Dolenjska.', 'grape': 'Kraljevina, Šipon, Beli Pinot', 'food': 'Roast pork, buckwheat dishes, Alpine cheeses'},
+    'say': [{'text': 'Posavje', 'na': 'The checked EU eAmbrosia Posavje specification gives no pronunciation guide.', 'src': [t12g96.EU_POSA]}],
+    'taste': {'text': 'Brisk, food-friendly southeastern Slovenian whites, rosés, light reds and Mlado vino from the Sava river hills.', 'general': True, 'src': [t12g96.EU_POSA]},
+    'style': {'text': 'Southeastern Slovenian regional Deželno vino PGO/PGI uniting Bela Krajina, Bizeljsko-Sremič and Dolenjska.', 'src': [t12g96.EU_POSA]},
+    'grapes': {'text': 'Main varieties include Kraljevina, Rumeni Muškat, Sivi Pinot, Beli Pinot and Šipon, alongside red varieties used across Posavje.', 'src': [t12g96.EU_POSA]},
+    'levels': {'text': 'Posavje Deželno vino PGO/PGI (EU PGI-SI-A1061): regional still wines and Mlado vino.', 'src': [t12g96.EU_POSA]},
+    'area': {'text': 'Southeastern Slovenia across Bela Krajina, Bizeljsko-Sremič and Dolenjska.', 'src': [t12g96.EU_POSA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Posavje'), 'age': NO_AGE9('Posavje'),
+    'food': NA('Not available: the checked EU eAmbrosia Posavje specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'si-dolenjska', 'why': 'Overlapping Dolenjska PDO'}, {'id': 'si-bela-krajina', 'why': 'Overlapping Bela Krajina PDO'}, {'id': 'si-bizeljsko-sremic', 'why': 'Overlapping Bizeljsko-Sremič PDO'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['si-primorska'] = {
+    'beginner': {'taste': 'Sunlit Adriatic-to-Alpine Slovenian whites, structured reds and crisp rosés.', 'style': 'Western Slovenian Deželno vino PGO/PGI uniting Goriška Brda, Vipava, Kras and Istria.', 'grape': 'Malvazija, Sivi Pinot, Cabernet Sauvignon', 'food': 'Adriatic seafood, Karst prosciutto (pršut), aged sheep cheese'},
+    'say': [{'text': 'Primorska', 'na': 'The checked EU eAmbrosia Primorska specification gives no pronunciation guide.', 'src': [t12g96.EU_PRIM]}],
+    'taste': {'text': 'Mediterranean-meets-Alpine whites, rich reds, rosés and Mlado vino spanning coastal Istria, the Karst plateau, Vipava Valley and Goriška Brda.', 'general': True, 'src': [t12g96.EU_PRIM]},
+    'style': {'text': 'Western Slovenian regional Deželno vino PGO/PGI spanning four coastal and pre-Alpine districts.', 'src': [t12g96.EU_PRIM]},
+    'grapes': {'text': 'Main varieties include Cabernet Sauvignon, Rumeni Muškat, Sivi Pinot, Beli Pinot and Malvazija, alongside Rebula, Refošk and Merlot.', 'src': [t12g96.EU_PRIM]},
+    'levels': {'text': 'Primorska Deželno vino PGO/PGI (EU PGI-SI-A1094): regional still wines and Mlado vino.', 'src': [t12g96.EU_PRIM]},
+    'area': {'text': 'Western Slovenia across Vipava Valley, Goriška Brda, Kras (Karst) and Slovenian Istria.', 'src': [t12g96.EU_PRIM]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Primorska'), 'age': NO_AGE9('Primorska'),
+    'food': NA('Not available: the checked EU eAmbrosia Primorska specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'si-goriska-brda', 'why': 'Overlapping Goriška Brda PDO'}, {'id': 'si-vipavska-dolina', 'why': 'Overlapping Vipava Valley PDO'}, {'id': 'si-kras', 'why': 'Overlapping Karst plateau PDO'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['sk-racanska-frankovka'] = _eu_nodoc_pdo(
+    'Račanská frankovka', 'Račanská frankovka', 'PDO-SK-03435', 'published', t12g96.EU_RFRA,
+    'Rača district on the Little Carpathians slopes in Bratislava, western Slovakia.',
+    'Historic Little Carpathians red wine from Rača (published EU PDO entry).',
+    'Slovakian PDO entry in the Little Carpathians (status: published).',
+    'Frankovka Modrá',
+    'Roast duck, braised beef, aged mountain cheese',
+    RED_TEMP, RED_GLASS, ['poultry', 'meat', 'cheese'],
+    [{'id': 'sk-malokarpatska', 'why': 'Overlapping Little Carpathians PDO'}, {'id': 'sk-skalicky-rubin', 'why': 'Fellow Little Carpathians red PDO'}, {'id': 'sk-slovenska', 'why': 'Overlapping national Slovakian PGI'}],
+)
+
+C['sk-skalicky-rubin'] = _eu_nodoc_pdo(
+    'Skalický rubín', 'Skalický rubín', 'PDO-SK-01899', 'registered', t12g96.EU_SRUB,
+    'Skalica area in the northern Little Carpathians, western Slovakia.',
+    'Ruby-toned western Slovakian red wine from the hills around Skalica.',
+    'Protected Slovakian red-wine PDO (EU-protected 2017).',
+    'Regional Little Carpathians red varieties',
+    'Roast goose, venison stew, aged sheep cheese',
+    RED_TEMP, RED_GLASS, ['poultry', 'meat', 'cheese'],
+    [{'id': 'sk-malokarpatska', 'why': 'Overlapping Little Carpathians PDO'}, {'id': 'sk-racanska-frankovka', 'why': 'Fellow Little Carpathians red PDO entry'}, {'id': 'sk-slovenska', 'why': 'Overlapping national Slovakian PGI'}],
+)
+
+C['sk-slovenska'] = {
+    'beginner': {'taste': 'Crisp Central European whites, aromatic Gewürztraminer, fresh rosés and supple reds.', 'style': 'Nationwide Slovakian regional PGI for white, rosé and red wines.', 'grape': 'Rizling Rýnsky, Rulandské Biele, Cabernet Sauvignon', 'food': 'Roast duck, grilled river fish, bryndza sheep cheese'},
+    'say': [{'text': 'Slovenská', 'na': 'The checked EU eAmbrosia Slovenská specification gives no pronunciation guide.', 'src': [t12g96.EU_SLOV]}],
+    'taste': {'text': 'Fresh, continental white, rosé and red blends and varietal wines grown at 100–350 m across crystalline, limestone and volcanic soils.', 'general': True, 'src': [t12g96.EU_SLOV]},
+    'style': {'text': 'Nationwide Slovakian regional wine PGI covering white, rosé and red wines.', 'src': [t12g96.EU_SLOV]},
+    'grapes': {'text': 'Main varieties include Tramín Červený, Dievčie Hrozno, Cabernet Sauvignon, Rizling Rýnsky and Rulandské Biele; wines are mostly blends.', 'src': [t12g96.EU_SLOV]},
+    'levels': {'text': 'Slovenská PGI (EU PGI-SK-A1361): regional white, rosé and red wines.', 'src': [t12g96.EU_SLOV]},
+    'area': {'text': 'Winegrowing slopes and plains at 100–350 m across Slovakia.', 'src': [t12g96.EU_SLOV]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Slovenská'), 'age': NO_AGE9('Slovenská'),
+    'food': NA('Not available: the checked EU eAmbrosia Slovenská specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'sk-malokarpatska', 'why': 'Western Slovakian Little Carpathians PDO'}, {'id': 'sk-juznoslovenska', 'why': 'Southern Slovakian Danube-plain PDO'}, {'id': 'sk-nitrianska', 'why': 'Central-western Slovakian PDO'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['sk-tokajske-vino-zo-slovenskej-oblasti'] = _eu_nodoc_pdo(
+    'TOKAJSKÉ VÍNO zo slovenskej oblasti', 'TOKAJSKÉ VÍNO zo slovenskej oblasti', 'PDO-SK-02856', 'registered', t12g96.EU_TOKS,
+    'Slovakian Tokaj volcanic foothills in southeastern Košice Region, Slovakia.',
+    'Volcanic eastern Slovakian white and botrytised sweet Tokaj wines.',
+    'Protected Slovakian Tokaj PDO (EU-protected 2025).',
+    'Regional Tokaj white varieties',
+    'Foie gras, blue cheese, apricot pastries',
+    WHITE_TEMP, WHITE_GLASS, ['poultry', 'cheese'],
+    [{'id': 'sk-vinohradnicka-oblast-tokaj', 'why': 'Overlapping Slovakian Tokaj district PDO'}, {'id': 'hu-tokaj', 'why': 'Cross-border Hungarian Tokaj PDO'}, {'id': 'sk-vychodoslovenska', 'why': 'Adjacent Eastern Slovakia PDO'}],
+)
+
+C['ua-acha-abag'] = _eu_nodoc_pdo(
+    'Аша-Aбаг', 'Acha-Abag', 'PGI-UA-03461', 'applied', t12g96.EU_AABA,
+    'Shabo terroir on the Dniester estuary and Black Sea coast in Odesa Oblast, southern Ukraine.',
+    'Black Sea sandy-terrace coastal whites and ripe reds (pending EU PGI specification).',
+    'Ukrainian PGI application on the Black Sea coast in Odesa Oblast.',
+    'Regional Black Sea varieties',
+    'Grilled Black Sea fish, roast duck, aged sheep cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'ua-chabag', 'why': 'Adjacent Shabo PDO application'}, {'id': 'ua-novyj-svit-novy-svet', 'why': 'Fellow Ukrainian GI entry'}, {'id': 'ua-soniachna-dolyna-soniachna-dolina', 'why': 'Fellow Ukrainian GI entry'}],
+)
+
+C['ua-chabag'] = _eu_nodoc_pdo(
+    'Шабаг', 'Chabag', 'PDO-UA-03439', 'applied', t12g96.EU_CHAB,
+    'Shabo terroir along the Dniester estuary in Odesa Oblast, southern Ukraine.',
+    'Maritime Black Sea estuary whites and structured reds (pending EU PDO specification).',
+    'Ukrainian PDO application in Shabo, Odesa Oblast.',
+    'Regional Black Sea varieties',
+    'Grilled Black Sea seafood, roast lamb, aged hard cheeses',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'ua-acha-abag', 'why': 'Adjacent Shabo PGI application'}, {'id': 'ua-novyj-svit-novy-svet', 'why': 'Fellow Ukrainian GI entry'}, {'id': 'ua-soniachna-dolyna-soniachna-dolina', 'why': 'Fellow Ukrainian GI entry'}],
 )
 
 if __name__ == '__main__':
