@@ -28898,6 +28898,94 @@ C['us-yucaipa-valley'] = _us_ava(
     [{'id': 'us-cucamonga-valley', 'why': 'Historic Inland Empire appellation immediately west'}, {'id': 'us-temecula-valley', 'why': 'Southern California coastal-gap appellation to the south'}, {'id': 'us-south-coast', 'why': 'Southern California macro-AVA to the south and west'}],
 )
 
+
+import t13_fr1_g105 as t13fr105
+
+# Parent stale fix (Pack 01+02): reflect homologated Décret n° 2011-1753 mention forms and parcel approval date
+if 'fr-chassagne-montrachet' in C:
+    C['fr-chassagne-montrachet']['levels'] = {
+        'text': (
+            'Village AOC and 55 lieux-dits (climats) classified as Premier Cru (Décret n° 2011-1753; premier cru parcel '
+            'area approved 9 June 2010). Labels may use “premier cru” alone, “premier cru” with a listed climat, or a '
+            'listed climat name alone. Three separate Grand Cru AOCs also lie in the commune: Montrachet, '
+            'Bâtard-Montrachet and Criots-Bâtard-Montrachet.'
+        ),
+        'src': [t13fr105.CDC_CM, t13fr105.JORF_CM, t13fr105.INAO_CM],
+    }
+
+_CM_TEMP = {
+    'text': 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.',
+    'general': True,
+    'src': [{
+        'url': 'https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html',
+        'title': 'Serving temperature, revealing aromas (general guide by wine type)',
+        'publisher': 'BIVB, bourgogne-wines.com',
+        'accessed': '2026-12-16',
+        'tier': 'official',
+    }],
+}
+_CM_GLASS = {
+    'text': 'General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.',
+    'general': True,
+    'src': [{
+        'url': 'https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html',
+        'title': 'Choosing the right wine glass (general guide)',
+        'publisher': 'BIVB, bourgogne-wines.com',
+        'accessed': '2026-12-16',
+        'tier': 'official',
+    }],
+}
+
+
+def _fr_chassagne_1er(climat, local_name):
+    return {
+        'checked': '2026-12-28',
+        'wine': local_name,
+        'colour': 'White and red',
+        'grape': 'Chardonnay, Pinot Noir',
+        'say': [{'text': local_name, 'na': 'No checked official source gives a pronunciation guide for this climat name.', 'src': [t13fr105.INAO_CM]}],
+        'taste': {'na': f'Not available: the checked INAO cahier des charges and eAmbrosia single document list {climat} as a classified premier cru climat without per-climat tasting notes.'},
+        'style': {
+            'text': f'Classified premier cru climat of AOC Chassagne-Montrachet (parent AOC rules cover still white and still red wines; no per-climat colour restriction is stated in the checked official documents).',
+            'general': True,
+            'src': [t13fr105.CDC_CM, t13fr105.EAMB_CM],
+        },
+        'grapes': {
+            'text': 'Parent AOC Chassagne-Montrachet premier cru rules (Décret n° 2011-1753): white — Chardonnay B and Pinot Blanc B; red — Pinot Noir N principal, with Chardonnay B, Pinot Blanc B and Pinot Gris G accessory (interplanted only, max 15% combined per parcel).',
+            'src': [t13fr105.CDC_CM, t13fr105.JORF_CM],
+        },
+        'levels': {
+            'text': (
+                f'Premier cru climat (DGC) of AOC Chassagne-Montrachet (Décret n° 2011-1753; premier cru parcel area approved '
+                '9 June 2010; 55 classified climats). Premier cru minimums: 187 g/l sugar / 11.5% natural alcohol (white), '
+                '189 g/l / 11.0% (red); base yield 55 hl/ha white, 48 hl/ha red (ceilings 62 / 56 hl/ha); max 14.0% after '
+                'enrichment; élevage until at least 15 June after harvest, consumer release from 30 June (ageing before sale, '
+                'not a keeping claim).'
+            ),
+            'src': [t13fr105.CDC_CM, t13fr105.EAMB_CM, t13fr105.JORF_CM],
+        },
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) within the delimited premier cru parcel area of AOC Chassagne-Montrachet (communes of Chassagne-Montrachet and Remigny). Per-climat soil details are not stated in the checked official specification.',
+            'src': [t13fr105.INAO_CM, t13fr105.CDC_CM],
+        },
+        'temp': _CM_TEMP,
+        'glass': _CM_GLASS,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-chassagne-montrachet', 'why': 'Parent village appellation encompassing all 55 premier cru climats'},
+            {'id': 'fr-puligny-montrachet', 'why': 'Immediate northern Côte de Beaune neighbour sharing the Montrachet slope'},
+            {'id': 'fr-saint-aubin', 'why': 'Adjacent limestone valley immediately west'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _climat, _local in t13fr105.CLIMATS:
+    C[_rid] = _fr_chassagne_1er(_climat, _local)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
