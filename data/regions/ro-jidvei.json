@@ -33,10 +33,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
@@ -78,5 +78,23 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Jidvei, PPLA2); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "Jidvei is a Târnave valley DOC/PDO in Transylvania, Romania, protected in the EU eAmbrosia register (EU PDO-RO-02854, EU-protected 2025).",
+  "key_dates": [
+   {
+    "year": "2025",
+    "event": "Protected as an EU PDO on 23 January 2025 (PDO-RO-02854)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Jidvei (PDO-RO-02854, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
