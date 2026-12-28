@@ -10,6 +10,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 
 ## Polish pass before Tier 5 (23 Dec, from ta-v10-146)
 
+- **ta-v10-298 (Group 103 — US VII 25, 2,073 curated — Thirteenth List US 200 AVAs, 7/8):** Added `t13_us7_g103.py` + 25 curated US TTB AVA pages (Santa Clara Valley through Tip of the Mitt). Total curated: **2,073** (25 US AVAs remaining in final Group 104).
 - **ta-v10-297 (Group 102 — US VI 25, 2,048 curated — Thirteenth List US 200 AVAs, 6/8):** Added `t13_us6_g102.py` + 25 curated US TTB AVA pages (Pine Mountain-Cloverdale Peak through San Ysidro District). Total curated: **2,048** (50 US AVAs remaining across 2 groups).
 - **ta-v10-296 (Group 101 — US V 25, 2,023 curated — Thirteenth List US 200 AVAs, 5/8):** Added `t13_us5_g101.py` + 25 curated US TTB AVA pages (Mississippi Delta through Paulsell Valley). Total curated: **2,023** (passing 2,000 curated; 75 US AVAs remaining across 3 groups).
 - **ta-v10-295 (Group 100 — US IV 25, 1,998 curated — Thirteenth List US 200 AVAs, 4/8):** Added `t13_us4_g100.py` + 25 curated US TTB AVA pages (Lake Wisconsin through Mimbres Valley). Total curated: **1,998** (100 US AVAs remaining across 4 groups).
