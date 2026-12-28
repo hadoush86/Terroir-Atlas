@@ -66,8 +66,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -145,5 +145,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Upper Lake Valley occupies the northernmost basin above Clear Lake in Lake County, California, nested within Clear Lake and North Coast AVAs. Established on 5 July 2022 (27 CFR § 9.286), mountain air drainage and deep alluvial soils favour Sauvignon Blanc, Cabernet Sauvignon and Zinfandel.",
+  "key_dates": [
+   {
+    "year": 2022,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.286, effective 5 July 2022)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.286",
+    "title": "27 CFR § 9.286 Upper Lake Valley",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

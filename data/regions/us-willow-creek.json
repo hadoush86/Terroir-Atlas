@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Willow Creek sits along the Trinity River valley straddling Humboldt and Trinity counties in far northwestern California. Established on 19 September 1983 (27 CFR § 9.85), warmer inland river benches above coastal fog favour Cabernet Sauvignon, Merlot, Syrah and Chardonnay.",
+  "key_dates": [
+   {
+    "year": 1983,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.85, effective 19 September 1983)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.85",
+    "title": "27 CFR § 9.85 Willow Creek",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

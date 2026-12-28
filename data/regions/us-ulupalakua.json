@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Ulupalakua covers cool, high-elevation volcanic slopes on the southern flank of Haleakalā on Maui, Hawaii. Established on 2 August 2021 (27 CFR § 9.278), Hawaii’s first AVA sits at roughly 1,600–2,000 feet with trade-wind cooling for Syrah, Malbec, Grenache and Chenin Blanc.",
+  "key_dates": [
+   {
+    "year": 2021,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.278, effective 2 August 2021)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.278",
+    "title": "27 CFR § 9.278 Ulupalakua",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

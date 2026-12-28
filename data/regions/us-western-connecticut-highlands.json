@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Western Connecticut Highlands covers rolling glacial-till uplands across Litchfield, Fairfield, New Haven and Hartford counties in western Connecticut. Established on 10 March 1988 (27 CFR § 9.122), cooler inland hills favour Chardonnay, Seyval Blanc, Vidal Blanc, Cabernet Franc and Marquette.",
+  "key_dates": [
+   {
+    "year": 1988,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.122, effective 10 March 1988)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.122",
+    "title": "27 CFR § 9.122 Western Connecticut Highlands",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

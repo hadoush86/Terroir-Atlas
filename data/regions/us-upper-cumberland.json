@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Upper Cumberland spans the Highland Rim and western Cumberland Plateau across eight counties in north-central Tennessee. Established on 15 May 2024 (27 CFR § 9.294), elevated limestone and sandstone ridges favour Muscadine, Chambourcin, Seyval Blanc, Vidal Blanc and Cabernet Franc.",
+  "key_dates": [
+   {
+    "year": 2024,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.294, effective 15 May 2024)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.294",
+    "title": "27 CFR § 9.294 Upper Cumberland",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

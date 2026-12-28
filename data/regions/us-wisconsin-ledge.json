@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Wisconsin Ledge follows the Niagara Escarpment limestone ridge along Lake Michigan and Green Bay across eleven counties in eastern Wisconsin. Established on 23 April 2012 (27 CFR § 9.224), lake-effect moderation and glacial-till slopes favour Marquette, Frontenac, La Crescent, Brianna and Riesling.",
+  "key_dates": [
+   {
+    "year": 2012,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.224, effective 23 April 2012)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.224",
+    "title": "27 CFR § 9.224 Wisconsin Ledge",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

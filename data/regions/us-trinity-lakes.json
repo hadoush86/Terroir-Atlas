@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Trinity Lakes covers high mountain valleys surrounding Trinity and Lewiston lakes in Trinity County, northwestern California. Established on 29 April 2005 (27 CFR § 9.184), lake-moderated sites at roughly 2,000–3,000 feet support Pinot Noir, Syrah, Cabernet Sauvignon and Sauvignon Blanc.",
+  "key_dates": [
+   {
+    "year": 2005,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.184, effective 29 April 2005)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.184",
+    "title": "27 CFR § 9.184 Trinity Lakes",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

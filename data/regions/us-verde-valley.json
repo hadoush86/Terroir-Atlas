@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Verde Valley occupies a high-desert river basin at 3,000–5,000 feet south of the Mogollon Rim in Yavapai County, central Arizona. Established on 10 December 2021 (27 CFR § 9.280), intense high-desert sun and cool river-corridor nights favour Syrah, Malvasia Bianca, Sangiovese and Cabernet Sauvignon.",
+  "key_dates": [
+   {
+    "year": 2021,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.280, effective 10 December 2021)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.280",
+    "title": "27 CFR § 9.280 Verde Valley",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

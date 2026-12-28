@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Virginia’s Eastern Shore occupies the southern tip of the Delmarva Peninsula between Chesapeake Bay and the Atlantic Ocean in Accomack and Northampton counties, Virginia. Established on 10 December 1990 (27 CFR § 9.135), maritime breezes and sandy coastal soils favour Chardonnay, Merlot, Cabernet Franc and Petit Verdot.",
+  "key_dates": [
+   {
+    "year": 1990,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.135, effective 10 December 1990)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.135",
+    "title": "27 CFR § 9.135 Virginia’s Eastern Shore",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

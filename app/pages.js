@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['28 December 2026', '10.299', ['Group 104 curated US VIII guides — final 25 of 200 remaining US TTB AVAs from Tracy Hills to Yucaipa Valley (2,098 curated total; 200/200 existing US AVAs complete).']],
   ['28 December 2026', '10.298', ['Group 103 curated US VII guides — seventh 25 of 200 remaining US TTB AVAs from Santa Clara Valley to Tip of the Mitt (2,073 curated total; Thirteenth List US 7/8, 25 US AVAs remaining in final Group 104).']],
   ['28 December 2026', '10.297', ['Group 102 curated US VI guides — sixth 25 of 200 remaining US TTB AVAs from Pine Mountain-Cloverdale Peak to San Ysidro District (2,048 curated total; Thirteenth List US 6/8, 50 US AVAs remaining across 2 groups).']],
   ['28 December 2026', '10.296', ['Group 101 curated US V guides — fifth 25 of 200 remaining US TTB AVAs from Mississippi Delta to Paulsell Valley (2,023 curated total, passing 2,000 curated; Thirteenth List US 5/8, 75 US AVAs remaining across 3 groups).']],
