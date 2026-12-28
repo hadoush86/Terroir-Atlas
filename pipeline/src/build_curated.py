@@ -24214,6 +24214,7 @@ import t12_eu10_g90 as t12g90
 import t12_eu11_g91 as t12g91
 import t12_eu12_g92 as t12g92
 import t12_eu13_g93 as t12g93
+import t12_eu14_g94 as t12g94
 
 C['gr-ismaros'] = {
     'beginner': {'taste': 'Coastal Thracian dry, semi-dry and semi-sweet whites, reds and rosés.', 'style': 'Rhodope coastal PGI in Thrace for still white, red and rosé wines.', 'grape': 'Cabernet Sauvignon, Roditis', 'food': 'Grilled seafood, roast lamb, sheep cheese'},
@@ -25500,6 +25501,260 @@ C['hu-soltvadkerti'] = _eu_nodoc_pdo(
     'Grilled freshwater fish, roast chicken, light cheeses',
     MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'cheese'],
     [{'id': 'hu-kunsag', 'why': 'Overlapping Kunság Great Plain PDO'}, {'id': 'hu-izsaki-arany-sarfeher', 'why': 'Nearby Bács-Kiskun white PDO'}, {'id': 'hu-duna-tisza-kozi', 'why': 'Overlapping Danube–Tisza PGI'}],
+)
+
+# --- Twelfth List Group 94 (EU XIV: HU 2 + IT 2 + MT 1 + NL 18 + PL 2 -> 1,860 curated) ---
+C['hu-sumeg'] = _eu_nodoc_pdo(
+    'Sümeg', 'Sümeg', 'PDO-HU-02823', 'registered', t12g94.EU_SUME,
+    'Sümeg hills north of Lake Balaton in Veszprém county, western Hungary.',
+    'Crisp western Hungarian upland wines from the hills around Sümeg.',
+    'Protected western Hungarian PDO (EU-protected 2026).',
+    'Regional Balaton upland varieties',
+    'Grilled lake fish, roast poultry, semi-hard sheep cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'cheese'],
+    [{'id': 'hu-balaton-felvidek', 'why': 'Adjacent Balaton Uplands PDO'}, {'id': 'hu-nagy-somlo', 'why': 'Nearby volcanic Transdanubian PDO'}, {'id': 'hu-balaton', 'why': 'Umbrella Lake Balaton designation'}],
+)
+
+C['hu-zemplen'] = {
+    'beginner': {'taste': 'Crisp northern Hungarian whites plus rare hand-picked vine-frozen ice wine.', 'style': 'Borsod-Abaúj-Zemplén regional tájbor PGI dedicated exclusively to white wine.', 'grape': 'Furmint, Hárslevelű, Olaszrizling', 'food': 'Roast duck, grilled trout, aged cow cheese'},
+    'say': [{'text': 'Zemplén', 'na': 'The checked EU eAmbrosia Zemplén specification gives no pronunciation guide.', 'src': [t12g94.EU_ZEMP]}],
+    'taste': {'text': 'Cool-hill northern Hungarian dry-to-sweet white wines plus unsweetened ice wine hand-picked from vine-frozen grapes.', 'general': True, 'src': [t12g94.EU_ZEMP]},
+    'style': {'text': 'Regional tájbor PGI in northern Hungary dedicated exclusively to white wine, including ice wine.', 'src': [t12g94.EU_ZEMP]},
+    'grapes': {'text': 'Main varieties include Olasz rizling, Hárslevelű, Furmint, Cserszegi fűszeres and Chardonnay; Kövérszőlő, Sárga muskotály and Zéta are also permitted.', 'src': [t12g94.EU_ZEMP]},
+    'levels': {'text': 'Zemplén PGI (EU PGI-HU-A1375): white regional wine (tájbor) and ice wine.', 'src': [t12g94.EU_ZEMP]},
+    'area': {'text': 'Slopes of the Zemplén hills in Borsod-Abaúj-Zemplén county, northern Hungary.', 'src': [t12g94.EU_ZEMP]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Zemplén'), 'age': NO_AGE9('Zemplén'),
+    'food': NA('Not available: the checked EU eAmbrosia Zemplén specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'hu-tokaj', 'why': 'Adjacent Zemplén volcanic white PDO'}, {'id': 'hu-felso-magyarorszag', 'why': 'Overlapping Upper Hungary regional PGI'}, {'id': 'hu-eger', 'why': 'Nearby northern Hungarian PDO'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['it-casavecchia-di-pontelatone'] = {
+    'beginner': {'taste': 'Full-bodied, tannic Campanian dry red from the ancient local Casavecchia grape.', 'style': 'Caserta hill DOC/PDO dedicated to dry red Casavecchia wine.', 'grape': 'Casavecchia', 'food': 'Braised beef ragù, roast lamb, aged provolone'},
+    'say': [{'text': 'Casavecchia di Pontelatone', 'na': 'The checked EU eAmbrosia Casavecchia di Pontelatone specification gives no pronunciation guide.', 'src': [t12g94.EU_CPON]}],
+    'taste': {'text': 'Dry, tannic, full-bodied Campanian red anchored by the indigenous Casavecchia variety.', 'general': True, 'src': [t12g94.EU_CPON]},
+    'style': {'text': 'Campanian DOC/PDO in Caserta dedicated to dry red wine from Casavecchia.', 'src': [t12g94.EU_CPON]},
+    'grapes': {'text': 'Main variety: Casavecchia.', 'src': [t12g94.EU_CPON]},
+    'levels': {'text': 'Casavecchia di Pontelatone DOC/PDO (EU PDO-IT-A0241).', 'src': [t12g94.EU_CPON]},
+    'area': {'text': 'Hills between Monte Maggiore and the Tifatini mountains around Pontelatone, province of Caserta, Campania, Italy.', 'src': [t12g94.EU_CPON]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Casavecchia di Pontelatone'), 'age': NO_AGE9('Casavecchia di Pontelatone'),
+    'food': NA('Not available: the checked EU eAmbrosia Casavecchia di Pontelatone specification names no specific dish pairings.'), 'foods': ['meat', 'cheese'],
+    'try': [{'id': 'it-campania', 'why': 'Overlapping regional Campania IGT'}, {'id': 'it-falerno-del-massico', 'why': 'Nearby Caserta red DOC'}, {'id': 'it-galluccio', 'why': 'Nearby Caserta volcanic DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['it-romagna'] = {
+    'beginner': {'taste': 'Cherry-bright Sangiovese reds, crisp Trebbiano and Pagadebit whites, Albana sparklers and sweet Cagnina.', 'style': 'Emilia-Romagna varietal DOC/PDO spanning still, sparkling and Riserva wines.', 'grape': 'Sangiovese, Trebbiano Romagnolo, Albana', 'food': 'Tagliatelle al ragù, piadina with cured meats, aged Parmigiano'},
+    'say': [{'text': 'Romagna', 'na': 'The checked EU eAmbrosia Romagna specification gives no pronunciation guide.', 'src': [t12g94.EU_ROMA]}],
+    'taste': {'text': 'Varietal Romagna range from savoury Sangiovese (including Riserva) and crisp Trebbiano/Pagadebit whites to Albana Spumante and sweet-fruity Cagnina.', 'general': True, 'src': [t12g94.EU_ROMA]},
+    'style': {'text': 'Broad Emilia-Romagna DOC/PDO covering varietal still reds and whites, Riserva Sangiovese and Albana Spumante.', 'src': [t12g94.EU_ROMA]},
+    'grapes': {'text': 'Main varieties: Sangiovese, Trebbiano Romagnolo, Albana, Bombino Bianco (Pagadebit) and Terrano (Cagnina).', 'src': [t12g94.EU_ROMA]},
+    'levels': {'text': 'Romagna DOC/PDO (EU PDO-IT-A0507): varietal still, sparkling and Riserva tiers.', 'src': [t12g94.EU_ROMA]},
+    'area': {'text': 'Romagna in eastern Emilia-Romagna, northern-central Italy.', 'src': [t12g94.EU_ROMA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Romagna'), 'age': NO_AGE9('Romagna'),
+    'food': NA('Not available: the checked EU eAmbrosia Romagna specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'it-romagna-albana', 'why': 'Overlapping Romagna Albana DOCG'}, {'id': 'it-colli-romagna-centrale', 'why': 'Overlapping Romagna hill DOC'}, {'id': 'it-emilia-romagna', 'why': 'Broader Emilia-Romagna region'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['mt-maltese-islands'] = {
+    'beginner': {'taste': 'Sun-warmed Mediterranean island whites, reds, rosés and sparkling wines.', 'style': 'Archipelago-wide Malta & Gozo IGT/PGI for still and sparkling wines.', 'grape': 'Girgentina, Ġellewża, Vermentino', 'food': 'Grilled lampuki fish, rabbit stew (fenkata), Maltese ġbejna cheese'},
+    'say': [{'text': 'Maltese Islands', 'na': 'The checked EU eAmbrosia Maltese Islands specification gives no pronunciation guide.', 'src': [t12g94.EU_MTIS]}],
+    'taste': {'text': 'Sea-cooled Mediterranean island whites, reds, rosés and sparkling wines from Malta and Gozo.', 'general': True, 'src': [t12g94.EU_MTIS]},
+    'style': {'text': 'Archipelago-wide Maltese PGI/IGT covering still, sparkling and semi-sparkling wines.', 'src': [t12g94.EU_MTIS]},
+    'grapes': {'text': 'Main varieties include Sauvignon Blanc, Vermentino, Cabernet Franc, Cabernet Sauvignon and Grenache, alongside indigenous Girgentina and Ġellewża.', 'src': [t12g94.EU_MTIS]},
+    'levels': {'text': 'Maltese Islands IGT/PGI (EU PGI-MT-A1631): still, sparkling and semi-sparkling wines.', 'src': [t12g94.EU_MTIS]},
+    'area': {'text': 'Islands of Malta and Gozo in the central Mediterranean.', 'src': [t12g94.EU_MTIS]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Maltese Islands'), 'age': NO_AGE9('Maltese Islands'),
+    'food': NA('Not available: the checked EU eAmbrosia Maltese Islands specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'mt-malta', 'why': 'Overlapping Malta island DOK/PDO'}, {'id': 'mt-gozo', 'why': 'Overlapping Gozo island DOK/PDO'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+def _nl_pgi(name, code, src_var, area_txt, soil_phrase, try_list):
+    return {
+        'beginner': {
+            'taste': f'Cool-climate Dutch still and sparkling whites and light reds from {soil_phrase}.',
+            'style': f'Dutch provincial PGI ({name}) for still, sparkling and semi-sparkling wines.',
+            'grape': 'Permitted Dutch wine varieties',
+            'food': 'North Sea fish, steamed mussels, young Gouda cheese',
+        },
+        'say': [{'text': name, 'na': f'The checked EU eAmbrosia {name} specification gives no pronunciation guide.', 'src': [src_var]}],
+        'taste': {'text': f'Cool-climate northern European white and red still wines (minimum 6.5% vol) plus sparkling and semi-sparkling styles from {soil_phrase}.', 'general': True, 'src': [src_var]},
+        'style': {'text': f'Dutch provincial PGI covering still white and red wine alongside sparkling, quality sparkling and semi-sparkling styles.', 'src': [src_var]},
+        'grapes': {'text': 'Permitted varieties are governed by the national Dutch wine regulation (HPA verordening wijn 2009) rather than listed individually in the EU summary.', 'src': [src_var]},
+        'levels': {'text': f'{name} PGI/BGA (EU {code}): still and sparkling provincial wines.', 'src': [src_var]},
+        'area': {'text': area_txt, 'src': [src_var]},
+        'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9(name), 'age': NO_AGE9(name),
+        'food': NA(f'Not available: the checked EU eAmbrosia {name} specification names no specific dish pairings.'),
+        'foods': ['seafood', 'poultry', 'cheese'],
+        'try': try_list,
+        'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+    }
+
+C['nl-de-voerendaalse-bergen'] = _eu_nodoc_pdo(
+    'De Voerendaalse Bergen', 'De Voerendaalse Bergen', 'PDO-NL-02776', 'registered', t12g94.EU_VOER,
+    'Chalk hills around Voerendaal in southern Limburg, the Netherlands.',
+    'Cool-climate southern Limburg chalk-hill wines from Voerendaal.',
+    'Protected southern Limburg PDO in the Netherlands (EU-protected 2023).',
+    'Cool-climate Dutch varieties',
+    'White asparagus, freshwater fish, aged Limburg cheeses',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'cheese'],
+    [{'id': 'nl-limburg', 'why': 'Overlapping Limburg provincial PGI'}, {'id': 'nl-mergelland', 'why': 'Adjacent southern Limburg chalk PDO'}, {'id': 'nl-vijlen', 'why': 'Nearby southern Limburg hill PDO'}],
+)
+
+C['nl-drenthe'] = _nl_pgi(
+    'Drenthe', 'PGI-NL-A0969', t12g94.EU_DREN,
+    'Province of Drenthe in the northeastern Netherlands, on Ice Age sandy soils and boulder clay.',
+    'glacial sand and boulder clay',
+    [{'id': 'nl-groningen', 'why': 'Adjacent northern Dutch PGI'}, {'id': 'nl-overijssel', 'why': 'Adjacent eastern Dutch PGI'}, {'id': 'nl-friesland', 'why': 'Adjacent northern Dutch PGI'}],
+)
+C['nl-flevoland'] = _nl_pgi(
+    'Flevoland', 'PGI-NL-A0380', t12g94.EU_FLEV,
+    'Province of Flevoland in the central Netherlands, on reclaimed IJsselmeer sea-clay polders.',
+    'young reclaimed sea-clay polders',
+    [{'id': 'nl-gelderland', 'why': 'Adjacent eastern Dutch PGI'}, {'id': 'nl-overijssel', 'why': 'Adjacent northeastern Dutch PGI'}, {'id': 'nl-utrecht', 'why': 'Adjacent central Dutch PGI'}],
+)
+C['nl-friesland'] = _nl_pgi(
+    'Friesland', 'PGI-NL-A0972', t12g94.EU_FRIE,
+    'Province of Friesland in the northern Netherlands, across coastal sea clay, peat and eastern sands.',
+    'coastal sea clay and sandy soils',
+    [{'id': 'nl-groningen', 'why': 'Adjacent northern Dutch PGI'}, {'id': 'nl-drenthe', 'why': 'Adjacent northeastern Dutch PGI'}, {'id': 'nl-flevoland', 'why': 'Adjacent IJsselmeer polder PGI'}],
+)
+C['nl-gelderland'] = _nl_pgi(
+    'Gelderland', 'PGI-NL-A0962', t12g94.EU_GELD,
+    'Province of Gelderland in the eastern Netherlands, spanning river clays of the Betuwe, Veluwe sands and the Achterhoek.',
+    'Rhine–Waal river clays and sandy hills',
+    [{'id': 'nl-achterhoek-winterswijk', 'why': 'Sub-regional Gelderland PDO'}, {'id': 'nl-oolde', 'why': 'Sub-regional Achterhoek PDO'}, {'id': 'nl-rivierenland', 'why': 'Sub-regional river-delta PDO'}],
+)
+C['nl-groningen'] = _nl_pgi(
+    'Groningen', 'PGI-NL-A0970', t12g94.EU_GRON,
+    'Province of Groningen in the far northeastern Netherlands, on coastal sea clay and sandy soils.',
+    'northern coastal clay and wind-blown sand',
+    [{'id': 'nl-drenthe', 'why': 'Adjacent northeastern Dutch PGI'}, {'id': 'nl-friesland', 'why': 'Adjacent northern Dutch PGI'}],
+)
+C['nl-limburg'] = _nl_pgi(
+    'Limburg', 'PGI-NL-A0961', t12g94.EU_LIMB,
+    'Province of Limburg in the southeastern Netherlands, from the Maas valley to the southern chalk hills.',
+    'southern Limburg hills and Maas terraces',
+    [{'id': 'nl-mergelland', 'why': 'Sub-regional southern Limburg PDO'}, {'id': 'nl-vijlen', 'why': 'Sub-regional southern Limburg hill PDO'}, {'id': 'nl-de-voerendaalse-bergen', 'why': 'Sub-regional Voerendaal chalk PDO'}],
+)
+C['nl-noord-brabant'] = _nl_pgi(
+    'Noord-Brabant', 'PGI-NL-A0964', t12g94.EU_NBRA,
+    'Province of Noord-Brabant in the southern Netherlands, mostly wind-blown loamy sand and northwestern sea clay.',
+    'wind-blown loamy sand and sea clay',
+    [{'id': 'nl-limburg', 'why': 'Adjacent southeastern Dutch PGI'}, {'id': 'nl-gelderland', 'why': 'Adjacent river-valley PGI'}, {'id': 'nl-zeeland', 'why': 'Adjacent southwestern coastal PGI'}],
+)
+C['nl-noord-holland'] = _nl_pgi(
+    'Noord-Holland', 'PGI-NL-A0966', t12g94.EU_NHOL,
+    'Province of Noord-Holland in the northwestern Netherlands, from the Gooi glacial sands to coastal polders.',
+    'glacial Gooi sands and coastal clay',
+    [{'id': 'nl-zuid-holland', 'why': 'Adjacent western coastal PGI'}, {'id': 'nl-utrecht', 'why': 'Adjacent central Dutch PGI'}, {'id': 'nl-flevoland', 'why': 'Adjacent IJsselmeer PGI'}],
+)
+
+C['nl-oolde'] = _eu_nodoc_pdo(
+    'Oolde', 'Oolde', 'PDO-NL-02230', 'registered', t12g94.EU_OOLD,
+    'Oolde near Laren in the Achterhoek, Gelderland, eastern Netherlands.',
+    'Cool-climate eastern Dutch estate-zone wines from Oolde.',
+    'Protected Achterhoek PDO in Gelderland (EU-protected 2018).',
+    'Cool-climate Dutch varieties',
+    'Freshwater fish, roast poultry, farmhouse Gouda',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'cheese'],
+    [{'id': 'nl-gelderland', 'why': 'Overlapping Gelderland provincial PGI'}, {'id': 'nl-achterhoek-winterswijk', 'why': 'Fellow Achterhoek PDO'}, {'id': 'nl-twente', 'why': 'Nearby eastern Overijssel PDO'}],
+)
+
+C['nl-overijssel'] = _nl_pgi(
+    'Overijssel', 'PGI-NL-A0968', t12g94.EU_OVER,
+    'Province of Overijssel in the eastern Netherlands, on fine wind-blown sand and eastern boulder clay.',
+    'wind-blown sand and boulder clay',
+    [{'id': 'nl-twente', 'why': 'Sub-regional eastern Overijssel PDO'}, {'id': 'nl-gelderland', 'why': 'Adjacent eastern Dutch PGI'}, {'id': 'nl-drenthe', 'why': 'Adjacent northern Dutch PGI'}],
+)
+
+C['nl-rivierenland'] = _eu_nodoc_pdo(
+    'Rivierenland', 'Rivierenland', 'PDO-NL-02774', 'registered', t12g94.EU_RIVI,
+    'Rivierenland along the Rhine, Waal and Maas rivers in Gelderland, the Netherlands.',
+    'Crisp river-clay Dutch wines from the Rhine–Waal–Maas delta.',
+    'Protected Dutch river-delta PDO (EU-protected 2022).',
+    'Cool-climate Dutch varieties',
+    'Grilled river fish, roast chicken, aged farmhouse cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'cheese'],
+    [{'id': 'nl-gelderland', 'why': 'Overlapping Gelderland provincial PGI'}, {'id': 'nl-utrecht', 'why': 'Adjacent central Dutch PGI'}, {'id': 'nl-noord-brabant', 'why': 'Adjacent southern Dutch PGI'}],
+)
+
+C['nl-schouwen-duiveland'] = _eu_nodoc_pdo(
+    'Schouwen-Duiveland', 'Schouwen-Duiveland', 'PDO-NL-02775', 'registered', t12g94.EU_SCHO,
+    'Island of Schouwen-Duiveland in Zeeland, southwestern Netherlands.',
+    'Maritime North Sea island wines from Zeeland.',
+    'Protected Zeeland coastal island PDO (EU-protected 2023).',
+    'Cool-climate Dutch varieties',
+    'Zeeland oysters, steamed mussels, coastal shellfish',
+    WHITE_TEMP, WHITE_GLASS, ['seafood', 'poultry', 'cheese'],
+    [{'id': 'nl-zeeland', 'why': 'Overlapping Zeeland provincial PGI'}, {'id': 'nl-zuid-holland', 'why': 'Adjacent coastal Dutch PGI'}, {'id': 'nl-noord-brabant', 'why': 'Adjacent southern Dutch PGI'}],
+)
+
+C['nl-twente'] = _eu_nodoc_pdo(
+    'Twente', 'Twente', 'PDO-NL-02873', 'registered', t12g94.EU_TWEN,
+    'Twente in eastern Overijssel along the German border, the Netherlands.',
+    'Cool-climate eastern Dutch hill wines from Twente.',
+    'Protected Overijssel PDO in the eastern Netherlands (EU-protected 2024).',
+    'Cool-climate Dutch varieties',
+    'Roast poultry, pork tenderloin, aged cow cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'cheese'],
+    [{'id': 'nl-overijssel', 'why': 'Overlapping Overijssel provincial PGI'}, {'id': 'nl-oolde', 'why': 'Nearby Achterhoek PDO'}, {'id': 'nl-achterhoek-winterswijk', 'why': 'Nearby Gelderland border PDO'}],
+)
+
+C['nl-utrecht'] = _nl_pgi(
+    'Utrecht', 'PGI-NL-A0967', t12g94.EU_UTRE,
+    'Province of Utrecht in the central Netherlands, around the glacial Utrechtse Heuvelrug ridge.',
+    'glacial ridge sands and river clays',
+    [{'id': 'nl-gelderland', 'why': 'Adjacent eastern Dutch PGI'}, {'id': 'nl-noord-holland', 'why': 'Adjacent northwestern Dutch PGI'}, {'id': 'nl-zuid-holland', 'why': 'Adjacent western Dutch PGI'}],
+)
+
+C['nl-vijlen'] = _eu_nodoc_pdo(
+    'Vijlen', 'Vijlen', 'PDO-NL-02168', 'registered', t12g94.EU_VIJL,
+    'Vijlen hill village in far southern Limburg, the Netherlands.',
+    'High-elevation southern Limburg chalk and loess hill wines.',
+    'Protected southern Limburg hill PDO (EU-protected 2018).',
+    'Cool-climate Dutch varieties',
+    'White asparagus, roast poultry, soft washed-rind cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'cheese'],
+    [{'id': 'nl-limburg', 'why': 'Overlapping Limburg provincial PGI'}, {'id': 'nl-mergelland', 'why': 'Adjacent southern Limburg chalk PDO'}, {'id': 'nl-de-voerendaalse-bergen', 'why': 'Nearby southern Limburg PDO'}],
+)
+
+C['nl-zeeland'] = _nl_pgi(
+    'Zeeland', 'PGI-NL-A0963', t12g94.EU_ZEEL,
+    'Province of Zeeland in the southwestern Netherlands, on coastal sea clay and dune sands.',
+    'coastal sea clay and dune sand',
+    [{'id': 'nl-schouwen-duiveland', 'why': 'Sub-regional Zeeland island PDO'}, {'id': 'nl-noord-brabant', 'why': 'Adjacent southern Dutch PGI'}, {'id': 'nl-zuid-holland', 'why': 'Adjacent western coastal PGI'}],
+)
+
+C['nl-zuid-holland'] = _nl_pgi(
+    'Zuid-Holland', 'PGI-NL-A0965', t12g94.EU_ZHOL,
+    'Province of Zuid-Holland in the western Netherlands, across coastal clay, peat and Rhine–Lek river soils.',
+    'coastal clay and Rhine–Lek river soils',
+    [{'id': 'nl-noord-holland', 'why': 'Adjacent northwestern Dutch PGI'}, {'id': 'nl-utrecht', 'why': 'Adjacent central Dutch PGI'}, {'id': 'nl-zeeland', 'why': 'Adjacent southwestern coastal PGI'}],
+)
+
+C['pl-dolina-dolnej-odry'] = _eu_nodoc_pdo(
+    'Dolina Dolnej Odry', 'Dolina Dolnej Odry', 'PGI-PL-03491', 'applied', t12g94.EU_DDOD,
+    'Lower Oder Valley in West Pomerania, northwestern Poland.',
+    'Cool-climate northwestern Polish river-valley wines (pending EU PGI specification).',
+    'Polish PGI application in the Lower Oder Valley.',
+    'Cool-climate Polish varieties',
+    'Smoked freshwater fish, roast duck, soft cow cheeses',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'cheese'],
+    [{'id': 'pl-kazimierz-dolny', 'why': 'Fellow Polish EU GI application'}, {'id': 'pl-libiaz', 'why': 'Fellow Polish wine area'}],
+)
+
+C['pl-kazimierz-dolny'] = _eu_nodoc_pdo(
+    'Kazimierz Dolny', 'Kazimierz Dolny', 'PDO-PL-03502', 'applied', t12g94.EU_KAZI,
+    'Vistula river gorge around Kazimierz Dolny in Lublin Voivodeship, eastern Poland.',
+    'Cool-climate Vistula-gorge loess-and-limestone wines (pending EU PDO specification).',
+    'Polish PDO application in the Lesser Poland Vistula Gorge.',
+    'Cool-climate Polish varieties',
+    'Roast poultry, freshwater trout, Polish farmhouse cheeses',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'cheese'],
+    [{'id': 'pl-dolina-dolnej-odry', 'why': 'Fellow Polish EU GI application'}, {'id': 'pl-libiaz', 'why': 'Fellow Polish wine area'}],
 )
 
 if __name__ == '__main__':
