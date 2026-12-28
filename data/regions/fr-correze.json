@@ -33,10 +33,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
@@ -79,5 +79,23 @@
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Corrèze, ADM2); position approximate, no defined boundary in the data.",
   "photo_note": "The photo shows the land around one point in this area, not all of it."
+ },
+ "history": {
+  "text": "Corrèze is a southwestern French AOC/PDO covering hillside vineyards in the Corrèze department of Nouvelle-Aquitaine (EU PDO-FR-02407, EU-protected 2023).",
+  "key_dates": [
+   {
+    "year": "2023",
+    "event": "Protected as an EU PDO on 22 February 2023 (PDO-FR-02407)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Corrèze (PDO-FR-02407, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
