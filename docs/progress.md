@@ -10,6 +10,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 
 ## Polish pass before Tier 5 (23 Dec, from ta-v10-146)
 
+- **ta-v10-304 (Group 109 — France Pack 08 Mâcon 27, 2,312 curated):** Added `t13_fr5_g109.py` + 27 official Mâcon village DGC guides (Azé through Vinzelles; 19 white/red/rosé, 7 white-only, 1 red/rosé-only) + parent `fr-macon` 7 August 2026 cahier update. 11 colour-exclusif subsets and 2 Villages mention entries excluded as flagged non-guides. Total curated: **2,312**.
 - **ta-v10-303 (Group 108 — France Pack 07 Nuits-Saint-Georges 41, 2,285 curated):** Added `t13_fr4_g108.py` + 41 named Nuits-Saint-Georges premier cru climat guides (Aux Argillas through Rue de Chaux) + parent `fr-nuits-saint-georges` arrêté of 24 December 2024 fix. Generic `fr-nuits-saint-georges-premier-cru` excluded as flagged non-guide. Total curated: **2,285**.
 - **ta-v10-302 (Group 107 — France Pack 05+06 Beaune 42, 2,244 curated):** Added `t13_fr3_g107.py` + 42 named Beaune premier cru climat guides (A l'Ecu through Sur les Grèves - Clos Saint-Anne) + parent `fr-beaune` Décret n° 2011-1751 mention-form fix. Generic `fr-beaune-premier-cru` excluded as flagged non-guide. Total curated: **2,244**.
 - **ta-v10-301 (Group 106 — France Pack 03+04 Montagny 49, 2,202 curated):** Added `t13_fr2_g106.py` + 49 named Montagny premier cru climat guides (Champ Toizeau through Vignes sur le Cloux) + parent `fr-montagny` Décret n° 2011-1530 fix. Generic `fr-montagny-premier-cru` excluded as flagged non-guide. Total curated: **2,202**.
