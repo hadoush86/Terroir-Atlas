@@ -29868,6 +29868,84 @@ def _fr_gevrey_1er(climat, local_name):
 for _rid, _climat, _local in t13fr116.CLIMATS:
     C[_rid] = _fr_gevrey_1er(_climat, _local)
 
+
+import t13_fr13_g117 as t13fr117
+
+# Parent stale fix (Pack 16): reflect Décret n° 2011-1545 mention forms, parcel approval dates and dated 2008 area figure
+if 'fr-chambolle-musigny' in C:
+    C['fr-chambolle-musigny']['levels'] = {
+        'text': (
+            'Village wine and, one step up, Premier Cru from 24 named sites (Décret n° 2011-1545 of 14 November '
+            '2011, JORF 17 November 2011; premier cru parcel area approved 1–2 June 1988; general parcel area '
+            '4–5 November 1997). Labels may use “premier cru” alone, “premier cru” with a listed climat, or a '
+            'listed climat name alone. Above them are two Grands Crus: Musigny and most of Bonnes-Mares.'
+        ),
+        'src': [t13fr117.INAO_CMU, t13fr117.CDC_CMU, t13fr117.JORF_CMU],
+    }
+    C['fr-chambolle-musigny']['area'] = {
+        'text': (
+            'Single commune of Chambolle-Musigny between Dijon and Nuits-Saint-Georges (Côte-d’Or), about 150 '
+            'hectares in 2008, 60 of them Premier Cru (cahier X). Thin, stony, limey soils on a limestone slope.'
+        ),
+        'src': [t13fr117.CDC_CMU],
+    }
+
+
+def _fr_chambolle_1er(climat, local_name):
+    return {
+        'checked': '2026-12-28',
+        'wine': local_name,
+        'colour': 'Red only',
+        'grape': 'Pinot Noir',
+        'say': [{'text': local_name, 'na': 'No checked official source gives a pronunciation guide for this climat name.', 'src': [t13fr117.INAO_CMU]}],
+        'taste': {'na': f'Not available: the checked INAO cahier des charges lists {climat} as a classified premier cru climat without per-climat tasting notes.'},
+        'style': {
+            'text': 'Classified premier cru climat of AOC Chambolle-Musigny (parent AOC rules cover still dry red wine only at both village and premier cru level).',
+            'general': True,
+            'src': [t13fr117.CDC_CMU, t13fr117.INAO_CMU],
+        },
+        'grapes': {
+            'text': (
+                'Parent AOC Chambolle-Musigny premier cru rules (Décret n° 2011-1545, cahier V): Pinot Noir N '
+                'principal, with Chardonnay B, Pinot Blanc B and Pinot Gris G permitted only as interplanted '
+                'accessory varieties (mélange de plants), max 15% total per parcel (still red wine only).'
+            ),
+            'src': [t13fr117.CDC_CMU, t13fr117.JORF_CMU],
+        },
+        'levels': {
+            'text': (
+                'Premier cru climat (DGC) of AOC Chambolle-Musigny (Décret n° 2011-1545 of 14 November 2011, JORF '
+                '17 November 2011; premier cru parcel area approved 1–2 June 1988; 24 classified climats). Premier '
+                'cru minimums: 189 g/l sugar / 11.0% natural alcohol; base yield 48 hl/ha (ceiling 56 hl/ha); max '
+                '14.0% total alcohol after enrichment; wood pieces, continuous presses and irrigation prohibited; '
+                'min density 9,000 vines/ha; max average parcel load 9,000 kg/ha; élevage until at least 15 June '
+                'after harvest (container temperature ≤25 °C), consumer release from 30 June (ageing before sale, '
+                'not a keeping claim).'
+            ),
+            'src': [t13fr117.CDC_CMU, t13fr117.JORF_CMU, t13fr117.INAO_CMU],
+        },
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) within the delimited premier cru parcel area of AOC Chambolle-Musigny (single commune of Chambolle-Musigny, Côte-d’Or, Burgundy). Per-climat soil details are not stated in the checked official specification.',
+            'src': [t13fr117.CDC_CMU, t13fr117.INAO_CMU],
+        },
+        'temp': RED_TEMP,
+        'glass': RED_GLASS,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-chambolle-musigny', 'why': 'Parent village appellation encompassing all 24 premier cru climats'},
+            {'id': 'fr-musigny', 'why': 'Flagship Grand Cru AOC of Chambolle-Musigny'},
+            {'id': 'fr-morey-saint-denis', 'why': 'Immediate northern Côte de Nuits neighbour'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _climat, _local in t13fr117.CLIMATS:
+    C[_rid] = _fr_chambolle_1er(_climat, _local)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
