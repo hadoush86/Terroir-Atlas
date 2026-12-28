@@ -35,9 +35,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -136,5 +135,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Vera de Estenas is a Spanish single-estate Vino de Pago PDO in Utiel, Valencia (EU PDO-ES-N1665, EU-protected 2019). Permitted varieties include Bobal, Tempranillo, Cabernet Sauvignon, Merlot and Chardonnay.",
+  "key_dates": [
+   {
+    "year": "2019",
+    "event": "Protected as an EU PDO on 11 November 2019 (PDO-ES-N1665)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Vera de Estenas (PDO-ES-N1665, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
