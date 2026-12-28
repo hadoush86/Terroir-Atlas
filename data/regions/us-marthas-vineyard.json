@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Martha’s Vineyard covers the island of Martha’s Vineyard off the southern coast of Cape Cod in Dukes County, Massachusetts, nested within Southeastern New England AVA. Established on 3 January 1985 (27 CFR § 9.73), Atlantic maritime moderation extends the season for Chardonnay, Cabernet Sauvignon, Merlot and Pinot Noir.",
+  "key_dates": [
+   {
+    "year": 1985,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.73, effective 3 January 1985)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.73",
+    "title": "27 CFR § 9.73 Martha's Vineyard",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

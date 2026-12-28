@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Middle Rio Grande Valley stretches along the Rio Grande corridor around Albuquerque and Socorro in central New Mexico. Established on 3 March 1988 (27 CFR § 9.119), high-altitude desert benches between 4,600 and 5,200 feet support Chardonnay, Pinot Noir for sparkling wines, Cabernet Sauvignon, Syrah and Mission.",
+  "key_dates": [
+   {
+    "year": 1988,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.119, effective 3 March 1988)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.119",
+    "title": "27 CFR § 9.119 Middle Rio Grande Valley",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

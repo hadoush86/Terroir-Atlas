@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['28 December 2026', '10.295', ['Group 100 curated US IV guides — fourth 25 of 200 remaining US TTB AVAs from Lake Wisconsin to Mimbres Valley (1,998 curated total; Thirteenth List US 4/8, 100 US AVAs remaining across 4 groups).']],
   ['28 December 2026', '10.294', ['Group 99 curated US III guides — third 25 of 200 remaining US TTB AVAs from Fair Play to Lake Michigan Shore (1,973 curated total; Thirteenth List US 3/8, 125 US AVAs remaining across 5 groups).']],
   ['28 December 2026', '10.293', ['Group 98 curated US II guides — second 25 of 200 remaining US TTB AVAs from Cienega Valley to Escondido Valley (1,948 curated total; Thirteenth List US 2/8, 150 US AVAs remaining across 6 groups).']],
   ['28 December 2026', '10.292', ['Group 97 curated US I guides — first 25 of 200 remaining US TTB AVAs from Adelaida District to Champlain Valley of New York (1,923 curated total; Thirteenth List US 1/8, 175 US AVAs remaining across 7 groups).']],

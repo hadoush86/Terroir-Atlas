@@ -66,8 +66,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -145,5 +145,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Lamorinda covers residential-fringed oak-woodland hills around Lafayette, Moraga and Orinda east of the Berkeley Hills in Contra Costa County, California, nested within San Francisco Bay and Central Coast AVAs. Established on 25 March 2016 (27 CFR § 9.254), sheltered hillside slopes support Cabernet Sauvignon, Merlot, Syrah and Chardonnay.",
+  "key_dates": [
+   {
+    "year": 2016,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.254, effective 25 March 2016)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.254",
+    "title": "27 CFR § 9.254 Lamorinda",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

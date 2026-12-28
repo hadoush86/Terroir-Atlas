@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Madera spans broad alluvial plains between the Fresno and San Joaquin rivers across Madera and Fresno counties in California’s Central Valley. Established on 7 January 1985 (27 CFR § 9.92), long hot summers yield ripe Zinfandel, Cabernet Sauvignon, Ruby Cabernet, French Colombard and fortified dessert wines.",
+  "key_dates": [
+   {
+    "year": 1985,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.92, effective 7 January 1985)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.92",
+    "title": "27 CFR § 9.92 Madera",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

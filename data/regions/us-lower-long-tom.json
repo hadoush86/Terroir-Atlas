@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Lower Long Tom covers rolling marine-sediment hills along the Long Tom River in Benton and Lane counties in the southern Willamette Valley, Oregon, nested within Willamette Valley AVA. Established on 10 December 2021 (27 CFR § 9.281), rain-shadowed Coast Range slopes produce Pinot Noir, Pinot Gris and Chardonnay.",
+  "key_dates": [
+   {
+    "year": 2021,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.281, effective 10 December 2021)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.281",
+    "title": "27 CFR § 9.281 Lower Long Tom",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

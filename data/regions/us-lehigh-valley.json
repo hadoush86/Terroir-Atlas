@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Lehigh Valley covers rolling hills and limestone-and-shale ridges across Lehigh, Northampton, Berks, Schuylkill, Carbon and Monroe counties in eastern Pennsylvania. Established on 11 March 2008 (27 CFR § 9.210), elevated valley slopes favour Chambourcin, Cabernet Franc, Vidal Blanc, Grüner Veltliner and Riesling.",
+  "key_dates": [
+   {
+    "year": 2008,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.210, effective 11 March 2008)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.210",
+    "title": "27 CFR § 9.210 Lehigh Valley",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
