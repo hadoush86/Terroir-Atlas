@@ -33,10 +33,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
@@ -79,5 +79,23 @@
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Lorraine, ADM1H); position approximate, no defined boundary in the data.",
   "photo_note": "The photo shows the land around one point in this area, not all of it."
+ },
+ "history": {
+  "text": "Lorraine is a northeastern French regional IGP in Grand Est registered at EU level in 2024 (EU PGI-FR-02815, EU-protected 2024).",
+  "key_dates": [
+   {
+    "year": "2024",
+    "event": "Protected as an EU PGI on 7 October 2024 (PGI-FR-02815)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Lorraine (PGI-FR-02815, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
