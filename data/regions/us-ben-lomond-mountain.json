@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Ben Lomond Mountain rises above Monterey Bay and the Pacific coast in Santa Cruz County, California, nested within Santa Cruz Mountains AVA. Established on 8 January 1988 (27 CFR § 9.118), cool maritime air and sandy granite-derived soils shape crisp Chardonnay, Pinot Noir and Cabernet Sauvignon.",
+  "key_dates": [
+   {
+    "year": 1988,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.118, effective 8 January 1988)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.118",
+    "title": "27 CFR § 9.118 Ben Lomond Mountain",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

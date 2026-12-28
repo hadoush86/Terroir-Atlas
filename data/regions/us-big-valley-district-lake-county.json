@@ -66,8 +66,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -145,5 +145,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Big Valley District-Lake County covers the flat, fertile lake-basin floor southwest of Clear Lake in Lake County, California, nested within Clear Lake and North Coast AVAs. Established on 1 November 2013 (27 CFR § 9.232), afternoon lake breezes and deep alluvial loams suit Sauvignon Blanc, Chardonnay and Cabernet Sauvignon.",
+  "key_dates": [
+   {
+    "year": 2013,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.232, effective 1 November 2013)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.232",
+    "title": "27 CFR § 9.232 Big Valley District-Lake County",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

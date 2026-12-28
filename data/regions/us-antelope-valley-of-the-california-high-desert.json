@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Antelope Valley of the California High Desert occupies a high-elevation arid basin at the western edge of the Mojave Desert in northern Los Angeles and southern Kern counties, California. Established on 23 June 2011 (27 CFR § 9.219), intense sunshine and wide diurnal shifts shape ripe Syrah, Tempranillo, Zinfandel and Barbera.",
+  "key_dates": [
+   {
+    "year": 2011,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.219, effective 23 June 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.219",
+    "title": "27 CFR § 9.219 Antelope Valley of the California High Desert",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

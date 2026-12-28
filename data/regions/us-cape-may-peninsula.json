@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Cape May Peninsula occupies the southern tip of New Jersey between the Atlantic Ocean and Delaware Bay, nested within Outer Coastal Plain AVA. Established on 6 April 2018 (27 CFR § 9.262), surrounding coastal waters extend the frost-free growing season for Cabernet Franc, Merlot, Chardonnay and Albariño.",
+  "key_dates": [
+   {
+    "year": 2018,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.262, effective 6 April 2018)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.262",
+    "title": "27 CFR § 9.262 Cape May Peninsula",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

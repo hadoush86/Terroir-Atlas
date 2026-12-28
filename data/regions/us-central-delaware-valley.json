@@ -64,8 +64,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -143,5 +143,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Central Delaware Valley straddles the Delaware River across Hunterdon and Mercer counties in New Jersey and Bucks County in Pennsylvania. Established on 19 March 1984 (27 CFR § 9.49), river-moderated rolling hills support Chardonnay, Cabernet Franc, Chambourcin and Vidal Blanc.",
+  "key_dates": [
+   {
+    "year": 1984,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.49, effective 19 March 1984)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.49",
+    "title": "27 CFR § 9.49 Central Delaware Valley",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

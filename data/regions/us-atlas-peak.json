@@ -66,8 +66,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -145,5 +145,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Atlas Peak rises above the fog line on the western slopes of the Vaca Mountains east of the Napa Valley floor in California, nested within Napa Valley and North Coast AVAs. Established on 24 February 1992 (27 CFR § 9.140), shallow volcanic basalt soils and mountain elevations yield structured Cabernet Sauvignon, Sangiovese and Chardonnay.",
+  "key_dates": [
+   {
+    "year": 1992,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.140, effective 24 February 1992)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.140",
+    "title": "27 CFR § 9.140 Atlas Peak",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
