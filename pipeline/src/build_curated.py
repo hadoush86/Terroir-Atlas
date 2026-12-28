@@ -29790,6 +29790,84 @@ def _fr_pommard_1er(climat, local_name):
 for _rid, _climat, _local in t13fr115.CLIMATS:
     C[_rid] = _fr_pommard_1er(_climat, _local)
 
+
+import t13_fr12_g116 as t13fr116
+
+# Parent stale fix (Pack 15): reflect Décret n° 2011-1381 mention forms, parcel approval dates and dated 2008 area figure
+if 'fr-gevrey-chambertin' in C:
+    C['fr-gevrey-chambertin']['levels'] = {
+        'text': (
+            'Village wine and, one step up, Premier Cru from 26 named sites (Décret n° 2011-1381 of 25 October '
+            '2011, JORF 28 October 2011; general parcel area approved 15 September 1983; premier cru parcel area '
+            '17–18 February 1987). Labels may use “premier cru” alone, “premier cru” with a listed climat, or a '
+            'listed climat name alone. Above them are 9 Grands Crus with names of their own, led by Chambertin.'
+        ),
+        'src': [t13fr116.INAO_GEV, t13fr116.CDC_GEV],
+    }
+    C['fr-gevrey-chambertin']['area'] = {
+        'text': (
+            'Two communes south of Dijon, Gevrey-Chambertin and Brochon (Côte-d’Or), about 410 hectares in 2008 '
+            '(cahier X). The vines stand on a limestone slope and on a wide fan of stones below a dry valley.'
+        ),
+        'src': [t13fr116.CDC_GEV],
+    }
+
+
+def _fr_gevrey_1er(climat, local_name):
+    return {
+        'checked': '2026-12-28',
+        'wine': local_name,
+        'colour': 'Red only',
+        'grape': 'Pinot Noir',
+        'say': [{'text': local_name, 'na': 'No checked official source gives a pronunciation guide for this climat name.', 'src': [t13fr116.INAO_GEV]}],
+        'taste': {'na': f'Not available: the checked INAO cahier des charges lists {climat} as a classified premier cru climat without per-climat tasting notes.'},
+        'style': {
+            'text': 'Classified premier cru climat of AOC Gevrey-Chambertin (parent AOC rules cover still dry red wine only at both village and premier cru level).',
+            'general': True,
+            'src': [t13fr116.CDC_GEV, t13fr116.INAO_GEV],
+        },
+        'grapes': {
+            'text': (
+                'Parent AOC Gevrey-Chambertin premier cru rules (Décret n° 2011-1381, cahier V): Pinot Noir N '
+                'principal, with Chardonnay B, Pinot Blanc B and Pinot Gris G permitted only as interplanted '
+                'accessory varieties (mélange de plants), max 15% total per parcel (still red wine only).'
+            ),
+            'src': [t13fr116.CDC_GEV],
+        },
+        'levels': {
+            'text': (
+                'Premier cru climat (DGC) of AOC Gevrey-Chambertin (Décret n° 2011-1381 of 25 October 2011, JORF '
+                '28 October 2011; premier cru parcel area approved 17–18 February 1987; 26 classified climats). '
+                'Premier cru minimums: 189 g/l sugar / 11.0% natural alcohol; base yield 48 hl/ha (ceiling 56 hl/ha); '
+                'max 14.0% total alcohol after enrichment; wood pieces, continuous presses and irrigation prohibited; '
+                'min density 9,000 vines/ha; max average parcel load 9,000 kg/ha; élevage until at least 15 June '
+                'after harvest (container temperature ≤25 °C), consumer release from 30 June (ageing before sale, '
+                'not a keeping claim).'
+            ),
+            'src': [t13fr116.CDC_GEV, t13fr116.INAO_GEV],
+        },
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) within the delimited premier cru parcel area of AOC Gevrey-Chambertin (communes of Gevrey-Chambertin and Brochon, Côte-d’Or, Burgundy). Per-climat soil details are not stated in the checked official specification.',
+            'src': [t13fr116.CDC_GEV, t13fr116.INAO_GEV],
+        },
+        'temp': RED_TEMP,
+        'glass': RED_GLASS,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-gevrey-chambertin', 'why': 'Parent village appellation encompassing all 26 premier cru climats'},
+            {'id': 'fr-chambertin', 'why': 'Flagship Grand Cru AOC within Gevrey-Chambertin'},
+            {'id': 'fr-morey-saint-denis', 'why': 'Immediate southern Côte de Nuits neighbour'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _climat, _local in t13fr116.CLIMATS:
+    C[_rid] = _fr_gevrey_1er(_climat, _local)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
