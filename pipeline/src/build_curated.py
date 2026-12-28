@@ -24215,6 +24215,7 @@ import t12_eu11_g91 as t12g91
 import t12_eu12_g92 as t12g92
 import t12_eu13_g93 as t12g93
 import t12_eu14_g94 as t12g94
+import t12_eu15_g95 as t12g95
 
 C['gr-ismaros'] = {
     'beginner': {'taste': 'Coastal Thracian dry, semi-dry and semi-sweet whites, reds and rosés.', 'style': 'Rhodope coastal PGI in Thrace for still white, red and rosé wines.', 'grape': 'Cabernet Sauvignon, Roditis', 'food': 'Grilled seafood, roast lamb, sheep cheese'},
@@ -25755,6 +25756,333 @@ C['pl-kazimierz-dolny'] = _eu_nodoc_pdo(
     'Roast poultry, freshwater trout, Polish farmhouse cheeses',
     MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'cheese'],
     [{'id': 'pl-dolina-dolnej-odry', 'why': 'Fellow Polish EU GI application'}, {'id': 'pl-libiaz', 'why': 'Fellow Polish wine area'}],
+)
+
+# --- Twelfth List Group 95 (EU XV: PL 1 + PT 12 + RO 12 -> 1,885 curated) ---
+C['pl-libiaz'] = _eu_nodoc_pdo(
+    'Libiąż', 'Libiąż', 'PDO-PL-03523', 'applied', t12g95.EU_LIBI,
+    'Libiąż in Lesser Poland (Małopolska), southern Poland.',
+    'Cool-climate southern Polish hill wines (pending EU PDO specification).',
+    'Polish PDO application in Lesser Poland.',
+    'Cool-climate Polish varieties',
+    'Roast duck, freshwater trout, aged farmhouse cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'cheese'],
+    [{'id': 'pl-kazimierz-dolny', 'why': 'Fellow Polish PDO application'}, {'id': 'pl-dolina-dolnej-odry', 'why': 'Fellow Polish PGI application'}],
+)
+
+C['pt-acores'] = {
+    'beginner': {'taste': 'Saline, mineral Atlantic volcanic whites and light island reds.', 'style': 'Azores archipelago Vinho Regional IGP/PGI (whites aged ≥6 mo, reds ≥8 mo).', 'grape': 'Permitted Azorean varieties', 'food': 'Grilled Atlantic fish, limpets, São Jorge cheese'},
+    'say': [{'text': 'Açores', 'na': 'The checked EU eAmbrosia Açores specification gives no pronunciation guide.', 'src': [t12g95.EU_ACOR]}],
+    'taste': {'text': 'Maritime volcanic Atlantic whites and reds grown over basalt and trachyte soils; whites require at least 6 months’ ageing and reds 8 months.', 'general': True, 'src': [t12g95.EU_ACOR]},
+    'style': {'text': 'Azores archipelago Vinho Regional IGP/PGI covering still white and red wines (including Superior, Reserva and Garrafeira mentions).', 'src': [t12g95.EU_ACOR]},
+    'grapes': {'text': 'The checked EU summary ties no specific variety to individual styles and lists no separate main-grape subset.', 'src': [t12g95.EU_ACOR]},
+    'levels': {'text': 'Açores IGP/PGI (EU PGI-PT-A1447): Vinho Regional with traditional mentions.', 'src': [t12g95.EU_ACOR]},
+    'area': {'text': 'Volcanic islands of the Azores archipelago in the mid-Atlantic, Portugal.', 'src': [t12g95.EU_ACOR]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Açores'), 'age': NO_AGE9('Açores'),
+    'food': NA('Not available: the checked EU eAmbrosia Açores specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'pt-pico', 'why': 'Azorean volcanic white DOC'}, {'id': 'pt-biscoitos', 'why': 'Terceira island volcanic DOC'}, {'id': 'pt-graciosa', 'why': 'Graciosa island white DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['pt-alentejano'] = {
+    'beginner': {'taste': 'Fruity, soft, full-bodied southern Portuguese reds and ripe whites.', 'style': 'Broad Alentejo Vinho Regional IGP/PGI across Portalegre, Évora and Beja.', 'grape': 'Permitted Alentejo varieties', 'food': 'Roast black pork, grilled lamb, cured sheep cheese'},
+    'say': [{'text': 'Alentejano', 'na': 'The checked EU eAmbrosia Alentejano specification gives no pronunciation guide.', 'src': [t12g95.EU_ALEN]}],
+    'taste': {'text': 'Fruity, soft, full and sturdy southern Portuguese wines maintaining steady character across vintages.', 'general': True, 'src': [t12g95.EU_ALEN]},
+    'style': {'text': 'Vinho Regional IGP/PGI covering Portalegre, Évora and Beja districts across still styles and traditional Reserva/Garrafeira mentions.', 'src': [t12g95.EU_ALEN]},
+    'grapes': {'text': 'The checked EU summary ties no single variety to individual styles and lists no separate main-grape subset.', 'src': [t12g95.EU_ALEN]},
+    'levels': {'text': 'Alentejano IGP/PGI (EU PGI-PT-A1543): Vinho Regional with Reserva and Garrafeira mentions.', 'src': [t12g95.EU_ALEN]},
+    'area': {'text': 'Portalegre, Évora and Beja districts of Alentejo, southern Portugal.', 'src': [t12g95.EU_ALEN]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Alentejano'), 'age': NO_AGE9('Alentejano'),
+    'food': NA('Not available: the checked EU eAmbrosia Alentejano specification names no specific dish pairings.'), 'foods': ['poultry', 'meat', 'cheese'],
+    'try': [{'id': 'pt-alentejo', 'why': 'Overlapping Alentejo DOC'}, {'id': 'pt-peninsula-de-setubal', 'why': 'Adjacent coastal southern IGP'}, {'id': 'pt-algarve', 'why': 'Adjacent southernmost Portuguese IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['pt-algarve'] = {
+    'beginner': {'taste': 'Sun-ripened coastal southern Portuguese whites, rosés and smooth reds.', 'style': 'Algarve Vinho Regional IGP/PGI on limestone, sand and schist soils.', 'grape': 'Permitted Algarve varieties', 'food': 'Cataplana seafood stew, grilled sardines, roast pork'},
+    'say': [{'text': 'Algarve', 'na': 'The checked EU eAmbrosia Algarve specification gives no pronunciation guide.', 'src': [t12g95.EU_ALGA]}],
+    'taste': {'text': 'Warm-coastal Atlantic whites, rosés and reds grown primarily on limestone soils alongside sand, sandstone and schist.', 'general': True, 'src': [t12g95.EU_ALGA]},
+    'style': {'text': 'Southernmost Portuguese Vinho Regional IGP/PGI covering still white, rosé and red wines.', 'src': [t12g95.EU_ALGA]},
+    'grapes': {'text': 'The checked EU summary ties no specific variety to individual styles and gives no separate main-grape list.', 'src': [t12g95.EU_ALGA]},
+    'levels': {'text': 'Algarve IGP/PGI (EU PGI-PT-A1448): Vinho Regional (including Colheita Seleccionada).', 'src': [t12g95.EU_ALGA]},
+    'area': {'text': 'Algarve coast and inland hills in southernmost Portugal.', 'src': [t12g95.EU_ALGA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Algarve'), 'age': NO_AGE9('Algarve'),
+    'food': NA('Not available: the checked EU eAmbrosia Algarve specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'pt-lagoa', 'why': 'Overlapping Algarve DOC'}, {'id': 'pt-lagos', 'why': 'Overlapping western Algarve DOC'}, {'id': 'pt-tavira', 'why': 'Overlapping eastern Algarve DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['pt-beira-atlantico'] = _eu_nodoc_pdo(
+    'Beira Atlântico', 'Beira Atlântico', 'PGI-PT-02350', 'registered', t12g95.EU_BATL,
+    'Coastal Beira Litoral around Bairrada and Coimbra, central-northern Portugal.',
+    'Atlantic-cooled central Portuguese whites, reds and sparkling wines.',
+    'Protected coastal Portuguese Vinho Regional IGP/PGI (EU-protected 2024).',
+    'Regional Beira varieties',
+    'Roast suckling pig (leitão), grilled sea bass, soft sheep cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'pt-bairrada', 'why': 'Overlapping Atlantic clay-limestone DOC'}, {'id': 'pt-terras-do-dao', 'why': 'Adjacent inland granite IGP'}, {'id': 'pt-lisboa', 'why': 'Adjacent coastal IGP to the south'}],
+)
+
+C['pt-duriense'] = {
+    'beginner': {'taste': 'Structured mountain-valley Douro reds and crisp highland whites.', 'style': 'Douro basin Vinho Regional IGP/PGI across northeastern Portugal.', 'grape': 'Permitted Douro varieties', 'food': 'Roast kid goat, grilled beef, aged sheep cheese'},
+    'say': [{'text': 'Duriense', 'na': 'The checked EU eAmbrosia Duriense specification gives no pronunciation guide.', 'src': [t12g95.EU_DURI]}],
+    'taste': {'text': 'Deeply structured mountain-basin reds and fresh whites from the Douro valley; top whites age at least 6 months and reds 12 months before release.', 'general': True, 'src': [t12g95.EU_DURI]},
+    'style': {'text': 'Vinho Regional IGP/PGI spanning 250,000 ha of the Douro basin across still wines and Reserva mentions.', 'src': [t12g95.EU_DURI]},
+    'grapes': {'text': 'The checked EU summary ties no single variety to individual styles and lists no separate main-grape subset.', 'src': [t12g95.EU_DURI]},
+    'levels': {'text': 'Duriense IGP/PGI (EU PGI-PT-A0124): Vinho Regional with Reserva Velha / Grande Reserva mentions.', 'src': [t12g95.EU_DURI]},
+    'area': {'text': 'Douro river basin across three natural sub-zones in northeastern Portugal.', 'src': [t12g95.EU_DURI]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Duriense'), 'age': NO_AGE9('Duriense'),
+    'food': NA('Not available: the checked EU eAmbrosia Duriense specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'pt-douro', 'why': 'Overlapping Douro still-wine DOC'}, {'id': 'pt-porto', 'why': 'Overlapping fortified Port DOC'}, {'id': 'pt-transmontano', 'why': 'Adjacent northeastern IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['pt-minho'] = {
+    'beginner': {'taste': 'Crisp, zesty Atlantic whites (often with a light spritz), fresh rosés and tart reds.', 'style': 'Northwestern Portuguese Vinho Regional IGP/PGI below 700 m.', 'grape': 'Permitted Minho varieties', 'food': 'Grilled sardines, shellfish, salt cod (bacalhau)'},
+    'say': [{'text': 'Minho', 'na': 'The checked EU eAmbrosia Minho specification gives no pronunciation guide.', 'src': [t12g95.EU_MINH]}],
+    'taste': {'text': 'Fresh, high-acid northwestern Atlantic wines that may carry a light natural spritz (agulha, capped at 1 bar CO₂).', 'general': True, 'src': [t12g95.EU_MINH]},
+    'style': {'text': 'Northwestern Portuguese Vinho Regional IGP/PGI covering crisp whites, rosés and reds below 700 m.', 'src': [t12g95.EU_MINH]},
+    'grapes': {'text': 'The checked EU summary ties no single variety to individual styles and lists no separate main-grape subset.', 'src': [t12g95.EU_MINH]},
+    'levels': {'text': 'Minho IGP/PGI (EU PGI-PT-A1536): Vinho Regional (including Escolha and Colheita Seleccionada).', 'src': [t12g95.EU_MINH]},
+    'area': {'text': 'Northwestern Portugal below 700 m between the Minho river, the Atlantic Ocean and the Douro.', 'src': [t12g95.EU_MINH]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Minho'), 'age': NO_AGE9('Minho'),
+    'food': NA('Not available: the checked EU eAmbrosia Minho specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'pt-vinho-verde', 'why': 'Overlapping Vinho Verde DOC'}, {'id': 'pt-duriense', 'why': 'Adjacent Douro basin IGP'}, {'id': 'pt-transmontano', 'why': 'Adjacent inland northern IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['pt-peninsula-de-setubal'] = {
+    'beginner': {'taste': 'Aromatic coastal whites (Fernão Pires, Moscatel or oak-aged) and ripe southern reds.', 'style': 'Setúbal Peninsula Vinho Regional IGP/PGI between the Tejo and Sado estuaries.', 'grape': 'Fernão Pires, Moscatel', 'food': 'Grilled cuttlefish, roast lamb, Azeitão sheep cheese'},
+    'say': [{'text': 'Península de Setúbal', 'na': 'The checked EU eAmbrosia Península de Setúbal specification gives no pronunciation guide.', 'src': [t12g95.EU_PSET]}],
+    'taste': {'text': 'Coastal whites (fresh Fernão Pires, aromatic Moscatel or oak-aged styles) alongside ripe maritime reds and rosés.', 'general': True, 'src': [t12g95.EU_PSET]},
+    'style': {'text': 'Vinho Regional IGP/PGI south of Lisbon covering still whites, rosés and reds with Reserva mentions.', 'src': [t12g95.EU_PSET]},
+    'grapes': {'text': 'The product description notes Fernão Pires and Moscatel for whites without binding fixed shares to styles.', 'src': [t12g95.EU_PSET]},
+    'levels': {'text': 'Península de Setúbal IGP/PGI (EU PGI-PT-A1459): Vinho Regional.', 'src': [t12g95.EU_PSET]},
+    'area': {'text': 'Setúbal Peninsula south of Lisbon between the Tejo and Sado estuaries, Portugal.', 'src': [t12g95.EU_PSET]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Península de Setúbal'), 'age': NO_AGE9('Península de Setúbal'),
+    'food': NA('Not available: the checked EU eAmbrosia Península de Setúbal specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'pt-palmela', 'why': 'Overlapping Palmela DOC'}, {'id': 'pt-setubal', 'why': 'Overlapping fortified Moscatel de Setúbal DOC'}, {'id': 'pt-alentejano', 'why': 'Adjacent southern Portuguese IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['pt-terras-da-beira'] = _eu_nodoc_pdo(
+    'Terras da Beira', 'Terras da Beira', 'PGI-PT-02355', 'registered', t12g95.EU_TBEI,
+    'High-altitude inland Beira Interior around Guarda and Castelo Branco, eastern Portugal.',
+    'Fresh, high-elevation eastern Portuguese mountain whites and reds.',
+    'Protected inland Portuguese Vinho Regional IGP/PGI (EU-protected 2023).',
+    'Regional Beira Interior varieties',
+    'Roast kid goat, smoked sausages, Serra da Estrela cheese',
+    MIX_TEMP9, MIX_GLASS9, ['poultry', 'meat', 'cheese'],
+    [{'id': 'pt-beira-interior', 'why': 'Overlapping highland Beira Interior DOC'}, {'id': 'pt-terras-do-dao', 'why': 'Adjacent Dão plateau IGP'}, {'id': 'pt-duriense', 'why': 'Adjacent northern Douro IGP'}],
+)
+
+C['pt-terras-de-cister'] = _eu_nodoc_pdo(
+    'Terras de Cister', 'Terras de Cister', 'PGI-PT-02351', 'registered', t12g95.EU_TCIS,
+    'High-altitude granite plateau around Távora-Varosa between the Douro and Dão, northern Portugal.',
+    'Crisp highland whites, sparkling wines and fresh reds from granite hills.',
+    'Protected northern-interior Portuguese Vinho Regional IGP/PGI (EU-protected 2023).',
+    'Regional Távora-Varosa varieties',
+    'Roast veal, grilled trout, aged sheep cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'pt-tavora-varosa', 'why': 'Overlapping Távora-Varosa sparkling & still DOC'}, {'id': 'pt-duriense', 'why': 'Adjacent northern Douro IGP'}, {'id': 'pt-terras-do-dao', 'why': 'Adjacent southern Dão IGP'}],
+)
+
+C['pt-terras-do-dao'] = _eu_nodoc_pdo(
+    'Terras do Dão', 'Terras do Dão', 'PGI-PT-02352', 'registered', t12g95.EU_TDAO,
+    'Granite plateau of the Dão basin sheltered by the Serra da Estrela, central-northern Portugal.',
+    'Elegant, fresh granite-soil reds and mineral whites from the Dão basin.',
+    'Protected central-northern Portuguese Vinho Regional IGP/PGI (EU-protected 2023).',
+    'Regional Dão varieties',
+    'Roast lamb, grilled pork, buttery Serra da Estrela cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'pt-dao', 'why': 'Overlapping Dão DOC'}, {'id': 'pt-beira-atlantico', 'why': 'Adjacent coastal Beira IGP'}, {'id': 'pt-terras-da-beira', 'why': 'Adjacent eastern highland IGP'}],
+)
+
+C['pt-terras-madeirenses'] = {
+    'beginner': {'taste': 'Volcanic, Atlantic-fresh unfortified Madeira whites, rosés and reds.', 'style': 'Madeira island Vinho Regional IGP/PGI from steep poios terraces.', 'grape': 'Permitted Madeiran varieties', 'food': 'Grilled black scabbardfish, espetada beef skewers, island cheese'},
+    'say': [{'text': 'Terras Madeirenses', 'na': 'The checked EU eAmbrosia Terras Madeirenses specification gives no pronunciation guide.', 'src': [t12g95.EU_TMAD]}],
+    'taste': {'text': 'Unfortified volcanic Atlantic whites, rosés and reds grown on Madeira’s steep terraced poios slopes.', 'general': True, 'src': [t12g95.EU_TMAD]},
+    'style': {'text': 'Madeira Vinho Regional IGP/PGI covering still table wines (with Reserva and Garrafeira mentions).', 'src': [t12g95.EU_TMAD]},
+    'grapes': {'text': 'The checked EU summary ties no single variety to individual styles and gives no separate main-grape list.', 'src': [t12g95.EU_TMAD]},
+    'levels': {'text': 'Terras Madeirenses IGP/PGI (EU PGI-PT-A0040): Vinho Regional.', 'src': [t12g95.EU_TMAD]},
+    'area': {'text': 'Steep terraced poios vineyards of Madeira and Porto Santo islands, Portugal.', 'src': [t12g95.EU_TMAD]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Terras Madeirenses'), 'age': NO_AGE9('Terras Madeirenses'),
+    'food': NA('Not available: the checked EU eAmbrosia Terras Madeirenses specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'pt-madeirense', 'why': 'Overlapping unfortified Madeira DOC'}, {'id': 'pt-madeira', 'why': 'Overlapping fortified Madeira DOC'}, {'id': 'pt-acores', 'why': 'Fellow Atlantic volcanic archipelago IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['pt-transmontano'] = {
+    'beginner': {'taste': 'Deeply coloured, full-bodied northeastern reds alongside crisp mountain whites.', 'style': 'Far-northeastern Portuguese Vinho Regional IGP/PGI in Trás-os-Montes.', 'grape': 'Permitted Trás-os-Montes varieties', 'food': 'Roast veal, smoked alheira sausages, aged Terrincho cheese'},
+    'say': [{'text': 'Transmontano', 'na': 'The checked EU eAmbrosia Transmontano specification gives no pronunciation guide.', 'src': [t12g95.EU_TRAN]}],
+    'taste': {'text': 'Deeply coloured, full-ripening reds from hot, dry summers alongside mountain whites and rosés.', 'general': True, 'src': [t12g95.EU_TRAN]},
+    'style': {'text': 'Northeastern Portuguese Vinho Regional IGP/PGI overlapping Trás-os-Montes.', 'src': [t12g95.EU_TRAN]},
+    'grapes': {'text': 'The checked EU summary ties no single variety to individual styles and gives no separate main-grape list.', 'src': [t12g95.EU_TRAN]},
+    'levels': {'text': 'Transmontano IGP/PGI (EU PGI-PT-A1467): Vinho Regional with Reserva mentions.', 'src': [t12g95.EU_TRAN]},
+    'area': {'text': 'Trás-os-Montes in far-northeastern Portugal.', 'src': [t12g95.EU_TRAN]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Transmontano'), 'age': NO_AGE9('Transmontano'),
+    'food': NA('Not available: the checked EU eAmbrosia Transmontano specification names no specific dish pairings.'), 'foods': ['poultry', 'meat', 'cheese'],
+    'try': [{'id': 'pt-tras-os-montes', 'why': 'Overlapping Trás-os-Montes DOC'}, {'id': 'pt-duriense', 'why': 'Adjacent Douro basin IGP'}, {'id': 'pt-minho', 'why': 'Adjacent northwestern Portuguese IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['ro-adamclisi'] = _eu_nodoc_pdo(
+    'Adamclisi', 'Adamclisi', 'PDO-RO-N0037', 'registered', t12g95.EU_ADAM,
+    'Adamclisi plateau in Constanța county, Dobrogea, southeastern Romania.',
+    'Sun-warmed Black Sea steppe whites and ripe reds from southern Dobrogea.',
+    'Protected Dobrogea DOC/PDO in southeastern Romania (EU-protected 2020).',
+    'Regional Dobrogea varieties',
+    'Grilled Black Sea fish, roast lamb, aged sheep cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'ro-colinele-dobrogei', 'why': 'Overlapping Dobrogea regional IG/PGI'}, {'id': 'ro-murfatlar', 'why': 'Adjacent Dobrogea DOC'}, {'id': 'ro-oltina', 'why': 'Adjacent Danube–Dobrogea DOC'}],
+)
+
+C['ro-colinele-dobrogei'] = {
+    'beginner': {'taste': 'Sun-drenched Black Sea aromatic whites and ripe, soft reds from loess hills.', 'style': 'Dobrogea plateau IG/PGI between the Danube and the Black Sea.', 'grape': 'Tămâioasă Românească, Fetească Neagră, Cabernet Sauvignon', 'food': 'Grilled Black Sea fish, roast lamb, telemea cheese'},
+    'say': [{'text': 'Colinele Dobrogei', 'na': 'The checked EU eAmbrosia Colinele Dobrogei specification gives no pronunciation guide.', 'src': [t12g95.EU_CDOB]}],
+    'taste': {'text': 'Sunlit Dobrogea steppe whites, aromatics, rosés and ripe reds grown on thick loess over black chernozem soils; varietal-labelled wines are 100% single-variety.', 'general': True, 'src': [t12g95.EU_CDOB]},
+    'style': {'text': 'Southeastern Romanian IG/PGI covering varietal white, red and rosé wines across Dobrogea.', 'src': [t12g95.EU_CDOB]},
+    'grapes': {'text': 'Main varieties include Tămâioasă Românească, Fetească Neagră, Băbească Neagră, Muscat Ottonel and Cabernet Sauvignon.', 'src': [t12g95.EU_CDOB]},
+    'levels': {'text': 'Colinele Dobrogei IG/PGI (EU PGI-RO-A0612): varietal and regional wines.', 'src': [t12g95.EU_CDOB]},
+    'area': {'text': 'Dobrogea plateau between the Danube, the Black Sea and the Bulgarian border, southeastern Romania.', 'src': [t12g95.EU_CDOB]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Colinele Dobrogei'), 'age': NO_AGE9('Colinele Dobrogei'),
+    'food': NA('Not available: the checked EU eAmbrosia Colinele Dobrogei specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'ro-murfatlar', 'why': 'Overlapping Dobrogea DOC'}, {'id': 'ro-sarica-niculitel', 'why': 'Overlapping northern Dobrogea DOC'}, {'id': 'ro-babadag', 'why': 'Overlapping Dobrogea DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['ro-dealurile-crisanei'] = {
+    'beginner': {'taste': 'Fresh, crisp northwestern Romanian varietal whites and medium-bodied reds.', 'style': 'Crișana hill IG/PGI covering 19 white and red varietals (no chaptalisation).', 'grape': 'Tămâioasă Românească, Fetească Neagră, Sauvignon', 'food': 'Roast pork, freshwater fish, semi-hard cow cheese'},
+    'say': [{'text': 'Dealurile Crişanei', 'na': 'The checked EU eAmbrosia Dealurile Crişanei specification gives no pronunciation guide.', 'src': [t12g95.EU_DCRI]}],
+    'taste': {'text': 'Moderately cool Central European varietal white and red wines from the Crișul Repede hills, made without sucrose chaptalisation.', 'general': True, 'src': [t12g95.EU_DCRI]},
+    'style': {'text': 'Northwestern Romanian IG/PGI covering 19 still white and red varietals.', 'src': [t12g95.EU_DCRI]},
+    'grapes': {'text': 'Main varieties include Tămâioasă Românească, Fetească Neagră, Muscat Ottonel, Cabernet Sauvignon and Sauvignon.', 'src': [t12g95.EU_DCRI]},
+    'levels': {'text': 'Dealurile Crişanei IG/PGI (EU PGI-RO-A0106): varietal still whites and reds.', 'src': [t12g95.EU_DCRI]},
+    'area': {'text': 'Hills around the Crișul Repede valley below the Șes mountains, Crișana, northwestern Romania.', 'src': [t12g95.EU_DCRI]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Dealurile Crişanei'), 'age': NO_AGE9('Dealurile Crişanei'),
+    'food': NA('Not available: the checked EU eAmbrosia Dealurile Crişanei specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'ro-crisana', 'why': 'Overlapping Crișana DOC'}, {'id': 'ro-dealurile-satmarului', 'why': 'Adjacent northwestern Romanian IG'}, {'id': 'ro-dealurile-zarandului', 'why': 'Adjacent western Romanian IG'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['ro-dealurile-moldovei'] = {
+    'beginner': {'taste': 'Aromatic Moldavian whites (dry to sweet) and fruity indigenous reds.', 'style': 'Romania’s largest regional wine IG/PGI spanning nine Moldavian districts.', 'grape': 'Fetească Neagră, Băbească Neagră, Tămâioasă Românească', 'food': 'Stuffed cabbage rolls (sarmale), roast poultry, soft cheeses'},
+    'say': [{'text': 'Dealurile Moldovei', 'na': 'The checked EU eAmbrosia Dealurile Moldovei specification gives no pronunciation guide.', 'src': [t12g95.EU_DMOL]}],
+    'taste': {'text': 'Broad eastern Romanian range of 32 varietals from crisp whites and sweet Grasă de Cotnari or Busuioacă de Bohotin to vibrant Fetească Neagră reds.', 'general': True, 'src': [t12g95.EU_DMOL]},
+    'style': {'text': 'Eastern Romanian regional IG/PGI encompassing Cotnari, Iași, Huși, Colinele Tutovei, Dealu Bujorului, Nicorești, Ivești, Covurlui and Zeletin.', 'src': [t12g95.EU_DMOL]},
+    'grapes': {'text': 'Main varieties include Tămâioasă Românească, Pinot Gris, Fetească Neagră, Băbească Neagră and Muscat Ottonel, plus Grasă de Cotnari and Busuioacă de Bohotin.', 'src': [t12g95.EU_DMOL]},
+    'levels': {'text': 'Dealurile Moldovei IG/PGI (EU PGI-RO-A1591): varietal still wines across nine Moldavian districts.', 'src': [t12g95.EU_DMOL]},
+    'area': {'text': 'Nine vineyard districts across historic Moldavia in eastern Romania.', 'src': [t12g95.EU_DMOL]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Dealurile Moldovei'), 'age': NO_AGE9('Dealurile Moldovei'),
+    'food': NA('Not available: the checked EU eAmbrosia Dealurile Moldovei specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'ro-cotnari', 'why': 'Overlapping Moldavian sweet-white DOC'}, {'id': 'ro-iasi', 'why': 'Overlapping Iași hills DOC'}, {'id': 'ro-husi', 'why': 'Overlapping Huși DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['ro-dealurile-munteniei'] = {
+    'beginner': {'taste': 'Rich Carpathian-foothill reds and fragrant Romanian whites.', 'style': 'Muntenia sub-Carpathian IG/PGI between the Teleajen and Buzău rivers.', 'grape': 'Fetească Neagră, Cabernet Sauvignon, Tămâioasă Românească', 'food': 'Grilled pork, braised beef, smoked kashkaval cheese'},
+    'say': [{'text': 'Dealurile Munteniei', 'na': 'The checked EU eAmbrosia Dealurile Munteniei specification gives no pronunciation guide.', 'src': [t12g95.EU_DMUN]}],
+    'taste': {'text': 'Warm sub-Carpathian varietal reds and aromatic whites across 34 described varieties on gravel, sand and red-clay slopes.', 'general': True, 'src': [t12g95.EU_DMUN]},
+    'style': {'text': 'Southern Carpathian foothill IG/PGI covering a 65 km belt between the Teleajen and Buzău rivers.', 'src': [t12g95.EU_DMUN]},
+    'grapes': {'text': 'Main varieties include Tămâioasă Românească, Pinot Gris, Fetească Neagră, Muscat Ottonel and Cabernet Sauvignon.', 'src': [t12g95.EU_DMUN]},
+    'levels': {'text': 'Dealurile Munteniei IG/PGI (EU PGI-RO-A1085): varietal still wines.', 'src': [t12g95.EU_DMUN]},
+    'area': {'text': 'Sub-Carpathian hills between the Teleajen and Buzău rivers in Muntenia, southern Romania.', 'src': [t12g95.EU_DMUN]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Dealurile Munteniei'), 'age': NO_AGE9('Dealurile Munteniei'),
+    'food': NA('Not available: the checked EU eAmbrosia Dealurile Munteniei specification names no specific dish pairings.'), 'foods': ['poultry', 'meat', 'cheese'],
+    'try': [{'id': 'ro-dealu-mare', 'why': 'Overlapping flagship Muntenia red DOC'}, {'id': 'ro-pietroasa', 'why': 'Overlapping Buzău foothill DOC'}, {'id': 'ro-stefanesti', 'why': 'Nearby Muntenia DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['ro-dealurile-olteniei'] = {
+    'beginner': {'taste': 'Sun-ripened southwestern Romanian reds, crisp rosés and aromatic whites.', 'style': 'Oltenia IG/PGI spanning sunny foothills from the Carpathians to the Danube.', 'grape': 'Fetească Neagră, Băbească Neagră, Tămâioasă Românească', 'food': 'Grilled meats, stewed peppers, aged sheep cheese'},
+    'say': [{'text': 'Dealurile Olteniei', 'na': 'The checked EU eAmbrosia Dealurile Olteniei specification gives no pronunciation guide.', 'src': [t12g95.EU_DOLT]}],
+    'taste': {'text': 'Ripe, sunny varietal reds, aromatic whites and rosés from one of Romania’s warmest and driest regions.', 'general': True, 'src': [t12g95.EU_DOLT]},
+    'style': {'text': 'Southwestern Romanian IG/PGI covering varietal white, red and rosé wines.', 'src': [t12g95.EU_DOLT]},
+    'grapes': {'text': 'Main varieties include Tămâioasă Românească, Pinot Gris, Fetească Neagră, Băbească Neagră and Muscat Ottonel.', 'src': [t12g95.EU_DOLT]},
+    'levels': {'text': 'Dealurile Olteniei IG/PGI (EU PGI-RO-A1095): varietal still wines.', 'src': [t12g95.EU_DOLT]},
+    'area': {'text': 'Natural amphitheatre slopes running from the Southern Carpathians to the Danube in Oltenia, Romania.', 'src': [t12g95.EU_DOLT]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Dealurile Olteniei'), 'age': NO_AGE9('Dealurile Olteniei'),
+    'food': NA('Not available: the checked EU eAmbrosia Dealurile Olteniei specification names no specific dish pairings.'), 'foods': ['poultry', 'meat', 'cheese'],
+    'try': [{'id': 'ro-dragasani', 'why': 'Overlapping Oltenia DOC'}, {'id': 'ro-segarcea', 'why': 'Overlapping southern Oltenia DOC'}, {'id': 'ro-samburesti', 'why': 'Overlapping Oltenia red DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['ro-dealurile-satmarului'] = {
+    'beginner': {'taste': 'Cool-hill northwestern Romanian whites and crisp, lively reds.', 'style': 'Maramureș & Satu Mare hill IG/PGI covering 18 white and red varietals.', 'grape': 'Fetească Neagră, Muscat Ottonel, Sauvignon', 'food': 'Freshwater trout, roast pork, smoked mountain cheese'},
+    'say': [{'text': 'Dealurile Sătmarului', 'na': 'The checked EU eAmbrosia Dealurile Sătmarului specification gives no pronunciation guide.', 'src': [t12g95.EU_DSAT]}],
+    'taste': {'text': 'Fresh, sheltered-slope white and red varietals from northwestern Romania, produced without sucrose chaptalisation.', 'general': True, 'src': [t12g95.EU_DSAT]},
+    'style': {'text': 'Northwestern Romanian IG/PGI covering 18 still white and red varietals.', 'src': [t12g95.EU_DSAT]},
+    'grapes': {'text': 'Main varieties include Fetească Neagră, Muscat Ottonel, Cabernet Sauvignon, Sauvignon and Merlot.', 'src': [t12g95.EU_DSAT]},
+    'levels': {'text': 'Dealurile Sătmarului IG/PGI (EU PGI-RO-A0107): varietal still whites and reds.', 'src': [t12g95.EU_DSAT]},
+    'area': {'text': 'Sheltered sunny hills of Maramureș and Satu Mare in northwestern Romania.', 'src': [t12g95.EU_DSAT]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Dealurile Sătmarului'), 'age': NO_AGE9('Dealurile Sătmarului'),
+    'food': NA('Not available: the checked EU eAmbrosia Dealurile Sătmarului specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'ro-dealurile-crisanei', 'why': 'Adjacent northwestern Romanian IG'}, {'id': 'ro-dealurile-transilvaniei', 'why': 'Adjacent Transylvanian Plateau IG'}, {'id': 'ro-crisana', 'why': 'Nearby western Romanian DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['ro-dealurile-transilvaniei'] = {
+    'beginner': {'taste': 'Crisp, aromatic highland Transylvanian whites and fresh cool-climate reds.', 'style': 'Transylvanian Plateau IG/PGI across the Someș, Târnave and central hills.', 'grape': 'Sauvignon, Muscat Ottonel, Fetească Neagră', 'food': 'Grilled trout, roast duck, aged mountain cheese'},
+    'say': [{'text': 'Dealurile Transilvaniei', 'na': 'The checked EU eAmbrosia Dealurile Transilvaniei specification gives no pronunciation guide.', 'src': [t12g95.EU_DTRA]}],
+    'taste': {'text': 'High-acid, aromatic cool-climate whites, rosés and reds from the Transylvanian Plateau (with Pinot Noir vinified white, rosé or red).', 'general': True, 'src': [t12g95.EU_DTRA]},
+    'style': {'text': 'Central Romanian regional IG/PGI covering the Someș plateau, Transylvanian Plain and Târnave plateau.', 'src': [t12g95.EU_DTRA]},
+    'grapes': {'text': 'Main varieties include Fetească Neagră, Muscat Ottonel, Cabernet Sauvignon, Sauvignon and Merlot, alongside Fetească Albă, Fetească Regală and Pinot Noir.', 'src': [t12g95.EU_DTRA]},
+    'levels': {'text': 'Dealurile Transilvaniei IG/PGI (EU PGI-RO-A0288): varietal still wines.', 'src': [t12g95.EU_DTRA]},
+    'area': {'text': 'Transylvanian Plateau in central Romania.', 'src': [t12g95.EU_DTRA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Dealurile Transilvaniei'), 'age': NO_AGE9('Dealurile Transilvaniei'),
+    'food': NA('Not available: the checked EU eAmbrosia Dealurile Transilvaniei specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'ro-tarnave', 'why': 'Overlapping Transylvanian white DOC'}, {'id': 'ro-jidvei', 'why': 'Overlapping Târnave valley DOC'}, {'id': 'ro-sebes-apold', 'why': 'Overlapping southern Transylvanian DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['ro-dealurile-vrancei'] = {
+    'beginner': {'taste': 'Fruity Carpathian-foothill whites, sweet aromatics, fresh rosés and supple reds.', 'style': 'Vrancea foothill IG/PGI at 100–300 m in eastern Romania.', 'grape': 'Fetească Neagră, Băbească Neagră, Tămâioasă Românească', 'food': 'Roast chicken, grilled sausages, soft sheep cheese'},
+    'say': [{'text': 'Dealurile Vrancei', 'na': 'The checked EU eAmbrosia Dealurile Vrancei specification gives no pronunciation guide.', 'src': [t12g95.EU_DVRA]}],
+    'taste': {'text': 'Supple varietal reds, crisp whites and sweet Tămâioasă Românească aromatics grown on loess-covered sands and clays at 100–300 m.', 'general': True, 'src': [t12g95.EU_DVRA]},
+    'style': {'text': 'Eastern Carpathian foothill IG/PGI covering varietal white, red and rosé wines.', 'src': [t12g95.EU_DVRA]},
+    'grapes': {'text': 'Main varieties include Tămâioasă Românească, Pinot Gris, Fetească Neagră, Băbească Neagră and Muscat Ottonel.', 'src': [t12g95.EU_DVRA]},
+    'levels': {'text': 'Dealurile Vrancei IG/PGI (EU PGI-RO-A1582): varietal still wines.', 'src': [t12g95.EU_DVRA]},
+    'area': {'text': 'Foothills of Vrancea at 100–300 m, eastern Romania.', 'src': [t12g95.EU_DVRA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Dealurile Vrancei'), 'age': NO_AGE9('Dealurile Vrancei'),
+    'food': NA('Not available: the checked EU eAmbrosia Dealurile Vrancei specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'ro-odobesti', 'why': 'Overlapping Vrancea DOC'}, {'id': 'ro-panciu', 'why': 'Overlapping Vrancea sparkling & still DOC'}, {'id': 'ro-cotesti', 'why': 'Overlapping Vrancea DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['ro-dealurile-zarandului'] = {
+    'beginner': {'taste': 'Structured western Romanian reds from steep stony slopes alongside crisp whites.', 'style': 'Zarand hill IG/PGI on south-facing terraced iron-rich soils (no chaptalisation).', 'grape': 'Cabernet Sauvignon, Fetească Neagră, Sauvignon', 'food': 'Braised beef, roast lamb, aged cow cheese'},
+    'say': [{'text': 'Dealurile Zarandului', 'na': 'The checked EU eAmbrosia Dealurile Zarandului specification gives no pronunciation guide.', 'src': [t12g95.EU_DZAR]}],
+    'taste': {'text': 'Concentrated varietal reds (Cabernet Sauvignon requires at least 2 years of vessel ageing) and fresh whites from steep, stony south-facing terraces.', 'general': True, 'src': [t12g95.EU_DZAR]},
+    'style': {'text': 'Western Romanian IG/PGI covering varietal white and red wines without sucrose chaptalisation.', 'src': [t12g95.EU_DZAR]},
+    'grapes': {'text': 'Main varieties include Fetească Neagră, Muscat Ottonel, Cabernet Sauvignon, Sauvignon and Merlot.', 'src': [t12g95.EU_DZAR]},
+    'levels': {'text': 'Dealurile Zarandului IG/PGI (EU PGI-RO-A0031): varietal still wines.', 'src': [t12g95.EU_DZAR]},
+    'area': {'text': 'Steep terraced south-facing slopes at the foot of the Zarand hills, Arad, western Romania.', 'src': [t12g95.EU_DZAR]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Dealurile Zarandului'), 'age': NO_AGE9('Dealurile Zarandului'),
+    'food': NA('Not available: the checked EU eAmbrosia Dealurile Zarandului specification names no specific dish pairings.'), 'foods': ['poultry', 'meat', 'cheese'],
+    'try': [{'id': 'ro-minis', 'why': 'Overlapping Arad red DOC'}, {'id': 'ro-dealurile-crisanei', 'why': 'Adjacent northwestern Romanian IG'}, {'id': 'ro-recas', 'why': 'Nearby Banat DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['ro-insuratei'] = _eu_nodoc_pdo(
+    'Însurăţei', 'Însurăţei', 'PDO-RO-N1588', 'registered', t12g95.EU_INSU,
+    'Însurăţei in Brăila county on the eastern Wallachian plain, Romania.',
+    'Warm-plain eastern Romanian whites and ripe reds from near the Danube.',
+    'Protected eastern Romanian DOC/PDO (EU-protected 2018).',
+    'Regional Wallachian varieties',
+    'Grilled river fish, roast pork, semi-hard cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'ro-terasele-dunarii', 'why': 'Nearby Danube terrace IG/PGI'}, {'id': 'ro-colinele-dobrogei', 'why': 'Adjacent Dobrogea IG/PGI'}, {'id': 'ro-dealurile-munteniei', 'why': 'Nearby Muntenia foothill IG/PGI'}],
+)
+
+C['ro-jidvei'] = _eu_nodoc_pdo(
+    'Jidvei', 'Jidvei', 'PDO-RO-02854', 'registered', t12g95.EU_JIDV,
+    'Jidvei in the Târnave river valley, Alba county, Transylvania, Romania.',
+    'Crisp, aromatic Transylvanian white and sparkling wines from the Târnave valley.',
+    'Protected Transylvanian DOC/PDO (EU-protected 2025).',
+    'Regional Transylvanian varieties',
+    'Freshwater trout, roast poultry, soft cow cheeses',
+    WHITE_TEMP, WHITE_GLASS, ['seafood', 'poultry', 'cheese'],
+    [{'id': 'ro-tarnave', 'why': 'Overlapping Târnave valley DOC'}, {'id': 'ro-dealurile-transilvaniei', 'why': 'Overlapping Transylvanian Plateau IG/PGI'}, {'id': 'ro-aiud', 'why': 'Adjacent Alba Transylvanian DOC'}],
 )
 
 if __name__ == '__main__':
