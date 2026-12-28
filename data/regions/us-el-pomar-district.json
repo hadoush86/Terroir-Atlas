@@ -66,8 +66,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -145,5 +145,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "El Pomar District occupies rolling calcareous terraces southeast of Paso Robles town within Paso Robles and Central Coast AVAs, San Luis Obispo County, California. Established on 10 November 2014 (27 CFR § 9.240), marine breezes drawn through the Templeton Gap cool structured Cabernet Sauvignon, Merlot, Syrah and Zinfandel.",
+  "key_dates": [
+   {
+    "year": 2014,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.240, effective 10 November 2014)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.240",
+    "title": "27 CFR § 9.240 El Pomar District",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

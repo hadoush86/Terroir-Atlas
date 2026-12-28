@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Cosumnes River spans the low, flat floodplain of the Cosumnes River in northwestern Lodi AVA, Sacramento County, California. Established on 16 August 2006 (27 CFR § 9.198), cool Delta breezes and deep alluvial soils favour Sauvignon Blanc, Chardonnay, Pinot Grigio and Merlot.",
+  "key_dates": [
+   {
+    "year": 2006,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.198, effective 16 August 2006)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.198",
+    "title": "27 CFR § 9.198 Cosumnes River",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -68,8 +68,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -147,5 +147,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Cienega Valley follows the San Andreas Fault zone in the Gabilan Mountains south of Hollister in San Benito County, California, nested within San Benito and Central Coast AVAs. Established on 20 September 1982 (27 CFR § 9.38), limestone-rich hillside soils and coastal breezes favour Pinot Noir, Zinfandel, Cabernet Sauvignon and Chardonnay.",
+  "key_dates": [
+   {
+    "year": 1982,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.38, effective 20 September 1982)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.38",
+    "title": "27 CFR § 9.38 Cienega Valley",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

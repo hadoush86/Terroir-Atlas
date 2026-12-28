@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Eagle Peak Mendocino County covers steep, rugged coastal-range hillsides northwest of Ukiah in Mendocino County, California, nested within North Coast AVA. Established on 10 November 2014 (27 CFR § 9.237), shallow upland soils and persistent mountain winds shape Pinot Noir, Syrah, Cabernet Sauvignon and Chardonnay.",
+  "key_dates": [
+   {
+    "year": 2014,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.237, effective 10 November 2014)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.237",
+    "title": "27 CFR § 9.237 Eagle Peak Mendocino County",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
