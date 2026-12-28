@@ -21007,6 +21007,179 @@ C['it-vermentino-di-sardegna'] = {
     'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
 }
 
+# ---------------------------------------------------------------- Eleventh list, Group 80 (27 Dec 2026): Italy XVII (final 13 PDOs/PGIs; 1,510 curated — Eleventh List 17/17, 100% of all 1,248 data/somm)
+import t11_it17_g80 as t11g80
+
+C['it-vernaccia-di-serrapetrona'] = {
+    'checked': '2026-12-27', 'wine': 'Vernaccia di Serrapetrona (Marche sparkling dried-grape red DOCG)', 'colour': 'Sparkling, Red, Sweet', 'grape': 'Vernaccia Nera',
+    'say': [{'text': 'Vernaccia di Serrapetrona', 'na': 'The checked EU eAmbrosia Vernaccia di Serrapetrona specification gives no pronunciation guide.', 'src': [t11g80.EU_VSER]}],
+    'taste': {'text': 'Garnet-ruby sparkling red with berry, floral and spicy bitter-almond complexity from partial grape drying, bottled both dry (Secco) and sweet (Dolce).', 'general': True, 'src': [t11g80.EU_VSER]},
+    'style': {'text': 'Dedicated Marche sparkling red-wine DOCG made by combining fresh and air-dried Vernaccia Nera grapes in three fermentations.', 'src': [t11g80.EU_VSER]},
+    'grapes': {'text': 'Vernaccia Nera (min. 85%), with up to 15% other non-aromatic red varieties authorised in Marche.', 'src': [t11g80.EU_VSER]},
+    'levels': {'text': 'Vernaccia di Serrapetrona DOCG (EU PDO-IT-A0445): Secco and Dolce spumante (released not before 30 June of the year after harvest).', 'src': [t11g80.EU_VSER]},
+    'area': {'text': 'Hillside vineyards around Serrapetrona and adjacent Belforte del Chienti and San Severino Marche in Macerata Province, Marche.', 'src': [t11g80.EU_VSER]},
+    'temp': SPARK_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Vernaccia di Serrapetrona'), 'age': NO_AGE9('Vernaccia di Serrapetrona'),
+    'food': NA('Not available: the checked EU eAmbrosia Vernaccia di Serrapetrona specification names no specific dish pairings.'), 'foods': ['poultry', 'meat', 'cheese'],
+    'try': [{'id': 'it-serrapetrona', 'why': 'Overlapping still Vernaccia Nera red DOC'}, {'id': 'it-verdicchio-di-matelica', 'why': 'Neighbouring inland Macerata white DOC'}, {'id': 'it-marche', 'why': 'Region-wide Marche IGT'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+C['it-verona'] = {
+    'checked': '2026-12-27', 'wine': 'Verona / Veronese (Verona-province still, frizzante and varietal IGT)', 'colour': 'White, Red, Rosé, Sparkling', 'grape': 'Garganega, Chardonnay, Corvina',
+    'say': [{'text': 'Verona', 'na': 'The checked EU eAmbrosia Verona specification gives no pronunciation guide.', 'src': [t11g80.EU_VERO]}],
+    'taste': {'text': 'Fresh Lake Garda-to-Lessini whites and rosés, lively frizzante, fruity novello and dry-to-rich ruby reds.', 'general': True, 'src': [t11g80.EU_VERO]},
+    'style': {'text': 'Verona-province Veneto IGT (also Veronese or Provincia di Verona) covering still, frizzante, novello and 1–2 variety wines.', 'src': [t11g80.EU_VERO]},
+    'grapes': {'text': 'Garganega, Chardonnay, Pinot Bianco, Riesling, Cabernet (Franc, Sauvignon, Carménère) and other varieties authorised in Verona Province (min. 85% single-variety).', 'src': [t11g80.EU_VERO]},
+    'levels': {'text': 'Verona / Veronese IGT (EU PGI-IT-A0524): Bianco, Rosso, Rosato, Frizzante, Novello and 1–2 variety wines.', 'src': [t11g80.EU_VERO]},
+    'area': {'text': 'Verona Province from the eastern shore of Lake Garda across the Adige and Lessini hills, western Veneto.', 'src': [t11g80.EU_VERO]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Verona'), 'age': NO_AGE9('Verona'),
+    'food': NA('Not available: the checked EU eAmbrosia Verona specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'it-valpolicella', 'why': 'Overlapping Verona hills Corvina red DOC'}, {'id': 'it-soave', 'why': 'Overlapping eastern Verona Garganega white DOC'}, {'id': 'it-bardolino', 'why': 'Overlapping Lake Garda red and rosé DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+C['it-vesuvio'] = {
+    'checked': '2026-12-27', 'wine': 'Vesuvio / Lacryma Christi (volcanic Mount Vesuvius white, red, rosé and sparkling DOC)', 'colour': 'White, Red, Rosé, Sparkling, Sweet, Fortified', 'grape': 'Caprettone, Piedirosso, Falanghina',
+    'say': [{'text': 'Vesuvio', 'na': 'The checked EU eAmbrosia Vesuvio specification gives no pronunciation guide.', 'src': [t11g80.EU_VESU]}],
+    'taste': {'text': 'Mineral volcanic whites (dry, spumante, passito and liquoroso), savoury Piedirosso-led reds (up to 24-month Lacryma Christi Riserva) and dry or sparkling rosato.', 'general': True, 'src': [t11g80.EU_VESU]},
+    'style': {'text': 'Volcanic Campanian DOC on Mount Vesuvius spanning Vesuvio and Lacryma Christi still, sparkling, passito and liquoroso wines.', 'src': [t11g80.EU_VESU]},
+    'grapes': {'text': 'Whites: Caprettone and/or Coda di Volpe (min. 45%) with Falanghina and/or Greco (up to 35%). Reds/Rosato: Piedirosso (min. 50%) with Sciascinoso and/or Aglianico (up to 30%).', 'src': [t11g80.EU_VESU]},
+    'levels': {'text': 'Vesuvio DOC (EU PDO-IT-A0252): Vesuvio and Lacryma Christi Bianco, Rosso, Rosato, Spumante, Superiore, Rosso Riserva (24 months), Passito and Liquoroso.', 'src': [t11g80.EU_VESU]},
+    'area': {'text': 'Volcanic ash and lava slopes encircling Mount Vesuvius in Naples Province, Campania.', 'src': [t11g80.EU_VESU]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Vesuvio'), 'age': NO_AGE9('Vesuvio'),
+    'food': NA('Not available: the checked EU eAmbrosia Vesuvio specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'it-campi-flegrei', 'why': 'Volcanic coastal Naples DOC west of Vesuvius'}, {'id': 'it-penisola-sorrentina', 'why': 'Adjacent southern Bay of Naples coastal DOC'}, {'id': 'it-campania', 'why': 'Region-wide Campania IGT'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+C['it-vicenza'] = {
+    'checked': '2026-12-27', 'wine': 'Vicenza (Veneto Garganega whites, Merlot–Cabernet–Raboso reds and passito DOC)', 'colour': 'White, Red, Rosé, Sparkling, Sweet', 'grape': 'Garganega, Merlot, Pinot Grigio',
+    'say': [{'text': 'Vicenza', 'na': 'The checked EU eAmbrosia Vicenza specification gives no pronunciation guide.', 'src': [t11g80.EU_VICE]}],
+    'taste': {'text': 'Crisp Garganega-led whites (still, frizzante, spumante and sweet passito), fresh rosato and Merlot, Cabernet, Pinot Nero and Raboso reds (24-month Riservas).', 'general': True, 'src': [t11g80.EU_VICE]},
+    'style': {'text': 'Vicenza-province Veneto DOC spanning Bianco, Rosso, Rosato, sparkling, passito and single-variety wines.', 'src': [t11g80.EU_VICE]},
+    'grapes': {'text': 'Bianco: Garganega (min. 50%). Rosso: Merlot (min. 50%). Varietals (min. 85%): Sauvignon, Pinot Bianco, Pinot Grigio, Chardonnay, Manzoni Bianco, Moscato, Riesling, Merlot, Cabernet, Pinot Nero and Raboso.', 'src': [t11g80.EU_VICE]},
+    'levels': {'text': 'Vicenza DOC (EU PDO-IT-A0476): Bianco, Rosso, Rosato, Frizzante, Spumante, Novello, Passito, Pinot Grigio Superiore and red Riservas (24 months).', 'src': [t11g80.EU_VICE]},
+    'area': {'text': 'Hills and plains of Vicenza Province in central Veneto.', 'src': [t11g80.EU_VICE]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Vicenza'), 'age': NO_AGE9('Vicenza'),
+    'food': NA('Not available: the checked EU eAmbrosia Vicenza specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'it-colli-berici', 'why': 'Overlapping southern Vicenza limestone hills DOC'}, {'id': 'it-breganze', 'why': 'Overlapping northern Vicenza foothill DOC'}, {'id': 'it-gambellara', 'why': 'Western Vicenza volcanic Garganega DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+C['it-vignanello'] = {
+    'checked': '2026-12-27', 'wine': 'Vignanello (northern Lazio volcanic Trebbiano–Greco white and Sangiovese–Ciliegiolo red)', 'colour': 'White, Red, Rosé, Sparkling, Sweet', 'grape': 'Trebbiano, Greco, Sangiovese',
+    'say': [{'text': 'Vignanello', 'na': 'The checked EU eAmbrosia Vignanello specification gives no pronunciation guide.', 'src': [t11g80.EU_VIGN]}],
+    'taste': {'text': 'Crisp volcanic-hill Trebbiano–Malvasia and Greco whites (dry, spumante and late-harvest) alongside savoury Sangiovese–Ciliegiolo reds and 24-month Riserva.', 'general': True, 'src': [t11g80.EU_VIGN]},
+    'style': {'text': 'Viterbo-province northern Lazio DOC covering dry, sparkling and late-harvest whites alongside aged reds.', 'src': [t11g80.EU_VIGN]},
+    'grapes': {'text': 'Bianco: Trebbiano Toscano/Giallo (min. 70%) and Malvasia (up to 30%). Greco (min. 85%). Rosso: Sangiovese (min. 50%) and Ciliegiolo (up to 40%).', 'src': [t11g80.EU_VIGN]},
+    'levels': {'text': 'Vignanello DOC (EU PDO-IT-A0763): Bianco, Bianco Superiore, Greco, Spumante, Vendemmia Tardiva, Rosso and Rosso Riserva (24 months).', 'src': [t11g80.EU_VIGN]},
+    'area': {'text': 'Volcanic eastern slopes of the Cimini Mountains around Vignanello in Viterbo Province, northern Lazio.', 'src': [t11g80.EU_VIGN]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Vignanello'), 'age': NO_AGE9('Vignanello'),
+    'food': NA('Not available: the checked EU eAmbrosia Vignanello specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'it-colli-etruschi-viterbesi', 'why': 'Overlapping Viterbo volcanic hills DOC'}, {'id': 'it-est-est-est-di-montefiascone', 'why': 'Nearby Lake Bolsena volcanic white DOC'}, {'id': 'it-lazio', 'why': 'Region-wide Lazio IGT'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+C['it-vigneti-della-serenissima'] = {
+    'checked': '2026-12-27', 'wine': 'Vigneti della Serenissima / Serenissima (Veneto foothill traditional-method sparkling DOC)', 'colour': 'Sparkling', 'grape': 'Chardonnay, Pinot Bianco, Pinot Nero',
+    'say': [{'text': 'Vigneti della Serenissima', 'na': 'The checked EU eAmbrosia Vigneti della Serenissima specification gives no pronunciation guide.', 'src': [t11g80.EU_VSER_SP]}],
+    'taste': {'text': 'Fine-bubbled, crisp foothill sparkling white and rosé with autolytic complexity from 12 to 36 months of bottle lees ageing.', 'general': True, 'src': [t11g80.EU_VSER_SP]},
+    'style': {'text': 'Dedicated Veneto sparkling-wine DOC (also Serenissima) spanning non-vintage, Rosé, Millesimato and Riserva.', 'src': [t11g80.EU_VSER_SP]},
+    'grapes': {'text': 'Chardonnay, Pinot Bianco and Pinot Nero.', 'src': [t11g80.EU_VSER_SP]},
+    'levels': {'text': 'Vigneti della Serenissima / Serenissima DOC (EU PDO-IT-A0478): base and Rosé (12 months), Millesimato (24 months) and Riserva (36 months).', 'src': [t11g80.EU_VSER_SP]},
+    'area': {'text': 'Pre-Alpine and Euganean foothills across Belluno, Padua, Treviso, Verona and Vicenza provinces, Veneto.', 'src': [t11g80.EU_VSER_SP]},
+    'temp': SPARK_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Vigneti della Serenissima'), 'age': NO_AGE9('Vigneti della Serenissima'),
+    'food': NA('Not available: the checked EU eAmbrosia Vigneti della Serenissima specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'it-lessini-durello', 'why': 'Western Veneto volcanic-hill sparkling DOC'}, {'id': 'it-asolo-prosecco', 'why': 'Treviso hills sparkling Prosecco DOCG'}, {'id': 'it-colli-euganei', 'why': 'Overlapping Padua volcanic hills DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+C['it-vigneti-delle-dolomiti'] = {
+    'checked': '2026-12-27', 'wine': 'Vigneti delle Dolomiti / Weinberg Dolomiten (Alpine Dolomites still and frizzante IGT)', 'colour': 'White, Red, Rosé, Sparkling', 'grape': 'Pinot Grigio, Lagrein, Teroldego',
+    'say': [{'text': 'Vigneti delle Dolomiti', 'na': 'The checked EU eAmbrosia Vigneti delle Dolomiti specification gives no pronunciation guide.', 'src': [t11g80.EU_VDOL]}],
+    'taste': {'text': 'Crisp high-altitude aromatic whites and rosés, lively frizzante, fruity Lagrein–Teroldego novello and vibrant Alpine reds.', 'general': True, 'src': [t11g80.EU_VDOL]},
+    'style': {'text': 'Inter-regional Alpine IGT (also Weinberg Dolomiten) covering still, frizzante, novello and 1–2 variety mountain wines.', 'src': [t11g80.EU_VDOL]},
+    'grapes': {'text': 'Varieties authorised across Trento, Bolzano and Belluno provinces (min. 85% single-variety; Lagrein and Teroldego for Novello).', 'src': [t11g80.EU_VDOL]},
+    'levels': {'text': 'Vigneti delle Dolomiti / Weinberg Dolomiten IGT (EU PGI-IT-A0755): Bianco, Rosso, Rosato, Frizzante, Novello and 1–2 variety wines.', 'src': [t11g80.EU_VDOL]},
+    'area': {'text': 'Dolomite valleys across Trentino, Alto Adige (South Tyrol) and Belluno Province in Veneto.', 'src': [t11g80.EU_VDOL]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Vigneti delle Dolomiti'), 'age': NO_AGE9('Vigneti delle Dolomiti'),
+    'food': NA('Not available: the checked EU eAmbrosia Vigneti delle Dolomiti specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'it-alto-adige', 'why': 'Overlapping South Tyrol Alpine DOC'}, {'id': 'it-trentino', 'why': 'Overlapping Trentino provincial DOC'}, {'id': 'it-trento', 'why': 'Overlapping Trentino traditional-method sparkling DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+C['it-villamagna'] = {
+    'checked': '2026-12-27', 'wine': 'Villamagna (compact Abruzzo Chieti-hills Montepulciano red DOC)', 'colour': 'Red', 'grape': 'Montepulciano',
+    'say': [{'text': 'Villamagna', 'na': 'The checked EU eAmbrosia Villamagna specification gives no pronunciation guide.', 'src': [t11g80.EU_VILL]}],
+    'taste': {'text': 'Deep ruby, structured dry Montepulciano red with ripe dark fruit and savoury spice, gaining depth in two-year Riserva.', 'general': True, 'src': [t11g80.EU_VILL]},
+    'style': {'text': 'Small red-only Abruzzo DOC centred on Villamagna between the Maiella massif and the Adriatic coast.', 'src': [t11g80.EU_VILL]},
+    'grapes': {'text': 'Montepulciano (min. 95%), with up to 5% other non-aromatic red grapes authorised in Abruzzo.', 'src': [t11g80.EU_VILL]},
+    'levels': {'text': 'Villamagna DOC (EU PDO-IT-A0883): Villamagna (released from 1 September of following year) and Riserva (released from 1 November of second year).', 'src': [t11g80.EU_VILL]},
+    'area': {'text': 'Communes of Villamagna, Vacri and Bucchianico in the hills of Chieti Province, Abruzzo.', 'src': [t11g80.EU_VILL]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Villamagna'), 'age': NO_AGE9('Villamagna'),
+    'food': NA('Not available: the checked EU eAmbrosia Villamagna specification names no specific dish pairings.'), 'foods': ['meat', 'cheese'],
+    'try': [{'id': 'it-terre-tollesi', 'why': 'Adjacent Chieti Montepulciano and Pecorino DOCG'}, {'id': 'it-ortona', 'why': 'Nearby coastal Chieti Montepulciano DOC'}, {'id': 'it-montepulciano-d-abruzzo', 'why': 'Broader Abruzzo Montepulciano DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+C['it-vin-santo-del-chianti-classico'] = {
+    'checked': '2026-12-27', 'wine': 'Vin Santo del Chianti Classico (Tuscan dried-grape sweet white and Occhio di Pernice DOC)', 'colour': 'Sweet', 'grape': 'Trebbiano Toscano, Malvasia Bianca, Sangiovese',
+    'say': [{'text': 'Vin Santo del Chianti Classico', 'na': 'The checked EU eAmbrosia Vin Santo del Chianti Classico specification gives no pronunciation guide.', 'src': [t11g80.EU_VSCC]}],
+    'taste': {'text': 'Amber, velvety dried-grape sweet wine with dried-fig, apricot, honey and toasted-nut complexity after at least 24 months in wooden casks, plus amber-pink Sangiovese Occhio di Pernice.', 'general': True, 'src': [t11g80.EU_VSCC]},
+    'style': {'text': 'Dedicated Chianti Classico sweet-wine DOC covering Vin Santo and Sangiovese-based Occhio di Pernice.', 'src': [t11g80.EU_VSCC]},
+    'grapes': {'text': 'Vin Santo: Trebbiano Toscano, Malvasia Bianca Lunga and/or Malvasia Bianca di Candia (min. 60%). Occhio di Pernice: Sangiovese (min. 80%).', 'src': [t11g80.EU_VSCC]},
+    'levels': {'text': 'Vin Santo del Chianti Classico DOC (EU PDO-IT-A1514): Vin Santo and Occhio di Pernice (min. 24 months in wood; released from 1 November of third year).', 'src': [t11g80.EU_VSCC]},
+    'area': {'text': 'Chianti Classico hills between Florence and Siena across Florence and Siena provinces, Tuscany.', 'src': [t11g80.EU_VSCC]},
+    'temp': MIX_TEMP9, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Vin Santo del Chianti Classico'), 'age': NO_AGE9('Vin Santo del Chianti Classico'),
+    'food': NA('Not available: the checked EU eAmbrosia Vin Santo del Chianti Classico specification names no specific dish pairings.'), 'foods': ['cheese'],
+    'try': [{'id': 'it-chianti-classico', 'why': 'Overlapping Sangiovese red DOCG sharing the same territory'}, {'id': 'it-vin-santo-del-chianti', 'why': 'Broader Chianti zone Vin Santo DOC'}, {'id': 'it-vin-santo-di-montepulciano', 'why': 'Southern Siena long-aged Vin Santo DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+C['it-vin-santo-di-carmignano'] = {
+    'checked': '2026-12-27', 'wine': 'Vin Santo di Carmignano (Prato-hills dried-grape sweet white and Occhio di Pernice DOC)', 'colour': 'Sweet', 'grape': 'Trebbiano Toscano, Malvasia Bianca, Sangiovese',
+    'say': [{'text': 'Vin Santo di Carmignano', 'na': 'The checked EU eAmbrosia Vin Santo di Carmignano specification gives no pronunciation guide.', 'src': [t11g80.EU_VSCM]}],
+    'taste': {'text': 'Rich golden-to-amber sweet wine with dried-fruit and nutty depth, alongside pink-amber Sangiovese Occhio di Pernice and 4-year Riserva bottlings.', 'general': True, 'src': [t11g80.EU_VSCM]},
+    'style': {'text': 'Dedicated Carmignano sweet-wine DOC covering Vin Santo, Occhio di Pernice and Riserva.', 'src': [t11g80.EU_VSCM]},
+    'grapes': {'text': 'Vin Santo: Trebbiano Toscano and Malvasia Bianca Lunga (min. 75%). Occhio di Pernice: Sangiovese (min. 50%).', 'src': [t11g80.EU_VSCM]},
+    'levels': {'text': 'Vin Santo di Carmignano DOC (EU PDO-IT-A1669): Vin Santo and Occhio di Pernice (released 1 November of third year; Riserva fourth year).', 'src': [t11g80.EU_VSCM]},
+    'area': {'text': 'Communes of Carmignano and Poggio a Caiano in Prato Province west of Florence, Tuscany.', 'src': [t11g80.EU_VSCM]},
+    'temp': MIX_TEMP9, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Vin Santo di Carmignano'), 'age': NO_AGE9('Vin Santo di Carmignano'),
+    'food': NA('Not available: the checked EU eAmbrosia Vin Santo di Carmignano specification names no specific dish pairings.'), 'foods': ['cheese'],
+    'try': [{'id': 'it-carmignano', 'why': 'Overlapping Sangiovese–Cabernet red DOCG'}, {'id': 'it-barco-reale-di-carmignano', 'why': 'Overlapping younger Carmignano red and rosato DOC'}, {'id': 'it-vin-santo-del-chianti', 'why': 'Surrounding Chianti Vin Santo DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+C['it-vin-santo-di-montepulciano'] = {
+    'checked': '2026-12-27', 'wine': 'Vin Santo di Montepulciano (long-aged Tuscan sweet white and 6-year Occhio di Pernice DOC)', 'colour': 'Sweet', 'grape': 'Malvasia Bianca, Grechetto, Sangiovese',
+    'say': [{'text': 'Vin Santo di Montepulciano', 'na': 'The checked EU eAmbrosia Vin Santo di Montepulciano specification gives no pronunciation guide.', 'src': [t11g80.EU_VSMP]}],
+    'taste': {'text': 'Intensely concentrated, amber-to-mahogany dried-grape sweet wine aged 36 to 60 months in wood, plus deeply complex 72-month Sangiovese Occhio di Pernice.', 'general': True, 'src': [t11g80.EU_VSMP]},
+    'style': {'text': 'Dedicated Montepulciano sweet-wine DOC requiring 3 to 6 years of wood ageing in small casks.', 'src': [t11g80.EU_VSMP]},
+    'grapes': {'text': 'Vin Santo/Riserva: Malvasia Bianca, Grechetto Bianco (Pulcinculo) and Trebbiano Toscano. Occhio di Pernice: Sangiovese (Prugnolo Gentile, min. 50%).', 'src': [t11g80.EU_VSMP]},
+    'levels': {'text': 'Vin Santo di Montepulciano DOC (EU PDO-IT-A1515): Vin Santo (36 months wood), Riserva (60 months wood) and Occhio di Pernice (72 months wood).', 'src': [t11g80.EU_VSMP]},
+    'area': {'text': 'Hills of the commune of Montepulciano in southeastern Siena Province, Tuscany.', 'src': [t11g80.EU_VSMP]},
+    'temp': MIX_TEMP9, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Vin Santo di Montepulciano'), 'age': NO_AGE9('Vin Santo di Montepulciano'),
+    'food': NA('Not available: the checked EU eAmbrosia Vin Santo di Montepulciano specification names no specific dish pairings.'), 'foods': ['cheese'],
+    'try': [{'id': 'it-vino-nobile-di-montepulciano', 'why': 'Overlapping Montepulciano Sangiovese red DOCG'}, {'id': 'it-rosso-di-montepulciano', 'why': 'Overlapping younger Montepulciano red DOC'}, {'id': 'it-vin-santo-del-chianti-classico', 'why': 'Northern Siena–Florence Vin Santo DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+C['it-vittoria'] = {
+    'checked': '2026-12-27', 'wine': 'Vittoria (southeastern Sicilian Nero d’Avola, Frappato and Inzolia DOC)', 'colour': 'Red, White', 'grape': 'Nero d’Avola, Frappato',
+    'say': [{'text': 'Vittoria', 'na': 'The checked EU eAmbrosia Vittoria specification gives no pronunciation guide.', 'src': [t11g80.EU_VITT]}],
+    'taste': {'text': 'Fragrant, bright red-berry Frappato and structured Nero d’Avola–Frappato Rosso blends alongside crisp coastal Inzolia whites and Novello.', 'general': True, 'src': [t11g80.EU_VITT]},
+    'style': {'text': 'Southeastern Sicilian DOC spanning Nero d’Avola–Frappato Rosso blends, varietal reds, Novello and Inzolia whites.', 'src': [t11g80.EU_VITT]},
+    'grapes': {'text': 'Rosso: Nero d’Avola (50–70%) and Frappato (30–50%). Varietals (min. 85%): Nero d’Avola (Calabrese), Frappato and Ansonica (Inzolia).', 'src': [t11g80.EU_VITT]},
+    'levels': {'text': 'Vittoria DOC (EU PDO-IT-A0803): Rosso, Nero d’Avola, Frappato, Inzolia and Novello.', 'src': [t11g80.EU_VITT]},
+    'area': {'text': 'Coastal sandy plains and limestone hills around Vittoria across Ragusa, Caltanissetta and Catania provinces, southeastern Sicily.', 'src': [t11g80.EU_VITT]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Vittoria'), 'age': NO_AGE9('Vittoria'),
+    'food': NA('Not available: the checked EU eAmbrosia Vittoria specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'it-cerasuolo-di-vittoria', 'why': 'Overlapping Nero d’Avola–Frappato red DOCG'}, {'id': 'it-eloro', 'why': 'Adjacent southeastern coastal Nero d’Avola DOC'}, {'id': 'it-sicilia', 'why': 'Island-wide Sicily DOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+C['it-zagarolo'] = {
+    'checked': '2026-12-27', 'wine': 'Zagarolo (Castelli Romani volcanic Malvasia–Trebbiano white DOC)', 'colour': 'White', 'grape': 'Malvasia, Trebbiano, Bellone',
+    'say': [{'text': 'Zagarolo', 'na': 'The checked EU eAmbrosia Zagarolo specification gives no pronunciation guide.', 'src': [t11g80.EU_ZAGA]}],
+    'taste': {'text': 'Crisp, savoury volcanic-soil dry white with white-fruit and floral aromatics, rising to fuller Bianco Superiore.', 'general': True, 'src': [t11g80.EU_ZAGA]},
+    'style': {'text': 'Volcanic Castelli Romani white-wine DOC east of Rome covering Bianco and Bianco Superiore.', 'src': [t11g80.EU_ZAGA]},
+    'grapes': {'text': 'Malvasia Bianca di Candia and Puntinata (up to 70%), Trebbiano (Toscano, Verde and Giallo, min. 30%), plus Bellone and Bombino.', 'src': [t11g80.EU_ZAGA]},
+    'levels': {'text': 'Zagarolo DOC (EU PDO-IT-A0764): Bianco and Bianco Superiore.', 'src': [t11g80.EU_ZAGA]},
+    'area': {'text': 'Volcanic foothills around Zagarolo and Gallicano nel Lazio east of Rome, Lazio.', 'src': [t11g80.EU_ZAGA]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Zagarolo'), 'age': NO_AGE9('Zagarolo'),
+    'food': NA('Not available: the checked EU eAmbrosia Zagarolo specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'it-frascati', 'why': 'Adjacent western Castelli Romani white DOC'}, {'id': 'it-montecompatri-colonna', 'why': 'Adjacent Alban Hills volcanic white DOC'}, {'id': 'it-cesanese-del-piglio', 'why': 'Eastern Lazio red Cesanese DOCG'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
