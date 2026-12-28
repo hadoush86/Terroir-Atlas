@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['28 December 2026', '10.284', ['Group 89 curated EU IX guides — ninth 25 of 388 remaining data/wines regions across GR 25 (1,735 curated total — Twelfth List data/wines 388, 9/16).']],
   ['28 December 2026', '10.283', ['Group 88 curated EU VIII guides — eighth 25 of 388 remaining data/wines regions across FR 18 (completing France), GB 2 (completing UK) and GR 5 (1,710 curated total — Twelfth List data/wines 388, 8/16).']],
   ['28 December 2026', '10.282', ['Group 87 curated EU VII guides — seventh 25 of 388 remaining data/wines regions across FR 25 (1,685 curated total — Twelfth List data/wines 388, 7/16).']],
   ['28 December 2026', '10.281', ['Group 86 curated EU VI guides — sixth 25 of 388 remaining data/wines regions across FR 25 (1,660 curated total — Twelfth List data/wines 388, 6/16).']],
