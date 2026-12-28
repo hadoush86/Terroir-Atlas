@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['28 December 2026', '10.306', ['Group 111 curated France Pack 10 Mercurey — all 32 named premier cru climats + parent 1 September 2025 cahier fix (generic premier-cru entry flagged non-guide; 2,381 curated total).']],
   ['28 December 2026', '10.305', ['Group 110 curated France Pack 09 Givry — 37 mapped named premier cru climats + parent Décret 2011-1497 fix (generic entry flagged non-guide; missing Le Vernoy held for separate creation group; 2,349 curated total).']],
   ['28 December 2026', '10.304', ['Group 109 curated France Pack 08 Mâcon — all 27 official village DGCs + parent 7 August 2026 cahier update (11 colour-exclusif parcel subsets and 2 Villages mention entries flagged non-guides; 2,312 curated total).']],
   ['28 December 2026', '10.303', ['Group 108 curated France Pack 07 Nuits-Saint-Georges — all 41 named premier cru climats + parent arrêté 24 December 2024 fix (generic premier-cru entry flagged non-guide; 2,285 curated total).']],
