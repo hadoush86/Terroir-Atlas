@@ -29200,6 +29200,128 @@ def _fr_nsg_1er(climat, local_name):
 for _rid, _climat, _local in t13fr108.CLIMATS:
     C[_rid] = _fr_nsg_1er(_climat, _local)
 
+
+import t13_fr5_g109 as t13fr109
+
+# Parent stale fix (Pack 08): update fr-macon to 7 August 2026 cahier (white accessory grapes, 5,000 vines/ha, 27 DGCs)
+if 'fr-macon' in C:
+    C['fr-macon']['grapes'] = {
+        'text': (
+            'White (2026 cahier, arrêté of 7 August 2026): Chardonnay principal (at least 90% of white planting at '
+            'the holding), with Aligoté, Pinot Blanc and Pinot Gris as accessories (plus Melon and Sacy under an '
+            'INAO/ODG/operator convention, at most 5% of planting; all accessories at most 10% of planting and 15% '
+            'of blend). Red and rosé: Gamay and Pinot Noir for plain Mâcon; Gamay only for the 27 village DGCs.'
+        ),
+        'src': [t13fr109.CDC_MAC26, t13fr109.JORF_MAC26],
+    }
+    C['fr-macon']['levels'] = {
+        'text': (
+            'Mâcon AOC (recognised 31 July 1937; EU PDO-FR-A0649; cahier homologated 7 August 2026, BO Agri '
+            '20 August 2026): Mâcon (white, red, rosé; base yield 70/64 hl/ha, ceiling 77/69), Mâcon-Villages '
+            '(white only; 68/77 hl/ha; 81 of 89 communes) and 27 named village denominations (DGCs; white 66/77, '
+            'red/rosé 58/65 hl/ha; not premier cru climats).'
+        ),
+        'src': [t13fr109.CDC_MAC26, t13fr109.JORF_MAC26],
+    }
+
+
+def _fr_macon_dgc(village, local_name, cmode, communes):
+    if cmode == 'white':
+        colour = 'White'
+        grape = 'Chardonnay'
+        style_txt = (
+            f'Official village denomination (DGC) of AOC Mâcon (not a premier cru climat). Under the 7 August 2026 '
+            f'cahier des charges (cahier III), {local_name} is still white wine only.'
+        )
+        grapes_txt = (
+            'AOC Mâcon 2026 cahier (cahier V, IX.1a): white — Chardonnay principal (at least 90% of white planting '
+            'at the holding); accessories Aligoté, Pinot Blanc and Pinot Gris (plus Melon and Sacy under an '
+            'INAO/ODG/operator convention, at most 5% of planting; all accessories at most 10% of planting and 15% '
+            'of final blend; Melon+Sacy at most 10% of blend).'
+        )
+        levels_txt = (
+            'Village denomination (DGC) of AOC Mâcon (arrêté of 7 August 2026, BO Agri 20 August 2026; 27 official '
+            'village DGCs, not premier cru climats). DGC white minimums: 178 g/l sugar / 11.0% natural alcohol; '
+            'base yield 66 hl/ha (ceiling 77 hl/ha); max 13.5% total alcohol after enrichment; wood pieces, '
+            'continuous presses and irrigation prohibited; min density 5,000 vines/ha; no minimum élevage duration '
+            'in cahier (consumer release under general rule D.645-17).'
+        )
+        temp, glass = _MTG_TEMP, _CM_GLASS
+    elif cmode == 'red_rose':
+        colour = 'Red and rosé'
+        grape = 'Gamay'
+        style_txt = (
+            f'Official village denomination (DGC) of AOC Mâcon (not a premier cru climat). Under the 7 August 2026 '
+            f'cahier des charges (cahier III), {local_name} is still red and rosé wine only.'
+        )
+        grapes_txt = (
+            'AOC Mâcon 2026 cahier (cahier V, XI.1): red and rosé with a village DGC — Gamay only (plain Mâcon may '
+            'also use Pinot Noir, not with a DGC; transitional Gamay de Bouze / Gamay de Chaudenay from parcels in '
+            'place at 31 July 2009 at most 10% of blend until grubbing-up).'
+        )
+        levels_txt = (
+            'Village denomination (DGC) of AOC Mâcon (arrêté of 7 August 2026, BO Agri 20 August 2026; 27 official '
+            'village DGCs, not premier cru climats). DGC red/rosé minimums: 180 g/l sugar / 10.5% natural alcohol; '
+            'base yield 58 hl/ha (ceiling 65 hl/ha); max 13.5% total alcohol after enrichment; charcoal prohibited '
+            'in rosé; continuous presses and irrigation prohibited; min density 5,000 vines/ha; no minimum élevage '
+            'duration in cahier (consumer release under general rule D.645-17).'
+        )
+        temp, glass = MIX_TEMP9, MIX_GLASS9
+    else:
+        colour = 'White, red and rosé'
+        grape = 'Chardonnay, Gamay'
+        style_txt = (
+            f'Official village denomination (DGC) of AOC Mâcon (not a premier cru climat). Under the 7 August 2026 '
+            f'cahier des charges (cahier III), {local_name} covers still white, red and rosé wines.'
+        )
+        grapes_txt = (
+            'AOC Mâcon 2026 cahier (cahier V, IX.1a, XI.1): white — Chardonnay principal (at least 90% of white '
+            'planting at the holding), accessories Aligoté, Pinot Blanc, Pinot Gris (plus Melon and Sacy under '
+            'convention, at most 5% of planting; all accessories at most 10% of planting and 15% of blend); red and '
+            'rosé with a village DGC — Gamay only (transitional Gamay de Bouze / Chaudenay from 2009 parcels at most '
+            '10% of blend until grubbing-up).'
+        )
+        levels_txt = (
+            'Village denomination (DGC) of AOC Mâcon (arrêté of 7 August 2026, BO Agri 20 August 2026; 27 official '
+            'village DGCs, not premier cru climats). DGC minimums: white 178 g/l sugar / 11.0% natural alcohol '
+            '(yield 66 hl/ha, ceiling 77), red/rosé 180 g/l / 10.5% (yield 58 hl/ha, ceiling 65); max 13.5% total '
+            'alcohol after enrichment; wood pieces prohibited for white DGC; continuous presses and irrigation '
+            'prohibited; min density 5,000 vines/ha; no minimum élevage duration in cahier.'
+        )
+        temp, glass = MIX_TEMP9, MIX_GLASS9
+
+    return {
+        'checked': '2026-12-28',
+        'wine': local_name,
+        'colour': colour,
+        'grape': grape,
+        'say': [{'text': local_name, 'na': 'No checked official source gives a pronunciation guide for this denomination name.', 'src': [t13fr109.CDC_MAC26]}],
+        'taste': {'na': f'Not available: the checked INAO cahier des charges lists {local_name} as an official village denomination without per-denomination tasting notes.'},
+        'style': {'text': style_txt, 'general': True, 'src': [t13fr109.CDC_MAC26, t13fr109.JORF_MAC26]},
+        'grapes': {'text': grapes_txt, 'src': [t13fr109.CDC_MAC26, t13fr109.JORF_MAC26]},
+        'levels': {'text': levels_txt, 'src': [t13fr109.CDC_MAC26, t13fr109.JORF_MAC26]},
+        'area': {
+            'text': f'Delimited village denomination ({village}) of AOC Mâcon in Saône-et-Loire, covering the commune(s) of {communes} (cahier IV.1c; geographic area approved 9–10 March 2005). Per-denomination soil details are not stated in the checked official specification.',
+            'src': [t13fr109.CDC_MAC26],
+        },
+        'temp': temp,
+        'glass': glass,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-macon', 'why': 'Parent Mâconnais appellation encompassing all 27 village denominations'},
+            {'id': 'fr-pouilly-fuisse', 'why': 'Southern Mâconnais limestone-escarpment Chardonnay appellation'},
+            {'id': 'fr-vire-clesse', 'why': 'Neighbouring Mâconnais village Chardonnay appellation'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _village, _local, _cmode, _communes in t13fr109.DGCS:
+    C[_rid] = _fr_macon_dgc(_village, _local, _cmode, _communes)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
