@@ -29946,6 +29946,86 @@ def _fr_chambolle_1er(climat, local_name):
 for _rid, _climat, _local in t13fr117.CLIMATS:
     C[_rid] = _fr_chambolle_1er(_climat, _local)
 
+
+import t13_fr14_g118 as t13fr118
+
+# Parent stale fix (Pack 17): reflect Décret n° 2011-1704 grapes (no Pinot Blanc; Pinot Gris accessory), 23 climats and mention forms
+if 'fr-rully' in C:
+    C['fr-rully']['grapes'] = {
+        'text': (
+            'White: Chardonnay B principal, with Pinot Gris G accessory (interplanted only, max 15% per parcel; no '
+            'Pinot Blanc). Red: Pinot Noir N principal, with Chardonnay B and Pinot Gris G accessory (interplanted '
+            'only, max 15% total per parcel; no Pinot Blanc) (Décret n° 2011-1704, cahier V).'
+        ),
+        'src': [t13fr118.CDC_RUL],
+    }
+    C['fr-rully']['levels'] = {
+        'text': (
+            'Rully AOC (recognised 13 June 1939; EU PDO-FR-A0937; Décret n° 2011-1704 of 30 November 2011): still '
+            'dry white and dry red village AOC and 23 classified premier cru climats (general and premier cru parcel '
+            'areas approved 9–10 November 2005). Labels may use “premier cru” alone, “premier cru” with a listed '
+            'climat, or a listed climat name alone.'
+        ),
+        'src': [t13fr118.CDC_RUL],
+    }
+
+
+def _fr_rully_1er(climat, local_name):
+    return {
+        'checked': '2026-12-28',
+        'wine': local_name,
+        'colour': 'White and red',
+        'grape': 'Chardonnay, Pinot Noir',
+        'say': [{'text': local_name, 'na': 'No checked official source gives a pronunciation guide for this climat name.', 'src': [t13fr118.CDC_RUL]}],
+        'taste': {'na': f'Not available: the checked INAO cahier des charges lists {climat} as a classified premier cru climat without per-climat tasting notes.'},
+        'style': {
+            'text': 'Classified premier cru climat of AOC Rully (parent AOC rules cover still dry white and still dry red wines; no per-climat colour restriction is stated in the checked cahier des charges).',
+            'general': True,
+            'src': [t13fr118.CDC_RUL],
+        },
+        'grapes': {
+            'text': (
+                'Parent AOC Rully premier cru rules (Décret n° 2011-1704, cahier V): white — Chardonnay B principal, '
+                'with Pinot Gris G accessory (interplanted only, max 15% per parcel; no Pinot Blanc); red — Pinot '
+                'Noir N principal, with Chardonnay B and Pinot Gris G accessory (interplanted only, max 15% total '
+                'per parcel; no Pinot Blanc).'
+            ),
+            'src': [t13fr118.CDC_RUL],
+        },
+        'levels': {
+            'text': (
+                'Premier cru climat (DGC) of AOC Rully (Décret n° 2011-1704 of 30 November 2011, JORF 2 December '
+                '2011; general and premier cru parcel areas approved 9–10 November 2005; 23 classified climats). '
+                'Premier cru minimums: 187 g/l sugar / 11.5% natural alcohol (white), 189 g/l / 11.0% (red); base '
+                'yield 58 hl/ha white, 52 hl/ha red (ceilings 62 / 56 hl/ha); max 14.0% total alcohol after '
+                'enrichment; wood pieces and continuous presses prohibited; min density 8,000 vines/ha; élevage '
+                'until at least 1 April after harvest (container temperature ≤25 °C), consumer release from 15 April '
+                '(ageing before sale, not a keeping claim).'
+            ),
+            'src': [t13fr118.CDC_RUL],
+        },
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) within the delimited premier cru parcel area of AOC Rully (communes of Rully and Chagny, Saône-et-Loire, Côte Chalonnaise, Burgundy). Per-climat soil details are not stated in the checked official specification.',
+            'src': [t13fr118.CDC_RUL],
+        },
+        'temp': _CM_TEMP,
+        'glass': _CM_GLASS,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-rully', 'why': 'Parent village appellation encompassing all 23 premier cru climats'},
+            {'id': 'fr-mercurey', 'why': 'Major Côte Chalonnaise neighbour immediately south'},
+            {'id': 'fr-bouzeron', 'why': 'Aligoté village AOC immediately north'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _climat, _local in t13fr118.CLIMATS:
+    C[_rid] = _fr_rully_1er(_climat, _local)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
