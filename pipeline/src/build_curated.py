@@ -24210,6 +24210,358 @@ C['gr-irakleio'] = {
     'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
 }
 
+import t12_eu10_g90 as t12g90
+
+C['gr-ismaros'] = {
+    'beginner': {'taste': 'Coastal Thracian dry, semi-dry and semi-sweet whites, reds and rosés.', 'style': 'Rhodope coastal PGI in Thrace for still white, red and rosé wines.', 'grape': 'Cabernet Sauvignon, Roditis', 'food': 'Grilled seafood, roast lamb, sheep cheese'},
+    'say': [{'text': 'Ίσμαρος (Ismaros)', 'na': 'The checked EU eAmbrosia Ismaros specification gives no pronunciation guide.', 'src': [t12g90.EU_ISMA]}],
+    'taste': {'text': 'Coastal Thracian dry, semi-dry and semi-sweet white, red and rosé wines.', 'general': True, 'src': [t12g90.EU_ISMA]},
+    'style': {'text': 'Coastal Rhodope PGI in Thrace covering dry, semi-dry and semi-sweet white, red and rosé wines.', 'src': [t12g90.EU_ISMA]},
+    'grapes': {'text': 'Main varieties: Cabernet Sauvignon and Roditis alongside local Thracian and international permitted grapes.', 'src': [t12g90.EU_ISMA]},
+    'levels': {'text': 'Ismaros PGI (EU PGI-GR-A0423): dry, semi-dry and semi-sweet white, red and rosé.', 'src': [t12g90.EU_ISMA]},
+    'area': {'text': 'Mount Ismaros coastal slopes in Rhodope, Thrace, northeastern Greece.', 'src': [t12g90.EU_ISMA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Ismaros'), 'age': NO_AGE9('Ismaros'),
+    'food': NA('Not available: the checked EU eAmbrosia Ismaros specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-thraki', 'why': 'Overlapping regional Thrace PGI'}, {'id': 'gr-avdira', 'why': 'Western coastal Thracian PGI'}, {'id': 'gr-evros', 'why': 'Eastern neighbouring Thracian PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-karditsa'] = {
+    'beginner': {'taste': 'Inland Thessaly whites, reds and rosés from dry to semi-sweet.', 'style': 'Western Thessaly PGI for dry, semi-dry and semi-sweet still wines.', 'grape': 'Assyrtiko, Roditis, Cabernet Sauvignon', 'food': 'Grilled sausages, roast pork, feta'},
+    'say': [{'text': 'Καρδίτσα (Karditsa)', 'na': 'The checked EU eAmbrosia Karditsa specification gives no pronunciation guide.', 'src': [t12g90.EU_KARD]}],
+    'taste': {'text': 'Western Thessaly dry, semi-dry and semi-sweet white, red and rosé wines.', 'general': True, 'src': [t12g90.EU_KARD]},
+    'style': {'text': 'Karditsa regional-unit PGI covering dry, semi-dry and semi-sweet white, red and rosé wines.', 'src': [t12g90.EU_KARD]},
+    'grapes': {'text': 'Main varieties: Assyrtiko, Cabernet Sauvignon and Roditis alongside Black Messenikola and other permitted grapes.', 'src': [t12g90.EU_KARD]},
+    'levels': {'text': 'Karditsa PGI (EU PGI-GR-A1592): dry, semi-dry and semi-sweet white, red and rosé.', 'src': [t12g90.EU_KARD]},
+    'area': {'text': 'Karditsa plain and Agrafa foothills in western Thessaly, central Greece.', 'src': [t12g90.EU_KARD]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Karditsa'), 'age': NO_AGE9('Karditsa'),
+    'food': NA('Not available: the checked EU eAmbrosia Karditsa specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-mesenikola', 'why': 'Overlapping Karditsa highland red PDO'}, {'id': 'gr-thessalia', 'why': 'Overlapping regional Thessaly PGI'}, {'id': 'gr-meteora', 'why': 'Northern neighbouring Thessaly PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-karystos'] = {
+    'beginner': {'taste': 'Wind-swept southern Evia whites, reds and rosés plus sweet sun-dried wines.', 'style': 'Southern Evia PGI covering dry-to-sweet still wines and sun-dried grape wine.', 'grape': 'Assyrtiko, Savatiano, Agiorgitiko', 'food': 'Grilled fish, roast goat, island cheese'},
+    'say': [{'text': 'Κάρυστος (Karystos)', 'na': 'The checked EU eAmbrosia Karystos specification gives no pronunciation guide.', 'src': [t12g90.EU_KARY]}],
+    'taste': {'text': 'Southern Evia dry-to-sweet whites and reds, dry-to-semi-sweet rosés and sun-dried grape wines.', 'general': True, 'src': [t12g90.EU_KARY]},
+    'style': {'text': 'Southern Evia PGI covering dry-to-sweet whites and reds, rosés and sun-dried grape wine.', 'src': [t12g90.EU_KARY]},
+    'grapes': {'text': 'Main varieties: Assyrtiko, Cabernet Sauvignon, Liatiko, Agiorgitiko, Roditis and Savatiano alongside other permitted grapes.', 'src': [t12g90.EU_KARY]},
+    'levels': {'text': 'Karystos PGI (EU PGI-GR-A1334): dry-to-sweet white/red, rosé and sun-dried grape wine.', 'src': [t12g90.EU_KARY]},
+    'area': {'text': 'Karystos peninsula at the southern tip of Evia island, Central Greece.', 'src': [t12g90.EU_KARY]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Karystos'), 'age': NO_AGE9('Karystos'),
+    'food': NA('Not available: the checked EU eAmbrosia Karystos specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-evvoia', 'why': 'Overlapping island-wide Evia PGI'}, {'id': 'gr-lilantio-pedio', 'why': 'Central Evia PGI'}, {'id': 'gr-attiki', 'why': 'Adjacent mainland Attica PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-kastoria'] = {
+    'beginner': {'taste': 'Cool highland dry whites and reds plus pure unfortified sweet dried-grape wines.', 'style': 'Northwestern highland PGI for dry still and sweet sun- or shade-dried wines.', 'grape': 'Xinomavro, Roditis, Cabernet Sauvignon', 'food': 'Braised lamb, roasted peppers, aged sheep cheese'},
+    'say': [{'text': 'Καστοριά (Kastoria)', 'na': 'The checked EU eAmbrosia Kastoria specification gives no pronunciation guide.', 'src': [t12g90.EU_KAST]}],
+    'taste': {'text': 'Cool highland Western Macedonia dry white and dry red alongside sweet white and red wines from sun- or shade-dried grapes.', 'general': True, 'src': [t12g90.EU_KAST]},
+    'style': {'text': 'Kastoria highland PGI covering dry white, dry red and unfortified sweet dried-grape white and red wines.', 'src': [t12g90.EU_KAST]},
+    'grapes': {'text': 'Main varieties: Cabernet Sauvignon, Xinomavro and Roditis alongside other permitted northwestern Greek grapes.', 'src': [t12g90.EU_KAST]},
+    'levels': {'text': 'Kastoria PGI (EU PGI-GR-A1013): dry white, dry red and sweet dried-grape white/red.', 'src': [t12g90.EU_KAST]},
+    'area': {'text': 'Kastoria highland basin in Western Macedonia, northwestern Greece.', 'src': [t12g90.EU_KAST]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Kastoria'), 'age': NO_AGE9('Kastoria'),
+    'food': NA('Not available: the checked EU eAmbrosia Kastoria specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-florina', 'why': 'Northern neighbouring highland PGI'}, {'id': 'gr-siatista', 'why': 'Southeastern neighbouring dried-grape PGI'}, {'id': 'gr-amyntaio', 'why': 'Northeastern highland Xinomavro PDO'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-kavala'] = {
+    'beginner': {'taste': 'Coastal Eastern Macedonia whites, reds and rosés from dry to sweet.', 'style': 'Coastal Kavala PGI covering dry-to-sweet white, red and rosé wines.', 'grape': 'Assyrtiko, Cabernet Sauvignon, Agiorgitiko', 'food': 'Grilled sea bream, lamb, hard cheese'},
+    'say': [{'text': 'Καβάλα (Kavala)', 'na': 'The checked EU eAmbrosia Kavala specification gives no pronunciation guide.', 'src': [t12g90.EU_KAVA]}],
+    'taste': {'text': 'Coastal Eastern Macedonia white, red and rosé wines spanning dry, semi-dry, semi-sweet and sweet styles.', 'general': True, 'src': [t12g90.EU_KAVA]},
+    'style': {'text': 'Kavala regional-unit PGI covering dry-to-sweet white, red and rosé wines.', 'src': [t12g90.EU_KAVA]},
+    'grapes': {'text': 'Main varieties: Assyrtiko, Cabernet Sauvignon, Agiorgitiko and Roditis alongside other permitted grapes.', 'src': [t12g90.EU_KAVA]},
+    'levels': {'text': 'Kavala PGI (EU PGI-GR-A0137): dry-to-sweet white, red and rosé.', 'src': [t12g90.EU_KAVA]},
+    'area': {'text': 'Kavala coastal hills and Mount Pangaio fringe in Eastern Macedonia, northern Greece.', 'src': [t12g90.EU_KAVA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Kavala'), 'age': NO_AGE9('Kavala'),
+    'food': NA('Not available: the checked EU eAmbrosia Kavala specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-pangaio', 'why': 'Overlapping Mount Pangaio PGI'}, {'id': 'gr-drama', 'why': 'Northern inland neighbouring PGI'}, {'id': 'gr-thasos', 'why': 'Offshore Aegean island PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-kerkyra'] = {
+    'beginner': {'taste': 'Fresh Ionian dry white with citrus-blossom, pear and crisp apple aromas.', 'style': 'Corfu island PGI strictly for dry white wine from two local grapes.', 'grape': 'Kakotrygis, Petrokoritho Lefko', 'food': 'Grilled fish, lemon chicken, fresh goat cheese'},
+    'say': [{'text': 'Κέρκυρα (Kerkyra)', 'na': 'The checked EU eAmbrosia Kerkyra specification gives no pronunciation guide.', 'src': [t12g90.EU_KERK]}],
+    'taste': {'text': 'Single Corfu dry white noted in the specification for citrus-blossom, pear and apple aromas.', 'general': True, 'src': [t12g90.EU_KERK]},
+    'style': {'text': 'Corfu (Kerkyra) island PGI dedicated exclusively to dry white wine.', 'src': [t12g90.EU_KERK]},
+    'grapes': {'text': 'Only two varieties are permitted: Petrokoritho Lefko and Kakotrygis (no fixed shares stated).', 'src': [t12g90.EU_KERK]},
+    'levels': {'text': 'Kerkyra / Corfu PGI (EU PGI-GR-A0141): dry white wine only.', 'src': [t12g90.EU_KERK]},
+    'area': {'text': 'Island of Corfu (Kerkyra) in the Ionian Islands, northwestern Greece.', 'src': [t12g90.EU_KERK]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Kerkyra'), 'age': NO_AGE9('Kerkyra'),
+    'food': NA('Not available: the checked EU eAmbrosia Kerkyra specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'gr-chalikouna', 'why': 'Overlapping southern Corfu dry-white PGI'}, {'id': 'gr-lefkada', 'why': 'Southern Ionian island PGI'}, {'id': 'gr-rompola-kefallinias', 'why': 'Southern Ionian island white PDO'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-kissamos'] = {
+    'beginner': {'taste': 'Dry western Cretan whites from Romeiko and Vilana plus dry reds and rosés.', 'style': 'Northwestern Crete PGI strictly for dry white, dry red and dry rosé wines.', 'grape': 'Romeiko, Vilana, Cabernet Sauvignon', 'food': 'Grilled fish, roast goat, Cretan graviera'},
+    'say': [{'text': 'Κίσσαμος (Kissamos)', 'na': 'The checked EU eAmbrosia Kissamos specification gives no pronunciation guide.', 'src': [t12g90.EU_KISS]}],
+    'taste': {'text': 'Dry western Cretan white, red and rosé wines led by local Cretan varieties alongside Cabernet Sauvignon.', 'general': True, 'src': [t12g90.EU_KISS]},
+    'style': {'text': 'Northwestern Chania PGI strictly for dry white, dry red and dry rosé wines.', 'src': [t12g90.EU_KISS]},
+    'grapes': {'text': 'Main variety listed in the EU table: Cabernet Sauvignon; whites draw on Romeiko, Athiri, Thrapsathiri, Vilana and other permitted grapes.', 'src': [t12g90.EU_KISS]},
+    'levels': {'text': 'Kissamos PGI (EU PGI-GR-A0422): dry white, dry red and dry rosé only.', 'src': [t12g90.EU_KISS]},
+    'area': {'text': 'Kissamos coastal hills in northwestern Chania, Crete, Greece.', 'src': [t12g90.EU_KISS]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Kissamos'), 'age': NO_AGE9('Kissamos'),
+    'food': NA('Not available: the checked EU eAmbrosia Kissamos specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-chania', 'why': 'Overlapping western Crete PGI'}, {'id': 'gr-kriti', 'why': 'Overlapping island-wide Crete PGI'}, {'id': 'gr-rethymno', 'why': 'Eastern neighbouring Cretan PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-klimenti'] = {
+    'beginner': {'taste': 'High-acid highland Peloponnese dry whites plus dry Agiorgitiko reds and rosés.', 'style': 'Highland Corinthia PGI strictly for dry white, dry red and dry rosé wines.', 'grape': 'Agiorgitiko, Cabernet Sauvignon', 'food': 'Roast lamb, grilled poultry, sheep cheese'},
+    'say': [{'text': 'Κλημέντι (Klimenti)', 'na': 'The checked EU eAmbrosia Klimenti specification gives no pronunciation guide.', 'src': [t12g90.EU_KLIM]}],
+    'taste': {'text': 'Fresh, high-acidity highland Corinthia dry white alongside dry red and dry rosé wines.', 'general': True, 'src': [t12g90.EU_KLIM]},
+    'style': {'text': 'Highland Corinthia PGI dedicated strictly to dry white, dry red and dry rosé wines.', 'src': [t12g90.EU_KLIM]},
+    'grapes': {'text': 'Main varieties: Cabernet Sauvignon and Agiorgitiko alongside high-acid white grapes permitted in the specification.', 'src': [t12g90.EU_KLIM]},
+    'levels': {'text': 'Klimenti PGI (EU PGI-GR-A0268): dry white, dry red and dry rosé only.', 'src': [t12g90.EU_KLIM]},
+    'area': {'text': 'Klimenti mountain slopes in western Corinthia, northern Peloponnese, Greece.', 'src': [t12g90.EU_KLIM]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Klimenti'), 'age': NO_AGE9('Klimenti'),
+    'food': NA('Not available: the checked EU eAmbrosia Klimenti specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-korinthos', 'why': 'Overlapping Corinthia PGI'}, {'id': 'gr-nemea', 'why': 'Nearby Agiorgitiko red PDO'}, {'id': 'gr-peloponnisos', 'why': 'Overlapping regional Peloponnese PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-koilada-atalantis'] = {
+    'beginner': {'taste': 'Central Greek dry-to-sweet whites and reds plus crisp dry-to-semi-sweet rosés.', 'style': 'Atalanti Valley PGI in Fthiotida covering dry-to-sweet still wines.', 'grape': 'Assyrtiko, Roditis, Cabernet Sauvignon', 'food': 'Grilled seafood, roast lamb, feta'},
+    'say': [{'text': 'Κοιλάδα Αταλάντης (Koilada Atalantis)', 'na': 'The checked EU eAmbrosia Koilada Atalantis specification gives no pronunciation guide.', 'src': [t12g90.EU_KATA]}],
+    'taste': {'text': 'Central Greek white and red wines from dry to sweet, plus dry, semi-dry and semi-sweet rosé wines.', 'general': True, 'src': [t12g90.EU_KATA]},
+    'style': {'text': 'Atalanti Valley PGI covering dry-to-sweet whites and reds and dry-to-semi-sweet rosés.', 'src': [t12g90.EU_KATA]},
+    'grapes': {'text': 'Main varieties: Assyrtiko, Cabernet Sauvignon, Roditis and Savatiano alongside other permitted local and international grapes.', 'src': [t12g90.EU_KATA]},
+    'levels': {'text': 'Koilada Atalantis / Atalanti Valley PGI (EU PGI-GR-A1521): white, red and rosé.', 'src': [t12g90.EU_KATA]},
+    'area': {'text': 'Atalanti Valley in eastern Fthiotida, Central Greece.', 'src': [t12g90.EU_KATA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Koilada Atalantis'), 'age': NO_AGE9('Koilada Atalantis'),
+    'food': NA('Not available: the checked EU eAmbrosia Koilada Atalantis specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-fthiotida', 'why': 'Overlapping Fthiotida regional-unit PGI'}, {'id': 'gr-opountia-lokridas', 'why': 'Adjacent coastal Fthiotida PGI'}, {'id': 'gr-sterea-ellada', 'why': 'Overlapping regional Central Greece PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-korinthos'] = {
+    'beginner': {'taste': 'Dry northeastern Peloponnese blended whites, Agiorgitiko reds and crisp rosés.', 'style': 'Corinthia PGI strictly for dry white, dry red and dry rosé wines.', 'grape': 'Agiorgitiko, Roditis, Assyrtiko', 'food': 'Roast lamb, grilled fish, feta'},
+    'say': [{'text': 'Κόρινθος (Korinthos)', 'na': 'The checked EU eAmbrosia Korinthos specification gives no pronunciation guide.', 'src': [t12g90.EU_KORI]}],
+    'taste': {'text': 'Dry northeastern Peloponnese blended whites (Roditis, Moschofilero, Savatiano, Assyrtiko), dry reds and dry rosés.', 'general': True, 'src': [t12g90.EU_KORI]},
+    'style': {'text': 'Corinthia PGI strictly for dry white, dry red and dry rosé wines.', 'src': [t12g90.EU_KORI]},
+    'grapes': {'text': 'Main varieties: Assyrtiko, Cabernet Sauvignon, Agiorgitiko, Roditis and Savatiano alongside Moschofilero and Asproudes.', 'src': [t12g90.EU_KORI]},
+    'levels': {'text': 'Korinthos / Corinth PGI (EU PGI-GR-A1593): dry white, dry red and dry rosé only.', 'src': [t12g90.EU_KORI]},
+    'area': {'text': 'Corinthia regional unit in the northeastern Peloponnese, Greece.', 'src': [t12g90.EU_KORI]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Korinthos'), 'age': NO_AGE9('Korinthos'),
+    'food': NA('Not available: the checked EU eAmbrosia Korinthos specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-nemea', 'why': 'Overlapping Agiorgitiko red PDO'}, {'id': 'gr-klimenti', 'why': 'Overlapping highland Corinthia PGI'}, {'id': 'gr-peloponnisos', 'why': 'Overlapping regional Peloponnese PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-kos'] = {
+    'beginner': {'taste': 'Sun-warmed Dodecanese island whites, barrel-aged or fresh reds, and crisp rosés.', 'style': 'Kos island PGI covering dry, semi-dry and semi-sweet still wines.', 'grape': 'Assyrtiko, Cabernet Sauvignon', 'food': 'Grilled seafood, roast goat, local cheese'},
+    'say': [{'text': 'Κως (Kos)', 'na': 'The checked EU eAmbrosia Kos specification gives no pronunciation guide.', 'src': [t12g90.EU_KOS]}],
+    'taste': {'text': 'Aegean island dry, semi-dry and semi-sweet white, red and rosé wines, with whites and reds sometimes barrel-aged.', 'general': True, 'src': [t12g90.EU_KOS]},
+    'style': {'text': 'Kos island PGI in the Dodecanese covering dry, semi-dry and semi-sweet white, red and rosé wines.', 'src': [t12g90.EU_KOS]},
+    'grapes': {'text': 'Main varieties: Assyrtiko and Cabernet Sauvignon alongside other permitted Aegean and international grapes.', 'src': [t12g90.EU_KOS]},
+    'levels': {'text': 'Kos PGI (EU PGI-GR-A0981): dry, semi-dry and semi-sweet white, red and rosé.', 'src': [t12g90.EU_KOS]},
+    'area': {'text': 'Island of Kos in the Dodecanese, South Aegean, Greece.', 'src': [t12g90.EU_KOS]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Kos'), 'age': NO_AGE9('Kos'),
+    'food': NA('Not available: the checked EU eAmbrosia Kos specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-dodekanisos', 'why': 'Overlapping Dodecanese archipelago PGI'}, {'id': 'gr-rodos', 'why': 'Southern neighbouring Dodecanese PDO'}, {'id': 'gr-aigaio-pelagos', 'why': 'Overlapping Aegean Sea PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-kozani'] = {
+    'beginner': {'taste': 'Cool highland Western Macedonia Xinomavro reds, crisp whites and fresh rosés.', 'style': 'Highland Kozani PGI covering dry, semi-dry and semi-sweet still wines.', 'grape': 'Xinomavro, Roditis, Cabernet Sauvignon', 'food': 'Braised lamb, grilled sausages, sheep cheese'},
+    'say': [{'text': 'Κοζάνη (Kozani)', 'na': 'The checked EU eAmbrosia Kozani specification gives no pronunciation guide.', 'src': [t12g90.EU_KOZA]}],
+    'taste': {'text': 'Highland Western Macedonia dry, semi-dry and semi-sweet white, red and rosé wines.', 'general': True, 'src': [t12g90.EU_KOZA]},
+    'style': {'text': 'Kozani regional-unit PGI covering dry, semi-dry and semi-sweet white, red and rosé wines.', 'src': [t12g90.EU_KOZA]},
+    'grapes': {'text': 'Main varieties: Cabernet Sauvignon, Xinomavro and Roditis alongside other permitted local and international grapes.', 'src': [t12g90.EU_KOZA]},
+    'levels': {'text': 'Kozani PGI (EU PGI-GR-A1386): dry, semi-dry and semi-sweet white, red and rosé.', 'src': [t12g90.EU_KOZA]},
+    'area': {'text': 'Kozani plateau and slopes in Western Macedonia, northern Greece.', 'src': [t12g90.EU_KOZA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Kozani'), 'age': NO_AGE9('Kozani'),
+    'food': NA('Not available: the checked EU eAmbrosia Kozani specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-velvento', 'why': 'Overlapping southeastern Kozani PGI'}, {'id': 'gr-siatista', 'why': 'Overlapping western Kozani PGI'}, {'id': 'gr-amyntaio', 'why': 'Northern neighbouring Xinomavro PDO'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-krania'] = {
+    'beginner': {'taste': 'Mountain-slope Olympus dry whites and structured dry reds.', 'style': 'Mount Olympus foothill PGI strictly for dry white and dry red wines.', 'grape': 'Cabernet Sauvignon, Merlot, Chardonnay', 'food': 'Roast lamb, grilled meats, aged cheese'},
+    'say': [{'text': 'Κρανιά (Krania)', 'na': 'The checked EU eAmbrosia Krania specification gives no pronunciation guide.', 'src': [t12g90.EU_KRAN]}],
+    'taste': {'text': 'Cool Olympus-slope dry white and dry red wines from northern Thessaly.', 'general': True, 'src': [t12g90.EU_KRAN]},
+    'style': {'text': 'Mount Olympus foothill PGI strictly for dry white and dry red wines.', 'src': [t12g90.EU_KRAN]},
+    'grapes': {'text': 'Main variety listed in the EU table: Cabernet Sauvignon, alongside Merlot and permitted white varieties.', 'src': [t12g90.EU_KRAN]},
+    'levels': {'text': 'Krania PGI (EU PGI-GR-A0424): dry white and dry red only.', 'src': [t12g90.EU_KRAN]},
+    'area': {'text': 'Krania on the southern slopes of Mount Olympus in Thessaly, northern Greece.', 'src': [t12g90.EU_KRAN]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Krania'), 'age': NO_AGE9('Krania'),
+    'food': NA('Not available: the checked EU eAmbrosia Krania specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-rapsani', 'why': 'Adjacent Mount Olympus red PDO'}, {'id': 'gr-elassona', 'why': 'Western Olympus-foothill PGI'}, {'id': 'gr-thessalia', 'why': 'Overlapping regional Thessaly PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-krannona'] = {
+    'beginner': {'taste': 'Dry Thessaly whites and structured Cabernet and Merlot reds.', 'style': 'Larisa-area Thessaly PGI strictly for dry white and dry red wines.', 'grape': 'Cabernet Sauvignon, Sauvignon Blanc, Merlot', 'food': 'Grilled meats, roast chicken, feta'},
+    'say': [{'text': 'Κραννώνα (Krannona)', 'na': 'The checked EU eAmbrosia Krannona specification gives no pronunciation guide.', 'src': [t12g90.EU_KRNN]}],
+    'taste': {'text': 'Dry central Thessaly white and red wines from the Larisa plain fringe.', 'general': True, 'src': [t12g90.EU_KRNN]},
+    'style': {'text': 'Krannona PGI near Larisa dedicated strictly to dry white and dry red wines.', 'src': [t12g90.EU_KRNN]},
+    'grapes': {'text': 'Main variety listed in the EU table: Cabernet Sauvignon, alongside Sauvignon Blanc, Merlot and other permitted grapes.', 'src': [t12g90.EU_KRNN]},
+    'levels': {'text': 'Krannona PGI (EU PGI-GR-A0142): dry white and dry red only.', 'src': [t12g90.EU_KRNN]},
+    'area': {'text': 'Krannona area southwest of Larisa in Thessaly, central Greece.', 'src': [t12g90.EU_KRNN]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Krannona'), 'age': NO_AGE9('Krannona'),
+    'food': NA('Not available: the checked EU eAmbrosia Krannona specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-thessalia', 'why': 'Overlapping regional Thessaly PGI'}, {'id': 'gr-tyrnavos', 'why': 'Northern neighbouring Thessaly PGI'}, {'id': 'gr-rapsani', 'why': 'Northeastern Thessaly red PDO'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-kyklades'] = {
+    'beginner': {'taste': 'Saline island Assyrtiko whites, sun-warmed reds, rosés, liqueur and sweet sun-dried wines.', 'style': 'Cyclades archipelago PGI covering still, liqueur and sun-dried grape wines.', 'grape': 'Assyrtiko, Savatiano, Mandilaria', 'food': 'Grilled octopus, roast goat, island goat cheese'},
+    'say': [{'text': 'Κυκλάδες (Kyklades)', 'na': 'The checked EU eAmbrosia Kyklades specification gives no pronunciation guide.', 'src': [t12g90.EU_KYKL]}],
+    'taste': {'text': 'Aegean island dry-to-sweet whites, reds and rosés plus white and red liqueur wines and sun-dried grape wine.', 'general': True, 'src': [t12g90.EU_KYKL]},
+    'style': {'text': 'Cyclades islands PGI covering dry-to-sweet still wines, white and red liqueur wines and sun-dried grape wine.', 'src': [t12g90.EU_KYKL]},
+    'grapes': {'text': 'Main varieties: Assyrtiko and Savatiano alongside Cycladic local grapes such as Aidani, Athiri, Monemvasia and Mandilaria.', 'src': [t12g90.EU_KYKL]},
+    'levels': {'text': 'Kyklades / Cyclades PGI (EU PGI-GR-A1343): still, liqueur and sun-dried grape wines.', 'src': [t12g90.EU_KYKL]},
+    'area': {'text': 'Cyclades archipelago including Santorini, Paros, Tinos and Naxos in the Aegean Sea, Greece.', 'src': [t12g90.EU_KYKL]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Kyklades'), 'age': NO_AGE9('Kyklades'),
+    'food': NA('Not available: the checked EU eAmbrosia Kyklades specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-santorini', 'why': 'Overlapping volcanic Cycladic PDO'}, {'id': 'gr-paros', 'why': 'Overlapping central Cycladic PDO'}, {'id': 'gr-aigaio-pelagos', 'why': 'Overlapping Aegean Sea PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-lakonia'] = {
+    'beginner': {'taste': 'Aromatic southern Peloponnese whites, warm Agiorgitiko reds and fresh rosés.', 'style': 'Southeastern Peloponnese PGI covering dry-to-sweet whites and reds plus rosés.', 'grape': 'Assyrtiko, Agiorgitiko, Cabernet Sauvignon', 'food': 'Grilled fish, roast lamb, aged sheep cheese'},
+    'say': [{'text': 'Λακωνία (Lakonia)', 'na': 'The checked EU eAmbrosia Lakonia specification gives no pronunciation guide.', 'src': [t12g90.EU_LAKO]}],
+    'taste': {'text': 'Southern Peloponnese dry-to-sweet whites and reds plus dry, semi-dry and semi-sweet rosés.', 'general': True, 'src': [t12g90.EU_LAKO]},
+    'style': {'text': 'Laconia regional-unit PGI covering dry-to-sweet whites and reds and dry-to-semi-sweet rosés.', 'src': [t12g90.EU_LAKO]},
+    'grapes': {'text': 'Main varieties: Assyrtiko, Cabernet Sauvignon and Agiorgitiko alongside local Laconian varieties such as Kydonitsa and Mavroudi.', 'src': [t12g90.EU_LAKO]},
+    'levels': {'text': 'Lakonia / Laconia PGI (EU PGI-GR-A1528): dry-to-sweet white/red and rosé.', 'src': [t12g90.EU_LAKO]},
+    'area': {'text': 'Laconia regional unit around Sparta and Monemvasia in the southeastern Peloponnese, Greece.', 'src': [t12g90.EU_LAKO]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Lakonia'), 'age': NO_AGE9('Lakonia'),
+    'food': NA('Not available: the checked EU eAmbrosia Lakonia specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-monemvasia-malvasia', 'why': 'Overlapping sweet Malvasia PDO'}, {'id': 'gr-peloponnisos', 'why': 'Overlapping regional Peloponnese PGI'}, {'id': 'gr-arkadia', 'why': 'Northern neighbouring Peloponnese PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-lasithi'] = {
+    'beginner': {'taste': 'Sun-warmed eastern Cretan whites, supple reds and crisp rosés from dry to semi-sweet.', 'style': 'Eastern Crete PGI covering dry, semi-dry and semi-sweet still wines.', 'grape': 'Assyrtiko, Cabernet Sauvignon, Vilana', 'food': 'Grilled fish, slow-cooked lamb, Cretan graviera'},
+    'say': [{'text': 'Λασίθι (Lasithi)', 'na': 'The checked EU eAmbrosia Lasithi specification gives no pronunciation guide.', 'src': [t12g90.EU_LASI]}],
+    'taste': {'text': 'Eastern Cretan dry, semi-dry and semi-sweet white, red and rosé wines.', 'general': True, 'src': [t12g90.EU_LASI]},
+    'style': {'text': 'Lasithi regional-unit PGI in eastern Crete covering dry, semi-dry and semi-sweet white, red and rosé wines.', 'src': [t12g90.EU_LASI]},
+    'grapes': {'text': 'Main varieties: Assyrtiko and Cabernet Sauvignon alongside Vilana, Thrapsathiri, Liatiko and other permitted Cretan grapes.', 'src': [t12g90.EU_LASI]},
+    'levels': {'text': 'Lasithi PGI (EU PGI-GR-A0830): dry, semi-dry and semi-sweet white, red and rosé.', 'src': [t12g90.EU_LASI]},
+    'area': {'text': 'Lasithi regional unit around Agios Nikolaos and Sitia in eastern Crete, Greece.', 'src': [t12g90.EU_LASI]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Lasithi'), 'age': NO_AGE9('Lasithi'),
+    'food': NA('Not available: the checked EU eAmbrosia Lasithi specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-siteia', 'why': 'Overlapping eastern Cretan PDO'}, {'id': 'gr-malvasia-siteias', 'why': 'Overlapping sweet eastern Cretan PDO'}, {'id': 'gr-kriti', 'why': 'Overlapping island-wide Crete PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-lefkada'] = {
+    'beginner': {'taste': 'Floral Vardea dry whites and deep-coloured Vertzami and Merlot reds and rosés.', 'style': 'Ionian island PGI built strictly on Vardea, Vertzami and Merlot.', 'grape': 'Vardea, Vertzami, Merlot', 'food': 'Grilled sea bream, braised beef, island cheese'},
+    'say': [{'text': 'Λευκάδα (Lefkada)', 'na': 'The checked EU eAmbrosia Lefkada specification gives no pronunciation guide.', 'src': [t12g90.EU_LEFK]}],
+    'taste': {'text': 'Floral dry white from Vardea alongside dry, semi-dry and semi-sweet Ionian reds and rosés from Vertzami and Merlot.', 'general': True, 'src': [t12g90.EU_LEFK]},
+    'style': {'text': 'Lefkada island PGI covering dry white plus dry, semi-dry and semi-sweet red and rosé wines.', 'src': [t12g90.EU_LEFK]},
+    'grapes': {'text': 'Only three varieties are permitted: Vardea, Vertzami and Merlot.', 'src': [t12g90.EU_LEFK]},
+    'levels': {'text': 'Lefkada PGI (EU PGI-GR-A0866): dry white, and dry/semi-dry/semi-sweet red and rosé.', 'src': [t12g90.EU_LEFK]},
+    'area': {'text': 'Island of Lefkada in the Ionian Islands, western Greece.', 'src': [t12g90.EU_LEFK]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Lefkada'), 'age': NO_AGE9('Lefkada'),
+    'food': NA('Not available: the checked EU eAmbrosia Lefkada specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-rompola-kefallinias', 'why': 'Southern Ionian island white PDO'}, {'id': 'gr-kerkyra', 'why': 'Northern Ionian island dry-white PGI'}, {'id': 'gr-mantzavinata', 'why': 'Southern Ionian Kefalonia PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-lesvos'] = {
+    'beginner': {'taste': 'Sun-warmed North Aegean rosés, aromatic dry-to-sweet whites and island reds.', 'style': 'Lesbos island PGI covering dry-to-sweet rosé, white and red wines.', 'grape': 'Assyrtiko, Savatiano, Chidiriotiko', 'food': 'Grilled sardines, roast lamb, ladotyri cheese'},
+    'say': [{'text': 'Λέσβος (Lesvos)', 'na': 'The checked EU eAmbrosia Lesvos specification gives no pronunciation guide.', 'src': [t12g90.EU_LESV]}],
+    'taste': {'text': 'North Aegean dry-to-sweet rosé, white (with muscat-like aromas in sweeter styles) and red wines.', 'general': True, 'src': [t12g90.EU_LESV]},
+    'style': {'text': 'Lesbos island PGI covering dry-to-sweet rosé, white and red wines.', 'src': [t12g90.EU_LESV]},
+    'grapes': {'text': 'Main varieties: Assyrtiko and Savatiano alongside local Lesbos and Aegean permitted varieties.', 'src': [t12g90.EU_LESV]},
+    'levels': {'text': 'Lesvos / Lesbos PGI (EU PGI-GR-A0125): dry-to-sweet rosé, white and red.', 'src': [t12g90.EU_LESV]},
+    'area': {'text': 'Island of Lesbos (Lesvos) in the North Aegean, northeastern Greece.', 'src': [t12g90.EU_LESV]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Lesvos'), 'age': NO_AGE9('Lesvos'),
+    'food': NA('Not available: the checked EU eAmbrosia Lesvos specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-limnos', 'why': 'Northwestern neighbouring Aegean island PDO'}, {'id': 'gr-chios', 'why': 'Southern neighbouring Aegean island PGI'}, {'id': 'gr-aigaio-pelagos', 'why': 'Overlapping Aegean Sea PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-letrinoi'] = {
+    'beginner': {'taste': 'Structured western Peloponnese dry red wine, sometimes aged in oak.', 'style': 'Ileia PGI around Pyrgos dedicated exclusively to dry red wine.', 'grape': 'Agiorgitiko, Mavrodafni, Refosco', 'food': 'Braised beef, grilled lamb, aged sheep cheese'},
+    'say': [{'text': 'Λετρίνοι (Letrinoi)', 'na': 'The checked EU eAmbrosia Letrinoi specification gives no pronunciation guide.', 'src': [t12g90.EU_LETR]}],
+    'taste': {'text': 'Dry western Peloponnese red wine, sometimes oak-aged, built on Agiorgitiko with Refosco and Mavrodafni heritage.', 'general': True, 'src': [t12g90.EU_LETR]},
+    'style': {'text': 'Coastal Ileia PGI around Pyrgos dedicated exclusively to dry red wine.', 'src': [t12g90.EU_LETR]},
+    'grapes': {'text': 'Main variety: Agiorgitiko; Mavrodafni, Refosco (planted locally since 1870), Merlot and Syrah are also permitted.', 'src': [t12g90.EU_LETR]},
+    'levels': {'text': 'Letrinoi PGI (EU PGI-GR-A0421): dry red wine only.', 'src': [t12g90.EU_LETR]},
+    'area': {'text': 'Pyrgos coastal plain in western Ileia, western Peloponnese, Greece.', 'src': [t12g90.EU_LETR]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Letrinoi'), 'age': NO_AGE9('Letrinoi'),
+    'food': NA('Not available: the checked EU eAmbrosia Letrinoi specification names no specific dish pairings.'), 'foods': ['poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-ileia', 'why': 'Overlapping Ileia departmental PGI'}, {'id': 'gr-pisatis', 'why': 'Adjacent Olympia-area PGI'}, {'id': 'gr-peloponnisos', 'why': 'Overlapping regional Peloponnese PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-lilantio-pedio'] = {
+    'beginner': {'taste': 'Central Evia whites, reds and rosés spanning dry to sweet styles.', 'style': 'Lilantio Plain PGI in central Evia for dry-to-sweet still wines.', 'grape': 'Assyrtiko, Savatiano, Agiorgitiko', 'food': 'Grilled fish, roast chicken, feta'},
+    'say': [{'text': 'Ληλάντιο Πεδίο (Lilantio Pedio)', 'na': 'The checked EU eAmbrosia Lilantio Pedio specification gives no pronunciation guide.', 'src': [t12g90.EU_LILA]}],
+    'taste': {'text': 'Central Evia white, red and rosé wines from dry to sweet.', 'general': True, 'src': [t12g90.EU_LILA]},
+    'style': {'text': 'Lilantio Plain PGI in central Evia covering dry-to-sweet white, red and rosé wines.', 'src': [t12g90.EU_LILA]},
+    'grapes': {'text': 'Main varieties: Assyrtiko, Cabernet Sauvignon, Agiorgitiko, Roditis and Savatiano alongside other permitted grapes.', 'src': [t12g90.EU_LILA]},
+    'levels': {'text': 'Lilantio Pedio / Lilantio Plain PGI (EU PGI-GR-A0131): dry-to-sweet white, red and rosé.', 'src': [t12g90.EU_LILA]},
+    'area': {'text': 'Lilantio Plain east of Chalkida on central Evia island, Central Greece.', 'src': [t12g90.EU_LILA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Lilantio Pedio'), 'age': NO_AGE9('Lilantio Pedio'),
+    'food': NA('Not available: the checked EU eAmbrosia Lilantio Pedio specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-evvoia', 'why': 'Overlapping island-wide Evia PGI'}, {'id': 'gr-karystos', 'why': 'Southern Evia PGI'}, {'id': 'gr-ritsona', 'why': 'Mainland neighbouring Boeotia PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-magnisia'] = {
+    'beginner': {'taste': 'Coastal Thessaly Roditis and Assyrtiko whites, supple reds and fresh rosés.', 'style': 'Eastern Thessaly PGI around Volos for dry, semi-dry and semi-sweet still wines.', 'grape': 'Assyrtiko, Roditis, Savatiano', 'food': 'Seafood mezze, grilled fish, feta'},
+    'say': [{'text': 'Μαγνησία (Magnisia)', 'na': 'The checked EU eAmbrosia Magnisia specification gives no pronunciation guide.', 'src': [t12g90.EU_MAGN]}],
+    'taste': {'text': 'Coastal Thessaly dry, semi-dry and semi-sweet white, red and rosé wines.', 'general': True, 'src': [t12g90.EU_MAGN]},
+    'style': {'text': 'Magnesia regional-unit PGI covering dry, semi-dry and semi-sweet white, red and rosé wines.', 'src': [t12g90.EU_MAGN]},
+    'grapes': {'text': 'Main varieties: Assyrtiko, Roditis and Savatiano alongside other permitted local and international grapes.', 'src': [t12g90.EU_MAGN]},
+    'levels': {'text': 'Magnisia / Magnesia PGI (EU PGI-GR-A0860): dry, semi-dry and semi-sweet white, red and rosé.', 'src': [t12g90.EU_MAGN]},
+    'area': {'text': 'Magnesia and the Pelion peninsula around Volos in eastern Thessaly, central Greece.', 'src': [t12g90.EU_MAGN]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Magnisia'), 'age': NO_AGE9('Magnisia'),
+    'food': NA('Not available: the checked EU eAmbrosia Magnisia specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-anchialos', 'why': 'Overlapping coastal Volos white PDO'}, {'id': 'gr-thessalia', 'why': 'Overlapping regional Thessaly PGI'}, {'id': 'gr-rapsani', 'why': 'Northern Thessaly red PDO'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-makedonia'] = {
+    'beginner': {'taste': 'Northern Greek Xinomavro and Cabernet reds, crisp Assyrtiko whites, rosés and sweet wines.', 'style': 'Regional Macedonia PGI covering still, liqueur, semi-sparkling and sun-dried wines.', 'grape': 'Xinomavro, Assyrtiko, Cabernet Sauvignon', 'food': 'Roast lamb, grilled meats, aged kaseri'},
+    'say': [{'text': 'Μακεδονία (Makedonia)', 'na': 'The checked EU eAmbrosia Makedonia specification gives no pronunciation guide.', 'src': [t12g90.EU_MAKE]}],
+    'taste': {'text': 'Broad northern Greek white, red and rosé wines from dry to sweet, plus liqueur, semi-sparkling and sun-dried grape wines.', 'general': True, 'src': [t12g90.EU_MAKE]},
+    'style': {'text': 'Regional Macedonia PGI covering dry-to-sweet still wines, liqueur, semi-sparkling and sun-dried grape wines.', 'src': [t12g90.EU_MAKE]},
+    'grapes': {'text': 'Main varieties: Xinomavro, Assyrtiko, Cabernet Sauvignon, Agiorgitiko, Roditis and Savatiano alongside other permitted grapes.', 'src': [t12g90.EU_MAKE]},
+    'levels': {'text': 'Makedonia / Macedonia PGI (EU PGI-GR-A1616): still, liqueur, semi-sparkling and sun-dried wines.', 'src': [t12g90.EU_MAKE]},
+    'area': {'text': 'Western, Central and Eastern Macedonia across northern Greece.', 'src': [t12g90.EU_MAKE]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Makedonia'), 'age': NO_AGE9('Makedonia'),
+    'food': NA('Not available: the checked EU eAmbrosia Makedonia specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-naousa', 'why': 'Overlapping Xinomavro red PDO'}, {'id': 'gr-amyntaio', 'why': 'Overlapping highland Xinomavro PDO'}, {'id': 'gr-goumenissa', 'why': 'Overlapping Central Macedonia red PDO'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-mantzavinata'] = {
+    'beginner': {'taste': 'Ionian Kefalonia whites, rosés and reds built on local island varieties.', 'style': 'Kefalonia PGI on the Paliki peninsula for dry, semi-dry and semi-sweet still wines.', 'grape': 'Roditis, Savatiano, Cabernet Sauvignon', 'food': 'Grilled sea bream, braised goat, Kefalonian feta'},
+    'say': [{'text': 'Μαντζαβινάτα (Mantzavinata)', 'na': 'The checked EU eAmbrosia Mantzavinata specification gives no pronunciation guide.', 'src': [t12g90.EU_MANT]}],
+    'taste': {'text': 'Kefalonian dry, semi-dry and semi-sweet white, rosé and red wines built on Ionian island varieties.', 'general': True, 'src': [t12g90.EU_MANT]},
+    'style': {'text': 'Paliki peninsula PGI on Kefalonia covering dry, semi-dry and semi-sweet white, rosé and red wines.', 'src': [t12g90.EU_MANT]},
+    'grapes': {'text': 'Main varieties: Cabernet Sauvignon, Roditis and Savatiano alongside local Kefalonian varieties.', 'src': [t12g90.EU_MANT]},
+    'levels': {'text': 'Mantzavinata PGI (EU PGI-GR-A0998): dry, semi-dry and semi-sweet white, rosé and red.', 'src': [t12g90.EU_MANT]},
+    'area': {'text': 'Mantzavinata on the Paliki peninsula of western Kefalonia, Ionian Islands, Greece.', 'src': [t12g90.EU_MANT]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Mantzavinata'), 'age': NO_AGE9('Mantzavinata'),
+    'food': NA('Not available: the checked EU eAmbrosia Mantzavinata specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-rompola-kefallinias', 'why': 'Overlapping Kefalonia Robola white PDO'}, {'id': 'gr-mavrodafni-kefallinias', 'why': 'Overlapping Kefalonia sweet red PDO'}, {'id': 'gr-plagies-ainou', 'why': 'Overlapping Kefalonia mountain PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-markopoulo'] = {
+    'beginner': {'taste': 'Citrus-bright Attica dry white that develops mineral notes with age.', 'style': 'Eastern Attica Mesogeia PGI strictly for dry white wine.', 'grape': 'Savatiano, Assyrtiko, Roditis', 'food': 'Grilled sea bream, calamari, feta salad'},
+    'say': [{'text': 'Μαρκόπουλο (Markopoulo)', 'na': 'The checked EU eAmbrosia Markopoulo specification gives no pronunciation guide.', 'src': [t12g90.EU_MARK]}],
+    'taste': {'text': 'Straw-green to light-yellow Attica dry white with citrus aromas that gain mineral notes with bottle age.', 'general': True, 'src': [t12g90.EU_MARK]},
+    'style': {'text': 'Mesogeia plain PGI in eastern Attica dedicated exclusively to dry white wine.', 'src': [t12g90.EU_MARK]},
+    'grapes': {'text': 'Main varieties: Assyrtiko and Roditis; Savatiano underpins the rule alongside Aidani, Athiri and Malagousia.', 'src': [t12g90.EU_MARK]},
+    'levels': {'text': 'Markopoulo PGI (EU PGI-GR-A0943): dry white wine only.', 'src': [t12g90.EU_MARK]},
+    'area': {'text': 'Markopoulo on the Mesogeia plain in eastern Attica, Greece.', 'src': [t12g90.EU_MARK]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Markopoulo'), 'age': NO_AGE9('Markopoulo'),
+    'food': NA('Not available: the checked EU eAmbrosia Markopoulo specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'gr-attiki', 'why': 'Overlapping regional Attica PGI'}, {'id': 'gr-retsina-markopoulou-attikis', 'why': 'Overlapping traditional resinated Markopoulo GI'}, {'id': 'gr-spata', 'why': 'Adjacent Mesogeia plain PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
