@@ -10,6 +10,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 
 ## Polish pass before Tier 5 (23 Dec, from ta-v10-146)
 
+- **ta-v10-301 (Group 106 — France Pack 03+04 Montagny 49, 2,202 curated):** Added `t13_fr2_g106.py` + 49 named Montagny premier cru climat guides (Champ Toizeau through Vignes sur le Cloux) + parent `fr-montagny` Décret n° 2011-1530 fix. Generic `fr-montagny-premier-cru` excluded as flagged non-guide. Total curated: **2,202**.
 - **ta-v10-300 (Group 105 — France Pack 01+02 Chassagne-Montrachet 55, 2,153 curated):** Added `t13_fr1_g105.py` + 55 named Chassagne-Montrachet premier cru climat guides (Abbaye de Morgeot through Vigne Derrière) + parent `fr-chassagne-montrachet` Décret n° 2011-1753 mention-form fix. Generic `fr-chassagne-montrachet-premier-cru` excluded as flagged non-guide. Total curated: **2,153**.
 - **ta-v10-299 (Group 104 — US VIII 25, 2,098 curated — Thirteenth List US 200 AVAs, 8/8 COMPLETE):** Added `t13_us8_g104.py` + final 25 curated US TTB AVA pages (Tracy Hills through Yucaipa Valley). Total curated: **2,098** (**200/200** mapped US AVAs complete; 0 remaining).
 - **ta-v10-298 (Group 103 — US VII 25, 2,073 curated — Thirteenth List US 200 AVAs, 7/8):** Added `t13_us7_g103.py` + 25 curated US TTB AVA pages (Santa Clara Valley through Tip of the Mitt). Total curated: **2,073** (25 US AVAs remaining in final Group 104).
