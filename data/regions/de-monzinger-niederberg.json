@@ -33,12 +33,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -120,5 +117,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Monzinger Niederberg is a German single-site PDO in Monzingen along the Nahe river in Rhineland-Palatinate (EU PDO-DE-02363, EU-protected 2018). Dedicated exclusively to Riesling, its specification caps yields at 75 hl/ha.",
+  "key_dates": [
+   {
+    "year": "2018",
+    "event": "Protected as an EU PDO on 13 December 2018 (PDO-DE-02363)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Monzinger Niederberg (PDO-DE-02363, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
