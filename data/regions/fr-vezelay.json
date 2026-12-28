@@ -34,10 +34,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -79,5 +79,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Vézelay is a northern Burgundy village AOC/PDO in the Yonne department (EU PDO-FR-02406, EU-protected 2022).",
+  "key_dates": [
+   {
+    "year": "2022",
+    "event": "Protected as an EU PDO on 14 October 2022 (PDO-FR-02406)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Vézelay (PDO-FR-02406, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
