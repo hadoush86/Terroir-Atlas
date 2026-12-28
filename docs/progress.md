@@ -10,6 +10,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 
 ## Polish pass before Tier 5 (23 Dec, from ta-v10-146)
 
+- **ta-v10-292 (Group 97 — US I 25, 1,923 curated — Thirteenth List US 200 AVAs, 1/8):** Added `t13_us1_g97.py` + 25 curated US TTB AVA pages (Adelaida District through Champlain Valley of New York). Total curated: **1,923** (175 US AVAs remaining across 7 groups).
 - **ta-v10-291 (Group 96 — EU XVI 13, 1,898 curated — Twelfth List data/wines 388, 16/16 COMPLETE):** Added `t12_eu16_g96.py` + curated pages for the final 13 regions completing RO (4), SI (3), SK (4) and UA (2). Total curated: **1,898**; **100%** of all 1,757 `data/wines` and 1,248 `data/somm` curated (**0 remaining**).
 - **ta-v10-290 (Group 95 — EU XV 25, 1,885 curated — Twelfth List data/wines 388, 15/16):** Added `t12_eu15_g95.py` + curated pages for 25 regions completing PL (1) and PT (12) plus RO 12. Total curated: **1,885**; remaining `data/wines`: **13** in final Group 96.
 - **ta-v10-289 (Group 94 — EU XIV 25, 1,860 curated — Twelfth List data/wines 388, 14/16):** Added `t12_eu14_g94.py` + curated pages for 25 regions completing HU (2), IT (2), MT (1), NL (18) and PL (2). Total curated: **1,860**; remaining `data/wines`: **38** across 2 groups.
