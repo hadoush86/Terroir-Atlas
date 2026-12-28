@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['28 December 2026', '10.302', ['Group 107 curated France Pack 05+06 Beaune — all 42 named premier cru climats + parent Décret 2011-1751 fix (generic premier-cru entry flagged non-guide; 2,244 curated total).']],
   ['28 December 2026', '10.301', ['Group 106 curated France Pack 03+04 Montagny — all 49 named premier cru climats + parent Décret 2011-1530 fix (generic premier-cru entry flagged non-guide; 2,202 curated total).']],
   ['28 December 2026', '10.300', ['Group 105 curated France Pack 01+02 Chassagne-Montrachet — all 55 named premier cru climats + parent Décret 2011-1753 mention-form fix (generic premier-cru entry flagged non-guide; 2,153 curated total).']],
   ['28 December 2026', '10.299', ['Group 104 curated US VIII guides — final 25 of 200 remaining US TTB AVAs from Tracy Hills to Yucaipa Valley (2,098 curated total; 200/200 existing US AVAs complete).']],
