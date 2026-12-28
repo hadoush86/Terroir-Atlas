@@ -29322,6 +29322,83 @@ def _fr_macon_dgc(village, local_name, cmode, communes):
 for _rid, _village, _local, _cmode, _communes in t13fr109.DGCS:
     C[_rid] = _fr_macon_dgc(_village, _local, _cmode, _communes)
 
+
+import t13_fr6_g110 as t13fr110
+
+# Parent stale fix (Pack 09): reflect homologated Décret n° 2011-1497 grapes, 38 climats and mention forms
+if 'fr-givry' in C:
+    C['fr-givry']['grapes'] = {
+        'text': (
+            'Red: Pinot Noir N principal, with Chardonnay B and Pinot Gris G accessory (interplanted only, max 15% '
+            'per parcel). White: Chardonnay B principal, with Pinot Blanc B and Pinot Gris G accessory (interplanted '
+            'only, max 15% per parcel) (Décret n° 2011-1497, cahier V).'
+        ),
+        'src': [t13fr110.CDC_GIV, t13fr110.JORF_GIV],
+    }
+    C['fr-givry']['levels'] = {
+        'text': (
+            'Givry AOC (recognised 8 February 1946; EU PDO-FR-A0578; Décret n° 2011-1497): dry red and dry white '
+            'village AOC and 38 classified premier cru climats (parcel area approved 6 March 1997 and 16 November '
+            '2010). Labels may use “premier cru” alone, “premier cru” with a listed climat, or a listed climat name alone.'
+        ),
+        'src': [t13fr110.CDC_GIV, t13fr110.JORF_GIV, t13fr110.INAO_GIV],
+    }
+
+
+def _fr_givry_1er(climat, local_name):
+    return {
+        'checked': '2026-12-28',
+        'wine': local_name,
+        'colour': 'Red and white',
+        'grape': 'Pinot Noir, Chardonnay',
+        'say': [{'text': local_name, 'na': 'No checked official source gives a pronunciation guide for this climat name.', 'src': [t13fr110.INAO_GIV]}],
+        'taste': {'na': f'Not available: the checked INAO cahier des charges lists {climat} as a classified premier cru climat without per-climat tasting notes.'},
+        'style': {
+            'text': 'Classified premier cru climat of AOC Givry (parent AOC rules cover still red and still white wines; Pinot Noir accounts for about 90% of the premier cru area at parent level, with no per-climat colour restriction stated in the checked cahier des charges).',
+            'general': True,
+            'src': [t13fr110.CDC_GIV, t13fr110.INAO_GIV],
+        },
+        'grapes': {
+            'text': (
+                'Parent AOC Givry premier cru rules (Décret n° 2011-1497, cahier V): red — Pinot Noir N principal, '
+                'with Chardonnay B and Pinot Gris G accessory (interplanted only, max 15% per parcel); white — '
+                'Chardonnay B principal, with Pinot Blanc B and Pinot Gris G accessory (interplanted only, max 15% per parcel).'
+            ),
+            'src': [t13fr110.CDC_GIV, t13fr110.JORF_GIV],
+        },
+        'levels': {
+            'text': (
+                'Premier cru climat (DGC) of AOC Givry (Décret n° 2011-1497; premier cru parcel area approved '
+                '6 March 1997 and 16 November 2010; 38 classified climats). Premier cru minimums: 189 g/l sugar / '
+                '11.0% natural alcohol (red), 187 g/l / 11.5% (white); base yield 52 hl/ha red, 58 hl/ha white '
+                '(ceilings 56 / 62 hl/ha); max 14.0% total alcohol after enrichment; wood pieces, continuous presses '
+                'and irrigation prohibited; min density 8,000 vines/ha; élevage until at least 1 April after harvest, '
+                'consumer release from 15 April (ageing before sale, not a keeping claim).'
+            ),
+            'src': [t13fr110.CDC_GIV, t13fr110.JORF_GIV, t13fr110.INAO_GIV],
+        },
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) within the delimited premier cru parcel area of AOC Givry (communes of Dracy-le-Fort, Givry and Jambles, Saône-et-Loire). Per-climat soil details are not stated in the checked official specification.',
+            'src': [t13fr110.CDC_GIV, t13fr110.INAO_GIV],
+        },
+        'temp': _CM_TEMP,
+        'glass': _CM_GLASS,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-givry', 'why': 'Parent village appellation encompassing all 38 premier cru climats'},
+            {'id': 'fr-mercurey', 'why': 'Adjoining Côte Chalonnaise neighbour immediately north'},
+            {'id': 'fr-montagny', 'why': 'White-only Côte Chalonnaise neighbour to the south'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _climat, _local in t13fr110.CLIMATS:
+    C[_rid] = _fr_givry_1er(_climat, _local)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
