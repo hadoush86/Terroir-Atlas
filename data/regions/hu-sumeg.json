@@ -36,10 +36,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
@@ -81,5 +81,23 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Sümeg, PPL); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "Sümeg is a western Hungarian PDO north of Lake Balaton in Veszprém county protected in the EU eAmbrosia register (EU PDO-HU-02823, EU-protected 2026).",
+  "key_dates": [
+   {
+    "year": "2026",
+    "event": "Protected as an EU PDO on 28 October 2026 (PDO-HU-02823)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Sümeg (PDO-HU-02823, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

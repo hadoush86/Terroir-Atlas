@@ -33,10 +33,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
@@ -78,5 +78,23 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Schouwen-Duiveland, ADM2); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "Schouwen-Duiveland is a Zeeland coastal island PDO in the southwestern Netherlands protected in the EU eAmbrosia register (EU PDO-NL-02775, EU-protected 2023).",
+  "key_dates": [
+   {
+    "year": "2023",
+    "event": "Protected as an EU PDO on 13 October 2023 (PDO-NL-02775)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Schouwen-Duiveland (PDO-NL-02775, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -33,10 +33,10 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
    "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
@@ -78,5 +78,23 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Twente, AREA); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "Twente is an eastern Overijssel PDO in the Netherlands protected in the EU eAmbrosia register (EU PDO-NL-02873, EU-protected 2024).",
+  "key_dates": [
+   {
+    "year": "2024",
+    "event": "Protected as an EU PDO on 8 July 2024 (PDO-NL-02873)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Twente (PDO-NL-02873, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
