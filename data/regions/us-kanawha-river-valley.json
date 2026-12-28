@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Kanawha River Valley follows the Kanawha River floodplain and flanking hills in western West Virginia, nested within Ohio River Valley AVA. Established on 8 April 1986 (27 CFR § 9.111), sheltered river-valley microclimates support Chambourcin, Seyval Blanc, Vidal Blanc and Norton.",
+  "key_dates": [
+   {
+    "year": 1986,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.111, effective 8 April 1986)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.111",
+    "title": "27 CFR § 9.111 Kanawha River Valley",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

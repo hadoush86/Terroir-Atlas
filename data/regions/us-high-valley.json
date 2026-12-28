@@ -66,8 +66,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -150,5 +150,30 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "High Valley sits in a high-elevation east-west volcanic valley and flanking ridges north and east of Clear Lake in Lake County, California, nested within Clear Lake and North Coast AVAs. Under 27 CFR § 9.189 (boundary revision effective 5 July 2023), elevations from 1,600 to 3,000 feet cool Cabernet Sauvignon, Zinfandel, Syrah and Sauvignon Blanc.",
+  "key_dates": [
+   {
+    "year": 2023,
+    "event": "27 CFR § 9.189 boundary record effective 5 July 2023 (High Valley AVA)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.189",
+    "title": "27 CFR § 9.189 High Valley",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

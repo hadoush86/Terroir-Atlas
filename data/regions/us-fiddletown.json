@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Fiddletown covers elevated Sierra foothill slopes east of Plymouth in Amador County, California, nested within Sierra Foothills AVA. Established on 3 November 1983 (27 CFR § 9.81), slightly cooler upland elevations at 1,500–2,500 feet shape structured Zinfandel, Barbera, Syrah and Sangiovese.",
+  "key_dates": [
+   {
+    "year": 1983,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.81, effective 3 November 1983)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.81",
+    "title": "27 CFR § 9.81 Fiddletown",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

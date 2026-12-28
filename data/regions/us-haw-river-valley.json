@@ -66,8 +66,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -145,5 +145,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Haw River Valley spans rolling Piedmont uplands along the Haw River across six counties between Greensboro and Chapel Hill in north-central North Carolina. Established on 30 March 2009 (27 CFR § 9.214), warm summers and clay-loam soils support Chambourcin, Cabernet Franc, Merlot, Viognier and Muscadine.",
+  "key_dates": [
+   {
+    "year": 2009,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.214, effective 30 March 2009)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.214",
+    "title": "27 CFR § 9.214 Haw River Valley",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
