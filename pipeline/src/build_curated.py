@@ -24213,6 +24213,7 @@ C['gr-irakleio'] = {
 import t12_eu10_g90 as t12g90
 import t12_eu11_g91 as t12g91
 import t12_eu12_g92 as t12g92
+import t12_eu13_g93 as t12g93
 
 C['gr-ismaros'] = {
     'beginner': {'taste': 'Coastal Thracian dry, semi-dry and semi-sweet whites, reds and rosés.', 'style': 'Rhodope coastal PGI in Thrace for still white, red and rosé wines.', 'grape': 'Cabernet Sauvignon, Roditis', 'food': 'Grilled seafood, roast lamb, sheep cheese'},
@@ -25169,6 +25170,337 @@ C['gr-thessalia'] = {
     'try': [{'id': 'gr-rapsani', 'why': 'Overlapping Mount Olympus red PDO'}, {'id': 'gr-meteora', 'why': 'Sub-regional western Thessaly highland PGI'}, {'id': 'gr-magnisia', 'why': 'Sub-regional coastal eastern Thessaly PGI'}],
     'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
 }
+
+# --- Twelfth List Group 93 (EU XIII: GR 8 + HR 4 + HU 13 -> 1,835 curated) ---
+C['gr-thessaloniki'] = {
+    'beginner': {'taste': 'Coastal-to-mountain Macedonian dry whites (some oak-aged), structured reds and crisp rosés.', 'style': 'Thessaloniki prefecture PGI strictly for dry white, dry red and dry rosé.', 'grape': 'Assyrtiko, Xinomavro, Roditis', 'food': 'Grilled sea bass, roast lamb, aged sheep cheese'},
+    'say': [{'text': 'Θεσσαλονίκη (Thessaloniki)', 'na': 'The checked EU eAmbrosia Thessaloniki specification gives no pronunciation guide.', 'src': [t12g93.EU_THLK]}],
+    'taste': {'text': 'Dry whites (which may be oak-aged), dry reds and dry rosés spanning coastal Epanomi (50 m) to Mount Vertiskos (800 m).', 'general': True, 'src': [t12g93.EU_THLK]},
+    'style': {'text': 'Central Macedonia PGI dedicated exclusively to dry white, dry red and dry rosé wines.', 'src': [t12g93.EU_THLK]},
+    'grapes': {'text': 'Main varieties: Assyrtiko, Cabernet Sauvignon, Xinomavro, Roditis and Savatiano, alongside Malagousia, Limnio and other permitted grapes.', 'src': [t12g93.EU_THLK]},
+    'levels': {'text': 'Thessaloniki PGI (EU PGI-GR-A0126): dry white, dry red and dry rosé only.', 'src': [t12g93.EU_THLK]},
+    'area': {'text': 'Prefecture of Thessaloniki, Central Macedonia, from 50 m by the Thermaic Gulf up to 800 m on Mount Vertiskos.', 'src': [t12g93.EU_THLK]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Thessaloniki'), 'age': NO_AGE9('Thessaloniki'),
+    'food': NA('Not available: the checked EU eAmbrosia Thessaloniki specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-epanomi', 'why': 'Sub-regional coastal Thessaloniki PGI'}, {'id': 'gr-plagies-vertiskou', 'why': 'Sub-regional highland Thessaloniki PGI'}, {'id': 'gr-makedonia', 'why': 'Overlapping regional Macedonia PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-thiva'] = {
+    'beginner': {'taste': 'Boeotian whites and reds from dry to sweet, grown up to Mount Helicon.', 'style': 'Central Greek PGI around Thebes covering dry-to-sweet white and red wines.', 'grape': 'Assyrtiko, Savatiano, Agiorgitiko', 'food': 'Grilled fish, roast lamb, braised dishes'},
+    'say': [{'text': 'Θήβα (Thiva)', 'na': 'The checked EU eAmbrosia Thiva specification gives no pronunciation guide.', 'src': [t12g93.EU_THIV]}],
+    'taste': {'text': 'Boeotian white and red wines across dry, semi-dry, semi-sweet and sweet styles from low plains up to 700 m on Mount Helicon.', 'general': True, 'src': [t12g93.EU_THIV]},
+    'style': {'text': 'Boeotia PGI in Central Greece covering dry-to-sweet white and red wines.', 'src': [t12g93.EU_THIV]},
+    'grapes': {'text': 'Main varieties: Assyrtiko, Cabernet Sauvignon, Agiorgitiko, Roditis and Savatiano, alongside local Mouchtaro, Moschofilero, Athiri and Malagousia.', 'src': [t12g93.EU_THIV]},
+    'levels': {'text': 'Thiva PGI (EU PGI-GR-A1195): dry, semi-dry, semi-sweet and sweet white and red wines.', 'src': [t12g93.EU_THIV]},
+    'area': {'text': 'Thiva (Thebes) in Boeotia, Central Greece, from 10 m up to 700 m in the Valley of the Muses on Mount Helicon.', 'src': [t12g93.EU_THIV]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Thiva'), 'age': NO_AGE9('Thiva'),
+    'food': NA('Not available: the checked EU eAmbrosia Thiva specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-sterea-ellada', 'why': 'Overlapping Central Greece PGI'}, {'id': 'gr-retsina-thivon-voiotias', 'why': 'Overlapping resinated Thebes PGI'}, {'id': 'gr-plagies-kithairona', 'why': 'Adjacent Attica–Boeotia mountain PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-thraki'] = {
+    'beginner': {'taste': 'Northeastern Greek whites, reds and rosés from dry to sweet, plus liqueur wine.', 'style': 'Regional Thrace PGI for dry-to-sweet still wines and liqueur wine.', 'grape': 'Assyrtiko, Roditis, Cabernet Sauvignon', 'food': 'Grilled sea bream, spiced lamb, aged sheep cheese'},
+    'say': [{'text': 'Θράκη (Thraki)', 'na': 'The checked EU eAmbrosia Thraki specification gives no pronunciation guide.', 'src': [t12g93.EU_THRA]}],
+    'taste': {'text': 'Broad Thracian range spanning dry-to-sweet white, red and rosé wines plus fortified liqueur wine.', 'general': True, 'src': [t12g93.EU_THRA]},
+    'style': {'text': 'Northeastern Greek regional PGI covering dry-to-sweet still white, red and rosé wines plus liqueur wine.', 'src': [t12g93.EU_THRA]},
+    'grapes': {'text': 'Main varieties: Assyrtiko, Cabernet Sauvignon and Roditis, alongside Mavroudi and other permitted regional and international grapes.', 'src': [t12g93.EU_THRA]},
+    'levels': {'text': 'Thraki PGI (EU PGI-GR-A1611): dry-to-sweet white, red and rosé plus liqueur wine.', 'src': [t12g93.EU_THRA]},
+    'area': {'text': 'Thrace (Thraki) in northeastern Greece.', 'src': [t12g93.EU_THRA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Thraki'), 'age': NO_AGE9('Thraki'),
+    'food': NA('Not available: the checked EU eAmbrosia Thraki specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-ismaros', 'why': 'Sub-regional coastal Thracian PGI'}, {'id': 'gr-avdira', 'why': 'Sub-regional Thracian coastal PGI'}, {'id': 'gr-evros', 'why': 'Sub-regional eastern Thrace PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-trifylia'] = {
+    'beginner': {'taste': 'Coastal Messinia whites, reds and rosés across dry, semi-dry and semi-sweet styles.', 'style': 'Southwestern Peloponnese PGI in Messinia for dry-to-semi-sweet still wines.', 'grape': 'Roditis, Agiorgitiko, Cabernet Sauvignon', 'food': 'Grilled fish, roast lamb, tomato-braised dishes'},
+    'say': [{'text': 'Τριφυλία (Trifylia)', 'na': 'The checked EU eAmbrosia Trifylia specification gives no pronunciation guide.', 'src': [t12g93.EU_TRIF]}],
+    'taste': {'text': 'Mediterranean Messinia whites, reds and rosés spanning dry, semi-dry and semi-sweet styles.', 'general': True, 'src': [t12g93.EU_TRIF]},
+    'style': {'text': 'Western Messinia PGI covering dry, semi-dry and semi-sweet white, red and rosé wines.', 'src': [t12g93.EU_TRIF]},
+    'grapes': {'text': 'Main varieties: Roditis, Agiorgitiko and Cabernet Sauvignon, alongside local Fileri, Merlot and other permitted grapes.', 'src': [t12g93.EU_TRIF]},
+    'levels': {'text': 'Trifylia PGI (EU PGI-GR-A0063): dry, semi-dry and semi-sweet white, red and rosé.', 'src': [t12g93.EU_TRIF]},
+    'area': {'text': 'Trifylia in northwestern Messinia, southwestern Peloponnese, Greece.', 'src': [t12g93.EU_TRIF]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Trifylia'), 'age': NO_AGE9('Trifylia'),
+    'food': NA('Not available: the checked EU eAmbrosia Trifylia specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-messinia', 'why': 'Overlapping Messinia prefecture PGI'}, {'id': 'gr-pylia', 'why': 'Adjacent Messinia dry-white PGI'}, {'id': 'gr-peloponnisos', 'why': 'Overlapping regional Peloponnese PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-tyrnavos'] = {
+    'beginner': {'taste': 'Aromatic Thessaly whites, fruity reds, rosés and lively lightly sparkling rosé.', 'style': 'Larissa PGI for still whites, reds, rosés and lightly sparkling rosé.', 'grape': 'Roditis, Savatiano, Cabernet Sauvignon', 'food': 'Grilled meats, roasted peppers, feta and meze'},
+    'say': [{'text': 'Τύρναβος (Tyrnavos)', 'na': 'The checked EU eAmbrosia Tyrnavos specification gives no pronunciation guide.', 'src': [t12g93.EU_TYRN]}],
+    'taste': {'text': 'Dry and semi-dry whites, dry-to-semi-sweet reds and rosés, and lightly sparkling rosé; Muscat-based bottlings show distinct Muscat aromatics.', 'general': True, 'src': [t12g93.EU_TYRN]},
+    'style': {'text': 'Thessaly PGI around Tyrnavos covering dry/semi-dry white, dry-to-semi-sweet red and rosé, and dry/semi-dry lightly sparkling rosé.', 'src': [t12g93.EU_TYRN]},
+    'grapes': {'text': 'Main varieties: Cabernet Sauvignon, Roditis and Savatiano, alongside Black Muscat of Tyrnavos and other permitted varieties.', 'src': [t12g93.EU_TYRN]},
+    'levels': {'text': 'Tyrnavos PGI (EU PGI-GR-A0122): still white, red and rosé plus lightly sparkling rosé.', 'src': [t12g93.EU_TYRN]},
+    'area': {'text': 'Tyrnavos in Larissa, northern Thessaly, Greece.', 'src': [t12g93.EU_TYRN]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Tyrnavos'), 'age': NO_AGE9('Tyrnavos'),
+    'food': NA('Not available: the checked EU eAmbrosia Tyrnavos specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-thessalia', 'why': 'Overlapping regional Thessaly PGI'}, {'id': 'gr-krannona', 'why': 'Nearby Larissa PGI'}, {'id': 'gr-rapsani', 'why': 'Nearby Mount Olympus red PDO'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-velvento'] = {
+    'beginner': {'taste': 'Crisp highland Western Macedonia dry whites, structured dry reds and dry rosés.', 'style': 'Kozani PGI dedicated exclusively to dry white, dry red and dry rosé.', 'grape': 'Assyrtiko, Xinomavro, Roditis', 'food': 'Roast lamb, grilled trout, aged sheep cheese'},
+    'say': [{'text': 'Βελβεντό (Velvento)', 'na': 'The checked EU eAmbrosia Velvento specification gives no pronunciation guide.', 'src': [t12g93.EU_VELV]}],
+    'taste': {'text': 'Highland Western Macedonia dry whites, reds and rosés from the Pierian foothills above Lake Polyfytos.', 'general': True, 'src': [t12g93.EU_VELV]},
+    'style': {'text': 'Kozani PGI dedicated strictly to dry white, dry red and dry rosé wines.', 'src': [t12g93.EU_VELV]},
+    'grapes': {'text': 'Main varieties: Assyrtiko, Cabernet Sauvignon, Xinomavro and Roditis, alongside Batiki, Moschomavro, Limniona and Malagousia.', 'src': [t12g93.EU_VELV]},
+    'levels': {'text': 'Velvento PGI (EU PGI-GR-A1529): dry white, dry red and dry rosé only.', 'src': [t12g93.EU_VELV]},
+    'area': {'text': 'Velvento in Kozani, Western Macedonia, northern Greece.', 'src': [t12g93.EU_VELV]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Velvento'), 'age': NO_AGE9('Velvento'),
+    'food': NA('Not available: the checked EU eAmbrosia Velvento specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-kozani', 'why': 'Overlapping Kozani prefecture PGI'}, {'id': 'gr-siatista', 'why': 'Fellow Kozani highland PGI'}, {'id': 'gr-makedonia', 'why': 'Overlapping regional Macedonia PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-verntea-zakynthou'] = {
+    'beginner': {'taste': 'Traditional Ionian multi-grape dry white from Zakynthos with bright acidity.', 'style': 'Zakynthos island PGI strictly for traditional Verdea dry white (≥50% Skiadopoulo).', 'grape': 'Skiadopoulo, Roditis, Goustolidi', 'food': 'Grilled sea bream, fried calamari, aged ladotyri cheese'},
+    'say': [{'text': 'Βερντέα Ζακύνθου (Verntea Zakynthou)', 'na': 'The checked EU eAmbrosia Verntea Zakynthou specification gives no pronunciation guide.', 'src': [t12g93.EU_VERN]}],
+    'taste': {'text': 'Traditional multi-varietal Ionian dry white exclusive to Zakynthos, built on crisp local white grapes.', 'general': True, 'src': [t12g93.EU_VERN]},
+    'style': {'text': 'Zakynthos traditional-designation PGI dedicated exclusively to Verdea dry white wine.', 'src': [t12g93.EU_VERN]},
+    'grapes': {'text': 'At least 50% Skiadopoulo blended with other recommended white varieties; Roditis is listed as main alongside Goustolidi, Pavlos and Robola.', 'src': [t12g93.EU_VERN]},
+    'levels': {'text': 'Verntea Zakynthou PGI (EU PGI-GR-A1050): traditional dry white wine only.', 'src': [t12g93.EU_VERN]},
+    'area': {'text': 'Island of Zakynthos in the Ionian Sea, western Greece.', 'src': [t12g93.EU_VERN]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Verntea Zakynthou'), 'age': NO_AGE9('Verntea Zakynthou'),
+    'food': NA('Not available: the checked EU eAmbrosia Verntea Zakynthou specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'gr-zakynthos', 'why': 'Overlapping island-wide Zakynthos PGI'}, {'id': 'gr-rompola-kefallinias', 'why': 'Neighbouring Ionian island white PDO'}, {'id': 'gr-lefkada', 'why': 'Fellow Ionian island PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['gr-zakynthos'] = {
+    'beginner': {'taste': 'Warm-island Ionian whites, rosés and reds spanning dry to sweet styles.', 'style': 'Zakynthos island PGI covering dry-to-sweet white, red and rosé wines.', 'grape': 'Local Ionian varieties', 'food': 'Grilled fish, stuffed vegetables, island cheeses'},
+    'say': [{'text': 'Ζάκυνθος (Zakynthos)', 'na': 'The checked EU eAmbrosia Zakynthos specification gives no pronunciation guide.', 'src': [t12g93.EU_ZAKY]}],
+    'taste': {'text': 'Humid-Mediterranean Ionian whites, reds and rosés across dry, semi-dry, semi-sweet and sweet styles.', 'general': True, 'src': [t12g93.EU_ZAKY]},
+    'style': {'text': 'Island-wide Zakynthos PGI covering dry-to-sweet white, red and rosé wines.', 'src': [t12g93.EU_ZAKY]},
+    'grapes': {'text': 'Not available: the checked EU eAmbrosia Zakynthos summary does not list permitted varieties (history notes reliance on local island grapes).', 'src': [t12g93.EU_ZAKY]},
+    'levels': {'text': 'Zakynthos PGI (EU PGI-GR-A0945): dry, semi-dry, semi-sweet and sweet white, red and rosé.', 'src': [t12g93.EU_ZAKY]},
+    'area': {'text': 'Island of Zakynthos in the Ionian Sea, western Greece.', 'src': [t12g93.EU_ZAKY]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Zakynthos'), 'age': NO_AGE9('Zakynthos'),
+    'food': NA('Not available: the checked EU eAmbrosia Zakynthos specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'gr-verntea-zakynthou', 'why': 'Overlapping traditional Zakynthos dry-white PGI'}, {'id': 'gr-plagies-ainou', 'why': 'Neighbouring Kefalonia island PGI'}, {'id': 'gr-ileia', 'why': 'Facing mainland western Peloponnese PGI'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+def _eu_nodoc_pdo(local_name, eng, code, status_txt, src_var, area_txt, beg_taste, beg_style, beg_grape, beg_food, temp_v, glass_v, foods_v, try_list):
+    return {
+        'beginner': {'taste': beg_taste, 'style': beg_style, 'grape': beg_grape, 'food': beg_food},
+        'say': [{'text': local_name if local_name == eng else f'{local_name} ({eng})', 'na': f'The checked EU eAmbrosia {eng} entry gives no pronunciation guide.', 'src': [src_var]}],
+        'taste': NA(f'Not available: the EU eAmbrosia register holds no single document (summary specification) for {eng}, so official tasting descriptions are not yet published here.'),
+        'style': NA(f'Not available: the EU eAmbrosia register holds no single document for {eng} ({code}, {status_txt}).'),
+        'grapes': NA(f'Not available: the EU eAmbrosia register holds no single document listing permitted grapes for {eng}.'),
+        'levels': {'text': f'{eng} PDO (EU {code}, status: {status_txt}).', 'src': [src_var]},
+        'area': {'text': area_txt, 'src': [src_var]},
+        'temp': temp_v, 'glass': glass_v, 'decant': NO_DEC9(eng), 'age': NO_AGE9(eng),
+        'food': NA(f'Not available: the checked EU eAmbrosia {eng} entry names no specific dish pairings.'),
+        'foods': foods_v,
+        'try': try_list,
+        'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+    }
+
+C['hr-buje'] = _eu_nodoc_pdo(
+    'Buje', 'Buje', 'PDO-HR-03445', 'applied', t12g93.EU_BUJE,
+    'Buje area in northwestern Istria, Croatia.',
+    'Istrian coastal-hill wines from northwestern Croatia (pending EU PDO specification).',
+    'Istrian wine PDO application in northwestern Croatia.',
+    'Regional Istrian varieties',
+    'Grilled Adriatic fish, truffle pasta, Istrian sheep cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'hr-hrvatska-istra', 'why': 'Overlapping Croatian Istria PDO'}, {'id': 'hr-muskat-momjanski', 'why': 'Adjacent Momjan Istrian PDO'}, {'id': 'hr-primorska-hrvatska', 'why': 'Broader Coastal Croatia PDO'}],
+)
+
+C['hr-lumbarda'] = _eu_nodoc_pdo(
+    'Lumbarda', 'Lumbarda', 'PDO-HR-02869', 'published', t12g93.EU_LUMB,
+    'Lumbarda on the eastern tip of Korčula island, Dalmatia, Croatia.',
+    'Dalmatian island wines from sandy coastal vineyards on Korčula.',
+    'Korčula island PDO entry in southern Dalmatia, Croatia.',
+    'Regional Dalmatian varieties',
+    'Grilled Adriatic seafood, octopus salad, aged island cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'cheese'],
+    [{'id': 'hr-srednja-i-juzna-dalmacija', 'why': 'Overlapping Central & Southern Dalmatia PDO'}, {'id': 'hr-ponikve', 'why': 'Nearby Pelješac peninsula PDO'}, {'id': 'hr-dingac', 'why': 'Nearby Pelješac red PDO'}],
+)
+
+C['hr-muskat-momjanski'] = _eu_nodoc_pdo(
+    'Muškat momjanski', 'Muškat momjanski', 'PDO-HR-02109', 'registered', t12g93.EU_MMOM,
+    'Momjan area in northwestern Istria, Croatia.',
+    'Aromatic Istrian Muscat wines from the hills around Momjan.',
+    'Protected Istrian PDO in northwestern Croatia (EU-protected 2021).',
+    'Muscat',
+    'Fruit tarts, spiced poultry, soft aged cheeses',
+    WHITE_TEMP, WHITE_GLASS, ['poultry', 'cheese'],
+    [{'id': 'hr-hrvatska-istra', 'why': 'Overlapping Croatian Istria PDO'}, {'id': 'hr-buje', 'why': 'Adjacent Buje Istrian PDO application'}, {'id': 'hr-primorska-hrvatska', 'why': 'Broader Coastal Croatia PDO'}],
+)
+
+C['hr-ponikve'] = _eu_nodoc_pdo(
+    'Ponikve', 'Ponikve', 'PDO-HR-02087', 'registered', t12g93.EU_PONI,
+    'Ponikve on the Pelješac peninsula, southern Dalmatia, Croatia.',
+    'Coastal Dalmatian wines from terraced limestone slopes on the Pelješac peninsula.',
+    'Protected Pelješac peninsula PDO in southern Dalmatia (EU-protected 2021).',
+    'Regional Dalmatian varieties',
+    'Grilled lamb, braised beef pašticada, aged hard cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'meat', 'cheese'],
+    [{'id': 'hr-dingac', 'why': 'Fellow Pelješac peninsula PDO'}, {'id': 'hr-srednja-i-juzna-dalmacija', 'why': 'Overlapping Central & Southern Dalmatia PDO'}, {'id': 'hr-lumbarda', 'why': 'Nearby Korčula island PDO'}],
+)
+
+C['hu-balaton'] = {
+    'beginner': {'taste': 'Sunlit Lake Balaton whites, fresh rosés and medium-bodied reds.', 'style': 'Umbrella Lake Balaton designation uniting six lakeside wine districts.', 'grape': 'Olaszrizling, Furmint, Kékfrankos', 'food': 'Lake pike-perch, roast duck, sheep cheese'},
+    'say': [{'text': 'Balaton', 'na': 'The checked EU eAmbrosia Balaton specification gives no pronunciation guide.', 'src': [t12g93.EU_BALA]}],
+    'taste': {'text': 'Sun-ripened lakeside whites, rosés and reds shaped by Lake Balaton’s reflected light and long sunny autumns.', 'general': True, 'src': [t12g93.EU_BALA]},
+    'style': {'text': 'Umbrella designation covering Badacsony, Balatonboglár, Balaton-felvidék, Balatonfüred-Csopak, Nagy-Somló and Zala.', 'src': [t12g93.EU_BALA]},
+    'grapes': {'text': 'Main varieties include Olasz rizling, Furmint, Hárslevelű, Rajnai rizling, Chardonnay, Kékfrankos, Kadarka, Pinot noir, Zweigelt, Merlot and Cabernet.', 'src': [t12g93.EU_BALA]},
+    'levels': {'text': 'Balaton (EU PGI-HU-A1507): umbrella Lake Balaton wine designation.', 'src': [t12g93.EU_BALA]},
+    'area': {'text': 'Hillsides surrounding Lake Balaton across six constituent Hungarian wine districts.', 'src': [t12g93.EU_BALA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Balaton'), 'age': NO_AGE9('Balaton'),
+    'food': NA('Not available: the checked EU eAmbrosia Balaton specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'hu-badacsony', 'why': 'Volcanic north-shore Balaton PDO'}, {'id': 'hu-balatonfured-csopak', 'why': 'North-shore Balaton Olaszrizling PDO'}, {'id': 'hu-balatonboglar', 'why': 'South-shore Balaton PDO'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['hu-balatonmelleki'] = {
+    'beginner': {'taste': 'Light, fruity lakeside whites, fresh rosés and approachable reds.', 'style': 'Regional tájbor PGI around Lake Balaton (≥85% local grapes).', 'grape': 'Olaszrizling, Cserszegi fűszeres, Kékfrankos', 'food': 'Fried lake fish, roast chicken, fresh cheeses'},
+    'say': [{'text': 'Balatonmelléki', 'na': 'The checked EU eAmbrosia Balatonmelléki specification gives no pronunciation guide.', 'src': [t12g93.EU_BMEL]}],
+    'taste': {'text': 'Light, clean, fruity regional wines from Lake Balaton’s sub-Mediterranean and continental microclimate.', 'general': True, 'src': [t12g93.EU_BMEL]},
+    'style': {'text': 'Regional tájbor PGI from classed vineyards of Fejér, Somogy, Veszprém and Zala counties (at least 85% local grapes).', 'src': [t12g93.EU_BMEL]},
+    'grapes': {'text': 'Main varieties include Olasz rizling, Cserszegi fűszeres, Furmint, Hárslevelű, Kékfrankos, Kadarka, Zweigelt, Pinot noir, Chardonnay and Cabernet.', 'src': [t12g93.EU_BMEL]},
+    'levels': {'text': 'Balatonmelléki PGI (EU PGI-HU-A1508): regional tájbor.', 'src': [t12g93.EU_BMEL]},
+    'area': {'text': 'Classed vineyards of Fejér, Somogy, Veszprém and Zala counties around Lake Balaton, Hungary.', 'src': [t12g93.EU_BMEL]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Balatonmelléki'), 'age': NO_AGE9('Balatonmelléki'),
+    'food': NA('Not available: the checked EU eAmbrosia Balatonmelléki specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'hu-balaton', 'why': 'Overlapping Lake Balaton umbrella designation'}, {'id': 'hu-dunantuli', 'why': 'Broader Transdanubia PGI'}, {'id': 'hu-balaton-felvidek', 'why': 'North-shore Balaton uplands PDO'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['hu-csopak'] = _eu_nodoc_pdo(
+    'Csopak', 'Csopak', 'PDO-HU-02378', 'registered', t12g93.EU_CSOP,
+    'Csopak on the northern shore of Lake Balaton, Hungary.',
+    'Crisp, mineral north-shore Lake Balaton wines from Csopak.',
+    'Protected Lake Balaton sub-regional PDO (EU-protected 2020).',
+    'Regional Balaton varieties',
+    'Grilled lake perch, herb-roasted poultry, semi-hard cheese',
+    WHITE_TEMP, WHITE_GLASS, ['seafood', 'poultry', 'cheese'],
+    [{'id': 'hu-balatonfured-csopak', 'why': 'Overlapping Balatonfüred-Csopak PDO'}, {'id': 'hu-fured', 'why': 'Adjacent north-shore Balaton PDO'}, {'id': 'hu-balaton', 'why': 'Umbrella Lake Balaton designation'}],
+)
+
+C['hu-duna-tisza-kozi'] = {
+    'beginner': {'taste': 'Light, approachable Great Plain whites, rosés and soft reds.', 'style': 'Regional tájbor PGI on sandy plains between the Danube and Tisza.', 'grape': 'Kövidinka, Cserszegi fűszeres, Kékfrankos', 'food': 'Pan-fried river fish, grilled chicken, light paprika dishes'},
+    'say': [{'text': 'Duna-Tisza-közi', 'na': 'The checked EU eAmbrosia Duna-Tisza-közi specification gives no pronunciation guide.', 'src': [t12g93.EU_DTIS]}],
+    'taste': {'text': 'Mostly light, easy-drinking wines grown on lime-rich sandy Great Plain soils below 150 m.', 'general': True, 'src': [t12g93.EU_DTIS]},
+    'style': {'text': 'Regional tájbor PGI spanning Bács-Kiskun, Csongrád, Jász-Nagykun-Szolnok and Pest counties.', 'src': [t12g93.EU_DTIS]},
+    'grapes': {'text': 'Main varieties include Kövidinka, Kunleány, Cserszegi fűszeres, Ezerjó, Olasz rizling, Kékfrankos, Kadarka, Zweigelt and Cabernet.', 'src': [t12g93.EU_DTIS]},
+    'levels': {'text': 'Duna-Tisza-közi PGI (EU PGI-HU-A1342): regional tájbor.', 'src': [t12g93.EU_DTIS]},
+    'area': {'text': 'Great Plain between the Danube and Tisza rivers across four central-southern Hungarian counties.', 'src': [t12g93.EU_DTIS]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Duna-Tisza-közi'), 'age': NO_AGE9('Duna-Tisza-közi'),
+    'food': NA('Not available: the checked EU eAmbrosia Duna-Tisza-közi specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'hu-kunsag', 'why': 'Overlapping Great Plain PDO'}, {'id': 'hu-duna', 'why': 'Overlapping Danube regional PGI'}, {'id': 'hu-hajos-baja', 'why': 'Southern Great Plain PDO'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['hu-dunantuli'] = {
+    'beginner': {'taste': 'Light, fresh Transdanubian whites, rounded rosés and silky-tannin reds.', 'style': 'Western Hungarian regional tájbor PGI across nine counties west of the Danube.', 'grape': 'Olaszrizling, Kékfrankos, Zweigelt', 'food': 'Roast pork, river fish, soft sheep cheeses'},
+    'say': [{'text': 'Dunántúli', 'na': 'The checked EU eAmbrosia Dunántúli specification gives no pronunciation guide.', 'src': [t12g93.EU_DUNA]}],
+    'taste': {'text': 'Light, fresh wines with rounded acidity and silky tannins in rosés and reds from brown forest soils.', 'general': True, 'src': [t12g93.EU_DUNA]},
+    'style': {'text': 'Regional tájbor PGI spanning nine counties of Transdanubia west of the Danube.', 'src': [t12g93.EU_DUNA]},
+    'grapes': {'text': 'Main varieties include Olasz rizling, Furmint, Hárslevelű, Zöld veltelini, Kékfrankos, Kadarka, Zweigelt, Pinot noir and Cabernet.', 'src': [t12g93.EU_DUNA]},
+    'levels': {'text': 'Dunántúli PGI (EU PGI-HU-A1351): regional tájbor.', 'src': [t12g93.EU_DUNA]},
+    'area': {'text': 'Nine counties of Transdanubia (Dunántúl) west of the Danube, Hungary.', 'src': [t12g93.EU_DUNA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Dunántúli'), 'age': NO_AGE9('Dunántúli'),
+    'food': NA('Not available: the checked EU eAmbrosia Dunántúli specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'hu-pannon', 'why': 'Overlapping southern Transdanubian PDO'}, {'id': 'hu-balatonmelleki', 'why': 'Overlapping Lake Balaton PGI'}, {'id': 'hu-szekszard', 'why': 'Notable Transdanubian red PDO'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['hu-etyeki-pezsgo'] = _eu_nodoc_pdo(
+    'Etyeki Pezsgő', 'Etyeki Pezsgő', 'PDO-HU-02772', 'registered', t12g93.EU_ETYE,
+    'Etyek plateau west of Budapest, Hungary.',
+    'Crisp Hungarian sparkling wine from the cool limestone plateau of Etyek.',
+    'Protected Hungarian sparkling-wine PDO west of Budapest (EU-protected 2025).',
+    'Regional sparkling varieties',
+    'Oysters, smoked trout, creamy soft cheeses',
+    WHITE_TEMP, WHITE_GLASS, ['seafood', 'poultry', 'cheese'],
+    [{'id': 'hu-etyek-buda', 'why': 'Overlapping Etyek-Buda still & sparkling PDO'}, {'id': 'hu-dunantuli', 'why': 'Overlapping Transdanubia PGI'}, {'id': 'hu-neszmely', 'why': 'Nearby northern Transdanubian white PDO'}],
+)
+
+C['hu-felso-magyarorszag'] = {
+    'beginner': {'taste': 'Fresh mountain-cooled whites, aromatic muscats, rosés and reds from dry to sweet.', 'style': 'Northern Hungarian regional PGI along the North Hungarian Mountains.', 'grape': 'Furmint, Hárslevelű, Kékfrankos', 'food': 'Roast duck, grilled trout, spiced pork'},
+    'say': [{'text': 'Felső-Magyarország', 'na': 'The checked EU eAmbrosia Felső-Magyarország specification gives no pronunciation guide.', 'src': [t12g93.EU_FELS]}],
+    'taste': {'text': 'Mountain-breeze-cooled whites, rosés, reds and aromatic muscat wines spanning dry to sweet styles.', 'general': True, 'src': [t12g93.EU_FELS]},
+    'style': {'text': 'Northern Hungarian regional PGI covering dry-to-sweet white, rosé, red and muscat wines.', 'src': [t12g93.EU_FELS]},
+    'grapes': {'text': 'Main varieties include Furmint, Hárslevelű, Olasz rizling, Cserszegi fűszeres, Kékfrankos, Kadarka, Zweigelt, Pinot noir and Cabernet, plus 38 secondary varieties.', 'src': [t12g93.EU_FELS]},
+    'levels': {'text': 'Felső-Magyarország PGI (EU PGI-HU-A1329): regional PGI (dry to sweet).', 'src': [t12g93.EU_FELS]},
+    'area': {'text': 'Foothills of the North Hungarian Mountains across northern Hungary.', 'src': [t12g93.EU_FELS]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Felső-Magyarország'), 'age': NO_AGE9('Felső-Magyarország'),
+    'food': NA('Not available: the checked EU eAmbrosia Felső-Magyarország specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'hu-eger', 'why': 'Overlapping northern Hungarian PDO'}, {'id': 'hu-matra', 'why': 'Overlapping volcanic foothill PDO'}, {'id': 'hu-bukk', 'why': 'Overlapping North Hungarian mountain PDO'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['hu-fured'] = _eu_nodoc_pdo(
+    'Füred', 'Füred', 'PDO-HU-03043', 'registered', t12g93.EU_FURE,
+    'Balatonfüred area on the northern shore of Lake Balaton, Hungary.',
+    'Sunlit north-shore Lake Balaton wines from Balatonfüred.',
+    'Protected Lake Balaton sub-regional PDO (EU-protected 2025).',
+    'Regional Balaton varieties',
+    'Grilled lake pike-perch, roast poultry, semi-hard cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'cheese'],
+    [{'id': 'hu-balatonfured-csopak', 'why': 'Overlapping Balatonfüred-Csopak PDO'}, {'id': 'hu-csopak', 'why': 'Adjacent north-shore Balaton PDO'}, {'id': 'hu-tihany', 'why': 'Adjacent Tihany peninsula PDO'}],
+)
+
+C['hu-koszeg'] = _eu_nodoc_pdo(
+    'Kőszeg', 'Kőszeg', 'PDO-HU-02804', 'registered', t12g93.EU_KOSZ,
+    'Kőszeg foothills in Vas county on Hungary’s western border with Austria.',
+    'Cool-climate Alpine-foothill wines from western Hungary.',
+    'Protected western Hungarian PDO (EU-protected 2025).',
+    'Regional western Hungarian varieties',
+    'Roast pork, wild mushrooms, aged cow cheese',
+    MIX_TEMP9, MIX_GLASS9, ['poultry', 'meat', 'cheese'],
+    [{'id': 'hu-sopron', 'why': 'Overlapping western border Sopron PDO'}, {'id': 'hu-dunantuli', 'why': 'Overlapping Transdanubia PGI'}, {'id': 'hu-nagy-somlo', 'why': 'Nearby volcanic Transdanubian PDO'}],
+)
+
+C['hu-monor'] = _eu_nodoc_pdo(
+    'Monor', 'Monor', 'PDO-HU-N1638', 'registered', t12g93.EU_MONO,
+    'Monor hills southeast of Budapest in Pest county, Hungary.',
+    'Approachable central Hungarian hill wines from the historic Monor cellar village.',
+    'Protected central Hungarian PDO (EU-protected 2018).',
+    'Regional central Hungarian varieties',
+    'Roast chicken, grilled sausages, soft sheep cheese',
+    MIX_TEMP9, MIX_GLASS9, ['poultry', 'meat', 'cheese'],
+    [{'id': 'hu-kunsag', 'why': 'Adjacent Great Plain PDO'}, {'id': 'hu-duna-tisza-kozi', 'why': 'Overlapping Danube–Tisza PGI'}, {'id': 'hu-etyek-buda', 'why': 'Nearby Budapest-area PDO'}],
+)
+
+C['hu-mura'] = _eu_nodoc_pdo(
+    'Mura', 'Mura', 'PDO-HU-02817', 'registered', t12g93.EU_MURA,
+    'Mura river hills in southwestern Zala county, Hungary.',
+    'Fresh southwestern Hungarian hill wines near the Mura river.',
+    'Protected southwestern Hungarian PDO (EU-protected 2026).',
+    'Regional Zala varieties',
+    'Pan-fried freshwater fish, roast poultry, semi-hard cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'cheese'],
+    [{'id': 'hu-zala', 'why': 'Overlapping Zala wine district PDO'}, {'id': 'hu-balaton', 'why': 'Umbrella Lake Balaton designation'}, {'id': 'hu-dunantuli', 'why': 'Overlapping Transdanubia PGI'}],
+)
+
+C['hu-nivegy-volgy'] = _eu_nodoc_pdo(
+    'Nivegy-völgy', 'Nivegy-völgy', 'PDO-HU-02816', 'registered', t12g93.EU_NIVE,
+    'Nivegy Valley in the Balaton Uplands north of Lake Balaton, Hungary.',
+    'Mineral upland wines from the Nivegy Valley above Lake Balaton.',
+    'Protected Balaton Uplands sub-regional PDO (EU-protected 2026).',
+    'Regional Balaton varieties',
+    'Grilled lake fish, roast pork, aged sheep cheese',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'cheese'],
+    [{'id': 'hu-balaton-felvidek', 'why': 'Overlapping Balaton Uplands PDO'}, {'id': 'hu-kali', 'why': 'Adjacent Káli Basin PDO'}, {'id': 'hu-balaton', 'why': 'Umbrella Lake Balaton designation'}],
+)
+
+C['hu-soltvadkerti'] = _eu_nodoc_pdo(
+    'Soltvadkerti', 'Soltvadkerti', 'PDO-HU-02171', 'registered', t12g93.EU_SOLT,
+    'Soltvadkert in Bács-Kiskun county on the Hungarian Great Plain.',
+    'Light, fragrant Great Plain wines from sandy soils around Soltvadkert.',
+    'Protected Great Plain PDO in Bács-Kiskun (EU-protected 2020).',
+    'Regional Great Plain varieties',
+    'Grilled freshwater fish, roast chicken, light cheeses',
+    MIX_TEMP9, MIX_GLASS9, ['seafood', 'poultry', 'cheese'],
+    [{'id': 'hu-kunsag', 'why': 'Overlapping Kunság Great Plain PDO'}, {'id': 'hu-izsaki-arany-sarfeher', 'why': 'Nearby Bács-Kiskun white PDO'}, {'id': 'hu-duna-tisza-kozi', 'why': 'Overlapping Danube–Tisza PGI'}],
+)
 
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
