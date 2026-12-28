@@ -29478,6 +29478,87 @@ def _fr_mercurey_1er(climat, local_name):
 for _rid, _climat, _local in t13fr111.CLIMATS:
     C[_rid] = _fr_mercurey_1er(_climat, _local)
 
+
+import t13_fr8_g112 as t13fr112
+
+# Parent stale fix (Pack 11): reflect Décret n° 2011-1764 / 2013-1111 white/red grape rules, 30 climats, mention forms and Côte de Beaune DGC
+if 'fr-saint-aubin' in C:
+    C['fr-saint-aubin']['grapes'] = {
+        'text': (
+            'White: Chardonnay B and Pinot Blanc B (no principal/accessory roles or proportions stated in the cahier). '
+            'Red: Pinot Noir N principal, with Chardonnay B, Pinot Blanc B and Pinot Gris G accessory (interplanted '
+            'only, max 15% total per parcel) (Décret n° 2011-1764 / 2013-1111, cahier V).'
+        ),
+        'src': [t13fr112.CDC_SA, t13fr112.JORF_SA],
+    }
+    C['fr-saint-aubin']['levels'] = {
+        'text': (
+            'Saint-Aubin AOC (recognised 31 July 1937; EU PDO-FR-A0822; Décret n° 2011-1764 modified by Décret '
+            'n° 2013-1111): still white and still red village AOC, 30 classified premier cru climats (parcel area '
+            'approved 9–10 February 1977), and DGC « Côte de Beaune » (still red only). Labels may use “premier cru” '
+            'alone, “premier cru” with a listed climat, a listed climat name alone, or “Côte de Beaune” (red only). '
+            'There are no Grand Cru vineyards in Saint-Aubin.'
+        ),
+        'src': [t13fr112.CDC_SA, t13fr112.JORF_SA, t13fr112.INAO_SA],
+    }
+
+
+def _fr_saint_aubin_1er(climat, local_name):
+    return {
+        'checked': '2026-12-28',
+        'wine': local_name,
+        'colour': 'White and red',
+        'grape': 'Chardonnay, Pinot Noir',
+        'say': [{'text': local_name, 'na': 'No checked official source gives a pronunciation guide for this climat name.', 'src': [t13fr112.INAO_SA]}],
+        'taste': {'na': f'Not available: the checked INAO cahier des charges lists {climat} as a classified premier cru climat without per-climat tasting notes.'},
+        'style': {
+            'text': 'Classified premier cru climat of AOC Saint-Aubin (parent AOC rules cover still white and still red wines; Pinot Noir accounts for about 25% of the planted area at parent level, with no per-climat colour restriction stated in the checked cahier des charges).',
+            'general': True,
+            'src': [t13fr112.CDC_SA, t13fr112.INAO_SA],
+        },
+        'grapes': {
+            'text': (
+                'Parent AOC Saint-Aubin premier cru rules (Décret n° 2011-1764 / 2013-1111, cahier V): white — '
+                'Chardonnay B and Pinot Blanc B (no principal or accessory roles stated); red — Pinot Noir N '
+                'principal, with Chardonnay B, Pinot Blanc B and Pinot Gris G accessory (interplanted only, max 15% '
+                'total per parcel).'
+            ),
+            'src': [t13fr112.CDC_SA, t13fr112.JORF_SA],
+        },
+        'levels': {
+            'text': (
+                'Premier cru climat (DGC) of AOC Saint-Aubin (Décret n° 2011-1764 of 2 December 2011, modified by '
+                'Décret n° 2013-1111 of 2 December 2013; premier cru parcel area approved 9–10 February 1977; 30 '
+                'classified climats). Premier cru minimums: 187 g/l sugar / 11.5% natural alcohol (white), 189 g/l / '
+                '11.0% (red); base yield 55 hl/ha white, 48 hl/ha red (ceilings 62 / 56 hl/ha); max 14.0% total '
+                'alcohol after enrichment; wood pieces and continuous presses prohibited; min density 9,000 vines/ha; '
+                'élevage until at least 15 March after harvest (container temperature ≤25 °C), consumer release from '
+                '31 March (ageing before sale, not a keeping claim).'
+            ),
+            'src': [t13fr112.CDC_SA, t13fr112.JORF_SA, t13fr112.INAO_SA],
+        },
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) within the delimited premier cru parcel area of AOC Saint-Aubin (single commune of Saint-Aubin, Côte-d’Or, Burgundy). Per-climat soil details are not stated in the checked official specification.',
+            'src': [t13fr112.CDC_SA, t13fr112.INAO_SA],
+        },
+        'temp': _CM_TEMP,
+        'glass': _CM_GLASS,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-saint-aubin', 'why': 'Parent village appellation encompassing all 30 premier cru climats'},
+            {'id': 'fr-chassagne-montrachet', 'why': 'Immediate neighbour on the main Côte de Beaune slope'},
+            {'id': 'fr-puligny-montrachet', 'why': 'Adjacent Côte de Beaune white-wine neighbour to the east'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _climat, _local in t13fr112.CLIMATS:
+    C[_rid] = _fr_saint_aubin_1er(_climat, _local)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
