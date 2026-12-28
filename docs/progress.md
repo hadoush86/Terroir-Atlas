@@ -10,6 +10,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 
 ## Polish pass before Tier 5 (23 Dec, from ta-v10-146)
 
+- **ta-v10-303 (Group 108 — France Pack 07 Nuits-Saint-Georges 41, 2,285 curated):** Added `t13_fr4_g108.py` + 41 named Nuits-Saint-Georges premier cru climat guides (Aux Argillas through Rue de Chaux) + parent `fr-nuits-saint-georges` arrêté of 24 December 2024 fix. Generic `fr-nuits-saint-georges-premier-cru` excluded as flagged non-guide. Total curated: **2,285**.
 - **ta-v10-302 (Group 107 — France Pack 05+06 Beaune 42, 2,244 curated):** Added `t13_fr3_g107.py` + 42 named Beaune premier cru climat guides (A l'Ecu through Sur les Grèves - Clos Saint-Anne) + parent `fr-beaune` Décret n° 2011-1751 mention-form fix. Generic `fr-beaune-premier-cru` excluded as flagged non-guide. Total curated: **2,244**.
 - **ta-v10-301 (Group 106 — France Pack 03+04 Montagny 49, 2,202 curated):** Added `t13_fr2_g106.py` + 49 named Montagny premier cru climat guides (Champ Toizeau through Vignes sur le Cloux) + parent `fr-montagny` Décret n° 2011-1530 fix. Generic `fr-montagny-premier-cru` excluded as flagged non-guide. Total curated: **2,202**.
 - **ta-v10-300 (Group 105 — France Pack 01+02 Chassagne-Montrachet 55, 2,153 curated):** Added `t13_fr1_g105.py` + 55 named Chassagne-Montrachet premier cru climat guides (Abbaye de Morgeot through Vigne Derrière) + parent `fr-chassagne-montrachet` Décret n° 2011-1753 mention-form fix. Generic `fr-chassagne-montrachet-premier-cru` excluded as flagged non-guide. Total curated: **2,153**.
