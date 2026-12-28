@@ -27586,6 +27586,334 @@ C['us-mimbres-valley'] = _us_ava(
     [{'id': 'us-mesilla-valley', 'why': 'Adjacent southern New Mexico Rio Grande AVA to the east'}, {'id': 'us-middle-rio-grande-valley', 'why': 'Central New Mexico Rio Grande AVA to the northeast'}, {'id': 'us-sonoita', 'why': 'High-desert southeastern Arizona neighbour to the west'}],
 )
 
+
+import t13_us5_g101 as t13g101
+
+C['us-mississippi-delta'] = _us_ava(
+    'Mississippi Delta', '9.96', '7 July 1984',
+    'standalone tri-state Lower Mississippi alluvial AVA (LA, MS, TN)', t13g101.ECFR_MSD,
+    'Lower Mississippi floodplain Muscadine and Pierce’s-disease-tolerant hybrids',
+    'White and red', 'Muscadine (Carlos, Noble), Blanc du Bois',
+    'Aromatic, fruit-forward Muscadine wines (dry to sweet) alongside crisp Blanc du Bois and Black Spanish hybrids adapted to humid river floodplains.',
+    'Warm southern alluvial-plain appellation centred on native Muscadine and southern hybrids.',
+    'Plantings centre on Muscadine (Carlos, Noble, Scuppernong), Blanc du Bois and Black Spanish (Lenoir).',
+    'Alluvial floodplain of the Mississippi and Yazoo rivers across northwestern Mississippi, northeastern Louisiana and southwestern Tennessee.',
+    ['poultry', 'seafood', 'cheese'],
+    [{'id': 'us-ozark-mountain', 'why': 'Upland Arkansas/Missouri appellation to the northwest'}, {'id': 'us-arkansas-mountain', 'why': 'Arkansas River valley appellation to the northwest'}, {'id': 'us-altus', 'why': 'Historic Arkansas Muscadine and Cynthiana appellation to the northwest'}],
+)
+
+C['us-mokelumne-river'] = _us_ava(
+    'Mokelumne River', '9.200', '16 August 2006',
+    'nested within Lodi AVA', t13g101.ECFR_MKR,
+    'deep Tokay sandy-loam old-vine Zinfandel, Cabernet Sauvignon and Petite Sirah',
+    'Red and white', 'Zinfandel, Cabernet Sauvignon, Petite Sirah',
+    'Supple, berry-rich old-vine Zinfandel, ripe Cabernet Sauvignon and deep-coloured Petite Sirah moderated by cool Delta breezes on sandy Tokay loam.',
+    'Core historic sub-AVA of Lodi surrounding Lodi city, known for own-rooted dry-farmed Zinfandel.',
+    'Plantings centre on Zinfandel, Cabernet Sauvignon, Petite Sirah, Merlot, Chardonnay and Albariño.',
+    'Deep sandy Tokay loam plains around Lodi along the Mokelumne River in San Joaquin County, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-lodi', 'why': 'Parent Lodi appellation'}, {'id': 'us-jahant', 'why': 'Adjacent central Lodi sub-AVA immediately north'}, {'id': 'us-clements-hills', 'why': 'Volcanic foothill Lodi sub-AVA immediately east'}],
+)
+
+C['us-monterey'] = _us_ava(
+    'Monterey', '9.98', '15 June 1984',
+    'nested within Central Coast AVA (contains 4 sub-AVAs)', t13g101.ECFR_MNT,
+    'Salinas Valley wind-cooled Chardonnay, Pinot Noir, Riesling and Cabernet Sauvignon',
+    'White and red', 'Chardonnay, Pinot Noir, Cabernet Sauvignon',
+    'Spans crisp, wind-cooled northern Salinas Valley Chardonnay and Pinot Noir to ripe southern-valley Cabernet Sauvignon and Syrah.',
+    'Major Monterey County appellation shaped by cold upwelling from Monterey Bay Submarine Canyon.',
+    'Plantings span Chardonnay, Pinot Noir, Cabernet Sauvignon, Merlot, Riesling, Syrah and Sauvignon Blanc.',
+    'Salinas Valley and flanking coastal benchlands in Monterey County, California.',
+    ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'us-santa-lucia-highlands', 'why': 'Cool wind-swept western benchland sub-AVA within Monterey'}, {'id': 'us-arroyo-seco', 'why': 'Cobble-soil alluvial-fan sub-AVA within Monterey'}, {'id': 'us-central-coast', 'why': 'Parent Central Coast appellation'}],
+)
+
+C['us-mount-pisgah-polk-county-oregon'] = _us_ava(
+    'Mount Pisgah, Polk County, Oregon', '9.284', '3 June 2022',
+    'nested within Willamette Valley AVA', t13g101.ECFR_MPG,
+    'western Willamette volcanic-uplift Pinot Noir and Chardonnay',
+    'Red and white', 'Pinot Noir, Chardonnay',
+    'Dark-fruited, structured Pinot Noir and crisp Chardonnay shaped by shallow uplifted marine-sediment and basalt slopes exposed to Van Duzer Corridor winds.',
+    'Isolated western Willamette Valley volcanic-uplift sub-AVA south of Dallas.',
+    'Plantings centre on Pinot Noir and Chardonnay, with smaller parcels of Pinot Gris and Syrah.',
+    'Isolated volcanic hill and flanking slopes south of Dallas in Polk County, Oregon.',
+    ['seafood', 'poultry', 'cheese'],
+    [{'id': 'us-willamette-valley', 'why': 'Parent Willamette Valley appellation'}, {'id': 'us-van-duzer-corridor', 'why': 'Wind-cooled Willamette Valley sub-AVA immediately north'}, {'id': 'us-eola-amity-hills', 'why': 'Basalt-ridge Willamette neighbour immediately northeast'}],
+)
+
+C['us-mt-harlan'] = _us_ava(
+    'Mt. Harlan', '9.131', '17 December 1990',
+    'nested within Gabilan Mountains and Central Coast AVAs', t13g101.ECFR_MTH,
+    'high-altitude Gabilan limestone Pinot Noir, Chardonnay and Viognier',
+    'Red and white', 'Pinot Noir, Chardonnay, Viognier',
+    'Taut, mineral-driven Pinot Noir, chalky Chardonnay and aromatic Viognier grown on fractured limestone ridges at 1,800–2,200 feet.',
+    'High-elevation limestone mountain AVA in San Benito County overlooking Monterey Bay.',
+    'Plantings centre on Pinot Noir, Chardonnay, Viognier and Aligoté.',
+    'Limestone-and-granite ridges of Mount Harlan in the Gabilan Mountains, San Benito County, California.',
+    ['seafood', 'poultry', 'cheese'],
+    [{'id': 'us-gabilan-mountains', 'why': 'Parent Gabilan Mountains appellation'}, {'id': 'us-chalone', 'why': 'Fellow high-elevation Gabilan limestone sub-AVA to the south'}, {'id': 'us-cienega-valley', 'why': 'Adjacent San Benito County valley AVA immediately north'}],
+)
+
+C['us-mt-veeder'] = _us_ava(
+    'Mt. Veeder', '9.123', '22 March 1990',
+    'nested within Napa Valley and North Coast AVAs', t13g101.ECFR_MTV,
+    'steep Mayacamas marine-seabed Cabernet Sauvignon, Merlot and Chardonnay',
+    'Red and white', 'Cabernet Sauvignon, Merlot, Chardonnay',
+    'Intensely structured, dark-fruited, savoury Cabernet Sauvignon and firm Merlot alongside tense mountain Chardonnay from uplifted marine-seabed slopes.',
+    'Cool, steep southwestern Mayacamas mountain sub-AVA of Napa Valley moderated by San Pablo Bay air.',
+    'Plantings centre on Cabernet Sauvignon, Merlot, Cabernet Franc, Malbec, Syrah and Chardonnay.',
+    'Eastern slopes of the southern Mayacamas Mountains above Oakville and Napa in Napa County, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-napa-valley', 'why': 'Parent Napa Valley appellation'}, {'id': 'us-spring-mountain-district', 'why': 'Mayacamas mountain Napa neighbour to the north'}, {'id': 'us-diamond-mountain-district', 'why': 'Northern Mayacamas volcanic Napa neighbour'}],
+)
+
+C['us-naches-heights'] = _us_ava(
+    'Naches Heights', '9.222', '13 January 2012',
+    'nested within Columbia Valley AVA', t13g101.ECFR_NCH,
+    'volcanic andesite-plateau Riesling, Syrah, Pinot Gris and Cabernet Franc',
+    'White and red', 'Riesling, Syrah, Pinot Gris',
+    'Crisp, mineral Riesling and Pinot Gris alongside savoury, fresh-acid Syrah and Cabernet Franc from windblown loess over volcanic bedrock.',
+    'High-elevation volcanic plateau dry whites and medium-bodied reds northwest of Yakima.',
+    'Plantings centre on Riesling, Syrah, Pinot Gris, Cabernet Franc, Grüner Veltliner and Gewürztraminer.',
+    'Elevated volcanic andesite plateau at 1,200–2,100 feet northwest of Yakima in Yakima County, Washington.',
+    ['seafood', 'poultry', 'cheese'],
+    [{'id': 'us-columbia-valley', 'why': 'Parent Columbia Valley appellation'}, {'id': 'us-yakima-valley', 'why': 'Adjacent river-valley Washington appellation immediately south'}, {'id': 'us-rattlesnake-hills', 'why': 'Yakima County hillside neighbour to the southeast'}],
+)
+
+C['us-niagara-escarpment'] = _us_ava(
+    'Niagara Escarpment', '9.186', '9 February 2005',
+    'standalone western New York Lake Ontario escarpment AVA', t13g101.ECFR_NGE,
+    'Lake Ontario limestone-ridge Riesling, Chardonnay, Pinot Noir and ice wine',
+    'White and red', 'Riesling, Chardonnay, Cabernet Franc',
+    'Crisp, mineral Riesling and Chardonnay alongside cool-climate Pinot Noir, Cabernet Franc and concentrated late-harvest ice wines.',
+    'Lake-moderated western New York limestone-ridge appellation opposite Ontario’s Niagara Peninsula.',
+    'Plantings centre on Riesling, Chardonnay, Pinot Noir, Cabernet Franc, Vidal Blanc and Pinot Gris.',
+    'Limestone ridge south of Lake Ontario across Niagara County, western New York.',
+    ['seafood', 'poultry', 'cheese'],
+    [{'id': 'us-lake-erie', 'why': 'Neighbouring western New York Great Lakes AVA to the southwest'}, {'id': 'us-finger-lakes', 'why': 'Central New York glacial-lake Riesling appellation to the east'}, {'id': 'us-grand-river-valley', 'why': 'Fellow cool-climate Great Lakes Riesling AVA in Ohio'}],
+)
+
+C['us-north-coast'] = _us_ava(
+    'North Coast', '9.30', '21 September 1983',
+    'broad northern California macro-AVA (contains 53 sub-AVAs)', t13g101.ECFR_NCS,
+    'northern California coastal macro-AVA for Cabernet Sauvignon, Pinot Noir and Chardonnay',
+    'Red and white', 'Cabernet Sauvignon, Pinot Noir, Chardonnay',
+    'Spans fog-cooled coastal Pinot Noir and Chardonnay to structured hillside Cabernet Sauvignon, Sauvignon Blanc and old-vine Zinfandel across 53 nested AVAs.',
+    'Overarching northern California coastal appellation uniting Napa, Sonoma, Mendocino, Lake, Marin and western Solano counties.',
+    'Plantings span Cabernet Sauvignon, Pinot Noir, Chardonnay, Sauvignon Blanc, Merlot, Zinfandel and Syrah.',
+    'Six-county northern California coastal corridor from San Francisco Bay north through Mendocino and Lake counties.',
+    ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'us-napa-valley', 'why': 'Major nested Cabernet Sauvignon sub-AVA'}, {'id': 'us-sonoma-coast', 'why': 'Major nested cool-climate coastal sub-AVA'}, {'id': 'us-mendocino', 'why': 'Major nested northern sub-AVA'}],
+)
+
+C['us-north-fork-of-roanoke'] = _us_ava(
+    'North Fork of Roanoke', '9.65', '16 May 1983',
+    'standalone southwestern Virginia Appalachian-valley AVA', t13g101.ECFR_NFR,
+    'southwestern Virginia mountain-valley Cabernet Franc, Chardonnay and Vidal Blanc',
+    'White and red', 'Cabernet Franc, Chardonnay, Vidal Blanc',
+    'Crisp Chardonnay and Vidal Blanc alongside savoury, cool-night Cabernet Franc and Chambourcin from 1,200–2,200 ft limestone-and-shale ridges.',
+    'Southwestern Virginia Appalachian valley dry whites and medium-bodied reds.',
+    'Plantings centre on Cabernet Franc, Chardonnay, Vidal Blanc, Chambourcin and Riesling.',
+    'North Fork of the Roanoke River valley across Montgomery and Roanoke counties, southwestern Virginia.',
+    ['poultry', 'meat', 'cheese'],
+    [{'id': 'us-rocky-knob', 'why': 'Adjacent Blue Ridge mountain AVA immediately south'}, {'id': 'us-shenandoah-valley', 'why': 'Appalachian valley AVA immediately northeast'}, {'id': 'us-monticello', 'why': 'Central Virginia Piedmont appellation to the northeast'}],
+)
+
+C['us-north-yuba'] = _us_ava(
+    'North Yuba', '9.106', '30 August 1985',
+    'nested within Sierra Foothills AVA', t13g101.ECFR_NYB,
+    'northern Sierra Foothills Cabernet Sauvignon, Syrah, Zinfandel and Sauvignon Blanc',
+    'Red and white', 'Cabernet Sauvignon, Syrah, Zinfandel',
+    'Structured, mountain-grown Cabernet Sauvignon, savoury Syrah and bright-acid Zinfandel alongside crisp Sauvignon Blanc from rocky Yuba River slopes.',
+    'Northernmost Sierra Foothills sub-AVA producing dry reds and whites on steep volcanic and granitic soils.',
+    'Plantings centre on Cabernet Sauvignon, Syrah, Zinfandel, Merlot, Cabernet Franc and Sauvignon Blanc.',
+    'Steep foothills above the Yuba River in Yuba County, northern California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-sierra-foothills', 'why': 'Parent Sierra Foothills appellation'}, {'id': 'us-el-dorado', 'why': 'Sierra Foothills neighbour to the south'}, {'id': 'us-fair-play', 'why': 'High-elevation granitic Sierra Foothills AVA to the south'}],
+)
+
+C['us-northern-neck-george-washington-birthplace'] = _us_ava(
+    'Northern Neck George Washington Birthplace', '9.109', '21 April 1987',
+    'standalone eastern Virginia Chesapeake-peninsula AVA', t13g101.ECFR_NNG,
+    'tidewater Virginia peninsula Chardonnay, Merlot, Cabernet Franc and Petit Verdot',
+    'White and red', 'Chardonnay, Cabernet Franc, Petit Verdot',
+    'Fresh Chardonnay and crisp Vidal Blanc alongside supple Merlot, Cabernet Franc and Petit Verdot ripened over a long tidewater growing season.',
+    'Eastern Virginia Chesapeake Bay peninsula dry whites and medium-to-full-bodied reds.',
+    'Plantings centre on Chardonnay, Cabernet Franc, Merlot, Petit Verdot, Vidal Blanc and Chambourcin.',
+    'Northern Neck peninsula between the Potomac and Rappahannock rivers in eastern Virginia.',
+    ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'us-monticello', 'why': 'Central Virginia Piedmont appellation to the west'}, {'id': 'us-middleburg-virginia', 'why': 'Northern Virginia Piedmont appellation to the northwest'}, {'id': 'us-linganore', 'why': 'Central Maryland Piedmont appellation to the north'}],
+)
+
+C['us-northern-sonoma'] = _us_ava(
+    'Northern Sonoma', '9.70', '17 June 1985',
+    'nested within North Coast AVA (contains 8 sub-AVAs)', t13g101.ECFR_NSN,
+    'multi-valley Sonoma macro-AVA for Pinot Noir, Chardonnay, Cabernet Sauvignon and Zinfandel',
+    'Red and white', 'Pinot Noir, Cabernet Sauvignon, Zinfandel',
+    'Bridges cool Russian River Pinot Noir and Chardonnay with warm Dry Creek Zinfandel and Alexander Valley Cabernet Sauvignon across eight nested sub-AVAs.',
+    'Broad Sonoma County appellation encompassing northern and central Sonoma wine valleys.',
+    'Plantings span Pinot Noir, Chardonnay, Cabernet Sauvignon, Zinfandel, Sauvignon Blanc and Merlot.',
+    'Northern and central winegrowing valleys of Sonoma County, California.',
+    ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'us-russian-river-valley', 'why': 'Cool fog-influenced nested Pinot Noir sub-AVA'}, {'id': 'us-dry-creek-valley', 'why': 'Nested Zinfandel and Sauvignon Blanc sub-AVA'}, {'id': 'us-alexander-valley', 'why': 'Warm nested Cabernet Sauvignon sub-AVA'}],
+)
+
+C['us-ohio-river-valley'] = _us_ava(
+    'Ohio River Valley', '9.78', '7 September 1983',
+    'standalone four-state river-basin AVA (IN, KY, OH, WV; contains Kanawha River Valley)', t13g101.ECFR_ORV,
+    'Ohio River limestone-hill Chambourcin, Vidal Blanc, Traminette and Cabernet Franc',
+    'White and red', 'Chambourcin, Vidal Blanc, Traminette',
+    'Crisp Vidal Blanc and floral Traminette whites alongside medium-bodied Chambourcin, Cabernet Franc and Norton reds from river-moderated limestone hills.',
+    'Broad four-state Ohio River watershed appellation producing dry and off-dry hybrid and vinifera wines.',
+    'Plantings centre on Chambourcin, Vidal Blanc, Traminette, Cabernet Franc, Norton and Seyval Blanc.',
+    'Ohio River valley and flanking hills across southern Ohio, southern Indiana, northern Kentucky and western West Virginia.',
+    ['poultry', 'meat', 'cheese'],
+    [{'id': 'us-kanawha-river-valley', 'why': 'Nested West Virginia river-valley sub-AVA'}, {'id': 'us-indiana-uplands', 'why': 'Overlapping south-central Indiana hill-country AVA'}, {'id': 'us-lake-erie', 'why': 'Northern Ohio Great Lakes appellation'}],
+)
+
+C['us-outer-coastal-plain'] = _us_ava(
+    'Outer Coastal Plain', '9.207', '12 March 2007',
+    'standalone southern New Jersey coastal-plain AVA (contains Cape May Peninsula)', t13g101.ECFR_OCP,
+    'southern New Jersey maritime Cabernet Franc, Merlot, Chambourcin and Chardonnay',
+    'Red and white', 'Cabernet Franc, Chambourcin, Chardonnay',
+    'Fresh Chardonnay and crisp Albariño alongside ripe, maritime-moderated Cabernet Franc, Merlot and Chambourcin from warm sandy coastal-plain soils.',
+    'Broad southern New Jersey coastal-plain appellation moderated by the Atlantic Ocean and Delaware Bay.',
+    'Plantings centre on Cabernet Franc, Merlot, Chambourcin, Cabernet Sauvignon, Chardonnay and Albariño.',
+    'Sandy coastal plain of southern New Jersey stretching south to Cape May.',
+    ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'us-cape-may-peninsula', 'why': 'Nested southern maritime peninsula sub-AVA'}, {'id': 'us-central-delaware-valley', 'why': 'Inland New Jersey/Pennsylvania river-valley AVA to the north'}, {'id': 'us-long-island', 'why': 'Fellow Atlantic maritime coastal appellation to the northeast'}],
+)
+
+C['us-ozark-highlands'] = _us_ava(
+    'Ozark Highlands', '9.115', '30 January 1987',
+    'nested within Ozark Mountain AVA', t13g101.ECFR_OZH,
+    'south-central Missouri plateau Norton (Cynthiana), Vignoles, Chambourcin and Concord',
+    'Red and white', 'Norton (Cynthiana), Vignoles, Chambourcin',
+    'Deeply coloured, tangy-acid Norton and supple Chambourcin alongside aromatic Vignoles and sweet-to-dry Concord from gravelly Ozark plateau soils.',
+    'Historic Italian-settled south-central Missouri upland sub-AVA around St. James and Rolla.',
+    'Plantings centre on Norton (Cynthiana), Vignoles, Chambourcin, Vidal Blanc and Concord.',
+    'Rolling plateau hills around St. James and Rolla in south-central Missouri.',
+    ['poultry', 'meat', 'cheese'],
+    [{'id': 'us-ozark-mountain', 'why': 'Parent Ozark Mountain appellation'}, {'id': 'us-hermann', 'why': 'Missouri River bluff AVA to the north'}, {'id': 'us-augusta', 'why': 'Historic eastern Missouri River AVA to the northeast'}],
+)
+
+C['us-ozark-mountain'] = _us_ava(
+    'Ozark Mountain', '9.108', '1 August 1986',
+    'standalone tri-state Ozark Plateau AVA (AR, MO, OK; contains 5 sub-AVAs)', t13g101.ECFR_OZM,
+    'Ozark Plateau macro-AVA for Norton (Cynthiana), Vignoles, Vidal Blanc and Chambourcin',
+    'Red and white', 'Norton (Cynthiana), Vignoles, Vidal Blanc',
+    'Bright-acid Norton and Chambourcin reds alongside crisp Vidal Blanc, Seyval Blanc and aromatic Vignoles across elevated limestone-and-chert hills.',
+    'Broad tri-state Ozark Plateau appellation encompassing Hermann, Ozark Highlands, Arkansas Mountain and Altus.',
+    'Plantings centre on Norton (Cynthiana), Vignoles, Vidal Blanc, Chambourcin and Seyval Blanc.',
+    'Elevated Ozark Plateau spanning southern Missouri, northwestern Arkansas and northeastern Oklahoma.',
+    ['poultry', 'meat', 'cheese'],
+    [{'id': 'us-hermann', 'why': 'Nested Missouri River bluff sub-AVA'}, {'id': 'us-ozark-highlands', 'why': 'Nested south-central Missouri plateau sub-AVA'}, {'id': 'us-arkansas-mountain', 'why': 'Nested northwestern Arkansas sub-AVA'}],
+)
+
+C['us-pacheco-pass'] = _us_ava(
+    'Pacheco Pass', '9.88', '11 April 1984',
+    'nested within San Francisco Bay and Central Coast AVAs', t13g101.ECFR_PCP,
+    'Diablo Range wind-corridor Cabernet Sauvignon, Merlot, Syrah and Chardonnay',
+    'Red and white', 'Cabernet Sauvignon, Syrah, Chardonnay',
+    'Ripe, structured Cabernet Sauvignon, Merlot and Syrah alongside fresh Chardonnay tempered by brisk afternoon winds funnelled through Pacheco Pass.',
+    'Compact Diablo Range mountain-pass AVA bridging Santa Clara Valley and the Central Valley.',
+    'Plantings centre on Cabernet Sauvignon, Merlot, Syrah, Zinfandel and Chardonnay.',
+    'Pacheco Pass corridor in the Diablo Range straddling Santa Clara and San Benito counties, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-santa-clara-valley', 'why': 'Adjacent coastal-valley appellation immediately west'}, {'id': 'us-san-francisco-bay', 'why': 'Parent San Francisco Bay appellation'}, {'id': 'us-san-benito', 'why': 'Adjacent San Benito County appellation immediately south'}],
+)
+
+C['us-paicines'] = _us_ava(
+    'Paicines', '9.39', '15 September 1982',
+    'nested within San Benito and Central Coast AVAs', t13g101.ECFR_PAI,
+    'warm San Benito alluvial-valley Cabernet Sauvignon, Merlot, Syrah and Zinfandel',
+    'Red and white', 'Cabernet Sauvignon, Syrah, Chardonnay',
+    'Generous, ripe Cabernet Sauvignon, Merlot, Syrah and Zinfandel alongside crisp Chardonnay moderated by afternoon breezes from Monterey Bay.',
+    'Dry, sunny San Benito County alluvial valley appellation south of Hollister.',
+    'Plantings centre on Cabernet Sauvignon, Merlot, Syrah, Zinfandel and Chardonnay.',
+    'Alluvial valley around Paicines south of Hollister in San Benito County, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-san-benito', 'why': 'Parent San Benito County appellation'}, {'id': 'us-cienega-valley', 'why': 'Cooler limestone-hill San Benito neighbour immediately west'}, {'id': 'us-central-coast', 'why': 'Overarching Central Coast appellation'}],
+)
+
+C['us-palos-verdes-peninsula'] = _us_ava(
+    'Palos Verdes Peninsula', '9.274', '19 July 2021',
+    'standalone coastal southwestern Los Angeles County AVA', t13g101.ECFR_PVP,
+    'Pacific marine-terrace Pinot Noir, Chardonnay, Syrah and Cabernet Sauvignon',
+    'Red and white', 'Pinot Noir, Chardonnay, Syrah',
+    'Fresh, saline-edged Pinot Noir and Chardonnay alongside savoury Syrah and Cabernet Sauvignon cooled by constant Pacific Ocean breezes.',
+    'Coastal marine-terrace appellation on the Palos Verdes Peninsula overlooking the Pacific.',
+    'Plantings centre on Pinot Noir, Chardonnay, Syrah, Cabernet Sauvignon and Sauvignon Blanc.',
+    'Elevated coastal marine terraces on the Palos Verdes Peninsula in southwestern Los Angeles County, California.',
+    ['seafood', 'poultry', 'cheese'],
+    [{'id': 'us-malibu-coast', 'why': 'Coastal Los Angeles County mountain appellation across Santa Monica Bay to the north'}, {'id': 'us-temecula-valley', 'why': 'Southern California coastal-gap appellation to the southeast'}, {'id': 'us-central-coast', 'why': 'Coastal California macro-appellation to the northwest'}],
+)
+
+C['us-paso-robles-estrella-district'] = _us_ava(
+    'Paso Robles Estrella District', '9.241', '10 November 2014',
+    'nested within Paso Robles and Central Coast AVAs', t13g101.ECFR_PRE,
+    'northern Paso Robles river-terrace Cabernet Sauvignon, Merlot, Syrah and Zinfandel',
+    'Red and white', 'Cabernet Sauvignon, Merlot, Syrah',
+    'Ripe, supple Cabernet Sauvignon, Merlot, Syrah and Zinfandel balanced by wide diurnal cooling across broad Estrella River alluvial terraces.',
+    'Warm northern Paso Robles sub-AVA producing approachable, full-bodied dry reds.',
+    'Plantings centre on Cabernet Sauvignon, Merlot, Syrah, Zinfandel and Petite Sirah.',
+    'Broad alluvial plains and rolling river terraces along the Estrella River in northern Paso Robles, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-paso-robles', 'why': 'Parent Paso Robles appellation'}, {'id': 'us-san-miguel-district', 'why': 'Adjacent northern Paso Robles sub-AVA immediately northwest'}, {'id': 'us-paso-robles-geneseo-district', 'why': 'Adjacent central-eastern Paso Robles sub-AVA immediately south'}],
+)
+
+C['us-paso-robles-geneseo-district'] = _us_ava(
+    'Paso Robles Geneseo District', '9.242', '10 November 2014',
+    'nested within Paso Robles and Central Coast AVAs', t13g101.ECFR_PRG,
+    'central-eastern Paso Robles hill Cabernet Sauvignon, Zinfandel, Syrah and Merlot',
+    'Red and white', 'Cabernet Sauvignon, Zinfandel, Syrah',
+    'Concentrated, ripe Cabernet Sauvignon, Zinfandel, Syrah and Merlot with fine-grained structure from rolling calcareous hills tempered by Templeton Gap breezes.',
+    'Warm rolling-hill Paso Robles sub-AVA located immediately east of Paso Robles city.',
+    'Plantings centre on Cabernet Sauvignon, Zinfandel, Syrah, Merlot and Petite Sirah.',
+    'Rolling calcareous hills and alluvial terraces in central-eastern Paso Robles, San Luis Obispo County, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-paso-robles', 'why': 'Parent Paso Robles appellation'}, {'id': 'us-el-pomar-district', 'why': 'Adjacent Paso Robles sub-AVA immediately south'}, {'id': 'us-paso-robles-estrella-district', 'why': 'Adjacent river-terrace Paso Robles sub-AVA immediately north'}],
+)
+
+C['us-paso-robles-highlands-district'] = _us_ava(
+    'Paso Robles Highlands District', '9.243', '10 November 2014',
+    'nested within Paso Robles and Central Coast AVAs', t13g101.ECFR_PRH,
+    'high-elevation southeastern Paso Robles Cabernet Sauvignon, Syrah and Petite Sirah',
+    'Red and white', 'Cabernet Sauvignon, Syrah, Petite Sirah',
+    'Intense, dark-fruited Cabernet Sauvignon, Syrah, Petite Sirah and Zinfandel shaped by hot, sunny days and sharp continental night drops at 1,160–2,086 feet.',
+    'Highest, most continental southeastern sub-AVA of Paso Robles.',
+    'Plantings centre on Cabernet Sauvignon, Syrah, Petite Sirah, Zinfandel and Mourvèdre.',
+    'Open high plains and foothills in southeastern Paso Robles, San Luis Obispo County, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-paso-robles', 'why': 'Parent Paso Robles appellation'}, {'id': 'us-creston-district', 'why': 'Adjacent southeastern Paso Robles sub-AVA immediately west'}, {'id': 'us-san-juan-creek', 'why': 'Adjacent eastern Paso Robles sub-AVA immediately north'}],
+)
+
+C['us-paso-robles-willow-creek-district'] = _us_ava(
+    'Paso Robles Willow Creek District', '9.244', '10 November 2014',
+    'nested within Paso Robles and Central Coast AVAs', t13g101.ECFR_PRW,
+    'west-side Paso Robles calcareous-hill Syrah, Grenache, Mourvèdre and Cabernet Sauvignon',
+    'Red and white', 'Syrah, Grenache, Cabernet Sauvignon',
+    'Structured, savoury Syrah, Grenache, Mourvèdre and Cabernet Sauvignon alongside mineral Viognier from steep calcareous hills cooled through the Templeton Gap.',
+    'Cool, high-rainfall southwestern Paso Robles sub-AVA on fractured limestone soils.',
+    'Plantings centre on Syrah, Grenache, Mourvèdre, Cabernet Sauvignon, Zinfandel and Viognier.',
+    'Steep calcareous Santa Lucia foothills in southwestern Paso Robles, San Luis Obispo County, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-adelaida-district', 'why': 'Adjacent cool calcareous west-side Paso Robles sub-AVA immediately north'}, {'id': 'us-templeton-gap-district', 'why': 'Adjacent wind-cooled Paso Robles sub-AVA immediately east'}, {'id': 'us-paso-robles', 'why': 'Parent Paso Robles appellation'}],
+)
+
+C['us-paulsell-valley'] = _us_ava(
+    'Paulsell Valley', '9.285', '3 June 2022',
+    'standalone northeastern Stanislaus County foothill AVA', t13g101.ECFR_PSV,
+    'Sierra foothill-edge Cabernet Sauvignon, Petite Sirah, Zinfandel and Syrah',
+    'Red and white', 'Cabernet Sauvignon, Petite Sirah, Zinfandel',
+    'Ripe, full-bodied Cabernet Sauvignon, Petite Sirah, Zinfandel and Syrah from warm rolling Sierra foothill clay-loam terrain.',
+    'Northeastern Stanislaus County foothill appellation east of Oakdale.',
+    'Plantings centre on Cabernet Sauvignon, Petite Sirah, Zinfandel, Syrah and Merlot.',
+    'Rolling Sierra foothill grazing land east of Oakdale in northeastern Stanislaus County, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-sierra-foothills', 'why': 'Sierra Nevada foothill appellation immediately northeast'}, {'id': 'us-lodi', 'why': 'Delta-cooled Central Valley appellation to the northwest'}, {'id': 'us-madera', 'why': 'Central Valley appellation to the south'}],
+)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
