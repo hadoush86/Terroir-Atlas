@@ -10,6 +10,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 
 ## Polish pass before Tier 5 (23 Dec, from ta-v10-146)
 
+- **ta-v10-289 (Group 94 — EU XIV 25, 1,860 curated — Twelfth List data/wines 388, 14/16):** Added `t12_eu14_g94.py` + curated pages for 25 regions completing HU (2), IT (2), MT (1), NL (18) and PL (2). Total curated: **1,860**; remaining `data/wines`: **38** across 2 groups.
 - **ta-v10-288 (Group 93 — EU XIII 25, 1,835 curated — Twelfth List data/wines 388, 13/16):** Added `t12_eu13_g93.py` + curated pages for 25 regions (GR 8 completing Greece, HR 4, HU 13). Total curated: **1,835**; remaining `data/wines`: **63** across 3 groups.
 - **ta-v10-287 (Group 92 — EU XII 25, 1,810 curated — Twelfth List data/wines 388, 12/16):** Added `t12_eu12_g92.py` + curated pages for 25 Greek PGI regions (`gr-retsina-attikis` through `gr-thessalia`). Total curated: **1,810**; remaining `data/wines`: **88** across 4 groups.
 - **ta-v10-286 (Group 91 — EU XI 25, 1,785 curated — Twelfth List data/wines 388, 11/16):** Added `t12_eu11_g91.py` + curated pages for 25 Greek PGI regions (`gr-martino` through `gr-rethymno`). Total curated: **1,785**; remaining `data/wines`: **113** across 5 groups.
