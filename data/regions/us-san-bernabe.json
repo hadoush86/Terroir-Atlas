@@ -66,8 +66,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -145,5 +145,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "San Bernabe occupies rolling windblown sandy hills in the central-southern Salinas Valley near King City in Monterey County, California, nested within Monterey and Central Coast AVAs. Established on 30 August 2004 (27 CFR § 9.171), afternoon Salinas Valley winds moderate warm days for Chardonnay, Merlot, Cabernet Sauvignon, Pinot Noir and Syrah.",
+  "key_dates": [
+   {
+    "year": 2004,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.171, effective 30 August 2004)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.171",
+    "title": "27 CFR § 9.171 San Bernabe",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

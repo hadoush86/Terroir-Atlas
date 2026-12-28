@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Rocky Knob occupies steep eastern Blue Ridge Mountain slopes in Floyd and Patrick counties, southwestern Virginia. Established on 11 February 1983 (27 CFR § 9.43), high elevations between 1,600 and 3,500 feet and rocky metamorphic soils favour Cabernet Franc, Chardonnay, Vidal Blanc and Chambourcin.",
+  "key_dates": [
+   {
+    "year": 1983,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.43, effective 11 February 1983)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.43",
+    "title": "27 CFR § 9.43 Rocky Knob",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

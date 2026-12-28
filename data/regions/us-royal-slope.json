@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Royal Slope covers south-facing Frenchman Hills slopes across Grant and Adams counties in central Washington, nested within Columbia Valley AVA. Established on 2 October 2020 (27 CFR § 9.271), high elevation and windblown loess over fractured basalt produce Syrah, Cabernet Sauvignon, Merlot, Chardonnay and Riesling.",
+  "key_dates": [
+   {
+    "year": 2020,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.271, effective 2 October 2020)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.271",
+    "title": "27 CFR § 9.271 Royal Slope",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "San Antonio Valley sits in a warm, sheltered mountain valley east of the Santa Lucia Range in southern Monterey County, California, nested within Central Coast AVA. Established on 10 July 2006 (27 CFR § 9.194), wide diurnal temperature shifts produce ripe Cabernet Sauvignon, Syrah, Petite Sirah, Merlot and Zinfandel.",
+  "key_dates": [
+   {
+    "year": 2006,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.194, effective 10 July 2006)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.194",
+    "title": "27 CFR § 9.194 San Antonio Valley",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -66,8 +66,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -145,5 +145,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Red Hills Lake County covers steep, iron-rich red volcanic hillsides along the southwestern flank of Mount Konocti south of Clear Lake in Lake County, California, nested within Clear Lake and North Coast AVAs. Established on 10 September 2004 (27 CFR § 9.169), rocky obsidian-flecked soils at 1,350–3,000 feet produce structured Cabernet Sauvignon, Syrah, Petite Sirah and Zinfandel.",
+  "key_dates": [
+   {
+    "year": 2004,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.169, effective 10 September 2004)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.169",
+    "title": "27 CFR § 9.169 Red Hills Lake County",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

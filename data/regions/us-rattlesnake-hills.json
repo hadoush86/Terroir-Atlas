@@ -66,8 +66,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -145,5 +145,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Rattlesnake Hills covers south-facing volcanic basalt ridges along the northern margin of the Yakima Valley in Yakima County, Washington, nested within Yakima Valley and Columbia Valley AVAs. Established on 20 March 2006 (27 CFR § 9.193), elevated slopes above valley-floor frost pockets produce Cabernet Sauvignon, Merlot, Syrah, Riesling and Chardonnay.",
+  "key_dates": [
+   {
+    "year": 2006,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.193, effective 20 March 2006)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.193",
+    "title": "27 CFR § 9.193 Rattlesnake Hills",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

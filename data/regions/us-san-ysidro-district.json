@@ -67,8 +67,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -146,5 +146,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "San Ysidro District sits on alluvial foothills east of Gilroy in southern Santa Clara County, California, nested within Santa Clara Valley, San Francisco Bay and Central Coast AVAs. Established on 17 December 1990 (27 CFR § 9.130), afternoon winds off Monterey Bay cool Cabernet Sauvignon, Merlot, Zinfandel and Chardonnay.",
+  "key_dates": [
+   {
+    "year": 1990,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.130, effective 17 December 1990)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.130",
+    "title": "27 CFR § 9.130 San Ysidro District",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }

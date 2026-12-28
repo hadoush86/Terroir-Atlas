@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -142,5 +142,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Salado Creek lies on an alluvial fan along Salado Creek on the western margin of the San Joaquin Valley in western Stanislaus County, California. Established on 30 August 2004 (27 CFR § 9.163), warm dry summers and gravelly foothill alluvial soils suit Cabernet Sauvignon, Syrah, Zinfandel and Chardonnay.",
+  "key_dates": [
+   {
+    "year": 2004,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.163, effective 30 August 2004)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.163",
+    "title": "27 CFR § 9.163 Salado Creek",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
