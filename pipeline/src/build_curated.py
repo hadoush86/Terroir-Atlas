@@ -29399,6 +29399,85 @@ def _fr_givry_1er(climat, local_name):
 for _rid, _climat, _local in t13fr110.CLIMATS:
     C[_rid] = _fr_givry_1er(_climat, _local)
 
+
+import t13_fr7_g111 as t13fr111
+
+# Parent stale fix (Pack 10): reflect 1 September 2025 cahier grapes (no Pinot Blanc; Pinot Gris accessory in white) and 32 climats
+if 'fr-mercurey' in C:
+    C['fr-mercurey']['grapes'] = {
+        'text': (
+            'Red: Pinot Noir N principal, with Chardonnay B and Pinot Gris G accessory (interplanted only, max 15% '
+            'per parcel; no Pinot Blanc). White: Chardonnay B principal, with Pinot Gris G accessory (interplanted '
+            'only, max 15% per parcel; no Pinot Blanc) (arrêté of 1 September 2025, cahier V).'
+        ),
+        'src': [t13fr111.CDC_MER25, t13fr111.JORF_MER25],
+    }
+    C['fr-mercurey']['levels'] = {
+        'text': (
+            'Mercurey AOC (recognised 11 September 1936; EU PDO-FR-A0404; cahier homologated 1 September 2025, BO '
+            'MASA 11 September 2025): dry red and dry white village AOC and 32 classified premier cru climats '
+            '(parcel area approved 1990, 1997 and 2003; general area re-approved 12 June 2025). Labels may use '
+            '“premier cru” alone, “premier cru” with a listed climat, or a listed climat name alone.'
+        ),
+        'src': [t13fr111.CDC_MER25, t13fr111.JORF_MER25, t13fr111.INAO_MER],
+    }
+
+
+def _fr_mercurey_1er(climat, local_name):
+    return {
+        'checked': '2026-12-28',
+        'wine': local_name,
+        'colour': 'Red and white',
+        'grape': 'Pinot Noir, Chardonnay',
+        'say': [{'text': local_name, 'na': 'No checked official source gives a pronunciation guide for this climat name.', 'src': [t13fr111.INAO_MER]}],
+        'taste': {'na': f'Not available: the checked INAO cahier des charges lists {climat} as a classified premier cru climat without per-climat tasting notes.'},
+        'style': {
+            'text': 'Classified premier cru climat of AOC Mercurey (parent AOC rules cover still red and still white wines; Pinot Noir accounts for about 87% of the planted area at parent level, with no per-climat colour restriction stated in the checked 2025 cahier des charges).',
+            'general': True,
+            'src': [t13fr111.CDC_MER25, t13fr111.INAO_MER],
+        },
+        'grapes': {
+            'text': (
+                'Parent AOC Mercurey premier cru rules (arrêté of 1 September 2025, cahier V): red — Pinot Noir N '
+                'principal, with Chardonnay B and Pinot Gris G accessory (interplanted only, max 15% per parcel; no '
+                'Pinot Blanc); white — Chardonnay B principal, with Pinot Gris G accessory (interplanted only, max 15% '
+                'per parcel; no Pinot Blanc).'
+            ),
+            'src': [t13fr111.CDC_MER25, t13fr111.JORF_MER25],
+        },
+        'levels': {
+            'text': (
+                'Premier cru climat (DGC) of AOC Mercurey (arrêté of 1 September 2025, BO MASA 11 September 2025; '
+                'premier cru parcel area approved 1990, 1997 and 2003; 32 classified climats). Premier cru minimums: '
+                '189 g/l sugar / 11.0% natural alcohol (red), 187 g/l / 11.5% (white); base yield 48 hl/ha red, '
+                '55 hl/ha white (ceilings 56 / 62 hl/ha); max 14.0% total alcohol after enrichment; wood pieces, '
+                'continuous presses and irrigation prohibited; min density 8,000 vines/ha; élevage until at least '
+                '1 April after harvest, consumer release from 15 April (ageing before sale, not a keeping claim).'
+            ),
+            'src': [t13fr111.CDC_MER25, t13fr111.JORF_MER25, t13fr111.INAO_MER],
+        },
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) within the delimited premier cru parcel area of AOC Mercurey (communes of Mercurey and Saint-Martin-sous-Montaigu, Saône-et-Loire). Per-climat commune and soil details are not stated in the checked official specification.',
+            'src': [t13fr111.CDC_MER25, t13fr111.INAO_MER],
+        },
+        'temp': _CM_TEMP,
+        'glass': _CM_GLASS,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-mercurey', 'why': 'Parent village appellation encompassing all 32 premier cru climats'},
+            {'id': 'fr-givry', 'why': 'Adjoining Côte Chalonnaise neighbour immediately south'},
+            {'id': 'fr-rully', 'why': 'Northern Côte Chalonnaise neighbour immediately north'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _climat, _local in t13fr111.CLIMATS:
+    C[_rid] = _fr_mercurey_1er(_climat, _local)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
