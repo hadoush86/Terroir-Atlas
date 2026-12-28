@@ -34,12 +34,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -192,5 +189,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Côtes de Toul is a Lorraine AOC/PDO on limestone hills west of Nancy in Meurthe-et-Moselle (EU PDO-FR-A0709, EU-protected 1973). It produces pale vin gris, dry white and light red wines from Gamay, Pinot Noir, Meunier, Auxerrois and Aubin.",
+  "key_dates": [
+   {
+    "year": "1973",
+    "event": "Protected as an EU PDO on 18 September 1973 (PDO-FR-A0709)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Côtes de Toul (PDO-FR-A0709, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
