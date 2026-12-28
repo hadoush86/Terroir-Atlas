@@ -35,9 +35,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
@@ -83,5 +82,23 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Campo de Calatrava, RGN); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "Campo de Calatrava is a Spanish PDO covering volcanic-soil vineyards in Ciudad Real province, Castilla-La Mancha (EU PDO-ES-02870, EU-protected 2024).",
+  "key_dates": [
+   {
+    "year": "2024",
+    "event": "Protected as an EU PDO on 21 February 2024 (PDO-ES-02870)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Campo de Calatrava (PDO-ES-02870, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
