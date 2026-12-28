@@ -14,7 +14,7 @@
   "status": "national_only",
   "year_created": {
    "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "note": "AOC Givry recognised 8 February 1946; premier cru parcel area approved by INAO national committee 6 March 1997 and 16 November 2010; homologated cahier des charges Décret n° 2011-1497 du 9 novembre 2011 (38 classified climats). Individual climat decree date is not stated separately in the checked documents."
   },
   "governing_body": "INAO",
   "status_note": "Complementary geographical name within the AOC Givry",
@@ -60,7 +60,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -80,6 +81,50 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "Givry premier cru Les Galaffres is one of 38 classified premier cru climats (dénomination géographique complémentaire) within AOC Givry (Côte Chalonnaise, Saône-et-Loire, Burgundy). AOC Givry was initially recognised by decree of 8 February 1946, the premier cru parcel area was approved by the INAO national committee on 6 March 1997 and 16 November 2010, and the current cahier des charges was homologated by Décret n° 2011-1497 of 9 November 2011. Still red and white wines are permitted at premier cru level.",
+  "key_dates": [
+   {
+    "year": 1946,
+    "event": "AOC Givry initially recognised (decree of 8 February 1946)"
+   },
+   {
+    "year": 1997,
+    "event": "Premier cru parcel area approved by INAO national committee (6 March 1997)"
+   },
+   {
+    "year": 2010,
+    "event": "Updated premier cru parcel area approved by INAO national committee (16 November 2010)"
+   },
+   {
+    "year": 2011,
+    "event": "Homologated cahier des charges approved (Décret n° 2011-1497, 9 November 2011; 38 climats)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3546",
+    "title": "Cahier des charges de l’AOC Givry (homologué par décret n° 2011-1497 du 9 novembre 2011)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia (PDO-FR-A0578)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/loda/id/LEGIARTI000024779520/2011-11-12",
+    "title": "Décret n° 2011-1497 du 9 novembre 2011 relatif à l’AOC Givry",
+    "publisher": "Légifrance, République française",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/givry-premier-cru-les-grandes-vignes-rouge-8561",
+    "title": "Givry premier cru Les Grandes Vignes rouge (in French)",
+    "publisher": "INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
    }
   ]
  }
