@@ -10,6 +10,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 
 ## Polish pass before Tier 5 (23 Dec, from ta-v10-146)
 
+- **ta-v10-313 (Group 118 — France Pack 17 Rully 23, 2,569 curated):** Added `t13_fr14_g118.py` + 23 named Rully premier cru climat guides (Agneux through Vauvry) + parent `fr-rully` Décret n° 2011-1704 grapes/levels fix. Generic `fr-rully-premier-cru` excluded as flagged non-guide. Total curated: **2,569**.
 - **ta-v10-312 (Group 117 — France Pack 16 Chambolle-Musigny 24, 2,546 curated):** Added `t13_fr13_g117.py` + 24 named Chambolle-Musigny premier cru climat guides (Aux Beaux Bruns through Les Véroilles) + parent `fr-chambolle-musigny` Décret n° 2011-1545 levels/dated-area fix. Generic `fr-chambolle-musigny-premier-cru` excluded as flagged non-guide. Total curated: **2,546**.
 - **ta-v10-311 (Group 116 — France Pack 15 Gevrey-Chambertin 26, 2,522 curated):** Added `t13_fr12_g116.py` + 26 named Gevrey-Chambertin premier cru climat guides (Au Closeau through Poissenot) + parent `fr-gevrey-chambertin` Décret n° 2011-1381 levels/dated-area fix. Generic `fr-gevrey-chambertin-premier-cru` excluded as flagged non-guide. Total curated: **2,522**.
 - **ta-v10-310 (Group 115 — France Pack 14 Pommard 28, 2,496 curated):** Added `t13_fr11_g115.py` + 28 named Pommard premier cru climat guides (Clos Blanc through Les Saussilles) + parent `fr-pommard` Décret n° 2011-1510 levels/dated-area fix. Generic `fr-pommard-premier-cru` excluded as flagged non-guide. Total curated: **2,496**.
