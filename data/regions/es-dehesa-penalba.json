@@ -35,9 +35,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -134,5 +133,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Dehesa Peñalba is a Spanish single-estate Vino de Pago PDO in Villabáñez, Valladolid, Castilla y León (EU PDO-ES-02592, EU-protected 2022). Its permitted red varieties are Tempranillo, Cabernet Sauvignon, Merlot and Syrah.",
+  "key_dates": [
+   {
+    "year": "2022",
+    "event": "Protected as an EU PDO on 28 February 2022 (PDO-ES-02592)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Dehesa Peñalba (PDO-ES-02592, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
