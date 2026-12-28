@@ -28986,6 +28986,82 @@ def _fr_chassagne_1er(climat, local_name):
 for _rid, _climat, _local in t13fr105.CLIMATS:
     C[_rid] = _fr_chassagne_1er(_climat, _local)
 
+
+import t13_fr2_g106 as t13fr106
+
+# Parent stale fix (Pack 03+04): reflect homologated Décret n° 2011-1530 mention forms and 49 classified climats
+if 'fr-montagny' in C:
+    C['fr-montagny']['levels'] = {
+        'text': (
+            'Montagny AOC (recognised 11 September 1936; EU PDO-FR-A0403; Décret n° 2011-1530): dry white Chardonnay '
+            'village AOC and 49 classified premier cru climats (parcel area approved 31 May 1991). Labels may use '
+            '“premier cru” alone, “premier cru” with a listed climat, or a listed climat name alone.'
+        ),
+        'src': [t13fr106.CDC_MTG, t13fr106.EAMB_MTG, t13fr106.JORF_MTG],
+    }
+
+_MTG_TEMP = {
+    'text': 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites.',
+    'general': True,
+    'src': [{
+        'url': 'https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html',
+        'title': 'Serving temperature, revealing aromas (general guide by wine type)',
+        'publisher': 'BIVB, bourgogne-wines.com',
+        'accessed': '2026-12-16',
+        'tier': 'official',
+    }],
+}
+
+
+def _fr_montagny_1er(climat, local_name):
+    return {
+        'checked': '2026-12-28',
+        'wine': local_name,
+        'colour': 'White',
+        'grape': 'Chardonnay',
+        'say': [{'text': local_name, 'na': 'No checked official source gives a pronunciation guide for this climat name.', 'src': [t13fr106.CDC_MTG]}],
+        'taste': {'na': f'Not available: the checked INAO cahier des charges and eAmbrosia single document list {climat} as a classified premier cru climat without per-climat tasting notes.'},
+        'style': {
+            'text': 'Classified premier cru climat of AOC Montagny (parent AOC rules: still dry white Chardonnay only; no red or rosé at any level).',
+            'general': True,
+            'src': [t13fr106.CDC_MTG, t13fr106.EAMB_MTG],
+        },
+        'grapes': {
+            'text': 'Parent AOC Montagny rules (Décret n° 2011-1530, cahier V): Chardonnay B is the sole permitted grape variety.',
+            'src': [t13fr106.CDC_MTG, t13fr106.JORF_MTG],
+        },
+        'levels': {
+            'text': (
+                'Premier cru climat (DGC) of AOC Montagny (Décret n° 2011-1530; premier cru parcel area approved '
+                '31 May 1991; 49 classified climats). Premier cru minimums: 187 g/l sugar / 11.5% natural alcohol; '
+                'base yield 58 hl/ha (ceiling 62 hl/ha); max 14.0% after enrichment; wood pieces and continuous presses '
+                'prohibited; élevage until at least 1 April after harvest, consumer release from 15 April (ageing '
+                'before sale, not a keeping claim).'
+            ),
+            'src': [t13fr106.CDC_MTG, t13fr106.EAMB_MTG, t13fr106.JORF_MTG],
+        },
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) within the delimited premier cru parcel area of AOC Montagny (communes of Buxy, Jully-lès-Buxy, Montagny-lès-Buxy and Saint-Vallerin, Saône-et-Loire). Per-climat soil details are not stated in the checked official specification.',
+            'src': [t13fr106.CDC_MTG, t13fr106.EAMB_MTG],
+        },
+        'temp': _MTG_TEMP,
+        'glass': _CM_GLASS,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-montagny', 'why': 'Parent village appellation encompassing all 49 premier cru climats'},
+            {'id': 'fr-givry', 'why': 'Central Côte Chalonnaise neighbour to the north'},
+            {'id': 'fr-rully', 'why': 'White and red Côte Chalonnaise village neighbour'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _climat, _local in t13fr106.CLIMATS:
+    C[_rid] = _fr_montagny_1er(_climat, _local)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
