@@ -23154,6 +23154,358 @@ C['fr-gard'] = {
     'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
 }
 
+import t12_eu7_g87 as t12g87
+
+C['fr-gers'] = {
+    'beginner': {'taste': 'Fresh Gascon whites, crisp rosés, supple reds, sparkling and late-harvest wines.', 'style': 'Departmental Gascony IGP covering still, sparkling and overripe-grape wines.', 'grape': 'Colombard, Ugni Blanc, Merlot', 'food': 'Duck confit, goat cheese, grilled fish'},
+    'say': [{'text': 'Gers', 'na': 'The checked EU eAmbrosia Gers specification gives no pronunciation guide.', 'src': [t12g87.EU_GERS]}],
+    'taste': {'text': 'Crisp Gascon whites, fresh rosés, supple southwestern reds, quality sparkling and overripe-grape wines.', 'general': True, 'src': [t12g87.EU_GERS]},
+    'style': {'text': 'Departmental Gers IGP covering still red, rosé and white wines, quality sparkling wines and overripe-grape wines.', 'src': [t12g87.EU_GERS]},
+    'grapes': {'text': 'Broad Gascon and French variety list authorised across Gers without fixed main varieties.', 'src': [t12g87.EU_GERS]},
+    'levels': {'text': 'Gers IGP (EU PGI-FR-A1221): rouge, rosé, blanc, mousseux de qualité and vin de raisins surmûris.', 'src': [t12g87.EU_GERS]},
+    'area': {'text': 'Gers department in Gascony, Occitanie, southwestern France.', 'src': [t12g87.EU_GERS]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Gers'), 'age': NO_AGE9('Gers'),
+    'food': NA('Not available: the checked EU eAmbrosia Gers specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-cotes-de-gascogne', 'why': 'Overlapping Gascon IGP'}, {'id': 'fr-saint-mont', 'why': 'Overlapping western Gers AOC'}, {'id': 'fr-madiran', 'why': 'Neighbouring southwestern red AOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-gres-de-montpellier'] = {
+    'beginner': {'taste': 'Warm Languedoc still wines from limestone-pebble hills around Montpellier.', 'style': 'Languedoc still-wine AOC in Hérault around Montpellier.', 'grape': 'Syrah, Grenache, Mourvèdre', 'food': 'Roast lamb, grilled sausages, aged cheese'},
+    'say': [{'text': 'Grés de Montpellier', 'na': 'The checked EU eAmbrosia Grés de Montpellier record gives no pronunciation guide.', 'src': [t12g87.EU_GMON]}],
+    'taste': {'text': 'Mediterranean Languedoc still wines from the Montpellier hills; detailed sensory text is not loaded from an EU single document yet.', 'general': True, 'src': [t12g87.EU_GMON]},
+    'style': {'text': 'Languedoc still-wine AOC around Montpellier in Hérault, listed as an applied EU PDO.', 'src': [t12g87.EU_GMON]},
+    'grapes': {'text': 'Detailed permitted grape list not yet loaded from an EU eAmbrosia single document.', 'src': [t12g87.EU_GMON]},
+    'levels': {'text': 'Grés de Montpellier AOC (EU PDO-FR-03288, status: applied).', 'src': [t12g87.EU_GMON]},
+    'area': {'text': 'Hillsides around Montpellier in eastern Hérault, Occitanie, southern France.', 'src': [t12g87.EU_GMON]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Grés de Montpellier'), 'age': NO_AGE9('Grés de Montpellier'),
+    'food': NA('Not available: no EU eAmbrosia single document is loaded for Grés de Montpellier yet.'), 'foods': ['meat', 'poultry', 'cheese'],
+    'try': [{'id': 'fr-pic-saint-loup', 'why': 'Neighbouring northern Montpellier AOC'}, {'id': 'fr-languedoc', 'why': 'Overlapping regional Languedoc AOC'}, {'id': 'fr-pays-d-herault', 'why': 'Overlapping Hérault departmental IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-haute-marne'] = {
+    'beginner': {'taste': 'Cool-climate northeastern whites, light reds, crisp rosés and sparkling wines.', 'style': 'Departmental Haute-Marne IGP covering still and quality sparkling wines.', 'grape': 'Pinot Noir, Chardonnay, Auxerrois', 'food': 'River fish, roast poultry, soft cheese'},
+    'say': [{'text': 'Haute-Marne', 'na': 'The checked EU eAmbrosia Haute-Marne specification gives no pronunciation guide.', 'src': [t12g87.EU_HMAR]}],
+    'taste': {'text': 'Brisk cool-climate northeastern French whites, fresh rosés, light reds and quality sparkling wines.', 'general': True, 'src': [t12g87.EU_HMAR]},
+    'style': {'text': 'Departmental Haute-Marne IGP covering still red, rosé and white wines plus quality sparkling wines.', 'src': [t12g87.EU_HMAR]},
+    'grapes': {'text': '18 listed cool-climate varieties plus Gamaret, with the early-ripening Pinot family noted for local conditions.', 'src': [t12g87.EU_HMAR]},
+    'levels': {'text': 'Haute-Marne IGP (EU PGI-FR-A1150): rouge, rosé, blanc and mousseux de qualité.', 'src': [t12g87.EU_HMAR]},
+    'area': {'text': 'Haute-Marne department in southern Grand Est, northeastern France.', 'src': [t12g87.EU_HMAR]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Haute-Marne'), 'age': NO_AGE9('Haute-Marne'),
+    'food': NA('Not available: the checked EU eAmbrosia Haute-Marne specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-coteaux-de-coiffy', 'why': 'Overlapping southern Haute-Marne IGP'}, {'id': 'fr-champagne', 'why': 'Neighbouring northeastern sparkling AOC'}, {'id': 'fr-chablis', 'why': 'Neighbouring northern Burgundy white AOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-haute-vallee-de-l-aude'] = {
+    'beginner': {'taste': 'Fresh upper-valley whites, crisp rosés, pale gris and medium-bodied reds.', 'style': 'Cooler upper-Aude IGP covering still red, rosé, gris and white wines.', 'grape': 'Chardonnay, Pinot Noir, Chenin', 'food': 'Roast chicken, trout, sheep cheese'},
+    'say': [{'text': "Haute Vallée de l'Aude", 'na': "The checked EU eAmbrosia Haute Vallée de l'Aude specification gives no pronunciation guide.", 'src': [t12g87.EU_HAUD]}],
+    'taste': {'text': 'Crisp upland Aude whites, pale gris, fresh rosés and bright cooler-climate southern reds.', 'general': True, 'src': [t12g87.EU_HAUD]},
+    'style': {'text': 'Upper Aude valley IGP covering still red, rosé, gris and white wines.', 'src': [t12g87.EU_HAUD]},
+    'grapes': {'text': 'Chardonnay, Chenin, Sauvignon, Viognier, Pinot Noir, Pinot Gris, Pinot Blanc, Meunier, Merlot, Cabernet Sauvignon, Cabernet Franc, Syrah and Cot.', 'src': [t12g87.EU_HAUD]},
+    'levels': {'text': "Haute Vallée de l'Aude IGP (EU PGI-FR-A1126): rouge, rosé, gris and blanc.", 'src': [t12g87.EU_HAUD]},
+    'area': {'text': 'Upper Aude river valley around Limoux in southwestern Aude, Occitanie, France.', 'src': [t12g87.EU_HAUD]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9("Haute Vallée de l'Aude"), 'age': NO_AGE9("Haute Vallée de l'Aude"),
+    'food': NA("Not available: the checked EU eAmbrosia Haute Vallée de l'Aude specification names no specific dish pairings."), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-limoux', 'why': 'Overlapping upper-Aude AOC'}, {'id': 'fr-le-pays-cathare', 'why': 'Overlapping Aude and Ariège IGP'}, {'id': 'fr-pays-d-oc', 'why': 'Overlapping regional Languedoc IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-haute-vallee-de-l-orb'] = {
+    'beginner': {'taste': 'Foothill Languedoc reds, fresh rosés, dry whites, sparkling and late-harvest wines.', 'style': 'Upper Orb valley IGP in inland Hérault.', 'grape': 'Syrah, Grenache, Chardonnay', 'food': 'Grilled pork, herb chicken, goat cheese'},
+    'say': [{'text': "Haute Vallée de l'Orb", 'na': "The checked EU eAmbrosia Haute Vallée de l'Orb specification gives no pronunciation guide.", 'src': [t12g87.EU_HORB]}],
+    'taste': {'text': 'Fresh inland Hérault reds, crisp rosés, dry whites, quality sparkling and overripe-grape wines.', 'general': True, 'src': [t12g87.EU_HORB]},
+    'style': {'text': 'Inland Hérault IGP in the upper Orb valley covering still, quality sparkling and overripe-grape wines.', 'src': [t12g87.EU_HORB]},
+    'grapes': {'text': 'List of about 30 permitted Languedoc and international varieties without style-specific grape rules.', 'src': [t12g87.EU_HORB]},
+    'levels': {'text': "Haute Vallée de l'Orb IGP (EU PGI-FR-A1163): rouge, rosé, blanc, mousseux de qualité and vin de raisins surmûris.", 'src': [t12g87.EU_HORB]},
+    'area': {'text': 'Upper Orb river valley in northern Hérault, Occitanie, southern France.', 'src': [t12g87.EU_HORB]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9("Haute Vallée de l'Orb"), 'age': NO_AGE9("Haute Vallée de l'Orb"),
+    'food': NA("Not available: the checked EU eAmbrosia Haute Vallée de l'Orb specification names no specific dish pairings."), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-faugeres', 'why': 'Neighbouring schist-slope Hérault AOC'}, {'id': 'fr-saint-chinian', 'why': 'Neighbouring western Hérault AOC'}, {'id': 'fr-pays-d-herault', 'why': 'Overlapping Hérault departmental IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-haute-vienne'] = {
+    'beginner': {'taste': 'Light Gamay reds, crisp Gamay and Pinot Noir rosés and fresh dry whites.', 'style': 'Limousin departmental IGP covering still red, rosé and white wines.', 'grape': 'Gamay, Pinot Noir', 'food': 'Roast poultry, charcuterie, goat cheese'},
+    'say': [{'text': 'Haute-Vienne', 'na': 'The checked EU eAmbrosia Haute-Vienne specification gives no pronunciation guide.', 'src': [t12g87.EU_HVIE]}],
+    'taste': {'text': 'Light, bright Limousin reds based mainly on Gamay, fresh Gamay and Pinot Noir rosés and crisp dry whites.', 'general': True, 'src': [t12g87.EU_HVIE]},
+    'style': {'text': 'Departmental Haute-Vienne IGP covering still red, rosé and white wines.', 'src': [t12g87.EU_HVIE]},
+    'grapes': {'text': 'Broad permitted list; wine descriptions note mainly Gamay for reds and Gamay with Pinot Noir for rosés.', 'src': [t12g87.EU_HVIE]},
+    'levels': {'text': 'Haute-Vienne IGP (EU PGI-FR-A1157): rouge, rosé and blanc.', 'src': [t12g87.EU_HVIE]},
+    'area': {'text': 'Haute-Vienne department around Limoges in Nouvelle-Aquitaine, west-central France.', 'src': [t12g87.EU_HVIE]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Haute-Vienne'), 'age': NO_AGE9('Haute-Vienne'),
+    'food': NA('Not available: the checked EU eAmbrosia Haute-Vienne specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-correze', 'why': 'Neighbouring Limousin AOC'}, {'id': 'fr-haut-poitou', 'why': 'Neighbouring west-central French AOC'}, {'id': 'fr-touraine', 'why': 'Northern Loire-basin comparison'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-hautes-alpes'] = {
+    'beginner': {'taste': 'Crisp Alpine whites, fresh Syrah and Cinsault rosés, bright reds and sparkling wines.', 'style': 'Mountain Hautes-Alpes IGP covering still and quality sparkling wines.', 'grape': 'Syrah, Cinsault, Chardonnay', 'food': 'Mountain cheese, trout, roast lamb'},
+    'say': [{'text': 'Hautes-Alpes', 'na': 'The checked EU eAmbrosia Hautes-Alpes specification gives no pronunciation guide.', 'src': [t12g87.EU_HALP]}],
+    'taste': {'text': 'Fresh high-altitude Alpine whites, crisp Syrah and Cinsault rosés, bright reds and quality sparkling wines.', 'general': True, 'src': [t12g87.EU_HALP]},
+    'style': {'text': 'Departmental Hautes-Alpes IGP covering still red, rosé and white wines plus quality sparkling wines.', 'src': [t12g87.EU_HALP]},
+    'grapes': {'text': 'Broad permitted list; specification notes a rosé trend towards Syrah and Cinsault.', 'src': [t12g87.EU_HALP]},
+    'levels': {'text': 'Hautes-Alpes IGP (EU PGI-FR-A1208): rouge, rosé, blanc and mousseux de qualité.', 'src': [t12g87.EU_HALP]},
+    'area': {'text': 'Hautes-Alpes department in the southern French Alps, Provence-Alpes-Côte d’Azur, France.', 'src': [t12g87.EU_HALP]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Hautes-Alpes'), 'age': NO_AGE9('Hautes-Alpes'),
+    'food': NA('Not available: the checked EU eAmbrosia Hautes-Alpes specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-clairette-de-die', 'why': 'Neighbouring pre-Alpine sparkling AOC'}, {'id': 'fr-vin-de-savoie', 'why': 'Northern Alpine comparison AOC'}, {'id': 'fr-drome', 'why': 'Neighbouring pre-Alpine departmental IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-ile-de-beaute'] = {
+    'beginner': {'taste': 'Crisp Corsican rosés, aromatic Vermentino whites and sun-ripened island reds.', 'style': 'Island-wide Corsican IGP for still red, rosé and white wines.', 'grape': 'Nielluccio, Sciaccarello, Vermentino', 'food': 'Grilled sea bream, charcuterie, sheep cheese'},
+    'say': [{'text': 'Île de Beauté', 'na': 'The checked EU eAmbrosia Île de Beauté specification gives no pronunciation guide.', 'src': [t12g87.EU_IBEA]}],
+    'taste': {'text': 'Fresh Corsican rosés, aromatic Vermentino and Chardonnay whites, and Mediterranean reds from local and international grapes.', 'general': True, 'src': [t12g87.EU_IBEA]},
+    'style': {'text': 'Island-wide Corsican IGP covering still red, rosé and white wines.', 'src': [t12g87.EU_IBEA]},
+    'grapes': {'text': 'Long permitted list; descriptions cite Nielluccio, Sciaccarello, Merlot, Cabernet Sauvignon, Grenache and Pinot Noir for reds, and Vermentino, Chardonnay and Chenin Blanc for whites.', 'src': [t12g87.EU_IBEA]},
+    'levels': {'text': 'Île de Beauté IGP (EU PGI-FR-A1166): rouge, rosé and blanc.', 'src': [t12g87.EU_IBEA]},
+    'area': {'text': 'Haute-Corse and Corse-du-Sud departments across the island of Corsica, France.', 'src': [t12g87.EU_IBEA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Île de Beauté'), 'age': NO_AGE9('Île de Beauté'),
+    'food': NA('Not available: the checked EU eAmbrosia Île de Beauté specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-corse', 'why': 'Overlapping island-wide Corsican AOC'}, {'id': 'fr-patrimonio', 'why': 'Northern Corsican limestone AOC'}, {'id': 'fr-ajaccio', 'why': 'Western Corsican granite AOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-ile-de-france'] = {
+    'beginner': {'taste': 'Cool-climate Paris-basin wines from small revived vineyards around Paris.', 'style': 'Regional Île-de-France IGP registered at EU level in 2021.', 'grape': 'Chardonnay, Pinot Noir, Sauvignon Blanc', 'food': 'Soft cheese, roast poultry, river fish'},
+    'say': [{'text': 'Île-de-France', 'na': 'The checked EU eAmbrosia Île-de-France record gives no pronunciation guide.', 'src': [t12g87.EU_IFRA]}],
+    'taste': {'text': 'Cool-climate Paris-basin wines; detailed sensory text is not loaded from an EU single document yet.', 'general': True, 'src': [t12g87.EU_IFRA]},
+    'style': {'text': 'Regional Île-de-France IGP covering vineyards across the Paris basin.', 'src': [t12g87.EU_IFRA]},
+    'grapes': {'text': 'Detailed permitted grape list not yet loaded from an EU eAmbrosia single document.', 'src': [t12g87.EU_IFRA]},
+    'levels': {'text': 'Île-de-France IGP (EU PGI-FR-02624, EU-protected 2021).', 'src': [t12g87.EU_IFRA]},
+    'area': {'text': 'Île-de-France region surrounding Paris in north-central France.', 'src': [t12g87.EU_IFRA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Île-de-France'), 'age': NO_AGE9('Île-de-France'),
+    'food': NA('Not available: no EU eAmbrosia single document is loaded for Île-de-France yet.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'fr-champagne', 'why': 'Eastern neighbouring AOC'}, {'id': 'fr-chablis', 'why': 'Southeastern northern-Burgundy AOC'}, {'id': 'fr-sancerre', 'why': 'Southern Loire-basin comparison'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-isere'] = {
+    'beginner': {'taste': 'Crisp Alpine whites, sweet white liquoreux, fresh rosés and bright mountain reds.', 'style': 'Departmental Isère IGP covering dry white, sweet white, red and rosé wines.', 'grape': 'Jacquère, Persan, Verdesse', 'food': 'Alpine cheese, freshwater fish, roast poultry'},
+    'say': [{'text': 'Isère', 'na': 'The checked EU eAmbrosia Isère specification gives no pronunciation guide.', 'src': [t12g87.EU_ISER]}],
+    'taste': {'text': 'Crisp Alpine whites, sweet liquoreux whites, fresh rosés and brisk mountain reds from local and French varieties.', 'general': True, 'src': [t12g87.EU_ISER]},
+    'style': {'text': 'Departmental Isère IGP covering still dry white, sweet white (liquoreux), red and rosé wines.', 'src': [t12g87.EU_ISER]},
+    'grapes': {'text': 'Local Alpine varieties including Persan, Jacquère, Joubertin, Servanin, Etraire de la Dui and Verdesse alongside Chardonnay, Gamay, Syrah, Pinot Noir and Mondeuse.', 'src': [t12g87.EU_ISER]},
+    'levels': {'text': 'Isère IGP (EU PGI-FR-A1153): blanc, blanc liquoreux, rouge and rosé.', 'src': [t12g87.EU_ISER]},
+    'area': {'text': 'Isère department around Grenoble and the Grésivaudan valley in Auvergne-Rhône-Alpes, eastern France.', 'src': [t12g87.EU_ISER]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Isère'), 'age': NO_AGE9('Isère'),
+    'food': NA('Not available: the checked EU eAmbrosia Isère specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-vin-de-savoie', 'why': 'Neighbouring Alpine AOC'}, {'id': 'fr-drome', 'why': 'Southern neighbouring departmental IGP'}, {'id': 'fr-hautes-alpes', 'why': 'Southeastern Alpine departmental IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-la-clape'] = {
+    'beginner': {'taste': 'Warm coastal Languedoc reds and saline Mediterranean whites from limestone hills.', 'style': 'Coastal Aude still-wine AOC on the La Clape limestone massif.', 'grape': 'Syrah, Grenache, Bourboulenc', 'food': 'Grilled sea bass, roast lamb, Mediterranean herbs'},
+    'say': [{'text': 'La Clape', 'na': 'The checked EU eAmbrosia La Clape record gives no pronunciation guide.', 'src': [t12g87.EU_CLAP]}],
+    'taste': {'text': 'Sun-warmed coastal Languedoc reds and crisp Mediterranean whites; detailed sensory text is not loaded from an EU single document yet.', 'general': True, 'src': [t12g87.EU_CLAP]},
+    'style': {'text': 'Coastal Languedoc still-wine AOC/PDO on the La Clape limestone massif near Narbonne.', 'src': [t12g87.EU_CLAP]},
+    'grapes': {'text': 'Permitted PDO varieties include Bourboulenc, Grenache, Grenache Blanc, Syrah, Mourvèdre, Carignan, Cinsaut, Clairette, Marsanne, Roussanne, Piquepoul Blanc, Vermentino, Viognier, Macabeu and Terret Blanc.', 'src': [t12g87.EU_CLAP]},
+    'levels': {'text': 'La Clape AOC/PDO (EU PDO-FR-02113, EU-protected 2017): still wines.', 'src': [t12g87.EU_CLAP]},
+    'area': {'text': 'La Clape coastal limestone massif between Narbonne and the Mediterranean in Aude, Occitanie, France.', 'src': [t12g87.EU_CLAP]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('La Clape'), 'age': NO_AGE9('La Clape'),
+    'food': NA('Not available: no EU eAmbrosia single document is loaded for La Clape yet.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-corbieres', 'why': 'Neighbouring inland Aude AOC'}, {'id': 'fr-fitou', 'why': 'Southern coastal Aude red AOC'}, {'id': 'fr-languedoc', 'why': 'Overlapping regional Languedoc AOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists. Five verified producers from AOC La Clape are shown in Expert mode.'},
+}
+
+C['fr-landes'] = {
+    'beginner': {'taste': 'Fresh Atlantic whites, crisp rosés, supple reds, sparkling and late-harvest whites.', 'style': 'Departmental Landes IGP covering still, sparkling, overripe white and primeur wines.', 'grape': 'Colombard, Sauvignon Blanc, Cabernet Franc', 'food': 'Duck breast, oysters, grilled sardines'},
+    'say': [{'text': 'Landes', 'na': 'The checked EU eAmbrosia Landes specification gives no pronunciation guide.', 'src': [t12g87.EU_LAND]}],
+    'taste': {'text': 'Crisp Atlantic southwestern whites, fresh rosés (sometimes off-dry), supple reds, quality sparkling and late-harvest white wines.', 'general': True, 'src': [t12g87.EU_LAND]},
+    'style': {'text': 'Departmental Landes IGP covering still red, rosé and white wines, quality sparkling, white overripe-grape and primeur wines.', 'src': [t12g87.EU_LAND]},
+    'grapes': {'text': 'Long list of around 70 permitted southwestern and French varieties without fixed main grapes.', 'src': [t12g87.EU_LAND]},
+    'levels': {'text': 'Landes IGP (EU PGI-FR-A1219): rouge, rosé, blanc, mousseux de qualité, vin de raisins surmûris blanc and primeur.', 'src': [t12g87.EU_LAND]},
+    'area': {'text': 'Landes department along the Atlantic coast of Nouvelle-Aquitaine, southwestern France.', 'src': [t12g87.EU_LAND]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Landes'), 'age': NO_AGE9('Landes'),
+    'food': NA('Not available: the checked EU eAmbrosia Landes specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-tursan', 'why': 'Overlapping southeastern Landes AOC'}, {'id': 'fr-cotes-de-gascogne', 'why': 'Neighbouring Gascon IGP'}, {'id': 'fr-jurancon', 'why': 'Southern Pyrenean white AOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-laudun'] = {
+    'beginner': {'taste': 'Southern Rhône right-bank still reds and whites from Gard.', 'style': 'Southern Rhône still-wine AOC in Gard.', 'grape': 'Grenache, Syrah, Clairette', 'food': 'Roast lamb, ratatouille, aged cheese'},
+    'say': [{'text': 'Laudun', 'na': 'The checked EU eAmbrosia Laudun record gives no pronunciation guide.', 'src': [t12g87.EU_LAUD]}],
+    'taste': {'text': 'Southern Rhône right-bank still wines from Gard; detailed sensory text is not loaded from an EU single document yet.', 'general': True, 'src': [t12g87.EU_LAUD]},
+    'style': {'text': 'Southern Rhône still-wine AOC on the right bank in Gard, listed as an applied EU PDO.', 'src': [t12g87.EU_LAUD]},
+    'grapes': {'text': 'Detailed permitted grape list not yet loaded from an EU eAmbrosia single document.', 'src': [t12g87.EU_LAUD]},
+    'levels': {'text': 'Laudun AOC (EU PDO-FR-03408, status: applied).', 'src': [t12g87.EU_LAUD]},
+    'area': {'text': 'Laudun-l’Ardoise area on the right bank of the Rhône in Gard, Occitanie, southern France.', 'src': [t12g87.EU_LAUD]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Laudun'), 'age': NO_AGE9('Laudun'),
+    'food': NA('Not available: no EU eAmbrosia single document is loaded for Laudun yet.'), 'foods': ['poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-lirac', 'why': 'Adjacent right-bank Rhône AOC'}, {'id': 'fr-tavel', 'why': 'Nearby right-bank Rhône rosé AOC'}, {'id': 'fr-chateauneuf-du-pape', 'why': 'Left-bank southern Rhône AOC across the river'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-lavilledieu'] = {
+    'beginner': {'taste': 'Dry, berry-driven southwestern blended reds and crisp dry rosés.', 'style': 'Tarn-et-Garonne IGP exclusively for blended dry still reds and rosés.', 'grape': 'Négrette, Syrah, Tannat', 'food': 'Grilled duck, sausages, hard sheep cheese'},
+    'say': [{'text': 'Lavilledieu', 'na': 'The checked EU eAmbrosia Lavilledieu specification gives no pronunciation guide.', 'src': [t12g87.EU_LAVI]}],
+    'taste': {'text': 'Dry southwestern blended reds and fresh dry rosés combining at least four of five core red varieties.', 'general': True, 'src': [t12g87.EU_LAVI]},
+    'style': {'text': 'Small Tarn-et-Garonne IGP strictly for dry still red and rosé blends (minimum four main varieties).', 'src': [t12g87.EU_LAVI]},
+    'grapes': {'text': 'Main varieties: Cabernet Franc, Gamay, Négrette, Syrah and Tannat (at least four in every wine); Fer and Milgranet accessory.', 'src': [t12g87.EU_LAVI]},
+    'levels': {'text': 'Lavilledieu IGP (EU PGI-FR-A1136): dry still rouge and rosé.', 'src': [t12g87.EU_LAVI]},
+    'area': {'text': 'Lavilledieu terraces between Montauban and Castelsarrasin in Tarn-et-Garonne, Occitanie, France.', 'src': [t12g87.EU_LAVI]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Lavilledieu'), 'age': NO_AGE9('Lavilledieu'),
+    'food': NA('Not available: the checked EU eAmbrosia Lavilledieu specification names no specific dish pairings.'), 'foods': ['poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-fronton', 'why': 'Neighbouring Négrette-led southwestern AOC'}, {'id': 'fr-gaillac', 'why': 'Eastern neighbouring Tarn AOC'}, {'id': 'fr-cahors', 'why': 'Northern neighbouring Lot red AOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-le-pays-cathare'] = {
+    'beginner': {'taste': 'Blended southern French reds, fresh rosés, dry whites and early primeur wines.', 'style': 'Aude and Ariège IGP requiring at least two varieties per wine.', 'grape': 'Syrah, Grenache, Chardonnay', 'food': 'Cassoulet, roast poultry, grilled vegetables'},
+    'say': [{'text': 'Le Pays Cathare', 'na': 'The checked EU eAmbrosia Le Pays Cathare specification gives no pronunciation guide.', 'src': [t12g87.EU_PCAT]}],
+    'taste': {'text': 'Sun-warmed southern French blended reds, crisp rosés, dry whites and early-release primeur wines.', 'general': True, 'src': [t12g87.EU_PCAT]},
+    'style': {'text': 'Aude and Ariège IGP covering blended still red, rosé and white wines (minimum two varieties) plus primeur.', 'src': [t12g87.EU_PCAT]},
+    'grapes': {'text': 'List of permitted Languedoc and Pyrenean-foothill varieties without fixed main grapes; blends require at least two varieties.', 'src': [t12g87.EU_PCAT]},
+    'levels': {'text': 'Le Pays Cathare IGP (EU PGI-FR-A1374): rouge, rosé, blanc and primeur.', 'src': [t12g87.EU_PCAT]},
+    'area': {'text': 'Aude and Ariège departments in southern Occitanie, France.', 'src': [t12g87.EU_PCAT]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Le Pays Cathare'), 'age': NO_AGE9('Le Pays Cathare'),
+    'food': NA('Not available: the checked EU eAmbrosia Le Pays Cathare specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-corbieres', 'why': 'Overlapping Aude AOC'}, {'id': 'fr-limoux', 'why': 'Overlapping western Aude AOC'}, {'id': 'fr-haute-vallee-de-l-aude', 'why': 'Overlapping upper-Aude IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-lorraine'] = {
+    'beginner': {'taste': 'Cool-climate northeastern French wines from Lorraine.', 'style': 'Regional Lorraine IGP registered at EU level in 2024.', 'grape': 'Auxerrois, Pinot Noir, Gamay', 'food': 'Quiche lorraine, river fish, soft cheese'},
+    'say': [{'text': 'Lorraine', 'na': 'The checked EU eAmbrosia Lorraine record gives no pronunciation guide.', 'src': [t12g87.EU_LORR]}],
+    'taste': {'text': 'Cool-climate northeastern French wines from Lorraine; detailed sensory text is not loaded from an EU single document yet.', 'general': True, 'src': [t12g87.EU_LORR]},
+    'style': {'text': 'Regional Lorraine IGP in Grand Est registered at EU level in 2024.', 'src': [t12g87.EU_LORR]},
+    'grapes': {'text': 'Detailed permitted grape list not yet loaded from an EU eAmbrosia single document.', 'src': [t12g87.EU_LORR]},
+    'levels': {'text': 'Lorraine IGP (EU PGI-FR-02815, EU-protected 2024).', 'src': [t12g87.EU_LORR]},
+    'area': {'text': 'Historic Lorraine departments in Grand Est, northeastern France.', 'src': [t12g87.EU_LORR]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Lorraine'), 'age': NO_AGE9('Lorraine'),
+    'food': NA('Not available: no EU eAmbrosia single document is loaded for Lorraine yet.'), 'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'fr-cotes-de-toul', 'why': 'Overlapping Lorraine AOC'}, {'id': 'fr-moselle', 'why': 'Overlapping northeastern Lorraine AOC'}, {'id': 'fr-cotes-de-meuse', 'why': 'Overlapping western Lorraine IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-maures'] = {
+    'beginner': {'taste': 'Pale Provençal rosés, fresh Vermentino whites, supple reds and sparkling wines.', 'style': 'Var IGP around the Massif des Maures led by Provençal rosé.', 'grape': 'Vermentino, Grenache, Cinsault', 'food': 'Grilled fish, ratatouille, herb chicken'},
+    'say': [{'text': 'Maures', 'na': 'The checked EU eAmbrosia Maures specification gives no pronunciation guide.', 'src': [t12g87.EU_MAUR]}],
+    'taste': {'text': 'Pale, dry Provençal rosés, aromatic Vermentino-led whites, supple reds, quality sparkling and primeur wines.', 'general': True, 'src': [t12g87.EU_MAUR]},
+    'style': {'text': 'Var Provençal IGP covering rosé (signature style), red, white, quality sparkling and primeur wines.', 'src': [t12g87.EU_MAUR]},
+    'grapes': {'text': 'Long list of permitted Provençal and French varieties; specification highlights Vermentino (Rolle) for whites.', 'src': [t12g87.EU_MAUR]},
+    'levels': {'text': 'Maures IGP (EU PGI-FR-A1152): rosé, rouge, blanc, mousseux de qualité and primeur.', 'src': [t12g87.EU_MAUR]},
+    'area': {'text': 'Massif des Maures and surrounding hills in Var, Provence-Alpes-Côte d’Azur, southeastern France.', 'src': [t12g87.EU_MAUR]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Maures'), 'age': NO_AGE9('Maures'),
+    'food': NA('Not available: the checked EU eAmbrosia Maures specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-cotes-de-provence', 'why': 'Overlapping Provençal AOC'}, {'id': 'fr-coteaux-varois-en-provence', 'why': 'Neighbouring inland Var AOC'}, {'id': 'fr-mont-caume', 'why': 'Western coastal Var IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-mediterranee'] = {
+    'beginner': {'taste': 'Crisp Mediterranean rosés, dry whites, easy-drinking reds and sparkling wines.', 'style': 'Broad southeastern French regional IGP for still and sparkling wines.', 'grape': 'Grenache, Syrah, Vermentino', 'food': 'Grilled seafood, salads, roast chicken'},
+    'say': [{'text': 'Méditerranée', 'na': 'The checked EU eAmbrosia Méditerranée specification gives no pronunciation guide.', 'src': [t12g87.EU_MEDI]}],
+    'taste': {'text': 'Fresh southern French rosés, dry Mediterranean whites, supple reds and quality sparkling wines.', 'general': True, 'src': [t12g87.EU_MEDI]},
+    'style': {'text': 'Broad southeastern French IGP covering still and quality sparkling red, rosé and white wines.', 'src': [t12g87.EU_MEDI]},
+    'grapes': {'text': 'Long list of permitted Mediterranean, Rhône and international varieties without fixed main grapes.', 'src': [t12g87.EU_MEDI]},
+    'levels': {'text': 'Méditerranée IGP (EU PGI-FR-A1154): still and quality sparkling rouge, rosé and blanc.', 'src': [t12g87.EU_MEDI]},
+    'area': {'text': 'Southeastern Mediterranean departments of France spanning Provence, southern Rhône fringe and Corsica.', 'src': [t12g87.EU_MEDI]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Méditerranée'), 'age': NO_AGE9('Méditerranée'),
+    'food': NA('Not available: the checked EU eAmbrosia Méditerranée specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-cotes-de-provence', 'why': 'Overlapping Provençal AOC'}, {'id': 'fr-ile-de-beaute', 'why': 'Overlapping Corsican IGP'}, {'id': 'fr-pays-des-bouches-du-rhone', 'why': 'Overlapping Bouches-du-Rhône IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-mont-caume'] = {
+    'beginner': {'taste': 'Coastal Provençal rosés, crisp whites, warm reds and rosé-led sparkling wines.', 'style': 'Western Var coastal IGP around Toulon for still and sparkling wines.', 'grape': 'Mourvèdre, Grenache, Clairette', 'food': 'Bouillabaisse, grilled sea bream, lamb'},
+    'say': [{'text': 'Mont Caume', 'na': 'The checked EU eAmbrosia Mont Caume specification gives no pronunciation guide.', 'src': [t12g87.EU_MCAU]}],
+    'taste': {'text': 'Coastal Provençal reds, pale rosés, dry whites and quality sparkling wines (mostly from rosé base wine).', 'general': True, 'src': [t12g87.EU_MCAU]},
+    'style': {'text': 'Western Var coastal IGP covering still and quality sparkling red, rosé and white wines.', 'src': [t12g87.EU_MCAU]},
+    'grapes': {'text': 'Long list of permitted Provençal and French varieties without fixed main grapes.', 'src': [t12g87.EU_MCAU]},
+    'levels': {'text': 'Mont Caume IGP (EU PGI-FR-A1206): still and quality sparkling rouge, rosé and blanc.', 'src': [t12g87.EU_MCAU]},
+    'area': {'text': 'Limestone slopes around Mont Caume near Toulon and Bandol in western Var, Provence, France.', 'src': [t12g87.EU_MCAU]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Mont Caume'), 'age': NO_AGE9('Mont Caume'),
+    'food': NA('Not available: the checked EU eAmbrosia Mont Caume specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-bandol', 'why': 'Overlapping coastal Mourvèdre AOC'}, {'id': 'fr-cassis', 'why': 'Western coastal white-led AOC'}, {'id': 'fr-maures', 'why': 'Eastern Var IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-pays-d-herault'] = {
+    'beginner': {'taste': 'Sun-ripened Languedoc reds, pale rosés and crisp Mediterranean whites.', 'style': 'Departmental Hérault IGP where reds account for around 70% of output.', 'grape': 'Grenache, Carignan, Cinsault', 'food': 'Roast lamb, grilled seafood, goat cheese'},
+    'say': [{'text': "Pays d'Hérault", 'na': "The checked EU eAmbrosia Pays d'Hérault specification gives no pronunciation guide.", 'src': [t12g87.EU_PHER]}],
+    'taste': {'text': 'Warm Languedoc reds (about 70% of production), crisp pale rosés and dry Mediterranean whites.', 'general': True, 'src': [t12g87.EU_PHER]},
+    'style': {'text': 'Departmental Hérault IGP covering still red, rosé and white wines.', 'src': [t12g87.EU_PHER]},
+    'grapes': {'text': 'About 100 permitted varieties without fixed main grapes; traditional blends rely on Grenache, Carignan and Cinsault alongside international grapes.', 'src': [t12g87.EU_PHER]},
+    'levels': {'text': "Pays d'Hérault IGP (EU PGI-FR-A1370): rouge, rosé and blanc.", 'src': [t12g87.EU_PHER]},
+    'area': {'text': 'Hérault department between the Cévennes foothills and the Mediterranean coast, Occitanie, France.', 'src': [t12g87.EU_PHER]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9("Pays d'Hérault"), 'age': NO_AGE9("Pays d'Hérault"),
+    'food': NA("Not available: the checked EU eAmbrosia Pays d'Hérault specification names no specific dish pairings."), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-pays-d-oc', 'why': 'Overlapping regional Languedoc IGP'}, {'id': 'fr-terrasses-du-larzac', 'why': 'Overlapping inland Hérault red AOC'}, {'id': 'fr-cotes-de-thau', 'why': 'Overlapping coastal Hérault IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-pays-d-oc'] = {
+    'beginner': {'taste': 'Varietal southern French reds, crisp rosés, pale gris and aromatic whites.', 'style': 'Regional Languedoc-Roussillon IGP sold mostly as single-variety wines.', 'grape': 'Merlot, Chardonnay, Grenache', 'food': 'Roast chicken, grilled fish, Mediterranean dishes'},
+    'say': [{'text': "Pays d'Oc", 'na': "The checked EU eAmbrosia Pays d'Oc specification gives no pronunciation guide.", 'src': [t12g87.EU_PDOC]}],
+    'taste': {'text': 'Varietal-labelled southern French reds, fresh rosés, pale gris and gris de gris, crisp whites, quality sparkling and late-harvest wines.', 'general': True, 'src': [t12g87.EU_PDOC]},
+    'style': {'text': 'Regional Languedoc-Roussillon IGP (over 90% single-variety) covering still, gris, sparkling and overripe-grape wines.', 'src': [t12g87.EU_PDOC]},
+    'grapes': {'text': 'Typical single-variety leaders cited in the specification: Merlot, Cabernet Sauvignon and Pinot Noir (red); Grenache, Cinsaut and Syrah (rosé/gris); Chardonnay, Sauvignon and Viognier (white).', 'src': [t12g87.EU_PDOC]},
+    'levels': {'text': "Pays d'Oc IGP (EU PGI-FR-A1367): rouge, rosé, gris, gris de gris, blanc, mousseux de qualité and vin de raisins surmûris.", 'src': [t12g87.EU_PDOC]},
+    'area': {'text': 'Aude, Gard, Hérault, Lozère and Pyrénées-Orientales departments in Occitanie, southern France.', 'src': [t12g87.EU_PDOC]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9("Pays d'Oc"), 'age': NO_AGE9("Pays d'Oc"),
+    'food': NA("Not available: the checked EU eAmbrosia Pays d'Oc specification names no specific dish pairings."), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-languedoc', 'why': 'Overlapping regional AOC'}, {'id': 'fr-pays-d-herault', 'why': 'Overlapping Hérault departmental IGP'}, {'id': 'fr-cotes-catalanes', 'why': 'Overlapping Roussillon departmental IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-pays-de-brive'] = {
+    'beginner': {'taste': 'Fresh Corrèze whites, crisp rosés, light reds, sparkling and sweet dried-grape Vin paillé.', 'style': 'Corrèze IGP (Vins de la Corrèze) covering still, sparkling and Vin paillé wines.', 'grape': 'Cabernet Franc, Chardonnay, Sauvignon Blanc', 'food': 'Foie gras, duck, blue cheese'},
+    'say': [{'text': 'Pays de Brive', 'na': 'The checked EU eAmbrosia Pays de Brive specification gives no pronunciation guide.', 'src': [t12g87.EU_PBRI]}],
+    'taste': {'text': 'Fresh upland Corrèze reds, rosés, dry whites, sparkling wines, overripe-grape wines and sweet Vin paillé dried on racks or straw.', 'general': True, 'src': [t12g87.EU_PBRI]},
+    'style': {'text': 'Corrèze IGP (rules describe Vins de la Corrèze) covering still, sparkling, overripe-grape and dried-grape Vin paillé wines.', 'src': [t12g87.EU_PBRI]},
+    'grapes': {'text': 'Permitted southwestern and French varieties authorised for Vins de la Corrèze still, sparkling and Vin paillé styles.', 'src': [t12g87.EU_PBRI]},
+    'levels': {'text': 'Pays de Brive / Vins de la Corrèze IGP (EU PGI-FR-A1127): still, sparkling, Vin paillé and overripe-grape wines.', 'src': [t12g87.EU_PBRI]},
+    'area': {'text': 'Brive basin and Corrèze department in Nouvelle-Aquitaine, southwestern France.', 'src': [t12g87.EU_PBRI]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Pays de Brive'), 'age': NO_AGE9('Pays de Brive'),
+    'food': NA('Not available: the checked EU eAmbrosia Pays de Brive specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-correze', 'why': 'Overlapping Corrèze AOC'}, {'id': 'fr-perigord', 'why': 'Western neighbouring Dordogne IGP'}, {'id': 'fr-cotes-du-lot', 'why': 'Southern neighbouring Lot IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-pays-des-bouches-du-rhone'] = {
+    'beginner': {'taste': 'Dry Provençal rosés, warm reds, crisp whites and quality sparkling wines.', 'style': 'Bouches-du-Rhône departmental IGP covering still and sparkling wines.', 'grape': 'Grenache, Syrah, Merlot', 'food': 'Grilled sea bass, lamb, Provençal vegetables'},
+    'say': [{'text': 'Pays des Bouches-du-Rhône', 'na': 'The checked EU eAmbrosia Bouches-du-Rhône specification gives no pronunciation guide.', 'src': [t12g87.EU_PBDR]}],
+    'taste': {'text': 'Pale Provençal rosés, sun-warmed reds, fresh dry whites and traditional-method or tank-method sparkling wines.', 'general': True, 'src': [t12g87.EU_PBDR]},
+    'style': {'text': 'Departmental Bouches-du-Rhône IGP covering still and quality sparkling red, rosé and white wines.', 'src': [t12g87.EU_PBDR]},
+    'grapes': {'text': 'About 100 permitted varieties; specification highlights Merlot, Cabernet, Marselan, Syrah and Grenache for reds, plus Caladoc and Cinsaut for rosés.', 'src': [t12g87.EU_PBDR]},
+    'levels': {'text': 'Bouches-du-Rhône IGP (EU PGI-FR-A1223): still and quality sparkling rouge, rosé and blanc.', 'src': [t12g87.EU_PBDR]},
+    'area': {'text': 'Bouches-du-Rhône department around Aix-en-Provence, Marseille and the Camargue, Provence, France.', 'src': [t12g87.EU_PBDR]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Pays des Bouches-du-Rhône'), 'age': NO_AGE9('Pays des Bouches-du-Rhône'),
+    'food': NA('Not available: the checked EU eAmbrosia Bouches-du-Rhône specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-coteaux-d-aix-en-provence', 'why': 'Overlapping Provençal AOC'}, {'id': 'fr-palette', 'why': 'Small limestone Provençal AOC near Aix'}, {'id': 'fr-mediterranee', 'why': 'Overlapping regional southeastern IGP'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-perigord'] = {
+    'beginner': {'taste': 'Supple southwestern reds, crisp rosés, dry whites and oak-aged Vin de Domme reds.', 'style': 'Dordogne and Lot IGP covering still red, rosé and dry white wines.', 'grape': 'Merlot, Cabernet Franc, Sauvignon Blanc', 'food': 'Duck confit, walnut salad, goat cheese'},
+    'say': [{'text': 'Périgord', 'na': 'The checked EU eAmbrosia Périgord specification gives no pronunciation guide.', 'src': [t12g87.EU_PERI]}],
+    'taste': {'text': 'Approachable southwestern reds, crisp rosés, dry whites and structured Vin de Domme reds and rosés.', 'general': True, 'src': [t12g87.EU_PERI]},
+    'style': {'text': 'Dordogne and Lot IGP covering still red, rosé and dry white wines, including the Vin de Domme unit.', 'src': [t12g87.EU_PERI]},
+    'grapes': {'text': 'Very broad list of around 190 permitted varieties without fixed main grapes.', 'src': [t12g87.EU_PERI]},
+    'levels': {'text': 'Périgord IGP (EU PGI-FR-A1105): rouge, rosé, blanc and Vin de Domme rouge/rosé.', 'src': [t12g87.EU_PERI]},
+    'area': {'text': 'Dordogne department and adjacent communes of Lot in Nouvelle-Aquitaine and Occitanie, southwestern France.', 'src': [t12g87.EU_PERI]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Périgord'), 'age': NO_AGE9('Périgord'),
+    'food': NA('Not available: the checked EU eAmbrosia Périgord specification names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-bergerac', 'why': 'Overlapping Dordogne AOC'}, {'id': 'fr-pecharmant', 'why': 'Overlapping structured Bergerac red AOC'}, {'id': 'fr-cahors', 'why': 'Southeastern neighbouring Lot red AOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
+}
+
+C['fr-pic-saint-loup'] = {
+    'beginner': {'taste': 'Fresh, garrigue-scented Languedoc reds and dry rosés from cool foothills north of Montpellier.', 'style': 'Languedoc still-wine AOC/PDO at the foot of the Cévennes.', 'grape': 'Syrah, Grenache, Mourvèdre', 'food': 'Roast lamb, grilled herbs, aged sheep cheese'},
+    'say': [{'text': 'Pic Saint-Loup', 'na': 'The checked EU eAmbrosia Pic Saint-Loup record gives no pronunciation guide.', 'src': [t12g87.EU_PSLO]}],
+    'taste': {'text': 'Cooler-foothill Languedoc still wines north of Montpellier; detailed sensory text is not loaded from an EU single document yet.', 'general': True, 'src': [t12g87.EU_PSLO]},
+    'style': {'text': 'Languedoc still-wine AOC/PDO north of Montpellier in Hérault.', 'src': [t12g87.EU_PSLO]},
+    'grapes': {'text': 'Detailed permitted grape list not yet loaded from an EU eAmbrosia single document.', 'src': [t12g87.EU_PSLO]},
+    'levels': {'text': 'Pic Saint-Loup AOC/PDO (EU PDO-FR-02354, EU-protected 2023): still wines.', 'src': [t12g87.EU_PSLO]},
+    'area': {'text': 'Limestone slopes around Pic Saint-Loup north of Montpellier in Hérault, Occitanie, southern France.', 'src': [t12g87.EU_PSLO]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Pic Saint-Loup'), 'age': NO_AGE9('Pic Saint-Loup'),
+    'food': NA('Not available: no EU eAmbrosia single document is loaded for Pic Saint-Loup yet.'), 'foods': ['poultry', 'meat', 'cheese'],
+    'try': [{'id': 'fr-terrasses-du-larzac', 'why': 'Neighbouring northern Hérault red AOC'}, {'id': 'fr-gres-de-montpellier', 'why': 'Southern neighbouring Montpellier AOC'}, {'id': 'fr-languedoc', 'why': 'Overlapping regional Languedoc AOC'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists. Five verified producers from Syndicat de l’AOP Pic Saint Loup are shown in Expert mode.'},
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
