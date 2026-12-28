@@ -39,12 +39,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -126,5 +123,23 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Roussette de Savoie is an Alpine white-wine AOC/PDO in Savoie and Haute-Savoie dedicated to Altesse (Roussette) (EU PDO-FR-A0173, EU-protected 1976).",
+  "key_dates": [
+   {
+    "year": "1976",
+    "event": "Protected as an EU PDO on 29 March 1976 (PDO-FR-A0173)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Roussette de Savoie (PDO-FR-A0173, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
