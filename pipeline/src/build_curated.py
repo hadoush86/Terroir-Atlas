@@ -27914,6 +27914,334 @@ C['us-paulsell-valley'] = _us_ava(
     [{'id': 'us-sierra-foothills', 'why': 'Sierra Nevada foothill appellation immediately northeast'}, {'id': 'us-lodi', 'why': 'Delta-cooled Central Valley appellation to the northwest'}, {'id': 'us-madera', 'why': 'Central Valley appellation to the south'}],
 )
 
+
+import t13_us6_g102 as t13g102
+
+C['us-pine-mountain-cloverdale-peak'] = _us_ava(
+    'Pine Mountain-Cloverdale Peak', '9.220', '28 November 2011',
+    'nested within Northern Sonoma and North Coast AVAs', t13g102.ECFR_PMC,
+    'high-elevation Mayacamas mountain Cabernet Sauvignon, Merlot and Malbec',
+    'Red and white', 'Cabernet Sauvignon, Merlot, Malbec',
+    'Concentrated, firmly structured Cabernet Sauvignon, Merlot and Malbec with bright mountain acidity grown above the fog line at 1,600–3,000 feet.',
+    'High-elevation Sonoma–Mendocino border mountain dry reds on rocky western Mayacamas slopes.',
+    'Plantings centre on Cabernet Sauvignon, Merlot, Malbec, Cabernet Franc and Sauvignon Blanc.',
+    'Steep western Mayacamas Mountain slopes straddling northern Sonoma and southern Mendocino counties, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-alexander-valley', 'why': 'Adjacent northern Sonoma valley floor immediately southwest'}, {'id': 'us-northern-sonoma', 'why': 'Parent Northern Sonoma appellation'}, {'id': 'us-north-coast', 'why': 'Overarching North Coast appellation'}],
+)
+
+C['us-potter-valley'] = _us_ava(
+    'Potter Valley', '9.82', '14 November 1983',
+    'nested within Mendocino and North Coast AVAs', t13g102.ECFR_PTV,
+    'high Mendocino river-valley Riesling, Sauvignon Blanc, Chardonnay and Pinot Noir',
+    'White and red', 'Riesling, Sauvignon Blanc, Pinot Noir',
+    'Crisp, aromatic Riesling, zesty Sauvignon Blanc and bright Chardonnay alongside cool-night Pinot Noir from elevated East Fork Russian River benches.',
+    'Cool-night inland Mendocino County valley dry whites and medium-bodied reds.',
+    'Plantings centre on Riesling, Sauvignon Blanc, Chardonnay, Pinot Noir and Syrah.',
+    'Sheltered upper East Fork Russian River valley in Mendocino County, northern California.',
+    ['seafood', 'poultry', 'cheese'],
+    [{'id': 'us-redwood-valley', 'why': 'Adjacent Mendocino County valley neighbour immediately west'}, {'id': 'us-mendocino', 'why': 'Parent Mendocino appellation'}, {'id': 'us-north-coast', 'why': 'Overarching North Coast appellation'}],
+)
+
+C['us-puget-sound'] = _us_ava(
+    'Puget Sound', '9.151', '4 October 1995',
+    'standalone western Washington maritime AVA', t13g102.ECFR_PGS,
+    'maritime western Washington Madeleine Angevine, Siegerrebe, Pinot Gris and Pinot Noir',
+    'White and red', 'Madeleine Angevine, Siegerrebe, Pinot Noir',
+    'Crisp, floral Madeleine Angevine, aromatic Siegerrebe and light-bodied Pinot Noir grown in cool maritime summers on glacial-till soils.',
+    'Washington’s only AVA west of the Cascades: cool-climate maritime dry and off-dry whites and light reds.',
+    'Plantings centre on Madeleine Angevine, Siegerrebe, Pinot Gris, Müller-Thurgau and Pinot Noir.',
+    'Islands and shorelines surrounding Puget Sound and the San Juan Islands, western Washington.',
+    ['seafood', 'poultry', 'cheese'],
+    [{'id': 'us-willamette-valley', 'why': 'Cool-climate Pacific Northwest Pinot Noir appellation to the south'}, {'id': 'us-columbia-gorge', 'why': 'Cascade-gap Pacific Northwest appellation to the southeast'}, {'id': 'us-columbia-valley', 'why': 'Arid eastern Washington macro-AVA across the Cascades'}],
+)
+
+C['us-ramona-valley'] = _us_ava(
+    'Ramona Valley', '9.191', '6 January 2006',
+    'nested within South Coast AVA', t13g102.ECFR_RMV,
+    'San Diego granitic-basin Syrah, Sangiovese, Zinfandel and Cabernet Sauvignon',
+    'Red and white', 'Syrah, Sangiovese, Zinfandel',
+    'Ripe, savoury Syrah, Sangiovese, Zinfandel and Cabernet Sauvignon alongside aromatic Viognier from warm granitic foothill soils with cool evenings.',
+    'Upland San Diego County granitic-basin dry reds and Mediterranean whites at 1,400–1,600 feet.',
+    'Plantings centre on Syrah, Sangiovese, Zinfandel, Cabernet Sauvignon, Merlot and Viognier.',
+    'Upland granitic basin surrounding Ramona northeast of San Diego in San Diego County, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-san-pasqual-valley', 'why': 'Adjacent San Diego County valley AVA immediately west'}, {'id': 'us-south-coast', 'why': 'Parent South Coast appellation'}, {'id': 'us-temecula-valley', 'why': 'Neighbouring Southern California AVA to the north'}],
+)
+
+C['us-rattlesnake-hills'] = _us_ava(
+    'Rattlesnake Hills', '9.193', '20 March 2006',
+    'nested within Yakima Valley and Columbia Valley AVAs', t13g102.ECFR_RSH,
+    'Yakima Valley basalt-ridge Cabernet Sauvignon, Merlot, Syrah and Riesling',
+    'Red and white', 'Cabernet Sauvignon, Syrah, Riesling',
+    'Structured Cabernet Sauvignon, supple Merlot and savoury Syrah alongside crisp Riesling and Chardonnay from frost-free elevated volcanic ridges.',
+    'Elevated northern Yakima Valley ridge sub-AVA producing dry reds and bright whites.',
+    'Plantings centre on Cabernet Sauvignon, Merlot, Syrah, Riesling, Chardonnay and Malbec.',
+    'South-facing basalt ridges along the northern side of Yakima Valley in Yakima County, Washington.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-yakima-valley', 'why': 'Parent Yakima Valley appellation'}, {'id': 'us-snipes-mountain', 'why': 'Adjacent Yakima Valley uplifted-ridge AVA immediately south'}, {'id': 'us-naches-heights', 'why': 'Volcanic plateau Washington neighbour to the northwest'}],
+)
+
+C['us-red-hill-douglas-county-oregon'] = _us_ava(
+    'Red Hill Douglas County, Oregon', '9.190', '14 November 2005',
+    'nested within Umpqua Valley and Southern Oregon AVAs', t13g102.ECFR_RHD,
+    'northern Umpqua red-basalt Jory-soil Pinot Noir',
+    'Red and white', 'Pinot Noir',
+    'Bright-fruited, earthy Pinot Noir with crisp acidity from deep iron-rich volcanic Jory soils moderated by coastal-gap air.',
+    'Single-ridge northern Umpqua Valley sub-AVA focused on cool-climate dry Pinot Noir.',
+    'Plantings centre on Pinot Noir, with minor parcels of Chardonnay and Pinot Gris.',
+    'Elevated volcanic Jory-soil ridge near Yoncalla in northern Douglas County, Oregon.',
+    ['poultry', 'meat', 'cheese'],
+    [{'id': 'us-umpqua-valley', 'why': 'Parent Umpqua Valley appellation'}, {'id': 'us-elkton-oregon', 'why': 'Cool coastal-range Umpqua neighbour immediately northwest'}, {'id': 'us-southern-oregon', 'why': 'Overarching Southern Oregon appellation'}],
+)
+
+C['us-red-hills-lake-county'] = _us_ava(
+    'Red Hills Lake County', '9.169', '10 September 2004',
+    'nested within Clear Lake and North Coast AVAs', t13g102.ECFR_RHL,
+    'volcanic obsidian-soil Lake County Cabernet Sauvignon, Syrah and Petite Sirah',
+    'Red and white', 'Cabernet Sauvignon, Syrah, Petite Sirah',
+    'Concentrated, dark-fruited Cabernet Sauvignon, Syrah, Petite Sirah and Zinfandel with firm volcanic minerality from rocky red slopes at 1,350–3,000 feet.',
+    'High-elevation volcanic hillside sub-AVA on the southwestern flank of Mount Konocti.',
+    'Plantings centre on Cabernet Sauvignon, Syrah, Petite Sirah, Zinfandel and Sauvignon Blanc.',
+    'Iron-rich volcanic hillsides south of Clear Lake on Mount Konocti’s flank in Lake County, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-clear-lake', 'why': 'Parent Clear Lake appellation'}, {'id': 'us-kelsey-bench-lake-county', 'why': 'Adjacent volcanic-bench Lake County sub-AVA immediately west'}, {'id': 'us-big-valley-district-lake-county', 'why': 'Alluvial floor Lake County sub-AVA immediately northwest'}],
+)
+
+C['us-redwood-valley'] = _us_ava(
+    'Redwood Valley', '9.153', '21 February 1997',
+    'nested within Mendocino and North Coast AVAs', t13g102.ECFR_RWV,
+    'upper Russian River gravelly-soil Zinfandel, Cabernet Sauvignon and Petite Sirah',
+    'Red and white', 'Zinfandel, Cabernet Sauvignon, Petite Sirah',
+    'Ripe, spice-driven Zinfandel, structured Cabernet Sauvignon and deep-coloured Petite Sirah with fresh evening acidity from upper Russian River gravel benches.',
+    'Warm northern Mendocino County river valley producing dry reds and crisp whites.',
+    'Plantings centre on Zinfandel, Cabernet Sauvignon, Petite Sirah, Syrah, Carignan and Chardonnay.',
+    'Headwaters valley of the Russian River north of Ukiah in Mendocino County, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-potter-valley', 'why': 'Adjacent cool Mendocino County valley neighbour immediately east'}, {'id': 'us-mendocino', 'why': 'Parent Mendocino appellation'}, {'id': 'us-north-coast', 'why': 'Overarching North Coast appellation'}],
+)
+
+C['us-river-junction'] = _us_ava(
+    'River Junction', '9.164', '9 July 2001',
+    'standalone southern San Joaquin County river-confluence AVA', t13g102.ECFR_RVJ,
+    'San Joaquin–Stanislaus confluence Chardonnay, Cabernet Sauvignon and Merlot',
+    'White and red', 'Chardonnay, Cabernet Sauvignon, Merlot',
+    'Fresh, fruit-forward Chardonnay alongside supple Cabernet Sauvignon and Merlot from sandy alluvial soils cooled slightly by river-confluence air.',
+    'Compact Central Valley river-confluence appellation in southern San Joaquin County.',
+    'Plantings centre on Chardonnay, Cabernet Sauvignon and Merlot.',
+    'Confluence of the San Joaquin and Stanislaus rivers in southern San Joaquin County, California.',
+    ['poultry', 'meat', 'cheese'],
+    [{'id': 'us-lodi', 'why': 'Major Delta-cooled San Joaquin County appellation to the north'}, {'id': 'us-paulsell-valley', 'why': 'Stanislaus County foothill appellation to the east'}, {'id': 'us-salado-creek', 'why': 'Western Stanislaus County alluvial-fan AVA to the south'}],
+)
+
+C['us-rocky-knob'] = _us_ava(
+    'Rocky Knob', '9.43', '11 February 1983',
+    'standalone southwestern Virginia Blue Ridge AVA', t13g102.ECFR_RKB,
+    'high-elevation Virginia Blue Ridge Cabernet Franc, Chardonnay and Vidal Blanc',
+    'White and red', 'Cabernet Franc, Chardonnay, Vidal Blanc',
+    'Crisp, high-acid Chardonnay and Vidal Blanc alongside savoury Cabernet Franc and Chambourcin from steep 1,600–3,500 ft Blue Ridge slopes.',
+    'High-elevation southwestern Virginia mountain appellation on metamorphic slopes.',
+    'Plantings centre on Cabernet Franc, Chardonnay, Vidal Blanc, Chambourcin and Riesling.',
+    'Steep eastern slopes of the Blue Ridge Mountains in Floyd and Patrick counties, southwestern Virginia.',
+    ['poultry', 'meat', 'cheese'],
+    [{'id': 'us-north-fork-of-roanoke', 'why': 'Adjacent southwestern Virginia mountain-valley AVA immediately north'}, {'id': 'us-appalachian-high-country', 'why': 'High-altitude Blue Ridge neighbour to the southwest'}, {'id': 'us-monticello', 'why': 'Central Virginia Piedmont appellation to the northeast'}],
+)
+
+C['us-rocky-reach'] = _us_ava(
+    'Rocky Reach', '9.287', '3 June 2022',
+    'nested within Columbia Valley AVA', t13g102.ECFR_RKR,
+    'Columbia River cobbled-terrace Cabernet Sauvignon, Syrah, Merlot and Chardonnay',
+    'Red and white', 'Cabernet Sauvignon, Syrah, Chardonnay',
+    'Structured, mineral-edged Cabernet Sauvignon, Syrah and Merlot alongside crisp Chardonnay from cobbled glacial river terraces over crystalline bedrock.',
+    'Northern Columbia Valley river-canyon sub-AVA between Wenatchee and Chelan.',
+    'Plantings centre on Cabernet Sauvignon, Syrah, Merlot, Cabernet Franc and Chardonnay.',
+    'Cobbled river terraces along the Columbia River in Chelan and Douglas counties, central Washington.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-lake-chelan', 'why': 'Adjacent glacier-fed lake AVA immediately north'}, {'id': 'us-ancient-lakes-of-columbia-valley', 'why': 'Central Washington white-focused AVA to the south'}, {'id': 'us-columbia-valley', 'why': 'Parent Columbia Valley appellation'}],
+)
+
+C['us-royal-slope'] = _us_ava(
+    'Royal Slope', '9.271', '2 October 2020',
+    'nested within Columbia Valley AVA', t13g102.ECFR_RYS,
+    'Frenchman Hills south-slope Syrah, Cabernet Sauvignon, Merlot and Riesling',
+    'Red and white', 'Syrah, Cabernet Sauvignon, Riesling',
+    'Savoury, concentrated Syrah, structured Cabernet Sauvignon and Merlot alongside crisp Riesling and Chardonnay from elevated windblown-loess slopes.',
+    'High-elevation central Washington sub-AVA on the south-facing Frenchman Hills.',
+    'Plantings centre on Syrah, Cabernet Sauvignon, Merlot, Cabernet Franc, Chardonnay and Riesling.',
+    'South-facing slopes of the Frenchman Hills across Grant and Adams counties, central Washington.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-wahluke-slope', 'why': 'Adjacent warm arid Grant County benchland AVA immediately south'}, {'id': 'us-beverly-washington', 'why': 'Adjacent wind-swept Columbia River bench AVA immediately southwest'}, {'id': 'us-columbia-valley', 'why': 'Parent Columbia Valley appellation'}],
+)
+
+C['us-saddle-rock-malibu'] = _us_ava(
+    'Saddle Rock-Malibu', '9.203', '16 August 2006',
+    'nested within Malibu Coast AVA', t13g102.ECFR_SRM,
+    'Santa Monica Mountains upland Cabernet Sauvignon, Merlot, Syrah and Chardonnay',
+    'Red and white', 'Cabernet Sauvignon, Merlot, Chardonnay',
+    'Ripe, balanced Cabernet Sauvignon, Merlot and Syrah alongside bright Chardonnay grown on upland Santa Monica Mountain benches above coastal fog.',
+    'Elevated Santa Monica Mountains sub-AVA within Malibu Coast.',
+    'Plantings centre on Cabernet Sauvignon, Merlot, Syrah, Cabernet Franc and Chardonnay.',
+    'Elevated mountain benches in the Santa Monica Mountains of western Los Angeles County, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-malibu-coast', 'why': 'Parent Malibu Coast appellation'}, {'id': 'us-malibu-newton-canyon', 'why': 'Adjacent canyon-bowl Malibu Coast sub-AVA immediately south'}, {'id': 'us-palos-verdes-peninsula', 'why': 'Coastal Los Angeles County marine-terrace AVA to the southeast'}],
+)
+
+C['us-salado-creek'] = _us_ava(
+    'Salado Creek', '9.163', '30 August 2004',
+    'standalone western Stanislaus County alluvial-fan AVA', t13g102.ECFR_SLC,
+    'western San Joaquin alluvial-fan Cabernet Sauvignon, Syrah and Zinfandel',
+    'Red and white', 'Cabernet Sauvignon, Syrah, Zinfandel',
+    'Ripe, full-bodied Cabernet Sauvignon, Syrah and Zinfandel alongside crisp Chardonnay from warm, gravelly foothill alluvial-fan soils.',
+    'Compact western Stanislaus County alluvial-fan appellation east of the Diablo Range.',
+    'Plantings centre on Cabernet Sauvignon, Syrah, Zinfandel, Merlot and Chardonnay.',
+    'Gravelly alluvial fan along Salado Creek near Patterson in western Stanislaus County, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-diablo-grande', 'why': 'Adjacent Diablo Range upland AVA immediately southwest'}, {'id': 'us-river-junction', 'why': 'San Joaquin–Stanislaus river-confluence AVA to the north'}, {'id': 'us-lodi', 'why': 'Major Delta-cooled Central Valley appellation to the north'}],
+)
+
+C['us-san-antonio-valley'] = _us_ava(
+    'San Antonio Valley', '9.194', '10 July 2006',
+    'nested within Central Coast AVA', t13g102.ECFR_SAV,
+    'southern Monterey mountain-valley Cabernet Sauvignon, Syrah and Petite Sirah',
+    'Red and white', 'Cabernet Sauvignon, Syrah, Petite Sirah',
+    'Concentrated, ripe Cabernet Sauvignon, Syrah, Petite Sirah and Zinfandel balanced by sharp night-time cooling east of the Santa Lucia Range.',
+    'Warm southern Monterey County inland valley dry red appellation.',
+    'Plantings centre on Cabernet Sauvignon, Syrah, Petite Sirah, Merlot and Zinfandel.',
+    'Sheltered mountain valley east of the Santa Lucia Range in southern Monterey County, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-hames-valley', 'why': 'Adjacent warm southern Monterey AVA immediately east'}, {'id': 'us-monterey', 'why': 'Major Monterey County appellation immediately north'}, {'id': 'us-central-coast', 'why': 'Parent Central Coast appellation'}],
+)
+
+C['us-san-benito'] = _us_ava(
+    'San Benito', '9.110', '4 November 1987',
+    'nested within Central Coast AVA (contains 3 sub-AVAs)', t13g102.ECFR_SBN,
+    'San Benito County limestone-and-valley Pinot Noir, Chardonnay, Zinfandel and Cabernet Sauvignon',
+    'Red and white', 'Pinot Noir, Chardonnay, Zinfandel',
+    'Spans mineral-edged Gabilan Mountain Pinot Noir and Chardonnay to ripe valley-floor Zinfandel and Cabernet Sauvignon moderated by Monterey Bay breezes.',
+    'Broad San Benito County appellation encompassing Cienega Valley, Lime Kiln Valley and Paicines.',
+    'Plantings span Pinot Noir, Chardonnay, Zinfandel, Cabernet Sauvignon, Merlot and Syrah.',
+    'Central valleys and Gabilan Mountain foothills of San Benito County, California.',
+    ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'us-cienega-valley', 'why': 'Nested limestone hillside sub-AVA within San Benito'}, {'id': 'us-paicines', 'why': 'Nested warm alluvial-valley sub-AVA within San Benito'}, {'id': 'us-central-coast', 'why': 'Parent Central Coast appellation'}],
+)
+
+C['us-san-bernabe'] = _us_ava(
+    'San Bernabe', '9.171', '30 August 2004',
+    'nested within Monterey and Central Coast AVAs', t13g102.ECFR_SBR,
+    'Salinas Valley windblown-sand Chardonnay, Merlot, Cabernet Sauvignon and Pinot Noir',
+    'Red and white', 'Chardonnay, Cabernet Sauvignon, Pinot Noir',
+    'Fresh-fruited Chardonnay and Pinot Noir alongside supple Merlot, Cabernet Sauvignon and Syrah from rolling windblown sandy hills in the central Salinas Valley.',
+    'Mid-Salinas Valley Monterey sub-AVA bridging cool northern fog and warm southern sun.',
+    'Plantings centre on Chardonnay, Merlot, Cabernet Sauvignon, Pinot Noir, Syrah and Riesling.',
+    'Windblown sandy hills near King City in the central-southern Salinas Valley, Monterey County, California.',
+    ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'us-monterey', 'why': 'Parent Monterey appellation'}, {'id': 'us-san-lucas', 'why': 'Adjacent warmer southern Salinas Valley sub-AVA immediately south'}, {'id': 'us-arroyo-seco', 'why': 'Cooler wind-swept Monterey sub-AVA to the northwest'}],
+)
+
+C['us-san-francisco-bay'] = _us_ava(
+    'San Francisco Bay', '9.157', '22 March 1999',
+    'nested within Central Coast AVA (contains 5 sub-AVAs)', t13g102.ECFR_SFB,
+    'Bay-cooled macro-AVA for Chardonnay, Cabernet Sauvignon, Merlot and Zinfandel',
+    'Red and white', 'Chardonnay, Cabernet Sauvignon, Zinfandel',
+    'Marine-moderated Chardonnay and Pinot Noir alongside structured East Bay and Santa Clara Valley Cabernet Sauvignon, Merlot and old-vine Zinfandel.',
+    'Eleven-county coastal bay appellation ringing southern and eastern San Francisco Bay.',
+    'Plantings span Chardonnay, Cabernet Sauvignon, Merlot, Pinot Noir, Zinfandel and Sauvignon Blanc.',
+    'Valleys and foothills surrounding southern and eastern San Francisco Bay across eleven California counties.',
+    ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'us-livermore-valley', 'why': 'Historic nested East Bay gravelly-soil sub-AVA'}, {'id': 'us-santa-clara-valley', 'why': 'Nested southern Bay coastal-valley sub-AVA'}, {'id': 'us-central-coast', 'why': 'Parent Central Coast appellation'}],
+)
+
+C['us-san-juan-creek'] = _us_ava(
+    'San Juan Creek', '9.245', '10 November 2014',
+    'nested within Paso Robles and Central Coast AVAs', t13g102.ECFR_SJC,
+    'eastern Paso Robles valley Cabernet Sauvignon, Merlot, Syrah and Petite Sirah',
+    'Red and white', 'Cabernet Sauvignon, Merlot, Syrah',
+    'Ripe, structured Cabernet Sauvignon, Merlot, Syrah and Petite Sirah shaped by warm sunny days and crisp continental nights along San Juan Creek.',
+    'Eastern Paso Robles alluvial-valley and hill sub-AVA.',
+    'Plantings centre on Cabernet Sauvignon, Merlot, Syrah, Petite Sirah and Zinfandel.',
+    'San Juan Creek alluvial valley and terraced hills in eastern Paso Robles, San Luis Obispo County, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-paso-robles', 'why': 'Parent Paso Robles appellation'}, {'id': 'us-paso-robles-highlands-district', 'why': 'Adjacent high-plain Paso Robles sub-AVA immediately south'}, {'id': 'us-paso-robles-estrella-district', 'why': 'Adjacent northern Paso Robles sub-AVA immediately northwest'}],
+)
+
+C['us-san-lucas'] = _us_ava(
+    'San Lucas', '9.56', '2 March 1987',
+    'nested within Monterey and Central Coast AVAs', t13g102.ECFR_SLU,
+    'southern Salinas Valley Cabernet Sauvignon, Merlot, Chardonnay and Sauvignon Blanc',
+    'Red and white', 'Cabernet Sauvignon, Merlot, Chardonnay',
+    'Ripe, balanced Cabernet Sauvignon and Merlot alongside fresh Chardonnay and Sauvignon Blanc from sunny southern Salinas Valley river terraces with cool nights.',
+    'Warm southern Salinas Valley sub-AVA of Monterey County.',
+    'Plantings centre on Cabernet Sauvignon, Merlot, Chardonnay, Sauvignon Blanc and Syrah.',
+    'Rolling river terraces along the southern Salinas Valley around San Lucas in Monterey County, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-monterey', 'why': 'Parent Monterey appellation'}, {'id': 'us-san-bernabe', 'why': 'Adjacent Salinas Valley sub-AVA immediately northwest'}, {'id': 'us-hames-valley', 'why': 'Warmer southern Monterey sub-AVA immediately south'}],
+)
+
+C['us-san-luis-obispo-coast'] = _us_ava(
+    'San Luis Obispo Coast', '9.282', '8 April 2022',
+    'nested within Central Coast AVA (contains Edna Valley and Arroyo Grande Valley)', t13g102.ECFR_SLO,
+    'Pacific-cooled coastal Pinot Noir, Chardonnay, Syrah and Albariño',
+    'White and red', 'Pinot Noir, Chardonnay, Albariño',
+    'Crisp, saline Chardonnay and Albariño alongside bright-acid Pinot Noir and peppery cool-climate Syrah directly exposed to Pacific marine air.',
+    'Cool Pacific-facing coastal strip and valleys of San Luis Obispo County west of the Santa Lucia crest.',
+    'Plantings centre on Pinot Noir, Chardonnay, Syrah, Albariño, Pinot Gris and Grenache.',
+    'Coastal strip and marine-facing valleys of San Luis Obispo County, California.',
+    ['seafood', 'poultry', 'cheese'],
+    [{'id': 'us-edna-valley', 'why': 'Cool coastal nested sub-AVA within San Luis Obispo Coast'}, {'id': 'us-arroyo-grande-valley', 'why': 'Nested coastal-valley sub-AVA to the south'}, {'id': 'us-central-coast', 'why': 'Parent Central Coast appellation'}],
+)
+
+C['us-san-luis-rey'] = _us_ava(
+    'San Luis Rey', '9.295', '30 September 2024',
+    'nested within South Coast AVA', t13g102.ECFR_SLR,
+    'northwestern San Diego coastal-hill Syrah, Cabernet Sauvignon, Sangiovese and Vermentino',
+    'Red and white', 'Syrah, Cabernet Sauvignon, Vermentino',
+    'Ripe yet fresh-edged Syrah, Cabernet Sauvignon, Sangiovese and Grenache alongside crisp coastal Vermentino on decomposed-granite hills.',
+    'Coastal-influenced northwestern San Diego County appellation within South Coast.',
+    'Plantings centre on Syrah, Cabernet Sauvignon, Sangiovese, Grenache, Vermentino and Albariño.',
+    'Coastal-influenced hills and valleys of northwestern San Diego County, Southern California.',
+    ['seafood', 'poultry', 'meat', 'cheese'],
+    [{'id': 'us-south-coast', 'why': 'Parent South Coast appellation'}, {'id': 'us-temecula-valley', 'why': 'Adjacent Riverside County coastal-gap AVA immediately north'}, {'id': 'us-san-pasqual-valley', 'why': 'Neighbouring San Diego County valley AVA to the southeast'}],
+)
+
+C['us-san-miguel-district'] = _us_ava(
+    'San Miguel District', '9.246', '10 November 2014',
+    'nested within Paso Robles and Central Coast AVAs', t13g102.ECFR_SMD,
+    'northwestern Paso Robles alluvial-bench Cabernet Sauvignon, Merlot and Syrah',
+    'Red and white', 'Cabernet Sauvignon, Merlot, Syrah',
+    'Generous, dark-fruited Cabernet Sauvignon, Merlot, Syrah and Petite Sirah shaped by deep Salinas–Estrella river alluvial benches and wide diurnal swings.',
+    'Warm northwestern Paso Robles sub-AVA bordering Monterey County.',
+    'Plantings centre on Cabernet Sauvignon, Merlot, Syrah, Petite Sirah and Zinfandel.',
+    'Alluvial benches along the Salinas and Estrella rivers in northwestern Paso Robles, San Luis Obispo County, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-paso-robles', 'why': 'Parent Paso Robles appellation'}, {'id': 'us-paso-robles-estrella-district', 'why': 'Adjacent northern Paso Robles sub-AVA immediately southeast'}, {'id': 'us-adelaida-district', 'why': 'Cooler calcareous mountain Paso Robles sub-AVA immediately south'}],
+)
+
+C['us-san-pasqual-valley'] = _us_ava(
+    'San Pasqual Valley', '9.25', '16 September 1981',
+    'nested within South Coast AVA', t13g102.ECFR_SPV,
+    'San Diego coastal-gap Syrah, Cabernet Sauvignon, Sangiovese and Chenin Blanc',
+    'Red and white', 'Syrah, Cabernet Sauvignon, Sangiovese',
+    'Warm-fruited Syrah, Cabernet Sauvignon, Merlot and Sangiovese alongside crisp Chenin Blanc tempered by afternoon Pacific ocean breezes.',
+    'Historic San Diego County alluvial-valley appellation east of Escondido.',
+    'Plantings centre on Syrah, Cabernet Sauvignon, Merlot, Sangiovese, Zinfandel and Chenin Blanc.',
+    'Coastal-gap alluvial valley east of Escondido in San Diego County, Southern California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-ramona-valley', 'why': 'Adjacent upland San Diego County AVA immediately east'}, {'id': 'us-san-luis-rey', 'why': 'Neighbouring northwestern San Diego County AVA immediately northwest'}, {'id': 'us-south-coast', 'why': 'Parent South Coast appellation'}],
+)
+
+C['us-san-ysidro-district'] = _us_ava(
+    'San Ysidro District', '9.130', '17 December 1990',
+    'nested within Santa Clara Valley, San Francisco Bay and Central Coast AVAs', t13g102.ECFR_SYD,
+    'southern Santa Clara foothill Cabernet Sauvignon, Merlot, Zinfandel and Chardonnay',
+    'Red and white', 'Cabernet Sauvignon, Merlot, Chardonnay',
+    'Balanced Cabernet Sauvignon, Merlot and Zinfandel alongside crisp Chardonnay moderated by afternoon winds off Monterey Bay.',
+    'Compact alluvial-foothill sub-AVA east of Gilroy in southern Santa Clara County.',
+    'Plantings centre on Cabernet Sauvignon, Merlot, Zinfandel, Syrah and Chardonnay.',
+    'Alluvial foothills east of Gilroy in southern Santa Clara County, California.',
+    ['meat', 'poultry', 'cheese'],
+    [{'id': 'us-santa-clara-valley', 'why': 'Parent Santa Clara Valley appellation'}, {'id': 'us-pacheco-pass', 'why': 'Adjacent Diablo Range wind-corridor AVA immediately southeast'}, {'id': 'us-san-francisco-bay', 'why': 'Overarching San Francisco Bay appellation'}],
+)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
