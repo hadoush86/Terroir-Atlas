@@ -29630,6 +29630,89 @@ def _fr_volnay_1er(climat, local_name):
 for _rid, _climat, _local in t13fr113.CLIMATS:
     C[_rid] = _fr_volnay_1er(_climat, _local)
 
+
+import t13_fr10_g114 as t13fr114
+
+# Parent stale fix (Pack 13): update fr-beaujolais to 5 August 2026 cahier (primeur rules, 30 commune names, expired transitionals)
+if 'fr-beaujolais' in C:
+    C['fr-beaujolais']['grapes'] = {
+        'text': (
+            'Red and rosé: Gamay N principal, with Aligoté B, Chardonnay B, Gamay de Bouze N, Gamay de Chaudenay N, '
+            'Melon B, Pinot Gris G and Pinot Noir N as accessories (Bouze and Chaudenay max 10% of planting and '
+            'blend; other accessories interplanted only, max 15% total per parcel). White: Chardonnay B only '
+            '(Aligoté transitional expired harvest 2024) (arrêté of 5 August 2026, cahier V).'
+        ),
+        'src': [t13fr114.CDC_BJ26, t13fr114.JORF_BJ26],
+    }
+    C['fr-beaujolais']['levels'] = {
+        'text': (
+            'Plain Beaujolais (88 communes), Beaujolais supérieur (red only, higher ripeness/lower yield), '
+            'Beaujolais Villages (38 northern communes), and 30 northern communes authorised to add their commune name '
+            'under Villages conditions (arrêté of 5 August 2026, BO Agri 20 August 2026). Primeur/nouveau (red and '
+            'rosé only) may accompany plain Beaujolais or Villages, not a commune name. The ten crus, such as Morgon '
+            'and Fleurie, are separate appellations.'
+        ),
+        'src': [t13fr114.CDC_BJ26, t13fr114.JORF_BJ26],
+    }
+
+
+def _fr_beaujolais_commune(commune, local_name, dept):
+    return {
+        'checked': '2026-12-28',
+        'wine': local_name,
+        'colour': 'Red, rosé and white',
+        'grape': 'Gamay, Chardonnay',
+        'say': [{'text': local_name, 'na': 'No checked official source gives a pronunciation guide for this commune designation.', 'src': [t13fr114.CDC_BJ26]}],
+        'taste': {'na': f'Not available: the checked INAO cahier des charges lists {commune} as an authorised commune-name designation without per-commune tasting notes.'},
+        'style': {
+            'text': f'Commune-of-origin designation of AOC Beaujolais (commune of {commune}, {dept}), produced under Beaujolais Villages conditions in still red, rosé and white (primeur/nouveau is not permitted with a commune name).',
+            'general': True,
+            'src': [t13fr114.CDC_BJ26, t13fr114.JORF_BJ26],
+        },
+        'grapes': {
+            'text': (
+                'Parent AOC Beaujolais rules (arrêté of 5 August 2026, cahier V): white — Chardonnay B only; red and '
+                'rosé — Gamay N principal, with Aligoté B, Chardonnay B, Gamay de Bouze N, Gamay de Chaudenay N, '
+                'Melon B, Pinot Gris G and Pinot Noir N as accessories (Bouze + Chaudenay max 10% planting and blend; '
+                'other accessories interplanted only, max 15% total per parcel).'
+            ),
+            'src': [t13fr114.CDC_BJ26, t13fr114.JORF_BJ26],
+        },
+        'levels': {
+            'text': (
+                'Commune-of-origin name within AOC Beaujolais (arrêté of 5 August 2026, BO Agri 20 August 2026; '
+                'cahier II.3, IV.1c; 30 authorised communes). Meets Villages conditions: minimums 180 g/l sugar / '
+                '10.5% natural alcohol (red), 170 g/l / 10.5% (rosé), 178 g/l / 11.0% (white); base yield 58 hl/ha '
+                'red/rosé, 66 hl/ha white (ceilings 63 / 73 hl/ha); max total alcohol after enrichment 13.0% red/rosé, '
+                '13.5% white; min density 5,000 vines/ha; irrigation prohibited; reds aged until at least 1 January '
+                'after harvest, consumer release from 15 January (ageing before sale, not a keeping claim). Primeur/'
+                'nouveau is prohibited with a commune name; label uses Beaujolais + commune name in identical '
+                'character size.'
+            ),
+            'src': [t13fr114.CDC_BJ26, t13fr114.JORF_BJ26],
+        },
+        'area': {
+            'text': f'Delimited parcels within the commune of {commune} ({dept}), one of 30 northern Beaujolais communes authorised to append their commune name to AOC Beaujolais. Per-commune soil details are not stated in the checked official specification.',
+            'src': [t13fr114.CDC_BJ26],
+        },
+        'temp': MIX_TEMP9,
+        'glass': MIX_GLASS9,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-beaujolais', 'why': 'Parent regional appellation covering plain Beaujolais, Villages and 30 commune names'},
+            {'id': 'fr-morgon', 'why': 'Neighbouring northern Beaujolais cru appellation'},
+            {'id': 'fr-brouilly', 'why': 'Southern Beaujolais cru appellation on granite slopes'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _commune, _local, _dept in t13fr114.COMMUNES:
+    C[_rid] = _fr_beaujolais_commune(_commune, _local, _dept)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
