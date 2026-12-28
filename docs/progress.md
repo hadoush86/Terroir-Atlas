@@ -10,6 +10,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 
 ## Polish pass before Tier 5 (23 Dec, from ta-v10-146)
 
+- **ta-v10-296 (Group 101 — US V 25, 2,023 curated — Thirteenth List US 200 AVAs, 5/8):** Added `t13_us5_g101.py` + 25 curated US TTB AVA pages (Mississippi Delta through Paulsell Valley). Total curated: **2,023** (passing 2,000 curated; 75 US AVAs remaining across 3 groups).
 - **ta-v10-295 (Group 100 — US IV 25, 1,998 curated — Thirteenth List US 200 AVAs, 4/8):** Added `t13_us4_g100.py` + 25 curated US TTB AVA pages (Lake Wisconsin through Mimbres Valley). Total curated: **1,998** (100 US AVAs remaining across 4 groups).
 - **ta-v10-294 (Group 99 — US III 25, 1,973 curated — Thirteenth List US 200 AVAs, 3/8):** Added `t13_us3_g99.py` + 25 curated US TTB AVA pages (Fair Play through Lake Michigan Shore). Total curated: **1,973** (125 US AVAs remaining across 5 groups).
 - **ta-v10-293 (Group 98 — US II 25, 1,948 curated — Thirteenth List US 200 AVAs, 2/8):** Added `t13_us2_g98.py` + 25 curated US TTB AVA pages (Cienega Valley through Escondido Valley). Total curated: **1,948** (150 US AVAs remaining across 6 groups).
