@@ -30598,6 +30598,114 @@ def _fr_cdrv_dgc(dgc, local_name, has_rose, communes):
 for _rid, _dgc, _local, _hr, _comm in t13fr124.DGCS:
     C[_rid] = _fr_cdrv_dgc(_dgc, _local, _hr, _comm)
 
+# ---------------------------------------------------------------- Tier 13, France Pack 24 (Puligny-Montrachet), group 125 (28 Dec 2026)
+import t13_fr21_g125 as t13fr125
+
+C['fr-puligny-montrachet']['grapes'] = {
+    'text': (
+        'Still white and red (Décret n° 2011-1298, cahier V). White: Chardonnay B and Pinot Blanc B. '
+        'Red: Pinot Noir N principal, with Chardonnay B, Pinot Blanc B, and Pinot Gris G accessory in '
+        'mixed plantings only (≤15% per parcel).'
+    ),
+    'src': [t13fr125.CDC_PM],
+}
+C['fr-puligny-montrachet']['levels'] = {
+    'text': (
+        'Puligny-Montrachet AOC (recognised 31 July 1937; Décret n° 2011-1298 of 12 October 2011, JORF 14 October '
+        '2011): still white and red village and premier cru wines within the commune of Puligny-Montrachet '
+        '(general parcel area approved 18 February 1982; premier cru 17–18 May 1984), with 17 classified premier '
+        'cru climats (3 white only in the Blagny parcel area, 14 white or red; labelled as Puligny-Montrachet '
+        'premier cru, Puligny-Montrachet premier cru + climat, or Puligny-Montrachet + climat alone), plus the '
+        'red-only Côte de Beaune DGC. Base yields: village 57 hl/ha white (ceiling 64), 50 hl/ha red (58); '
+        'premier cru 55 hl/ha white (62), 48 hl/ha red (56); élevage until at least 15 June after harvest, '
+        'consumer release from 30 June (ageing before sale, not a keeping claim). Four separate Grands Crus '
+        '(Montrachet, Chevalier-Montrachet, Bâtard-Montrachet, Bienvenues-Bâtard-Montrachet) have their own cahiers.'
+    ),
+    'src': [t13fr125.CDC_PM],
+}
+
+
+def _fr_puligny_1er(climat, local_name, white_only):
+    if white_only:
+        wine = f'{local_name} (Côte de Beaune 1er Cru White)'
+        colour = 'White only'
+        grape = 'Chardonnay, Pinot Blanc'
+        style = (
+            f'Classified premier cru climat of AOC Puligny-Montrachet (still white only under cahier III '
+            f'per-climat list; Blagny parcel area). May be labelled as {local_name} or Puligny-Montrachet {climat}.'
+        )
+        grapes = (
+            'Parent AOC Puligny-Montrachet white rules (Décret n° 2011-1298, cahier V): Chardonnay B and '
+            'Pinot Blanc B.'
+        )
+        levels = (
+            'Premier cru climat (DGC, white only under cahier III) of AOC Puligny-Montrachet (Décret n° 2011-1298 '
+            'of 12 October 2011, JORF 14 October 2011; premier cru parcel area approved 17–18 May 1984; 17 '
+            'classified climats). Premier cru white minimums: 187 g/l sugar / 11.5% natural alcohol; max load '
+            '10,500 kg/ha; base yield 55 hl/ha (ceiling 62 hl/ha); max 14.0% total alcohol after enrichment; '
+            'wood pieces, continuous presses, and irrigation prohibited; min density 9,000 vines/ha; élevage '
+            'until at least 15 June after harvest, consumer release from 30 June (ageing before sale, not a keeping claim).'
+        )
+        temp, glass = WHITE_TEMP, WHITE_GLASS
+    else:
+        wine = f'{local_name} (Côte de Beaune 1er Cru White & Red)'
+        colour = 'White and red'
+        grape = 'Chardonnay, Pinot Noir'
+        style = (
+            f'Classified premier cru climat of AOC Puligny-Montrachet (still white or red under cahier III '
+            f'per-climat list). May be labelled as {local_name} or Puligny-Montrachet {climat}.'
+        )
+        grapes = (
+            'Parent AOC Puligny-Montrachet premier cru rules (Décret n° 2011-1298, cahier V): white — Chardonnay B '
+            'and Pinot Blanc B; red — Pinot Noir N principal, with Chardonnay B, Pinot Blanc B, and Pinot Gris G '
+            'accessory in mixed plantings only (≤15% per parcel).'
+        )
+        levels = (
+            'Premier cru climat (DGC, white or red under cahier III) of AOC Puligny-Montrachet (Décret n° 2011-1298 '
+            'of 12 October 2011, JORF 14 October 2011; premier cru parcel area approved 17–18 May 1984; 17 '
+            'classified climats). Premier cru minimums: 187 g/l sugar / 11.5% natural alcohol (white), 189 g/l / '
+            '11.0% (red); max load 10,500 kg/ha white, 9,000 kg/ha red; base yield 55 hl/ha white, 48 hl/ha red '
+            '(ceilings 62 / 56 hl/ha); max 14.0% total alcohol after enrichment; wood pieces, continuous presses, '
+            'and irrigation prohibited; min density 9,000 vines/ha; élevage until at least 15 June after harvest, '
+            'consumer release from 30 June (ageing before sale, not a keeping claim).'
+        )
+        temp, glass = _CM_TEMP, _CM_GLASS
+    return {
+        'checked': '2026-12-28',
+        'wine': wine,
+        'colour': colour,
+        'grape': grape,
+        'say': [{'text': local_name, 'na': f'The checked INAO cahier des charges gives no pronunciation guide for {local_name}.', 'src': [t13fr125.CDC_PM]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked INAO cahier des charges; see parent Puligny-Montrachet for the general Côte de Beaune profile.',
+            'general': True,
+            'src': [t13fr125.CDC_PM],
+        },
+        'style': {'text': style, 'src': [t13fr125.CDC_PM]},
+        'grapes': {'text': grapes, 'src': [t13fr125.CDC_PM]},
+        'levels': {'text': levels, 'src': [t13fr125.CDC_PM]},
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) within the delimited premier cru parcel area of AOC Puligny-Montrachet (commune of Puligny-Montrachet, Côte-d’Or, Côte de Beaune, Burgundy). Per-climat soil details are not stated in the checked official specification.',
+            'src': [t13fr125.CDC_PM],
+        },
+        'temp': temp,
+        'glass': glass,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-puligny-montrachet', 'why': 'Parent village appellation encompassing all 17 premier cru climats'},
+            {'id': 'fr-meursault', 'why': 'Adjoining Côte de Beaune white-wine village immediately north'},
+            {'id': 'fr-chassagne-montrachet', 'why': 'Adjoining Côte de Beaune village immediately south'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _cl, _loc, _wo in t13fr125.CLIMATS:
+    C[_rid] = _fr_puligny_1er(_cl, _loc, _wo)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
