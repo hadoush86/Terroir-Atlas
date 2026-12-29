@@ -30482,6 +30482,122 @@ def _fr_meursault_1er(climat, local_name, white_only):
 for _rid, _climat, _local, _wo in t13fr123.CLIMATS:
     C[_rid] = _fr_meursault_1er(_climat, _local, _wo)
 
+import t13_fr20_g124 as t13fr124
+
+C['fr-cotes-du-rhone-villages']['grapes'] = {
+    'text': (
+        'Still red, rosé, and white (arrêté of 27 November 2026, cahier V & IX). Reds and rosés: Grenache N, '
+        'Mourvèdre N, and Syrah N principal (≥80% of planting; red blend ≥2 varieties incl. Grenache with principal '
+        '≥66%; rosé blend ≥2 varieties), with southern Rhône accessories (white grapes ≤10% of planting) and VIFA '
+        '(Carignan blanc, Floréal, Vidoc) under convention. Whites: Bourboulenc B, Clairette B, Grenache blanc B, '
+        'Marsanne B, Roussanne B, and Viognier B principal (≥60% of planting; majority in blend), with Clairette '
+        'rose, Grenache gris, Piquepoul blanc, Ugni blanc, and Vermentino B accessory plus VIFA (Carignan blanc, '
+        'Floréal) under convention (VIFA ≤5% claimed area / ≤10% blend).'
+    ),
+    'src': [t13fr124.CDC_CDRV],
+}
+C['fr-cotes-du-rhone-villages']['levels'] = {
+    'text': (
+        'Côtes du Rhône Villages AOC (recognised 2 November 1966; EU PDO-FR-A0664; arrêté of 27 November 2026, '
+        'JORF 2 December 2026, BO Agri 10 December 2026; 95 communes across Ardèche, Drôme, Gard, and Vaucluse; '
+        '2025 production c. 240,000 hl incl. 7,000 hl white): still red, rosé, and white wines, with 21 named '
+        'village DGCs (still white newly extended to all 21 DGCs in November 2026; 11 permit white/red/rosé and '
+        '10 permit white/red only; 20 mapped here, Visan pending region creation; Laudun removed as DGC upon '
+        'standalone AOC recognition per EU amendment PDO-FR-A0664-AM08). Base yields: 44 hl/ha village (ceiling '
+        '50), 41 hl/ha DGC (ceiling 45); ripeness 196 g/l / 12.0% village & DGC white/rosé, 196 g/l / 12.5% DGC '
+        'red. Under cahier XII.2b, Cairanne, Vinsobres, Laudun, and (except whites) Beaumes-de-Venise wines may '
+        'also be marketed as Côtes du Rhône Villages.'
+    ),
+    'src': [t13fr124.CDC_CDRV, t13fr124.EU_CDRV_AM08],
+}
+
+
+def _fr_cdrv_dgc(dgc, local_name, has_rose, communes):
+    if has_rose:
+        wine = f'{local_name} (Southern Rhône Village DGC Red, Rosé & White)'
+        colour = 'Red, rosé and white'
+        style = (
+            f'Named village geographical designation (dénomination géographique complémentaire, not a premier cru) '
+            f'within AOC Côtes du Rhône Villages. Permitted in still white, red, and rosé (2026 cahier III.2).'
+        )
+        grapes = (
+            'Parent AOC Côtes du Rhône Villages rules (arrêté of 27 November 2026, cahier V & IX): reds and rosés '
+            '— Grenache N, Mourvèdre N, and Syrah N principal (≥80% planting; red blend ≥2 varieties incl. Grenache '
+            'with principal ≥66%; rosé blend ≥2 varieties), plus southern Rhône accessories (white grapes ≤10%) '
+            'and VIFA under convention; whites — Bourboulenc B, Clairette B, Grenache blanc B, Marsanne B, '
+            'Roussanne B, and Viognier B principal (≥60% planting; majority in blend), with Clairette rose, '
+            'Grenache gris, Piquepoul blanc, Ugni blanc, and Vermentino B accessory plus VIFA under convention.'
+        )
+        levels = (
+            'Named village DGC (one of 21 official DGCs; white, red, and rosé under cahier III.2) of AOC Côtes du '
+            'Rhône Villages (arrêté of 27 November 2026, JORF 2 December 2026, BO Agri 10 December 2026). DGC '
+            'minimums: 196 g/l sugar / 12.5% natural alcohol (red), 196 g/l / 12.0% (white and rosé); max parcel '
+            'load 7,000 kg/ha (5,500 irrigated); base yield 41 hl/ha (ceiling 45 hl/ha); max 14.5% total alcohol '
+            'after enrichment. No minimum élevage duration or release date is fixed in cahier IX (general article '
+            'D.645-17 applies).'
+        )
+        temp, glass = MIX_TEMP9, MIX_GLASS9
+    else:
+        wine = f'{local_name} (Southern Rhône Village DGC Red & White)'
+        colour = 'Red and white'
+        style = (
+            f'Named village geographical designation (dénomination géographique complémentaire, not a premier cru) '
+            f'within AOC Côtes du Rhône Villages. Permitted in still white and red only, no rosé (2026 cahier III.3; '
+            f'white wine newly extended to this DGC in November 2026).'
+        )
+        grapes = (
+            'Parent AOC Côtes du Rhône Villages rules (arrêté of 27 November 2026, cahier V & IX): reds — Grenache '
+            'N, Mourvèdre N, and Syrah N principal (≥80% planting; blend ≥2 varieties incl. Grenache with principal '
+            '≥66%), plus southern Rhône accessories (white grapes ≤10%) and VIFA under convention; whites — '
+            'Bourboulenc B, Clairette B, Grenache blanc B, Marsanne B, Roussanne B, and Viognier B principal (≥60% '
+            'planting; majority in blend), with Clairette rose, Grenache gris, Piquepoul blanc, Ugni blanc, and '
+            'Vermentino B accessory plus VIFA under convention.'
+        )
+        levels = (
+            'Named village DGC (one of 21 official DGCs; white and red only, no rosé, under cahier III.3) of AOC '
+            'Côtes du Rhône Villages (arrêté of 27 November 2026, JORF 2 December 2026, BO Agri 10 December 2026). '
+            'DGC minimums: 196 g/l sugar / 12.5% natural alcohol (red), 196 g/l / 12.0% (white); max parcel load '
+            '7,000 kg/ha (5,500 irrigated); base yield 41 hl/ha (ceiling 45 hl/ha); max 14.5% total alcohol after '
+            'enrichment. No minimum élevage duration or release date is fixed in cahier IX (general article D.645-17 '
+            'applies).'
+        )
+        temp, glass = _CM_TEMP, _CM_GLASS
+    return {
+        'checked': '2026-12-28',
+        'wine': wine,
+        'colour': colour,
+        'grape': 'Grenache, Syrah, Mourvèdre',
+        'say': [{'text': local_name, 'na': f'The checked INAO cahier des charges gives no pronunciation guide for {local_name}.', 'src': [t13fr124.CDC_CDRV]}],
+        'taste': {
+            'text': 'Per-DGC tasting profile is not stated in the checked INAO cahier des charges; see parent Côtes du Rhône Villages for the general southern Rhône profile.',
+            'general': True,
+            'src': [t13fr124.CDC_CDRV],
+        },
+        'style': {'text': style, 'src': [t13fr124.CDC_CDRV]},
+        'grapes': {'text': grapes, 'src': [t13fr124.CDC_CDRV]},
+        'levels': {'text': levels, 'src': [t13fr124.CDC_CDRV]},
+        'area': {
+            'text': f'Named village DGC ({dgc}) within AOC Côtes du Rhône Villages covering {communes} (cahier IV.1b). Per-DGC soil details are not stated in the checked official specification.',
+            'src': [t13fr124.CDC_CDRV],
+        },
+        'temp': temp,
+        'glass': glass,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-cotes-du-rhone-villages', 'why': 'Parent southern Rhône Villages appellation encompassing 21 named DGCs'},
+            {'id': 'fr-cotes-du-rhone', 'why': 'Broader regional southern Rhône appellation'},
+            {'id': 'fr-laudun', 'why': 'Former Côtes du Rhône Villages DGC elevated to standalone AOC'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _dgc, _local, _hr, _comm in t13fr124.DGCS:
+    C[_rid] = _fr_cdrv_dgc(_dgc, _local, _hr, _comm)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
