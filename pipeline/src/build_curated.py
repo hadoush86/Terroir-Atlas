@@ -30929,6 +30929,84 @@ def _fr_savoie_dgc(dgc, local_name, gkey, communes):
 for _rid, _dgc, _loc, _gk, _comm in t13fr127.DGCS:
     C[_rid] = _fr_savoie_dgc(_dgc, _loc, _gk, _comm)
 
+# ---------------------------------------------------------------- Tier 13, France Pack 27 (Vosne-Romanée), group 128 (28 Dec 2026)
+import t13_fr24_g128 as t13fr128
+
+C['fr-vosne-romanee']['levels'] = {
+    'text': (
+        'Vosne-Romanée AOC (recognised 11 September 1936; premier cru list 1943; current cahier homologated by '
+        'arrêté of 24 December 2024, JORF 1 January 2025, BO Agri 27 March 2025): still red village and premier '
+        'cru wines across Vosne-Romanée and Flagey-Echézeaux (c. 155 ha in 2008, including 57 ha premier cru), '
+        'with 14 classified premier cru climats (labelled as Vosne-Romanée premier cru, Vosne-Romanée premier '
+        'cru + climat, or Vosne-Romanée + climat alone). Base yields: village 50 hl/ha (ceiling 58), premier cru '
+        '48 hl/ha (56); max total alcohol after enrichment 13.5% village / 14.0% premier cru; élevage until at '
+        'least 15 June after harvest (≤25 °C), consumer release from 30 June (ageing before sale, not a keeping '
+        'claim). Eight separate Grands Crus (including Romanée-Conti and Richebourg) have their own cahiers.'
+    ),
+    'src': [t5b.VR_IN, t13fr128.CDC_VR],
+}
+
+
+def _fr_vosne_1er(climat, local_name):
+    return {
+        'checked': '2026-12-28',
+        'wine': f'{local_name} (Côte de Nuits 1er Cru Red)',
+        'colour': 'Red only',
+        'grape': 'Pinot Noir',
+        'say': [{'text': local_name, 'na': f'The checked INAO cahier des charges gives no pronunciation guide for {local_name}.', 'src': [t13fr128.CDC_VR]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked INAO cahier des charges; see parent Vosne-Romanée for the general Côte de Nuits profile.',
+            'general': True,
+            'src': [t13fr128.CDC_VR],
+        },
+        'style': {
+            'text': (
+                f'Classified premier cru climat of AOC Vosne-Romanée (still red only under cahier III). '
+                f'May be labelled as {local_name} or Vosne-Romanée {climat}.'
+            ),
+            'src': [t13fr128.CDC_VR],
+        },
+        'grapes': {
+            'text': (
+                'Parent AOC Vosne-Romanée premier cru rules (arrêté of 24 December 2024, cahier V): Pinot Noir N '
+                'principal; Chardonnay B, Pinot Blanc B, and Pinot Gris G accessory in mixed plantings only '
+                '(≤15% per parcel).'
+            ),
+            'src': [t13fr128.CDC_VR],
+        },
+        'levels': {
+            'text': (
+                'Premier cru climat (DGC, still red only under cahier III) of AOC Vosne-Romanée (arrêté of '
+                '24 December 2024, JORF 1 January 2025, BO Agri 27 March 2025; parcel approvals 1988 / 11 September '
+                '2024; 14 classified climats). Premier cru minimums: 189 g/l sugar / 11.0% natural alcohol; base '
+                'yield 48 hl/ha (ceiling 56 hl/ha); max 14.0% total alcohol after enrichment; wood pieces, '
+                'continuous presses, and irrigation prohibited; min density 9,000 vines/ha; élevage until at least '
+                '15 June after harvest (≤25 °C), consumer release from 30 June (ageing before sale, not a keeping claim).'
+            ),
+            'src': [t13fr128.CDC_VR],
+        },
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) within the delimited premier cru parcel area of AOC Vosne-Romanée (communes of Vosne-Romanée and Flagey-Echézeaux, Côte-d’Or, Côte de Nuits, Burgundy; per-climat commune and soil details are not stated in the checked official specification).',
+            'src': [t13fr128.CDC_VR],
+        },
+        'temp': RED_TEMP,
+        'glass': RED_GLASS,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-vosne-romanee', 'why': 'Parent village appellation encompassing all 14 premier cru climats'},
+            {'id': 'fr-nuits-saint-georges', 'why': 'Adjoining Côte de Nuits village immediately south'},
+            {'id': 'fr-vougeot', 'why': 'Adjoining Côte de Nuits village immediately north'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _cl, _loc in t13fr128.CLIMATS:
+    C[_rid] = _fr_vosne_1er(_cl, _loc)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
