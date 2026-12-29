@@ -31488,6 +31488,109 @@ for _rid, _cl, _loc, _ck, _en in t13fr132.CLIMATS:
 
 
 
+# ---------------------------------------------------------------- Tier 13, France Pack 32 (Alsace), group 133 (29 Dec 2026)
+import t13_fr29_g133 as t13fr133
+
+C['fr-alsace']['levels'] = {
+    'text': (
+        'AOC « Alsace » ou « Vin d’Alsace » (current cahier BO Agri 15 January 2026; arrêté of 29 December 2025, '
+        'JORF 7 January 2026, amending décret n° 2011-1373): still white, red, and rosé wines, plus 13 named '
+        'communal/sub-regional DGCs (9 white-only, 3 red-only, Côte de Rouffach white and red; closed variety '
+        'lists, density ≥4,500 vines/ha, base yield 72 hl/ha white [ceiling 79] / 60 hl/ha red [66]; 11 in 2011 '
+        'list, Bergheim and Coteaux du Haut-Koenigsbourg added 2014). The 51 Alsace Grands Crus and sparkling '
+        'Crémant d’Alsace are separate AOPs. Vendanges Tardives and Sélection de Grains Nobles are aged at least '
+        'until 1 June of the 2nd year after harvest (ageing before sale, not a keeping claim).'
+    ),
+    'src': [t13fr133.CDC_ALS, t13fr133.ARR_ALS_2025, t13fr133.CIVA_ALS],
+}
+C['fr-alsace']['grapes'] = {
+    'text': (
+        'Plain Alsace whites: Auxerrois, Chasselas, Gewurztraminer, Muscat (Blanc/Rose à Petits Grains, Ottonel), '
+        'Pinot Blanc, Pinot Gris, Pinot Noir, Riesling, and Sylvaner (Savagnin Rose authorised only from Klevener de '
+        'Heiligenstein delimited parcels). Plain reds and rosés: Pinot Noir. Plain Alsace also authorises adaptation '
+        'varieties under INAO convention (≤5% holding planting, ≤10% blend; not extended to DGC closed lists). Each '
+        'of the 13 DGCs has a closed list of 1–4 varieties.'
+    ),
+    'src': [t13fr133.CDC_ALS, t13fr133.ARR_ALS_2025],
+}
+
+
+def _fr_alsace_dgc(dgc, local_name, colour, gdisp, communes, vt_note, rules_note):
+    if colour == 'w':
+        wine_lbl = f'{local_name} (Alsace DGC White)'
+        colour_lbl = 'White'
+        temp_txt = 'General guide: 8–10 °C for crisp dry whites, 10–12 °C for fuller aromatic whites.'
+        foods = ['seafood', 'poultry', 'cheese']
+    elif colour == 'r':
+        wine_lbl = f'{local_name} (Alsace DGC Red)'
+        colour_lbl = 'Red'
+        temp_txt = 'General guide: 15–16 °C for light to medium reds.'
+        foods = ['poultry', 'meat', 'cheese']
+    else:
+        wine_lbl = f'{local_name} (Alsace DGC White & Red)'
+        colour_lbl = 'White and red'
+        temp_txt = 'General guide: 8–12 °C for whites, 15–16 °C for reds.'
+        foods = ['poultry', 'seafood', 'cheese']
+    srcs = [t13fr133.CDC_ALS, t13fr133.ARR_ALS_2025, t13fr133.CIVA_ALS]
+    return {
+        'checked': '2026-12-28',
+        'wine': wine_lbl,
+        'colour': colour_lbl,
+        'grape': ', '.join(gdisp.split(', ')[:3]),
+        'say': [{'text': local_name, 'na': f'The checked BO Agri Alsace cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr133.CDC_ALS]}],
+        'taste': {
+            'text': 'Per-DGC tasting profile is not stated in the checked BO Agri cahier des charges; see parent Alsace for the general profile.',
+            'general': True,
+            'src': [t13fr133.CDC_ALS],
+        },
+        'style': {
+            'text': f'Communally delimited DGC under AOC « Alsace » ou « Vin d’Alsace » (cahier II.2; not an Alsace Grand Cru AOP). {rules_note} {vt_note}',
+            'src': srcs,
+        },
+        'grapes': {
+            'text': f'Closed DGC variety list (cahier V): {gdisp}. Adaptation varieties permitted for plain Alsace do not extend to DGC closed lists.',
+            'src': [t13fr133.CDC_ALS, t13fr133.ARR_ALS_2025],
+        },
+        'levels': {
+            'text': (
+                f'{local_name} DGC (cahier II.2, BO Agri 15 January 2026): stricter than plain Alsace '
+                '(density ≥4,500 vines/ha, row spacing ≤2.20 m, Guyot ≤22 buds, no irrigation on DGC-declared '
+                'parcels, base yield 72 hl/ha white [ceiling 79] / 60 hl/ha red [66]; max natural alcohol '
+                'enrichment +2% vol). Distinct from the 51 Alsace Grand Cru AOPs.'
+            ),
+            'src': [t13fr133.CDC_ALS, t13fr133.ARR_ALS_2025],
+        },
+        'area': {
+            'text': f'Delimited parcel area in {communes} (cahier IV.1b; harvest, vinification, and élevage exclusively in the area subject to proximity derogation).',
+            'src': [t13fr133.CDC_ALS, t13fr133.ARR_ALS_2025],
+        },
+        'temp': {
+            'text': temp_txt,
+            'general': True,
+            'src': [S('https://www.vinsalsace.com/en/tastes-and-colours/aoc/aoc-alsace/', 'AOC Alsace', 'Conseil Interprofessionnel des Vins d’Alsace (CIVA)')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed tulip-shaped wine glass filled to about a third.',
+            'general': True,
+            'src': [S('https://www.vinsalsace.com/en/tastes-and-colours/aoc/aoc-alsace/', 'AOC Alsace', 'Conseil Interprofessionnel des Vins d’Alsace (CIVA)')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (any VT/SGN 1 June second-year release rule is ageing before sale, not a keeping claim).'},
+        'food': {'na': f'Not available: the checked BO Agri Alsace cahier names no specific dish pairings for {local_name}.'},
+        'foods': foods,
+        'try': [
+            {'id': 'fr-alsace', 'why': 'Parent regional AOC across Bas-Rhin and Haut-Rhin'},
+            {'id': 'fr-alsace-grand-cru-altenberg-de-bergheim', 'why': 'Separate Alsace Grand Cru AOP (do not confuse with Bergheim DGC)'},
+            {'id': 'fr-cremant-d-alsace', 'why': 'Separate sparkling AOP of Alsace'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _dgc, _loc, _col, _sl, _gd, _comm, _yc, _yn, _vt, _rn in t13fr133.DGCS:
+    C[_rid] = _fr_alsace_dgc(_dgc, _loc, _col, _gd, _comm, _vt, _rn)
+
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
