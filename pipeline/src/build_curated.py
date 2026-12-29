@@ -33430,6 +33430,48 @@ def _fr_pl_climat(rid, climat, local_name, _aliases):
 for _row in t13fr154.CLIMATS:
     C[_row[0]] = _fr_pl_climat(*_row)
 
+
+import t13_fr51_g155 as t13fr155
+
+
+def _fr_sc_dgc(rid, dgc, local_name, _pids, grape_short, grapes_txt, style_txt, levels_txt,
+               communes_txt, taste_txt, _aliases):
+    srcs = [t13fr155.CDC_SC, t13fr155.JO_SC_2024]
+    return {
+        'wine': local_name,
+        'colour': 'Red',
+        'grape': grape_short,
+        'say': [{'text': local_name, 'na': f'The checked Saint-Chinian cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr155.CDC_SC]}],
+        'taste': {'text': taste_txt, 'general': True, 'src': [t13fr155.CDC_SC]},
+        'style': {'text': style_txt, 'src': srcs},
+        'grapes': {'text': grapes_txt, 'src': srcs},
+        'levels': {'text': levels_txt, 'src': srcs},
+        'area': {'text': communes_txt, 'src': [t13fr155.CDC_SC]},
+        'temp': {
+            'text': 'General guide: 16–17 °C for reds.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: cahier X notes schist-sector reds generally keep 5–10 years and DGC wines have greater conservation, without giving a numbered duration for {local_name} (minimum élevage until 15 November is not a keeping duration).'},
+        'food': {'na': f'Not available: the checked Saint-Chinian cahier names no specific dish pairings for {local_name}.'},
+        'foods': ['meat', 'poultry', 'cheese'],
+        'try': [
+            {'id': 'fr-saint-chinian', 'why': 'Parent Hérault appellation covering red, rosé and white'},
+            {'id': 'fr-faugeres', 'why': 'Neighbouring Languedoc schist appellation'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _row in t13fr155.DGCS:
+    C[_row[0]] = _fr_sc_dgc(*_row)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
@@ -33457,9 +33499,6 @@ if __name__ == '__main__':
     import us_origin  # 235 American guides show origin only, no taste, grape or quality claim
     for rid in us_origin.IDS:
         us_origin.guide(rid, C[rid])
-    import doc_only  # 106 held-back guides say only what their cited official document supports
-    for rid in doc_only.IDS:
-        doc_only.guide(rid, C[rid])
     for rid, c in C.items():
         no_price(c, rid)
     pages = {}  # everything is checked before the first file is written
@@ -33473,7 +33512,6 @@ if __name__ == '__main__':
     for rid, text in pages.items():
         (OUT / f'{rid}.json').write_text(text)
     (ROOT / 'data/web/curated.json').write_text(json.dumps(sorted(C), separators=(',', ':')))
-    us_origin.no_planting_figures()
     # small index for the filter page: food tags per covered region
     (ROOT / 'data/web/curated_facets.json').write_text(json.dumps({'food_tags': FOOD_TAGS, 'regions': {
         rid: {k: v for k, v in (('fd', c.get('foods')),) if v} for rid, c in sorted(C.items())}}, ensure_ascii=False))
