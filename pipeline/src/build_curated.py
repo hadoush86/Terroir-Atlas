@@ -31349,6 +31349,145 @@ def _fr_bourgogne_dgc(dgc, local_name, gkey, communes, density_note):
 for _rid, _dgc, _loc, _gk, _comm, _dens in t13fr131.DGCS:
     C[_rid] = _fr_bourgogne_dgc(_dgc, _loc, _gk, _comm, _dens)
 
+# ---------------------------------------------------------------- Tier 13, France Pack 31 (Ladoix), group 132 (29 Dec 2026)
+import t13_fr28_g132 as t13fr132
+
+C['fr-ladoix']['grapes'] = {
+    'text': (
+        'Still white and red (cahier III & V, IX.1°a, homologated by arrêté of 2 September 2026, JORF '
+        '5 September 2026). White: Chardonnay B and Pinot Blanc B principal, Pinot Gris G accessory (≤10% '
+        'encépagement at holding level, ≤30% in white assemblage). Red: Pinot Noir N principal, Chardonnay B, '
+        'Pinot Blanc B, and Pinot Gris G accessories in mixed plantings only (≤15% total per parcel). '
+        'Per-climat colour restrictions apply to premier cru climats; « Côte de Beaune » DGC is red only.'
+    ),
+    'src': [t13fr132.CDC_LDX, t13fr132.JORF_LDX_2026],
+}
+C['fr-ladoix']['levels'] = {
+    'text': (
+        'Ladoix AOC (recognised 31 July 1937; premier cru list 1943; amended cahier homologated by arrêté '
+        'of 2 September 2026, JORF 5 September 2026, amending Décret n° 2011-1559; PDO-FR-A0590): still '
+        'white and red village and premier cru wines, with 11 classified premier cru climats (5 white or '
+        'red, 3 red only, 3 white only; labelled as Ladoix premier cru, Ladoix premier cru + climat, or '
+        'Ladoix + climat alone), plus the red-only « Côte de Beaune » DGC (immediately after Ladoix, '
+        'inseparable, identical characters, no intervening mention). Base yields: village 57 hl/ha white '
+        '(ceiling 64), 50 hl/ha red (58); premier cru 55 hl/ha white (62), 48 hl/ha red (56); max total '
+        'alcohol after enrichment 13.5% village / 14.0% premier cru; élevage until at least 15 June '
+        'following harvest (≤25 °C), consumer release from 30 June (ageing before sale, not a keeping claim).'
+    ),
+    'src': [t13fr132.CDC_LDX, t13fr132.JORF_LDX_2026, t13fr132.DEC_LDX_2011],
+}
+C['fr-ladoix']['area'] = {
+    'text': (
+        'Ladoix-Serrigny and Magny-les-Villers (Côte-d’Or, COG 2025; parcel delimitation re-approved by INAO '
+        '12 February 2026, adding Magny-les-Villers to the geographic area). 2011 climat table lists all 11 '
+        'premier cru climats in Ladoix-Serrigny; the 2026 text does not restate per-climat communes.'
+    ),
+    'src': [t13fr132.CDC_LDX, t13fr132.JORF_LDX_2026, t13fr132.DEC_LDX_2011],
+}
+
+
+def _fr_ladoix_1er(climat, local_name, ckey, extra_note):
+    if ckey == 'wr':
+        wine_lbl = f'{local_name} (Côte de Beaune 1er Cru Red & White)'
+        colour_lbl = 'Red and white'
+        grape_lbl = 'Pinot Noir, Chardonnay'
+        grape_txt = (
+            'Still white or red (cahier III & V, IX.1°a). White: Chardonnay B and Pinot Blanc B principal, '
+            'Pinot Gris G accessory (≤10% holding level, ≤30% assemblage). Red: Pinot Noir N principal, '
+            'Chardonnay B, Pinot Blanc B, and Pinot Gris G accessories in mixed plantings only (≤15%/parcel).'
+        )
+        colour_clause = 'still red or white under cahier III'
+        temp_txt = 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.'
+        foods = ['poultry', 'seafood', 'cheese']
+    elif ckey == 'r':
+        wine_lbl = f'{local_name} (Côte de Beaune 1er Cru Red)'
+        colour_lbl = 'Red'
+        grape_lbl = 'Pinot Noir'
+        grape_txt = (
+            'Still red only (cahier III & V). Pinot Noir N principal, with Chardonnay B, Pinot Blanc B, '
+            'and Pinot Gris G accessories in mixed plantings only (≤15% total per parcel).'
+        )
+        colour_clause = 'still red only under cahier III'
+        temp_txt = 'General guide: 16–17 °C for reds.'
+        foods = ['poultry', 'meat', 'cheese']
+    else:
+        wine_lbl = f'{local_name} (Côte de Beaune 1er Cru White)'
+        colour_lbl = 'White'
+        grape_lbl = 'Chardonnay'
+        grape_txt = (
+            'Still white only (cahier III & V, IX.1°a). Chardonnay B and Pinot Blanc B principal, '
+            'Pinot Gris G accessory (≤10% holding level, ≤30% assemblage).'
+        )
+        colour_clause = 'still white only under cahier III'
+        temp_txt = 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites.'
+        foods = ['seafood', 'poultry', 'cheese']
+    srcs = [t13fr132.CDC_LDX, t13fr132.JORF_LDX_2026, t13fr132.DEC_LDX_2011]
+    note_tail = f' {extra_note}' if extra_note else ''
+    return {
+        'checked': '2026-12-28',
+        'wine': wine_lbl,
+        'colour': colour_lbl,
+        'grape': grape_lbl,
+        'say': [{'text': local_name, 'na': f'The checked INAO cahier des charges gives no pronunciation guide for {local_name}.', 'src': [t13fr132.CDC_LDX]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked INAO cahier des charges; see parent Ladoix for the general Côte de Beaune profile.',
+            'general': True,
+            'src': [t13fr132.CDC_LDX],
+        },
+        'style': {
+            'text': (
+                f'Classified premier cru climat of AOC Ladoix ({colour_clause}; labelled as Ladoix premier '
+                f'cru {climat} or Ladoix {climat} under cahier II/XII).{note_tail}'
+            ),
+            'src': srcs,
+        },
+        'grapes': {'text': grape_txt, 'src': srcs},
+        'levels': {
+            'text': (
+                'Ladoix premier cru mention (list approved 1943; amended cahier homologated 2 September 2026, '
+                'JORF 5 September 2026): base yields 55 hl/ha white (ceiling 62) / 48 hl/ha red (56); min '
+                'sugar 187 g/l white / 189 g/l red (11.5% / 11.0% potential); max total alcohol after '
+                'enrichment 14.0%; élevage until at least 15 June following harvest (≤25 °C), consumer release '
+                'from 30 June (ageing before sale, not a keeping claim).'
+            ),
+            'src': [t13fr132.CDC_LDX, t13fr132.JORF_LDX_2026],
+        },
+        'area': {
+            'text': (
+                f'Premier cru climat {climat} in AOC Ladoix (2011 climat table: commune of Ladoix-Serrigny; '
+                '2026 geographic area adds Magny-les-Villers without restating per-climat communes; parcel '
+                'delimitation re-approved 12 February 2026).'
+            ),
+            'src': srcs,
+        },
+        'temp': {
+            'text': temp_txt,
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (the cahier 30 June consumer-release date is ageing before sale, not a keeping claim).'},
+        'food': {'na': f'Not available: the checked INAO cahier des charges names no specific dish pairings for {local_name}.'},
+        'foods': foods,
+        'try': [
+            {'id': 'fr-ladoix', 'why': 'Parent village AOC across Ladoix-Serrigny and Magny-les-Villers'},
+            {'id': 'fr-aloxe-corton', 'why': 'Adjacent Côte de Beaune village immediately south'},
+            {'id': 'fr-pernand-vergelesses', 'why': 'Hillside village on the opposite flank of Corton'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _cl, _loc, _ck, _en in t13fr132.CLIMATS:
+    C[_rid] = _fr_ladoix_1er(_cl, _loc, _ck, _en)
+
+
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
