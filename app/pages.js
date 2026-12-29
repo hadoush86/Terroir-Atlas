@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['29 December 2026', '10.328', ['Group 133 curated France Pack 32 Alsace — all 13 named communal/sub-regional DGCs (BO Agri 15 Jan 2026 cahier: 9 white-only incl. Klevener de Heiligenstein Savagnin Rose, 3 red-only Pinot Noir, Côte de Rouffach white/red; distinct from 51 Grand Cru AOPs) + parent 2026 cahier grapes/levels fix (2,822 curated total).']],
   ['29 December 2026', '10.327', ['Group 132 curated France Pack 31 Ladoix — all 11 named premier cru climats (per 2 September 2026 cahier: 5 white/red, 3 red-only, 3 white-only) + parent 2026 cahier grapes/levels/area fix (adds Magny-les-Villers; generic premier-cru and Côte de Beaune DGC entries excluded; 2,809 curated total).']],
   ['28 December 2026', '10.326', ['Group 131 curated France Pack 30 Bourgogne — all 14 named regional DGCs (per 27 October 2026 cahier: 10 white/red/rosé, 2 white/red incl. Couchois white newly authorised, Epineuil red/rosé, Tonnerre white only) + parent 2026 cahier levels update (2,798 curated total).']],
   ['28 December 2026', '10.325', ['Group 130 curated France Pack 29 Santenay — all 12 named premier cru climats (still red or white per Décret n° 2011-1765 cahier III) + parent Décret 2011-1765 grapes/levels fix (generic premier-cru and Côte de Beaune DGC entries excluded; 2,784 curated total).']],
