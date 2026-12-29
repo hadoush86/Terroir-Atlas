@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['29 December 2026', '10.331', ['Group 136 curated France Pack 35 Auxey-Duresses — all 9 official premier cru climats (still white or red, décret 2011-1776; generic premier-cru and red-only Côte de Beaune DGC excluded; bare la chapelle alias skipped) + parent cahier grapes/levels fix (2,852 curated total).']],
   ['29 December 2026', '10.330', ['Group 135 curated France Pack 34 Clairette du Languedoc — all 11 official Hérault commune DGCs (still white dry/moelleux/Rancio & white liqueur wines, 100% Clairette B, décret 2011-1389; bare cabrieres alias skipped to avoid AOC Languedoc collision) + parent cahier grapes/levels fix (2,843 curated total).']],
   ['29 December 2026', '10.329', ['Group 134 curated France Pack 33 Chablis — all 10 mapped premier cru climats (still dry white only, 100% Chardonnay per 10 Sep 2025 cahier / EU AM02; 4 sole, 4 principal, 2 subordinate; 30 of 40 official climats absent repo-wide) + parent 2025 cahier levels/grapes fix (generic premier-cru excluded; 2,832 curated total).']],
   ['29 December 2026', '10.328', ['Group 133 curated France Pack 32 Alsace — all 13 named communal/sub-regional DGCs (BO Agri 15 Jan 2026 cahier: 9 white-only incl. Klevener de Heiligenstein Savagnin Rose, 3 red-only Pinot Noir, Côte de Rouffach white/red; distinct from 51 Grand Cru AOPs) + parent 2026 cahier grapes/levels fix (2,822 curated total).']],
