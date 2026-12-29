@@ -30026,6 +30026,92 @@ def _fr_rully_1er(climat, local_name):
 for _rid, _climat, _local in t13fr118.CLIMATS:
     C[_rid] = _fr_rully_1er(_climat, _local)
 
+import t13_fr15_g119 as t13fr119
+
+C['fr-savigny-les-beaune']['grapes'] = {
+    'text': (
+        'Still white and red (Décret n° 2011-1792, cahier V). White: Chardonnay B and Pinot Blanc B '
+        '(no principal/accessory split stated). Red: Pinot Noir N principal, with Chardonnay B, Pinot Blanc B, '
+        'and Pinot Gris G accessory (interplanted only, total max 15% per parcel).'
+    ),
+    'src': [t13fr119.CDC_SLB, t13fr119.JORF_SLB],
+}
+C['fr-savigny-les-beaune']['levels'] = {
+    'text': (
+        'Savigny-lès-Beaune AOC (recognised 31 July 1937; EU PDO-FR-A0660; Décret n° 2011-1792 of 5 December '
+        '2011, JORF 7 December 2011): still white and red village and premier cru wines (no rosé), with 22 '
+        'classified premier cru climats (parcel areas approved by INAO 14 February 1985; labelled as '
+        'Savigny-lès-Beaune premier cru, Savigny-lès-Beaune premier cru + climat, or Savigny-lès-Beaune + '
+        'climat alone), plus the red-only Côte de Beaune DGC.'
+    ),
+    'src': [t13fr119.CDC_SLB, t13fr119.JORF_SLB],
+}
+
+
+def _fr_savigny_1er(climat, local_name):
+    return {
+        'checked': '2026-12-28',
+        'wine': f'{local_name} (Côte de Beaune 1er Cru Red & White)',
+        'colour': 'Red and white',
+        'grape': 'Pinot Noir, Chardonnay',
+        'say': [{'text': local_name, 'na': f'The checked INAO cahier des charges gives no pronunciation guide for {local_name}.', 'src': [t13fr119.CDC_SLB]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked INAO cahier des charges; see parent Savigny-lès-Beaune for the general Côte de Beaune profile.',
+            'general': True,
+            'src': [t13fr119.CDC_SLB],
+        },
+        'style': {
+            'text': (
+                f'Classified premier cru climat of AOC Savigny-lès-Beaune (still white or red, no rosé; no '
+                f'per-climat colour restriction stated). May be labelled as {local_name} or '
+                f'Savigny-lès-Beaune {climat}.'
+            ),
+            'src': [t13fr119.CDC_SLB],
+        },
+        'grapes': {
+            'text': (
+                'Parent AOC Savigny-lès-Beaune premier cru rules (Décret n° 2011-1792, cahier V): white — '
+                'Chardonnay B and Pinot Blanc B (no principal/accessory split stated); red — Pinot Noir N '
+                'principal, with Chardonnay B, Pinot Blanc B, and Pinot Gris G accessory (interplanted only, '
+                'total max 15% per parcel).'
+            ),
+            'src': [t13fr119.CDC_SLB],
+        },
+        'levels': {
+            'text': (
+                'Premier cru climat (DGC) of AOC Savigny-lès-Beaune (Décret n° 2011-1792 of 5 December 2011, '
+                'JORF 7 December 2011; general and premier cru parcel areas approved 14 February 1985; 22 '
+                'classified climats). Premier cru minimums: 187 g/l sugar / 11.5% natural alcohol (white), '
+                '189 g/l / 11.0% (red); base yield 55 hl/ha white, 48 hl/ha red (ceilings 62 / 56 hl/ha); '
+                'max 14.0% total alcohol after enrichment; wood pieces and continuous presses prohibited; '
+                'min density 9,000 vines/ha; élevage until at least 15 April (white) or 15 May (red) after '
+                'harvest (container temperature ≤25 °C), consumer release from 30 April (white) or 31 May '
+                '(red) (ageing before sale, not a keeping claim).'
+            ),
+            'src': [t13fr119.CDC_SLB, t13fr119.JORF_SLB],
+        },
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) within the delimited premier cru parcel area of AOC Savigny-lès-Beaune (commune of Savigny-lès-Beaune, Côte-d’Or, Côte de Beaune, Burgundy). Per-climat soil details are not stated in the checked official specification.',
+            'src': [t13fr119.CDC_SLB],
+        },
+        'temp': _CM_TEMP,
+        'glass': _CM_GLASS,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-savigny-les-beaune', 'why': 'Parent village appellation encompassing all 22 premier cru climats'},
+            {'id': 'fr-beaune', 'why': 'Major Côte de Beaune neighbour immediately south'},
+            {'id': 'fr-pernand-vergelesses', 'why': 'Cool hillside village directly north'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _climat, _local in t13fr119.CLIMATS:
+    C[_rid] = _fr_savigny_1er(_climat, _local)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
