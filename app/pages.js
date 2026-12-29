@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['29 December 2026', '10.335', ['Group 140 curated France Pack 39 Blagny — all 7 official premier cru climats (still red only per 8 June 2026 cahier / EU AM01 adding convention César N; colour-split counterparts in Meursault/Puligny-Montrachet disambiguated; generic premier-cru excluded) + parent 2026 cahier refresh (2,881 curated total).']],
   ['29 December 2026', '10.334', ['Group 139 curated France Pack 38 Languedoc — all 7 mapped named DGCs (11 Aug 2026 cahier: Cabrières & Saint-Saturnin red/rosé; La Méjanelle, Quatourze, Saint-Christol, Saint-Drézéry, Saint-Georges-d’Orques red only; Pézenas, Sommières & separate AOC Montpeyroux absent repo-wide; colour-subset entries excluded) + parent 2026 cahier refresh (2,874 curated total).']],
   ['29 December 2026', '10.333', ['Group 138 curated France Pack 37 Maranges — all 7 official premier cru climats (still white or red, whites Chardonnay B only, décret 2011-1703; generic premier-cru and red-only Côte de Beaune DGC excluded) + parent cahier grapes/levels fix (2,867 curated total).']],
   ['29 December 2026', '10.332', ['Group 137 curated France Pack 36 Pernand-Vergelesses — all 8 official premier cru climats (3 white-only: Clos Berthet, Sous Frétille, Village de Pernand; 5 white/red; décret 2011-1790; generic premier-cru excluded; red-only Côte de Beaune DGC absent repo-wide) + parent cahier grapes/levels fix (2,860 curated total).']],
