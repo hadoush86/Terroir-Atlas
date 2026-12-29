@@ -33253,6 +33253,48 @@ def _fr_cdb_dgc(rid, dgc, local_name, colour, _pids, grape_short, grapes_txt, st
 for _row in t13fr151.DGCS:
     C[_row[0]] = _fr_cdb_dgc(*_row)
 
+
+import t13_fr48_g152 as t13fr152
+
+
+def _fr_bugey_dgc(rid, dgc, local_name, colour, _pids, grape_short, grapes_txt, style_txt, levels_txt,
+                  communes_txt, taste_txt, temp_txt, glass_txt, foods, _aliases):
+    srcs = [t13fr152.CDC_BUGEY, t13fr152.JO_BUGEY_2025]
+    return {
+        'wine': local_name,
+        'colour': colour,
+        'grape': grape_short,
+        'say': [{'text': local_name, 'na': f'The checked Bugey cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr152.CDC_BUGEY]}],
+        'taste': {'text': taste_txt, 'src': [t13fr152.CDC_BUGEY]},
+        'style': {'text': style_txt, 'src': srcs},
+        'grapes': {'text': grapes_txt, 'src': srcs},
+        'levels': {'text': levels_txt, 'src': srcs},
+        'area': {'text': communes_txt, 'src': [t13fr152.CDC_BUGEY]},
+        'temp': {
+            'text': temp_txt,
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': glass_txt,
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source states how many years {local_name} keeps (minimum lees/élevage before sale is not a keeping duration).'},
+        'food': {'na': f'Not available: the checked Bugey cahier names no specific dish pairings for {local_name}.'},
+        'foods': foods,
+        'try': [
+            {'id': 'fr-bugey', 'why': 'Parent Ain appellation covering still and sparkling wines'},
+            {'id': 'fr-roussette-du-bugey', 'why': 'Companion still-white Altesse appellation in Ain'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _row in t13fr152.DGCS:
+    C[_row[0]] = _fr_bugey_dgc(*_row)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
