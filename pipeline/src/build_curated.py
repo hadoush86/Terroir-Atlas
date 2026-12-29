@@ -30112,6 +30112,84 @@ def _fr_savigny_1er(climat, local_name):
 for _rid, _climat, _local in t13fr119.CLIMATS:
     C[_rid] = _fr_savigny_1er(_climat, _local)
 
+import t13_fr16_g120 as t13fr120
+
+C['fr-pouilly-fuisse']['grapes'] = {
+    'text': 'Still white only (arrêté of 5 November 2020, cahier III & V): 100% Chardonnay B; no accessory varieties.',
+    'src': [t13fr120.CDC_PF, t13fr120.EU_PF_AM01],
+}
+C['fr-pouilly-fuisse']['levels'] = {
+    'text': (
+        'Pouilly-Fuissé AOC (recognised 11 September 1936; EU PDO-FR-A0653; current cahier des charges homologated '
+        'by arrêté of 5 November 2020, JORF 21 November 2020, BO agri 26 November 2020, abrogating Décret n° '
+        '2011-1818; EU standard amendment PDO-FR-A0653-AM01): still white Chardonnay only across 4 communes '
+        '(Chaintré, Fuissé, Solutré-Pouilly, Vergisson; general parcel area approved 7 September 2016, premier cru '
+        'parcel area 14 November 2019), with 22 classified premier cru climats (Vers Cras listed under both Fuissé '
+        'and Solutré-Pouilly; labelled as Pouilly-Fuissé premier cru, Pouilly-Fuissé premier cru + climat, or '
+        'Pouilly-Fuissé + climat alone). Base yields 60 hl/ha village (ceiling 70), 56 hl/ha premier cru (ceiling '
+        '62); élevage until at least 1 February (village) / 1 July (premier cru) after harvest, consumer release '
+        'from 15 February / 15 July (ageing before sale, not a keeping claim).'
+    ),
+    'src': [t13fr120.CDC_PF, t13fr120.EU_PF_AM01],
+}
+
+
+def _fr_pouilly_fuisse_1er(climat, local_name, commune):
+    return {
+        'checked': '2026-12-28',
+        'wine': f'{local_name} (Mâconnais 1er Cru White)',
+        'colour': 'White only',
+        'grape': 'Chardonnay',
+        'say': [{'text': local_name, 'na': f'The checked INAO cahier des charges gives no pronunciation guide for {local_name}.', 'src': [t13fr120.CDC_PF]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked INAO cahier des charges; see parent Pouilly-Fuissé for the general Mâconnais Chardonnay profile.',
+            'general': True,
+            'src': [t13fr120.CDC_PF],
+        },
+        'style': {
+            'text': (
+                f'Classified premier cru climat of AOC Pouilly-Fuissé (still white Chardonnay only; no red, no rosé). '
+                f'May be labelled as {local_name} or Pouilly-Fuissé {climat}.'
+            ),
+            'src': [t13fr120.CDC_PF, t13fr120.EU_PF_AM01],
+        },
+        'grapes': {
+            'text': 'Parent AOC Pouilly-Fuissé premier cru rule (arrêté of 5 November 2020, cahier V): 100% Chardonnay B; no accessory varieties.',
+            'src': [t13fr120.CDC_PF],
+        },
+        'levels': {
+            'text': (
+                'Premier cru climat (DGC) of AOC Pouilly-Fuissé (arrêté of 5 November 2020, JORF 21 November 2020, '
+                'BO agri 26 November 2020; premier cru parcel area approved 14 November 2019; 22 classified climats). '
+                'Premier cru minimums: 195 g/l sugar / 12.0% natural alcohol; max average parcel load 9,500 kg/ha; '
+                'base yield 56 hl/ha (ceiling 62 hl/ha); max 13.5% total alcohol after enrichment; wood pieces, '
+                'continuous presses, and irrigation prohibited; min density 8,000 vines/ha; élevage until at least '
+                '1 July after harvest, consumer release from 15 July (ageing before sale, not a keeping claim).'
+            ),
+            'src': [t13fr120.CDC_PF, t13fr120.EU_PF_AM01],
+        },
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) in the commune of {commune}, within the delimited premier cru parcel area of AOC Pouilly-Fuissé (Mâconnais, Saône-et-Loire, Burgundy). Per-climat soil details are not stated in the checked official specification.',
+            'src': [t13fr120.CDC_PF],
+        },
+        'temp': WHITE_TEMP,
+        'glass': WHITE_GLASS,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-pouilly-fuisse', 'why': 'Parent village appellation encompassing all 22 premier cru climats'},
+            {'id': 'fr-saint-veran', 'why': 'Surrounding Mâconnais dry Chardonnay appellation'},
+            {'id': 'fr-macon', 'why': 'Broader Mâconnais regional appellation'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _climat, _local, _commune in t13fr120.CLIMATS:
+    C[_rid] = _fr_pouilly_fuisse_1er(_climat, _local, _commune)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
