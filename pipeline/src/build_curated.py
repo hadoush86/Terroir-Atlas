@@ -31095,6 +31095,95 @@ def _fr_aloxe_1er(climat, local_name):
 for _rid, _cl, _loc in t13fr129.CLIMATS:
     C[_rid] = _fr_aloxe_1er(_cl, _loc)
 
+# ---------------------------------------------------------------- Tier 13, France Pack 29 (Santenay), group 130 (28 Dec 2026)
+import t13_fr26_g130 as t13fr130
+
+C['fr-santenay']['grapes'] = {
+    'text': (
+        'Still red and white (Décret n° 2011-1765, cahier V). Red: Pinot Noir N principal, with Chardonnay B, '
+        'Pinot Blanc B, and Pinot Gris G accessory in mixed plantings only (≤15% total per parcel). White: '
+        'Chardonnay B and Pinot Blanc B.'
+    ),
+    'src': [t13fr130.CDC_SNT, t13fr130.INAO_SNT],
+}
+C['fr-santenay']['levels'] = {
+    'text': (
+        'Santenay AOC (recognised 8 December 1936, officialised 1937; premier cru list 1943; Décret n° 2011-1765 '
+        'of 2 December 2011, JORF 6 December 2011, PDO-FR-A0589): still red and white village and premier cru '
+        'wines across Santenay (Côte-d’Or) and Remigny (Saône-et-Loire; parcel areas approved 2–3 November 1978 '
+        'and 4–5 November 1997; premier cru 20 September 1984), with 12 classified premier cru climats (all '
+        'permitting white or red; labelled as Santenay premier cru, Santenay premier cru + climat, or Santenay '
+        '+ climat alone), plus the red-only Côte de Beaune DGC (immediately after Santenay, no intercalary '
+        'mention). Base yields: village 57 hl/ha white (ceiling 64), 50 hl/ha red (58); premier cru 55 hl/ha '
+        'white (62), 48 hl/ha red (56); max total alcohol after enrichment 13.5% village / 14.0% premier cru; '
+        'élevage until at least 15 March after harvest (≤25 °C), consumer release from 31 March (ageing before '
+        'sale, not a keeping claim).'
+    ),
+    'src': [t13fr130.CDC_SNT, t13fr130.INAO_SNT],
+}
+
+
+def _fr_santenay_1er(climat, local_name):
+    return {
+        'checked': '2026-12-28',
+        'wine': f'{local_name} (Côte de Beaune 1er Cru Red & White)',
+        'colour': 'Red and white',
+        'grape': 'Pinot Noir, Chardonnay',
+        'say': [{'text': local_name, 'na': f'The checked INAO cahier des charges gives no pronunciation guide for {local_name}.', 'src': [t13fr130.CDC_SNT]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked INAO cahier des charges; see parent Santenay for the general Côte de Beaune profile.',
+            'general': True,
+            'src': [t13fr130.CDC_SNT],
+        },
+        'style': {
+            'text': (
+                f'Classified premier cru climat of AOC Santenay (still red or white under cahier III, with no '
+                f'per-climat colour restriction). May be labelled as {local_name} or Santenay {climat}.'
+            ),
+            'src': [t13fr130.CDC_SNT, t13fr130.INAO_SNT],
+        },
+        'grapes': {
+            'text': (
+                'Parent AOC Santenay premier cru rules (Décret n° 2011-1765, cahier V): white — Chardonnay B and '
+                'Pinot Blanc B; red — Pinot Noir N principal, with Chardonnay B, Pinot Blanc B, and Pinot Gris G '
+                'accessory in mixed plantings only (≤15% total per parcel).'
+            ),
+            'src': [t13fr130.CDC_SNT],
+        },
+        'levels': {
+            'text': (
+                'Premier cru climat (DGC, white or red under cahier III) of AOC Santenay (Décret n° 2011-1765 of '
+                '2 December 2011, JORF 6 December 2011; premier cru parcel area approved 20 September 1984; 12 '
+                'classified climats). Premier cru minimums: 187 g/l sugar / 11.5% natural alcohol (white), 189 g/l / '
+                '11.0% (red); base yield 55 hl/ha white, 48 hl/ha red (ceilings 62 / 56 hl/ha); max 14.0% total '
+                'alcohol after enrichment; wood pieces, continuous presses, and irrigation prohibited; min density '
+                '9,000 vines/ha; élevage until at least 15 March after harvest (≤25 °C), consumer release from '
+                '31 March (ageing before sale, not a keeping claim).'
+            ),
+            'src': [t13fr130.CDC_SNT, t13fr130.INAO_SNT],
+        },
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) within the delimited premier cru parcel area of AOC Santenay (communes of Santenay, Côte-d’Or, and Remigny, Saône-et-Loire; per-climat commune and soil details are not stated in the checked official specification).',
+            'src': [t13fr130.CDC_SNT, t13fr130.INAO_SNT],
+        },
+        'temp': _CM_TEMP,
+        'glass': _CM_GLASS,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-santenay', 'why': 'Parent village appellation encompassing all 12 premier cru climats'},
+            {'id': 'fr-chassagne-montrachet', 'why': 'Adjoining village appellation directly north'},
+            {'id': 'fr-maranges', 'why': 'Southernmost Côte de Beaune village immediately southwest'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _cl, _loc in t13fr130.CLIMATS:
+    C[_rid] = _fr_santenay_1er(_cl, _loc)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
