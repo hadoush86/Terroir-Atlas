@@ -31874,6 +31874,127 @@ def _fr_axd_1er(climat, local_name, extra_note):
 for _rid, _cl, _loc, _en in t13fr136.CLIMATS:
     C[_rid] = _fr_axd_1er(_cl, _loc, _en)
 
+
+# Group 137 (29 Dec 2026) — France DGC Pack 36: Pernand-Vergelesses (8 named premier cru climats).
+import t13_fr33_g137 as t13fr137
+
+# Parent stale fixes on fr-pernand-vergelesses (cahier décret n° 2011-1790, JORF 7 Dec 2011).
+C['fr-pernand-vergelesses']['grapes'] = {
+    'text': (
+        'Whites: Chardonnay B and Pinot Blanc B principal, Pinot Gris G accessory (≤10% encépagement, '
+        '≤30% assemblage, cahier V.1a/V.2a/IX.1a). Reds: Pinot Noir N principal, Chardonnay B / Pinot Blanc B / '
+        'Pinot Gris G accessories (mixed plantings only, ≤15% total per parcel, V.1b/V.2b).'
+    ),
+    'src': [t13fr137.CDC_PVG, t13fr137.EAMB_PVG_FICHE],
+}
+C['fr-pernand-vergelesses']['levels'] = {
+    'text': (
+        'Pernand-Vergelesses AOC (recognised 8 December 1936; cahier X cites 1937; premier cru list 1943; '
+        'parcel areas approved 5–6 September 2001; cahier décret n° 2011-1790 of 5 December 2011, EU PDO-FR-A0643): '
+        'village dry white/red (yield 57/50 hl/ha, ceiling 64/58; max total alcohol 13.5%; élevage until 15 March, '
+        'consumer release 31 March), premier cru (8 official climats in cahier II: 3 white-only — Clos Berthet, '
+        'Sous Frétille, Village de Pernand; 5 white/red — Creux de la Net, En Caradeux, Ile des Vergelesses, '
+        'Les Fichots, Vergelesses; yield 55/48 hl/ha, ceiling 62/56; max total alcohol 14.0%; élevage until 15 June, '
+        'release 30 June — ageing before sale, not Keeps for), and red-only DGC « Côte de Beaune » (II.4/III, not '
+        'combinable with premier cru/climat; no separate atlas entry yet).'
+    ),
+    'src': [t13fr137.CDC_PVG, t13fr137.DEC_PVG_2011, t13fr137.EAMB_PVG_FICHE],
+}
+
+
+def _fr_pvg_1er(climat, local_name, white_only, extra_note):
+    srcs = [t13fr137.CDC_PVG, t13fr137.DEC_PVG_2011, t13fr137.EAMB_PVG_FICHE]
+    note_part = f' {extra_note}' if extra_note else ''
+    if white_only:
+        wine_lbl = f'{local_name} (Côte de Beaune 1er Cru Dry White)'
+        colour = 'White'
+        grape = 'Chardonnay'
+        style_col = 'still white only (cahier III per-climat row)'
+        grapes_txt = (
+            'Still white only (cahier III & V): Chardonnay B and Pinot Blanc B principal, '
+            'Pinot Gris G accessory (≤10% of encépagement, ≤30% of assemblage, IX.1a). No red wine under this climat.'
+        )
+        levels_txt = (
+            'Pernand-Vergelesses premier cru mention (AOC recognised 8 December 1936; cahier X cites 1937; '
+            'parcel areas approved 5–6 September 2001; cahier décret n° 2011-1790 of 5 December 2011): '
+            'white-only climat — base yield 55 hl/ha (ceiling 62), min sugar 187 g/l (11.5% potential), '
+            'max total alcohol after enrichment 14.0%, élevage until at least 15 June following harvest (≤25 °C) '
+            'and consumer release from 30 June (ageing before sale, not Keeps for).'
+        )
+        temp_txt = 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites.'
+        glass_txt = 'General guidance: a stemmed glass that closes in at the top, with a narrower bowl for whites; fill it to about a third.'
+        foods = ['seafood', 'poultry', 'cheese']
+    else:
+        wine_lbl = f'{local_name} (Côte de Beaune 1er Cru White & Red)'
+        colour = 'White and red'
+        grape = 'Chardonnay, Pinot Noir'
+        style_col = 'still white or red (cahier III per-climat row)'
+        grapes_txt = (
+            'Whites: Chardonnay B and Pinot Blanc B principal, Pinot Gris G accessory (≤10% encépagement, '
+            '≤30% assemblage, cahier V/IX.1a). Reds: Pinot Noir N principal, Chardonnay B / Pinot Blanc B / '
+            'Pinot Gris G accessories (mixed plantings only, ≤15% total per parcel).'
+        )
+        levels_txt = (
+            'Pernand-Vergelesses premier cru mention (AOC recognised 8 December 1936; cahier X cites 1937; '
+            'parcel areas approved 5–6 September 2001; cahier décret n° 2011-1790 of 5 December 2011): '
+            'base yield 55 hl/ha white (ceiling 62), 48 hl/ha red (ceiling 56); min sugar 187 g/l (11.5% potential) '
+            'white, 189 g/l (11.0%) red; max total alcohol after enrichment 14.0%; élevage until at least 15 June '
+            'following harvest (≤25 °C) and consumer release from 30 June (ageing before sale, not Keeps for).'
+        )
+        temp_txt = 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.'
+        glass_txt = 'General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.'
+        foods = ['poultry', 'meat', 'cheese']
+
+    return {
+        'checked': '2026-12-28',
+        'wine': wine_lbl,
+        'colour': colour,
+        'grape': grape,
+        'say': [{'text': local_name, 'na': f'The checked eAmbrosia Pernand-Vergelesses cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr137.CDC_PVG]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked eAmbrosia cahier des charges; see parent Pernand-Vergelesses for the general profile.',
+            'general': True,
+            'src': [t13fr137.CDC_PVG],
+        },
+        'style': {
+            'text': (
+                f'Official premier cru climat of AOC Pernand-Vergelesses ({style_col}; labelled as '
+                f'Pernand-Vergelesses premier cru {climat} or Pernand-Vergelesses {climat} under cahier II/XII).{note_part}'
+            ),
+            'src': srcs,
+        },
+        'grapes': {'text': grapes_txt, 'src': [t13fr137.CDC_PVG, t13fr137.EAMB_PVG_FICHE]},
+        'levels': {'text': levels_txt, 'src': srcs},
+        'area': {
+            'text': 'Commune of Pernand-Vergelesses (Côte-d’Or), geographic area of AOC Pernand-Vergelesses (cahier IV.1).',
+            'src': [t13fr137.CDC_PVG, t13fr137.EAMB_PVG_FICHE],
+        },
+        'temp': {
+            'text': temp_txt,
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': glass_txt,
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (elevage/release dates are ageing before sale, not Keeps for).'},
+        'food': {'na': f'Not available: the checked eAmbrosia Pernand-Vergelesses cahier names no specific dish pairings for {local_name}.'},
+        'foods': foods,
+        'try': [
+            {'id': 'fr-pernand-vergelesses', 'why': 'Parent village AOC on the western flank of the hill of Corton'},
+            {'id': 'fr-aloxe-corton', 'why': 'Adjacent Côte de Beaune village AOC on the hill of Corton'},
+            {'id': 'fr-savigny-les-beaune', 'why': 'Neighbouring Côte de Beaune village AOC'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _cl, _loc, _wo, _en in t13fr137.CLIMATS:
+    C[_rid] = _fr_pvg_1er(_cl, _loc, _wo, _en)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
