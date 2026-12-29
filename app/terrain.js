@@ -10,7 +10,10 @@ function pixels(img, w = img.naturalWidth, h = img.naturalHeight) {
   return g.getImageData(0, 0, w, h);
 }
 
-export const SLOPE_STOPS = [[0, [40, 120, 70]], [5, [150, 200, 90]], [10, [240, 220, 90]], [20, [240, 150, 60]], [30, [200, 60, 60]], [45, [120, 30, 60]]];
+// gentle to steep: every step stays bright, so no slope sinks into dark land (the old ends were near black once lit)
+export const SLOPE_STOPS = [[0, [72, 170, 150]], [5, [165, 214, 165]], [10, [246, 240, 220]], [20, [250, 172, 112]], [30, [236, 96, 92]], [45, [204, 84, 170]]];
+/** How far the slope colours are lifted out of shade (fx.js, uLift): 0 for every other layer. */
+export const slopeLift = layers => layers.slope && !layers.natural ? 0.75 : 0;
 export const ASPECT_COLS = { N: [70, 110, 220], NE: [80, 170, 210], E: [110, 200, 140], SE: [220, 210, 90], S: [240, 150, 60],
   SW: [230, 90, 70], W: [190, 80, 160], NW: [120, 90, 200] };
 const ASPECTS = ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'];
@@ -83,7 +86,8 @@ export class TerrainTile {
   /** Compose the colour texture for the current layers (imagery + overlays + outside-dimming + outline). */
   compose(layers) {
     // {natural: true}: the land as it looks, for the Window view: imagery only, nothing outside the area dimmed
-    const natural = !!layers.natural;
+    const natural = !!layers.natural, slopeOn = !natural && !!layers.slope && !!this.slope;
+    const u = this.mesh?.material.userData.u; if (u?.uLift) u.uLift.value = slopeLift(layers);
     const cw = this.img.naturalWidth, ch = this.img.naturalHeight;
     const c = this.canvas || (this.canvas = Object.assign(document.createElement('canvas'), { width: cw, height: ch }));
     const g = c.getContext('2d', { willReadFrequently: true });
@@ -105,7 +109,10 @@ export class TerrainTile {
         let col = null;
         if (layers.slope) col = ramp(this.slope[gi]);
         else { const a = this.aspect[gi]; col = a === 255 ? [200, 200, 200] : ASPECT_COLS[ASPECTS[a]]; }
-        d[k] = d[k] * 0.35 + col[0] * 0.65; d[k + 1] = d[k + 1] * 0.35 + col[1] * 0.65; d[k + 2] = d[k + 2] * 0.35 + col[2] * 0.65;
+        if (slopeOn) { // the photo only as a faint grey under the colour: forest, water and lava no longer darken it
+          const l = (110 + (d[k] * 0.3 + d[k + 1] * 0.59 + d[k + 2] * 0.11) * 0.55) * 0.15;
+          d[k] = col[0] * 0.85 + l; d[k + 1] = col[1] * 0.85 + l; d[k + 2] = col[2] * 0.85 + l;
+        } else { d[k] = d[k] * 0.35 + col[0] * 0.65; d[k + 1] = d[k + 1] * 0.35 + col[1] * 0.65; d[k + 2] = d[k + 2] * 0.35 + col[2] * 0.65; }
       }
       // vineyards: a pale cream wash with fine diagonal stripes, a pattern no soil class uses (it was a purple close to Luvisols)
       if (layers.vineyards && vy && vy[k] > 127) {
@@ -113,7 +120,8 @@ export class TerrainTile {
         d[k] = d[k] * (1 - st) + 255 * st; d[k + 1] = d[k + 1] * (1 - st) + 246 * st; d[k + 2] = d[k + 2] * (1 - st) + 214 * st;
       }
       // outside the appellation: darker and partly desaturated, so the area itself stands out (the border is a vector line, fx.js)
-      if (!inside) { const l = (d[k] * 0.3 + d[k + 1] * 0.59 + d[k + 2] * 0.11); d[k] = (d[k] * 0.65 + l * 0.35) * 0.68; d[k + 1] = (d[k + 1] * 0.65 + l * 0.35) * 0.69; d[k + 2] = (d[k + 2] * 0.65 + l * 0.35) * 0.72; }
+      if (!inside && slopeOn) { const l = (d[k] * 0.3 + d[k + 1] * 0.59 + d[k + 2] * 0.11); for (let j = k; j < k + 3; j++) d[j] = (d[j] * 0.6 + l * 0.4) * 0.78; }
+      else if (!inside) { const l = (d[k] * 0.3 + d[k + 1] * 0.59 + d[k + 2] * 0.11); d[k] = (d[k] * 0.65 + l * 0.35) * 0.68; d[k + 1] = (d[k + 1] * 0.65 + l * 0.35) * 0.69; d[k + 2] = (d[k + 2] * 0.65 + l * 0.35) * 0.72; }
     }
     g.putImageData(out, 0, 0);
     if (!this.colorTex) { this.colorTex = new THREE.CanvasTexture(c); this.colorTex.colorSpace = THREE.SRGBColorSpace; }
@@ -161,7 +169,7 @@ export class TerrainTile {
 
   dispose() {
     this.mesh?.geometry.dispose(); this.mesh?.material.dispose();
-    this.colorTex?.dispose(); this.normalTex?.dispose();
+    this.colorTex?.dispose(); this.normalTex?.dispose(); this.shadowTex?.dispose(); // the baked shadow is kept and uploads again if the area reopens
     this.mesh = this.colorTex = this.normalTex = null; this.canvas = null; this._vy = null;
   }
 }

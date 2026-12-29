@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import { OrbitControls } from '../vendor/three/OrbitControls.js';
 import * as M from './map.js';
 import * as Off from './offline.js';
-import { TileLRU } from './terrain.js';
+import { TileLRU, slopeLift } from './terrain.js';
 import { tileMeta } from './climate.js';
 import * as Search from './search.js';
 import { countrySheet, regionSheet, grapeSheet, grapeMapBox, corePointsBox, legendHTML, aboutHTML, APP_VERSION, regionLinks, syncTerrainNotes } from './panel.js';
@@ -1231,6 +1231,7 @@ async function buildTerrainScene(tile, r, regs, keepView = false) {
     FX.patchTerrain(mesh.material, tile.shadowTex, tile.meta.exaggeration, tile.meta.z_range_m);
   }
   mesh.material.userData.u.uContour.value = state.layers.contours ? 1 : 0;
+  mesh.material.userData.u.uLift.value = slopeLift(state.layers);
   const span = Math.max(tile.W, tile.H) * tile.meta.grid.res_m;
   const st = FX.stage(scene, tile, mesh, pal, span);
   st.sky.material.uniforms.uSun.value.copy(sd);

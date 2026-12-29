@@ -206,17 +206,17 @@ export function bakeShadow(tile, dir) {
 }
 
 // ---------------------------------------------------------------- terrain shader additions
-/** Patch the terrain material: sun shadows, contour lines. Uniforms live on material.userData.u. */
+/** Patch the terrain material: sun shadows, contour lines, the slope layer's lift out of shade. Uniforms live on material.userData.u. */
 export function patchTerrain(mat, shadowTex, ex, zRange) {
   const relief = Math.max(1, zRange[1] - zRange[0]);
   const step = [5, 10, 20, 25, 50, 100, 200, 250, 500].find(v => relief / v <= 24) || 1000;
-  const u = { uShadow: { value: shadowTex }, uUseShadow: { value: shadowTex ? 1 : 0 }, uContour: { value: 0 }, uStep: { value: step * ex } };
+  const u = { uShadow: { value: shadowTex }, uUseShadow: { value: shadowTex ? 1 : 0 }, uContour: { value: 0 }, uStep: { value: step * ex }, uLift: { value: 0 } };
   mat.userData.u = u; mat.userData.contourStep = step;
   mat.onBeforeCompile = sh => {
     Object.assign(sh.uniforms, u);
     sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying float vH;')
       .replace('#include <begin_vertex>', '#include <begin_vertex>\nvH = transformed.z;');
-    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying float vH;\nuniform sampler2D uShadow;\nuniform float uUseShadow, uContour, uStep;')
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying float vH;\nuniform sampler2D uShadow;\nuniform float uUseShadow, uContour, uStep, uLift;')
       .replace('#include <map_fragment>', `#include <map_fragment>
 if (uContour > .5) {
   float q = vH / uStep, w = fwidth(q), d = abs(fract(q - .5) - .5);
@@ -225,9 +225,15 @@ if (uContour > .5) {
   diffuseColor.rgb = mix(diffuseColor.rgb, mix(vec3(1., .93, .78), vec3(.07, .05, .03), .55), ln * (.38 + .4 * major));
 }`)
       .replace('#include <lights_fragment_end>', `#include <lights_fragment_end>
-{ float shd = mix(1., texture2D(uShadow, vMapUv).r, uUseShadow); reflectedLight.directDiffuse *= shd; reflectedLight.directSpecular *= shd; }`);
+{ float shd = mix(1., texture2D(uShadow, vMapUv).r, uUseShadow);
+#if NUM_DIR_LIGHTS > 0
+  // slope colours are a chart: soften shade and self-shadow so the same slope reads the same on both sides of a hill
+  shd = mix(shd, max(shd, .7), uLift);
+  reflectedLight.directDiffuse = mix(reflectedLight.directDiffuse, .5 * reflectedLight.directDiffuse + .36 * directionalLights[0].color * BRDF_Lambert(material.diffuseColor), uLift);
+#endif
+  reflectedLight.directDiffuse *= shd; reflectedLight.directSpecular *= shd; }`);
   };
-  mat.customProgramCacheKey = () => 'ta-terrain-v1';
+  mat.customProgramCacheKey = () => 'ta-terrain-v2';
   mat.needsUpdate = true;
 }
 
