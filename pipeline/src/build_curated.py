@@ -31184,6 +31184,171 @@ def _fr_santenay_1er(climat, local_name):
 for _rid, _cl, _loc in t13fr130.CLIMATS:
     C[_rid] = _fr_santenay_1er(_cl, _loc)
 
+# ---------------------------------------------------------------- Tier 13, France Pack 30 (Bourgogne), group 131 (28 Dec 2026)
+import t13_fr27_g131 as t13fr131
+
+C['fr-bourgogne']['levels'] = {
+    'text': (
+        'Regional AOC Bourgogne (recognised 31 July 1937; current cahier homologated by arrêté of 27 October 2026, '
+        'JORF 29 October 2026): still white, red, and rosé wines across >300 communes in 4 departments (Yonne, '
+        'Côte-d’Or, Saône-et-Loire, and Rhône for Beaujolais-cru parcels), with 14 named dénominations géographiques '
+        'complémentaires (DGCs — not premier cru climats): 10 white/red/rosé (Chitry, Coulanges-la-Vineuse, Côte '
+        'Chalonnaise, Côte Saint-Jacques, Côtes d’Auxerre, Hautes Côtes de Beaune, Hautes Côtes de Nuits, La '
+        'Chapelle Notre-Dame, Le Chapitre, Montrecul ou Montre-Cul ou En Montre-Cul), 2 white/red (Côte d’Or added '
+        '30 October 2017; Côtes du Couchois white newly authorised 27 October 2026), 1 red/rosé (Epineuil), and '
+        '1 white only (Tonnerre). Vézelay was removed in October 2017 and is now a separate AOC.'
+    ),
+    'src': [t13fr131.CDC_BGN, t13fr131.ARR_BGN_2026, t13fr131.ARR_BGN_2017],
+}
+
+
+def _fr_bourgogne_dgc(dgc, local_name, gkey, communes, density_note):
+    if gkey == 'wrr_yonne':
+        wine = f'{local_name} (Yonne Bourgogne DGC White, Red & Rosé)'
+        colour = 'White, red and rosé'
+        grape = 'Chardonnay, Pinot Noir, César'
+        style = 'Dénomination géographique complémentaire (DGC) of regional AOC Bourgogne in the Yonne producing still white, red, and rosé wines (not a premier cru climat).'
+        levels = (
+            'Regional DGC (white, red, or rosé; cahier III) of AOC Bourgogne (arrêté of 27 October 2026, JORF '
+            '29 October 2026; 14 DGCs). Minimums: white 170 g/l sugar / 10.5% natural alcohol, red 180 / 10.5%, '
+            'rosé 170 / 10.5% (VII.2); base yields 66 hl/ha white, 58 hl/ha red/rosé (butoir 77 / 67 hl/ha; VIII); '
+            'max total alcohol after enrichment 13% white / 13.5% red and rosé (IX.1d); density ≥7,000 vines/ha; '
+            'wood pieces and continuous presses prohibited; general Code rural D.645-17 release.'
+        )
+        temp, glass = MIX_TEMP9, MIX_GLASS9
+        srcs = [t13fr131.CDC_BGN, t13fr131.ARR_BGN_2026]
+    elif gkey == 'wrr':
+        wine = f'{local_name} (Bourgogne DGC White, Red & Rosé)'
+        colour = 'White, red and rosé'
+        grape = 'Chardonnay, Pinot Noir'
+        style = 'Dénomination géographique complémentaire (DGC) of regional AOC Bourgogne producing still white, red, and rosé wines (not a premier cru climat).'
+        levels = (
+            'Regional DGC (white, red, or rosé; cahier III) of AOC Bourgogne (arrêté of 27 October 2026, JORF '
+            '29 October 2026; 14 DGCs). Minimums: white 170 g/l / 10.5%, red 180 / 10.5%, rosé 170 / 10.5% (VII.2); '
+            'base yields 66 hl/ha white, 58 hl/ha red/rosé (butoir 77 / 67 hl/ha; VIII); max total alcohol after '
+            'enrichment 13% white / 13.5% red and rosé (IX.1d); density ≥7,000 vines/ha; wood pieces and continuous '
+            'presses prohibited; general Code rural D.645-17 release.'
+        )
+        temp, glass = MIX_TEMP9, MIX_GLASS9
+        srcs = [t13fr131.CDC_BGN, t13fr131.ARR_BGN_2026]
+    elif gkey == 'wrr_hc':
+        wine = f'{local_name} (Bourgogne Hautes Côtes DGC White, Red & Rosé)'
+        colour = 'White, red and rosé'
+        grape = 'Chardonnay, Pinot Noir'
+        style = 'Dénomination géographique complémentaire (DGC) of regional AOC Bourgogne producing still white, red, and rosé wines from the higher slopes (not a premier cru climat).'
+        levels = (
+            'Regional DGC (white, red, or rosé; cahier III) of AOC Bourgogne (arrêté of 27 October 2026, JORF '
+            '29 October 2026; 14 DGCs). Minimums: white 170 g/l / 10.5%, red 180 / 10.5%, rosé 170 / 10.5% (VII.2); '
+            'base yields 66 hl/ha white, 60 hl/ha red/rosé (butoir 77 / 66 hl/ha; vines <5,000/ha ×0.90, butoir '
+            '65/60; VIII); max parcel load 10,500 kg/ha white, 9,500 red/rosé; max total alcohol after enrichment '
+            '13% white / 13.5% red and rosé; density ≥4,000 vines/ha; élevage until at least 1 March after harvest '
+            '(≤25 °C), consumer release from 15 March (ageing before sale, not a keeping claim).'
+        )
+        temp, glass = MIX_TEMP9, MIX_GLASS9
+        srcs = [t13fr131.CDC_BGN, t13fr131.ARR_BGN_2026]
+    elif gkey == 'wrr_ld':
+        wine = f'{local_name} (Bourgogne Lieu-Dit DGC White, Red & Rosé)'
+        colour = 'White, red and rosé'
+        grape = 'Chardonnay, Pinot Noir'
+        style = 'Dénomination géographique complémentaire (DGC) of regional AOC Bourgogne covering a lieu-dit of limited surface (still a DGC, not a premier cru climat).'
+        levels = (
+            'Regional DGC (lieu-dit of limited surface, white, red, or rosé; cahier III, X.1b) of AOC Bourgogne '
+            '(arrêté of 27 October 2026, JORF 29 October 2026; 14 DGCs). Minimums: white 170 g/l / 10.5%, red 180 '
+            '/ 10.5%, rosé 170 / 10.5% (VII.2); base yields 66 hl/ha white, 58 hl/ha red/rosé (butoir 77 / 67 hl/ha; '
+            'VIII); max total alcohol after enrichment 13% white / 13.5% red and rosé; density ≥9,000 vines/ha; '
+            'wood pieces and continuous presses prohibited; general Code rural D.645-17 release.'
+        )
+        temp, glass = MIX_TEMP9, MIX_GLASS9
+        srcs = [t13fr131.CDC_BGN, t13fr131.ARR_BGN_2026]
+    elif gkey == 'wr_cor':
+        wine = f'{local_name} (Bourgogne DGC White & Red)'
+        colour = 'White and red'
+        grape = 'Chardonnay, Pinot Noir'
+        style = 'Dénomination géographique complémentaire (DGC) of regional AOC Bourgogne added in 2017, producing still white and red wines only (no rosé; not a premier cru climat).'
+        levels = (
+            'Regional DGC (white or red only, no rosé; cahier III) of AOC Bourgogne, added by arrêté of 30 October '
+            '2017 (JORF 9 November 2017; geographic area approved 12 February 2015; current cahier 27 October '
+            '2026). Minimums: white 178 g/l / 11.0%, red 180 / 10.5% (VII.2); base yields 66 hl/ha white, 58 hl/ha '
+            'red (butoir 77 / 67 hl/ha; VIII); max parcel load 10,500 kg/ha white, 9,000 red; max total alcohol '
+            'after enrichment 13.5% white / 13.2% red; density ≥9,000 vines/ha; general Code rural D.645-17 release.'
+        )
+        temp, glass = _CM_TEMP, _CM_GLASS
+        srcs = [t13fr131.CDC_BGN, t13fr131.ARR_BGN_2026, t13fr131.ARR_BGN_2017]
+    elif gkey == 'wr_couchois':
+        wine = f'{local_name} (Bourgogne DGC White & Red)'
+        colour = 'White and red'
+        grape = 'Chardonnay, Pinot Noir'
+        style = 'Dénomination géographique complémentaire (DGC) of regional AOC Bourgogne producing still white and red wines (no rosé; white newly authorised in October 2026 cahier).'
+        levels = (
+            'Regional DGC (white or red only, no rosé; white newly authorised by arrêté of 27 October 2026, JORF '
+            '29 October 2026; red-only in earlier versions) of AOC Bourgogne. Minimums: white 170 g/l / 10.5%, red '
+            '180 / 10.5% (VII.2); base yields 66 hl/ha white, 58 hl/ha red (butoir 77 / 67 hl/ha; VIII); max total '
+            'alcohol after enrichment 13% white / 13.5% red; density ≥7,000 vines/ha; general Code rural D.645-17 release.'
+        )
+        temp, glass = _CM_TEMP, _CM_GLASS
+        srcs = [t13fr131.CDC_BGN, t13fr131.ARR_BGN_2026]
+    elif gkey == 'rr_yonne':
+        wine = f'{local_name} (Yonne Bourgogne DGC Red & Rosé)'
+        colour = 'Red and rosé'
+        grape = 'Pinot Noir, César'
+        style = 'Dénomination géographique complémentaire (DGC) of regional AOC Bourgogne in the Yonne producing still red and rosé wines only (no white; not a premier cru climat).'
+        levels = (
+            'Regional DGC (red or rosé only, no white; cahier III) of AOC Bourgogne (arrêté of 27 October 2026, '
+            'JORF 29 October 2026; 14 DGCs). Minimums: red 180 g/l / 10.5%, rosé 170 / 10.5% (VII.2); base yield '
+            '58 hl/ha (butoir 67 hl/ha; VIII); max total alcohol after enrichment 13.5%; density ≥7,000 vines/ha; '
+            'wood pieces and continuous presses prohibited; general Code rural D.645-17 release.'
+        )
+        temp, glass = RED_TEMP, RED_GLASS
+        srcs = [t13fr131.CDC_BGN, t13fr131.ARR_BGN_2026]
+    else:  # w_tonnerre
+        wine = f'{local_name} (Yonne Bourgogne DGC White)'
+        colour = 'White only'
+        grape = 'Chardonnay, Pinot Blanc'
+        style = 'Dénomination géographique complémentaire (DGC) of regional AOC Bourgogne in the Yonne producing still white wine only (not a premier cru climat).'
+        levels = (
+            'Regional DGC (white only; cahier III) of AOC Bourgogne (arrêté of 27 October 2026, JORF 29 October '
+            '2026; 14 DGCs). Minimums: 170 g/l / 10.5% natural alcohol (VII.2); base yield 63 hl/ha (butoir 77 '
+            'hl/ha; VIII); max total alcohol after enrichment 13%; density ≥7,000 vines/ha; wood pieces and '
+            'continuous presses prohibited; general Code rural D.645-17 release.'
+        )
+        temp, glass = WHITE_TEMP, WHITE_GLASS
+        srcs = [t13fr131.CDC_BGN, t13fr131.ARR_BGN_2026]
+    return {
+        'checked': '2026-12-28',
+        'wine': wine,
+        'colour': colour,
+        'grape': grape,
+        'say': [{'text': local_name, 'na': f'The checked INAO cahier des charges gives no pronunciation guide for {local_name}.', 'src': srcs}],
+        'taste': {
+            'text': 'Per-DGC tasting profile is not stated in the checked INAO cahier des charges; see parent Bourgogne for the general regional profile.',
+            'general': True,
+            'src': srcs,
+        },
+        'style': {'text': style, 'src': srcs},
+        'grapes': {'text': t13fr131.GRAPE_NOTES[gkey], 'src': srcs},
+        'levels': {'text': levels, 'src': srcs},
+        'area': {
+            'text': f'Named regional DGC ({dgc}) within AOC Bourgogne covering {communes} (cahier IV; {density_note}). Per-DGC soil details are not stated in the checked official specification.',
+            'src': srcs,
+        },
+        'temp': temp,
+        'glass': glass,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-bourgogne', 'why': 'Parent regional AOC encompassing all 14 named DGCs'},
+            {'id': 'fr-chablis', 'why': 'Northern Burgundy Chardonnay AOC in the Yonne'},
+            {'id': 'fr-vezelay', 'why': 'Former Bourgogne DGC elevated to standalone AOC in October 2017'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _dgc, _loc, _gk, _comm, _dens in t13fr131.DGCS:
+    C[_rid] = _fr_bourgogne_dgc(_dgc, _loc, _gk, _comm, _dens)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
