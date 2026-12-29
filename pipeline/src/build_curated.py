@@ -32298,6 +32298,93 @@ def _fr_blg_1er(rid, climat, local_name, counterpart_id, counterpart_label, comm
 for _row in t13fr140.CLIMATS:
     C[_row[0]] = _fr_blg_1er(*_row)
 
+
+# Group 141 (29 Dec 2026) — France DGC Pack 40: Chablis Grand Cru (7 named grand cru climats, complete).
+import t13_fr37_g141 as t13fr141
+
+# Parent stale fixes on fr-chablis-grand-cru (refreshed from 2011 to arrêté 24 October 2024, JORF 9 Nov 2024).
+C['fr-chablis-grand-cru']['grapes'] = {
+    'text': 'Still dry white only (cahier III, V & IX.1a): Chardonnay B exclusively (100%, locally beaunois; no accessory varieties).',
+    'src': [t13fr141.CDC_CGC, t13fr141.ARR_CGC_2024],
+}
+C['fr-chablis-grand-cru']['levels'] = {
+    'text': (
+        'Chablis grand cru AOC (recognised 13 January 1938; parcel areas approved 30 November 2023; '
+        'cahier arrêté 24 October 2024, JORF 9 November 2024, EU PDO-FR-A0505): still dry white only — '
+        'single tier (yield 54 hl/ha, ceiling 64; min sugar 178 g/l / 11.0% potential; max total alcohol 13.5%; '
+        'élevage until 15 March following harvest, consumer release 31 March — ageing before sale, not Keeps for). '
+        'May be followed by one of 7 official climats from that climat’s particular parcel area only (II/IV.2b): '
+        'Blanchot, Bougros, Grenouilles, Les Clos, Preuses, Valmur, Vaudésir.'
+    ),
+    'src': [t13fr141.CDC_CGC, t13fr141.ARR_CGC_2024],
+}
+
+
+def _fr_cgc_climat(rid, climat, local_name, extra_note, _aliases):
+    srcs = [t13fr141.CDC_CGC, t13fr141.ARR_CGC_2024]
+    note_part = f' {extra_note}' if extra_note else ''
+    return {
+        'checked': '2026-12-28',
+        'wine': f'{local_name} (Chablis Grand Cru Dry White)',
+        'colour': 'White',
+        'grape': 'Chardonnay',
+        'say': [{'text': local_name, 'na': f'The checked Chablis grand cru cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr141.CDC_CGC]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked cahier des charges; see parent Chablis Grand Cru for the general profile.',
+            'general': True,
+            'src': [t13fr141.CDC_CGC],
+        },
+        'style': {
+            'text': (
+                f'Official grand cru climat of AOC Chablis grand cru (still dry white only, 100% Chardonnay B; '
+                f'climat name indicates origin from {climat}’s particular parcel area only, cahier II/IV.2b/XII).{note_part}'
+            ),
+            'src': srcs,
+        },
+        'grapes': {
+            'text': 'Still dry white only (cahier III, V & IX.1a): Chardonnay B exclusively (100%, locally beaunois; no accessory varieties).',
+            'src': srcs,
+        },
+        'levels': {
+            'text': (
+                'Chablis grand cru AOC climat (AOC recognised 13 January 1938; parcel areas approved 30 November 2023; '
+                'cahier arrêté 24 October 2024, JORF 9 November 2024): base yield 54 hl/ha (ceiling 64); min sugar '
+                '178 g/l (11.0% potential); max total alcohol after enrichment 13.5%; finished wine ≤3 g/l fermentable '
+                'sugar (≤4 g/l if total acidity ≥55.10 meq/l); élevage until at least 15 March following harvest (≤25 °C) '
+                'and consumer release from 31 March (ageing before sale, not Keeps for).'
+            ),
+            'src': srcs,
+        },
+        'area': {
+            'text': 'Commune of Chablis (Yonne), sole commune of AOC Chablis grand cru on the right bank of the Serein (cahier IV.1).',
+            'src': [t13fr141.CDC_CGC],
+        },
+        'temp': {
+            'text': 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a narrower bowl for whites; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (cahier X mentions fullness at around 10 years at AOC level, not per climat; elevage/release dates are ageing before sale, not Keeps for).'},
+        'food': {'na': f'Not available: the checked Chablis grand cru cahier names no specific dish pairings for {local_name}.'},
+        'foods': ['seafood', 'poultry', 'cheese'],
+        'try': [
+            {'id': 'fr-chablis-grand-cru', 'why': 'Parent Grand Cru AOC uniting all 7 right-bank climats'},
+            {'id': 'fr-chablis', 'why': 'Separate village & premier cru AOC across 17 Yonne communes'},
+            {'id': 'fr-petit-chablis', 'why': 'Separate surrounding AOC'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _row in t13fr141.CLIMATS:
+    C[_row[0]] = _fr_cgc_climat(*_row)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
