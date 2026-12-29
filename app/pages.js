@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['28 December 2026', '10.326', ['Group 131 curated France Pack 30 Bourgogne — all 14 named regional DGCs (per 27 October 2026 cahier: 10 white/red/rosé, 2 white/red incl. Couchois white newly authorised, Epineuil red/rosé, Tonnerre white only) + parent 2026 cahier levels update (2,798 curated total).']],
   ['28 December 2026', '10.325', ['Group 130 curated France Pack 29 Santenay — all 12 named premier cru climats (still red or white per Décret n° 2011-1765 cahier III) + parent Décret 2011-1765 grapes/levels fix (generic premier-cru and Côte de Beaune DGC entries excluded; 2,784 curated total).']],
   ['28 December 2026', '10.324', ['Group 129 curated France Pack 28 Aloxe-Corton — all 14 named premier cru climats (still red or white per Décret n° 2011-1369 cahier III; official Les Chaillots with Les Chaillots blanc alias) + parent Décret 2011-1369 grapes/levels fix (generic premier-cru entry excluded; 2,772 curated total).']],
   ['28 December 2026', '10.323', ['Group 128 curated France Pack 27 Vosne-Romanée — all 14 named premier cru climats (still red only per 24 December 2024 cahier; Les Petits Monts official spelling with Les Petis Monts alias) + parent 2024 cahier levels update (generic premier-cru entry excluded; 2,758 curated total).']],
