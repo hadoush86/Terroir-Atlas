@@ -14,7 +14,7 @@
   "status": "national_only",
   "year_created": {
    "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "note": "AOC Santenay initially recognised by decree of 8 December 1936 (officialised 1937 per cahier X/INAO); premier cru climat list recognised 1943; delimited parcel area approved 2–3 November 1978 and 4–5 November 1997, premier cru parcel area approved 20 September 1984 (cahier IV.2); current cahier des charges homologated by Décret n° 2011-1765 of 2 December 2011 (JORF 6 December 2011). Individual climat decree date is not stated separately in the checked documents."
   },
   "governing_body": "INAO",
   "status_note": "Complementary geographical name within the AOC Santenay",
@@ -60,7 +60,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -71,15 +72,58 @@
    "pinot-noir"
   ],
   "unresolved": [],
-  "note": "As permitted for Santenay: this complementary geographical name is governed by that appellation's product specification, which can restrict a named unit further (for example to one colour).",
+  "note": "Still white or red permitted (Décret n° 2011-1765, cahier III, no per-climat colour restriction). White (cahier V.1a): Chardonnay B and Pinot Blanc B. Red (cahier V.1b, V.2): Pinot Noir N principal, with Chardonnay B, Pinot Blanc B, and Pinot Gris G accessory in mixed plantings only (≤15% per parcel).",
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4582",
+    "title": "Cahier des charges de l’AOC Santenay (homologué par décret n° 2011-1765 du 2 décembre 2011, JORF 6 décembre 2011, PDO-FR-A0589)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/node/587",
+    "title": "Fiche produit INAO : Santenay (12 lieux-dits classés premier cru, communes de Santenay et Remigny)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Santenay premier cru Beauregard is one of 12 classified premier cru climats (dénomination géographique complémentaire) within AOC Santenay (Côte de Beaune, Burgundy; communes of Santenay, Côte-d’Or, and Remigny, Saône-et-Loire). AOC Santenay was initially recognised by decree of 8 December 1936 (officialised 1937 per cahier X/INAO), its premier cru climat list was recognised in 1943, the premier cru parcel area was approved on 20 September 1984, and the current cahier des charges was homologated by Décret n° 2011-1765 of 2 December 2011 (JORF 6 December 2011). Still white and red wines are permitted with no per-climat colour restriction.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "AOC Santenay initially recognised (decree of 8 December 1936; officialised 1937)"
+   },
+   {
+    "year": 1943,
+    "event": "Premier cru climat list recognised"
+   },
+   {
+    "year": 1984,
+    "event": "Premier cru parcel area approved by INAO (20 September 1984)"
+   },
+   {
+    "year": 2011,
+    "event": "Cahier des charges homologated by Décret n° 2011-1765 (2 December 2011, JORF 6 December 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4582",
+    "title": "Cahier des charges de l’AOC Santenay (homologué par décret n° 2011-1765 du 2 décembre 2011, JORF 6 décembre 2011, PDO-FR-A0589)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/node/587",
+    "title": "Fiche produit INAO : Santenay (12 lieux-dits classés premier cru, communes de Santenay et Remigny)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-28",
+    "tier": "official"
    }
   ]
  }
