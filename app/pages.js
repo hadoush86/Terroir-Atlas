@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['28 December 2026', '10.320', ['Group 125 curated France Pack 24 Puligny-Montrachet — all 17 named premier cru climats (3 white-only in Blagny parcel area, 14 white-or-red per Décret n° 2011-1298 cahier III) + parent Décret 2011-1298 grapes/levels fix (generic premier-cru and Côte de Beaune DGC entries excluded; 2,713 curated total).']],
   ['28 December 2026', '10.319', ['Group 124 curated France Pack 23 Côtes du Rhône Villages — 20 mapped village DGCs (10 white/red/rosé, 10 white/red under 27 November 2026 cahier III) + parent 2026 cahier grapes/levels fix (missing Visan held for separate creation group; Laudun now standalone AOC; 2,696 curated total).']],
   ['28 December 2026', '10.318', ['Group 123 curated France Pack 22 Meursault — all 19 named premier cru climats (9 white-only, 10 white-or-red per 4 June 2026 cahier III) + parent 2026 cahier grapes/levels fix (generic premier-cru and Côte de Beaune DGC entries excluded; 2,676 curated total).']],
   ['28 December 2026', '10.317', ['Group 122 curated France Pack 21 Morey-Saint-Denis — all 20 named premier cru climats (incl. Monts Luisants Aligoté B exception) + parent Décret 2011-1803 grapes/levels fix (generic premier-cru entry excluded; 2,657 curated total).']],

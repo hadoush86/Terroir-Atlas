@@ -14,7 +14,7 @@
   "status": "national_only",
   "year_created": {
    "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "note": "AOC Puligny-Montrachet recognised 31 July 1937; general parcel area approved by INAO 18 February 1982 and premier cru parcel area approved 17–18 May 1984 (cahier IV); current cahier des charges homologated by Décret n° 2011-1298 of 12 October 2011 (JORF 14 October 2011). Individual climat decree date is not stated separately in the checked documents."
   },
   "governing_body": "INAO",
   "status_note": "Complementary geographical name within the AOC Puligny-Montrachet",
@@ -60,7 +60,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -71,15 +72,44 @@
    "pinot-noir"
   ],
   "unresolved": [],
-  "note": "As permitted for Puligny-Montrachet: this complementary geographical name is governed by that appellation's product specification, which can restrict a named unit further (for example to one colour).",
+  "note": "Still white or red for this climat (cahier III per-climat list). White (Décret n° 2011-1298, cahier V): Chardonnay B and Pinot Blanc B. Red: Pinot Noir N principal, with Chardonnay B, Pinot Blanc B, and Pinot Gris G accessory in mixed plantings only (≤15% per parcel).",
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4419",
+    "title": "Cahier des charges de l’AOC Puligny-Montrachet (homologué par décret n° 2011-1298 du 12 octobre 2011, JORF 14 octobre 2011)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Puligny-Montrachet premier cru Champ Canet is one of 17 classified premier cru climats (dénomination géographique complémentaire) within AOC Puligny-Montrachet (Côte de Beaune, Côte-d’Or, Burgundy). AOC Puligny-Montrachet was initially recognised by decree of 31 July 1937; the delimited general parcel area was approved by INAO on 18 February 1982, the premier cru parcel area on 17–18 May 1984, and the current cahier des charges was homologated by Décret n° 2011-1298 of 12 October 2011 (JORF 14 October 2011). Still white and red wines are permitted under cahier III.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "AOC Puligny-Montrachet initially recognised (decree of 31 July 1937)"
+   },
+   {
+    "year": 1982,
+    "event": "Delimited general parcel area approved by INAO (18 February 1982)"
+   },
+   {
+    "year": 1984,
+    "event": "Premier cru parcel area approved by INAO (17–18 May 1984)"
+   },
+   {
+    "year": 2011,
+    "event": "Cahier des charges homologated by Décret n° 2011-1298 (12 October 2011, JORF 14 October 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4419",
+    "title": "Cahier des charges de l’AOC Puligny-Montrachet (homologué par décret n° 2011-1298 du 12 octobre 2011, JORF 14 octobre 2011)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
    }
   ]
  }
