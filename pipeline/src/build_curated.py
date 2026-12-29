@@ -8015,7 +8015,7 @@ C['us-chehalem-mountains'] = {
     'taste': {'text': 'Bright red-fruited, earthy Pinot Noir and crisp, mineral Chardonnay and Pinot Gris reflecting three distinct hillside soil families—basalt, marine sediment and loess.', 'general': True, 'src': [t5na5.ECFR_CHE, t5na5.TTB_LIST]},
     'style': {'text': 'Cool-climate dry reds (led by Pinot Noir) and crisp still and sparkling whites across varied ridge aspects.', 'general': True, 'src': [t5na5.ECFR_CHE, t5na5.TTB_LIST]},
     'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Pinot Noir, Chardonnay, Pinot Gris, Riesling and Grüner Veltliner.', 'src': [t5na5.ECFR_425, t5na5.ECFR_CHE]},
-    'levels': {'text': 'Chehalem Mountains AVA (27 CFR § 9.205, effective 24 November 2006): nested within Willamette Valley AVA; contains Ribbon Ridge and Laurelwood District sub-AVAs; ≥85% grapes grown in the AVA.', 'src': [t5na5.ECFR_CHE, t5na5.ECFR_425]},
+    'levels': {'text': 'Chehalem Mountains AVA (27 CFR § 9.205, effective 27 December 2006): nested within Willamette Valley AVA; contains Ribbon Ridge and Laurelwood District sub-AVAs; ≥85% grapes grown in the AVA.', 'src': [t5na5.ECFR_CHE, t5na5.ECFR_425]},
     'area': {'text': 'Twenty-mile hillside ridge across Washington and Yamhill counties in the northern Willamette Valley (Oregon).', 'src': [t5na5.ECFR_CHE]},
     'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Chehalem Mountains wines'), 'age': NO_AGE9('Chehalem Mountains'),
     'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.205 rule names no specific dish pairings.'), 'foods': ['poultry', 'pork', 'seafood'],
@@ -8909,7 +8909,7 @@ C['us-leelanau-peninsula'] = {
     'taste': {'text': 'Crisp, aromatic cool-climate Riesling, Pinot Gris and Pinot Blanc with orchard-fruit purity and brisk acidity, alongside light-bodied Cabernet Franc, Pinot Noir and traditional-method sparkling wines.', 'general': True, 'src': [t6na6.ECFR_LEE, t6na6.TTB_LIST]},
     'style': {'text': 'Lake-effect cool-climate dry and off-dry aromatic whites, crisp sparkling wines and light reds.', 'general': True, 'src': [t6na6.ECFR_LEE, t6na6.TTB_LIST]},
     'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Riesling, Pinot Gris, Pinot Blanc, Chardonnay, Pinot Noir and Cabernet Franc.', 'src': [t6na6.ECFR_425, t6na6.ECFR_LEE]},
-    'levels': {'text': 'Leelanau Peninsula AVA (27 CFR § 9.40, effective 15 March 1982): ≥85% grapes grown in the AVA.', 'src': [t6na6.ECFR_LEE, t6na6.ECFR_425]},
+    'levels': {'text': 'Leelanau Peninsula AVA (27 CFR § 9.40, effective 29 April 1982): ≥85% grapes grown in the AVA.', 'src': [t6na6.ECFR_LEE, t6na6.ECFR_425]},
     'area': {'text': 'Sandy glacial-moraine peninsula extending into Lake Michigan along the 45th parallel in north-western Michigan.', 'src': [t6na6.ECFR_LEE]},
     'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Leelanau Peninsula wines'), 'age': NO_AGE9('Leelanau Peninsula'),
     'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.40 rule names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
@@ -10141,7 +10141,7 @@ C['us-umpqua-valley'] = {
     'taste': {'text': 'Transitional style pairing cool-climate Pinot Noir, Pinot Gris and Riesling in the north with structured Tempranillo and Syrah in warmer southern pockets.', 'general': True, 'src': [t7na7.ECFR_UMV, t7na7.TTB_LIST]},
     'style': {'text': 'Diverse river-basin dry red and white wines linking Willamette Valley to southern Oregon.', 'general': True, 'src': [t7na7.ECFR_UMV, t7na7.TTB_LIST]},
     'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings span Pinot Noir, Pinot Gris, Tempranillo, Syrah and Riesling.', 'src': [t7na7.ECFR_425, t7na7.ECFR_UMV]},
-    'levels': {'text': 'Umpqua Valley AVA (27 CFR § 9.89, effective 16 March 1984): nested within Southern Oregon AVA; ≥85% grapes grown in the AVA.', 'src': [t7na7.ECFR_UMV, t7na7.ECFR_425]},
+    'levels': {'text': 'Umpqua Valley AVA (27 CFR § 9.89, effective 30 April 1984): nested within Southern Oregon AVA; ≥85% grapes grown in the AVA.', 'src': [t7na7.ECFR_UMV, t7na7.ECFR_425]},
     'area': {'text': 'Rolling river basins of Douglas County in Southern Oregon.', 'src': [t7na7.ECFR_UMV]},
     'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Umpqua Valley wines'), 'age': NO_AGE9('Umpqua Valley'),
     'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.89 rule names no specific dish pairings.'), 'foods': ['meat', 'poultry', 'seafood'],
@@ -10219,7 +10219,7 @@ C['us-old-mission-peninsula'] = {
     'taste': {'text': 'Crisp, aromatic Riesling and Pinot Grigio alongside fresh-acid Chardonnay, Pinot Noir and Cabernet Franc buffered by Grand Traverse Bay.', 'general': True, 'src': [t7na7.ECFR_OMP, t7na7.TTB_LIST]},
     'style': {'text': 'Cool-climate Lake Michigan peninsula dry and off-dry whites and light reds.', 'general': True, 'src': [t7na7.ECFR_OMP, t7na7.TTB_LIST]},
     'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Riesling, Pinot Grigio, Chardonnay, Pinot Noir and Cabernet Franc.', 'src': [t7na7.ECFR_425, t7na7.ECFR_OMP]},
-    'levels': {'text': 'Old Mission Peninsula AVA (27 CFR § 9.114, effective 21 May 1987): standalone northwestern Michigan AVA; ≥85% grapes grown in the AVA.', 'src': [t7na7.ECFR_OMP, t7na7.ECFR_425]},
+    'levels': {'text': 'Old Mission Peninsula AVA (27 CFR § 9.114, effective 8 July 1987): standalone northwestern Michigan AVA; ≥85% grapes grown in the AVA.', 'src': [t7na7.ECFR_OMP, t7na7.ECFR_425]},
     'area': {'text': 'Eighteen-mile peninsula extending into Grand Traverse Bay on Lake Michigan, northwestern Michigan.', 'src': [t7na7.ECFR_OMP]},
     'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Old Mission Peninsula wines'), 'age': NO_AGE9('Old Mission Peninsula'),
     'food': NA('Not available: the checked TTB / eCFR 27 CFR § 9.114 rule names no specific dish pairings.'), 'foods': ['seafood', 'poultry', 'cheese'],
@@ -26285,7 +26285,7 @@ C['us-adelaida-district'] = _us_ava(
 )
 
 C['us-alexandria-lakes'] = _us_ava(
-    'Alexandria Lakes', '9.177', '14 January 2003',
+    'Alexandria Lakes', '9.177', '1 August 2005',
     'standalone west-central Minnesota AVA', t13g97.ECFR_ALX,
     'Minnesota lake-moderated cold-hardy red and white wines',
     'White and red', 'Marquette, Frontenac, La Crescent',
@@ -26298,7 +26298,7 @@ C['us-alexandria-lakes'] = _us_ava(
 )
 
 C['us-alisos-canyon'] = _us_ava(
-    'Alisos Canyon', '9.270', '28 July 2020',
+    'Alisos Canyon', '9.270', '24 September 2020',
     'nested within Central Coast AVA', t13g97.ECFR_ALC,
     'Santa Barbara corridor Syrah, Grenache, Mourvèdre and Viognier',
     'Red and white', 'Syrah, Grenache, Viognier',
@@ -27116,7 +27116,7 @@ C['us-hermann'] = _us_ava(
 )
 
 C['us-high-valley'] = _us_ava(
-    'High Valley', '9.189', '5 July 2023',
+    'High Valley', '9.189', '1 August 2005',
     'nested within Clear Lake and North Coast AVAs', t13g99.ECFR_HVL,
     'high-altitude volcanic Lake County Cabernet Sauvignon, Zinfandel, Syrah and Sauvignon Blanc',
     'Red and white', 'Cabernet Sauvignon, Zinfandel, Sauvignon Blanc',
@@ -27590,7 +27590,7 @@ C['us-mimbres-valley'] = _us_ava(
 import t13_us5_g101 as t13g101
 
 C['us-mississippi-delta'] = _us_ava(
-    'Mississippi Delta', '9.96', '7 July 1984',
+    'Mississippi Delta', '9.96', '1 October 1984',
     'standalone tri-state Lower Mississippi alluvial AVA (LA, MS, TN)', t13g101.ECFR_MSD,
     'Lower Mississippi floodplain Muscadine and Pierce’s-disease-tolerant hybrids',
     'White and red', 'Muscadine (Carlos, Noble), Blanc du Bois',
@@ -27681,7 +27681,7 @@ C['us-naches-heights'] = _us_ava(
 )
 
 C['us-niagara-escarpment'] = _us_ava(
-    'Niagara Escarpment', '9.186', '9 February 2005',
+    'Niagara Escarpment', '9.186', '11 October 2005',
     'standalone western New York Lake Ontario escarpment AVA', t13g101.ECFR_NGE,
     'Lake Ontario limestone-ridge Riesling, Chardonnay, Pinot Noir and ice wine',
     'White and red', 'Riesling, Chardonnay, Cabernet Franc',
@@ -27785,7 +27785,7 @@ C['us-outer-coastal-plain'] = _us_ava(
 )
 
 C['us-ozark-highlands'] = _us_ava(
-    'Ozark Highlands', '9.115', '30 January 1987',
+    'Ozark Highlands', '9.115', '30 September 1987',
     'nested within Ozark Mountain AVA', t13g101.ECFR_OZH,
     'south-central Missouri plateau Norton (Cynthiana), Vignoles, Chambourcin and Concord',
     'Red and white', 'Norton (Cynthiana), Vignoles, Chambourcin',
@@ -28298,7 +28298,7 @@ C['us-shawnee-hills'] = _us_ava(
 )
 
 C['us-shenandoah-valley'] = _us_ava(
-    'Shenandoah Valley', '9.60', '30 July 1982',
+    'Shenandoah Valley', '9.60', '27 January 1983',
     'standalone Virginia and West Virginia mountain-valley AVA', t13g103.ECFR_SHV,
     'Blue Ridge limestone-valley Cabernet Franc, Petit Verdot, Viognier and Riesling',
     'Red and white', 'Cabernet Franc, Viognier, Riesling',
@@ -28389,7 +28389,7 @@ C['us-south-coast'] = _us_ava(
 )
 
 C['us-southeastern-new-england'] = _us_ava(
-    'Southeastern New England', '9.72', '29 July 1983',
+    'Southeastern New England', '9.72', '27 April 1984',
     'standalone Atlantic-coastal New England AVA (contains 1 sub-AVA)', t13g103.ECFR_SNE,
     'maritime New England Chardonnay, Cabernet Franc, Pinot Gris and Vidal Blanc',
     'White and red', 'Chardonnay, Cabernet Franc, Pinot Gris',
@@ -28558,7 +28558,7 @@ C['us-the-rocks-district-of-milton-freewater'] = _us_ava(
 )
 
 C['us-tip-of-the-mitt'] = _us_ava(
-    'Tip of the Mitt', '9.257', '6 April 2018',
+    'Tip of the Mitt', '9.257', '22 August 2016',
     'standalone northern Michigan Lower Peninsula AVA', t13g103.ECFR_TOM,
     'northern Great Lakes Marquette, Frontenac, La Crescent, Brianna and Riesling',
     'White and red', 'Marquette, La Crescent, Riesling',
@@ -28717,7 +28717,7 @@ C['us-virginia-peninsula'] = _us_ava(
 )
 
 C['us-virginias-eastern-shore'] = _us_ava(
-    'Virginia’s Eastern Shore', '9.135', '10 December 1990',
+    'Virginia’s Eastern Shore', '9.135', '1991',
     'standalone Delmarva Peninsula maritime AVA', t13g104.ECFR_VES,
     'Delmarva maritime Chardonnay, Merlot, Cabernet Franc and Petit Verdot',
     'White and red', 'Chardonnay, Merlot, Cabernet Franc',
@@ -28730,7 +28730,7 @@ C['us-virginias-eastern-shore'] = _us_ava(
 )
 
 C['us-warren-hills'] = _us_ava(
-    'Warren Hills', '9.121', '23 July 1988',
+    'Warren Hills', '9.121', '1988',
     'standalone northwestern New Jersey limestone-ridge AVA', t13g104.ECFR_WRH,
     'northwestern New Jersey Cabernet Franc, Chardonnay, Riesling and Chambourcin',
     'Red and white', 'Cabernet Franc, Chardonnay, Riesling',

@@ -20,23 +20,14 @@
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
-    },
-    {
-     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.89",
-     "title": "27 CFR § 9.89 Umpqua Valley",
-     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "url": "https://www.ttb.gov/system/files/images/pdfs/Umpqua_Valley_final_rule.pdf",
+     "title": "Establishment of the Umpqua Valley Viticultural Area, final rule, T.D. ATF-170",
+     "publisher": "Bureau of Alcohol, Tobacco and Firearms (ATF), Federal Register, 29 March 1984",
+     "accessed": "2026-12-29",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 1984-03-16."
+   "note": "The AVA took effect on 1984-04-30 (T.D. ATF-170)."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "us_states": [
@@ -146,11 +137,11 @@
   "checked": "2026-12-15"
  },
  "history": {
-  "text": "Rolling river basins of Douglas County in Southern Oregon. It became an American Viticultural Area on 16 March 1984. It lies within the Southern Oregon AVA.",
+  "text": "Rolling river basins of Douglas County in Southern Oregon. It became an American Viticultural Area on 30 April 1984. It lies within the Southern Oregon AVA.",
   "key_dates": [
    {
     "year": 1984,
-    "event": "Established as an American Viticultural Area (27 CFR § 9.89, effective 16 March 1984)"
+    "event": "Established as an American Viticultural Area (27 CFR § 9.89, effective 30 April 1984)"
    }
   ],
   "sources": [
@@ -166,6 +157,13 @@
     "title": "Established American Viticultural Areas",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
     "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/system/files/images/pdfs/Umpqua_Valley_final_rule.pdf",
+    "title": "Establishment of the Umpqua Valley Viticultural Area, final rule, T.D. ATF-170",
+    "publisher": "Bureau of Alcohol, Tobacco and Firearms (ATF), Federal Register, 29 March 1984",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]

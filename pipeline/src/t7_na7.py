@@ -155,8 +155,8 @@ NA7 = {
     'us-umpqua-valley': {
         'year': None,
         'history': (
-            'Umpqua Valley spans the rolling river basins of Douglas County in Southern Oregon, linking the cool Willamette Valley corridor to warmer inland southern valleys. Established on 16 March 1984 (27 CFR § 9.89), its transitional climate and diverse soils support Pinot Noir, Pinot Gris, Tempranillo, Syrah and Riesling.',
-            [(1984, 'Established as an American Viticultural Area (27 CFR § 9.89, effective 16 March 1984)')],
+            'Umpqua Valley spans the rolling river basins of Douglas County in Southern Oregon, linking the cool Willamette Valley corridor to warmer inland southern valleys. Established on 30 April 1984 (27 CFR § 9.89), its transitional climate and diverse soils support Pinot Noir, Pinot Gris, Tempranillo, Syrah and Riesling.',
+            [(1984, 'Established as an American Viticultural Area (27 CFR § 9.89, effective 30 April 1984)')],
             [ECFR_UMV, TTB_LIST],
         ),
         'search': ['Umpqua Valley', 'Umpqua Valley AVA', 'Umpqua Valley Oregon'],
@@ -209,8 +209,8 @@ NA7 = {
     'us-old-mission-peninsula': {
         'year': None,
         'history': (
-            'Old Mission Peninsula extends eighteen miles north into Grand Traverse Bay on Lake Michigan in northwestern Michigan. Established on 21 May 1987 (27 CFR § 9.114), surrounding deep bay waters moderate winter freezes and extend the autumn harvest for Riesling, Pinot Grigio, Chardonnay, Pinot Noir and Cabernet Franc.',
-            [(1987, 'Established as an American Viticultural Area (27 CFR § 9.114, effective 21 May 1987)')],
+            'Old Mission Peninsula extends eighteen miles north into Grand Traverse Bay on Lake Michigan in northwestern Michigan. Established on 8 July 1987 (27 CFR § 9.114), surrounding deep bay waters moderate winter freezes and extend the autumn harvest for Riesling, Pinot Grigio, Chardonnay, Pinot Noir and Cabernet Franc.',
+            [(1987, 'Established as an American Viticultural Area (27 CFR § 9.114, effective 8 July 1987)')],
             [ECFR_OMP, TTB_LIST],
         ),
         'search': ['Old Mission Peninsula', 'Old Mission Peninsula AVA', 'Old Mission Michigan'],

@@ -14,27 +14,18 @@
   "register_id": "27 CFR § 9.177",
   "status": "registered",
   "year_created": {
-   "value": 2003,
+   "value": 2005,
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
-    },
-    {
-     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.177",
-     "title": "27 CFR § 9.177 Alexandria Lakes",
-     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "url": "https://www.federalregister.gov/documents/2005/07/01/05-13040/establishment-of-alexandria-lakes-viticultural-area-2002r-152p",
+     "title": "Establishment of the Alexandria Lakes Viticultural Area, final rule, T.D. TTB-29",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Federal Register, 1 July 2005",
+     "accessed": "2026-12-29",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 2003-01-14."
+   "note": "The AVA took effect on 2005-08-01 (T.D. TTB-29)."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "us_states": [
@@ -144,11 +135,11 @@
   "checked": "2026-12-15"
  },
  "history": {
-  "text": "Hills surrounding the chain of lakes around Alexandria in Douglas County, west-central Minnesota. It became an American Viticultural Area on 14 January 2003.",
+  "text": "Hills surrounding the chain of lakes around Alexandria in Douglas County, west-central Minnesota. It became an American Viticultural Area on 1 August 2005.",
   "key_dates": [
    {
-    "year": 2003,
-    "event": "Established as an American Viticultural Area (27 CFR § 9.177, effective 14 January 2003)"
+    "year": 2005,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.177, effective 1 August 2005)"
    }
   ],
   "sources": [
@@ -164,6 +155,13 @@
     "title": "Established American Viticultural Areas",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.federalregister.gov/documents/2005/07/01/05-13040/establishment-of-alexandria-lakes-viticultural-area-2002r-152p",
+    "title": "Establishment of the Alexandria Lakes Viticultural Area, final rule, T.D. TTB-29",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Federal Register, 1 July 2005",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]

@@ -16,27 +16,18 @@
   "register_id": "27 CFR § 9.72",
   "status": "registered",
   "year_created": {
-   "value": 1983,
+   "value": 1984,
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
-    },
-    {
-     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.72",
-     "title": "27 CFR § 9.72 Southeastern New England",
-     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "url": "https://archives.federalregister.gov/issue_slice/1984/3/28/11828-11831.pdf",
+     "title": "Establishment of the Southeastern New England Viticultural Area, final rule, T.D. ATF-169",
+     "publisher": "Bureau of Alcohol, Tobacco and Firearms (ATF), Federal Register, 28 March 1984",
+     "accessed": "2026-12-29",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 1983-07-29."
+   "note": "The AVA took effect on 1984-04-27 (T.D. ATF-169)."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "us_states": [
@@ -148,11 +139,11 @@
   "checked": "2026-12-15"
  },
  "history": {
-  "text": "Atlantic coastal strip across southeastern Connecticut, Rhode Island and southeastern Massachusetts including Martha’s Vineyard. It became an American Viticultural Area on 29 July 1983.",
+  "text": "Atlantic coastal strip across southeastern Connecticut, Rhode Island and southeastern Massachusetts including Martha’s Vineyard. It became an American Viticultural Area on 27 April 1984.",
   "key_dates": [
    {
-    "year": 1983,
-    "event": "Established as an American Viticultural Area (27 CFR § 9.72, effective 29 July 1983)"
+    "year": 1984,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.72, effective 27 April 1984)"
    }
   ],
   "sources": [
@@ -168,6 +159,13 @@
     "title": "Established American Viticultural Areas",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://archives.federalregister.gov/issue_slice/1984/3/28/11828-11831.pdf",
+    "title": "Establishment of the Southeastern New England Viticultural Area, final rule, T.D. ATF-169",
+    "publisher": "Bureau of Alcohol, Tobacco and Firearms (ATF), Federal Register, 28 March 1984",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]

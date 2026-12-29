@@ -18,23 +18,14 @@
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
-    },
-    {
-     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.270",
-     "title": "27 CFR § 9.270 Alisos Canyon",
-     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "url": "https://www.federalregister.gov/documents/2020/08/25/2020-16933/establishment-of-the-alisos-canyon-viticultural-area",
+     "title": "Establishment of the Alisos Canyon Viticultural Area, final rule, T.D. TTB-161",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Federal Register, 25 August 2020",
+     "accessed": "2026-12-29",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 2020-07-28."
+   "note": "The AVA took effect on 2020-09-24 (T.D. TTB-161)."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "us_states": [
@@ -144,11 +135,11 @@
   "checked": "2026-12-15"
  },
  "history": {
-  "text": "Narrow east-west canyon corridor between Los Alamos and Santa Maria Valley in northern Santa Barbara County, California. It became an American Viticultural Area on 28 July 2020. It lies within the Central Coast AVA.",
+  "text": "Narrow east-west canyon corridor between Los Alamos and Santa Maria Valley in northern Santa Barbara County, California. It became an American Viticultural Area on 24 September 2020. It lies within the Central Coast AVA.",
   "key_dates": [
    {
     "year": 2020,
-    "event": "Established as an American Viticultural Area (27 CFR § 9.270, effective 28 July 2020)"
+    "event": "Established as an American Viticultural Area (27 CFR § 9.270, effective 24 September 2020)"
    }
   ],
   "sources": [
@@ -164,6 +155,13 @@
     "title": "Established American Viticultural Areas",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.federalregister.gov/documents/2020/08/25/2020-16933/establishment-of-the-alisos-canyon-viticultural-area",
+    "title": "Establishment of the Alisos Canyon Viticultural Area, final rule, T.D. TTB-161",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Federal Register, 25 August 2020",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]

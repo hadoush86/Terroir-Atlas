@@ -18,23 +18,14 @@
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
-    },
-    {
-     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.186",
-     "title": "27 CFR § 9.186 Niagara Escarpment",
-     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "url": "https://www.federalregister.gov/documents/2005/09/08/05-17759/establishment-of-the-niagara-escarpment-viticultural-area-2004r-589p",
+     "title": "Establishment of the Niagara Escarpment Viticultural Area, final rule, T.D. TTB-33",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Federal Register, 8 September 2005",
+     "accessed": "2026-12-29",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 2005-02-09."
+   "note": "The AVA took effect on 2005-10-11 (T.D. TTB-33)."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "us_states": [
@@ -144,11 +135,11 @@
   "checked": "2026-12-15"
  },
  "history": {
-  "text": "Ridge south of Lake Ontario across Niagara County, western New York. It became an American Viticultural Area on 9 February 2005.",
+  "text": "Ridge south of Lake Ontario across Niagara County, western New York. It became an American Viticultural Area on 11 October 2005.",
   "key_dates": [
    {
     "year": 2005,
-    "event": "Established as an American Viticultural Area (27 CFR § 9.186, effective 9 February 2005)"
+    "event": "Established as an American Viticultural Area (27 CFR § 9.186, effective 11 October 2005)"
    }
   ],
   "sources": [
@@ -164,6 +155,13 @@
     "title": "Established American Viticultural Areas",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.federalregister.gov/documents/2005/09/08/05-17759/establishment-of-the-niagara-escarpment-viticultural-area-2004r-589p",
+    "title": "Establishment of the Niagara Escarpment Viticultural Area, final rule, T.D. TTB-33",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Federal Register, 8 September 2005",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]

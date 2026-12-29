@@ -14,27 +14,18 @@
   "register_id": "27 CFR § 9.60",
   "status": "registered",
   "year_created": {
-   "value": 1982,
+   "value": 1983,
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
-    },
-    {
-     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.60",
-     "title": "27 CFR § 9.60 Shenandoah Valley",
-     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "url": "https://www.ttb.gov/system/files/images/pdfs/Shenandoah_Valley_final_rule.pdf",
+     "title": "Establishment of the Shenandoah Valley Viticultural Area, final rule, T.D. ATF-120",
+     "publisher": "Bureau of Alcohol, Tobacco and Firearms (ATF), Federal Register, 28 December 1982",
+     "accessed": "2026-12-29",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 1982-07-30."
+   "note": "The AVA took effect on 1983-01-27 (T.D. ATF-120)."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "us_states": [
@@ -145,11 +136,11 @@
   "checked": "2026-12-15"
  },
  "history": {
-  "text": "Valley between the Blue Ridge and Allegheny mountains across northwestern Virginia and eastern West Virginia. It became an American Viticultural Area on 30 July 1982.",
+  "text": "Valley between the Blue Ridge and Allegheny mountains across northwestern Virginia and eastern West Virginia. It became an American Viticultural Area on 27 January 1983.",
   "key_dates": [
    {
-    "year": 1982,
-    "event": "Established as an American Viticultural Area (27 CFR § 9.60, effective 30 July 1982)"
+    "year": 1983,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.60, effective 27 January 1983)"
    }
   ],
   "sources": [
@@ -165,6 +156,13 @@
     "title": "Established American Viticultural Areas",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/system/files/images/pdfs/Shenandoah_Valley_final_rule.pdf",
+    "title": "Establishment of the Shenandoah Valley Viticultural Area, final rule, T.D. ATF-120",
+    "publisher": "Bureau of Alcohol, Tobacco and Firearms (ATF), Federal Register, 28 December 1982",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]

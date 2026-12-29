@@ -161,6 +161,28 @@ def ddmmyyyy(s):
 
 
 # ================================================================= USA
+# Dates the UC Davis dataset has wrong, read in each final rule (effective date). The rules of us-virginias-eastern-shore
+# and us-warren-hills could not be opened: theirs is the publication date in the TTB list and the eCFR citation.
+AVA_DATES = {
+    "us-alexandria-lakes": "2005-08-01",
+    "us-alisos-canyon": "2020-09-24",
+    "us-chehalem-mountains": "2006-12-27",
+    "us-coombsville": "2012-01-13",
+    "us-high-valley": "2005-08-01",
+    "us-leelanau-peninsula": "1982-04-29",
+    "us-mississippi-delta": "1984-10-01",
+    "us-niagara-escarpment": "2005-10-11",
+    "us-old-mission-peninsula": "1987-07-08",
+    "us-ozark-highlands": "1987-09-30",
+    "us-shenandoah-valley": "1983-01-27",
+    "us-southeastern-new-england": "1984-04-27",
+    "us-tip-of-the-mitt": "2016-08-22",
+    "us-umpqua-valley": "1984-04-30",
+    "us-virginias-eastern-shore": "1991-01-02",
+    "us-warren-hills": "1988-08-08",
+}
+
+
 def us_records():
     meta = json.loads((RAW / "us_ava" / "meta.json").read_text())
     feats = json.loads((RAW / "us_ava" / "avas.geojson").read_text())["features"]
@@ -186,13 +208,13 @@ def us_records():
                "accessed": TODAY, "tier": "official",
                "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary "
                        "text come from the UC Davis dataset, which copies them from the CFR."}
-        if rid == "us-coombsville":  # the dataset says 2002; the final rule (T.D. TTB-100, 76 FR 77677) took effect in 2012
-            p["created"] = "2012-01-13"
+        p["created"] = AVA_DATES.get(rid, p.get("created"))
         year = int(p["created"][:4]) if nn(p.get("created")) else None
         cls = {"scheme": "United States: American Viticultural Areas (27 CFR part 9)", "level": "AVA", "eu_type": None,
                **({"register_id": f"27 CFR § {sec}"} if sec else {}), "status": "registered",
                "year_created": ({"value": year, "unit": "year", "sources": [ucd, cfr],
-                                 "note": f"The AVA took effect on {p['created']}."} if year else
+                                 "note": (f"The final rule was published on {p['created']}. The day it took effect could not be checked."
+                                          if rid in ("us-virginias-eastern-shore", "us-warren-hills") else f"The AVA took effect on {p['created']}.")} if year else
                                 {"value": None, "note": "The dataset gives no date for this AVA."}),
                "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury"}
         e = eu_by_name.get(p["name"])

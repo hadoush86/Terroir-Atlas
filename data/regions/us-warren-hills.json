@@ -18,23 +18,21 @@
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+     "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/ava-establishment-dates",
+     "title": "List of AVAs by Establishment Date (publication date of each final rule)",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+     "accessed": "2026-12-29",
+     "tier": "official"
     },
     {
      "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.121",
      "title": "27 CFR § 9.121 Warren Hills",
      "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "accessed": "2026-12-29",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 1988-07-23."
+   "note": "The final rule was published on 1988-08-08 (T.D. ATF-276). The day it took effect could not be checked."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "us_states": [
@@ -144,11 +142,11 @@
   "checked": "2026-12-15"
  },
  "history": {
-  "text": "Ridges and valleys in Warren County, northwestern New Jersey. It became an American Viticultural Area on 23 July 1988.",
+  "text": "Ridges and valleys in Warren County, northwestern New Jersey. It became an American Viticultural Area in 1988, by a final rule published on 8 August 1988.",
   "key_dates": [
    {
     "year": 1988,
-    "event": "Established as an American Viticultural Area (27 CFR § 9.121, effective 23 July 1988)"
+    "event": "Established as an American Viticultural Area (27 CFR § 9.121, final rule published 8 August 1988)"
    }
   ],
   "sources": [
@@ -164,6 +162,13 @@
     "title": "Established American Viticultural Areas",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/ava-establishment-dates",
+    "title": "List of AVAs by Establishment Date (publication date of each final rule)",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]

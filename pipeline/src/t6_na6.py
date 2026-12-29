@@ -117,8 +117,8 @@ NA6 = {
     'us-leelanau-peninsula': {
         'year': None,
         'history': (
-            'Leelanau Peninsula juts northward into Lake Michigan along the 45th parallel in north-western Michigan, where deep lake waters create a moderating lake-effect microclimate and protective winter snow cover over sandy glacial moraine hills. Established on 15 March 1982 (27 CFR § 9.40), it produces crisp Riesling, Pinot Grigio, Pinot Blanc, Cabernet Franc and sparkling wines.',
-            [(1982, 'Established as an American Viticultural Area (27 CFR § 9.40, effective 15 March 1982)')],
+            'Leelanau Peninsula juts northward into Lake Michigan along the 45th parallel in north-western Michigan, where deep lake waters create a moderating lake-effect microclimate and protective winter snow cover over sandy glacial moraine hills. Established on 29 April 1982 (27 CFR § 9.40), it produces crisp Riesling, Pinot Grigio, Pinot Blanc, Cabernet Franc and sparkling wines.',
+            [(1982, 'Established as an American Viticultural Area (27 CFR § 9.40, effective 29 April 1982)')],
             [ECFR_LEE, TTB_LIST],
         ),
         'search': ['Leelanau Peninsula', 'Leelanau Peninsula AVA', 'Leelanau Michigan'],

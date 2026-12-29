@@ -36,7 +36,7 @@ def guide(rid, c):
     c['foods'] = []  # no food tag: it rested on the grapes
     c['taste'] = {'na': NO_TASTE}
     c['grapes'] = {'text': NO_GRAPES, 'src': [s425]}
-    c['levels'] = {'text': x['levels'], 'src': [rule, s425, where]}
+    c['levels'] = {'text': x['levels'], 'src': [rule, s425, where] + ([x['rule']] if 'rule' in x else [])}
     c['area'] = {'text': x['area'], 'src': [rule] + ([TTB_LIST] if x['nesting'] == 'ttb' else [])}
     c['temp'], c['glass'] = TEMP, GLASS
     c['origin_only'] = True  # app: neighbours are chosen by place, and planting figures carry their county or state
@@ -47,3 +47,5 @@ def guide(rid, c):
 def history(rid, d):
     if rid in IDS:
         d['history']['text'] = IDS[rid]['story']
+        if 'rule' in IDS[rid]:  # the final rule that gives the date
+            d['history']['sources'] = d['history']['sources'] + [IDS[rid]['rule']]

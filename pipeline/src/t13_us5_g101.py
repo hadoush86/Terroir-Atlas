@@ -48,8 +48,8 @@ ECFR_PSV = ECFR('9.285', 'Paulsell Valley')
 US5 = {
     'us-mississippi-delta': {
         'history': (
-            'Mississippi Delta covers the broad alluvial floodplain of the Mississippi and Yazoo rivers across northwestern Mississippi, northeastern Louisiana and southwestern Tennessee. Established on 7 July 1984 (27 CFR § 9.96), long humid summers and deep alluvial silt centre on Muscadine (Carlos, Noble, Scuppernong) and Pierce’s-disease-tolerant hybrids.',
-            [(1984, 'Established as an American Viticultural Area (27 CFR § 9.96, effective 7 July 1984)')],
+            'Mississippi Delta covers the broad alluvial floodplain of the Mississippi and Yazoo rivers across northwestern Mississippi, northeastern Louisiana and southwestern Tennessee. Established on 1 October 1984 (27 CFR § 9.96), long humid summers and deep alluvial silt centre on Muscadine (Carlos, Noble, Scuppernong) and Pierce’s-disease-tolerant hybrids.',
+            [(1984, 'Established as an American Viticultural Area (27 CFR § 9.96, effective 1 October 1984)')],
             [ECFR_MSD, TTB_LIST],
         ),
         'search': ['Mississippi Delta', 'Mississippi Delta AVA'],
@@ -104,8 +104,8 @@ US5 = {
     },
     'us-niagara-escarpment': {
         'history': (
-            'Niagara Escarpment follows the limestone ridge south of Lake Ontario across Niagara County in western New York State. Established on 9 February 2005 (27 CFR § 9.186), lake-moderated air currents across the escarpment slope support Riesling, Chardonnay, Pinot Noir, Cabernet Franc and ice wine.',
-            [(2005, 'Established as an American Viticultural Area (27 CFR § 9.186, effective 9 February 2005)')],
+            'Niagara Escarpment follows the limestone ridge south of Lake Ontario across Niagara County in western New York State. Established on 11 October 2005 (27 CFR § 9.186), lake-moderated air currents across the escarpment slope support Riesling, Chardonnay, Pinot Noir, Cabernet Franc and ice wine.',
+            [(2005, 'Established as an American Viticultural Area (27 CFR § 9.186, effective 11 October 2005)')],
             [ECFR_NGE, TTB_LIST],
         ),
         'search': ['Niagara Escarpment', 'Niagara Escarpment AVA', 'Niagara Escarpment New York'],
@@ -168,8 +168,8 @@ US5 = {
     },
     'us-ozark-highlands': {
         'history': (
-            'Ozark Highlands covers rolling plateau hills around St. James and Rolla in south-central Missouri, nested within Ozark Mountain AVA. Established on 30 January 1987 (27 CFR § 9.115), Italian-settled upland vineyards on gravelly soils favour Norton (Cynthiana), Vignoles, Chambourcin, Vidal Blanc and Concord.',
-            [(1987, 'Established as an American Viticultural Area (27 CFR § 9.115, effective 30 January 1987)')],
+            'Ozark Highlands covers rolling plateau hills around St. James and Rolla in south-central Missouri, nested within Ozark Mountain AVA. Established on 30 September 1987 (27 CFR § 9.115), Italian-settled upland vineyards on gravelly soils favour Norton (Cynthiana), Vignoles, Chambourcin, Vidal Blanc and Concord.',
+            [(1987, 'Established as an American Viticultural Area (27 CFR § 9.115, effective 30 September 1987)')],
             [ECFR_OZH, TTB_LIST],
         ),
         'search': ['Ozark Highlands', 'Ozark Highlands AVA', 'Ozark Highlands Missouri'],

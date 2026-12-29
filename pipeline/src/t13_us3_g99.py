@@ -158,8 +158,8 @@ US3 = {
     },
     'us-high-valley': {
         'history': (
-            'High Valley sits in a high-elevation east-west volcanic valley and flanking ridges north and east of Clear Lake in Lake County, California, nested within Clear Lake and North Coast AVAs. Under 27 CFR § 9.189 (boundary revision effective 5 July 2023), elevations from 1,600 to 3,000 feet cool Cabernet Sauvignon, Zinfandel, Syrah and Sauvignon Blanc.',
-            [(2023, '27 CFR § 9.189 boundary record effective 5 July 2023 (High Valley AVA)')],
+            'High Valley sits in a high-elevation east-west volcanic valley and flanking ridges north and east of Clear Lake in Lake County, California, nested within Clear Lake and North Coast AVAs. Under 27 CFR § 9.189 (effective 1 August 2005; boundary revision effective 5 July 2023), elevations from 1,600 to 3,000 feet cool Cabernet Sauvignon, Zinfandel, Syrah and Sauvignon Blanc.',
+            [(2005, 'Established as an American Viticultural Area (27 CFR § 9.189, effective 1 August 2005)'), (2023, '27 CFR § 9.189 boundary record effective 5 July 2023 (High Valley AVA)')],
             [ECFR_HVL, TTB_LIST],
         ),
         'search': ['High Valley', 'High Valley AVA', 'High Valley Lake County'],

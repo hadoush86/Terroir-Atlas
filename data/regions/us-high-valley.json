@@ -14,27 +14,18 @@
   "register_id": "27 CFR § 9.189",
   "status": "registered",
   "year_created": {
-   "value": 2023,
+   "value": 2005,
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
-    },
-    {
-     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.189",
-     "title": "27 CFR § 9.189 High Valley",
-     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "url": "https://www.federalregister.gov/documents/2005/07/01/05-13042/establishment-of-the-high-valley-viticultural-area-2003r-361p",
+     "title": "Establishment of the High Valley Viticultural Area, final rule, T.D. TTB-30",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Federal Register, 1 July 2005",
+     "accessed": "2026-12-29",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 2023-07-05."
+   "note": "The AVA took effect on 2005-08-01 (T.D. TTB-30)."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "also_within": [
@@ -152,8 +143,12 @@
   "checked": "2026-12-15"
  },
  "history": {
-  "text": "Elevated valley and flanking ridges north and east of Clear Lake in Lake County, California. It is an American Viticultural Area; its current boundary took effect on 5 July 2023. It lies within the North Coast and Clear Lake AVAs.",
+  "text": "Elevated valley and flanking ridges north and east of Clear Lake in Lake County, California. It became an American Viticultural Area on 1 August 2005; its current boundary took effect on 5 July 2023. It lies within the North Coast and Clear Lake AVAs.",
   "key_dates": [
+   {
+    "year": 2005,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.189, effective 1 August 2005)"
+   },
    {
     "year": 2023,
     "event": "27 CFR § 9.189 boundary record effective 5 July 2023 (High Valley AVA)"
@@ -172,6 +167,13 @@
     "title": "Established American Viticultural Areas",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.federalregister.gov/documents/2005/07/01/05-13042/establishment-of-the-high-valley-viticultural-area-2003r-361p",
+    "title": "Establishment of the High Valley Viticultural Area, final rule, T.D. TTB-30",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Federal Register, 1 July 2005",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]

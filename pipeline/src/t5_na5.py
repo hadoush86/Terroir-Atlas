@@ -92,8 +92,8 @@ NA5 = {
     'us-chehalem-mountains': {
         'year': None,
         'history': (
-            'Chehalem Mountains forms the highest and northernmost ridge within Oregon’s Willamette Valley, stretching twenty miles northwest to southeast across Washington and Yamhill counties and encompassing all three major valley soil types—volcanic basalt (Jory), marine sedimentary (Willakenzie) and wind-blown loess (Laurelwood). Established as an AVA on 24 November 2006 (27 CFR § 9.205).',
-            [(2006, 'Established as an American Viticultural Area (27 CFR § 9.205, effective 24 November 2006)')],
+            'Chehalem Mountains forms the highest and northernmost ridge within Oregon’s Willamette Valley, stretching twenty miles northwest to southeast across Washington and Yamhill counties and encompassing all three major valley soil types—volcanic basalt (Jory), marine sedimentary (Willakenzie) and wind-blown loess (Laurelwood). Established as an AVA on 27 December 2006 (27 CFR § 9.205).',
+            [(2006, 'Established as an American Viticultural Area (27 CFR § 9.205, effective 27 December 2006)')],
             [ECFR_CHE, TTB_LIST],
         ),
         'search': ['Chehalem Mountains', 'Chehalem Mountains AVA', 'Chehalem Willamette'],

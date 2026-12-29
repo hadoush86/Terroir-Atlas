@@ -14,27 +14,25 @@
   "register_id": "27 CFR § 9.135",
   "status": "registered",
   "year_created": {
-   "value": 1990,
+   "value": 1991,
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+     "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/ava-establishment-dates",
+     "title": "List of AVAs by Establishment Date (publication date of each final rule)",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+     "accessed": "2026-12-29",
+     "tier": "official"
     },
     {
      "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.135",
      "title": "27 CFR § 9.135 Virginia’s Eastern Shore",
      "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "accessed": "2026-12-29",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 1990-12-10."
+   "note": "The final rule was published on 1991-01-02 (T.D. ATF-309). The day it took effect could not be checked."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "us_states": [
@@ -144,11 +142,11 @@
   "checked": "2026-12-15"
  },
  "history": {
-  "text": "Southern Delmarva Peninsula across Accomack and Northampton counties, eastern Virginia. It became an American Viticultural Area on 10 December 1990.",
+  "text": "Southern Delmarva Peninsula across Accomack and Northampton counties, eastern Virginia. It became an American Viticultural Area in 1991, by a final rule published on 2 January 1991.",
   "key_dates": [
    {
-    "year": 1990,
-    "event": "Established as an American Viticultural Area (27 CFR § 9.135, effective 10 December 1990)"
+    "year": 1991,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.135, final rule published 2 January 1991)"
    }
   ],
   "sources": [
@@ -164,6 +162,13 @@
     "title": "Established American Viticultural Areas",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/ava-establishment-dates",
+    "title": "List of AVAs by Establishment Date (publication date of each final rule)",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]

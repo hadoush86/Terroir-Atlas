@@ -14,27 +14,18 @@
   "register_id": "27 CFR § 9.257",
   "status": "registered",
   "year_created": {
-   "value": 2018,
+   "value": 2016,
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
-    },
-    {
-     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.257",
-     "title": "27 CFR § 9.257 Tip of the Mitt",
-     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "url": "https://www.federalregister.gov/documents/2016/07/21/2016-17274/establishment-of-the-tip-of-the-mitt-viticultural-area",
+     "title": "Establishment of the Tip of the Mitt Viticultural Area, final rule, T.D. TTB-139",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Federal Register, 21 July 2016",
+     "accessed": "2026-12-29",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 2018-04-06."
+   "note": "The AVA took effect on 2016-08-22 (T.D. TTB-139)."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "us_states": [
@@ -144,11 +135,11 @@
   "checked": "2026-12-15"
  },
  "history": {
-  "text": "Northern tip of Michigan’s Lower Peninsula across Alpena, Antrim, Charlevoix, Cheboygan, Emmet and Presque Isle counties. It became an American Viticultural Area on 6 April 2018.",
+  "text": "Northern tip of Michigan’s Lower Peninsula across Alpena, Antrim, Charlevoix, Cheboygan, Emmet and Presque Isle counties. It became an American Viticultural Area on 22 August 2016.",
   "key_dates": [
    {
-    "year": 2018,
-    "event": "Established as an American Viticultural Area (27 CFR § 9.257, effective 6 April 2018)"
+    "year": 2016,
+    "event": "Established as an American Viticultural Area (27 CFR § 9.257, effective 22 August 2016)"
    }
   ],
   "sources": [
@@ -164,6 +155,13 @@
     "title": "Established American Viticultural Areas",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.federalregister.gov/documents/2016/07/21/2016-17274/establishment-of-the-tip-of-the-mitt-viticultural-area",
+    "title": "Establishment of the Tip of the Mitt Viticultural Area, final rule, T.D. TTB-139",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Federal Register, 21 July 2016",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]

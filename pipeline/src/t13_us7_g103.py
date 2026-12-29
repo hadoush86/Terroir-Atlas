@@ -79,8 +79,8 @@ US7 = {
     },
     'us-shenandoah-valley': {
         'history': (
-            'Shenandoah Valley runs between the Blue Ridge and Allegheny mountains across northwestern Virginia and eastern West Virginia. Established on 30 July 1982 (27 CFR § 9.60), rain-shadowed limestone ridges and lower humidity than the Piedmont favour Cabernet Franc, Petit Verdot, Chardonnay, Viognier and Riesling.',
-            [(1982, 'Established as an American Viticultural Area (27 CFR § 9.60, effective 30 July 1982)')],
+            'Shenandoah Valley runs between the Blue Ridge and Allegheny mountains across northwestern Virginia and eastern West Virginia. Established on 27 January 1983 (27 CFR § 9.60), rain-shadowed limestone ridges and lower humidity than the Piedmont favour Cabernet Franc, Petit Verdot, Chardonnay, Viognier and Riesling.',
+            [(1983, 'Established as an American Viticultural Area (27 CFR § 9.60, effective 27 January 1983)')],
             [ECFR_SHV, TTB_LIST],
         ),
         'search': ['Shenandoah Valley', 'Shenandoah Valley AVA', 'Shenandoah Valley Virginia'],
@@ -135,8 +135,8 @@ US7 = {
     },
     'us-southeastern-new-england': {
         'history': (
-            'Southeastern New England follows the Atlantic coastal strip across southeastern Connecticut, Rhode Island and southeastern Massachusetts (including Martha’s Vineyard). Established on 29 July 1983 (27 CFR § 9.72), Gulf Stream and Long Island Sound moderation extends the autumn harvest for Chardonnay, Cabernet Franc, Pinot Gris and Vidal Blanc.',
-            [(1983, 'Established as an American Viticultural Area (27 CFR § 9.72, effective 29 July 1983)')],
+            'Southeastern New England follows the Atlantic coastal strip across southeastern Connecticut, Rhode Island and southeastern Massachusetts (including Martha’s Vineyard). Established on 27 April 1984 (27 CFR § 9.72), Gulf Stream and Long Island Sound moderation extends the autumn harvest for Chardonnay, Cabernet Franc, Pinot Gris and Vidal Blanc.',
+            [(1984, 'Established as an American Viticultural Area (27 CFR § 9.72, effective 27 April 1984)')],
             [ECFR_SNE, TTB_LIST],
         ),
         'search': ['Southeastern New England', 'Southeastern New England AVA'],
@@ -239,8 +239,8 @@ US7 = {
     },
     'us-tip-of-the-mitt': {
         'history': (
-            'Tip of the Mitt spans the northern tip of Michigan’s Lower Peninsula bordered by Lakes Michigan and Huron across six northern counties. Established on 6 April 2018 (27 CFR § 9.257), Great Lakes moderation and short northern summers centre on cold-hardy Marquette, Frontenac, La Crescent, Brianna and Riesling.',
-            [(2018, 'Established as an American Viticultural Area (27 CFR § 9.257, effective 6 April 2018)')],
+            'Tip of the Mitt spans the northern tip of Michigan’s Lower Peninsula bordered by Lakes Michigan and Huron across six northern counties. Established on 22 August 2016 (27 CFR § 9.257), Great Lakes moderation and short northern summers centre on cold-hardy Marquette, Frontenac, La Crescent, Brianna and Riesling.',
+            [(2016, 'Established as an American Viticultural Area (27 CFR § 9.257, effective 22 August 2016)')],
             [ECFR_TOM, TTB_LIST],
         ),
         'search': ['Tip of the Mitt', 'Tip of the Mitt AVA', 'Tip of the Mitt Michigan'],

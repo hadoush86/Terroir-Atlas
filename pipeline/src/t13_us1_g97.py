@@ -73,16 +73,16 @@ US1 = {
     },
     'us-alexandria-lakes': {
         'history': (
-            'Alexandria Lakes covers glacial moraine slopes surrounding a chain of deep lakes in Douglas County, west-central Minnesota. Established on 14 January 2003 (27 CFR § 9.177), surrounding lake water moderates spring and autumn frosts for cold-hardy hybrid grapes.',
-            [(2003, 'Established as an American Viticultural Area (27 CFR § 9.177, effective 14 January 2003)')],
+            'Alexandria Lakes covers glacial moraine slopes surrounding a chain of deep lakes in Douglas County, west-central Minnesota. Established on 1 August 2005 (27 CFR § 9.177), surrounding lake water moderates spring and autumn frosts for cold-hardy hybrid grapes.',
+            [(2005, 'Established as an American Viticultural Area (27 CFR § 9.177, effective 1 August 2005)')],
             [ECFR_ALX, TTB_LIST],
         ),
         'search': ['Alexandria Lakes', 'Alexandria Lakes AVA', 'Alexandria Lakes Minnesota'],
     },
     'us-alisos-canyon': {
         'history': (
-            'Alisos Canyon sits in a narrow east-west corridor in northern Santa Barbara County between Los Alamos and Santa Maria Valley within Central Coast AVA, California. Established on 28 July 2020 (27 CFR § 9.270), its transitional marine-inland climate favours Syrah, Grenache, Mourvèdre and Viognier.',
-            [(2020, 'Established as an American Viticultural Area (27 CFR § 9.270, effective 28 July 2020)')],
+            'Alisos Canyon sits in a narrow east-west corridor in northern Santa Barbara County between Los Alamos and Santa Maria Valley within Central Coast AVA, California. Established on 24 September 2020 (27 CFR § 9.270), its transitional marine-inland climate favours Syrah, Grenache, Mourvèdre and Viognier.',
+            [(2020, 'Established as an American Viticultural Area (27 CFR § 9.270, effective 24 September 2020)')],
             [ECFR_ALC, TTB_LIST],
         ),
         'search': ['Alisos Canyon', 'Alisos Canyon AVA', 'Alisos Canyon Santa Barbara'],

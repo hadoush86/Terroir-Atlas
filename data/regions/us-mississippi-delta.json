@@ -21,23 +21,14 @@
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
-    },
-    {
-     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.96",
-     "title": "27 CFR § 9.96 Mississippi Delta",
-     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "url": "https://ttb.gov/media/68909/download?inline=",
+     "title": "Establishment of the Mississippi Delta Viticultural Area, final rule, T.D. ATF-181",
+     "publisher": "Bureau of Alcohol, Tobacco and Firearms (ATF), Federal Register, 30 August 1984",
+     "accessed": "2026-12-29",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 1984-07-07."
+   "note": "The AVA took effect on 1984-10-01 (T.D. ATF-181)."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "us_states": [
@@ -149,11 +140,11 @@
   "checked": "2026-12-15"
  },
  "history": {
-  "text": "Floodplain of the Mississippi and Yazoo rivers across northwestern Mississippi, northeastern Louisiana and southwestern Tennessee. It became an American Viticultural Area on 7 July 1984.",
+  "text": "Floodplain of the Mississippi and Yazoo rivers across northwestern Mississippi, northeastern Louisiana and southwestern Tennessee. It became an American Viticultural Area on 1 October 1984.",
   "key_dates": [
    {
     "year": 1984,
-    "event": "Established as an American Viticultural Area (27 CFR § 9.96, effective 7 July 1984)"
+    "event": "Established as an American Viticultural Area (27 CFR § 9.96, effective 1 October 1984)"
    }
   ],
   "sources": [
@@ -169,6 +160,13 @@
     "title": "Established American Viticultural Areas",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://ttb.gov/media/68909/download?inline=",
+    "title": "Establishment of the Mississippi Delta Viticultural Area, final rule, T.D. ATF-181",
+    "publisher": "Bureau of Alcohol, Tobacco and Firearms (ATF), Federal Register, 30 August 1984",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]

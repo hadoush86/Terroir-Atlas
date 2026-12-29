@@ -135,16 +135,16 @@ US8 = {
     },
     'us-virginias-eastern-shore': {
         'history': (
-            'Virginia’s Eastern Shore occupies the southern tip of the Delmarva Peninsula between Chesapeake Bay and the Atlantic Ocean in Accomack and Northampton counties, Virginia. Established on 10 December 1990 (27 CFR § 9.135), maritime breezes and sandy coastal soils favour Chardonnay, Merlot, Cabernet Franc and Petit Verdot.',
-            [(1990, 'Established as an American Viticultural Area (27 CFR § 9.135, effective 10 December 1990)')],
+            'Virginia’s Eastern Shore occupies the southern tip of the Delmarva Peninsula between Chesapeake Bay and the Atlantic Ocean in Accomack and Northampton counties, Virginia. Established in 1991, by a final rule published on 2 January 1991 (27 CFR § 9.135), maritime breezes and sandy coastal soils favour Chardonnay, Merlot, Cabernet Franc and Petit Verdot.',
+            [(1991, 'Established as an American Viticultural Area (27 CFR § 9.135, final rule published 2 January 1991)')],
             [ECFR_VES, TTB_LIST],
         ),
         'search': ['Virginia’s Eastern Shore', "Virginia's Eastern Shore", 'Virginias Eastern Shore AVA'],
     },
     'us-warren-hills': {
         'history': (
-            'Warren Hills spans limestone-underlain ridges and glacial valleys in Warren County, northwestern New Jersey. Established on 23 July 1988 (27 CFR § 9.121), cooler inland elevations and well-drained calcareous soils favour Cabernet Franc, Chardonnay, Riesling and Chambourcin.',
-            [(1988, 'Established as an American Viticultural Area (27 CFR § 9.121, effective 23 July 1988)')],
+            'Warren Hills spans limestone-underlain ridges and glacial valleys in Warren County, northwestern New Jersey. Established in 1988, by a final rule published on 8 August 1988 (27 CFR § 9.121), cooler inland elevations and well-drained calcareous soils favour Cabernet Franc, Chardonnay, Riesling and Chambourcin.',
+            [(1988, 'Established as an American Viticultural Area (27 CFR § 9.121, final rule published 8 August 1988)')],
             [ECFR_WRH, TTB_LIST],
         ),
         'search': ['Warren Hills', 'Warren Hills AVA', 'Warren Hills New Jersey'],
