@@ -52,37 +52,51 @@
   ]
  },
  "grapes": {
-  "text": "100% Chenin Blanc (Pineau de la Loire), the only grape permitted.",
+  "text": "Still sweet white only (cahier III, V & VII.1b): 100% Chenin B exclusively, hand-harvested in successive tries.",
   "src": [
    {
-    "url": "https://www.vinsdeloire.fr/fr/vins-loire/coteaux-du-layon/tout-sur-coteaux-du-layon",
-    "title": "Tout sur l’AOC Coteaux du Layon (in French)",
-    "publisher": "InterLoire (Vins de Loire)",
-    "accessed": "2026-12-26",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-d26eabb2-cb5c-4667-8a66-121925a37a7c/telechargement",
+    "title": "Cahier des charges de l’AOC « Coteaux du Layon » (arrêté du 5 décembre 2025, JORF 17 décembre 2025, BO Agri 25 décembre 2025)",
+    "publisher": "Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053035960",
+    "title": "Arrêté du 5 décembre 2025 homologuant le cahier des charges de l’AOC « Coteaux du Layon » (JORF n° 295, 17 décembre 2025)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "levels": {
-  "text": "AOC Coteaux du Layon (created 1950), with named village designations and separate enclave crus (Quarts de Chaume and Bonnezeaux) within the valley.",
+  "text": "AOC Coteaux du Layon (recognised 18 February 1950; cahier arrêté 5 December 2025, JORF 17 December 2025): base AOC (yield 35 hl/ha, ceiling 40; ≥238 g/l must sugar / 14.0% natural; ≥34 g/l fermentable sugar; élevage to 15 January, consumer release 1 February — ageing before sale, not Keeps for), 6 commune-of-origin names (Beaulieu-sur-Layon / Beaulieu, Faye-d’Anjou / Faye, Rablay-sur-Layon / Rablay, Rochefort-sur-Loire / Rochefort, Saint-Aubin-de-Luigné / Saint-Aubin, Saint-Lambert-du-Lattay / Saint-Lambert), 1 premier cru DGC (Coteaux du Layon premier cru Chaume in Rochefort-sur-Loire), Sélection de grains nobles (≥323 g/l must sugar / 19.0% natural; élevage to 1 June N+2, release 15 June N+2), and mention « Vin de Loire »; separate enclave AOCs Quarts de Chaume and Bonnezeaux.",
   "src": [
    {
-    "url": "https://www.vinsdeloire.fr/fr/vins-loire/coteaux-du-layon/tout-sur-coteaux-du-layon",
-    "title": "Tout sur l’AOC Coteaux du Layon (in French)",
-    "publisher": "InterLoire (Vins de Loire)",
-    "accessed": "2026-12-26",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-d26eabb2-cb5c-4667-8a66-121925a37a7c/telechargement",
+    "title": "Cahier des charges de l’AOC « Coteaux du Layon » (arrêté du 5 décembre 2025, JORF 17 décembre 2025, BO Agri 25 décembre 2025)",
+    "publisher": "Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053035960",
+    "title": "Arrêté du 5 décembre 2025 homologuant le cahier des charges de l’AOC « Coteaux du Layon » (JORF n° 295, 17 décembre 2025)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Twenty communes in Maine-et-Loire along the steep slopes of the Layon river (~35,000 hl from ~300 producers), over dark Anjou noir schist, sandstone and clay soils.",
+  "text": "13 communes in Maine-et-Loire (2023 Official Geographic Code, following commune mergers) along the slopes of the Layon river, with 6 named communes of origin and the premier cru Chaume sector in Rochefort-sur-Loire (cahier IV.1a).",
   "src": [
    {
-    "url": "https://www.vinsdeloire.fr/fr/vins-loire/coteaux-du-layon/tout-sur-coteaux-du-layon",
-    "title": "Tout sur l’AOC Coteaux du Layon (in French)",
-    "publisher": "InterLoire (Vins de Loire)",
-    "accessed": "2026-12-26",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-d26eabb2-cb5c-4667-8a66-121925a37a7c/telechargement",
+    "title": "Cahier des charges de l’AOC « Coteaux du Layon » (arrêté du 5 décembre 2025, JORF 17 décembre 2025, BO Agri 25 décembre 2025)",
+    "publisher": "Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
@@ -137,15 +151,15 @@
  "try": [
   {
    "id": "fr-quarts-de-chaume",
-   "why": "Grand Cru sweet Chenin enclave inside the Layon valley"
+   "why": "Separate Grand Cru sweet Chenin enclave AOC inside the Layon valley"
   },
   {
    "id": "fr-bonnezeaux",
-   "why": "Famed sweet Chenin enclave on neighbouring schist slopes"
+   "why": "Separate sweet Chenin enclave AOC on neighbouring schist slopes"
   },
   {
-   "id": "fr-anjou",
-   "why": "The surrounding dry white and red Loire appellation"
+   "id": "fr-coteaux-du-layon-premier-cru-chaume",
+   "why": "Sole premier cru DGC within AOC Coteaux du Layon"
   }
  ],
  "producers": {
