@@ -13,8 +13,8 @@
   "register_id": "INAO denom Languedoc Quatourze",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1985,
+   "note": "AOC initially recognised 24 December 1985 as Coteaux du Languedoc (VDQS origins 1951–1955); renamed AOC Languedoc by decree of 30 April 2007. Current cahier homologated by arrêté of 11 August 2026 (JORF 15 August 2026, BO Agri 20 August 2026, AGRT2607507A)."
   },
   "governing_body": "INAO",
   "status_note": "Complementary geographical name within the AOC Languedoc"
@@ -58,57 +58,65 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
   "permitted": [
-   "agiorgitiko",
-   "aspiran-blanc",
-   "aspiran-gris",
-   "aspiran-noir",
-   "assyrtiko",
-   "bourboulenc",
-   "calabrese",
-   "carignan-blanc",
-   "carignan-gris",
+   "garnacha-tinta",
+   "monastrell",
+   "syrah",
    "carignan-noir",
    "cinsaut",
-   "clairette-blanche",
-   "clairette-rose",
-   "counoise",
-   "garnacha-blanca",
-   "garnacha-peluda",
-   "garnacha-roja",
-   "garnacha-tinta",
-   "graciano",
-   "marsanne",
-   "marselan",
-   "monastrell",
-   "muscat-a-petits-grains-blancs",
-   "piquepoul-blanc",
-   "piquepoul-gris",
-   "piquepoul-noir",
-   "roussanne",
-   "syrah",
-   "terret-blanc",
-   "terret-gris",
-   "terret-noir",
-   "tourbat",
-   "vermentino",
-   "viognier",
-   "viura"
+   "garnacha-peluda"
   ],
   "unresolved": [],
-  "note": "As permitted for Languedoc: this complementary geographical name is governed by that appellation's product specification, which can restrict a named unit further (for example to one colour).",
+  "note": "Still red only (cahier III & V): Grenache, Mourvèdre and Syrah principal; Carignan, Cinsaut and Lledoner pelut accessories.",
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ec0fa131-4766-401d-9f09-aa0f942d6504/telechargement",
+    "title": "Cahier des charges de l’AOC « Languedoc » (arrêté du 11 août 2026, JORF 15 août 2026, BO Agri 20 août 2026, AGRT2607507A)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Quatourze is one of 9 official DGCs of AOC Languedoc under the 11 August 2026 cahier (7 of 9 currently mapped in this atlas; Pézenas and Sommières absent repo-wide). VDQS origins date to 1951–1955; AOC Coteaux du Languedoc was recognised 24 December 1985 and renamed AOC Languedoc on 30 April 2007.",
+  "key_dates": [
+   {
+    "year": 1951,
+    "event": "VDQS origins for historic Languedoc sub-areas (1951–1955, cahier X)"
+   },
+   {
+    "year": 1985,
+    "event": "AOC Coteaux du Languedoc recognised (24 December 1985)"
+   },
+   {
+    "year": 2007,
+    "event": "Renamed AOC Languedoc with enlarged area (decree of 30 April 2007)"
+   },
+   {
+    "year": 2026,
+    "event": "Current 9-DGC cahier homologated (arrêté of 11 August 2026, BO Agri 20 August 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ec0fa131-4766-401d-9f09-aa0f942d6504/telechargement",
+    "title": "Cahier des charges de l’AOC « Languedoc » (arrêté du 11 août 2026, JORF 15 août 2026, BO Agri 20 août 2026, AGRT2607507A)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/historique/26-08-1014",
+    "title": "BO Agri sommaire 13–20 août 2026 — Cahiers des charges AOC « Languedoc » (AGRT2607507A) et « Montpeyroux » (AGRT2607509A)",
+    "publisher": "Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
    }
   ]
  }
