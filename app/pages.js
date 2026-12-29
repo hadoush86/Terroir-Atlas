@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['29 December 2026', '10.344', ['Group 147 curated France Pack 46 Côtes d’Auvergne — all 5 official DGCs (Boudes, Chanturgue, Châteaugay, Madargue still red only; Corent still rosé only; Gamay N + Pinot Noir N, arrêté 11 Jan 2024; Châteaugay/Madargue spelling fixed; parent remains withdrawn per ta-v10-343) (1,722 curated total).']],
   ['29 December 2026', '10.343', ['1,198 area guides were taken out because none of their rows named an official document about the area, only the front page of a register. The area pages, maps, rules and official texts stay (1,717 guides remain).']],
   ['29 December 2026', '10.342', ['Group 146 curated France Pack 45 Touraine — all 5 official DGCs (Amboise, Azay-le-Rideau, Chenonceaux, Mesland, Oisly; still only with per-DGC colours, grapes and élevage per arrêté 27 Oct 2026; separate AOC Touraine Noble Joué excluded) + parent 2026 cahier refresh (2,915 curated total).']],
   ['29 December 2026', '10.341', ['Group 145 curated France Pack 44 Corse — all 5 official geographic denominations (Calvi, Coteaux du Cap Corse, Figari, Porto-Vecchio, Sartène; still dry white, red and rosé, all enrichment prohibited, arrêté 6 Dec 2019; stricter Coteaux du Cap Corse 80% Vermentino / no Morrastel regime) + parent 2019 cahier refresh (2,910 curated total).']],

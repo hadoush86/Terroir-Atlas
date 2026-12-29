@@ -13,8 +13,8 @@
   "register_id": "INAO denom Côtes d'Auvergne Chanturgue",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1977,
+   "note": "AOC Côtes d’Auvergne initially recognised as VDQS on 17 May 1951 (cahier I); the 5 DGCs were distinguished in the VDQS arrêté of 14 March 1977 (INAO 2017). AOC recognised by decree of 25 October 2011; DGC parcel delimitations approved 3 May 2017 and 17 June 2020; current cahier homologated by arrêté of 11 January 2024 (JORF 19 January 2024, BO MASA 25 January 2024)."
   },
   "governing_body": "INAO",
   "status_note": "Complementary geographical name within the AOC Côtes d'Auvergne"
@@ -58,25 +58,72 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
   "permitted": [
-   "chardonnay-blanc",
    "gamay-noir",
    "pinot-noir"
   ],
   "unresolved": [],
-  "note": "As permitted for Côtes d'Auvergne: this complementary geographical name is governed by that appellation's product specification, which can restrict a named unit further (for example to one colour).",
+  "note": "Still dry red only (cahier III.2 & V.1b): Gamay N (principal, ≥50% of encépagement) and Pinot Noir N (accessory); no white or rosé under this DGC name.",
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-bb9d8931-7d5e-4309-8c07-1dcdd9c4a183/telechargement",
+    "title": "Cahier des charges de l’AOC « Côtes d’Auvergne » (arrêté du 11 janvier 2024, AGRT2329963A, JORF 19 janvier 2024, BO MASA 25 janvier 2024)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://extranet.inao.gouv.fr/fichier/CNAOV-2017-212-CotesD-Auvergne-Delim.pdf",
+    "title": "Délimitation parcellaire — Dénominations géographiques complémentaires de l’AOC Côtes d’Auvergne (rapport 2017-CN212, 3 mai 2017)",
+    "publisher": "INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Chanturgue is one of 5 official geographic denominations (DGCs, locally called “crus”) of AOC Côtes d’Auvergne (cahier II; 5/5 identity match). Still dry red only. Cahier X.1a describes Chanturgue as an emblematic Côtes d’Auvergne vineyard occupying steep slopes (>25%) of a basalt plateau. Distinguished in the VDQS arrêté of 14 March 1977 (VDQS recognised 17 May 1951; AOC 25 October 2011; parcel delimitations 3 May 2017 / 17 June 2020; current cahier arrêté of 11 January 2024, JORF 19 January 2024).",
+  "key_dates": [
+   {
+    "year": 1951,
+    "event": "Côtes d’Auvergne initially recognised as VDQS (arrêté of 17 May 1951)"
+   },
+   {
+    "year": 1977,
+    "event": "The 5 DGCs distinguished in the VDQS arrêté (14 March 1977)"
+   },
+   {
+    "year": 2011,
+    "event": "AOC Côtes d’Auvergne recognised (decree of 25 October 2011)"
+   },
+   {
+    "year": 2017,
+    "event": "Definitive DGC parcel delimitations approved (3 May 2017)"
+   },
+   {
+    "year": 2024,
+    "event": "Current cahier homologated (arrêté of 11 January 2024, JORF 19 January 2024)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-bb9d8931-7d5e-4309-8c07-1dcdd9c4a183/telechargement",
+    "title": "Cahier des charges de l’AOC « Côtes d’Auvergne » (arrêté du 11 janvier 2024, AGRT2329963A, JORF 19 janvier 2024, BO MASA 25 janvier 2024)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://extranet.inao.gouv.fr/fichier/CNAOV-2017-212-CotesD-Auvergne-Delim.pdf",
+    "title": "Délimitation parcellaire — Dénominations géographiques complémentaires de l’AOC Côtes d’Auvergne (rapport 2017-CN212, 3 mai 2017)",
+    "publisher": "INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
    }
   ]
  }
