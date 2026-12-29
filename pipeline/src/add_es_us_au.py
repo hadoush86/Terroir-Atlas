@@ -186,6 +186,8 @@ def us_records():
                "accessed": TODAY, "tier": "official",
                "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary "
                        "text come from the UC Davis dataset, which copies them from the CFR."}
+        if rid == "us-coombsville":  # the dataset says 2002; the final rule (T.D. TTB-100, 76 FR 77677) took effect in 2012
+            p["created"] = "2012-01-13"
         year = int(p["created"][:4]) if nn(p.get("created")) else None
         cls = {"scheme": "United States: American Viticultural Areas (27 CFR part 9)", "level": "AVA", "eu_type": None,
                **({"register_id": f"27 CFR § {sec}"} if sec else {}), "status": "registered",
