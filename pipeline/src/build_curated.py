@@ -31591,6 +31591,100 @@ for _rid, _dgc, _loc, _col, _sl, _gd, _comm, _yc, _yn, _vt, _rn in t13fr133.DGCS
     C[_rid] = _fr_alsace_dgc(_dgc, _loc, _col, _gd, _comm, _vt, _rn)
 
 
+# ---------------------------------------------------------------- Tier 13, France Pack 33 (Chablis), group 134 (29 Dec 2026)
+import t13_fr30_g134 as t13fr134
+
+C['fr-chablis']['levels'] = {
+    'text': (
+        'Chablis AOC (recognised 13 January 1938; current cahier homologated by arrêté of 10 September 2025, '
+        'JORF 12 September 2025, BO Agri 18 September 2025; EU amendment PDO-FR-A0736-AM02, 6 November 2025): '
+        'still dry white wine only, 100% Chardonnay B. Base yields: village 60 hl/ha (ceiling 75), premier cru '
+        '58 hl/ha (ceiling 73); max total alcohol after enrichment 13.0% village / 13.5% premier cru; 17 Yonne '
+        'communes (2025 COG, incl. Beine). Cahier II lists 40 official premier cru climats in 17 principal-name '
+        'groups (labelled as Chablis premier cru, Chablis premier cru + climat, or Chablis + climat alone); 10 of '
+        'the 40 currently have individual pages in this atlas (30 absent repo-wide). Chablis Grand Cru (7 climats) '
+        'and Petit Chablis are separate AOCs.'
+    ),
+    'src': [t13fr134.CDC_CHB, t13fr134.ARR_CHB_2025, t13fr134.EURL_CHB_AM02],
+}
+C['fr-chablis']['grapes'] = {
+    'text': (
+        'Still dry white only (cahier III, V & IX.1a): Chardonnay B exclusively (100%, no accessory varieties), '
+        'village and premier cru alike.'
+    ),
+    'src': [t13fr134.CDC_CHB, t13fr134.ARR_CHB_2025],
+}
+
+
+def _fr_chablis_1er(climat, local_name, role_note):
+    srcs = [t13fr134.CDC_CHB, t13fr134.ARR_CHB_2025, t13fr134.EURL_CHB_AM02]
+    return {
+        'checked': '2026-12-28',
+        'wine': f'{local_name} (Chablis 1er Cru Dry White)',
+        'colour': 'White',
+        'grape': 'Chardonnay',
+        'say': [{'text': local_name, 'na': f'The checked BO Agri Chablis cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr134.CDC_CHB]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked BO Agri cahier des charges; see parent Chablis for the general profile.',
+            'general': True,
+            'src': [t13fr134.CDC_CHB],
+        },
+        'style': {
+            'text': (
+                f'Official premier cru climat of AOC Chablis (still dry white only, 100% Chardonnay B; '
+                f'labelled as Chablis premier cru {climat} or Chablis {climat} under cahier II/XII). {role_note}'
+            ),
+            'src': srcs,
+        },
+        'grapes': {
+            'text': 'Still dry white only (cahier III, V & IX.1a): Chardonnay B exclusively (100%, no accessory varieties).',
+            'src': [t13fr134.CDC_CHB, t13fr134.ARR_CHB_2025],
+        },
+        'levels': {
+            'text': (
+                'Chablis premier cru mention (premier cru parcel area approved 31 January 1978; current cahier '
+                'homologated 10 September 2025, EU AM02 6 November 2025): base yield 58 hl/ha (ceiling 73); min '
+                'sugar 170 g/l (10.5% potential); max total alcohol after enrichment 13.5%; finished wine ≤3 g/l '
+                'fermentable sugar (≤4 g/l if total acidity ≥55.10 meq/l); no fixed cahier consumer-release date '
+                '(follows rural code art. D. 645-17). 10 of 40 official climats currently have individual atlas pages.'
+            ),
+            'src': srcs,
+        },
+        'area': {
+            'text': (
+                '17 Yonne communes of AOC Chablis (2025 COG, cahier IV.1: Beine, Béru, Chablis, La Chapelle-Vaupelteigne, '
+                'Chemilly-sur-Serein, Chichée, Collan, Courgis, Fleys, Fontenay-près-Chablis, Lignorelles, Ligny-le-Châtel, '
+                'Maligny, Poilly-sur-Serein, Préhy, Villy, Viviers). Per-climat commune is not restated in cahier II–IV.'
+            ),
+            'src': [t13fr134.CDC_CHB, t13fr134.EURL_CHB_AM02],
+        },
+        'temp': {
+            'text': 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a narrower bowl for whites; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (cahier X mentions 8–10 years only at level, not per climat).'},
+        'food': {'na': f'Not available: the checked BO Agri Chablis cahier names no specific dish pairings for {local_name}.'},
+        'foods': ['seafood', 'poultry', 'cheese'],
+        'try': [
+            {'id': 'fr-chablis', 'why': 'Parent village AOC across 17 Yonne communes'},
+            {'id': 'fr-chablis-grand-cru', 'why': 'Separate Grand Cru AOC (7 climats on the right bank)'},
+            {'id': 'fr-petit-chablis', 'why': 'Separate regional-edge AOC surrounding Chablis'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _cl, _loc, _rn in t13fr134.CLIMATS:
+    C[_rid] = _fr_chablis_1er(_cl, _loc, _rn)
+
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
