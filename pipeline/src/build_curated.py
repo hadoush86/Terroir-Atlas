@@ -32519,6 +32519,123 @@ def _fr_cdl_child(rid, kind, long_name, short_name, local_name, commune_desc, x2
 for _row in t13fr142.ENTRIES:
     C[_row[0]] = _fr_cdl_child(*_row)
 
+import t13_fr39_g143 as t13fr143
+
+# Parent refresh: fr-fixin (2024 cahier: 8 Dec 1936 AOC / 1943 premier cru, 6 climats, Brochon & Fixin, pronunciation 'Fissin')
+C['fr-fixin']['say'] = [{'text': 'Fixin', 'easy': 'Fissin', 'src': [t13fr143.INAO_FIXIN_CN]}]
+C['fr-fixin']['taste'] = {
+    'text': 'Cahier X describes Fixin reds as deep, powerful wines with dense tannins suited to keeping, and whites with exotic fruit turning mineral.',
+    'src': [t13fr143.CDC_FIXIN],
+}
+C['fr-fixin']['style'] = {
+    'text': (
+        'Still dry red and white AOC at village and premier cru alike (cahier III; mainly red with a small white '
+        'share, INAO). Finished red ≤2 g/l fermentable sugar, white ≤3 g/l (≤4 g/l if total acidity ≥55.10 meq/l); '
+        'grape variety indication prohibited on labels (XII.2d).'
+    ),
+    'src': [t13fr143.CDC_FIXIN, t13fr143.ARR_FIXIN_2024, t13fr143.INAO_FIXIN_CN],
+}
+C['fr-fixin']['grapes'] = {
+    'text': (
+        'White: Chardonnay B and Pinot Blanc B (cahier V.1a). Red: Pinot Noir N (principal) with accessory '
+        'Chardonnay B, Pinot Blanc B and Pinot Gris G permitted only as mixed plantings in the vines, ≤15% in '
+        'total per parcel (V.1b, V.2).'
+    ),
+    'src': [t13fr143.CDC_FIXIN, t13fr143.ARR_FIXIN_2024],
+}
+C['fr-fixin']['levels'] = {
+    'text': (
+        'AOC Fixin (recognised 8 December 1936; premier cru list 1943; parcel areas approved 25 June 2024; cahier '
+        'arrêté 19 November 2024, JORF 21 November 2024): Village, generic Fixin premier cru (II.1), 6 official '
+        'premier cru climats (Arvelets, Clos de la Perrière, Clos du Chapitre, Clos Napoléon, Hervelets, Les Meix '
+        'Bas; II.2), and climat-alone form meeting premier cru rules (II.3). Yields: village white 57 hl/ha '
+        '(ceiling 64), red 50 (ceiling 58); premier cru white 55 (ceiling 62), red 48 (ceiling 56). Must sugar: '
+        'village white 178 g/l (11.0%), red 180 (10.5%); premier cru white 187 (11.5%), red 189 (11.0%). Enrichment '
+        'cap 13.5% village / 14.0% premier cru. Élevage until at least 15 June and consumer release from 30 June '
+        'following harvest (ageing before sale, not Keeps for).'
+    ),
+    'src': [t13fr143.CDC_FIXIN, t13fr143.ARR_FIXIN_2024],
+}
+C['fr-fixin']['area'] = {
+    'text': 'Communes of Brochon and Fixin, Côte-d’Or (2024 Official Geographic Code; cahier IV.1), between Marsannay and Gevrey-Chambertin.',
+    'src': [t13fr143.CDC_FIXIN],
+}
+
+
+def _fr_fixin_climat(rid, climat, local_name, hist_extra, style_extra, _bare_ok, _aliases):
+    srcs = [t13fr143.CDC_FIXIN, t13fr143.ARR_FIXIN_2024] + ([t13fr143.INAO_FIXIN_CN] if 'clos-napoleon' in rid else [])
+    s_part = f' {style_extra}' if style_extra else ''
+    return {
+        'wine': local_name,
+        'colour': 'Red and white',
+        'grape': 'Pinot Noir, Chardonnay, Pinot Blanc',
+        'say': [{'text': local_name, 'na': f'Parent Fixin is pronounced “Fissin” (INAO); the checked Fixin cahier gives no pronunciation guide for {climat}.', 'src': [t13fr143.INAO_FIXIN_CN, t13fr143.CDC_FIXIN]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked 2024 cahier des charges; see parent Fixin for the general profile.',
+            'general': True,
+            'src': [t13fr143.CDC_FIXIN],
+        },
+        'style': {
+            'text': (
+                f'Official premier cru climat of AOC Fixin (still dry white or red, cahier II/III; no per-climat '
+                f'colour restriction; label may use « premier cru {climat} » or climat name alone meeting premier '
+                f'cru rules; grape variety indication prohibited, XII.2d).{s_part}'
+            ),
+            'src': srcs,
+        },
+        'grapes': {
+            'text': (
+                'White: Chardonnay B and Pinot Blanc B (cahier V.1a). Red: Pinot Noir N (principal) with accessory '
+                'Chardonnay B, Pinot Blanc B and Pinot Gris G permitted only as mixed plantings in the vines, ≤15% in '
+                'total per parcel (V.1b, V.2).'
+            ),
+            'src': srcs,
+        },
+        'levels': {
+            'text': (
+                'Fixin premier cru climat (AOC recognised 8 December 1936; premier cru list 1943; parcel areas '
+                'approved 25 June 2024; cahier arrêté 19 November 2024, JORF 21 November 2024): yield white 55 hl/ha '
+                '(ceiling 62), red 48 (ceiling 56); density ≥9,000 vines/ha, irrigation prohibited; must sugar white '
+                '187 g/l (11.5% natural), red 189 g/l (11.0% natural); max total alcohol after enrichment 14.0%; '
+                'finished sugar red ≤2 g/l, white ≤3 g/l (≤4 g/l if total acidity ≥55.10 meq/l); élevage until at '
+                'least 15 June (≤25 °C) and consumer release from 30 June following harvest (ageing before sale, '
+                'not Keeps for).'
+            ),
+            'src': srcs,
+        },
+        'area': {
+            'text': (
+                'Communes of Brochon and Fixin, Côte-d’Or (2024 Official Geographic Code, cahier IV.1; per-climat '
+                'commune is not stated in the 2024 cahier).'
+            ),
+            'src': [t13fr143.CDC_FIXIN],
+        },
+        'temp': {
+            'text': 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (cahier X describes Fixin reds as vins de garde at parent level, not per climat; elevage/release dates are ageing before sale, not Keeps for).'},
+        'food': {'na': f'Not available: the checked Fixin cahier names no specific dish pairings for {local_name}.'},
+        'foods': ['meat', 'poultry', 'cheese'],
+        'try': [
+            {'id': 'fr-fixin', 'why': 'Parent village AOC across Brochon and Fixin'},
+            {'id': 'fr-marsannay', 'why': 'Adjacent Côte de Nuits village AOC immediately north'},
+            {'id': 'fr-gevrey-chambertin', 'why': 'Adjacent Côte de Nuits village AOC immediately south'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _row in t13fr143.CLIMATS:
+    C[_row[0]] = _fr_fixin_climat(*_row)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
