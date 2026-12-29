@@ -359,7 +359,7 @@ function glanceRows(r, c, gn, t, cu, sd) {
   else if (g?.permitted?.length && g.permitted.length <= 3 && !cu?.grape) rows.push(`<dt>Grapes allowed</dt><dd>${g.permitted.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}</dd>`);
   const sdCol = ['red', 'white', 'rose', 'orange'].filter(k => sd?.colours ? sd.colours.includes(k) : (sd?.wines || []).some(w => colsOf(w).includes(k)));
   if (!cu?.colour && !st?.colours?.length && sdCol.length) rows.push(`<dt>Colour&nbsp;<wbr><span class="typ">official</span></dt><dd>${sdCol.map(x => esc(COLOUR_WORD[x] || x)).join(', ')}&nbsp;<wbr><span class="src">(the wines the official rule book describes)</span></dd>`);
-  else if (t && !cu?.colour && !st?.colours?.length) rows.push(`<dt>Colour&nbsp;<wbr><span class="typ">typical</span></dt><dd>${colourWords(t.colours)}${cu?.origin_only && t.area?.label ? `&nbsp;<wbr><span class="src">(${esc(t.area.label)} figure)</span>` : ''}</dd>`);
+  else if (t && !cu?.colour && !st?.colours?.length) rows.push(`<dt>Colour&nbsp;<wbr><span class="typ">typical</span></dt><dd>${colourWords(t.colours)}</dd>`);
   if (t && !main && !g?.permitted?.length) rows.push(`<dt>Most planted&nbsp;<wbr><span class="typ">typical</span></dt><dd>${t.grapes.slice(0, 3).map(x => esc(x.name)).join(', ')}${t.area?.label ? `&nbsp;<wbr><span class="src">(${esc(t.area.label)} figure)</span>` : ''}</dd>`);
   const said = rows.join('');
   if (cu?.grape && !/<dt>(Main grapes|Most planted)/.test(said)) rows.push(`<dt>Main grape${/[,;]| and /.test(cu.grape) ? 's' : ''}&nbsp;<wbr><span class="typ">${cu.kind === 'legal' ? 'official' : 'typical'}</span></dt><dd>${esc(cu.grape)}</dd>`);
@@ -752,8 +752,7 @@ export async function regionSheet(id, meta) {
   const expTasteParts = [];
   if (cu && (cu.taste || cu.style || cu.oak)) {
     const rows = [cuRow('Taste', cu.taste), cuRow('Style', cu.style), cuRow('Oak', cu.oak)].filter(Boolean).join('');
-    const label = [cu.taste, cu.style, cu.oak].some(x => x?.text) ? `<p class="typ-label"><span class="typ ${legal ? 'typ-official' : 'typ-general'}">${legal ? 'Official rules' : 'Typical, not a rule'}</span></p>` : '';  // no label over "Not available" alone
-    if (rows) expTasteParts.push(`${label}<dl class="cu">${rows}</dl>`);
+    if (rows) expTasteParts.push(`<p class="typ-label"><span class="typ ${legal ? 'typ-official' : 'typ-general'}">${legal ? 'Official rules' : 'Typical, not a rule'}</span></p><dl class="cu">${rows}</dl>`);
   }
   if (!cu?.taste && sd?.summary) expTasteParts.push(`<p>${esc(sd.summary)}</p>${srcList([{ ...sd.source, tier: 'official' }])}`);
   let hasSommTaste = false;
@@ -815,7 +814,7 @@ export async function regionSheet(id, meta) {
   const gPick = (r.grapes?.principal?.length && r.grapes.principal.length <= 3) ? r.grapes.principal.map(x => [x, r.grapes.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' ')]) : t?.grapes?.[0]?.id ? [[t.grapes[0].id, t.grapes[0].name]] : [];
   const tryHTML = cu?.try?.length
     ? `<ul class="list">${cu.try.map(tr => `<li>${by.get(tr.id) ? regionButton(by.get(tr.id)) : esc(tr.id)}<span class="src">${esc(tr.why)}</span></li>`).join('')}</ul>
-       <p class="note">${cu.origin_only ? 'Chosen by place, not by taste: areas around it, inside it or near it.' : 'Suggested only where the rules of both wines name the same grape or style.'}</p>
+       <p class="note">Suggested only where the rules of both wines name the same grape or style.</p>
        ${gIds.length ? `<p>See every area whose rules name ${gIds.map(gid => `<a class="link" href="#/g/${esc(gid)}">${esc(gn[gid][0])}</a>`).join(', ')}.</p>` : ''}`
     : (gIds.length || gPick.length)
       ? `<p>See every area whose rules name ${(gIds.length ? gIds.map(gid => [gid, gn[gid][0]]) : gPick).map(([gid, n]) => `<a class="link" href="#/g/${esc(gid)}">${esc(n)}</a>`).join(', ')}.</p>
