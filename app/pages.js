@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['28 December 2026', '10.318', ['Group 123 curated France Pack 22 Meursault — all 19 named premier cru climats (9 white-only, 10 white-or-red per 4 June 2026 cahier III) + parent 2026 cahier grapes/levels fix (generic premier-cru and Côte de Beaune DGC entries excluded; 2,676 curated total).']],
   ['28 December 2026', '10.317', ['Group 122 curated France Pack 21 Morey-Saint-Denis — all 20 named premier cru climats (incl. Monts Luisants Aligoté B exception) + parent Décret 2011-1803 grapes/levels fix (generic premier-cru entry excluded; 2,657 curated total).']],
   ['28 December 2026', '10.316', ['Group 121 curated France Pack 20 Corton — all 24 named grand cru climats (red-only mention) + parent Décret 2011-1390 grapes/levels fix (2,637 curated total).']],
   ['28 December 2026', '10.315', ['Group 120 curated France Pack 19 Pouilly-Fuissé — all 22 named premier cru climats + parent 5 November 2020 cahier grapes/levels fix (generic premier-cru and climat-mention entries excluded; 2,613 curated total).']],

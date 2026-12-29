@@ -14,7 +14,7 @@
   "status": "national_only",
   "year_created": {
    "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "note": "AOC Meursault recognised 31 July 1937; general parcel area approved by INAO 25–26 May 2000 and premier cru parcel area approved 5–6 September 2001 (cahier IV); current cahier des charges homologated by arrêté of 4 June 2026 (JORF 7 June 2026, BO Agri 11 June 2026, superseding Décret n° 2011-1689). Individual climat decree date is not stated separately in the checked documents."
   },
   "governing_body": "INAO",
   "status_note": "Complementary geographical name within the AOC Meursault",
@@ -60,7 +60,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -71,15 +72,44 @@
    "pinot-noir"
   ],
   "unresolved": [],
-  "note": "As permitted for Meursault: this complementary geographical name is governed by that appellation's product specification, which can restrict a named unit further (for example to one colour).",
+  "note": "Still white only for this climat (cahier III per-climat list). White grapes (arrêté of 4 June 2026, cahier V): Chardonnay B and Pinot Blanc B principal, plus Aligoté B, Melon B, and Sacy B only under INAO/ODG/operator convention (≤10% planting and ≤1 ha/operator; final blend convention varieties and low-density vines ≤15%).",
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f14f68d0-cb2a-49ca-9fa5-edd6b2828624/telechargement",
+    "title": "Cahier des charges de l’AOC Meursault (homologué par arrêté du 4 juin 2026, JORF 7 juin 2026, BO Agri 11 juin 2026)",
+    "publisher": "Ministère de l’Agriculture / INAO, Bulletin officiel (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Meursault premier cru Les Plures is one of 19 classified premier cru climats (dénomination géographique complémentaire) within AOC Meursault (Côte de Beaune, Côte-d’Or, Burgundy). AOC Meursault was initially recognised by decree of 31 July 1937; the delimited general parcel area was approved by INAO on 25–26 May 2000, the premier cru parcel area on 5–6 September 2001, and the current cahier des charges was homologated by arrêté of 4 June 2026 (JORF 7 June 2026, BO Agri 11 June 2026). Still white wine only under cahier III.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "AOC Meursault initially recognised (decree of 31 July 1937)"
+   },
+   {
+    "year": 2000,
+    "event": "Delimited general parcel area approved by INAO (25–26 May 2000)"
+   },
+   {
+    "year": 2001,
+    "event": "Premier cru parcel area approved by INAO (5–6 September 2001)"
+   },
+   {
+    "year": 2026,
+    "event": "Updated cahier des charges homologated (arrêté of 4 June 2026, JORF 7 June 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f14f68d0-cb2a-49ca-9fa5-edd6b2828624/telechargement",
+    "title": "Cahier des charges de l’AOC Meursault (homologué par arrêté du 4 juin 2026, JORF 7 juin 2026, BO Agri 11 juin 2026)",
+    "publisher": "Ministère de l’Agriculture / INAO, Bulletin officiel (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
    }
   ]
  }
