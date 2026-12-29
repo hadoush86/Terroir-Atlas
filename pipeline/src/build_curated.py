@@ -32385,6 +32385,140 @@ def _fr_cgc_climat(rid, climat, local_name, extra_note, _aliases):
 for _row in t13fr141.CLIMATS:
     C[_row[0]] = _fr_cgc_climat(*_row)
 
+import t13_fr38_g142 as t13fr142
+
+# Parent refresh: fr-coteaux-du-layon (2025 cahier: 13 communes on 2023 COG, 6 commune names + premier cru Chaume, SGN, Vin de Loire)
+C['fr-coteaux-du-layon']['grapes'] = {
+    'text': 'Still sweet white only (cahier III, V & VII.1b): 100% Chenin B exclusively, hand-harvested in successive tries.',
+    'src': [t13fr142.CDC_CDL, t13fr142.ARR_CDL_2025],
+}
+C['fr-coteaux-du-layon']['levels'] = {
+    'text': (
+        'AOC Coteaux du Layon (recognised 18 February 1950; cahier arrêté 5 December 2025, JORF 17 December 2025): '
+        'base AOC (yield 35 hl/ha, ceiling 40; ≥238 g/l must sugar / 14.0% natural; ≥34 g/l fermentable sugar; '
+        'élevage to 15 January, consumer release 1 February — ageing before sale, not Keeps for), 6 commune-of-origin '
+        'names (Beaulieu-sur-Layon / Beaulieu, Faye-d’Anjou / Faye, Rablay-sur-Layon / Rablay, Rochefort-sur-Loire / '
+        'Rochefort, Saint-Aubin-de-Luigné / Saint-Aubin, Saint-Lambert-du-Lattay / Saint-Lambert), 1 premier cru DGC '
+        '(Coteaux du Layon premier cru Chaume in Rochefort-sur-Loire), Sélection de grains nobles (≥323 g/l must '
+        'sugar / 19.0% natural; élevage to 1 June N+2, release 15 June N+2), and mention « Vin de Loire »; separate '
+        'enclave AOCs Quarts de Chaume and Bonnezeaux.'
+    ),
+    'src': [t13fr142.CDC_CDL, t13fr142.ARR_CDL_2025],
+}
+C['fr-coteaux-du-layon']['area'] = {
+    'text': (
+        '13 communes in Maine-et-Loire (2023 Official Geographic Code, following commune mergers) along the slopes '
+        'of the Layon river, with 6 named communes of origin and the premier cru Chaume sector in Rochefort-sur-Loire '
+        '(cahier IV.1a).'
+    ),
+    'src': [t13fr142.CDC_CDL],
+}
+C['fr-coteaux-du-layon']['try'] = [
+    {'id': 'fr-quarts-de-chaume', 'why': 'Separate Grand Cru sweet Chenin enclave AOC inside the Layon valley'},
+    {'id': 'fr-bonnezeaux', 'why': 'Separate sweet Chenin enclave AOC on neighbouring schist slopes'},
+    {'id': 'fr-coteaux-du-layon-premier-cru-chaume', 'why': 'Sole premier cru DGC within AOC Coteaux du Layon'},
+]
+
+
+def _fr_cdl_child(rid, kind, long_name, short_name, local_name, commune_desc, x2_note, extra_note, _aliases):
+    srcs = [t13fr142.CDC_CDL, t13fr142.ARR_CDL_2025]
+    if kind == 'chaume':
+        taste = {
+            'text': 'Wines of finesse and elegance with great aromatic complexity, candied fruit and quince paste (cahier X.2).',
+            'src': [t13fr142.CDC_CDL],
+        }
+        style_txt = (
+            f'Still sweet white only, 100% Chenin B hand-harvested in successive tries; sole premier cru DGC of AOC '
+            f'Coteaux du Layon (cahier II.2–3, III, V, VII.1b; mention « Vin de Loire »). {extra_note}'
+        )
+        levels_txt = (
+            'Coteaux du Layon premier cru Chaume (AOC recognised 18 February 1950; cahier arrêté 5 December 2025, '
+            'JORF 17 December 2025): yield 25 hl/ha (ceiling 30), planting density ≥4,500 vines/ha, irrigation '
+            'prohibited; must sugar ≥272 g/l (≥16.5% natural alcohol; acquired ≥11.0% where natural <18%); fermentable '
+            'sugar ≥80 g/l, volatile acidity ≤25 meq/l; all enrichment and <-5 °C thermal treatment prohibited '
+            '(IX.1b–c); élevage until at least 1 July following harvest and consumer release from 1 September '
+            '(ageing before sale, not Keeps for). SGN + Chaume is not stated in II.4.'
+        )
+        tries = [
+            {'id': 'fr-coteaux-du-layon', 'why': 'Parent AOC across 13 Maine-et-Loire communes'},
+            {'id': 'fr-quarts-de-chaume', 'why': 'Separate Grand Cru AOC sharing the tènement de Chaume (do not merge)'},
+            {'id': 'fr-coteaux-du-layon-rochefort-sur-loire-ou-rochefort', 'why': 'Commune-of-origin name for Rochefort-sur-Loire'},
+        ]
+    else:
+        taste = {
+            'text': f'{x2_note} Full per-commune tasting profile is not stated beyond cahier X.2; see parent Coteaux du Layon for the general profile.',
+            'general': True,
+            'src': [t13fr142.CDC_CDL],
+        }
+        style_txt = (
+            f'Still sweet white only, 100% Chenin B hand-harvested in successive tries; one of 6 commune-of-origin '
+            f'names of AOC Coteaux du Layon (cahier II.1, III, V, VII.1b; mention « Vin de Loire »). {extra_note}'
+        )
+        levels_txt = (
+            'Coteaux du Layon commune-of-origin name (AOC recognised 18 February 1950; cahier arrêté 5 December 2025, '
+            'JORF 17 December 2025): yield 30 hl/ha (ceiling 35), planting density ≥4,000 vines/ha, irrigation '
+            'prohibited; must sugar ≥255 g/l (≥15.0% natural alcohol; acquired ≥11.0% where natural <18%); fermentable '
+            'sugar ≥51 g/l, volatile acidity ≤25 meq/l; enrichment capped at 15% total (dry sugaring/RCM) or 18% total '
+            '(partial must concentration ≤10% vol); élevage until at least 15 February following harvest and consumer '
+            'release from 1 March (ageing before sale, not Keeps for); SGN available (≥323 g/l, 19.0% natural; '
+            'élevage to 1 June N+2, release 15 June N+2).'
+        )
+        if 'faye' in rid:
+            tries = [
+                {'id': 'fr-coteaux-du-layon', 'why': 'Parent AOC across 13 Maine-et-Loire communes'},
+                {'id': 'fr-bonnezeaux', 'why': 'Separate sweet Chenin enclave AOC in Bellevigne-en-Layon'},
+                {'id': 'fr-coteaux-du-layon-premier-cru-chaume', 'why': 'Sole premier cru DGC of AOC Coteaux du Layon'},
+            ]
+        elif 'rochefort' in rid:
+            tries = [
+                {'id': 'fr-coteaux-du-layon', 'why': 'Parent AOC across 13 Maine-et-Loire communes'},
+                {'id': 'fr-coteaux-du-layon-premier-cru-chaume', 'why': 'Sole premier cru DGC within Rochefort-sur-Loire'},
+                {'id': 'fr-quarts-de-chaume', 'why': 'Separate Grand Cru enclave AOC in Rochefort-sur-Loire'},
+            ]
+        else:
+            tries = [
+                {'id': 'fr-coteaux-du-layon', 'why': 'Parent AOC across 13 Maine-et-Loire communes'},
+                {'id': 'fr-coteaux-du-layon-premier-cru-chaume', 'why': 'Sole premier cru DGC of AOC Coteaux du Layon'},
+                {'id': 'fr-bonnezeaux', 'why': 'Separate sweet Chenin enclave AOC in the Layon valley'},
+            ]
+    return {
+        'wine': local_name,
+        'colour': 'Sweet white',
+        'grape': 'Chenin Blanc',
+        'say': [{'text': local_name, 'na': f'The checked Coteaux du Layon cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr142.CDC_CDL]}],
+        'taste': taste,
+        'style': {'text': style_txt, 'src': srcs},
+        'grapes': {
+            'text': 'Still sweet white only (cahier III, V & VII.1b): 100% Chenin B exclusively, hand-harvested in successive tries.',
+            'src': srcs,
+        },
+        'levels': {'text': levels_txt, 'src': srcs},
+        'area': {
+            'text': f'{commune_desc} Part of the 13-commune AOC Coteaux du Layon in Maine-et-Loire (2023 Official Geographic Code, cahier IV.1a).',
+            'src': [t13fr142.CDC_CDL],
+        },
+        'temp': {
+            'text': 'General AOC guide: serve chilled at 8 °C, says InterLoire.',
+            'general': True,
+            'src': [S('https://www.vinsdeloire.fr/fr/vins-loire/coteaux-du-layon', 'Coteaux du Layon (in French)', 'InterLoire (Vins de Loire)')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a narrower bowl for whites; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (elevage and release dates in cahier IX.2/IX.5 are ageing before sale, not Keeps for).'},
+        'food': {'na': f'Not available: the checked Coteaux du Layon cahier names no specific dish pairings for {local_name}.'},
+        'foods': ['seafood', 'cheese', 'dessert'],
+        'try': tries,
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _row in t13fr142.ENTRIES:
+    C[_row[0]] = _fr_cdl_child(*_row)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
