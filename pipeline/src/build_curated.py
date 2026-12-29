@@ -32865,6 +32865,72 @@ def _fr_corse_dgc(rid, dgc, display_name, is_coteaux, communes_txt, parcel_dates
 for _row in t13fr145.DGCS:
     C[_row[0]] = _fr_corse_dgc(*_row)
 
+import t13_fr42_g146 as t13fr146
+
+# Parent refresh: fr-touraine (2026 cahier: 27 Oct 2026, JORF 29 Oct 2026; 5 still-only DGCs, base yields/roles, Floréal & Meslier Saint-François)
+C['fr-touraine']['grapes'] = {
+    'text': (
+        'Base white: Sauvignon B (principal), Sauvignon Gris G (≤20%), plus adaptation varieties Floréal B, '
+        'Meslier Saint-François B, Orbois B and Chenin B (<5% encépagement, ≤10% blend). Base red: Côt N principal '
+        '(≥40% encépagement, ≥50% blend; west of the Tours meridian Cabernet Franc N co-principal), plus accessories '
+        'Cabernet Franc, Cabernet Sauvignon, Gamay, Pinot Noir and adaptation Pineau d’Aunis and Grolleau N. '
+        'Still rosé is never single-variety (no variety >70%). Sparkling white uses ≥60% Chenin or Orbois.'
+    ),
+    'src': [t13fr146.CDC_TOURAINE, t13fr146.ARR_TOURAINE_2026],
+}
+C['fr-touraine']['levels'] = {
+    'text': (
+        'AOC Touraine (still wines 24 December 1939 as Coteaux de Touraine, sparkling 16 October 1946; renamed '
+        'Touraine 1953; cahier arrêté 27 October 2026, JORF 29 October 2026, BO Agri 5 November 2026): base AOC '
+        '(yield white 65 hl/ha ceiling 72, red/gamay/rosé 60 ceiling 66, sparkling 72 ceiling 78; density ≥4,500/ha; '
+        'mentions « gamay », « primeur »/« nouveau », « Val de Loire ») plus 5 still-only DGCs: Azay-le-Rideau '
+        '(1953, white/rosé), Amboise and Mesland (1955, white/red/rosé), Chenonceaux (white/red) and Oisly (white '
+        'only) — both undated in cahier X (InterLoire cites 2011). Touraine Noble Joué is a separate AOC.'
+    ),
+    'src': [t13fr146.CDC_TOURAINE, t13fr146.ARR_TOURAINE_2026],
+}
+
+
+def _fr_touraine_dgc(rid, dgc, local_name, _yv, _yn, colour, grape_short, _gl, grapes_note, style_txt, levels_txt, area_txt, taste_txt, tries, _al):
+    srcs = [t13fr146.CDC_TOURAINE, t13fr146.ARR_TOURAINE_2026]
+    if colour == 'White':
+        foods = ['seafood', 'poultry', 'cheese']
+    elif colour == 'White and rosé':
+        foods = ['seafood', 'poultry', 'cheese']
+    else:
+        foods = ['seafood', 'poultry', 'meat', 'cheese']
+    return {
+        'wine': local_name,
+        'colour': colour,
+        'grape': grape_short,
+        'say': [{'text': local_name, 'na': f'The checked Touraine cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr146.CDC_TOURAINE]}],
+        'taste': {'text': taste_txt, 'src': [t13fr146.CDC_TOURAINE]},
+        'style': {'text': style_txt, 'src': srcs},
+        'grapes': {'text': grapes_note, 'src': srcs},
+        'levels': {'text': levels_txt, 'src': srcs},
+        'area': {'text': area_txt, 'src': [t13fr146.CDC_TOURAINE]},
+        'temp': {
+            'text': 'General guide: 10–12 °C for lively whites and rosés, 12–14 °C for fuller whites, 16–17 °C for reds.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (elevage/release dates in cahier IX.2/IX.5 are ageing before sale, not Keeps for).'},
+        'food': {'na': f'Not available: the checked Touraine cahier names no specific dish pairings for {local_name}.'},
+        'foods': foods,
+        'try': tries,
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _row in t13fr146.DGCS:
+    C[_row[0]] = _fr_touraine_dgc(*_row)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
