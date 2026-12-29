@@ -33499,6 +33499,9 @@ if __name__ == '__main__':
     import us_origin  # 235 American guides show origin only, no taste, grape or quality claim
     for rid in us_origin.IDS:
         us_origin.guide(rid, C[rid])
+    import doc_only  # 106 held-back guides say only what their cited official document supports
+    for rid in doc_only.IDS:
+        doc_only.guide(rid, C[rid])
     for rid, c in C.items():
         no_price(c, rid)
     pages = {}  # everything is checked before the first file is written
@@ -33512,6 +33515,7 @@ if __name__ == '__main__':
     for rid, text in pages.items():
         (OUT / f'{rid}.json').write_text(text)
     (ROOT / 'data/web/curated.json').write_text(json.dumps(sorted(C), separators=(',', ':')))
+    us_origin.no_planting_figures()
     # small index for the filter page: food tags per covered region
     (ROOT / 'data/web/curated_facets.json').write_text(json.dumps({'food_tags': FOOD_TAGS, 'regions': {
         rid: {k: v for k, v in (('fd', c.get('foods')),) if v} for rid, c in sorted(C.items())}}, ensure_ascii=False))
