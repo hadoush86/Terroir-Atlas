@@ -30278,6 +30278,99 @@ def _fr_corton_gc(climat, local_name):
 for _rid, _climat, _local in t13fr121.CLIMATS:
     C[_rid] = _fr_corton_gc(_climat, _local)
 
+import t13_fr18_g122 as t13fr122
+
+C['fr-morey-saint-denis']['grapes'] = {
+    'text': (
+        'Still white and red (Décret n° 2011-1803, cahier V). White: Chardonnay B and Pinot Blanc B (plus official '
+        'per-climat exception permitting Aligoté B for whites from Monts Luisants parcels, cahier V.1b). Red: '
+        'Pinot Noir N principal, with Chardonnay B, Pinot Blanc B, and Pinot Gris G accessory in mixed plantings '
+        'only (total max 15% per parcel).'
+    ),
+    'src': [t13fr122.CDC_MSD],
+}
+C['fr-morey-saint-denis']['levels'] = {
+    'text': (
+        'Morey-Saint-Denis AOC (recognised 8 December 1936; EU PDO-FR-A0913; Décret n° 2011-1803 of 6 December '
+        '2011, JORF 8 December 2011): still red and white village and premier cru wines (no rosé; 94.5% red; '
+        'c. 95 ha in 2008 including 41 ha premier cru) within the commune of Morey-Saint-Denis (general and '
+        'premier cru parcel areas approved by INAO 3–4 November 1982), with 20 classified premier cru climats '
+        '(labelled as Morey-Saint-Denis premier cru, Morey-Saint-Denis premier cru + climat, or Morey-Saint-Denis '
+        '+ climat alone). Base yields: village 57 hl/ha white (ceiling 64), 50 hl/ha red (58); premier cru '
+        '55 hl/ha white (62), 48 hl/ha red (56); élevage until at least 15 June after harvest, consumer release '
+        'from 30 June (ageing before sale, not a keeping claim).'
+    ),
+    'src': [t13fr122.CDC_MSD],
+}
+
+
+def _fr_morey_1er(rid, climat, local_name):
+    is_ml = rid == 'fr-morey-saint-denis-premier-cru-monts-luisants'
+    grape_label = 'Pinot Noir, Chardonnay, Aligoté' if is_ml else 'Pinot Noir, Chardonnay'
+    grapes_text = (
+        'Parent AOC Morey-Saint-Denis premier cru rules (Décret n° 2011-1803, cahier V) plus official per-climat '
+        'exception: white — Chardonnay B, Pinot Blanc B, and Aligoté B permitted specifically for Monts Luisants '
+        'parcels (cahier V.1b; old local usage, cahier X); red — Pinot Noir N principal, with Chardonnay B, Pinot '
+        'Blanc B, and Pinot Gris G accessory in mixed plantings only (total max 15% per parcel).'
+        if is_ml else
+        'Parent AOC Morey-Saint-Denis premier cru rules (Décret n° 2011-1803, cahier V): white — Chardonnay B and '
+        'Pinot Blanc B; red — Pinot Noir N principal, with Chardonnay B, Pinot Blanc B, and Pinot Gris G accessory '
+        'in mixed plantings only (total max 15% per parcel).'
+    )
+    return {
+        'checked': '2026-12-28',
+        'wine': f'{local_name} (Côte de Nuits 1er Cru Red & White)',
+        'colour': 'Red and white',
+        'grape': grape_label,
+        'say': [{'text': local_name, 'na': f'The checked INAO cahier des charges gives no pronunciation guide for {local_name}.', 'src': [t13fr122.CDC_MSD]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked INAO cahier des charges; see parent Morey-Saint-Denis for the general Côte de Nuits profile.',
+            'general': True,
+            'src': [t13fr122.CDC_MSD],
+        },
+        'style': {
+            'text': (
+                f'Classified premier cru climat of AOC Morey-Saint-Denis (still white or red, no rosé; no '
+                f'per-climat colour restriction). May be labelled as {local_name} or Morey-Saint-Denis {climat}.'
+                + (' Official cahier V.1b exception also permits Aligoté B in white wines from Monts Luisants.' if is_ml else '')
+            ),
+            'src': [t13fr122.CDC_MSD],
+        },
+        'grapes': {'text': grapes_text, 'src': [t13fr122.CDC_MSD]},
+        'levels': {
+            'text': (
+                'Premier cru climat (DGC) of AOC Morey-Saint-Denis (Décret n° 2011-1803 of 6 December 2011, JORF '
+                '8 December 2011; general and premier cru parcel areas approved 3–4 November 1982; 20 classified '
+                'climats). Premier cru minimums: 187 g/l sugar / 11.5% natural alcohol (white), 189 g/l / 11.0% '
+                '(red); base yield 55 hl/ha white, 48 hl/ha red (ceilings 62 / 56 hl/ha); max 14.0% total alcohol '
+                'after enrichment; wood pieces, continuous presses, and irrigation prohibited; min density 9,000 '
+                'vines/ha; élevage until at least 15 June after harvest (container temperature ≤25 °C), consumer '
+                'release from 30 June (ageing before sale, not a keeping claim).'
+            ),
+            'src': [t13fr122.CDC_MSD],
+        },
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) within the delimited premier cru parcel area of AOC Morey-Saint-Denis (commune of Morey-Saint-Denis, Côte-d’Or, Côte de Nuits, Burgundy). Per-climat soil details are not stated in the checked official specification.',
+            'src': [t13fr122.CDC_MSD],
+        },
+        'temp': _CM_TEMP,
+        'glass': _CM_GLASS,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-morey-saint-denis', 'why': 'Parent village appellation encompassing all 20 premier cru climats'},
+            {'id': 'fr-gevrey-chambertin', 'why': 'Adjoining Côte de Nuits village immediately north'},
+            {'id': 'fr-chambolle-musigny', 'why': 'Adjoining Côte de Nuits village immediately south'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _climat, _local in t13fr122.CLIMATS:
+    C[_rid] = _fr_morey_1er(_rid, _climat, _local)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
