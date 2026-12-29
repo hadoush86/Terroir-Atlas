@@ -33354,6 +33354,82 @@ def _fr_rdb_dgc(rid, dgc, local_name, communes_txt, site_taste_txt, _he, _aliase
 for _row in t13fr153.DGCS:
     C[_row[0]] = _fr_rdb_dgc(*_row)
 
+
+import t13_fr50_g154 as t13fr154
+
+
+def _fr_pl_climat(rid, climat, local_name, _aliases):
+    srcs = [t13fr154.CDC_PL, t13fr154.JO_PL_2024]
+    return {
+        'wine': local_name,
+        'colour': 'White',
+        'grape': 'Chardonnay',
+        'say': [{'text': local_name, 'na': f'The checked Pouilly-Loché cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr154.CDC_PL]}],
+        'taste': {
+            'text': (
+                'Premier-cru-level note (cahier X; no Les Mûres-only tasting note stated): wines can be opulent '
+                'and silky, round or livelier with a mineral note, with generally fine balance and a persistent '
+                'finish. Parent slope faces east at 210–280 m on Jurassic limestone and marls.'
+            ),
+            'general': True,
+            'src': [t13fr154.CDC_PL],
+        },
+        'style': {
+            'text': (
+                f'Still dry white only (cahier II, III & IX): 100% Chardonnay B; sole official premier cru climat '
+                f'« {climat} » of AOP Pouilly-Loché. Label may show « premier cru {climat} » or « {climat} » alone '
+                'under premier cru conditions (finished sugar ≤3 g/l, or ≤4 g/l if total acidity ≥55.10 meq/l; '
+                'wood pieces and continuous presses prohibited).'
+            ),
+            'src': srcs,
+        },
+        'grapes': {
+            'text': 'Still dry white only (cahier III & V): Chardonnay B exclusively (100%).',
+            'src': srcs,
+        },
+        'levels': {
+            'text': (
+                'Pouilly-Loché premier cru climat (AOC 27 April 1940; premier cru parcel area approved 25 June 2024; '
+                'cahier arrêté 18 November 2024, JORF 21 November 2024, BO Agri 28 November 2024): yield 58 hl/ha '
+                '(ceiling 66) vs village 60 (70), parcel load ≤9,500 kg/ha (village 10,500), density ≥8,000 '
+                'vines/ha, irrigation banned; hand-harvested (4-harvest mechanical transition, XI.3); chemical '
+                'weeding banned incl. biocontrol and 3-year fallow before replanting (VI.2); must sugar ≥195 g/l '
+                '(≥12.0% natural; village 178 / 11.0%); max alcohol after enrichment 13.5%; élevage at least until '
+                '1 July following harvest (containers ≤25 °C), release from 15 July (minimum before sale, not a '
+                'keeping duration).'
+            ),
+            'src': srcs,
+        },
+        'area': {
+            'text': 'Sole commune of Mâcon (former Loché), Saône-et-Loire (cahier IV.1, 2023 code; premier cru parcel area approved 25 June 2024).',
+            'src': [t13fr154.CDC_PL],
+        },
+        'temp': {
+            'text': 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a narrower bowl for whites; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source states how many years {local_name} keeps (minimum élevage until 1 July is not a keeping duration).'},
+        'food': {'na': f'Not available: the checked Pouilly-Loché cahier names no specific dish pairings for {local_name}.'},
+        'foods': ['seafood', 'poultry', 'cheese'],
+        'try': [
+            {'id': 'fr-pouilly-loche', 'why': 'Parent Mâconnais Chardonnay AOP in former Loché'},
+            {'id': 'fr-pouilly-vinzelles', 'why': 'Neighbouring Mâconnais Chardonnay AOP to the south-west'},
+            {'id': 'fr-pouilly-fuisse', 'why': 'Neighbouring Mâconnais Chardonnay AOP'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _row in t13fr154.CLIMATS:
+    C[_row[0]] = _fr_pl_climat(*_row)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
