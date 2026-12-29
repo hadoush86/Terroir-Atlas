@@ -31007,6 +31007,94 @@ def _fr_vosne_1er(climat, local_name):
 for _rid, _cl, _loc in t13fr128.CLIMATS:
     C[_rid] = _fr_vosne_1er(_cl, _loc)
 
+# ---------------------------------------------------------------- Tier 13, France Pack 28 (Aloxe-Corton), group 129 (28 Dec 2026)
+import t13_fr25_g129 as t13fr129
+
+C['fr-aloxe-corton']['grapes'] = {
+    'text': (
+        'Still red and white (Décret n° 2011-1369, cahier V & IX). Red: Pinot Noir N principal, with Chardonnay B, '
+        'Pinot Blanc B, and Pinot Gris G accessory in mixed plantings only (≤15% per parcel). White: Chardonnay B '
+        'principal, with Pinot Blanc B accessory (≤10% of encépagement, ≤30% of white blend).'
+    ),
+    'src': [t13fr129.CDC_AC],
+}
+C['fr-aloxe-corton']['levels'] = {
+    'text': (
+        'Aloxe-Corton AOC (recognised 11 March 1938; premier cru list 1943; Décret n° 2011-1369 of 24 October 2011, '
+        'JORF 27 October 2011): still red and white village and premier cru wines across Aloxe-Corton, '
+        'Ladoix-Serrigny, and Pernand-Vergelesses (parcel and premier cru areas approved 18 February 1982), with '
+        '14 classified premier cru climats (all permitting white or red; labelled as Aloxe-Corton premier cru, '
+        'Aloxe-Corton premier cru + climat, or Aloxe-Corton + climat alone). Base yields: village 57 hl/ha white '
+        '(ceiling 64), 50 hl/ha red (58); premier cru 55 hl/ha white (62), 48 hl/ha red (56); max total alcohol '
+        'after enrichment 13.5% village / 14.0% premier cru; élevage until at least 15 June after harvest (≤25 °C), '
+        'consumer release from 30 June (ageing before sale, not a keeping claim). Corton and Corton-Charlemagne '
+        'above are separate Grands Crus with their own cahiers.'
+    ),
+    'src': [s5.AC_IN, t13fr129.CDC_AC],
+}
+
+
+def _fr_aloxe_1er(climat, local_name):
+    return {
+        'checked': '2026-12-28',
+        'wine': f'{local_name} (Côte de Beaune 1er Cru Red & White)',
+        'colour': 'Red and white',
+        'grape': 'Pinot Noir, Chardonnay',
+        'say': [{'text': local_name, 'na': f'The checked INAO cahier des charges gives no pronunciation guide for {local_name}.', 'src': [t13fr129.CDC_AC]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked INAO cahier des charges; see parent Aloxe-Corton for the general Côte de Beaune profile.',
+            'general': True,
+            'src': [t13fr129.CDC_AC],
+        },
+        'style': {
+            'text': (
+                f'Classified premier cru climat of AOC Aloxe-Corton (still red or white under cahier III, with no '
+                f'per-climat colour restriction). May be labelled as {local_name} or Aloxe-Corton {climat}.'
+            ),
+            'src': [t13fr129.CDC_AC],
+        },
+        'grapes': {
+            'text': (
+                'Parent AOC Aloxe-Corton premier cru rules (Décret n° 2011-1369, cahier V & IX): red — Pinot Noir N '
+                'principal, Chardonnay B, Pinot Blanc B, and Pinot Gris G accessory in mixed plantings only (≤15% '
+                'per parcel); white — Chardonnay B principal, Pinot Blanc B accessory (≤10% encépagement, ≤30% blend).'
+            ),
+            'src': [t13fr129.CDC_AC],
+        },
+        'levels': {
+            'text': (
+                'Premier cru climat (DGC, white or red under cahier III) of AOC Aloxe-Corton (Décret n° 2011-1369 of '
+                '24 October 2011, JORF 27 October 2011; premier cru parcel area approved 18 February 1982; 14 '
+                'classified climats). Premier cru minimums: 187 g/l sugar / 11.5% natural alcohol (white), 189 g/l / '
+                '11.0% (red); base yield 55 hl/ha white, 48 hl/ha red (ceilings 62 / 56 hl/ha); max 14.0% total '
+                'alcohol after enrichment; wood pieces, continuous presses, and irrigation prohibited; min density '
+                '9,000 vines/ha; élevage until at least 15 June after harvest (≤25 °C), consumer release from 30 June '
+                '(ageing before sale, not a keeping claim).'
+            ),
+            'src': [t13fr129.CDC_AC],
+        },
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) within the delimited premier cru parcel area of AOC Aloxe-Corton (Côte-d’Or, Côte de Beaune, Burgundy; geographic area covers Aloxe-Corton, Ladoix-Serrigny, and Pernand-Vergelesses). Per-climat soil details are not stated in the checked official specification.',
+            'src': [t13fr129.CDC_AC],
+        },
+        'temp': _CM_TEMP,
+        'glass': _CM_GLASS,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-aloxe-corton', 'why': 'Parent village appellation encompassing all 14 premier cru climats'},
+            {'id': 'fr-corton', 'why': 'Grand Cru on the same hill above Aloxe-Corton'},
+            {'id': 'fr-ladoix', 'why': 'Adjoining Côte de Beaune village immediately northeast'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _cl, _loc in t13fr129.CLIMATS:
+    C[_rid] = _fr_aloxe_1er(_cl, _loc)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
