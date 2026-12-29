@@ -32092,6 +32092,115 @@ def _fr_mrg_1er(climat, local_name, extra_note):
 for _rid, _cl, _loc, _en in t13fr138.CLIMATS:
     C[_rid] = _fr_mrg_1er(_cl, _loc, _en)
 
+
+# Group 139 (29 Dec 2026) — France DGC Pack 38: Languedoc (7 mapped named DGCs of 9 in 2026 cahier).
+import t13_fr35_g139 as t13fr139
+
+# Parent stale fixes on fr-languedoc (refreshed from 2019 to 11 August 2026 cahier, AGRT2607507A).
+C['fr-languedoc']['style'] = {
+    'text': (
+        'Dry still red, rosé and white blends across Aude, Gard, Hérault and Pyrénées-Orientales, '
+        'plus primeur/nouveau red and rosé (11 August 2026 cahier II–III). Nine named DGCs cover red '
+        '(7 red-only) or red and rosé (Cabrières, Saint-Saturnin); no white DGC.'
+    ),
+    'src': [t13fr139.CDC_LNG, t13fr139.BO_LNG_2026],
+}
+C['fr-languedoc']['grapes'] = {
+    'text': (
+        'Red/rosé principal: Grenache, Lledoner pelut, Mourvèdre, Syrah (rosé allows wide accessories '
+        'including white varieties). White principal: Bourboulenc, Clairette, Grenache blanc, Marsanne, '
+        'Piquepoul blanc, Roussanne, Tourbat, Vermentino. Convention-only accessories (≤5% holding under '
+        '2018 INAO/ODG framework) include Agiorgitiko, Assyrtiko, Calabrese, Marselan, Montepulciano and Œillade (cahier V).'
+    ),
+    'src': [t13fr139.CDC_LNG],
+}
+C['fr-languedoc']['levels'] = {
+    'text': (
+        'Languedoc AOC (recognised 24 December 1985 as Coteaux du Languedoc; renamed 30 April 2007; '
+        'current cahier 11 August 2026, BO Agri 20 August 2026): regional red/rosé/white (yields 50/54/60 hl/ha, '
+        'ceilings 60/60/70), primeur/nouveau (red/rosé), and 9 named DGCs — 7 mapped here (Cabrières and '
+        'Saint-Saturnin red/rosé; La Méjanelle, Quatourze, Saint-Christol, Saint-Drézéry, Saint-Georges-d’Orques '
+        'red only) plus Pézenas and Sommières (red only, absent repo-wide). Former DGCs Grés de Montpellier (2024), '
+        'La Clape, Pic Saint-Loup, Terrasses du Larzac and Montpeyroux (11 August 2026) are separate AOCs. '
+        'DGC red élevage/release dates (15 May–15 Nov / 1 June–1 Dec N+1) are ageing before sale, not Keeps for.'
+    ),
+    'src': [t13fr139.CDC_LNG, t13fr139.BO_LNG_2026],
+}
+
+
+def _fr_lng_dgc(item):
+    srcs = [t13fr139.CDC_LNG, t13fr139.BO_LNG_2026]
+    local = item['local']
+    if item['red_and_rose']:
+        wine_lbl = f'{local} (Languedoc DGC Red & Rosé)'
+        colour = 'Red and rosé'
+        style_col = 'still red and rosé (cahier III)'
+        temp_txt = 'General guide: 10–12 °C for rosés, 16–17 °C for reds.'
+        glass_txt = 'General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for rosés; fill it to about a third.'
+        foods = ['meat', 'poultry', 'cheese']
+    else:
+        wine_lbl = f'{local} (Languedoc DGC Red)'
+        colour = 'Red'
+        style_col = 'still red only (cahier III)'
+        temp_txt = 'General guide: 16–17 °C for reds.'
+        glass_txt = 'General guidance: a stemmed glass with a wide bowl that closes in at the top; fill it to about a third.'
+        foods = ['meat', 'cheese']
+    extra_part = f" {item['extra']}" if item['extra'] else ''
+    return {
+        'checked': '2026-12-28',
+        'wine': wine_lbl,
+        'colour': colour,
+        'grape': item['grape_short'],
+        'say': [{'text': local, 'na': f'The checked BO Agri Languedoc cahier gives no pronunciation guide for {local}.', 'src': [t13fr139.CDC_LNG]}],
+        'taste': {
+            'text': item['character'],
+            'src': [t13fr139.CDC_LNG],
+        },
+        'style': {
+            'text': (
+                f"Official DGC of AOC Languedoc ({style_col}; 11 August 2026 cahier II.2). "
+                f"Wood pieces and >40 °C thermal treatment prohibited for all Languedoc DGCs (IX.1d).{extra_part}"
+            ),
+            'src': srcs,
+        },
+        'grapes': {
+            'text': item['grapes_txt'],
+            'src': [t13fr139.CDC_LNG],
+        },
+        'levels': {
+            'text': (
+                f"Languedoc DGC (11 August 2026 cahier, BO Agri 20 August 2026; 7 of 9 official DGCs mapped here): "
+                f"{item['ripeness']} {item['yields']} {item['elevage']} "
+                'Max total alcohol after enrichment is not stated in the 2026 cahier text read.'
+            ),
+            'src': srcs,
+        },
+        'area': {
+            'text': f"Delimited area under 2026 cahier IV.1c: {item['communes']}",
+            'src': [t13fr139.CDC_LNG],
+        },
+        'temp': {
+            'text': temp_txt,
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': glass_txt,
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local}.'},
+        'age': {'na': f'Not available: no checked source gives a specific year range for how long {local} keeps (elevage/release dates are ageing before sale, not Keeps for).'},
+        'food': {'na': f'Not available: the checked BO Agri Languedoc cahier names no specific dish pairings for {local}.'},
+        'foods': foods,
+        'try': item['try'],
+        'producers': NO_TIERS8(local),
+    }
+
+
+for _item in t13fr139.DGCS:
+    C[_item['id']] = _fr_lng_dgc(_item)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
