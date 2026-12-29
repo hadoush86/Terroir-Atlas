@@ -32755,6 +32755,116 @@ def _fr_vougeot_climat(rid, climat, local_name, hist_extra, style_extra, _bare_o
 for _row in t13fr144.CLIMATS:
     C[_row[0]] = _fr_vougeot_climat(*_row)
 
+import t13_fr41_g145 as t13fr145
+
+# Parent refresh: fr-corse (2019 cahier: 2 planting regimes incl. Coteaux 80%, accurate per-DGC levels, 110 communes without undated CIV ha conflation)
+C['fr-corse']['grapes'] = {
+    'text': (
+        'Two planting regimes (cahier V, 16 varieties total): (1) no-DGC Corse and Calvi/Figari/Porto-Vecchio/Sartène '
+        '— whites ≥75% Vermentino B, Ugni Blanc ≤25%, Biancu Gentile + Codivarta + Genovèse ≤10%; reds/rosés ≥50% '
+        'Grenache + Nielluccio + Sciaccarello (Nielluccio + Sciaccarello ≥1/3), Carignan ≤20%, Vermentino ≤20%, '
+        'Aléatico + Carcajolo + Morrastel ≤10%. (2) Coteaux du Cap Corse — whites ≥80% Vermentino B, Codivarta + '
+        'Ugni Blanc ≤20%; reds/rosés ≥60% principal, no Morrastel. Other accessories: Barbaroux, Cinsaut, Mourvèdre, Syrah.'
+    ),
+    'src': [t13fr145.CDC_CORSE],
+}
+C['fr-corse']['levels'] = {
+    'text': (
+        'AOC « Vin de Corse » / « Corse » (recognised 22 December 1972 per cahier I; cahier X dates AOC recognition '
+        'with the 5 denominations to 1976; cahier arrêté 6 December 2019, JORF 8 December 2019): regional no-DGC AOC '
+        '(yield white/rosé 55 hl/ha, red 45, ceiling 55) plus 5 official geographic denominations (DGCs, ceiling 50, '
+        'not separate PDOs): Calvi and Coteaux du Cap Corse (45 hl/ha all colours), and Figari, Porto-Vecchio and '
+        'Sartène (50 white/rosé, 45 red). All enrichment is prohibited; fermentable sugar ≤4 g/l (≤5 g/l if >14% '
+        'natural). Élevage/release dates (ageing before sale, not Keeps for): parent/Coteaux/Porto-Vecchio reds '
+        '(and Calvi all colours) to 15 Dec / release 1 Jan; Sartène reds to 15 Feb / 1 Mar; Figari reds to 15 Mar / '
+        '1 Apr. Patrimonio, Ajaccio and Muscat du Cap Corse are separate AOCs.'
+    ),
+    'src': [t13fr145.CDC_CORSE, t13fr145.INAO_CORSE],
+}
+C['fr-corse']['area'] = {
+    'text': (
+        '110 coastal communes across Haute-Corse and Corse-du-Sud (cahier IV.1), divided into the regional area and '
+        '5 geographic denominations (Calvi 32, Coteaux du Cap Corse 21, Figari 3, Porto-Vecchio 8, Sartène 16 '
+        'communes). Patrimonio’s area is distinct; Ajaccio wine may fall back on Corse (INAO).'
+    ),
+    'src': [t13fr145.CDC_CORSE, t13fr145.INAO_CORSE],
+}
+
+
+def _fr_corse_dgc(rid, dgc, display_name, is_coteaux, communes_txt, parcel_dates, rules_txt, x_taste, civ_note, _aliases):
+    srcs = [t13fr145.CDC_CORSE, t13fr145.INAO_CORSE]
+    if is_coteaux:
+        grapes_txt = (
+            'Stricter Coteaux du Cap Corse regime (cahier V): whites ≥80% Vermentino B (principal), Codivarta B + '
+            'Ugni Blanc B ≤20%, Biancu Gentile B + Genovèse B ≤10%; reds/rosés ≥60% Grenache N + Nielluccio N + '
+            'Sciaccarello N (Nielluccio + Sciaccarello ≥1/3), Carignan N ≤20%, Vermentino B ≤20%, Aléatico N + '
+            'Carcajolo N ≤10% (no Morrastel), plus accessory Barbaroux Rs, Cinsaut N, Mourvèdre N, Syrah N.'
+        )
+        tries = [
+            {'id': 'fr-corse', 'why': 'Parent regional AOC across 110 Corsican communes'},
+            {'id': 'fr-patrimonio', 'why': 'Adjacent separate Cru AOC at the base of Cap Corse'},
+            {'id': 'fr-muscat-du-cap-corse', 'why': 'Separate sweet fortified AOC sharing Cap Corse communes (do not merge)'},
+        ]
+    else:
+        grapes_txt = (
+            'Standard Corse regime (cahier V): whites ≥75% Vermentino B (principal), Ugni Blanc B ≤25%, Biancu '
+            'Gentile B + Codivarta B + Genovèse B ≤10%; reds/rosés ≥50% Grenache N + Nielluccio N + Sciaccarello N '
+            '(Nielluccio + Sciaccarello ≥1/3), Carignan N ≤20%, Vermentino B ≤20%, Aléatico N + Carcajolo N + '
+            'Morrastel N ≤10%, plus accessory Barbaroux Rs, Cinsaut N, Mourvèdre N, Syrah N.'
+        )
+        tries = [
+            {'id': 'fr-corse', 'why': 'Parent regional AOC across 110 Corsican communes'},
+            {'id': 'fr-patrimonio', 'why': 'Separate northern Corsican Cru AOC'},
+            {'id': 'fr-ajaccio', 'why': 'Separate west-coast Cru AOC'},
+        ]
+    return {
+        'wine': display_name,
+        'colour': 'Red, white and rosé',
+        'grape': 'Nielluccio, Sciaccarello, Vermentino',
+        'say': [{'text': display_name, 'na': f'The checked Corse cahier gives no pronunciation guide for {display_name}.', 'src': [t13fr145.CDC_CORSE]}],
+        'taste': {
+            'text': x_taste,
+            'src': [t13fr145.CDC_CORSE, t13fr145.CIV_CORSE],
+        },
+        'style': {
+            'text': (
+                f'Still dry white, red and rosé geographic denomination (DGC) within AOC « Vin de Corse » / '
+                f'« Corse » (cahier II–III; no sparkling or fortified form; all enrichment prohibited). {civ_note}'
+            ),
+            'src': srcs + [t13fr145.CIV_CORSE],
+        },
+        'grapes': {'text': grapes_txt, 'src': srcs},
+        'levels': {
+            'text': (
+                f'AOC « Vin de Corse » / « Corse » + DGC « {dgc} » (AOC recognised 22 December 1972 per cahier I; '
+                f'cahier X dates AOC recognition with the 5 denominations to 1976; parcel area approved {parcel_dates}; '
+                f'cahier arrêté 6 December 2019, JORF 8 December 2019): {rules_txt}'
+            ),
+            'src': srcs,
+        },
+        'area': {'text': communes_txt, 'src': [t13fr145.CDC_CORSE]},
+        'temp': {
+            'text': 'General guide by style: whites and rosés 10–12 °C, fuller whites 12–14 °C; reds 16–17 °C.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {display_name}.'},
+        'age': {'na': f'Not available: no checked source says how long {display_name} keeps (elevage/release dates in cahier IX.2/IX.5 are ageing before sale, not Keeps for).'},
+        'food': {'na': f'Not available: the checked Corse cahier names no specific dish pairings for {display_name}.'},
+        'foods': ['seafood', 'poultry', 'meat', 'cheese'],
+        'try': tries,
+        'producers': NO_TIERS8(display_name),
+    }
+
+
+for _row in t13fr145.DGCS:
+    C[_row[0]] = _fr_corse_dgc(*_row)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
