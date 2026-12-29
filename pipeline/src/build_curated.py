@@ -30190,6 +30190,94 @@ def _fr_pouilly_fuisse_1er(climat, local_name, commune):
 for _rid, _climat, _local, _commune in t13fr120.CLIMATS:
     C[_rid] = _fr_pouilly_fuisse_1er(_climat, _local, _commune)
 
+import t13_fr17_g121 as t13fr121
+
+C['fr-corton']['grapes'] = {
+    'text': (
+        'Still white and red (Décret n° 2011-1390, cahier V & IX.1a). White: Chardonnay B principal, with Pinot '
+        'Blanc B accessory (max 10% of planting, max 30% of blend). Red: Pinot Noir N principal, with Chardonnay B, '
+        'Pinot Blanc B, and Pinot Gris G accessory (interplanted only, total max 15% per parcel).'
+    ),
+    'src': [t13fr121.CDC_CRT],
+}
+C['fr-corton']['levels'] = {
+    'text': (
+        'Corton Grand Cru AOC (recognised 31 July 1937; EU PDO-FR-A0319; Décret n° 2011-1390 of 26 October 2011, '
+        'JORF 29 October 2011): still red and white wines (no rosé; c. 95 ha in 2008, 95% red) across Aloxe-Corton, '
+        'Ladoix-Serrigny, and Pernand-Vergelesses (parcel areas approved by INAO 20 September 1984), with 24 '
+        'classified grand cru climats. Climat-named wines (Corton + climat) are still red only; white wine from '
+        'climat parcels is labelled Corton grand cru blanc (or Corton-Charlemagne / Charlemagne where those '
+        'separate white-only AOCs apply). Base yields 48 hl/ha white (ceiling 54), 42 hl/ha red (ceiling 49); '
+        'élevage until at least 15 June after harvest, consumer release from 30 June (ageing before sale, not a '
+        'keeping claim).'
+    ),
+    'src': [t13fr121.CDC_CRT],
+}
+
+
+def _fr_corton_gc(climat, local_name):
+    return {
+        'checked': '2026-12-28',
+        'wine': f'{local_name} (Côte de Beaune Grand Cru Red)',
+        'colour': 'Red only',
+        'grape': 'Pinot Noir',
+        'say': [{'text': local_name, 'na': f'The checked INAO cahier des charges gives no pronunciation guide for {local_name}.', 'src': [t13fr121.CDC_CRT]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked INAO cahier des charges; see parent Corton for the general Côte de Beaune Grand Cru profile.',
+            'general': True,
+            'src': [t13fr121.CDC_CRT],
+        },
+        'style': {
+            'text': (
+                f'Classified grand cru climat of AOC Corton (still red only under cahier III; no rosé; white wine '
+                f'from climat parcels cannot carry a climat name under the Corton cahier and is labelled Corton '
+                f'blanc grand cru or under separate Corton-Charlemagne / Charlemagne AOCs where applicable). '
+                f'Labelled as {local_name} (no climat-alone form without Corton).'
+            ),
+            'src': [t13fr121.CDC_CRT],
+        },
+        'grapes': {
+            'text': (
+                'Parent AOC Corton red rules (Décret n° 2011-1390, cahier V & IX.1a): Pinot Noir N principal, with '
+                'Chardonnay B, Pinot Blanc B, and Pinot Gris G accessory (interplanted only, total max 15% per '
+                'parcel).'
+            ),
+            'src': [t13fr121.CDC_CRT],
+        },
+        'levels': {
+            'text': (
+                'Grand cru climat (DGC, red-only mention) of AOC Corton (Décret n° 2011-1390 of 26 October 2011, '
+                'JORF 29 October 2011; general and climat parcel areas approved 20 September 1984; 24 classified '
+                'climats). Red minimums: 198 g/l sugar / 11.5% natural alcohol; max parcel load 8,000 kg/ha; base '
+                'yield 42 hl/ha (ceiling 49 hl/ha); max 14.5% total alcohol after enrichment; wood pieces and '
+                'irrigation prohibited; min density 9,000 vines/ha; élevage until at least 15 June after harvest '
+                '(container temperature ≤25 °C), consumer release from 30 June (ageing before sale, not a keeping '
+                'claim).'
+            ),
+            'src': [t13fr121.CDC_CRT],
+        },
+        'area': {
+            'text': f'Classified grand cru climat ({climat}) within the delimited parcel area of AOC Corton (Aloxe-Corton, Ladoix-Serrigny, and Pernand-Vergelesses, Côte-d’Or, Côte de Beaune, Burgundy). Per-climat soil details and Corton-Charlemagne parcel overlap are not stated in the checked Corton specification.',
+            'src': [t13fr121.CDC_CRT],
+        },
+        'temp': RED_TEMP,
+        'glass': RED_GLASS,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-corton', 'why': 'Parent Grand Cru appellation encompassing all 24 red-only climats'},
+            {'id': 'fr-corton-charlemagne', 'why': 'Separate white-only Grand Cru AOC on the hill of Corton'},
+            {'id': 'fr-aloxe-corton', 'why': 'Surrounding Côte de Beaune village appellation'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _climat, _local in t13fr121.CLIMATS:
+    C[_rid] = _fr_corton_gc(_climat, _local)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
