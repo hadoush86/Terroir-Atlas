@@ -33146,6 +33146,65 @@ def _fr_rds_dgc(rid, dgc, local_name, communes_txt, site_txt, taste_txt, _he, _a
 for _row in t13fr149.DGCS:
     C[_row[0]] = _fr_rds_dgc(*_row)
 
+
+import t13_fr46_g150 as t13fr150
+
+
+def _fr_crv_dgc(rid, dgc, local_name, _pids, grape_short, grapes_note, communes_txt, site_txt, taste_txt,
+                style_extra, elevage_txt, _yv, _yn, _he, _kd, _aliases):
+    srcs = [t13fr150.CDC_CRV, t13fr150.JO_CRV_2025]
+    return {
+        'wine': local_name,
+        'colour': 'Red',
+        'grape': grape_short,
+        'say': [{'text': local_name, 'na': f'The checked Côtes du Roussillon Villages cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr150.CDC_CRV]}],
+        'taste': {'text': f'{site_txt} {taste_txt}', 'src': [t13fr150.CDC_CRV]},
+        'style': {
+            'text': (
+                f'Still dry red only (cahier II, III & IX.1b–c): official DGC « {dgc} » of AOC Côtes du Roussillon '
+                f'Villages (fermentable sugar ≤3 g/l, or ≤4 g/l if natural alcohol ≥14%; malic acid ≤0.4 g/l). '
+                f'{style_extra} Labels may add the larger unit « Grand Vin du Roussillon » (XII.2).'
+            ),
+            'src': srcs,
+        },
+        'grapes': {'text': grapes_note, 'src': srcs},
+        'levels': {
+            'text': (
+                'Côtes du Roussillon Villages DGC (parent AOC recognised 28 March 1977; cahier arrêté 26 November 2025, '
+                'JORF 3 December 2025, BO Agri 11 December 2025, AGRT2526031A): yield 42 hl/ha (ceiling 51) vs base '
+                '45 (54), max average parcel load 8,000 kg/ha (6,300 on irrigated DGC parcels where irrigation is '
+                'authorised under D.645-5), density ≥4,000 vines/ha; must sugar ≥216 g/l (≥12.5% natural). '
+                f'{elevage_txt}'
+            ),
+            'src': srcs,
+        },
+        'area': {'text': communes_txt, 'src': [t13fr150.CDC_CRV]},
+        'temp': {
+            'text': 'General guide: 16–17 °C for reds.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source states how many years {local_name} keeps (minimum élevage before release is not a keeping duration).'},
+        'food': {'na': f'Not available: the checked Côtes du Roussillon Villages cahier names no specific dish pairings for {local_name}.'},
+        'foods': ['meat', 'poultry', 'cheese'],
+        'try': [
+            {'id': 'fr-cotes-du-roussillon-villages', 'why': 'Parent still-red Roussillon AOC across 51 communes'},
+            {'id': 'fr-cotes-du-roussillon', 'why': 'Broader Pyrénées-Orientales appellation covering red, rosé and white'},
+            {'id': 'fr-maury', 'why': 'Neighbouring Agly valley Roussillon appellation'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _row in t13fr150.DGCS:
+    C[_row[0]] = _fr_crv_dgc(*_row)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
@@ -33170,6 +33229,9 @@ if __name__ == '__main__':
     withdrawn = [i for ids in json.loads((ROOT / 'pipeline/config/withdrawn_guides.json').read_text())['ids'].values() for i in ids]
     for rid in withdrawn:
         del C[rid]
+    import us_origin  # 235 American guides show origin only, no taste, grape or quality claim
+    for rid in us_origin.IDS:
+        us_origin.guide(rid, C[rid])
     for rid, c in C.items():
         no_price(c, rid)
     pages = {}  # everything is checked before the first file is written
