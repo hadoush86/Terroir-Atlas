@@ -30371,6 +30371,117 @@ def _fr_morey_1er(rid, climat, local_name):
 for _rid, _climat, _local in t13fr122.CLIMATS:
     C[_rid] = _fr_morey_1er(_rid, _climat, _local)
 
+import t13_fr19_g123 as t13fr123
+
+C['fr-meursault']['grapes'] = {
+    'text': (
+        'Still white and red (arrêté of 4 June 2026, cahier V). White: Chardonnay B and Pinot Blanc B principal, '
+        'plus Aligoté B, Melon B, and Sacy B only under INAO/ODG/operator convention. Red: Pinot Noir N principal, '
+        'Chardonnay B, Pinot Blanc B, and Pinot Gris G accessory in mixed plantings (≤15% per parcel), plus César N '
+        'under convention (convention varieties ≤10% planting and ≤1 ha/operator; final blend convention varieties '
+        'plus low-density vines ≤15%).'
+    ),
+    'src': [t13fr123.CDC_MEU],
+}
+C['fr-meursault']['levels'] = {
+    'text': (
+        'Meursault AOC (recognised 31 July 1937; arrêté of 4 June 2026, JORF 7 June 2026, BO Agri 11 June 2026): '
+        'still white and red village and premier cru wines within the commune of Meursault (general parcel area '
+        'approved 25–26 May 2000; premier cru 5–6 September 2001), with 19 classified premier cru climats (9 white '
+        'only, 10 white or red; labelled as Meursault premier cru, Meursault premier cru + climat, or Meursault + '
+        'climat alone), plus the red-only Côte de Beaune DGC. Base yields: village 57 hl/ha white (ceiling 64), '
+        '50 hl/ha red (58); premier cru 55 hl/ha white (62), 48 hl/ha red (56); élevage until at least 15 March '
+        'after harvest, consumer release from 31 March (ageing before sale, not a keeping claim).'
+    ),
+    'src': [t13fr123.CDC_MEU],
+}
+
+
+def _fr_meursault_1er(climat, local_name, white_only):
+    if white_only:
+        wine = f'{local_name} (Côte de Beaune 1er Cru White)'
+        colour = 'White only'
+        grape = 'Chardonnay, Pinot Blanc'
+        style = (
+            f'Classified premier cru climat of AOC Meursault (still white only under cahier III per-climat list). '
+            f'May be labelled as {local_name} or Meursault {climat}.'
+        )
+        grapes = (
+            'Parent AOC Meursault white rules (arrêté of 4 June 2026, cahier V): Chardonnay B and Pinot Blanc B '
+            'principal, plus Aligoté B, Melon B, and Sacy B only under INAO/ODG/operator convention (≤10% planting '
+            'and ≤1 ha/operator; final blend convention varieties and low-density vines ≤15%).'
+        )
+        levels = (
+            'Premier cru climat (DGC, white only under cahier III) of AOC Meursault (arrêté of 4 June 2026, JORF '
+            '7 June 2026, BO Agri 11 June 2026; premier cru parcel area approved 5–6 September 2001; 19 classified '
+            'climats). Premier cru white minimums: 187 g/l sugar / 11.5% natural alcohol; max load 10,500 kg/ha; '
+            'base yield 55 hl/ha (ceiling 62 hl/ha); max 14.0% total alcohol after enrichment; wood pieces, '
+            'continuous presses, and irrigation prohibited; min density 9,000 vines/ha (5,000/ha convention option '
+            '≤10%/≤1 ha); élevage until at least 15 March after harvest (container temperature ≤25 °C), consumer '
+            'release from 31 March (ageing before sale, not a keeping claim).'
+        )
+        temp, glass = WHITE_TEMP, WHITE_GLASS
+    else:
+        wine = f'{local_name} (Côte de Beaune 1er Cru White & Red)'
+        colour = 'White and red'
+        grape = 'Chardonnay, Pinot Noir'
+        style = (
+            f'Classified premier cru climat of AOC Meursault (still white or red under cahier III per-climat list). '
+            f'May be labelled as {local_name} or Meursault {climat}.'
+        )
+        grapes = (
+            'Parent AOC Meursault premier cru rules (arrêté of 4 June 2026, cahier V): white — Chardonnay B and '
+            'Pinot Blanc B principal, plus Aligoté B, Melon B, and Sacy B under INAO/ODG/operator convention; '
+            'red — Pinot Noir N principal, Chardonnay B, Pinot Blanc B, and Pinot Gris G accessory in mixed '
+            'plantings (≤15% per parcel), plus César N under convention (convention varieties ≤10% planting and '
+            '≤1 ha/operator; final blend convention varieties + low-density vines ≤15%).'
+        )
+        levels = (
+            'Premier cru climat (DGC, white or red under cahier III) of AOC Meursault (arrêté of 4 June 2026, JORF '
+            '7 June 2026, BO Agri 11 June 2026; premier cru parcel area approved 5–6 September 2001; 19 classified '
+            'climats). Premier cru minimums: 187 g/l sugar / 11.5% natural alcohol (white), 189 g/l / 11.0% (red); '
+            'base yield 55 hl/ha white, 48 hl/ha red (ceilings 62 / 56 hl/ha); max 14.0% total alcohol after '
+            'enrichment; wood pieces, continuous presses, and irrigation prohibited; min density 9,000 vines/ha '
+            '(5,000/ha convention option ≤10%/≤1 ha); élevage until at least 15 March after harvest (container '
+            'temperature ≤25 °C), consumer release from 31 March (ageing before sale, not a keeping claim).'
+        )
+        temp, glass = _CM_TEMP, _CM_GLASS
+    return {
+        'checked': '2026-12-28',
+        'wine': wine,
+        'colour': colour,
+        'grape': grape,
+        'say': [{'text': local_name, 'na': f'The checked INAO cahier des charges gives no pronunciation guide for {local_name}.', 'src': [t13fr123.CDC_MEU]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked INAO cahier des charges; see parent Meursault for the general Côte de Beaune profile.',
+            'general': True,
+            'src': [t13fr123.CDC_MEU],
+        },
+        'style': {'text': style, 'src': [t13fr123.CDC_MEU]},
+        'grapes': {'text': grapes, 'src': [t13fr123.CDC_MEU]},
+        'levels': {'text': levels, 'src': [t13fr123.CDC_MEU]},
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) within the delimited premier cru parcel area of AOC Meursault (commune of Meursault, Côte-d’Or, Côte de Beaune, Burgundy). Per-climat soil details are not stated in the checked official specification.',
+            'src': [t13fr123.CDC_MEU],
+        },
+        'temp': temp,
+        'glass': glass,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-meursault', 'why': 'Parent village appellation encompassing all 19 premier cru climats'},
+            {'id': 'fr-puligny-montrachet', 'why': 'Adjoining Côte de Beaune white-wine village immediately south'},
+            {'id': 'fr-volnay', 'why': 'Adjoining Côte de Beaune village immediately north'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _climat, _local, _wo in t13fr123.CLIMATS:
+    C[_rid] = _fr_meursault_1er(_climat, _local, _wo)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
