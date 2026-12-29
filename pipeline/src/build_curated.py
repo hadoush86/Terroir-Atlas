@@ -32201,6 +32201,103 @@ def _fr_lng_dgc(item):
 for _item in t13fr139.DGCS:
     C[_item['id']] = _fr_lng_dgc(_item)
 
+
+# Group 140 (29 Dec 2026) — France DGC Pack 39: Blagny (7 named premier cru climats, complete).
+import t13_fr36_g140 as t13fr140
+
+# Parent stale fixes on fr-blagny (refreshed from 2011 to arrêté 8 June 2026 / EU AM01 13 July 2026).
+C['fr-blagny']['grapes'] = {
+    'text': (
+        'Still red only (cahier III & V): Pinot noir N principal; Chardonnay B, Pinot blanc B and Pinot gris G '
+        'accessories (mixed plantings only, ≤15% per parcel). New in 2026: César N under signed INAO/ODG/operator '
+        'convention (≤10% / 1 ha; ≤15% final-blend cap with 5,000–9,000 vines/ha convention-density grapes). '
+        'White wine from the same hamlet parcels is sold as Meursault or Puligny-Montrachet.'
+    ),
+    'src': [t13fr140.CDC_BLG, t13fr140.EURL_BLG_AM01],
+}
+C['fr-blagny']['levels'] = {
+    'text': (
+        'Blagny AOC (recognised 31 July 1937; premier cru list 1943; parcel areas approved 1979/2000; '
+        'current cahier arrêté 8 June 2026, EU AM01 13 July 2026): still dry red only — village (yield 50 hl/ha, '
+        'ceiling 58; max total alcohol 13.5%), premier cru (yield 48 hl/ha, ceiling 56; max total alcohol 14.0%; '
+        '7 official climats in cahier II: Hameau de Blagny, La Garenne ou sur la Garenne, La Jeunellotte, '
+        'La Pièce sous le Bois, Sous Blagny, Sous le Dos d’Ane, Sous le Puits — each with a white-only Meursault '
+        'or Puligny-Montrachet counterpart on the same parcels), and labelling DGC « Côte de Beaune » (II.4/XII.2d). '
+        'Élevage until at least 15 June following harvest and consumer release from 30 June (ageing before sale, not Keeps for).'
+    ),
+    'src': [t13fr140.CDC_BLG, t13fr140.ARR_BLG_2026, t13fr140.EURL_BLG_AM01],
+}
+
+
+def _fr_blg_1er(rid, climat, local_name, counterpart_id, counterpart_label, commune_note):
+    srcs = [t13fr140.CDC_BLG, t13fr140.ARR_BLG_2026, t13fr140.EURL_BLG_AM01]
+    return {
+        'checked': '2026-12-28',
+        'wine': f'{local_name} (Côte de Beaune 1er Cru Red)',
+        'colour': 'Red',
+        'grape': 'Pinot Noir',
+        'say': [{'text': local_name, 'na': f'The checked BO Agri Blagny cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr140.CDC_BLG]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked BO Agri cahier des charges; see parent Blagny for the general profile.',
+            'general': True,
+            'src': [t13fr140.CDC_BLG],
+        },
+        'style': {
+            'text': (
+                f'Official premier cru climat of AOC Blagny (still dry red only; labelled as Blagny premier cru '
+                f'{climat} or Blagny {climat} under cahier II/XII; grape variety prohibited on label). '
+                f'Colour-split counterpart on the same parcels: {counterpart_label}.'
+            ),
+            'src': srcs,
+        },
+        'grapes': {
+            'text': (
+                'Still red only (cahier III & V): Pinot noir N principal; Chardonnay B, Pinot blanc B and Pinot gris G '
+                'accessories (mixed plantings only, ≤15% of vines per parcel). New in 2026: César N under signed '
+                'INAO/ODG/operator convention (≤10% / 1 ha; ≤15% final-blend cap with 5,000–9,000 vines/ha convention-density grapes).'
+            ),
+            'src': [t13fr140.CDC_BLG, t13fr140.EURL_BLG_AM01],
+        },
+        'levels': {
+            'text': (
+                'Blagny premier cru mention (AOC recognised 31 July 1937; premier cru list 1943; premier cru parcel '
+                'area approved 14–15 March 1979; cahier arrêté 8 June 2026, EU AM01 13 July 2026): base yield 48 hl/ha '
+                '(ceiling 56); min sugar 189 g/l (11.0% potential); max total alcohol after enrichment 14.0%; finished '
+                'wine ≤2 g/l fermentable sugar and ≤0.4 g/l malic acid; élevage until at least 15 June following harvest '
+                '(≤25 °C) and consumer release from 30 June (ageing before sale, not Keeps for).'
+            ),
+            'src': srcs,
+        },
+        'area': {
+            'text': commune_note,
+            'src': [t13fr140.CDC_BLG],
+        },
+        'temp': {
+            'text': 'General guide: 16–17 °C for reds.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass with a wide bowl that closes in at the top; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (elevage/release dates are ageing before sale, not Keeps for).'},
+        'food': {'na': f'Not available: the checked BO Agri Blagny cahier names no specific dish pairings for {local_name}.'},
+        'foods': ['poultry', 'meat', 'cheese'],
+        'try': [
+            {'id': 'fr-blagny', 'why': 'Parent red-only hamlet AOC straddling Meursault and Puligny-Montrachet'},
+            {'id': counterpart_id, 'why': 'White-only Meursault or Puligny-Montrachet premier cru counterpart on the same parcels'},
+            {'id': 'fr-meursault', 'why': 'Neighbouring Côte de Beaune village AOC'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _row in t13fr140.CLIMATS:
+    C[_row[0]] = _fr_blg_1er(*_row)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
