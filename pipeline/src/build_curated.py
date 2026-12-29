@@ -31780,6 +31780,100 @@ def _fr_cld_dgc(commune, local_name, extra_note):
 for _rid, _cm, _loc, _en in t13fr135.COMMUNES:
     C[_rid] = _fr_cld_dgc(_cm, _loc, _en)
 
+
+# Group 136 (29 Dec 2026) — France DGC Pack 35: Auxey-Duresses (9 named premier cru climats).
+import t13_fr32_g136 as t13fr136
+
+# Parent stale fixes on fr-auxey-duresses (cahier décret n° 2011-1776, JORF 7 Dec 2011).
+C['fr-auxey-duresses']['grapes'] = {
+    'text': (
+        'Whites: Chardonnay B and Pinot Blanc B (no roles stated, cahier V.1a). Reds: Pinot Noir N principal, '
+        'Chardonnay B / Pinot Blanc B / Pinot Gris G accessories (mixed plantings only, ≤15% total per parcel, V.1b/V.2).'
+    ),
+    'src': [t13fr136.CDC_AXD, t13fr136.EAMB_AXD_FICHE],
+}
+C['fr-auxey-duresses']['levels'] = {
+    'text': (
+        'Auxey-Duresses AOC (recognised 31 July 1937; first premier cru list 1943; parcel areas approved 4–5 November 1981; '
+        'cahier décret n° 2011-1776 of 5 December 2011, EU PDO-FR-A0647): village dry white/red (yield 57/50 hl/ha, '
+        'ceiling 64/58; max total alcohol 13.5%), premier cru (white/red; 9 official climats in cahier II: Bas des '
+        'Duresses, Climat du Val, Clos du Val, La Chapelle, Les Bréterins, Les Duresses, Les Ecussaux, Les Grands Champs, '
+        'Reugne; yield 55/48 hl/ha, ceiling 62/56; max total alcohol 14.0%), and red-only DGC « Côte de Beaune » (II.4/III, '
+        'not combinable with premier cru/climat). Élevage until at least 15 June following harvest and consumer release from '
+        '30 June (ageing before sale, not Keeps for).'
+    ),
+    'src': [t13fr136.CDC_AXD, t13fr136.DEC_AXD_2011, t13fr136.EAMB_AXD_FICHE],
+}
+
+
+def _fr_axd_1er(climat, local_name, extra_note):
+    srcs = [t13fr136.CDC_AXD, t13fr136.DEC_AXD_2011, t13fr136.EAMB_AXD_FICHE]
+    note_part = f' {extra_note}' if extra_note else ''
+    return {
+        'checked': '2026-12-28',
+        'wine': f'{local_name} (Côte de Beaune 1er Cru Red & White)',
+        'colour': 'Red and white',
+        'grape': 'Pinot Noir, Chardonnay',
+        'say': [{'text': local_name, 'na': f'The checked eAmbrosia Auxey-Duresses cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr136.CDC_AXD]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked eAmbrosia cahier des charges; see parent Auxey-Duresses for the general profile.',
+            'general': True,
+            'src': [t13fr136.CDC_AXD],
+        },
+        'style': {
+            'text': (
+                f'Official premier cru climat of AOC Auxey-Duresses (still white or red, no per-climat colour restriction; '
+                f'labelled as Auxey-Duresses premier cru {climat} or Auxey-Duresses {climat} under cahier II/XII).{note_part}'
+            ),
+            'src': srcs,
+        },
+        'grapes': {
+            'text': (
+                'Whites: Chardonnay B and Pinot Blanc B (no roles stated, cahier V.1a). Reds: Pinot Noir N principal, '
+                'Chardonnay B / Pinot Blanc B / Pinot Gris G accessories (mixed plantings only, ≤15% total per parcel, V.1b/V.2).'
+            ),
+            'src': [t13fr136.CDC_AXD, t13fr136.EAMB_AXD_FICHE],
+        },
+        'levels': {
+            'text': (
+                'Auxey-Duresses premier cru mention (AOC recognised 31 July 1937; first premier cru list 1943; '
+                'parcel areas approved 4–5 November 1981; cahier décret n° 2011-1776 of 5 December 2011): base yield '
+                '55 hl/ha white (ceiling 62), 48 hl/ha red (ceiling 56); min sugar 187 g/l (11.5% potential) white, '
+                '189 g/l (11.0%) red; max total alcohol after enrichment 14.0%; élevage until at least 15 June '
+                'following harvest (≤25 °C) and consumer release from 30 June (ageing before sale, not Keeps for).'
+            ),
+            'src': srcs,
+        },
+        'area': {
+            'text': 'Commune of Auxey-Duresses (Côte-d’Or), geographic area of AOC Auxey-Duresses (cahier IV.1).',
+            'src': [t13fr136.CDC_AXD, t13fr136.EAMB_AXD_FICHE],
+        },
+        'temp': {
+            'text': 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (elevage/release dates are ageing before sale, not Keeps for).'},
+        'food': {'na': f'Not available: the checked eAmbrosia Auxey-Duresses cahier names no specific dish pairings for {local_name}.'},
+        'foods': ['poultry', 'meat', 'cheese'],
+        'try': [
+            {'id': 'fr-auxey-duresses', 'why': 'Parent village AOC in the side valley behind Meursault and Monthélie'},
+            {'id': 'fr-monthelie', 'why': 'Adjacent Côte de Beaune village AOC'},
+            {'id': 'fr-meursault', 'why': 'Neighbouring white-led Côte de Beaune village AOC'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _cl, _loc, _en in t13fr136.CLIMATS:
+    C[_rid] = _fr_axd_1er(_cl, _loc, _en)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
