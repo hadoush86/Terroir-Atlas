@@ -32636,6 +32636,125 @@ def _fr_fixin_climat(rid, climat, local_name, hist_extra, style_extra, _bare_ok,
 for _row in t13fr143.CLIMATS:
     C[_row[0]] = _fr_fixin_climat(*_row)
 
+import t13_fr40_g144 as t13fr144
+
+# Parent refresh: fr-vougeot (2011 cahier: 4 premier cru climats north of Clos de Vougeot, sole commune Vougeot, date conflict flagged)
+C['fr-vougeot']['taste'] = {
+    'text': 'Cahier X describes Vougeot reds as deep red, powerful with velvety tannins, small red fruit, undergrowth and violet, and whites as supple and balanced.',
+    'src': [t13fr144.CDC_VOUGEOT],
+}
+C['fr-vougeot']['style'] = {
+    'text': (
+        'Still dry white or red village and premier cru AOC (cahier III; no rosé or sparkling form). Finished '
+        'red ≤2 g/l fermentable sugar (malic acid ≤0.4 g/l at packaging), white ≤3 g/l (≤4 g/l if total acidity '
+        '≥55.10 meq/l); most white volume comes from Le Clos Blanc (cahier X).'
+    ),
+    'src': [t13fr144.CDC_VOUGEOT, t13fr144.DEC_VOUGEOT_2011],
+}
+C['fr-vougeot']['grapes'] = {
+    'text': (
+        'White: Chardonnay B and Pinot Blanc B (cahier V.1a). Red: Pinot Noir N (principal) with accessory '
+        'Chardonnay B, Pinot Blanc B and Pinot Gris G permitted only interplanted in the vines, ≤15% in total '
+        'per parcel (V.1b, V.2).'
+    ),
+    'src': [t13fr144.CDC_VOUGEOT, t13fr144.DEC_VOUGEOT_2011],
+}
+C['fr-vougeot']['levels'] = {
+    'text': (
+        'AOC Vougeot (recognised 8 December 1936 per cahier I — cahier X states 11 September 1936; premier cru list '
+        '1943; parcel areas approved 1–2 June 1988; cahier décret n° 2011-1456 of 4 November 2011, JORF 8 November '
+        '2011): Village, generic Vougeot premier cru (II.1), 4 official premier cru climats (Clos de la Perrière, '
+        'Le Clos Blanc, Les Crâs, Les Petits Vougeots; II.2), and climat-alone form meeting premier cru rules (II.3). '
+        'Yields: village white 57 hl/ha (ceiling 64), red 50 (ceiling 58); premier cru white 55 (ceiling 62), red '
+        '48 (ceiling 56). Must sugar: village white 178 g/l (11.0%), red 180 (10.5%); premier cru white 187 (11.5%), '
+        'red 189 (11.0%). Enrichment cap 13.5% village / 14.0% premier cru. Élevage until at least 15 June (≤25 °C) '
+        'and consumer release from 30 June following harvest (ageing before sale, not Keeps for). Clos de Vougeot '
+        'is a separate red-only Grand Cru AOC.'
+    ),
+    'src': [t13fr144.CDC_VOUGEOT, t13fr144.DEC_VOUGEOT_2011],
+}
+C['fr-vougeot']['area'] = {
+    'text': (
+        'Sole commune of Vougeot, Côte-d’Or (cahier IV.1), between Chambolle-Musigny and Vosne-Romanée, with the '
+        '4 premier cru climats lying north of separate Grand Cru AOC Clos de Vougeot (cahier X).'
+    ),
+    'src': [t13fr144.CDC_VOUGEOT],
+}
+
+
+def _fr_vougeot_climat(rid, climat, local_name, hist_extra, style_extra, _bare_ok, _aliases):
+    srcs = [t13fr144.CDC_VOUGEOT, t13fr144.DEC_VOUGEOT_2011] + (
+        [t13fr144.INAO_VOUGEOT_CLP] if rid in ('fr-vougeot-premier-cru-clos-de-la-perriere', 'fr-vougeot-premier-cru-le-clos-blanc') else []
+    )
+    s_part = f' {style_extra}' if style_extra else ''
+    return {
+        'wine': local_name,
+        'colour': 'Red and white',
+        'grape': 'Pinot Noir, Chardonnay, Pinot Blanc',
+        'say': [{'text': local_name, 'na': f'The checked Vougeot cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr144.CDC_VOUGEOT]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked 2011 cahier des charges; see parent Vougeot for the general profile.',
+            'general': True,
+            'src': [t13fr144.CDC_VOUGEOT],
+        },
+        'style': {
+            'text': (
+                f'Official premier cru climat of AOC Vougeot (still dry white or red, cahier II/III; no per-climat '
+                f'colour restriction; label may use « premier cru {climat} » or climat name alone meeting premier '
+                f'cru rules).{s_part}'
+            ),
+            'src': srcs,
+        },
+        'grapes': {
+            'text': (
+                'White: Chardonnay B and Pinot Blanc B (cahier V.1a). Red: Pinot Noir N (principal) with accessory '
+                'Chardonnay B, Pinot Blanc B and Pinot Gris G permitted only interplanted in the vines, ≤15% in '
+                'total per parcel (V.1b, V.2).'
+            ),
+            'src': srcs,
+        },
+        'levels': {
+            'text': (
+                'Vougeot premier cru climat (AOC recognised 8 December 1936 per cahier I — cahier X notes 11 '
+                'September 1936; premier cru list 1943; parcel areas approved 1–2 June 1988; cahier décret n° '
+                '2011-1456 of 4 November 2011, JORF 8 November 2011): yield white 55 hl/ha (ceiling 62), red 48 '
+                '(ceiling 56); density ≥9,000 vines/ha, irrigation prohibited; must sugar white 187 g/l (11.5% '
+                'natural), red 189 g/l (11.0% natural); max total alcohol after enrichment 14.0%; finished sugar '
+                'red ≤2 g/l, white ≤3 g/l (≤4 g/l if total acidity ≥55.10 meq/l); élevage until at least 15 June '
+                '(≤25 °C) and consumer release from 30 June following harvest (ageing before sale, not Keeps for).'
+            ),
+            'src': srcs,
+        },
+        'area': {
+            'text': 'Sole commune of Vougeot, Côte-d’Or (cahier IV.1), north of separate red-only Grand Cru AOC Clos de Vougeot.',
+            'src': [t13fr144.CDC_VOUGEOT],
+        },
+        'temp': {
+            'text': 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (elevage/release dates in cahier IX.1h/IX.4 are ageing before sale, not Keeps for).'},
+        'food': {'na': f'Not available: the checked Vougeot cahier names no specific dish pairings for {local_name}.'},
+        'foods': ['poultry', 'meat', 'cheese'],
+        'try': [
+            {'id': 'fr-vougeot', 'why': 'Parent village AOC in the commune of Vougeot'},
+            {'id': 'fr-clos-de-vougeot', 'why': 'Separate red-only Grand Cru AOC immediately south (do not merge)'},
+            {'id': 'fr-chambolle-musigny', 'why': 'Adjacent Côte de Nuits village AOC immediately north'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _row in t13fr144.CLIMATS:
+    C[_row[0]] = _fr_vougeot_climat(*_row)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
