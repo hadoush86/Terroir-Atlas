@@ -1,17 +1,11 @@
 {
  "id": "gr-serres",
- "kind": "typical",
- "checked": "2026-12-16",
- "beginner": {
-  "taste": "Dry-to-semi-sweet northern Greek whites, reds and rosés.",
-  "style": "Central Macedonia PGI for dry, semi-dry and semi-sweet white, red and rosé.",
-  "grape": "Assyrtiko, Roditis, Cabernet Sauvignon",
-  "food": "Grilled meats, roast pork, aged sheep cheese"
- },
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Σέρρες (Serres)",
-   "na": "The checked EU eAmbrosia Serres specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -24,8 +18,7 @@
   }
  ],
  "taste": {
-  "text": "Northern Greek white, red and rosé wines across dry, semi-dry and semi-sweet styles.",
-  "general": true,
+  "text": "Dry whites: melon, pineapple, pear, lemon and exotic fruit, rich, with cool acidity. Dry reds: blackberry, spice, cedar and chocolate, rounded tannins. Dry rosés: cherry, strawberry and red rose, rich and complex.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -37,7 +30,7 @@
   ]
  },
  "style": {
-  "text": "Central Macedonia PGI covering dry, semi-dry and semi-sweet white, red and rosé wines.",
+  "text": "Dry, medium dry and medium sweet white, red and rosé wines.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -49,7 +42,7 @@
   ]
  },
  "grapes": {
-  "text": "Main varieties: Assyrtiko, Cabernet Sauvignon and Roditis; local Asprouda Serron and Koiniariko are also permitted.",
+  "text": "The EU document lists the permitted grape varieties and names none as the main one; the list is on this page.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -61,7 +54,7 @@
   ]
  },
  "levels": {
-  "text": "Serres PGI (EU PGI-GR-A1090): dry, semi-dry and semi-sweet white, red and rosé.",
+  "text": "Serres is a Protected Geographical Indication (PGI), EU file PGI-GR-A1090, protected since 1 August 2009.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -73,7 +66,7 @@
   ]
  },
  "area": {
-  "text": "Prefecture of Serres in Central Macedonia, northern Greece.",
+  "text": "The whole prefecture of Serres.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -111,36 +104,41 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Serres."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Serres keep."
+  "text": "The EU document says the reds have great potential to age. It gives no number of years.",
+  "src": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Σέρρες / Serres (PGI-GR-A1090, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Serres specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "gr-makedonia",
-   "why": "Overlapping regional Macedonia PGI"
+   "why": "About 91 km to the west, centre to centre on this map."
   },
   {
    "id": "gr-drama",
-   "why": "Adjacent Eastern Macedonia PGI"
+   "why": "About 50 km to the north-east, centre to centre on this map."
   },
   {
    "id": "gr-pangaio",
-   "why": "Nearby Mount Pangaio PGI"
+   "why": "About 55 km to the east, centre to centre on this map."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

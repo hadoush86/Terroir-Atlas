@@ -1,82 +1,78 @@
 {
  "id": "it-castel-del-monte-rosso-riserva",
- "kind": "typical",
- "checked": "2026-12-27",
- "wine": "Castel del Monte Rosso Riserva (Apulian wood-aged red)",
- "colour": "Red",
- "grape": "Nero di Troia, Montepulciano",
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Castel del Monte Rosso Riserva",
-   "na": "The checked EU eAmbrosia Castel del Monte Rosso Riserva specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "Castel del Monte Rosso Riserva (PDO-IT-A0539, EU eAmbrosia register)",
      "publisher": "European Commission, DG AGRI (eAmbrosia)",
-     "accessed": "2026-12-27",
+     "accessed": "2026-12-28",
      "tier": "official"
     }
    ]
   }
  ],
  "taste": {
-  "text": "Ruby turning garnet with age, fine on the nose, full-bodied and harmonious after at least two years of ageing including one year in wood.",
-  "general": true,
+  "text": "A characteristic, fine nose; full-bodied and harmonious.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Castel del Monte Rosso Riserva (PDO-IT-A0539, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "style": {
-  "text": "Northern Apulian DOCG for wood-aged Nero di Troia-led red Riserva blends.",
+  "text": "Dry red riserva.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Castel del Monte Rosso Riserva (PDO-IT-A0539, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "grapes": {
-  "text": "Nero di Troia (predominant), with Montepulciano and other authorised Apulian red varieties.",
+  "text": "The EU document names one main grape: Uva di Troia.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Castel del Monte Rosso Riserva (PDO-IT-A0539, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "levels": {
-  "text": "Castel del Monte Rosso Riserva DOCG (EU PDO-IT-A0539): aged min. 24 months incl. 12 in wood (min. 13% vol).",
+  "text": "Castel del Monte Rosso Riserva is a Protected Designation of Origin (PDO), EU file PDO-IT-A0539, protected since 13 December 2011. The highest yield is 70 hl a hectare. The lowest alcohol level is 13%.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Castel del Monte Rosso Riserva (PDO-IT-A0539, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Murgia hills around Castel del Monte in northern Puglia.",
+  "text": "Minervino Murge, and parts of Andria, Trani, Corato, Ruvo di Puglia, Terlizzi, Bitonto, Palo del Colle and Toritto, with the D'Ameli isle of Binetto.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Castel del Monte Rosso Riserva (PDO-IT-A0539, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
@@ -108,34 +104,32 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Castel del Monte Rosso Riserva."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Castel del Monte Rosso Riserva keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Castel del Monte Rosso Riserva specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "meat",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "it-castel-del-monte-nero-di-troia-riserva",
-   "why": "Varietal Nero di Troia DOCG of the same zone"
+   "why": "Less than 5 km away, centre to centre on this map."
   },
   {
    "id": "it-castel-del-monte-bombino-nero",
-   "why": "Dry rosé DOCG of the same zone"
+   "why": "Less than 5 km away, centre to centre on this map."
   },
   {
    "id": "it-castel-del-monte",
-   "why": "Broader Murgia-hill DOC"
+   "why": "Less than 5 km away, centre to centre on this map."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

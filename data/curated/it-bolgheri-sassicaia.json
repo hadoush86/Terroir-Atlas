@@ -1,82 +1,78 @@
 {
  "id": "it-bolgheri-sassicaia",
- "kind": "typical",
- "checked": "2026-12-27",
- "wine": "Bolgheri Sassicaia (coastal Tuscan barrique-aged Cabernet Sauvignon)",
- "colour": "Red",
- "grape": "Cabernet Sauvignon, Cabernet Franc",
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Bolgheri Sassicaia",
-   "na": "The checked EU eAmbrosia Bolgheri Sassicaia specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "Bolgheri Sassicaia (PDO-IT-A1671, EU eAmbrosia register)",
      "publisher": "European Commission, DG AGRI (eAmbrosia)",
-     "accessed": "2026-12-27",
+     "accessed": "2026-12-28",
      "tier": "official"
     }
    ]
   }
  ],
  "taste": {
-  "text": "Intense ruby-to-garnet, rich, dry, full, robust and harmonious Cabernet Sauvignon-led red with structured oak integration.",
-  "general": true,
+  "text": "Winy, rich and elegant on the nose; dry, full and robust.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Bolgheri Sassicaia (PDO-IT-A1671, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "style": {
-  "text": "Single-subzone coastal Tuscan DOC strictly for barrique-aged Cabernet Sauvignon-led dry red.",
+  "text": "Dry red wine only.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Bolgheri Sassicaia (PDO-IT-A1671, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "grapes": {
-  "text": "Cabernet Sauvignon (predominant), with minor authorised Tuscan red varieties such as Cabernet Franc.",
+  "text": "Cabernet Sauvignon is the only grape the EU document lists as a main one.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Bolgheri Sassicaia (PDO-IT-A1671, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "levels": {
-  "text": "Bolgheri Sassicaia DOC (EU PDO-IT-A1671): dry red aged min. 2 years incl. 18 months in ≤225 L oak barriques (min. 12% vol).",
+  "text": "Bolgheri Sassicaia is a Protected Designation of Origin (PDO), EU file PDO-IT-A1671, protected since 14 April 2004. The highest yield is 49 hl a hectare.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Bolgheri Sassicaia (PDO-IT-A1671, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Delimited coastal parcels within Castagneto Carducci, Livorno Province, coastal Tuscany.",
+  "text": "The Bolgheri part of the commune of Castagneto Carducci, province of Livorno.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Bolgheri Sassicaia (PDO-IT-A1671, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
@@ -108,34 +104,32 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Bolgheri Sassicaia."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Bolgheri Sassicaia keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Bolgheri Sassicaia specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "meat",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "it-bolgheri",
-   "why": "Surrounding coastal Tuscan Bordeaux-variety DOC"
+   "why": "Less than 5 km away, centre to centre on this map."
   },
   {
    "id": "it-costa-toscana",
-   "why": "Coastal Tuscan IGT"
+   "why": "About 28 km to the north, centre to centre on this map."
   },
   {
    "id": "it-maremma-toscana",
-   "why": "Southern coastal Tuscan DOC"
+   "why": "About 72 km to the south-east, centre to centre on this map."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

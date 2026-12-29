@@ -1,14 +1,11 @@
 {
  "id": "es-sierra-norte-de-sevilla",
- "kind": "typical",
- "checked": "2026-12-28",
- "wine": "Sierra Norte de Sevilla (Sierra Morena white, rosé and red PGI)",
- "colour": "White, red and rosé",
- "grape": "Tempranillo, Cabernet Sauvignon, Viognier",
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Sierra Norte de Sevilla",
-   "na": "The checked EU eAmbrosia Sierra Norte de Sevilla specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -21,8 +18,7 @@
   }
  ],
  "taste": {
-  "text": "Upland Andalusian reds from Tempranillo, Syrah and Bordeaux varieties alongside aromatic Viognier and Sauvignon Blanc whites and rosés.",
-  "general": true,
+  "text": "Whites: fruity, soft and velvety. Rosés: fine and fruity. Reds: aromatic and full-bodied.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -34,7 +30,7 @@
   ]
  },
  "style": {
-  "text": "Northern Seville mountain PGI covering dry white, rosé and red wines.",
+  "text": "White, red and rosé wines.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -46,7 +42,7 @@
   ]
  },
  "grapes": {
-  "text": "Tempranillo, Cabernet Sauvignon, Cabernet Franc, Syrah, Viognier and Sauvignon Blanc.",
+  "text": "The EU document marks nearly all the grapes it lists as main varieties and singles none out; the list is on this page.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -58,7 +54,7 @@
   ]
  },
  "levels": {
-  "text": "Sierra Norte de Sevilla PGI (EU PGI-ES-A1415): Vinos Blancos, Vinos Rosados and Vinos tintos.",
+  "text": "Sierra Norte de Sevilla is a Protected Geographical Indication (PGI), EU file PGI-ES-A1415, protected since 26 January 2006.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -70,7 +66,7 @@
   ]
  },
  "area": {
-  "text": "Sierra Norte uplands of the Sierra Morena in northern Seville province, Andalusia, Spain.",
+  "text": "The municipalities of Cazalla de la Sierra, Constantina, Guadalcanal and Alanís, province of Seville.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -108,36 +104,32 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Sierra Norte de Sevilla."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Sierra Norte de Sevilla keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Sierra Norte de Sevilla specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "es-los-palacios",
-   "why": "Southern Seville lowland white-wine PGI"
+   "why": "About 84 km to the south, centre to centre on this map."
   },
   {
    "id": "es-cordoba",
-   "why": "Adjacent eastern Córdoba PGI"
+   "why": "About 78 km to the east, centre to centre on this map."
   },
   {
    "id": "es-extremadura",
-   "why": "Adjacent northern Extremadura PGI"
+   "why": "About 138 km to the north, centre to centre on this map."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

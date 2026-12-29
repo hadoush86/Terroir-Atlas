@@ -1,18 +1,15 @@
 {
  "id": "cy-lemesos",
- "kind": "typical",
- "checked": "2026-12-28",
- "wine": "Lemesos (Limassol Troodos-slope dry and sun-dried sweet PGI)",
- "colour": "White, red, rosé and sweet",
- "grape": "Lefkada, Grenache, Sauvignon Blanc",
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Lemesos",
-   "na": "The checked EU eAmbrosia Lemesos specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "Λεμεσός (PGI-CY-A1619, EU eAmbrosia register)",
+     "title": "Λεμεσός / Lemesos (PGI-CY-A1619, EU eAmbrosia register)",
      "publisher": "European Commission, DG AGRI (eAmbrosia)",
      "accessed": "2026-12-28",
      "tier": "official"
@@ -21,12 +18,11 @@
   }
  ],
  "taste": {
-  "text": "Crisp mountain-slope dry whites, vibrant rosés, ripe Mediterranean reds and concentrated sun-dried sweet wines.",
-  "general": true,
+  "text": "Whites: exotic fruit and citrus, full-bodied, with lemony acidity. Reds: an intense bouquet, a rich body and robust tannins. Sun-dried wine: very aromatic, rich and full.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "Λεμεσός (PGI-CY-A1619, EU eAmbrosia register)",
+    "title": "Λεμεσός / Lemesos (PGI-CY-A1619, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -34,11 +30,11 @@
   ]
  },
  "style": {
-  "text": "Southern Cypriot Limassol-district PGI covering dry white, rosé, red and sun-dried sweet wines.",
+  "text": "White, red and rosé wines, and wine from sun-dried grapes.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "Λεμεσός (PGI-CY-A1619, EU eAmbrosia register)",
+    "title": "Λεμεσός / Lemesos (PGI-CY-A1619, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -46,11 +42,11 @@
   ]
  },
  "grapes": {
-  "text": "Lefkada, Sauvignon Blanc, Sémillon, Palomino, Merlot, Grenache Noir, Alicante Bouschet and other Cypriot-authorised varieties.",
+  "text": "The EU document marks nearly all the grapes it lists as main varieties and singles none out; the list is on this page.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "Λεμεσός (PGI-CY-A1619, EU eAmbrosia register)",
+    "title": "Λεμεσός / Lemesos (PGI-CY-A1619, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -58,11 +54,11 @@
   ]
  },
  "levels": {
-  "text": "Lemesos PGI (EU PGI-CY-A1619): dry white, dry red, rosé and wine from sun-dried grapes.",
+  "text": "Lemesos is a Protected Geographical Indication (PGI), EU file PGI-CY-A1619, protected since 26 January 2006.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "Λεμεσός (PGI-CY-A1619, EU eAmbrosia register)",
+    "title": "Λεμεσός / Lemesos (PGI-CY-A1619, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -70,11 +66,11 @@
   ]
  },
  "area": {
-  "text": "Limassol district along the southern slopes of the Troodos Mountains, Cyprus.",
+  "text": "The administrative district of Limassol (Lemesos).",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "Λεμεσός (PGI-CY-A1619, EU eAmbrosia register)",
+    "title": "Λεμεσός / Lemesos (PGI-CY-A1619, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -108,36 +104,41 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Lemesos."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Lemesos keep."
+  "text": "The EU document says the reds have considerable potential to age. It gives no number of years.",
+  "src": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Λεμεσός / Lemesos (PGI-CY-A1619, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Lemesos specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "cy-krasochoria-lemesou",
-   "why": "Overlapping Limassol mountain wine-villages PDO"
+   "why": "About 26 km to the north-west, centre to centre on this map."
   },
   {
    "id": "cy-koumandaria",
-   "why": "Overlapping Troodos sweet-wine PDO"
+   "why": "About 17 km to the north, centre to centre on this map."
   },
   {
    "id": "cy-pafos",
-   "why": "Adjacent western Paphos district PGI"
+   "why": "About 57 km to the west, centre to centre on this map."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

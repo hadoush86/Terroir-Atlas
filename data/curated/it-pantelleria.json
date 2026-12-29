@@ -1,82 +1,78 @@
 {
  "id": "it-pantelleria",
- "kind": "typical",
- "checked": "2026-12-27",
- "wine": "Pantelleria (volcanic-island Sicilian Zibibbo passito, Moscato and dry white)",
- "colour": "White, sparkling and fortified",
- "grape": "Zibibbo",
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Pantelleria",
-   "na": "The checked EU eAmbrosia Pantelleria specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "Pantelleria (PDO-IT-A0792, EU eAmbrosia register)",
      "publisher": "European Commission, DG AGRI (eAmbrosia)",
-     "accessed": "2026-12-27",
+     "accessed": "2026-12-28",
      "tier": "official"
     }
    ]
   }
  ],
  "taste": {
-  "text": "Fragrant sweet Moscato, golden-to-amber sun-dried Passito, fortified liquoroso and dorato styles, sweet spumante and a soft, harmonious Bianco (also frizzante).",
-  "general": true,
+  "text": "Moscato di Pantelleria: fragrant and aromatic, sweet, with the scent of Muscat.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Pantelleria (PDO-IT-A0792, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "style": {
-  "text": "Volcanic-island Sicilian DOC dedicated to Zibibbo across sweet, fortified, sparkling and still styles.",
+  "text": "Moscato, passito, fortified, sparkling, dry white and lightly sparkling wines.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Pantelleria (PDO-IT-A0792, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "grapes": {
-  "text": "Zibibbo (100% for all sweet, passito, fortified and sparkling styles; min. 85% for Bianco/Frizzante).",
+  "text": "The EU document names one main grape: Zibibbo (Muscat of Alexandria).",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Pantelleria (PDO-IT-A0792, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "levels": {
-  "text": "Pantelleria DOC (EU PDO-IT-A0792): Moscato, Passito, Moscato/Passito Liquoroso, Moscato Dorato, Spumante, Zibibbo Dolce and Bianco/Frizzante.",
+  "text": "Pantelleria is a Protected Designation of Origin (PDO), EU file PDO-IT-A0792, protected since 18 September 1973.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Pantelleria (PDO-IT-A0792, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Island of Pantelleria, Trapani Province, Sicily.",
+  "text": "The whole island of Pantelleria, province of Trapani.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Pantelleria (PDO-IT-A0792, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
@@ -108,34 +104,24 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Pantelleria."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Pantelleria keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Pantelleria specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "seafood",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "it-malvasia-delle-lipari",
-   "why": "Aeolian volcanic-island Sicilian passito DOC"
-  },
-  {
-   "id": "it-marsala",
-   "why": "Trapani mainland Sicilian fortified DOC"
-  },
-  {
-   "id": "it-noto",
-   "why": "Southeastern Sicilian sweet Moscato DOC"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
+ "try": [
+  {
+   "id": "it-marsala",
+   "why": "About 136 km to the north-east, centre to centre on this map."
+  }
+ ]
 }

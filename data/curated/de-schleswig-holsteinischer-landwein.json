@@ -1,14 +1,11 @@
 {
  "id": "de-schleswig-holsteinischer-landwein",
- "kind": "typical",
- "checked": "2026-12-28",
- "wine": "Schleswig-Holsteinischer Landwein (Northern maritime white, red and rosé PGI)",
- "colour": "White, red and rosé",
- "grape": "Müller-Thurgau, Regent, Solaris",
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Schleswig-Holsteinischer Landwein",
-   "na": "The checked EU eAmbrosia Schleswig-Holsteinischer Landwein specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -21,8 +18,7 @@
   }
  ],
  "taste": {
-  "text": "Brisk, light-bodied northern maritime whites, fresh rosés and early-ripening Regent and Rondo reds.",
-  "general": true,
+  "text": "Whites: peach, apricot or banana, clear acidity, light body. Reds: strawberry, blueberry, elderberry and cherry, discreet tannins. Rosés: fresher and lighter, with less tannin.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -34,7 +30,7 @@
   ]
  },
  "style": {
-  "text": "Germany’s northernmost Landwein PGI covering Schleswig-Holstein.",
+  "text": "White and red wines above all, and some rosé.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -46,7 +42,7 @@
   ]
  },
  "grapes": {
-  "text": "Müller-Thurgau, Regent, Helios, Ortega, Merzling, Rondo, Cabernet Cortis and Reberger.",
+  "text": "The EU document names these main grapes: Regent and Müller-Thurgau.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -58,7 +54,7 @@
   ]
  },
  "levels": {
-  "text": "Schleswig-Holsteinischer Landwein PGI (EU PGI-DE-A1304): Weißer, Roter and Roséfarbener Landwein.",
+  "text": "Schleswig-Holsteinischer Landwein is a Protected Geographical Indication (PGI), EU file PGI-DE-A1304, protected since 1 August 2009.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -70,7 +66,7 @@
   ]
  },
  "area": {
-  "text": "Schleswig-Holstein between the North Sea and Baltic Sea in northernmost Germany.",
+  "text": "Vineyards in named places: Sylt, Nieblum and Alkersum in Nordfriesland, Westensee and Langwedel in Rendsburg-Eckernförde, Grebin in Plön, and Malente in Ostholstein.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -108,36 +104,24 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Schleswig-Holsteinischer Landwein."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Schleswig-Holsteinischer Landwein keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Schleswig-Holsteinischer Landwein specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "de-mecklenburger-landwein",
-   "why": "Adjacent eastern Baltic-coast Landwein PGI"
-  },
-  {
-   "id": "dk-jylland",
-   "why": "Adjacent northern Danish PGI across the border"
-  },
-  {
-   "id": "dk-fyn",
-   "why": "Nearby Danish island PGI"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
+ "try": [
+  {
+   "id": "dk-fyn",
+   "why": "About 130 km to the north, centre to centre on this map."
+  }
+ ]
 }

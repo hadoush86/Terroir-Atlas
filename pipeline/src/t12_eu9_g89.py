@@ -6,6 +6,7 @@ PGI regions. Safe to run again.
 import json
 from pathlib import Path
 import batch11_spain_italy as b11
+import doc_only
 
 ROOT = Path(__file__).resolve().parents[2]
 ACC = '2026-12-28'
@@ -290,6 +291,7 @@ def apply(rid, x):
     if rid == 'gr-imathia' and isinstance(d.get('official_texts', {}).get('link'), dict):
         d['official_texts']['link']['text'] = d['official_texts']['link']['text'].replace('sold for twice the price of others', 'commanded double the rate of other local wines')
     d['completeness']['missing'] = [m for m in d['completeness']['missing'] if m in ('boundary', 'hierarchy')] + ['sommelier layer', 'soil units from an official soil map']
+    doc_only.history(rid, d)
     (ROOT / p).write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n', 'utf8')
 
 

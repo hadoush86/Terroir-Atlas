@@ -10,6 +10,7 @@ All MASAF disciplinari di produzione and EU eAmbrosia records cited here were re
 import json
 
 import batch11_spain_italy as b11
+import doc_only
 from batch9_usa import ROOT, load
 
 S = lambda url, title, pub, tier='official': {'url': url, 'title': title, 'publisher': pub, 'accessed': '2026-12-27', 'tier': tier}
@@ -157,6 +158,7 @@ def apply(rid, x):
     if isinstance(d.get('gaps'), dict) and isinstance(d['gaps'].get('items'), list):
         d['gaps']['items'] = [g for g in d['gaps']['items'] if g.get('what') != 'Year the name was first recognised']
     d['completeness']['missing'] = [m for m in d['completeness']['missing'] if m in ('boundary', 'hierarchy')] + ['sommelier layer', 'soil units from an official soil map']
+    doc_only.history(rid, d)
     (ROOT / p).write_text(json.dumps(d, ensure_ascii=False, indent=1), 'utf8')
 
 

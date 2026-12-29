@@ -1,14 +1,11 @@
 {
  "id": "be-vlaamse-landwijn",
- "kind": "typical",
- "checked": "2026-12-28",
- "wine": "Vlaamse landwijn (Flemish cool-climate white and red PGI)",
- "colour": "White and red",
- "grape": "Müller-Thurgau, Chardonnay, Pinot Noir",
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Vlaamse landwijn",
-   "na": "The checked EU eAmbrosia Vlaamse landwijn specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -21,8 +18,7 @@
   }
  ],
  "taste": {
-  "text": "Crisp, light-bodied northern European dry white and red country wines with bright acidity.",
-  "general": true,
+  "text": "Whites: very fresh, with fine natural acidity, light and delicate. Reds: fruity and fine, with little tannin and low alcohol.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -34,7 +30,7 @@
   ]
  },
  "style": {
-  "text": "Regional Flemish PGI covering still white (Witte wijn) and red (Rode wijn) wines across Flanders.",
+  "text": "White and red wines.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -46,7 +42,7 @@
   ]
  },
  "grapes": {
-  "text": "Cool-climate white and red varieties authorised in the Flemish Region.",
+  "text": "The EU document names no grape varieties. It allows Vitis vinifera grapes and their crossings with other vine species.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -58,7 +54,7 @@
   ]
  },
  "levels": {
-  "text": "Vlaamse landwijn PGI (EU PGI-BE-A1429): Witte wijn and Rode wijn.",
+  "text": "Vlaamse landwijn is a Protected Geographical Indication (PGI), EU file PGI-BE-A1429, protected since 12 March 2008.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -70,7 +66,7 @@
   ]
  },
  "area": {
-  "text": "Flemish Region (Vlaams Gewest) of northern Belgium.",
+  "text": "Listed municipalities of Flanders, at the northern edge of wine growing.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -108,35 +104,32 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Vlaamse landwijn."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Vlaamse landwijn keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Vlaamse landwijn specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "be-hagelandse-wijn",
-   "why": "Overlapping Flemish hills PDO"
+   "why": "About 55 km to the south-east, centre to centre on this map."
   },
   {
    "id": "be-heuvellandse-wijn",
-   "why": "Overlapping West Flanders PDO"
+   "why": "About 101 km to the west, centre to centre on this map."
   },
   {
    "id": "be-vlaamse-mousserende-kwaliteitswijn",
-   "why": "Overlapping Flemish sparkling PDO"
+   "why": "Less than 5 km away, centre to centre on this map."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

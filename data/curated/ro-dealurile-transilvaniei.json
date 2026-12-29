@@ -1,17 +1,11 @@
 {
  "id": "ro-dealurile-transilvaniei",
- "kind": "typical",
- "checked": "2026-12-16",
- "beginner": {
-  "taste": "Crisp, aromatic highland Transylvanian whites and fresh cool-climate reds.",
-  "style": "Transylvanian Plateau IG/PGI across the Someș, Târnave and central hills.",
-  "grape": "Sauvignon, Muscat Ottonel, Fetească Neagră",
-  "food": "Grilled trout, roast duck, aged mountain cheese"
- },
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Dealurile Transilvaniei",
-   "na": "The checked EU eAmbrosia Dealurile Transilvaniei specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -24,8 +18,7 @@
   }
  ],
  "taste": {
-  "text": "High-acid, aromatic cool-climate whites, rosés and reds from the Transylvanian Plateau (with Pinot Noir vinified white, rosé or red).",
-  "general": true,
+  "text": "The document describes each grape separately. Fetească Regală: fresh, with acacia flowers. Sauvignon: green pepper. Welschriesling: fresh and fruity. Traminer: rose petals and spice.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -37,7 +30,7 @@
   ]
  },
  "style": {
-  "text": "Central Romanian regional IG/PGI covering the Someș plateau, Transylvanian Plain and Târnave plateau.",
+  "text": "White, red and rosé wines.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -49,7 +42,7 @@
   ]
  },
  "grapes": {
-  "text": "Main varieties include Fetească Neagră, Muscat Ottonel, Cabernet Sauvignon, Sauvignon and Merlot, alongside Fetească Albă, Fetească Regală and Pinot Noir.",
+  "text": "The EU document names these main grapes: Fetească Neagră, Fetească Albă, Fetească Regală, Muscat Ottonel, Cabernet Sauvignon and Merlot.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -61,7 +54,7 @@
   ]
  },
  "levels": {
-  "text": "Dealurile Transilvaniei IG/PGI (EU PGI-RO-A0288): varietal still wines.",
+  "text": "Dealurile Transilvaniei is a Protected Geographical Indication (PGI), EU file PGI-RO-A0288, protected since 28 April 2007.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -73,7 +66,7 @@
   ]
  },
  "area": {
-  "text": "Transylvanian Plateau in central Romania.",
+  "text": "The Târnave vineyard, with Blaj, Jidvei and Sighișoara, and other listed vineyards of Transylvania.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -111,36 +104,32 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Dealurile Transilvaniei."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Dealurile Transilvaniei keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Dealurile Transilvaniei specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "ro-tarnave",
-   "why": "Overlapping Transylvanian white DOC"
+   "why": "About 33 km to the south, centre to centre on this map."
   },
   {
    "id": "ro-jidvei",
-   "why": "Overlapping Târnave valley DOC"
+   "why": "About 32 km to the south-east, centre to centre on this map."
   },
   {
    "id": "ro-sebes-apold",
-   "why": "Overlapping southern Transylvanian DOC"
+   "why": "About 62 km to the south, centre to centre on this map."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

@@ -1,82 +1,78 @@
 {
  "id": "it-veneto-orientale",
- "kind": "typical",
- "checked": "2026-12-27",
- "wine": "Veneto Orientale (eastern Veneto plain still, frizzante and varietal IGT)",
- "colour": "White, red, rosé and sparkling",
- "grape": "Chardonnay, Malvasia Istriana, Cabernet",
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Veneto Orientale",
-   "na": "The checked EU eAmbrosia Veneto Orientale specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "Veneto Orientale (PGI-IT-A0522, EU eAmbrosia register)",
      "publisher": "European Commission, DG AGRI (eAmbrosia)",
-     "accessed": "2026-12-27",
+     "accessed": "2026-12-28",
      "tier": "official"
     }
    ]
   }
  ],
  "taste": {
-  "text": "Fresh Adriatic-plain whites and rosés, lively frizzante, novello and approachable Bordeaux-variety and local reds.",
-  "general": true,
+  "text": "Whites: a delicate to intense nose, medium sweet to dry, savoury, with a fresh, lively finish. Reds: very ripe fruit, medium sweet to dry, very savoury. Rosés: delicate and fruity, medium sweet to dry, balanced.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Veneto Orientale (PGI-IT-A0522, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "style": {
-  "text": "Eastern Veneto plain IGT across Venice, Treviso and Padua provinces covering still, frizzante, novello and varietal wines.",
+  "text": "Still and lightly sparkling white, red and rosé wines, and new wine (Novello).",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Veneto Orientale (PGI-IT-A0522, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "grapes": {
-  "text": "Chardonnay, Incrocio Manzoni 6.0.13, Malvasia Istriana, Müller-Thurgau, Cabernet Franc, Cabernet Sauvignon, Carménère and Merlot (min. 85% single-variety).",
+  "text": "The EU document marks nearly all the grapes it lists as main varieties and singles none out; the list is on this page.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Veneto Orientale (PGI-IT-A0522, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "levels": {
-  "text": "Veneto Orientale IGT (EU PGI-IT-A0522): Bianco, Rosso, Rosato, Frizzante, Novello and 1–2 variety wines.",
+  "text": "Veneto Orientale is a Protected Geographical Indication (PGI), EU file PGI-IT-A0522, protected since 19 February 1999.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Veneto Orientale (PGI-IT-A0522, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Eastern Adriatic plain across Venice, Treviso and Padua provinces, Veneto.",
+  "text": "An area within the provinces of Venice and Treviso.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Veneto Orientale (PGI-IT-A0522, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
@@ -108,36 +104,32 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Veneto Orientale."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Veneto Orientale keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Veneto Orientale specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "it-lison-pramaggiore",
-   "why": "Overlapping eastern Veneto white and red DOC"
+   "why": "About 54 km to the north-east, centre to centre on this map."
   },
   {
    "id": "it-piave",
-   "why": "Overlapping Piave-plain Veneto DOC"
+   "why": "About 33 km to the north, centre to centre on this map."
   },
   {
    "id": "it-venezia",
-   "why": "Overlapping Venice-and-Treviso DOC"
+   "why": "About 30 km to the north-east, centre to centre on this map."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

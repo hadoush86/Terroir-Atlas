@@ -1,14 +1,11 @@
 {
  "id": "es-serra-de-tramuntana-costa-nord",
- "kind": "typical",
- "checked": "2026-12-28",
- "wine": "Serra de Tramuntana-Costa Nord (Mallorca terraced white, red and rosé PGI)",
- "colour": "White, red and rosé",
- "grape": "Malvasía Aromática, Manto Negro, Callet",
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Serra de Tramuntana-Costa Nord",
-   "na": "The checked EU eAmbrosia Serra de Tramuntana-Costa Nord specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -21,8 +18,7 @@
   }
  ],
  "taste": {
-  "text": "Aromatic terraced coastal whites from Malvasía and Moll alongside bright Manto Negro and Callet reds and rosés.",
-  "general": true,
+  "text": "Whites: green fruit, aromatic and balanced. Reds: a powerful, broad nose, round and full-bodied. Rosés: grape scents, medium-sized and slender.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -34,7 +30,7 @@
   ]
  },
  "style": {
-  "text": "Northern Mallorca mountain-and-coast PGI covering dry white, red and rosé wines.",
+  "text": "White, red and rosé wines.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -46,7 +42,7 @@
   ]
  },
  "grapes": {
-  "text": "Malvasía Aromática (Malvasía de Sitges), Moll (Prensal Blanco), Manto Negro and Callet.",
+  "text": "The EU document names these main grapes: Manto Negro, Malvasia Aromatica (Malvasia de Sitges) and Callet.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -58,7 +54,7 @@
   ]
  },
  "levels": {
-  "text": "Serra de Tramuntana-Costa Nord PGI (EU PGI-ES-A0103): Vino blanco, Vino tinto and Vino rosado.",
+  "text": "Serra de Tramuntana-Costa Nord is a Protected Geographical Indication (PGI), EU file PGI-ES-A0103, protected since 16 April 2004. The highest yield is 9,000 kg of grapes a hectare.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -70,7 +66,7 @@
   ]
  },
  "area": {
-  "text": "Terraced slopes of the Serra de Tramuntana along northern Mallorca, Balearic Islands, Spain.",
+  "text": "The Serra de Tramuntana, the mountain range of Mallorca.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -108,36 +104,32 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Serra de Tramuntana-Costa Nord."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Serra de Tramuntana-Costa Nord keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Serra de Tramuntana-Costa Nord specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "es-mallorca",
-   "why": "Overlapping island-wide Mallorca PGI"
+   "why": "About 25 km to the south-east, centre to centre on this map."
   },
   {
    "id": "es-binissalem",
-   "why": "Inland central Mallorca PDO"
+   "why": "About 12 km to the south-east, centre to centre on this map."
   },
   {
    "id": "es-illes-balears",
-   "why": "Archipelago-wide Balearic PGI"
+   "why": "About 34 km to the south-east, centre to centre on this map."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

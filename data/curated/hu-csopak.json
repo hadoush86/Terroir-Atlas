@@ -1,17 +1,11 @@
 {
  "id": "hu-csopak",
- "kind": "typical",
- "checked": "2026-12-16",
- "beginner": {
-  "taste": "Crisp, mineral north-shore Lake Balaton wines from Csopak.",
-  "style": "Protected Lake Balaton sub-regional PDO (EU-protected 2020).",
-  "grape": "Regional Balaton varieties",
-  "food": "Grilled lake perch, herb-roasted poultry, semi-hard cheese"
- },
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Csopak",
-   "na": "The checked EU eAmbrosia Csopak entry gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -19,21 +13,19 @@
      "publisher": "European Commission, DG AGRI (eAmbrosia)",
      "accessed": "2026-12-28",
      "tier": "official"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202604519",
+     "title": "Csopak, single document, OJ C/2026/4519, 21 August 2026",
+     "publisher": "Official Journal of the European Union (EUR-Lex)",
+     "accessed": "2026-12-29",
+     "tier": "official"
     }
    ]
   }
  ],
  "taste": {
-  "na": "Not available: the EU eAmbrosia register holds no single document (summary specification) for Csopak, so official tasting descriptions are not yet published here."
- },
- "style": {
-  "na": "Not available: the EU eAmbrosia register holds no single document for Csopak (PDO-HU-02378, registered)."
- },
- "grapes": {
-  "na": "Not available: the EU eAmbrosia register holds no single document listing permitted grapes for Csopak."
- },
- "levels": {
-  "text": "Csopak PDO (EU PDO-HU-02378, status: registered).",
+  "text": "Hill wine: floral, citrus and white fruit, with refreshing acidity, balanced. Parcel wine: floral, with wet stone, complex, layered and lingering.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -41,17 +33,88 @@
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202604519",
+    "title": "Csopak, single document, OJ C/2026/4519, 21 August 2026",
+    "publisher": "Official Journal of the European Union (EUR-Lex)",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
- "area": {
-  "text": "Csopak on the northern shore of Lake Balaton, Hungary.",
+ "style": {
+  "text": "Dry white wine only, of two kinds: wine from the hills (hegybor) and wine from a named parcel (dűlős bor).",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Csopak (PDO-HU-02378, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202604519",
+    "title": "Csopak, single document, OJ C/2026/4519, 21 August 2026",
+    "publisher": "Official Journal of the European Union (EUR-Lex)",
+    "accessed": "2026-12-29",
+    "tier": "official"
+   }
+  ]
+ },
+ "grapes": {
+  "text": "The EU document allows two grapes, Olasz Rizling (Welschriesling) and Furmint. Furmint can be at most 15%.",
+  "src": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Csopak (PDO-HU-02378, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202604519",
+    "title": "Csopak, single document, OJ C/2026/4519, 21 August 2026",
+    "publisher": "Official Journal of the European Union (EUR-Lex)",
+    "accessed": "2026-12-29",
+    "tier": "official"
+   }
+  ]
+ },
+ "levels": {
+  "text": "Csopak is a Protected Designation of Origin (PDO), EU file PDO-HU-02378, registered on 20 July 2020.",
+  "src": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Csopak (PDO-HU-02378, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202604519",
+    "title": "Csopak, single document, OJ C/2026/4519, 21 August 2026",
+    "publisher": "Official Journal of the European Union (EUR-Lex)",
+    "accessed": "2026-12-29",
+    "tier": "official"
+   }
+  ]
+ },
+ "area": {
+  "text": "Class I and II vineyards around Csopak, Paloznak, Lovas, Alsóörs and Felsőörs, on the north shore of Lake Balaton.",
+  "src": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Csopak (PDO-HU-02378, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202604519",
+    "title": "Csopak, single document, OJ C/2026/4519, 21 August 2026",
+    "publisher": "Official Journal of the European Union (EUR-Lex)",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -83,35 +146,32 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Csopak."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Csopak keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Csopak entry names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "hu-balatonfured-csopak",
-   "why": "Overlapping Balatonfüred-Csopak PDO"
+   "why": "A larger area it lies in."
   },
   {
    "id": "hu-fured",
-   "why": "Adjacent north-shore Balaton PDO"
+   "why": "About 9 km to the west, centre to centre on this map."
   },
   {
    "id": "hu-balaton",
-   "why": "Umbrella Lake Balaton designation"
+   "why": "A larger area it lies in."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

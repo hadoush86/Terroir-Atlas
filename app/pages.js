@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['29 December 2026', '10.354', ['106 area guides that said more than their official document supports now show only what that document says. Producers, food, decanting and anything else it does not cover read “Not available”. No guide was added or removed.', 'The 235 American areas shown by origin only no longer list grapes or planting shares from county or state figures.']],
   ['29 December 2026', '10.353', ['Group 154 curated France Pack 53 Pouilly-Loché — sole official premier cru climat (Les Mûres; still dry white only, 100% Chardonnay B; premier cru introduced by arrêté 18 Nov 2024; case fixed les Mûres → Les Mûres; generic premier-cru excluded; parent remains withdrawn per ta-v10-343) (1,743 curated total).']],
   ['29 December 2026', '10.351', ['Group 153 curated France Pack 52 Roussette du Bugey — both official DGCs (Montagnieu, Virieu-le-Grand; still white only, 100% Altesse B, arrêté 1 Sept 2025; 2/2 match; bare montagnieu alias skipped; parent remains withdrawn per ta-v10-343) (1,742 curated total).']],
   ['29 December 2026', '10.350', ['Group 152 curated France Pack 51 Bugey — all 3 official DGCs (Cerdon méthode ancestrale sparkling rosé, Manicle Chardonnay/Pinot Noir, Montagnieu Mondeuse red + sparkling white; arrêté 1 Sept 2025; 3/3 match; bare cerdon/montagnieu aliases skipped) (1,740 curated total).']],

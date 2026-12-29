@@ -1,82 +1,78 @@
 {
  "id": "it-colline-savonesi",
- "kind": "typical",
- "checked": "2026-12-27",
- "wine": "Colline Savonesi (western Ligurian Lumassina, whites & reds)",
- "colour": "Red, white and rosé",
- "grape": "Lumassina, Pigato, Rossese",
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Colline Savonesi",
-   "na": "The checked EU eAmbrosia Colline Savonesi specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "Colline Savonesi (PGI-IT-A0362, EU eAmbrosia register)",
      "publisher": "European Commission, DG AGRI (eAmbrosia)",
-     "accessed": "2026-12-27",
+     "accessed": "2026-12-28",
      "tier": "official"
     }
    ]
   }
  ],
  "taste": {
-  "text": "Light delicate whites (including crisp herbaceous Lumassina), fresh rosés, balanced reds, vinous Novello and golden Bianco Passito.",
-  "general": true,
+  "text": "White: delicate, fresh and balanced. Red: delicate and balanced. Rosé: delicate and fresh. Lumassina: fresh, delicate and herbaceous.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Colline Savonesi (PGI-IT-A0362, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "style": {
-  "text": "Savona provincial Ligurian IGT spanning crisp Lumassina, still and frizzante whites, reds and passito.",
+  "text": "Still and lightly sparkling white, sweet white from dried grapes, red, new red (Novello) and rosé wines, and Lumassina.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Colline Savonesi (PGI-IT-A0362, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "grapes": {
-  "text": "Lumassina, Pigato, Vermentino, Rossese and other authorised Ligurian varieties.",
+  "text": "The EU document names these main grapes: Lumassina and Alicante.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Colline Savonesi (PGI-IT-A0362, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "levels": {
-  "text": "Colline Savonesi IGT (EU PGI-IT-A0362): Bianco, Frizzante, Bianco Passito, Rosso, Rosato and Novello (min. 10% vol).",
+  "text": "Colline Savonesi is a Protected Geographical Indication (PGI), EU file PGI-IT-A0362, protected since 19 February 1999.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Colline Savonesi (PGI-IT-A0362, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Coastal hills and valleys of Savona Province, western Liguria.",
+  "text": "The hill area of the province of Savona, Liguria.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Colline Savonesi (PGI-IT-A0362, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
@@ -108,36 +104,32 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Colline Savonesi wines."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Colline Savonesi keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Colline Savonesi specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "it-riviera-ligure-di-ponente",
-   "why": "Overlapping western Ligurian coastal DOC"
+   "why": "About 16 km to the south-west, centre to centre on this map."
   },
   {
    "id": "it-rossese-di-dolceacqua",
-   "why": "Far-western Ligurian red-wine DOC"
+   "why": "About 61 km to the south-west, centre to centre on this map."
   },
   {
    "id": "it-val-polcevera",
-   "why": "Eastern neighbouring Genoa-area DOC"
+   "why": "About 54 km to the north-east, centre to centre on this map."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

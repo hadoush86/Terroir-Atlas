@@ -13,18 +13,8 @@
   "register_id": "PDO-IT-A0277",
   "status": "registered",
   "year_created": {
-   "value": 1986,
-   "unit": "year",
-   "sources": [
-    {
-     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
-     "title": "Disciplinare di produzione: Aglianico del Taburno DOCG (DM 21.09.2011; già DOC DPR 29.10.1986) (in Italian)",
-     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
-     "accessed": "2026-12-27",
-     "tier": "official"
-    }
-   ],
-   "note": "Initially recognised as DOC by DPR 29 October 1986; elevated to DOCG by DM 21 September 2011 (MASAF disciplinare)"
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -198,35 +188,29 @@
   }
  },
  "gaps": {
-  "items": [],
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
+   }
+  ],
   "checks": [],
   "checked": "2026-12-15"
  },
  "history": {
-  "text": "Aglianico del Taburno grows on the south- and south-east-facing calcareous-marl and volcanic-ash slopes of the Monte Taburno massif in the province of Benevento (Campania). Originally recognised as a DOC in 1986, it was promoted to DOCG status in 2011 for structured Aglianico reds, Riserva and rosés.",
+  "text": "The EU register lists Aglianico del Taburno as a Protected Designation of Origin (PDO) for wine, with protection dated 15 November 1996.",
   "key_dates": [
    {
-    "year": 1986,
-    "event": "Recognised as Taburno / Aglianico del Taburno DOC (DPR 29 October 1986)"
-   },
-   {
-    "year": 2011,
-    "event": "Elevated to Aglianico del Taburno DOCG (DM 21 September 2011)"
+    "year": 1996,
+    "event": "Date of protection in the EU register: 15 November 1996 (PDO-IT-A0277)"
    }
   ],
   "sources": [
    {
-    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
-    "title": "Disciplinare di produzione: Aglianico del Taburno DOCG (DM 21.09.2011; già DOC DPR 29.10.1986) (in Italian)",
-    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Aglianico del Taburno (PDO-IT-A0277, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]

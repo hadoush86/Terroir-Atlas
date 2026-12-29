@@ -1,17 +1,11 @@
 {
  "id": "fr-haute-marne",
- "kind": "typical",
- "checked": "2026-12-16",
- "beginner": {
-  "taste": "Cool-climate northeastern whites, light reds, crisp rosés and sparkling wines.",
-  "style": "Departmental Haute-Marne IGP covering still and quality sparkling wines.",
-  "grape": "Pinot Noir, Chardonnay, Auxerrois",
-  "food": "River fish, roast poultry, soft cheese"
- },
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Haute-Marne",
-   "na": "The checked EU eAmbrosia Haute-Marne specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -24,8 +18,7 @@
   }
  ],
  "taste": {
-  "text": "Brisk cool-climate northeastern French whites, fresh rosés, light reds and quality sparkling wines.",
-  "general": true,
+  "text": "Reds: sour cherry and light spice, with firm, silky tannins. Rosés: fresh fruit. The document gives only a pale gold colour for the whites.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -37,7 +30,7 @@
   ]
  },
  "style": {
-  "text": "Departmental Haute-Marne IGP covering still red, rosé and white wines plus quality sparkling wines.",
+  "text": "Still and quality sparkling red, rosé and white wines.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -49,7 +42,7 @@
   ]
  },
  "grapes": {
-  "text": "18 listed cool-climate varieties plus Gamaret, with the early-ripening Pinot family noted for local conditions.",
+  "text": "The EU document lists the grapes allowed; the full list is on this page.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -61,7 +54,7 @@
   ]
  },
  "levels": {
-  "text": "Haute-Marne IGP (EU PGI-FR-A1150): rouge, rosé, blanc and mousseux de qualité.",
+  "text": "Haute-Marne is a Protected Geographical Indication (PGI), EU file PGI-FR-A1150, protected since 16 April 2004.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -73,7 +66,7 @@
   ]
  },
  "area": {
-  "text": "Haute-Marne department in southern Grand Est, northeastern France.",
+  "text": "The whole department of Haute-Marne. Sparkling wine cannot be made in a listed set of communes.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -111,36 +104,32 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Haute-Marne."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Haute-Marne keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Haute-Marne specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "fr-coteaux-de-coiffy",
-   "why": "Overlapping southern Haute-Marne IGP"
+   "why": "Less than 5 km away, centre to centre on this map."
   },
   {
    "id": "fr-champagne",
-   "why": "Neighbouring northeastern sparkling AOC"
+   "why": "About 54 km to the west, centre to centre on this map."
   },
   {
    "id": "fr-chablis",
-   "why": "Neighbouring northern Burgundy white AOC"
+   "why": "About 111 km to the west, centre to centre on this map."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

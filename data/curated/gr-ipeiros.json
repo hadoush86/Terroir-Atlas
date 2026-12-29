@@ -1,17 +1,11 @@
 {
  "id": "gr-ipeiros",
- "kind": "typical",
- "checked": "2026-12-16",
- "beginner": {
-  "taste": "Crisp mountain whites, sparkling and semi-sparkling wines, dry reds and fresh rosés.",
-  "style": "Regional northwestern Greek PGI covering still, sparkling and semi-sparkling wines.",
-  "grape": "Xinomavro, Cabernet Sauvignon, Debina",
-  "food": "Grilled trout, roast lamb, smoked cheese"
- },
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Ήπειρος (Ipeiros)",
-   "na": "The checked EU eAmbrosia Ipeiros specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -24,8 +18,7 @@
   }
  ],
  "taste": {
-  "text": "Highland Epirus dry-to-sweet whites, dry reds, dry and semi-dry rosés, sparkling whites and semi-sparkling wines.",
-  "general": true,
+  "text": "Dry whites: intense aromas typical of their grapes, full, balanced, fine and long. Dry reds: strong spice such as black pepper, fig and dried fruit, fairly high acidity, well-built tannins. Dry rosés: red forest fruit, strawberry and wild cherry, cool acidity.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -37,7 +30,7 @@
   ]
  },
  "style": {
-  "text": "Regional Epirus PGI covering still whites, dry reds, rosés, sparkling whites and semi-sparkling wines.",
+  "text": "Dry to sweet white, dry red, dry and medium dry rosé, sparkling white, and semi-sparkling white and rosé.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -49,7 +42,7 @@
   ]
  },
  "grapes": {
-  "text": "Main varieties: Cabernet Sauvignon and Xinomavro alongside local highland Epirus varieties.",
+  "text": "The EU document lists the permitted grape varieties and names none as the main one; the list is on this page.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -61,7 +54,7 @@
   ]
  },
  "levels": {
-  "text": "Ipeiros / Epirus PGI (EU PGI-GR-A1604): still, sparkling white and semi-sparkling wines.",
+  "text": "Ipeiros is a Protected Geographical Indication (PGI), EU file PGI-GR-A1604, protected since 16 April 2004.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -73,7 +66,7 @@
   ]
  },
  "area": {
-  "text": "Epirus region along the Pindus mountains and Ionian coast, northwestern Greece.",
+  "text": "The parts of Epirus where PGI and PDO wines are already recognised.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -111,36 +104,32 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Ipeiros."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Ipeiros keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Ipeiros specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "gr-zitsa",
-   "why": "Overlapping Debina PDO"
+   "why": "About 11 km to the north, centre to centre on this map."
   },
   {
    "id": "gr-ioannina",
-   "why": "Overlapping Ioannina basin PGI"
+   "why": "About 22 km to the north-east, centre to centre on this map."
   },
   {
    "id": "gr-metsovo",
-   "why": "Overlapping high-altitude Pindus PGI"
+   "why": "About 44 km to the east, centre to centre on this map."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

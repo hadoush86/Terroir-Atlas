@@ -1,17 +1,11 @@
 {
  "id": "gr-grevena",
- "kind": "typical",
- "checked": "2026-12-16",
- "beginner": {
-  "taste": "Cool mountain Western Macedonia reds and rosés from dry to semi-sweet.",
-  "style": "Highland Grevena PGI strictly for red and rosé wines.",
-  "grape": "Xinomavro, Cabernet Sauvignon, Roditis",
-  "food": "Wild mushrooms, roast lamb, aged cheese"
- },
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Γρεβενά (Grevena)",
-   "na": "The checked EU eAmbrosia Grevena specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -24,8 +18,7 @@
   }
  ],
  "taste": {
-  "text": "Mountain-grown northwestern Greek dry, semi-dry and semi-sweet red and rosé wines.",
-  "general": true,
+  "text": "Dry reds: small red fruit, spice, pepper and smoke, velvety and long. Dry rosés: flowers and small red fruit, long.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -37,7 +30,7 @@
   ]
  },
  "style": {
-  "text": "Mountainous Western Macedonia PGI covering only red and rosé wines (dry, semi-dry and semi-sweet).",
+  "text": "Dry, medium dry and medium sweet red and rosé wines. No white.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -49,7 +42,7 @@
   ]
  },
  "grapes": {
-  "text": "Main varieties: Cabernet Sauvignon, Xinomavro and Roditis alongside Merlot and other permitted grapes.",
+  "text": "The EU document lists the permitted grape varieties and names none as the main one; the list is on this page.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -61,7 +54,7 @@
   ]
  },
  "levels": {
-  "text": "Grevena PGI (EU PGI-GR-A1051): dry, semi-dry and semi-sweet red and rosé only.",
+  "text": "Grevena is a Protected Geographical Indication (PGI), EU file PGI-GR-A1051, protected since 1 August 2009.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -73,7 +66,7 @@
   ]
  },
  "area": {
-  "text": "Grevena highland regional unit in Western Macedonia, northwestern Greece.",
+  "text": "The communities of Trikomo and Kosmati and the wider area of the prefecture of Grevena.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -111,35 +104,32 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Grevena."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Grevena keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Grevena specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "poultry",
-  "meat",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "gr-kozani",
-   "why": "Northeastern neighbouring Western Macedonia PGI"
+   "why": "About 36 km to the north-east, centre to centre on this map."
   },
   {
    "id": "gr-siatista",
-   "why": "Northern neighbouring highland PGI"
+   "why": "About 27 km to the north, centre to centre on this map."
   },
   {
    "id": "gr-metsovo",
-   "why": "Western Pindus mountain PGI"
+   "why": "About 36 km to the south-west, centre to centre on this map."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

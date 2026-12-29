@@ -1,17 +1,11 @@
 {
  "id": "gr-tegea",
- "kind": "typical",
- "checked": "2026-12-16",
- "beginner": {
-  "taste": "Arcadian highland dry red with vanilla and ripe forest-fruit aromas.",
-  "style": "Central Peloponnese PGI in Arcadia dedicated strictly to dry red wine.",
-  "grape": "Cabernet Sauvignon",
-  "food": "Roast lamb, grilled beef, aged graviera"
- },
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Τεγέα (Tegea)",
-   "na": "The checked EU eAmbrosia Tegea specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -24,8 +18,7 @@
   }
  ],
  "taste": {
-  "text": "Highland Arcadia dry red marked by vanilla and ripe forest-fruit aromas.",
-  "general": true,
+  "text": "Vanilla and ripe forest fruit, velvety, with clear tannins.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -37,7 +30,7 @@
   ]
  },
  "style": {
-  "text": "Arcadia highland PGI dedicated exclusively to dry red wine.",
+  "text": "Dry red wine only.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -49,7 +42,7 @@
   ]
  },
  "grapes": {
-  "text": "Main variety: Cabernet Sauvignon; Cabernet Franc and Merlot are also permitted with no fixed share rule.",
+  "text": "The EU document lists the permitted grape varieties and names none as the main one; the list is on this page.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -61,7 +54,7 @@
   ]
  },
  "levels": {
-  "text": "Tegea PGI (EU PGI-GR-A0123): dry red wine only.",
+  "text": "Tegea is a Protected Geographical Indication (PGI), EU file PGI-GR-A0123, protected since 16 April 2004.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -73,7 +66,7 @@
   ]
  },
  "area": {
-  "text": "Tegea plateau near Tripoli in Arcadia, central Peloponnese, bordered by Mantineia and Mounts Parthenio and Parnon.",
+  "text": "Named villages of the wider Tegea area in Arkadia, such as Magoula, Rizes, Garea, Stadio, Episkopi, Alea and Kerasitsa.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -111,34 +104,32 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Tegea."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Tegea keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Tegea specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "meat",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "gr-mantineia",
-   "why": "Adjacent Arcadia Moschofilero PDO"
+   "why": "About 15 km to the north, centre to centre on this map."
   },
   {
    "id": "gr-arkadia",
-   "why": "Overlapping Arcadia prefecture PGI"
+   "why": "Less than 5 km away, centre to centre on this map."
   },
   {
    "id": "gr-peloponnisos",
-   "why": "Overlapping regional Peloponnese PGI"
+   "why": "About 24 km to the south-west, centre to centre on this map."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

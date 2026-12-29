@@ -6,6 +6,7 @@ PDO/PGI regions (Spain 10, France 15). Safe to run again.
 import json
 from pathlib import Path
 import batch11_spain_italy as b11
+import doc_only
 
 ROOT = Path(__file__).resolve().parents[2]
 ACC = '2026-12-28'
@@ -288,6 +289,7 @@ def apply(rid, x):
         if isinstance(d.get('gaps'), dict) and isinstance(d['gaps'].get('items'), list):
             d['gaps']['items'] = [g for g in d['gaps']['items'] if g.get('what') != 'Year the name was first recognised']
     d['completeness']['missing'] = [m for m in d['completeness']['missing'] if m in ('boundary', 'hierarchy')] + ['sommelier layer', 'soil units from an official soil map']
+    doc_only.history(rid, d)
     (ROOT / p).write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n', 'utf8')
 
 

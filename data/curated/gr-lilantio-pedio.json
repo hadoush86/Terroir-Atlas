@@ -1,17 +1,11 @@
 {
  "id": "gr-lilantio-pedio",
- "kind": "typical",
- "checked": "2026-12-16",
- "beginner": {
-  "taste": "Central Evia whites, reds and rosés spanning dry to sweet styles.",
-  "style": "Lilantio Plain PGI in central Evia for dry-to-sweet still wines.",
-  "grape": "Assyrtiko, Savatiano, Agiorgitiko",
-  "food": "Grilled fish, roast chicken, feta"
- },
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Ληλάντιο Πεδίο (Lilantio Pedio)",
-   "na": "The checked EU eAmbrosia Lilantio Pedio specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -24,8 +18,7 @@
   }
  ],
  "taste": {
-  "text": "Central Evia white, red and rosé wines from dry to sweet.",
-  "general": true,
+  "text": "Dry whites: fruit and citrus, mineral with age, full, with lemony acidity. Dry reds: black fruit, spice and pepper, full, with ripe tannins. Dry rosés: strawberry, pomegranate and cherry, fresh.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -37,7 +30,7 @@
   ]
  },
  "style": {
-  "text": "Lilantio Plain PGI in central Evia covering dry-to-sweet white, red and rosé wines.",
+  "text": "Dry, medium dry, medium sweet and sweet white, red and rosé wines.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -49,7 +42,7 @@
   ]
  },
  "grapes": {
-  "text": "Main varieties: Assyrtiko, Cabernet Sauvignon, Agiorgitiko, Roditis and Savatiano alongside other permitted grapes.",
+  "text": "The EU document lists the permitted grape varieties and names none as the main one; the list is on this page.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -61,7 +54,7 @@
   ]
  },
  "levels": {
-  "text": "Lilantio Pedio / Lilantio Plain PGI (EU PGI-GR-A0131): dry-to-sweet white, red and rosé.",
+  "text": "Lilantio Pedio is a Protected Geographical Indication (PGI), EU file PGI-GR-A0131, protected since 1 August 2009.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -73,7 +66,7 @@
   ]
  },
  "area": {
-  "text": "Lilantio Plain east of Chalkida on central Evia island, Central Greece.",
+  "text": "Afrati, Vasiliko, Mytikas and Fylla in the municipality of Lilantio, and the Dokos area of Chalkida, on Evvoia, above 10 m.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -111,36 +104,41 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Lilantio Pedio."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Lilantio Pedio keep."
+  "text": "The EU document says the tannins of the reds point to long ageing. It gives no number of years.",
+  "src": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Ληλάντιο Πεδίο / Lilantio Pedio (PGI-GR-A0131, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Lilantio Pedio specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "gr-evvoia",
-   "why": "Overlapping island-wide Evia PGI"
+   "why": "About 23 km to the east, centre to centre on this map."
   },
   {
    "id": "gr-karystos",
-   "why": "Southern Evia PGI"
+   "why": "About 80 km to the south-east, centre to centre on this map."
   },
   {
    "id": "gr-ritsona",
-   "why": "Mainland neighbouring Boeotia PGI"
+   "why": "About 13 km to the west, centre to centre on this map."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

@@ -1,82 +1,78 @@
 {
  "id": "fr-la-romanee",
- "kind": "typical",
- "checked": "2026-12-27",
- "wine": "La Romanée Grand Cru (Vosne-Romanée monopole Pinot Noir)",
- "colour": "Red",
- "grape": "Pinot Noir",
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "La Romanée",
-   "na": "The checked EU eAmbrosia La Romanée specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "La Romanée (PDO-FR-A0314, EU eAmbrosia register)",
      "publisher": "European Commission, DG AGRI (eAmbrosia)",
-     "accessed": "2026-12-27",
+     "accessed": "2026-12-28",
      "tier": "official"
     }
    ]
   }
  ],
  "taste": {
-  "text": "Vibrant, aromatic Pinot Noir marked by bright red berry, rose petal and taut shallow-limestone poise.",
-  "general": true,
+  "text": "Powerful and charming, solid, firm and very harmonious: ripe or candied red and black fruit, musk, leather and forest earth, with a very long finish.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "La Romanée (PDO-FR-A0314, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "style": {
-  "text": "Small monopole dry red Grand Cru AOC directly upslope of Romanée-Conti.",
+  "text": "Dry, still red wine only.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "La Romanée (PDO-FR-A0314, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "grapes": {
-  "text": "Pinot Noir (main grape under Burgundy Grand Cru rules).",
+  "text": "Pinot Noir is the main grape. Chardonnay, Pinot Blanc and Pinot Gris are accessory grapes.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "La Romanée (PDO-FR-A0314, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "levels": {
-  "text": "La Romanée Grand Cru AOC (recognised 11 September 1936; EU PDO-FR-A0314): dry red wine.",
+  "text": "La Romanée is a Protected Designation of Origin (PDO), EU file PDO-FR-A0314, protected since 18 September 1973. Vines are planted at 9,000 a hectare or more.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "La Romanée (PDO-FR-A0314, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Shallow limestone slope immediately west of Romanée-Conti in Vosne-Romanée, Burgundy.",
+  "text": "The commune of Vosne-Romanée, Côte-d'Or. The vineyard is about 0.85 ha.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "La Romanée (PDO-FR-A0314, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
@@ -108,35 +104,41 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for La Romanée Grand Cru."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from La Romanée keep."
+  "text": "The EU document says the wine can keep for several decades, which often brings it to its best.",
+  "src": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "La Romanée (PDO-FR-A0314, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia La Romanée specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "poultry",
-  "meat",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "fr-romanee-conti",
-   "why": "Adjoining monopole Grand Cru directly downslope"
+   "why": "Less than 5 km away, centre to centre on this map."
   },
   {
    "id": "fr-richebourg",
-   "why": "Neighbouring Grand Cru immediately north"
+   "why": "Less than 5 km away, centre to centre on this map."
   },
   {
    "id": "fr-vosne-romanee",
-   "why": "Surrounding Côte de Nuits village appellation"
+   "why": "A larger area it lies in."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking of La Romanée estates exists. Any names under “Producers to know” are unranked."
- }
+ ]
 }

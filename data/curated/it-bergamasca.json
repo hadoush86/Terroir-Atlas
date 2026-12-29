@@ -1,82 +1,78 @@
 {
  "id": "it-bergamasca",
- "kind": "typical",
- "checked": "2026-12-27",
- "wine": "Bergamasca (Lombard Alpine-foothill whites, reds & rosés)",
- "colour": "Red, white and rosé",
- "grape": "Schiava, Merlot, Chardonnay",
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Bergamasca",
-   "na": "The checked EU eAmbrosia Bergamasca specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "Bergamasca (PGI-IT-A1369, EU eAmbrosia register)",
      "publisher": "European Commission, DG AGRI (eAmbrosia)",
-     "accessed": "2026-12-27",
+     "accessed": "2026-12-28",
      "tier": "official"
     }
    ]
   }
  ],
  "taste": {
-  "text": "Dry, savoury, fruity-floral whites, broad harmonious dry reds and cherry-pink rosés (Schiava showing a light almond-bitter finish).",
-  "general": true,
+  "text": "White: intense, fruity, floral, dry and savoury. Red: a wide, intense nose, dry and harmonious. Rosé: delicate, fruity and dry. Novello: fruity and fresh.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Bergamasca (PGI-IT-A1369, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "style": {
-  "text": "Lombard provincial IGT across Bergamo covering dry whites, reds, rosés and novello.",
+  "text": "White, red, new (Novello) and rosé wines.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Bergamasca (PGI-IT-A1369, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "grapes": {
-  "text": "Schiava and other authorised red and white varieties of Bergamo Province.",
+  "text": "The EU document lists several dozen grapes and marks most of them as main varieties; it singles none out.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Bergamasca (PGI-IT-A1369, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "levels": {
-  "text": "Bergamasca IGT (EU PGI-IT-A1369): Bianco, Rosso, Rosato (incl. Schiava) and Novello (min. 11% vol).",
+  "text": "Bergamasca is a Protected Geographical Indication (PGI), EU file PGI-IT-A1369, protected since 19 February 1999.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Bergamasca (PGI-IT-A1369, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Foothills and plains of Bergamo Province, central Lombardy, northern Italy.",
+  "text": "Foothill land in the province of Bergamo, between the rivers Adda and Oglio and Lake Iseo, and north of the Milan to Venice motorway.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Bergamasca (PGI-IT-A1369, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
@@ -108,36 +104,32 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Bergamasca wines."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Bergamasca keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Bergamasca specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "poultry",
-  "meat",
-  "seafood",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "it-valcalepio",
-   "why": "Overlapping Bergamo hillside DOC"
+   "why": "About 18 km to the east, centre to centre on this map."
   },
   {
    "id": "it-franciacorta",
-   "why": "Adjacent Brescia traditional-method sparkling DOCG"
+   "why": "About 32 km to the east, centre to centre on this map."
   },
   {
    "id": "it-valtellina-superiore",
-   "why": "Northern Lombard Alpine Nebbiolo DOCG"
+   "why": "About 60 km to the north-east, centre to centre on this map."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

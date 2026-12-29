@@ -1,82 +1,78 @@
 {
  "id": "it-val-di-neto",
- "kind": "typical",
- "checked": "2026-12-27",
- "wine": "Val di Neto (Ionian Calabrian still, novello and passito IGT)",
- "colour": "White, red, rosé and sweet",
- "grape": "Gaglioppo, Greco Bianco, Magliocco",
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Val di Neto",
-   "na": "The checked EU eAmbrosia Val di Neto specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "Val di Neto (PGI-IT-A0655, EU eAmbrosia register)",
      "publisher": "European Commission, DG AGRI (eAmbrosia)",
-     "accessed": "2026-12-27",
+     "accessed": "2026-12-28",
      "tier": "official"
     }
    ]
   }
  ],
  "taste": {
-  "text": "Warm Mediterranean dry whites and rosés, savoury ruby reds, fruity novello and sweet white or red passito wines.",
-  "general": true,
+  "text": "White: fresh and harmonious. Red: winy and harmonious. Rosé: fine and pleasant. Dried-grape wines: sweet; delicate as white, warm as red.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Val di Neto (PGI-IT-A0655, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "style": {
-  "text": "Crotone-province Calabrian IGT spanning still, novello, passito and single-variety wines.",
+  "text": "White, red, new red (Novello) and rosé wines, and sweet white and red wines from dried grapes.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Val di Neto (PGI-IT-A0655, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "grapes": {
-  "text": "Varieties authorised in Calabria, with single-variety wines requiring at least 85% of the named grape.",
+  "text": "The EU document marks nearly all the grapes it lists as main varieties and singles none out; the list is on this page.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Val di Neto (PGI-IT-A0655, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "levels": {
-  "text": "Val di Neto IGT (EU PGI-IT-A0655): Bianco, Rosso, Rosato, Novello, Passito and varietals.",
+  "text": "Val di Neto is a Protected Geographical Indication (PGI), EU file PGI-IT-A0655, protected since 19 February 1999.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Val di Neto (PGI-IT-A0655, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Neto river valley and Ionian coastal hills in Crotone Province, eastern Calabria.",
+  "text": "Listed communes of the province of Crotone.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Val di Neto (PGI-IT-A0655, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
@@ -108,36 +104,32 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Val di Neto."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Val di Neto keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Val di Neto specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "it-ciro",
-   "why": "Adjacent northern Crotone Ionian Gaglioppo DOC"
+   "why": "About 23 km to the north-east, centre to centre on this map."
   },
   {
    "id": "it-melissa",
-   "why": "Nearby Crotone hills red and white DOC"
+   "why": "About 6 km to the east, centre to centre on this map."
   },
   {
    "id": "it-calabria",
-   "why": "Region-wide Calabria IGT"
+   "why": "About 32 km to the south-west, centre to centre on this map."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

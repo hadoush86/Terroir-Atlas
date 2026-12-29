@@ -1,18 +1,15 @@
 {
  "id": "cy-lefkosia",
- "kind": "typical",
- "checked": "2026-12-28",
- "wine": "Lefkosia (central Cypriot Nicosia-district white, rosé and red PGI)",
- "colour": "White, red and rosé",
- "grape": "Maratheftiko, Lefkada, Sauvignon Blanc",
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Lefkosia",
-   "na": "The checked EU eAmbrosia Lefkosia specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "Λευκωσία (PGI-CY-A1621, EU eAmbrosia register)",
+     "title": "Λευκωσία / Lefkosia (PGI-CY-A1621, EU eAmbrosia register)",
      "publisher": "European Commission, DG AGRI (eAmbrosia)",
      "accessed": "2026-12-28",
      "tier": "official"
@@ -21,12 +18,11 @@
   }
  ],
  "taste": {
-  "text": "Dry Mediterranean whites, crisp rosés and structured Troodos-foothill reds from local and international varieties.",
-  "general": true,
+  "text": "Reds: a clean aroma, good structure and soft tannins.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "Λευκωσία (PGI-CY-A1621, EU eAmbrosia register)",
+    "title": "Λευκωσία / Lefkosia (PGI-CY-A1621, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -34,11 +30,11 @@
   ]
  },
  "style": {
-  "text": "Central Cypriot district PGI covering still white, rosé and red wines.",
+  "text": "Red, white and rosé wines. The document describes the taste of the reds only.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "Λευκωσία (PGI-CY-A1621, EU eAmbrosia register)",
+    "title": "Λευκωσία / Lefkosia (PGI-CY-A1621, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -46,11 +42,11 @@
   ]
  },
  "grapes": {
-  "text": "Maratheftiko, Lefkada, Ofthalmo, Sauvignon Blanc, Sémillon, Chardonnay, Merlot and Mataro.",
+  "text": "The EU document marks nearly all the grapes it lists as main varieties and singles none out; the list is on this page.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "Λευκωσία (PGI-CY-A1621, EU eAmbrosia register)",
+    "title": "Λευκωσία / Lefkosia (PGI-CY-A1621, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -58,11 +54,11 @@
   ]
  },
  "levels": {
-  "text": "Lefkosia PGI (EU PGI-CY-A1621): white, rosé and red wines.",
+  "text": "Lefkosia is a Protected Geographical Indication (PGI), EU file PGI-CY-A1621, protected since 26 January 2006.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "Λευκωσία (PGI-CY-A1621, EU eAmbrosia register)",
+    "title": "Λευκωσία / Lefkosia (PGI-CY-A1621, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -70,11 +66,11 @@
   ]
  },
  "area": {
-  "text": "Nicosia district across central Cyprus and the northern Troodos slopes.",
+  "text": "The administrative district of Nicosia (Lefkosia).",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "Λευκωσία (PGI-CY-A1621, EU eAmbrosia register)",
+    "title": "Λευκωσία / Lefkosia (PGI-CY-A1621, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -108,36 +104,32 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Lefkosia."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Lefkosia keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Lefkosia specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "cy-pitsilia",
-   "why": "High-altitude Troodos PDO straddling Nicosia and Limassol"
+   "why": "About 24 km to the south-west, centre to centre on this map."
   },
   {
    "id": "cy-larnaka",
-   "why": "Adjacent southeastern Larnaca district PGI"
+   "why": "About 42 km to the south-east, centre to centre on this map."
   },
   {
    "id": "cy-lemesos",
-   "why": "Adjacent southern Limassol district PGI"
+   "why": "About 52 km to the south, centre to centre on this map."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }

@@ -1,82 +1,78 @@
 {
  "id": "it-ortona",
- "kind": "typical",
- "checked": "2026-12-27",
- "wine": "Ortona (coastal Abruzzo Montepulciano red and Trebbiano white)",
- "colour": "Red and white",
- "grape": "Montepulciano, Trebbiano Abruzzese, Trebbiano Toscano",
+ "kind": "legal",
+ "checked": "2026-12-29",
  "say": [
   {
    "text": "Ortona",
-   "na": "The checked EU eAmbrosia Ortona specification gives no pronunciation guide.",
+   "na": "Not available: the EU document gives no pronunciation.",
    "src": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "Ortona (PDO-IT-A1184, EU eAmbrosia register)",
      "publisher": "European Commission, DG AGRI (eAmbrosia)",
-     "accessed": "2026-12-27",
+     "accessed": "2026-12-28",
      "tier": "official"
     }
    ]
   }
  ],
  "taste": {
-  "text": "Vinous, slightly spicy, dry full-bodied ruby Montepulciano red alongside a delicately fruity, dry, velvety, savoury Trebbiano white.",
-  "general": true,
+  "text": "White: delicately fruity, dry, velvety and savoury. Red: winy and lightly spicy, dry and full-bodied.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Ortona (PDO-IT-A1184, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "style": {
-  "text": "Coastal Chieti-province Abruzzo DOC pairing 95%-Montepulciano red with Trebbiano white.",
+  "text": "White and red wines.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Ortona (PDO-IT-A1184, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "grapes": {
-  "text": "Montepulciano (min. 95% Rosso); Trebbiano Abruzzese and/or Trebbiano Toscano (min. 70% Bianco).",
+  "text": "The EU document names these main grapes: Montepulciano, Trebbiano Toscano and Trebbiano Abruzzese.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Ortona (PDO-IT-A1184, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "levels": {
-  "text": "Ortona DOC (EU PDO-IT-A1184): Rosso and Bianco.",
+  "text": "Ortona is a Protected Designation of Origin (PDO), EU file PDO-IT-A1184, protected since 21 December 2011.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Ortona (PDO-IT-A1184, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Coastal hills around Ortona in Chieti Province, Abruzzo.",
+  "text": "The whole commune of Ortona, province of Chieti.",
   "src": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
     "title": "Ortona (PDO-IT-A1184, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-27",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
@@ -108,35 +104,32 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Ortona."
+  "na": "Not available: the EU document gives no decanting advice."
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Ortona keep."
+  "na": "Not available: the EU document does not say how long the wines keep."
  },
  "food": {
-  "na": "Not available: the checked EU eAmbrosia Ortona specification names no specific dish pairings."
+  "na": "Not available: the EU document names no dishes."
  },
- "foods": [
-  "seafood",
-  "meat",
-  "cheese"
- ],
+ "foods": [],
+ "producers": {
+  "tiers": [],
+  "note": "Not available: the EU document names no producers and gives no ranking."
+ },
+ "doc_only": true,
  "try": [
   {
    "id": "it-montepulciano-d-abruzzo",
-   "why": "Region-wide Abruzzo Montepulciano DOC"
+   "why": "About 21 km to the west, centre to centre on this map."
   },
   {
    "id": "it-trebbiano-d-abruzzo",
-   "why": "Region-wide Abruzzo Trebbiano white DOC"
+   "why": "About 21 km to the west, centre to centre on this map."
   },
   {
    "id": "it-abruzzo",
-   "why": "Region-wide multi-style Abruzzo DOC"
+   "why": "A larger area it lies in."
   }
- ],
- "producers": {
-  "tiers": [],
-  "note": "Tiers not given: no official ranking exists, and no verified producer list is loaded yet."
- }
+ ]
 }
