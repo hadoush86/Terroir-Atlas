@@ -33107,6 +33107,9 @@ if __name__ == '__main__':
     withdrawn = [i for ids in json.loads((ROOT / 'pipeline/config/withdrawn_guides.json').read_text())['ids'].values() for i in ids]
     for rid in withdrawn:
         del C[rid]
+    import us_origin  # 235 American guides show origin only, no taste, grape or quality claim
+    for rid in us_origin.IDS:
+        us_origin.guide(rid, C[rid])
     for rid, c in C.items():
         no_price(c, rid)
     pages = {}  # everything is checked before the first file is written

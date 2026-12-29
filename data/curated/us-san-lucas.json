@@ -2,9 +2,6 @@
  "id": "us-san-lucas",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "San Lucas (southern Salinas Valley Cabernet Sauvignon, Merlot, Chardonnay and Sauvignon Blanc)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Merlot, Chardonnay",
  "say": [
   {
    "text": "San Lucas",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Ripe, balanced Cabernet Sauvignon and Merlot alongside fresh Chardonnay and Sauvignon Blanc from sunny southern Salinas Valley river terraces with cool nights.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.56",
-    "title": "27 CFR § 9.56 San Lucas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Warm southern Salinas Valley sub-AVA of Monterey County.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.56",
-    "title": "27 CFR § 9.56 San Lucas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Merlot, Chardonnay, Sauvignon Blanc and Syrah.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.56",
-    "title": "27 CFR § 9.56 San Lucas",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "San Lucas AVA (27 CFR § 9.56, effective 2 March 1987): nested within Monterey and Central Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "San Lucas AVA (27 CFR § 9.56, effective 2 March 1987): within the Central Coast and Monterey AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.56",
@@ -94,6 +47,13 @@
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -106,6 +66,13 @@
     "title": "27 CFR § 9.56 San Lucas",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.56 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-monterey",
-   "why": "Parent Monterey appellation"
-  },
-  {
-   "id": "us-san-bernabe",
-   "why": "Adjacent Salinas Valley sub-AVA immediately northwest"
-  },
-  {
-   "id": "us-hames-valley",
-   "why": "Warmer southern Monterey sub-AVA immediately south"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of San Lucas estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-monterey",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-san-bernabe",
+   "why": "About 14 km to the north-west, centre to centre; also inside the Monterey AVA."
+  },
+  {
+   "id": "us-hames-valley",
+   "why": "About 20 km to the south, centre to centre; also inside the Monterey AVA."
+  }
+ ]
 }

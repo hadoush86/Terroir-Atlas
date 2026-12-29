@@ -2,9 +2,6 @@
  "id": "us-dunnigan-hills",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Dunnigan Hills (Yolo County hillside Syrah, Viognier, Cabernet Sauvignon and Chardonnay)",
- "colour": "Red and white",
- "grape": "Syrah, Viognier, Cabernet Sauvignon",
  "say": [
   {
    "text": "Dunnigan Hills",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Ripe, spice-edged Syrah and Cabernet Sauvignon alongside aromatic Viognier and crisp Chardonnay cooled by evening Coast Range breezes.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.145",
-    "title": "27 CFR § 9.145 Dunnigan Hills",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Warm Sacramento Valley margin dry reds and whites on low, well-drained rolling hills.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.145",
-    "title": "27 CFR § 9.145 Dunnigan Hills",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Syrah, Viognier, Cabernet Sauvignon, Chardonnay and Tempranillo.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.145",
-    "title": "27 CFR § 9.145 Dunnigan Hills",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Dunnigan Hills AVA (27 CFR § 9.145, effective 14 June 1993): standalone northern Yolo County rolling-hills AVA; ≥85% grapes grown in the AVA.",
+  "text": "Dunnigan Hills AVA (27 CFR § 9.145, effective 14 June 1993): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.145",
@@ -94,6 +47,13 @@
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -106,6 +66,13 @@
     "title": "27 CFR § 9.145 Dunnigan Hills",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.145 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-capay-valley",
-   "why": "Adjacent Yolo County inland-valley AVA immediately west"
-  },
-  {
-   "id": "us-clarksburg",
-   "why": "Delta-cooled Sacramento River AVA to the southeast"
-  },
-  {
-   "id": "us-lodi",
-   "why": "San Joaquin Delta appellation to the southeast"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Dunnigan Hills estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-capay-valley",
+   "why": "About 20 km to the west, centre to centre."
+  },
+  {
+   "id": "us-clarksburg",
+   "why": "About 65 km to the south-east, centre to centre."
+  },
+  {
+   "id": "us-lodi",
+   "why": "About 90 km to the south-east, centre to centre."
+  }
+ ]
 }

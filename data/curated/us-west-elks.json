@@ -2,9 +2,6 @@
  "id": "us-west-elks",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "West Elks (high-altitude Colorado Pinot Noir, Riesling, Gewürztraminer and Chardonnay)",
- "colour": "White and red",
- "grape": "Pinot Noir, Riesling, Gewürztraminer",
  "say": [
   {
    "text": "West Elks",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp, intensely aromatic Riesling, Gewürztraminer and Chardonnay alongside bright, cool-night Pinot Noir grown at 5,400–6,400 feet.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.172",
-    "title": "27 CFR § 9.172 West Elks",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "One of North America’s highest AVAs: alpine-fresh Colorado aromatic whites and light reds.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.172",
-    "title": "27 CFR § 9.172 West Elks",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Pinot Noir, Riesling, Gewürztraminer, Chardonnay and Pinot Gris.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.172",
-    "title": "27 CFR § 9.172 West Elks",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "West Elks AVA (27 CFR § 9.172, effective 7 May 2001): standalone western Colorado high-altitude AVA; ≥85% grapes grown in the AVA.",
+  "text": "West Elks AVA (27 CFR § 9.172, effective 7 May 2001): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.172",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,16 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.172 rule names no specific dish pairings."
  },
- "foods": [
-  "poultry",
-  "seafood",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-grand-valley",
-   "why": "Warmer western Colorado river-valley neighbour to the northwest"
-  },
-  {
-   "id": "us-middle-rio-grande-valley",
-   "why": "High-altitude New Mexico valley appellation to the south"
-  },
-  {
-   "id": "us-snake-river-valley",
-   "why": "High-elevation Intermountain West appellation to the northwest"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of West Elks estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-grand-valley",
+   "why": "About 80 km to the west, centre to centre."
+  }
+ ]
 }

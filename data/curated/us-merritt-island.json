@@ -2,9 +2,6 @@
  "id": "us-merritt-island",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Merritt Island (Sacramento River Delta island Chenin Blanc, Chardonnay and Petite Sirah)",
- "colour": "White and red",
- "grape": "Chenin Blanc, Chardonnay, Petite Sirah",
  "say": [
   {
    "text": "Merritt Island",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp, bright-fruited Chenin Blanc and Chardonnay alongside concentrated Petite Sirah moderated by cool Delta winds on deep alluvial silt.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.68",
-    "title": "27 CFR § 9.68 Merritt Island",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Low-lying Sacramento River island sub-AVA within Clarksburg.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.68",
-    "title": "27 CFR § 9.68 Merritt Island",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Chenin Blanc, Chardonnay, Petite Sirah, Pinot Grigio and Sauvignon Blanc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.68",
-    "title": "27 CFR § 9.68 Merritt Island",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Merritt Island AVA (27 CFR § 9.68, effective 16 June 1983): nested within Clarksburg AVA; ≥85% grapes grown in the AVA.",
+  "text": "Merritt Island AVA (27 CFR § 9.68, effective 16 June 1983): within the Clarksburg AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.68",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Alluvial island bounded by the Sacramento River and Elk Slough in Yolo County, California.",
+  "text": "Island bounded by the Sacramento River and Elk Slough in Yolo County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.68",
     "title": "27 CFR § 9.68 Merritt Island",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.68 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-clarksburg",
-   "why": "Parent Clarksburg appellation"
-  },
-  {
-   "id": "us-cosumnes-river",
-   "why": "Adjacent Delta-cooled Lodi sub-AVA to the east"
-  },
-  {
-   "id": "us-lodi",
-   "why": "Major Delta appellation to the southeast"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Merritt Island estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-clarksburg",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-cosumnes-river",
+   "why": "About 14 km to the east, centre to centre."
+  },
+  {
+   "id": "us-lodi",
+   "why": "About 35 km to the south-east, centre to centre."
+  }
+ ]
 }

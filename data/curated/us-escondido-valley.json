@@ -2,9 +2,6 @@
  "id": "us-escondido-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Escondido Valley (West Texas high-desert Cabernet Sauvignon, Chenin Blanc and Chardonnay)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Chenin Blanc, Chardonnay",
  "say": [
   {
    "text": "Escondido Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Ripe, sun-warmed Cabernet Sauvignon alongside crisp Chenin Blanc, Chardonnay and Sauvignon Blanc shaped by desert diurnal cooling.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.141",
-    "title": "27 CFR § 9.141 Escondido Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Arid West Texas limestone-valley dry reds and whites east of Fort Stockton.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.141",
-    "title": "27 CFR § 9.141 Escondido Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Chenin Blanc, Chardonnay, Sauvignon Blanc and Colombard.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.141",
-    "title": "27 CFR § 9.141 Escondido Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Escondido Valley AVA (27 CFR § 9.141, effective 15 June 1992): standalone West Texas high-desert AVA; ≥85% grapes grown in the AVA.",
+  "text": "Escondido Valley AVA (27 CFR § 9.141, effective 15 June 1992): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.141",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "High-desert mesa and limestone valley east of Fort Stockton in Pecos County, West Texas.",
+  "text": "Mesa and valley east of Fort Stockton in Pecos County, West Texas.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.141",
@@ -145,27 +105,16 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.141 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-texas-davis-mountains",
-   "why": "Higher-elevation West Texas mountain AVA to the west"
-  },
-  {
-   "id": "us-texas-high-plains",
-   "why": "Major West Texas grape-growing plateau to the north"
-  },
-  {
-   "id": "us-texas-hill-country",
-   "why": "Central Texas appellation to the east"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Escondido Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-texas-davis-mountains",
+   "why": "About 150 km to the west, centre to centre."
+  }
+ ]
 }

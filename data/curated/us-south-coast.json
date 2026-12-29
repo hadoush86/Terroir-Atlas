@@ -2,9 +2,6 @@
  "id": "us-south-coast",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "South Coast (Southern California coastal-gap Syrah, Cabernet Sauvignon, Sangiovese and Viognier)",
- "colour": "Red and white",
- "grape": "Syrah, Cabernet Sauvignon, Sangiovese",
  "say": [
   {
    "text": "South Coast",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Sun-ripened Syrah, Cabernet Sauvignon, Sangiovese and Zinfandel alongside fragrant Viognier moderated by Pacific breezes through coastal gaps.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.104",
-    "title": "27 CFR § 9.104 South Coast",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Overarching Southern California wine appellation spanning coastal foothills and inland valleys.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.104",
-    "title": "27 CFR § 9.104 South Coast",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Syrah, Cabernet Sauvignon, Sangiovese, Zinfandel, Merlot and Viognier.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.104",
-    "title": "27 CFR § 9.104 South Coast",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "South Coast AVA (27 CFR § 9.104, effective 23 December 1985): standalone Southern California macro-AVA (contains 4 sub-AVAs); ≥85% grapes grown in the AVA.",
+  "text": "South Coast AVA (27 CFR § 9.104, effective 23 December 1985): not inside a larger AVA; contains the Ramona Valley, San Luis Rey, San Pasqual Valley and Temecula Valley AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.104",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Coastal-influenced valleys and foothills across Los Angeles, Orange, Riverside, San Bernardino and San Diego counties, Southern California.",
+  "text": "Valleys and foothills across Orange, Riverside, San Bernardino and San Diego counties, Southern California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.104",
     "title": "27 CFR § 9.104 South Coast",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.104 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-temecula-valley",
-   "why": "Largest nested wine-growing valley inside South Coast"
-  },
-  {
-   "id": "us-ramona-valley",
-   "why": "Nested San Diego County granitic-basin sub-AVA"
-  },
-  {
-   "id": "us-cucamonga-valley",
-   "why": "Historic Inland Empire appellation immediately northeast"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of South Coast estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-temecula-valley",
+   "why": "A smaller AVA inside it."
+  },
+  {
+   "id": "us-ramona-valley",
+   "why": "A smaller AVA inside it."
+  },
+  {
+   "id": "us-cucamonga-valley",
+   "why": "About 100 km to the north, centre to centre."
+  }
+ ]
 }

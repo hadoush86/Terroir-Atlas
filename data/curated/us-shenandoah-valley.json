@@ -2,9 +2,6 @@
  "id": "us-shenandoah-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Shenandoah Valley (Blue Ridge limestone-valley Cabernet Franc, Petit Verdot, Viognier and Riesling)",
- "colour": "Red and white",
- "grape": "Cabernet Franc, Viognier, Riesling",
  "say": [
   {
    "text": "Shenandoah Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Savoury, medium-bodied Cabernet Franc and structured Petit Verdot alongside crisp Chardonnay, aromatic Viognier and Riesling from rain-shadowed limestone soils.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.60",
-    "title": "27 CFR § 9.60 Shenandoah Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Cooler, drier mountain-valley appellation between the Blue Ridge and Allegheny mountains.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.60",
-    "title": "27 CFR § 9.60 Shenandoah Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Franc, Petit Verdot, Merlot, Chardonnay, Viognier and Riesling.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.60",
-    "title": "27 CFR § 9.60 Shenandoah Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Shenandoah Valley AVA (27 CFR § 9.60, effective 30 July 1982): standalone Virginia and West Virginia mountain-valley AVA; ≥85% grapes grown in the AVA.",
+  "text": "Shenandoah Valley AVA (27 CFR § 9.60, effective 30 July 1982): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.60",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Limestone valley between the Blue Ridge and Allegheny mountains across northwestern Virginia and eastern West Virginia.",
+  "text": "Valley between the Blue Ridge and Allegheny mountains across northwestern Virginia and eastern West Virginia.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.60",
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.60 rule names no specific dish pairings."
  },
- "foods": [
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-monticello",
-   "why": "Adjacent Virginia Piedmont appellation east of the Blue Ridge"
-  },
-  {
-   "id": "us-middleburg-virginia",
-   "why": "Northern Virginia Piedmont neighbour to the northeast"
-  },
-  {
-   "id": "us-virginias-eastern-shore",
-   "why": "Maritime coastal Virginia appellation to the east"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Shenandoah Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-monticello",
+   "why": "About 60 km to the south, centre to centre."
+  },
+  {
+   "id": "us-middleburg-virginia",
+   "why": "About 100 km to the north-east, centre to centre."
+  },
+  {
+   "id": "us-virginias-eastern-shore",
+   "why": "About 275 km to the east, centre to centre."
+  }
+ ]
 }

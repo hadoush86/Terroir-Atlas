@@ -2,9 +2,6 @@
  "id": "us-ulupalakua",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Ulupalakua (high-altitude Maui volcanic Syrah, Malbec, Grenache and Chenin Blanc)",
- "colour": "Red and white",
- "grape": "Syrah, Malbec, Chenin Blanc",
  "say": [
   {
    "text": "Ulupalakua",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Savoury, medium-bodied Syrah, Malbec and Grenache alongside crisp Chenin Blanc grown at 1,600–2,000 feet on trade-wind-cooled volcanic slopes.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.278",
-    "title": "27 CFR § 9.278 Ulupalakua",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Hawaii’s first AVA: cool upland Maui volcanic-slope dry reds and crisp whites.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.278",
-    "title": "27 CFR § 9.278 Ulupalakua",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Syrah, Malbec, Grenache, Viognier and Chenin Blanc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.278",
-    "title": "27 CFR § 9.278 Ulupalakua",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Ulupalakua AVA (27 CFR § 9.278, effective 2 August 2021): standalone Maui volcanic-slope AVA; ≥85% grapes grown in the AVA.",
+  "text": "Ulupalakua AVA (27 CFR § 9.278, effective 2 August 2021): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.278",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Southern volcanic flank of Haleakalā on the island of Maui, Hawaii.",
+  "text": "Southern flank of Haleakalā on the island of Maui, Hawaii.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.278",
@@ -145,27 +105,10 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.278 rule names no specific dish pairings."
  },
- "foods": [
-  "poultry",
-  "meat",
-  "seafood"
- ],
- "try": [
-  {
-   "id": "us-sta-rita-hills",
-   "why": "Pacific-cooled California coastal benchmark for comparison"
-  },
-  {
-   "id": "us-south-coast",
-   "why": "Warm Pacific-influenced Southern California appellation"
-  },
-  {
-   "id": "us-malibu-coast",
-   "why": "Coastal volcanic-slope California appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Ulupalakua estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true
 }

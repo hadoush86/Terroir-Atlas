@@ -12,6 +12,7 @@ Paso Robles Willow Creek District (CA), Paulsell Valley (CA).
 Run after t13_us4_g100.py, before build_curated.py. Safe to run again: every value is set, not appended.
 All TTB / eCFR 27 CFR Part 9 records cited here were read on 28 December 2026.
 """
+import us_origin
 import json
 
 import batch11_spain_italy as b11
@@ -253,6 +254,7 @@ def apply(rid, x):
     d = load(p)
     text, dates, src = x['history']
     d['history'] = {'text': text, 'key_dates': [{'year': a, 'event': b} for a, b in dates], 'sources': src}
+    us_origin.history(rid, d)
     d['completeness']['missing'] = [m for m in d['completeness']['missing'] if m in ('boundary', 'hierarchy')] + ['sommelier layer', 'soil units from an official soil map']
     (ROOT / p).write_text(json.dumps(d, ensure_ascii=False, indent=1), 'utf8')
 

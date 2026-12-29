@@ -2,9 +2,6 @@
  "id": "us-jahant",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Jahant (central Lodi sandy-loam Zinfandel, Cabernet Sauvignon, Merlot and Chardonnay)",
- "colour": "Red and white",
- "grape": "Zinfandel, Cabernet Sauvignon, Merlot",
  "say": [
   {
    "text": "Jahant",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Supple, ripe Zinfandel, Cabernet Sauvignon and Merlot alongside fresh Chardonnay from pinkish sandy-loam hardpan soils cooled by Delta breezes.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.199",
-    "title": "27 CFR § 9.199 Jahant",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Dry central Lodi sub-AVA producing approachable dry reds and balanced whites.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.199",
-    "title": "27 CFR § 9.199 Jahant",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Zinfandel, Cabernet Sauvignon, Merlot, Syrah and Chardonnay.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.199",
-    "title": "27 CFR § 9.199 Jahant",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Jahant AVA (27 CFR § 9.199, effective 16 August 2006): nested within Lodi AVA; ≥85% grapes grown in the AVA.",
+  "text": "Jahant AVA (27 CFR § 9.199, effective 16 August 2006): within the Lodi AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.199",
@@ -94,6 +47,13 @@
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -106,6 +66,13 @@
     "title": "27 CFR § 9.199 Jahant",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.199 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-lodi",
-   "why": "Parent Lodi appellation"
-  },
-  {
-   "id": "us-mokelumne-river",
-   "why": "Adjacent Lodi sub-AVA immediately south"
-  },
-  {
-   "id": "us-alta-mesa",
-   "why": "Adjacent elevated tableland Lodi sub-AVA immediately north"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Jahant estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-lodi",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-mokelumne-river",
+   "why": "About 10 km to the south, centre to centre; also inside the Lodi AVA."
+  },
+  {
+   "id": "us-alta-mesa",
+   "why": "About 14 km to the north, centre to centre; also inside the Lodi AVA."
+  }
+ ]
 }

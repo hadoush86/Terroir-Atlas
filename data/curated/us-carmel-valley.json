@@ -2,9 +2,6 @@
  "id": "us-carmel-valley",
  "kind": "typical",
  "checked": "2026-12-27",
- "wine": "Carmel Valley (above-fog Monterey mountain Cabernet Sauvignon, Merlot and Syrah)",
- "colour": "Red",
- "grape": "Cabernet Sauvignon, Merlot, Syrah",
  "say": [
   {
    "text": "Carmel Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Herbal, structured Cabernet Sauvignon, supple Merlot and savoury Syrah grown on sunny hillsides above the coastal fog layer inland from Monterey Bay.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.58",
-    "title": "27 CFR § 9.58 Carmel Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Elevated inland Monterey dry red wines dominated by Bordeaux varieties and Syrah.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.58",
-    "title": "27 CFR § 9.58 Carmel Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Merlot and Syrah.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.58",
-    "title": "27 CFR § 9.58 Carmel Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Carmel Valley AVA (27 CFR § 9.58, effective 13 January 1983): nested within Central Coast AVA; ≥85% grapes grown in the AVA.",
+  "text": "Carmel Valley AVA (27 CFR § 9.58, effective 13 January 1983): within the Central Coast AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.58",
@@ -94,6 +47,13 @@
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -106,6 +66,13 @@
     "title": "27 CFR § 9.58 Carmel Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.58 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-monterey",
-   "why": "Broad coastal Monterey appellation immediately east"
-  },
-  {
-   "id": "us-santa-lucia-highlands",
-   "why": "Cooler wind-swept bench AVA east across the range"
-  },
-  {
-   "id": "us-santa-cruz-mountains",
-   "why": "Mountain AVA north of Monterey Bay"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Carmel Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-monterey",
+   "why": "About 25 km to the east, centre to centre; also inside the Central Coast AVA."
+  },
+  {
+   "id": "us-santa-lucia-highlands",
+   "why": "About 25 km to the east, centre to centre; also inside the Central Coast AVA."
+  },
+  {
+   "id": "us-santa-cruz-mountains",
+   "why": "About 90 km to the north-west, centre to centre."
+  }
+ ]
 }

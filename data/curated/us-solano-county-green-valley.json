@@ -2,9 +2,6 @@
  "id": "us-solano-county-green-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Solano County Green Valley (marine-cooled Solano Pinot Noir, Chardonnay, Cabernet Sauvignon and Syrah)",
- "colour": "Red and white",
- "grape": "Pinot Noir, Chardonnay, Cabernet Sauvignon",
  "say": [
   {
    "text": "Solano County Green Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Fresh, balanced Pinot Noir and crisp Chardonnay alongside structured Cabernet Sauvignon and Syrah cooled by San Pablo Bay fog.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.44",
-    "title": "27 CFR § 9.44 Solano County Green Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Cool coastal-gap North Coast valley just east of Napa Valley making balanced dry reds and whites.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.44",
-    "title": "27 CFR § 9.44 Solano County Green Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Pinot Noir, Chardonnay, Cabernet Sauvignon, Merlot and Syrah.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.44",
-    "title": "27 CFR § 9.44 Solano County Green Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Solano County Green Valley AVA (27 CFR § 9.44, effective 28 January 1983): nested within North Coast AVA; ≥85% grapes grown in the AVA.",
+  "text": "Solano County Green Valley AVA (27 CFR § 9.44, effective 28 January 1983): within the North Coast AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.44",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Small marine-influenced valley immediately east of Napa Valley in southwestern Solano County, California.",
+  "text": "Small valley immediately east of Napa Valley in southwestern Solano County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.44",
     "title": "27 CFR § 9.44 Solano County Green Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.44 rule names no specific dish pairings."
  },
- "foods": [
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-suisun-valley",
-   "why": "Adjacent Solano County North Coast neighbour immediately east"
-  },
-  {
-   "id": "us-napa-valley",
-   "why": "Iconic North Coast neighbour immediately west"
-  },
-  {
-   "id": "us-north-coast",
-   "why": "Parent North Coast appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Solano County Green Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-suisun-valley",
+   "why": "About 6 km to the east, centre to centre."
+  },
+  {
+   "id": "us-napa-valley",
+   "why": "About 25 km to the north-west, centre to centre; also inside the North Coast AVA."
+  },
+  {
+   "id": "us-north-coast",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

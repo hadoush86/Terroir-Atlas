@@ -2,9 +2,6 @@
  "id": "us-north-fork-of-long-island",
  "kind": "typical",
  "checked": "2026-12-27",
- "wine": "North Fork of Long Island (maritime New York Merlot, Cabernet Franc and Chardonnay)",
- "colour": "Red, white and rosé",
- "grape": "Merlot, Cabernet Franc, Chardonnay",
  "say": [
   {
    "text": "North Fork of Long Island",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Medium-bodied, savoury maritime Merlot and Cabernet Franc with fresh red-plum fruit and herbal lift, alongside crisp Sauvignon Blanc, dry rosés and Chardonnay.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.113",
-    "title": "27 CFR § 9.113 North Fork of Long Island",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Maritime-climate dry reds, whites, rosés and sparkling wines from eastern Long Island’s northern peninsula.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.113",
-    "title": "27 CFR § 9.113 North Fork of Long Island",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Merlot, Cabernet Franc, Cabernet Sauvignon, Chardonnay and Sauvignon Blanc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.113",
-    "title": "27 CFR § 9.113 North Fork of Long Island",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "North Fork of Long Island AVA (27 CFR § 9.113, effective 10 October 1986): nested within Long Island AVA; ≥85% grapes grown in the AVA.",
+  "text": "North Fork of Long Island AVA (27 CFR § 9.113, effective 10 October 1986): within the Long Island AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.113",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Maritime peninsula between Long Island Sound and Peconic Bay in Suffolk County (New York) on sandy-loam glacial outwash soils.",
+  "text": "Peninsula between Long Island Sound and Peconic Bay in Suffolk County, New York.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.113",
@@ -145,27 +105,16 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.113 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat"
- ],
- "try": [
-  {
-   "id": "us-long-island",
-   "why": "Parent AVA encompassing both the North Fork and the Hamptons"
-  },
-  {
-   "id": "us-finger-lakes",
-   "why": "Upstate New York glacial-lake AVA anchored by cool-climate Riesling"
-  },
-  {
-   "id": "us-monticello",
-   "why": "East Coast Virginia AVA also centred on Cabernet Franc and Bordeaux blends"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of North Fork of Long Island estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-long-island",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

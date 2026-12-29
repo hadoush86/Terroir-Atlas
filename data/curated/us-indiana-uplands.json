@@ -2,9 +2,6 @@
  "id": "us-indiana-uplands",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Indiana Uplands (unglaciated Indiana hill Chambourcin, Traminette, Vidal Blanc and Vignoles)",
- "colour": "White and red",
- "grape": "Traminette, Chambourcin, Vidal Blanc",
  "say": [
   {
    "text": "Indiana Uplands",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Aromatic, floral Traminette and crisp Vidal Blanc alongside medium-bodied Chambourcin from well-drained limestone and sandstone ridges.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.228",
-    "title": "27 CFR § 9.228 Indiana Uplands",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "South-central Indiana upland dry and off-dry hybrid wines.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.228",
-    "title": "27 CFR § 9.228 Indiana Uplands",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Traminette, Chambourcin, Vidal Blanc, Vignoles and Catawba.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.228",
-    "title": "27 CFR § 9.228 Indiana Uplands",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Indiana Uplands AVA (27 CFR § 9.228, effective 5 February 2013): standalone south-central Indiana hill-country AVA; ≥85% grapes grown in the AVA.",
+  "text": "Indiana Uplands AVA (27 CFR § 9.228, effective 5 February 2013): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.228",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Unglaciated limestone and sandstone hills across south-central Indiana north of the Ohio River.",
+  "text": "Hills across south-central Indiana north of the Ohio River.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.228",
@@ -145,27 +105,16 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.228 rule names no specific dish pairings."
  },
- "foods": [
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-ohio-river-valley",
-   "why": "Overlapping Ohio River Valley appellation to the south"
-  },
-  {
-   "id": "us-lake-michigan-shore",
-   "why": "Cool Great Lakes appellation to the north"
-  },
-  {
-   "id": "us-augusta",
-   "why": "Fellow Midwest hybrid-focused appellation in Missouri"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Indiana Uplands estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-ohio-river-valley",
+   "why": "About 235 km to the east, centre to centre."
+  }
+ ]
 }

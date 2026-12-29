@@ -2,9 +2,6 @@
  "id": "us-virginias-eastern-shore",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Virginia’s Eastern Shore (Delmarva maritime Chardonnay, Merlot, Cabernet Franc and Petit Verdot)",
- "colour": "White and red",
- "grape": "Chardonnay, Merlot, Cabernet Franc",
  "say": [
   {
    "text": "Virginia’s Eastern Shore",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp, sea-breeze Chardonnay and Pinot Gris alongside smooth Merlot, Cabernet Franc and Petit Verdot grown on sandy coastal-plain soils.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.135",
-    "title": "27 CFR § 9.135 Virginia’s Eastern Shore",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Atlantic and Chesapeake Bay maritime peninsula producing fresh dry whites and smooth reds.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.135",
-    "title": "27 CFR § 9.135 Virginia’s Eastern Shore",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Chardonnay, Merlot, Cabernet Franc, Petit Verdot and Viognier.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.135",
-    "title": "27 CFR § 9.135 Virginia’s Eastern Shore",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Virginia’s Eastern Shore AVA (27 CFR § 9.135, effective 10 December 1990): standalone Delmarva Peninsula maritime AVA; ≥85% grapes grown in the AVA.",
+  "text": "Virginia’s Eastern Shore AVA (27 CFR § 9.135, effective 10 December 1990): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.135",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.135 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-virginia-peninsula",
-   "why": "Coastal Virginia neighbour directly across Chesapeake Bay"
-  },
-  {
-   "id": "us-outer-coastal-plain",
-   "why": "Mid-Atlantic sandy coastal-plain neighbour to the northeast"
-  },
-  {
-   "id": "us-monticello",
-   "why": "Inland Virginia Piedmont appellation to the west"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Virginia’s Eastern Shore estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-virginia-peninsula",
+   "why": "About 100 km to the west, centre to centre."
+  },
+  {
+   "id": "us-outer-coastal-plain",
+   "why": "About 245 km to the north, centre to centre."
+  },
+  {
+   "id": "us-monticello",
+   "why": "About 250 km to the west, centre to centre."
+  }
+ ]
 }

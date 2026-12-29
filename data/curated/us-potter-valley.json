@@ -2,9 +2,6 @@
  "id": "us-potter-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Potter Valley (high Mendocino river-valley Riesling, Sauvignon Blanc, Chardonnay and Pinot Noir)",
- "colour": "White and red",
- "grape": "Riesling, Sauvignon Blanc, Pinot Noir",
  "say": [
   {
    "text": "Potter Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp, aromatic Riesling, zesty Sauvignon Blanc and bright Chardonnay alongside cool-night Pinot Noir from elevated East Fork Russian River benches.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.82",
-    "title": "27 CFR § 9.82 Potter Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Cool-night inland Mendocino County valley dry whites and medium-bodied reds.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.82",
-    "title": "27 CFR § 9.82 Potter Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Riesling, Sauvignon Blanc, Chardonnay, Pinot Noir and Syrah.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.82",
-    "title": "27 CFR § 9.82 Potter Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Potter Valley AVA (27 CFR § 9.82, effective 14 November 1983): nested within Mendocino and North Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Potter Valley AVA (27 CFR § 9.82, effective 14 November 1983): within the North Coast and Mendocino AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.82",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Sheltered upper East Fork Russian River valley in Mendocino County, northern California.",
+  "text": "Valley of the upper East Fork Russian River in Mendocino County, northern California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.82",
     "title": "27 CFR § 9.82 Potter Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.82 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-redwood-valley",
-   "why": "Adjacent Mendocino County valley neighbour immediately west"
-  },
-  {
-   "id": "us-mendocino",
-   "why": "Parent Mendocino appellation"
-  },
-  {
-   "id": "us-north-coast",
-   "why": "Overarching North Coast appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Potter Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-redwood-valley",
+   "why": "About 9 km to the west, centre to centre; also inside the Mendocino AVA."
+  },
+  {
+   "id": "us-mendocino",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-north-coast",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

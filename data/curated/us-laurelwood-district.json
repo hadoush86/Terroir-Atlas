@@ -2,9 +2,6 @@
  "id": "us-laurelwood-district",
  "kind": "typical",
  "checked": "2026-12-27",
- "wine": "Laurelwood District (Chehalem Mountains loess-soil Pinot Noir and Chardonnay)",
- "colour": "Red and white",
- "grape": "Pinot Noir, Chardonnay",
  "say": [
   {
    "text": "Laurelwood District",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Silky, finely textured Pinot Noir and taut Chardonnay defined by windblown basalt-derived Laurelwood loess soils on north-facing slopes.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.269",
-    "title": "27 CFR § 9.269 Laurelwood District",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Single-soil-series Willamette Valley dry Pinot Noir and Chardonnay on northeastern Chehalem Mountains slopes.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.269",
-    "title": "27 CFR § 9.269 Laurelwood District",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Pinot Noir and Chardonnay.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.269",
-    "title": "27 CFR § 9.269 Laurelwood District",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Laurelwood District AVA (27 CFR § 9.269, effective 6 July 2020): nested within Chehalem Mountains and Willamette Valley AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Laurelwood District AVA (27 CFR § 9.269, effective 6 July 2020): within the Willamette Valley and Chehalem Mountains AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.269",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.269 rule names no specific dish pairings."
  },
- "foods": [
-  "poultry",
-  "pork",
-  "seafood"
- ],
- "try": [
-  {
-   "id": "us-chehalem-mountains",
-   "why": "Parent hill-range AVA surrounding Laurelwood District"
-  },
-  {
-   "id": "us-ribbon-ridge",
-   "why": "Neighbouring marine-sediment sub-AVA to the southwest"
-  },
-  {
-   "id": "us-willamette-valley",
-   "why": "Overarching northern Oregon Pinot Noir appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Laurelwood District estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-chehalem-mountains",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-ribbon-ridge",
+   "why": "About 9 km to the south-west, centre to centre; also inside the Chehalem Mountains AVA."
+  },
+  {
+   "id": "us-willamette-valley",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

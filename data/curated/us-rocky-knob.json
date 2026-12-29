@@ -2,9 +2,6 @@
  "id": "us-rocky-knob",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Rocky Knob (high-elevation Virginia Blue Ridge Cabernet Franc, Chardonnay and Vidal Blanc)",
- "colour": "White and red",
- "grape": "Cabernet Franc, Chardonnay, Vidal Blanc",
  "say": [
   {
    "text": "Rocky Knob",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp, high-acid Chardonnay and Vidal Blanc alongside savoury Cabernet Franc and Chambourcin from steep 1,600–3,500 ft Blue Ridge slopes.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.43",
-    "title": "27 CFR § 9.43 Rocky Knob",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "High-elevation southwestern Virginia mountain appellation on metamorphic slopes.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.43",
-    "title": "27 CFR § 9.43 Rocky Knob",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Franc, Chardonnay, Vidal Blanc, Chambourcin and Riesling.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.43",
-    "title": "27 CFR § 9.43 Rocky Knob",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Rocky Knob AVA (27 CFR § 9.43, effective 11 February 1983): standalone southwestern Virginia Blue Ridge AVA; ≥85% grapes grown in the AVA.",
+  "text": "Rocky Knob AVA (27 CFR § 9.43, effective 11 February 1983): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.43",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.43 rule names no specific dish pairings."
  },
- "foods": [
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-north-fork-of-roanoke",
-   "why": "Adjacent southwestern Virginia mountain-valley AVA immediately north"
-  },
-  {
-   "id": "us-appalachian-high-country",
-   "why": "High-altitude Blue Ridge neighbour to the southwest"
-  },
-  {
-   "id": "us-monticello",
-   "why": "Central Virginia Piedmont appellation to the northeast"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Rocky Knob estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-north-fork-of-roanoke",
+   "why": "About 45 km to the north, centre to centre."
+  },
+  {
+   "id": "us-appalachian-high-country",
+   "why": "About 125 km to the west, centre to centre."
+  },
+  {
+   "id": "us-monticello",
+   "why": "About 205 km to the north-east, centre to centre."
+  }
+ ]
 }

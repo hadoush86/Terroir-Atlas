@@ -2,9 +2,6 @@
  "id": "us-warren-hills",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Warren Hills (northwestern New Jersey Cabernet Franc, Chardonnay, Riesling and Chambourcin)",
- "colour": "Red and white",
- "grape": "Cabernet Franc, Chardonnay, Riesling",
  "say": [
   {
    "text": "Warren Hills",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Savoury, cool-climate Cabernet Franc and Chambourcin alongside crisp, mineral Chardonnay and Riesling from limestone-underlain glacial hills.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.121",
-    "title": "27 CFR § 9.121 Warren Hills",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Cool inland northwestern New Jersey ridge appellation producing crisp whites and medium-bodied reds.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.121",
-    "title": "27 CFR § 9.121 Warren Hills",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Franc, Chardonnay, Riesling, Chambourcin and Vidal Blanc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.121",
-    "title": "27 CFR § 9.121 Warren Hills",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Warren Hills AVA (27 CFR § 9.121, effective 23 July 1988): standalone northwestern New Jersey limestone-ridge AVA; ≥85% grapes grown in the AVA.",
+  "text": "Warren Hills AVA (27 CFR § 9.121, effective 23 July 1988): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.121",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Limestone ridges and glacial valleys in Warren County, northwestern New Jersey.",
+  "text": "Ridges and valleys in Warren County, northwestern New Jersey.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.121",
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.121 rule names no specific dish pairings."
  },
- "foods": [
-  "poultry",
-  "cheese",
-  "meat"
- ],
- "try": [
-  {
-   "id": "us-lehigh-valley",
-   "why": "Adjacent Pennsylvania limestone-valley neighbour immediately west"
-  },
-  {
-   "id": "us-central-delaware-valley",
-   "why": "Delaware River appellation immediately south"
-  },
-  {
-   "id": "us-outer-coastal-plain",
-   "why": "Warmer southern New Jersey coastal-plain appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Warren Hills estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-lehigh-valley",
+   "why": "About 65 km to the west, centre to centre."
+  },
+  {
+   "id": "us-central-delaware-valley",
+   "why": "About 40 km to the south, centre to centre."
+  },
+  {
+   "id": "us-outer-coastal-plain",
+   "why": "About 130 km to the south, centre to centre."
+  }
+ ]
 }

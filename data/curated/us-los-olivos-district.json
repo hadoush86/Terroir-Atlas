@@ -2,9 +2,6 @@
  "id": "us-los-olivos-district",
  "kind": "typical",
  "checked": "2026-12-27",
- "wine": "Los Olivos District (Santa Ynez alluvial-terrace Rhône and Bordeaux blends)",
- "colour": "Red and white",
- "grape": "Syrah, Grenache, Sauvignon Blanc",
  "say": [
   {
    "text": "Los Olivos District",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Ripe, balanced Rhône reds and whites alongside crisp Sauvignon Blanc and Bordeaux varieties from warm-to-moderate alluvial terraces in the central Santa Ynez Valley.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.253",
-    "title": "27 CFR § 9.253 Los Olivos District",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Central Santa Ynez Valley dry red and white wines on flat, well-drained alluvial soils.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.253",
-    "title": "27 CFR § 9.253 Los Olivos District",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings span Rhône and Bordeaux varieties.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.253",
-    "title": "27 CFR § 9.253 Los Olivos District",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Los Olivos District AVA (27 CFR § 9.253, effective 22 February 2016): nested within Santa Ynez Valley and Central Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Los Olivos District AVA (27 CFR § 9.253, effective 22 February 2016): within the Central Coast and Santa Ynez Valley AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.253",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Flat alluvial terrace in central Santa Ynez Valley, Santa Barbara County, California.",
+  "text": "Flat terrace in central Santa Ynez Valley, Santa Barbara County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.253",
     "title": "27 CFR § 9.253 Los Olivos District",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.253 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-santa-ynez-valley",
-   "why": "Parent transverse-valley appellation"
-  },
-  {
-   "id": "us-ballard-canyon",
-   "why": "Syrah-focused hillside neighbour immediately west"
-  },
-  {
-   "id": "us-happy-canyon-of-santa-barbara",
-   "why": "Warmer Bordeaux-variety AVA directly east"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Los Olivos District estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-santa-ynez-valley",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-ballard-canyon",
+   "why": "About 6 km to the west, centre to centre; also inside the Santa Ynez Valley AVA."
+  },
+  {
+   "id": "us-happy-canyon-of-santa-barbara",
+   "why": "About 9 km to the north-east, centre to centre; also inside the Santa Ynez Valley AVA."
+  }
+ ]
 }

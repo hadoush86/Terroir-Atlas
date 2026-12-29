@@ -2,9 +2,6 @@
  "id": "us-lake-wisconsin",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Lake Wisconsin (Wisconsin River bluff cold-hardy Marquette, Maréchal Foch, La Crescent and Riesling)",
- "colour": "White and red",
- "grape": "Marquette, La Crescent, Riesling",
  "say": [
   {
    "text": "Lake Wisconsin",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp, high-acid La Crescent and Riesling alongside bright-berried Marquette and Maréchal Foch from glacial river bluffs moderated by Lake Wisconsin.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.146",
-    "title": "27 CFR § 9.146 Lake Wisconsin",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "South-central Wisconsin river-valley dry and off-dry hybrid and cool-climate vinifera wines.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.146",
-    "title": "27 CFR § 9.146 Lake Wisconsin",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Marquette, Maréchal Foch, La Crescent, Frontenac and Riesling.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.146",
-    "title": "27 CFR § 9.146 Lake Wisconsin",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Lake Wisconsin AVA (27 CFR § 9.146, effective 5 January 1994): standalone south-central Wisconsin river-bluff AVA; ≥85% grapes grown in the AVA.",
+  "text": "Lake Wisconsin AVA (27 CFR § 9.146, effective 5 January 1994): within the Upper Mississippi River Valley AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.146",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Glacial river bluffs along the Wisconsin River and Lake Wisconsin in Columbia and Dane counties, Wisconsin.",
+  "text": "River bluffs along the Wisconsin River and Lake Wisconsin in Columbia and Dane counties, Wisconsin.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.146",
@@ -145,27 +105,20 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.146 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-upper-mississippi-river-valley",
-   "why": "Broad Upper Midwest appellation immediately west"
-  },
-  {
-   "id": "us-wisconsin-ledge",
-   "why": "Eastern Wisconsin Niagara Escarpment appellation to the northeast"
-  },
-  {
-   "id": "us-alexandria-lakes",
-   "why": "Fellow cold-climate lake-moderated hybrid AVA in Minnesota"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Lake Wisconsin estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-upper-mississippi-river-valley",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-wisconsin-ledge",
+   "why": "About 160 km to the north-east, centre to centre."
+  }
+ ]
 }

@@ -2,9 +2,6 @@
  "id": "us-palos-verdes-peninsula",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Palos Verdes Peninsula (Pacific marine-terrace Pinot Noir, Chardonnay, Syrah and Cabernet Sauvignon)",
- "colour": "Red and white",
- "grape": "Pinot Noir, Chardonnay, Syrah",
  "say": [
   {
    "text": "Palos Verdes Peninsula",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Fresh, saline-edged Pinot Noir and Chardonnay alongside savoury Syrah and Cabernet Sauvignon cooled by constant Pacific Ocean breezes.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.274",
-    "title": "27 CFR § 9.274 Palos Verdes Peninsula",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Coastal marine-terrace appellation on the Palos Verdes Peninsula overlooking the Pacific.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.274",
-    "title": "27 CFR § 9.274 Palos Verdes Peninsula",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Pinot Noir, Chardonnay, Syrah, Cabernet Sauvignon and Sauvignon Blanc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.274",
-    "title": "27 CFR § 9.274 Palos Verdes Peninsula",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Palos Verdes Peninsula AVA (27 CFR § 9.274, effective 19 July 2021): standalone coastal southwestern Los Angeles County AVA; ≥85% grapes grown in the AVA.",
+  "text": "Palos Verdes Peninsula AVA (27 CFR § 9.274, effective 19 July 2021): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.274",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Elevated coastal marine terraces on the Palos Verdes Peninsula in southwestern Los Angeles County, California.",
+  "text": "Elevated terraces on the Palos Verdes Peninsula in southwestern Los Angeles County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.274",
     "title": "27 CFR § 9.274 Palos Verdes Peninsula",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,20 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.274 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-malibu-coast",
-   "why": "Coastal Los Angeles County mountain appellation across Santa Monica Bay to the north"
-  },
-  {
-   "id": "us-temecula-valley",
-   "why": "Southern California coastal-gap appellation to the southeast"
-  },
-  {
-   "id": "us-central-coast",
-   "why": "Coastal California macro-appellation to the northwest"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Palos Verdes Peninsula estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-malibu-coast",
+   "why": "About 55 km to the north-west, centre to centre."
+  },
+  {
+   "id": "us-temecula-valley",
+   "why": "About 115 km to the east, centre to centre."
+  }
+ ]
 }

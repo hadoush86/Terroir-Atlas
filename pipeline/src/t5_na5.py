@@ -8,6 +8,7 @@ Canada (1): Pelee Island (Ontario).
 Run after t5_med5.py, before build_curated.py. Safe to run again: every value is set, not appended.
 All TTB / eCFR, Ontario Laws (O. Reg. 406/00 & 403/12) and UK GI register records cited here were read on 27 December 2026.
 """
+import us_origin
 import json
 
 import batch11_spain_italy as b11
@@ -143,6 +144,7 @@ def apply(rid, x):
     d = load(p)
     text, dates, src = x['history']
     d['history'] = {'text': text, 'key_dates': [{'year': a, 'event': b} for a, b in dates], 'sources': src}
+    us_origin.history(rid, d)
     if x['year'] is not None:
         y, note, s = x['year']
         d['classification']['year_created'] = {'value': y, 'unit': 'year', 'sources': [s], 'note': note}

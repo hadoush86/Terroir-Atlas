@@ -2,9 +2,6 @@
  "id": "us-mcdowell-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "McDowell Valley (southeastern Mendocino basin Syrah, Grenache, Petite Sirah and Viognier)",
- "colour": "Red and white",
- "grape": "Syrah, Grenache, Petite Sirah",
  "say": [
   {
    "text": "McDowell Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Savoury, spice-driven Syrah, Grenache and Petite Sirah alongside aromatic Viognier from warm, gravelly dry-farmed alluvial benches.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.36",
-    "title": "27 CFR § 9.36 McDowell Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Warm mountain-rimmed Mendocino County basin known for Rhône-variety dry reds and whites.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.36",
-    "title": "27 CFR § 9.36 McDowell Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Syrah, Grenache, Petite Sirah, Mourvèdre, Viognier and Marsanne.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.36",
-    "title": "27 CFR § 9.36 McDowell Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "McDowell Valley AVA (27 CFR § 9.36, effective 4 January 1982): nested within Mendocino and North Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "McDowell Valley AVA (27 CFR § 9.36, effective 4 January 1982): within the North Coast and Mendocino AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.36",
@@ -94,6 +47,13 @@
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -106,6 +66,13 @@
     "title": "27 CFR § 9.36 McDowell Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.36 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-mendocino",
-   "why": "Parent Mendocino appellation"
-  },
-  {
-   "id": "us-north-coast",
-   "why": "Overarching North Coast appellation"
-  },
-  {
-   "id": "us-alexander-valley",
-   "why": "Warm Sonoma Cabernet neighbour immediately south"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of McDowell Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-mendocino",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-north-coast",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-alexander-valley",
+   "why": "About 30 km to the south-east, centre to centre; also inside the North Coast AVA."
+  }
+ ]
 }

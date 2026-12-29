@@ -2,9 +2,6 @@
  "id": "us-san-pasqual-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "San Pasqual Valley (San Diego coastal-gap Syrah, Cabernet Sauvignon, Sangiovese and Chenin Blanc)",
- "colour": "Red and white",
- "grape": "Syrah, Cabernet Sauvignon, Sangiovese",
  "say": [
   {
    "text": "San Pasqual Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Warm-fruited Syrah, Cabernet Sauvignon, Merlot and Sangiovese alongside crisp Chenin Blanc tempered by afternoon Pacific ocean breezes.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.25",
-    "title": "27 CFR § 9.25 San Pasqual Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Historic San Diego County alluvial-valley appellation east of Escondido.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.25",
-    "title": "27 CFR § 9.25 San Pasqual Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Syrah, Cabernet Sauvignon, Merlot, Sangiovese, Zinfandel and Chenin Blanc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.25",
-    "title": "27 CFR § 9.25 San Pasqual Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "San Pasqual Valley AVA (27 CFR § 9.25, effective 16 September 1981): nested within South Coast AVA; ≥85% grapes grown in the AVA.",
+  "text": "San Pasqual Valley AVA (27 CFR § 9.25, effective 16 September 1981): within the South Coast AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.25",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Coastal-gap alluvial valley east of Escondido in San Diego County, Southern California.",
+  "text": "Valley east of Escondido in San Diego County, Southern California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.25",
     "title": "27 CFR § 9.25 San Pasqual Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.25 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-ramona-valley",
-   "why": "Adjacent upland San Diego County AVA immediately east"
-  },
-  {
-   "id": "us-san-luis-rey",
-   "why": "Neighbouring northwestern San Diego County AVA immediately northwest"
-  },
-  {
-   "id": "us-south-coast",
-   "why": "Parent South Coast appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of San Pasqual Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-ramona-valley",
+   "why": "About 17 km to the east, centre to centre; also inside the South Coast AVA."
+  },
+  {
+   "id": "us-san-luis-rey",
+   "why": "About 30 km to the north-west, centre to centre; also inside the South Coast AVA."
+  },
+  {
+   "id": "us-south-coast",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

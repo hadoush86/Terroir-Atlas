@@ -2,9 +2,6 @@
  "id": "us-mendocino",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Mendocino (northern California coastal-and-inland Pinot Noir, Chardonnay, Zinfandel and Cabernet Sauvignon)",
- "colour": "Red and white",
- "grape": "Pinot Noir, Chardonnay, Zinfandel",
  "say": [
   {
    "text": "Mendocino",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Spans crisp, fog-cooled coastal Pinot Noir and Chardonnay to ripe inland Zinfandel, Cabernet Sauvignon and Petite Sirah across seven nested sub-AVAs.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.93",
-    "title": "27 CFR § 9.93 Mendocino",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Broad Mendocino County appellation uniting coastal valleys and warm interior river basins.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.93",
-    "title": "27 CFR § 9.93 Mendocino",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings span Pinot Noir, Chardonnay, Zinfandel, Cabernet Sauvignon, Sauvignon Blanc and Petite Sirah.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.93",
-    "title": "27 CFR § 9.93 Mendocino",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Mendocino AVA (27 CFR § 9.93, effective 16 July 1984): nested within North Coast AVA (contains 7 sub-AVAs); ≥85% grapes grown in the AVA.",
+  "text": "Mendocino AVA (27 CFR § 9.93, effective 16 July 1984): within the North Coast AVA; 7 smaller AVAs lie wholly or partly inside it. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.93",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Interior and coastal-valley grape-growing basins of Mendocino County, northern California.",
+  "text": "Interior and coastal-valley basins of Mendocino County, northern California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.93",
     "title": "27 CFR § 9.93 Mendocino",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,28 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.93 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-anderson-valley",
-   "why": "Cool coastal Mendocino Pinot Noir sub-AVA"
-  },
-  {
-   "id": "us-redwood-valley",
-   "why": "Warm inland Mendocino sub-AVA north of Ukiah"
-  },
-  {
-   "id": "us-north-coast",
-   "why": "Parent North Coast appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Mendocino estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-anderson-valley",
+   "why": "A smaller AVA inside it."
+  },
+  {
+   "id": "us-redwood-valley",
+   "why": "A smaller AVA inside it."
+  },
+  {
+   "id": "us-north-coast",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

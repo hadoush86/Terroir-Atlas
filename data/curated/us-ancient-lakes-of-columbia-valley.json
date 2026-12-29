@@ -2,9 +2,6 @@
  "id": "us-ancient-lakes-of-columbia-valley",
  "kind": "typical",
  "checked": "2026-12-27",
- "wine": "Ancient Lakes of Columbia Valley (cool Washington Riesling and Chardonnay)",
- "colour": "White and red",
- "grape": "Riesling, Chardonnay, Pinot Gris",
  "say": [
   {
    "text": "Ancient Lakes of Columbia Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp, high-acid, citrus-and-stone-fruit Riesling, Chardonnay and Pinot Gris with caliche-and-basalt minerality from one of Washington’s coolest, driest northern benches.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.227",
-    "title": "27 CFR § 9.227 Ancient Lakes of Columbia Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Dry and off-dry cool-climate whites (especially Riesling and Chardonnay) alongside smaller volumes of Columbia Valley reds.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.227",
-    "title": "27 CFR § 9.227 Ancient Lakes of Columbia Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings lean heavily toward Riesling, Chardonnay, Pinot Gris and Sauvignon Blanc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.227",
-    "title": "27 CFR § 9.227 Ancient Lakes of Columbia Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Ancient Lakes of Columbia Valley AVA (27 CFR § 9.227, effective 19 November 2012): nested within Columbia Valley AVA; ≥85% grapes grown in the AVA.",
+  "text": "Ancient Lakes of Columbia Valley AVA (27 CFR § 9.227, effective 19 November 2012): within the Columbia Valley AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.227",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Northern Columbia River rim across Douglas, Grant and Kittitas counties (Washington), carved by Ice Age Missoula Flood pothole lakes over basalt and caliche.",
+  "text": "Northern Columbia River rim across Douglas, Grant and Kittitas counties, central Washington.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.227",
@@ -111,7 +71,7 @@
   ]
  },
  "temp": {
-  "text": "General guide for white wine: 10–12 °C for lively, fruity whites, 12–14 °C for fuller ones.",
+  "text": "General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.",
   "general": true,
   "src": [
    {
@@ -124,7 +84,7 @@
   ]
  },
  "glass": {
-  "text": "General guidance for white wine: a stemmed glass with a narrower bowl than a red-wine glass, closing in at the top; fill it to about a third and hold it by the foot.",
+  "text": "General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.",
   "general": true,
   "src": [
    {
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.227 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "veg"
- ],
- "try": [
-  {
-   "id": "us-columbia-valley",
-   "why": "Encompassing eastern Washington AVA covering Ancient Lakes"
-  },
-  {
-   "id": "us-wahluke-slope",
-   "why": "Warmer southern basalt-slope neighbour focused on ripe reds"
-  },
-  {
-   "id": "us-yakima-valley",
-   "why": "Washington’s oldest AVA located south-west of Ancient Lakes"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Ancient Lakes of Columbia Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-columbia-valley",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-wahluke-slope",
+   "why": "About 45 km to the south, centre to centre; also inside the Columbia Valley AVA."
+  },
+  {
+   "id": "us-yakima-valley",
+   "why": "About 90 km to the south, centre to centre; also inside the Columbia Valley AVA."
+  }
+ ]
 }

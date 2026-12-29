@@ -2,9 +2,6 @@
  "id": "us-eagle-foothills",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Eagle Foothills (Idaho granitic-foothill Syrah, Cabernet Sauvignon, Tempranillo and Riesling)",
- "colour": "Red and white",
- "grape": "Syrah, Cabernet Sauvignon, Riesling",
  "say": [
   {
    "text": "Eagle Foothills",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Vibrant-acid Riesling alongside structured Syrah, Cabernet Sauvignon and Tempranillo from high-elevation granitic foothills north of Boise.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.252",
-    "title": "27 CFR § 9.252 Eagle Foothills",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "First sub-AVA of Idaho’s Snake River Valley: high-desert dry reds and crisp whites at 2,490–3,400 feet.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.252",
-    "title": "27 CFR § 9.252 Eagle Foothills",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Syrah, Cabernet Sauvignon, Tempranillo, Merlot and Riesling.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.252",
-    "title": "27 CFR § 9.252 Eagle Foothills",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Eagle Foothills AVA (27 CFR § 9.252, effective 25 November 2015): nested within Snake River Valley AVA; ≥85% grapes grown in the AVA.",
+  "text": "Eagle Foothills AVA (27 CFR § 9.252, effective 25 November 2015): within the Snake River Valley AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.252",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Granitic foothills north of the Boise River in Ada and Gem counties, southwestern Idaho.",
+  "text": "Foothills north of the Boise River in Ada and Gem counties, southwestern Idaho.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.252",
@@ -145,27 +105,16 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.252 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-snake-river-valley",
-   "why": "Parent Snake River Valley appellation"
-  },
-  {
-   "id": "us-columbia-valley",
-   "why": "Fellow Pacific Northwest arid high-desert macro-AVA"
-  },
-  {
-   "id": "us-grand-valley",
-   "why": "Fellow high-elevation Mountain West AVA in Colorado"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Eagle Foothills estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-snake-river-valley",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

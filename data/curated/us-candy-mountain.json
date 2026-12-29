@@ -2,9 +2,6 @@
  "id": "us-candy-mountain",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Candy Mountain (warm southwest-facing Benton County Cabernet Sauvignon, Syrah and Merlot)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Syrah, Merlot",
  "say": [
   {
    "text": "Candy Mountain",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Deeply structured, dark-fruited Cabernet Sauvignon, Syrah and Merlot with fine-grained tannins from warm, wind-swept Missoula Flood soils.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.272",
-    "title": "27 CFR § 9.272 Candy Mountain",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Small, warm eastern Washington hillside AVA producing concentrated dry red wines.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.272",
-    "title": "27 CFR § 9.272 Candy Mountain",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Syrah, Merlot, Sangiovese and Cabernet Franc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.272",
-    "title": "27 CFR § 9.272 Candy Mountain",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Candy Mountain AVA (27 CFR § 9.272, effective 26 October 2020): nested within Yakima Valley and Columbia Valley AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Candy Mountain AVA (27 CFR § 9.272, effective 26 October 2020): within the Columbia Valley and Yakima Valley AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.272",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.272 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-red-mountain",
-   "why": "Adjacent warm Benton County hillside AVA immediately northwest"
-  },
-  {
-   "id": "us-yakima-valley",
-   "why": "Parent Yakima Valley appellation"
-  },
-  {
-   "id": "us-columbia-valley",
-   "why": "Overarching Columbia Valley appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Candy Mountain estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-red-mountain",
+   "why": "About 7 km to the north-west, centre to centre; also inside the Yakima Valley AVA."
+  },
+  {
+   "id": "us-yakima-valley",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-columbia-valley",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

@@ -2,9 +2,6 @@
  "id": "us-san-francisco-bay",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "San Francisco Bay (Bay-cooled macro-AVA for Chardonnay, Cabernet Sauvignon, Merlot and Zinfandel)",
- "colour": "Red and white",
- "grape": "Chardonnay, Cabernet Sauvignon, Zinfandel",
  "say": [
   {
    "text": "San Francisco Bay",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Marine-moderated Chardonnay and Pinot Noir alongside structured East Bay and Santa Clara Valley Cabernet Sauvignon, Merlot and old-vine Zinfandel.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.157",
-    "title": "27 CFR § 9.157 San Francisco Bay",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Eleven-county coastal bay appellation ringing southern and eastern San Francisco Bay.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.157",
-    "title": "27 CFR § 9.157 San Francisco Bay",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings span Chardonnay, Cabernet Sauvignon, Merlot, Pinot Noir, Zinfandel and Sauvignon Blanc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.157",
-    "title": "27 CFR § 9.157 San Francisco Bay",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "San Francisco Bay AVA (27 CFR § 9.157, effective 22 March 1999): nested within Central Coast AVA (contains 5 sub-AVAs); ≥85% grapes grown in the AVA.",
+  "text": "San Francisco Bay AVA (27 CFR § 9.157, effective 22 March 1999): partly within the Central Coast AVA; 6 smaller AVAs lie wholly or partly inside it. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.157",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Valleys and foothills surrounding southern and eastern San Francisco Bay across eleven California counties.",
+  "text": "Valleys and foothills surrounding southern and eastern San Francisco Bay, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.157",
     "title": "27 CFR § 9.157 San Francisco Bay",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,28 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.157 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-livermore-valley",
-   "why": "Historic nested East Bay gravelly-soil sub-AVA"
-  },
-  {
-   "id": "us-santa-clara-valley",
-   "why": "Nested southern Bay coastal-valley sub-AVA"
-  },
-  {
-   "id": "us-central-coast",
-   "why": "Parent Central Coast appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of San Francisco Bay estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-livermore-valley",
+   "why": "A smaller AVA inside it."
+  },
+  {
+   "id": "us-santa-clara-valley",
+   "why": "A smaller AVA inside it."
+  },
+  {
+   "id": "us-central-coast",
+   "why": "A larger AVA it lies partly in."
+  }
+ ]
 }

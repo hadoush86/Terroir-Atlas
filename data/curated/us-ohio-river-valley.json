@@ -2,9 +2,6 @@
  "id": "us-ohio-river-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Ohio River Valley (Ohio River limestone-hill Chambourcin, Vidal Blanc, Traminette and Cabernet Franc)",
- "colour": "White and red",
- "grape": "Chambourcin, Vidal Blanc, Traminette",
  "say": [
   {
    "text": "Ohio River Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp Vidal Blanc and floral Traminette whites alongside medium-bodied Chambourcin, Cabernet Franc and Norton reds from river-moderated limestone hills.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.78",
-    "title": "27 CFR § 9.78 Ohio River Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Broad four-state Ohio River watershed appellation producing dry and off-dry hybrid and vinifera wines.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.78",
-    "title": "27 CFR § 9.78 Ohio River Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Chambourcin, Vidal Blanc, Traminette, Cabernet Franc, Norton and Seyval Blanc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.78",
-    "title": "27 CFR § 9.78 Ohio River Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Ohio River Valley AVA (27 CFR § 9.78, effective 7 September 1983): standalone four-state river-basin AVA (IN, KY, OH, WV; contains Kanawha River Valley); ≥85% grapes grown in the AVA.",
+  "text": "Ohio River Valley AVA (27 CFR § 9.78, effective 7 September 1983): not inside a larger AVA; contains the Kanawha River Valley AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.78",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,20 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.78 rule names no specific dish pairings."
  },
- "foods": [
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-kanawha-river-valley",
-   "why": "Nested West Virginia river-valley sub-AVA"
-  },
-  {
-   "id": "us-indiana-uplands",
-   "why": "Overlapping south-central Indiana hill-country AVA"
-  },
-  {
-   "id": "us-lake-erie",
-   "why": "Northern Ohio Great Lakes appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Ohio River Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-kanawha-river-valley",
+   "why": "A smaller AVA inside it."
+  },
+  {
+   "id": "us-indiana-uplands",
+   "why": "About 235 km to the west, centre to centre."
+  }
+ ]
 }

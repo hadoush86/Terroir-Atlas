@@ -2,9 +2,6 @@
  "id": "us-north-fork-of-roanoke",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "North Fork of Roanoke (southwestern Virginia mountain-valley Cabernet Franc, Chardonnay and Vidal Blanc)",
- "colour": "White and red",
- "grape": "Cabernet Franc, Chardonnay, Vidal Blanc",
  "say": [
   {
    "text": "North Fork of Roanoke",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp Chardonnay and Vidal Blanc alongside savoury, cool-night Cabernet Franc and Chambourcin from 1,200–2,200 ft limestone-and-shale ridges.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.65",
-    "title": "27 CFR § 9.65 North Fork of Roanoke",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Southwestern Virginia Appalachian valley dry whites and medium-bodied reds.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.65",
-    "title": "27 CFR § 9.65 North Fork of Roanoke",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Franc, Chardonnay, Vidal Blanc, Chambourcin and Riesling.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.65",
-    "title": "27 CFR § 9.65 North Fork of Roanoke",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "North Fork of Roanoke AVA (27 CFR § 9.65, effective 16 May 1983): standalone southwestern Virginia Appalachian-valley AVA; ≥85% grapes grown in the AVA.",
+  "text": "North Fork of Roanoke AVA (27 CFR § 9.65, effective 16 May 1983): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.65",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.65 rule names no specific dish pairings."
  },
- "foods": [
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-rocky-knob",
-   "why": "Adjacent Blue Ridge mountain AVA immediately south"
-  },
-  {
-   "id": "us-shenandoah-valley",
-   "why": "Appalachian valley AVA immediately northeast"
-  },
-  {
-   "id": "us-monticello",
-   "why": "Central Virginia Piedmont appellation to the northeast"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of North Fork of Roanoke estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-rocky-knob",
+   "why": "About 45 km to the south, centre to centre."
+  },
+  {
+   "id": "us-shenandoah-valley",
+   "why": "About 205 km to the north-east, centre to centre."
+  },
+  {
+   "id": "us-monticello",
+   "why": "About 180 km to the north-east, centre to centre."
+  }
+ ]
 }

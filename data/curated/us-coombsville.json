@@ -2,9 +2,6 @@
  "id": "us-coombsville",
  "kind": "typical",
  "checked": "2026-12-27",
- "wine": "Coombsville (cool southern Napa volcanic-caldera Cabernet Sauvignon)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Merlot, Chardonnay",
  "say": [
   {
    "text": "Coombsville",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Fresh, finely structured Napa Cabernet Sauvignon and Merlot with dark-fruit purity, volcanic-ash minerality and softer tannins than hotter northern Napa sub-AVAs, plus crisp Chardonnay.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.223",
-    "title": "27 CFR § 9.223 Coombsville",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Cool-bay-moderated full-bodied dry Bordeaux-variety reds and bright-acid Chardonnay.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.223",
-    "title": "27 CFR § 9.223 Coombsville",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Merlot, Cabernet Franc, Syrah and Chardonnay.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.223",
-    "title": "27 CFR § 9.223 Coombsville",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Coombsville AVA (27 CFR § 9.223): nested within Napa Valley and North Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Coombsville AVA (27 CFR § 9.223): within the North Coast and Napa Valley AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.223",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Cupped volcanic caldera east of the city of Napa at the cool southern end of Napa Valley (California) on volcanic ash and alluvial gravel.",
+  "text": "Cupped basin east of the city of Napa at the southern end of Napa Valley, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.223",
@@ -107,11 +67,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "temp": {
-  "text": "16–17 °C, the general guide for red wine; above about 18 °C the alcohol starts to taste hot.",
+  "text": "General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.",
   "general": true,
   "src": [
    {
@@ -124,7 +91,7 @@
   ]
  },
  "glass": {
-  "text": "General guidance for red wine: a stemmed glass with a wide, rounded bowl that closes in at the top; fill it to about a third and hold it by the foot.",
+  "text": "General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.",
   "general": true,
   "src": [
    {
@@ -145,26 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.223 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-oak-knoll-district-of-napa-valley",
-   "why": "Neighbouring cool southern Napa Valley floor AVA immediately to the north-west"
-  },
-  {
-   "id": "us-atlas-peak",
-   "why": "Higher-elevation volcanic Vaca Range AVA immediately north of Coombsville"
-  },
-  {
-   "id": "us-los-carneros",
-   "why": "Coolest San Pablo Bay-facing Napa/Sonoma neighbour to the south-west"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Coombsville estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-oak-knoll-district-of-napa-valley",
+   "why": "About 8 km to the north-west, centre to centre; also inside the Napa Valley AVA."
+  },
+  {
+   "id": "us-atlas-peak",
+   "why": "About 13 km to the north, centre to centre; also inside the Napa Valley AVA."
+  },
+  {
+   "id": "us-los-carneros",
+   "why": "About 16 km to the south-west, centre to centre; also inside the North Coast AVA."
+  }
+ ]
 }

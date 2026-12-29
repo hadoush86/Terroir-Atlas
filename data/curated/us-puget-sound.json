@@ -2,9 +2,6 @@
  "id": "us-puget-sound",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Puget Sound (maritime western Washington Madeleine Angevine, Siegerrebe, Pinot Gris and Pinot Noir)",
- "colour": "White and red",
- "grape": "Madeleine Angevine, Siegerrebe, Pinot Noir",
  "say": [
   {
    "text": "Puget Sound",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp, floral Madeleine Angevine, aromatic Siegerrebe and light-bodied Pinot Noir grown in cool maritime summers on glacial-till soils.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.151",
-    "title": "27 CFR § 9.151 Puget Sound",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Washington’s only AVA west of the Cascades: cool-climate maritime dry and off-dry whites and light reds.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.151",
-    "title": "27 CFR § 9.151 Puget Sound",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Madeleine Angevine, Siegerrebe, Pinot Gris, Müller-Thurgau and Pinot Noir.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.151",
-    "title": "27 CFR § 9.151 Puget Sound",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Puget Sound AVA (27 CFR § 9.151, effective 4 October 1995): standalone western Washington maritime AVA; ≥85% grapes grown in the AVA.",
+  "text": "Puget Sound AVA (27 CFR § 9.151, effective 4 October 1995): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.151",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,20 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.151 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-willamette-valley",
-   "why": "Cool-climate Pacific Northwest Pinot Noir appellation to the south"
-  },
-  {
-   "id": "us-columbia-gorge",
-   "why": "Cascade-gap Pacific Northwest appellation to the southeast"
-  },
-  {
-   "id": "us-columbia-valley",
-   "why": "Arid eastern Washington macro-AVA across the Cascades"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Puget Sound estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-columbia-gorge",
+   "why": "About 265 km to the south, centre to centre."
+  },
+  {
+   "id": "us-columbia-valley",
+   "why": "About 285 km to the south-east, centre to centre."
+  }
+ ]
 }

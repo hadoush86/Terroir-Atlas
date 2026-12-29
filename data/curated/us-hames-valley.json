@@ -2,9 +2,6 @@
  "id": "us-hames-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Hames Valley (warm southern Monterey Cabernet Sauvignon, Syrah, Merlot and Petite Sirah)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Syrah, Merlot",
  "say": [
   {
    "text": "Hames Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Ripe, full-bodied Cabernet Sauvignon, Syrah, Merlot and Petite Sirah with fresh evening acidity from wide inland diurnal swings.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.147",
-    "title": "27 CFR § 9.147 Hames Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Warmest southern pocket of Monterey County producing ripe dry reds near the San Luis Obispo line.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.147",
-    "title": "27 CFR § 9.147 Hames Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Syrah, Merlot, Petite Sirah and Zinfandel.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.147",
-    "title": "27 CFR § 9.147 Hames Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Hames Valley AVA (27 CFR § 9.147, effective 25 April 1994): nested within Monterey and Central Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Hames Valley AVA (27 CFR § 9.147, effective 25 April 1994): within the Central Coast and Monterey AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.147",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Sheltered valley in southern Monterey County northwest of Paso Robles, California.",
+  "text": "Valley in southern Monterey County northwest of Paso Robles, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.147",
     "title": "27 CFR § 9.147 Hames Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.147 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-monterey",
-   "why": "Parent Monterey appellation"
-  },
-  {
-   "id": "us-san-antonio-valley",
-   "why": "Adjacent warm southern Monterey neighbour immediately west"
-  },
-  {
-   "id": "us-paso-robles",
-   "why": "Major warm-climate Central Coast neighbour immediately south"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Hames Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-monterey",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-san-antonio-valley",
+   "why": "About 20 km to the west, centre to centre; also inside the Central Coast AVA."
+  },
+  {
+   "id": "us-paso-robles",
+   "why": "About 45 km to the south-east, centre to centre; also inside the Central Coast AVA."
+  }
+ ]
 }

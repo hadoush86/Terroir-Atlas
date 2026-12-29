@@ -2,9 +2,6 @@
  "id": "us-isle-st-george",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Isle St. George (Lake Erie island Catawba, Niagara, Vidal Blanc and Riesling)",
- "colour": "White and red",
- "grape": "Catawba, Vidal Blanc, Riesling",
  "say": [
   {
    "text": "Isle St. George",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp, aromatic Vidal Blanc and Riesling alongside fruit-forward Catawba and Niagara benefiting from a long, lake-moderated island frost-free season.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.51",
-    "title": "27 CFR § 9.51 Isle St. George",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Small western Lake Erie island appellation in northern Ohio.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.51",
-    "title": "27 CFR § 9.51 Isle St. George",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Catawba, Niagara, Vidal Blanc, Riesling and Chardonnay.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.51",
-    "title": "27 CFR § 9.51 Isle St. George",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Isle St. George AVA (27 CFR § 9.51, effective 20 August 1982): nested within Lake Erie AVA; ≥85% grapes grown in the AVA.",
+  "text": "Isle St. George AVA (27 CFR § 9.51, effective 20 August 1982): within the Lake Erie AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.51",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.51 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-lake-erie",
-   "why": "Parent Lake Erie appellation"
-  },
-  {
-   "id": "us-grand-river-valley",
-   "why": "Fellow Ohio Lake Erie sub-AVA to the east"
-  },
-  {
-   "id": "us-lake-michigan-shore",
-   "why": "Fellow Great Lakes appellation in southwestern Michigan"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Isle St. George estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-lake-erie",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-grand-river-valley",
+   "why": "About 145 km to the east, centre to centre; also inside the Lake Erie AVA."
+  },
+  {
+   "id": "us-lake-michigan-shore",
+   "why": "About 275 km to the west, centre to centre."
+  }
+ ]
 }

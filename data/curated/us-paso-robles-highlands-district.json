@@ -2,9 +2,6 @@
  "id": "us-paso-robles-highlands-district",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Paso Robles Highlands District (high-elevation southeastern Paso Robles Cabernet Sauvignon, Syrah and Petite Sirah)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Syrah, Petite Sirah",
  "say": [
   {
    "text": "Paso Robles Highlands District",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Intense, dark-fruited Cabernet Sauvignon, Syrah, Petite Sirah and Zinfandel shaped by hot, sunny days and sharp continental night drops at 1,160–2,086 feet.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.243",
-    "title": "27 CFR § 9.243 Paso Robles Highlands District",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Highest, most continental southeastern sub-AVA of Paso Robles.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.243",
-    "title": "27 CFR § 9.243 Paso Robles Highlands District",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Syrah, Petite Sirah, Zinfandel and Mourvèdre.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.243",
-    "title": "27 CFR § 9.243 Paso Robles Highlands District",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Paso Robles Highlands District AVA (27 CFR § 9.243, effective 10 November 2014): nested within Paso Robles and Central Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Paso Robles Highlands District AVA (27 CFR § 9.243, effective 10 November 2014): within the Central Coast and Paso Robles AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.243",
@@ -94,6 +47,13 @@
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -106,6 +66,13 @@
     "title": "27 CFR § 9.243 Paso Robles Highlands District",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.243 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-paso-robles",
-   "why": "Parent Paso Robles appellation"
-  },
-  {
-   "id": "us-creston-district",
-   "why": "Adjacent southeastern Paso Robles sub-AVA immediately west"
-  },
-  {
-   "id": "us-san-juan-creek",
-   "why": "Adjacent eastern Paso Robles sub-AVA immediately north"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Paso Robles Highlands District estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-paso-robles",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-creston-district",
+   "why": "About 15 km to the west, centre to centre; also inside the Paso Robles AVA."
+  },
+  {
+   "id": "us-san-juan-creek",
+   "why": "About 14 km to the north-west, centre to centre; also inside the Paso Robles AVA."
+  }
+ ]
 }

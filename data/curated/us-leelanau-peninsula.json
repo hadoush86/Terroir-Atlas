@@ -2,9 +2,6 @@
  "id": "us-leelanau-peninsula",
  "kind": "typical",
  "checked": "2026-12-27",
- "wine": "Leelanau Peninsula (45th-parallel Lake Michigan Riesling and Pinot Gris)",
- "colour": "White, red and sparkling",
- "grape": "Riesling, Pinot Gris, Cabernet Franc",
  "say": [
   {
    "text": "Leelanau Peninsula",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp, aromatic cool-climate Riesling, Pinot Gris and Pinot Blanc with orchard-fruit purity and brisk acidity, alongside light-bodied Cabernet Franc, Pinot Noir and traditional-method sparkling wines.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.40",
-    "title": "27 CFR § 9.40 Leelanau Peninsula",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Lake-effect cool-climate dry and off-dry aromatic whites, crisp sparkling wines and light reds.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.40",
-    "title": "27 CFR § 9.40 Leelanau Peninsula",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Riesling, Pinot Gris, Pinot Blanc, Chardonnay, Pinot Noir and Cabernet Franc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.40",
-    "title": "27 CFR § 9.40 Leelanau Peninsula",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Leelanau Peninsula AVA (27 CFR § 9.40, effective 15 March 1982): ≥85% grapes grown in the AVA.",
+  "text": "Leelanau Peninsula AVA (27 CFR § 9.40, effective 15 March 1982): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.40",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Sandy glacial-moraine peninsula extending into Lake Michigan along the 45th parallel in north-western Michigan.",
+  "text": "Peninsula extending into Lake Michigan along the 45th parallel in north-western Michigan.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.40",
@@ -145,27 +105,16 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.40 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-old-mission-peninsula",
-   "why": "Adjacent northern Michigan Grand Traverse Bay peninsula AVA"
-  },
-  {
-   "id": "us-lake-michigan-shore",
-   "why": "Southern Michigan lake-effect AVA along Lake Michigan"
-  },
-  {
-   "id": "us-seneca-lake",
-   "why": "Fellow Great Lakes-belt cool-climate Riesling AVA in New York"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Leelanau Peninsula estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-old-mission-peninsula",
+   "why": "About 20 km to the east, centre to centre."
+  }
+ ]
 }

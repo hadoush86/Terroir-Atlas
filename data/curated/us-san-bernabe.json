@@ -2,9 +2,6 @@
  "id": "us-san-bernabe",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "San Bernabe (Salinas Valley windblown-sand Chardonnay, Merlot, Cabernet Sauvignon and Pinot Noir)",
- "colour": "Red and white",
- "grape": "Chardonnay, Cabernet Sauvignon, Pinot Noir",
  "say": [
   {
    "text": "San Bernabe",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Fresh-fruited Chardonnay and Pinot Noir alongside supple Merlot, Cabernet Sauvignon and Syrah from rolling windblown sandy hills in the central Salinas Valley.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.171",
-    "title": "27 CFR § 9.171 San Bernabe",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Mid-Salinas Valley Monterey sub-AVA bridging cool northern fog and warm southern sun.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.171",
-    "title": "27 CFR § 9.171 San Bernabe",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Chardonnay, Merlot, Cabernet Sauvignon, Pinot Noir, Syrah and Riesling.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.171",
-    "title": "27 CFR § 9.171 San Bernabe",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "San Bernabe AVA (27 CFR § 9.171, effective 30 August 2004): nested within Monterey and Central Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "San Bernabe AVA (27 CFR § 9.171, effective 30 August 2004): within the Central Coast and Monterey AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.171",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Windblown sandy hills near King City in the central-southern Salinas Valley, Monterey County, California.",
+  "text": "Hills near King City in the central-southern Salinas Valley, Monterey County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.171",
     "title": "27 CFR § 9.171 San Bernabe",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,28 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.171 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-monterey",
-   "why": "Parent Monterey appellation"
-  },
-  {
-   "id": "us-san-lucas",
-   "why": "Adjacent warmer southern Salinas Valley sub-AVA immediately south"
-  },
-  {
-   "id": "us-arroyo-seco",
-   "why": "Cooler wind-swept Monterey sub-AVA to the northwest"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of San Bernabe estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-monterey",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-san-lucas",
+   "why": "About 14 km to the south-east, centre to centre; also inside the Monterey AVA."
+  },
+  {
+   "id": "us-arroyo-seco",
+   "why": "About 25 km to the north-west, centre to centre; also inside the Monterey AVA."
+  }
+ ]
 }

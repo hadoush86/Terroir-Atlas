@@ -2,9 +2,6 @@
  "id": "us-cayuga-lake",
  "kind": "typical",
  "checked": "2026-12-27",
- "wine": "Cayuga Lake (Finger Lakes Riesling, Chardonnay, Cabernet Franc and Pinot Noir)",
- "colour": "White and red",
- "grape": "Riesling, Cabernet Franc, Chardonnay",
  "say": [
   {
    "text": "Cayuga Lake",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "High-acid, crisp Riesling and Chardonnay alongside cool-climate Cabernet Franc and Pinot Noir moderated by deep glacial Cayuga Lake.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.127",
-    "title": "27 CFR § 9.127 Cayuga Lake",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Cool-climate lake-moderated dry and off-dry whites and fresh reds in the eastern Finger Lakes.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.127",
-    "title": "27 CFR § 9.127 Cayuga Lake",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Riesling, Chardonnay, Cabernet Franc and Pinot Noir.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.127",
-    "title": "27 CFR § 9.127 Cayuga Lake",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Cayuga Lake AVA (27 CFR § 9.127, effective 25 April 1988): nested within Finger Lakes AVA; ≥85% grapes grown in the AVA.",
+  "text": "Cayuga Lake AVA (27 CFR § 9.127, effective 25 April 1988): within the Finger Lakes AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.127",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Steep lake-facing slopes surrounding Cayuga Lake in central New York State.",
+  "text": "Lake-facing slopes surrounding Cayuga Lake in central New York State.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.127",
@@ -145,27 +105,20 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.127 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-finger-lakes",
-   "why": "Parent Finger Lakes appellation"
-  },
-  {
-   "id": "us-seneca-lake",
-   "why": "Neighbouring deep glacial lake AVA immediately west"
-  },
-  {
-   "id": "us-old-mission-peninsula",
-   "why": "Fellow cool lake-moderated Riesling AVA in Michigan"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Cayuga Lake estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-finger-lakes",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-seneca-lake",
+   "why": "About 20 km to the west, centre to centre; also inside the Finger Lakes AVA."
+  }
+ ]
 }

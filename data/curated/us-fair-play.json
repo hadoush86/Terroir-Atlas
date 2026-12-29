@@ -2,9 +2,6 @@
  "id": "us-fair-play",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Fair Play (high-elevation granitic Sierra Foothills Zinfandel, Cabernet Sauvignon and Syrah)",
- "colour": "Red and white",
- "grape": "Zinfandel, Cabernet Sauvignon, Syrah",
  "say": [
   {
    "text": "Fair Play",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Structured, mountain-grown Zinfandel, Cabernet Sauvignon, Syrah and Barbera with bright acidity from decomposed-granite ridges.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.168",
-    "title": "27 CFR § 9.168 Fair Play",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "High-altitude southern El Dorado dry reds grown between 2,000 and 3,000 feet.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.168",
-    "title": "27 CFR § 9.168 Fair Play",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Zinfandel, Cabernet Sauvignon, Syrah, Barbera and Petite Sirah.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.168",
-    "title": "27 CFR § 9.168 Fair Play",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Fair Play AVA (27 CFR § 9.168, effective 27 April 2001): nested within El Dorado and Sierra Foothills AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Fair Play AVA (27 CFR § 9.168, effective 27 April 2001): within the Sierra Foothills and El Dorado AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.168",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Decomposed-granite ridges in southern El Dorado County, California.",
+  "text": "Ridges in southern El Dorado County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.168",
     "title": "27 CFR § 9.168 Fair Play",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.168 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-el-dorado",
-   "why": "Parent El Dorado appellation"
-  },
-  {
-   "id": "us-sierra-foothills",
-   "why": "Overarching Sierra Foothills appellation"
-  },
-  {
-   "id": "us-california-shenandoah-valley",
-   "why": "Adjacent Amador County Zinfandel neighbour immediately south"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Fair Play estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-el-dorado",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-sierra-foothills",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-california-shenandoah-valley",
+   "why": "About 14 km to the south-west, centre to centre; also inside the Sierra Foothills AVA."
+  }
+ ]
 }

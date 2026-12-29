@@ -2,9 +2,6 @@
  "id": "us-white-bluffs",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "White Bluffs (Columbia River plateau Cabernet Sauvignon, Merlot, Syrah and Riesling)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Merlot, Syrah",
  "say": [
   {
    "text": "White Bluffs",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Ripe, finely structured Cabernet Sauvignon, Merlot and Syrah alongside crisp Riesling from elevated caliche-rich Ringold Formation bluffs.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.275",
-    "title": "27 CFR § 9.275 White Bluffs",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Elevated south-central Washington plateau sub-AVA overlooking the Columbia River.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.275",
-    "title": "27 CFR § 9.275 White Bluffs",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Merlot, Syrah, Chardonnay and Riesling.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.275",
-    "title": "27 CFR § 9.275 White Bluffs",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "White Bluffs AVA (27 CFR § 9.275, effective 19 July 2021): nested within Columbia Valley AVA; ≥85% grapes grown in the AVA.",
+  "text": "White Bluffs AVA (27 CFR § 9.275, effective 19 July 2021): within the Columbia Valley AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.275",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Elevated sedimentary plateau north of Pasco in Franklin County, south-central Washington.",
+  "text": "Elevated plateau north of Pasco in Franklin County, south-central Washington.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.275",
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.275 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-columbia-valley",
-   "why": "Parent Columbia Valley appellation"
-  },
-  {
-   "id": "us-wahluke-slope",
-   "why": "Warm Columbia Valley benchland sub-AVA to the northwest"
-  },
-  {
-   "id": "us-red-mountain",
-   "why": "Structured Yakima–Columbia Valley neighbour immediately southwest"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of White Bluffs estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-columbia-valley",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-wahluke-slope",
+   "why": "About 50 km to the north-west, centre to centre; also inside the Columbia Valley AVA."
+  },
+  {
+   "id": "us-red-mountain",
+   "why": "About 35 km to the south-west, centre to centre; also inside the Columbia Valley AVA."
+  }
+ ]
 }

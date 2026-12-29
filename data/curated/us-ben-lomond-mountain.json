@@ -2,9 +2,6 @@
  "id": "us-ben-lomond-mountain",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Ben Lomond Mountain (coastal Santa Cruz Mountains Chardonnay, Pinot Noir and Cabernet Sauvignon)",
- "colour": "White and red",
- "grape": "Chardonnay, Pinot Noir, Cabernet Sauvignon",
  "say": [
   {
    "text": "Ben Lomond Mountain",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp, mineral-edged Chardonnay and bright-fruited Pinot Noir alongside taut Cabernet Sauvignon from coastal granite-derived ridges.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.118",
-    "title": "27 CFR § 9.118 Ben Lomond Mountain",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Maritime-cooled Santa Cruz Mountains ridge-top dry whites and medium-to-full-bodied reds.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.118",
-    "title": "27 CFR § 9.118 Ben Lomond Mountain",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Chardonnay, Pinot Noir, Cabernet Sauvignon and Merlot.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.118",
-    "title": "27 CFR § 9.118 Ben Lomond Mountain",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Ben Lomond Mountain AVA (27 CFR § 9.118, effective 8 January 1988): nested within Santa Cruz Mountains AVA; ≥85% grapes grown in the AVA.",
+  "text": "Ben Lomond Mountain AVA (27 CFR § 9.118, effective 8 January 1988): within the Santa Cruz Mountains AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.118",
@@ -94,6 +47,13 @@
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -106,6 +66,13 @@
     "title": "27 CFR § 9.118 Ben Lomond Mountain",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,28 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.118 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-santa-cruz-mountains",
-   "why": "Parent Santa Cruz Mountains appellation"
-  },
-  {
-   "id": "us-central-coast",
-   "why": "Coastal California appellation surrounding Monterey Bay"
-  },
-  {
-   "id": "us-carmel-valley",
-   "why": "Fellow coastal mountain AVA south across Monterey Bay"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Ben Lomond Mountain estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-santa-cruz-mountains",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-central-coast",
+   "why": "About 125 km to the south-east, centre to centre."
+  },
+  {
+   "id": "us-carmel-valley",
+   "why": "About 85 km to the south-east, centre to centre."
+  }
+ ]
 }

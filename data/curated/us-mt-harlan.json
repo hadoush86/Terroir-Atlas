@@ -2,9 +2,6 @@
  "id": "us-mt-harlan",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Mt. Harlan (high-altitude Gabilan limestone Pinot Noir, Chardonnay and Viognier)",
- "colour": "Red and white",
- "grape": "Pinot Noir, Chardonnay, Viognier",
  "say": [
   {
    "text": "Mt. Harlan",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Taut, mineral-driven Pinot Noir, chalky Chardonnay and aromatic Viognier grown on fractured limestone ridges at 1,800–2,200 feet.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.131",
-    "title": "27 CFR § 9.131 Mt. Harlan",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "High-elevation limestone mountain AVA in San Benito County overlooking Monterey Bay.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.131",
-    "title": "27 CFR § 9.131 Mt. Harlan",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Pinot Noir, Chardonnay, Viognier and Aligoté.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.131",
-    "title": "27 CFR § 9.131 Mt. Harlan",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Mt. Harlan AVA (27 CFR § 9.131, effective 17 December 1990): nested within Gabilan Mountains and Central Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Mt. Harlan AVA (27 CFR § 9.131, effective 17 December 1990): within the Central Coast and Gabilan Mountains AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.131",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Limestone-and-granite ridges of Mount Harlan in the Gabilan Mountains, San Benito County, California.",
+  "text": "Ridges of Mount Harlan in the Gabilan Mountains, San Benito County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.131",
     "title": "27 CFR § 9.131 Mt. Harlan",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.131 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-gabilan-mountains",
-   "why": "Parent Gabilan Mountains appellation"
-  },
-  {
-   "id": "us-chalone",
-   "why": "Fellow high-elevation Gabilan limestone sub-AVA to the south"
-  },
-  {
-   "id": "us-cienega-valley",
-   "why": "Adjacent San Benito County valley AVA immediately north"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Mt. Harlan estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-gabilan-mountains",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-chalone",
+   "why": "About 30 km to the south-east, centre to centre; also inside the Gabilan Mountains AVA."
+  },
+  {
+   "id": "us-cienega-valley",
+   "why": "About 5 km to the north-east, centre to centre; also inside the Central Coast AVA."
+  }
+ ]
 }

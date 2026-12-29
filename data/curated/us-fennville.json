@@ -2,9 +2,6 @@
  "id": "us-fennville",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Fennville (Lake Michigan glacial-ridge Riesling, Pinot Grigio, Chardonnay and Cabernet Franc)",
- "colour": "White and red",
- "grape": "Riesling, Pinot Grigio, Cabernet Franc",
  "say": [
   {
    "text": "Fennville",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp, high-acid Riesling, Pinot Grigio and Chardonnay alongside bright Cabernet Franc moderated by Lake Michigan breezes and snow cover.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.33",
-    "title": "27 CFR § 9.33 Fennville",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Southwestern Michigan lake-effect dry and off-dry whites and cool-climate reds.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.33",
-    "title": "27 CFR § 9.33 Fennville",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Riesling, Pinot Grigio, Chardonnay, Pinot Noir, Cabernet Franc and Vidal Blanc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.33",
-    "title": "27 CFR § 9.33 Fennville",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Fennville AVA (27 CFR § 9.33, effective 19 October 1981): nested within Lake Michigan Shore AVA; ≥85% grapes grown in the AVA.",
+  "text": "Fennville AVA (27 CFR § 9.33, effective 19 October 1981): within the Lake Michigan Shore AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.33",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Sandy glacial ridges inland from Lake Michigan in Allegan County, southwestern Michigan.",
+  "text": "Ridges inland from Lake Michigan in Allegan County, southwestern Michigan.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.33",
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.33 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-lake-michigan-shore",
-   "why": "Parent Lake Michigan Shore appellation"
-  },
-  {
-   "id": "us-old-mission-peninsula",
-   "why": "Northern Michigan lake-moderated Riesling AVA"
-  },
-  {
-   "id": "us-leelanau-peninsula",
-   "why": "Northern Michigan bay-moderated Riesling AVA"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Fennville estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-lake-michigan-shore",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-old-mission-peninsula",
+   "why": "About 265 km to the north, centre to centre."
+  },
+  {
+   "id": "us-leelanau-peninsula",
+   "why": "About 265 km to the north, centre to centre."
+  }
+ ]
 }

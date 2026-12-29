@@ -2,9 +2,6 @@
  "id": "us-bell-mountain",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Bell Mountain (Texas Hill Country granite-slope Cabernet Sauvignon, Tempranillo and Viognier)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Tempranillo, Viognier",
  "say": [
   {
    "text": "Bell Mountain",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Warm-fruited, structured Cabernet Sauvignon and Tempranillo alongside ripe, aromatic Viognier from south-facing granite and sandstone slopes.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.55",
-    "title": "27 CFR § 9.55 Bell Mountain",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Texas’s first AVA: elevated Hill Country dry reds and Mediterranean whites.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.55",
-    "title": "27 CFR § 9.55 Bell Mountain",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Tempranillo, Sangiovese, Syrah and Viognier.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.55",
-    "title": "27 CFR § 9.55 Bell Mountain",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Bell Mountain AVA (27 CFR § 9.55, effective 10 November 1986): nested within Texas Hill Country AVA; ≥85% grapes grown in the AVA.",
+  "text": "Bell Mountain AVA (27 CFR § 9.55, effective 10 November 1986): within the Texas Hill Country AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.55",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,20 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.55 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-texas-hill-country",
-   "why": "Parent Texas Hill Country appellation"
-  },
-  {
-   "id": "us-fredericksburg-in-the-texas-hill-country",
-   "why": "Neighbouring Hill Country sub-AVA immediately south"
-  },
-  {
-   "id": "us-texas-high-plains",
-   "why": "High-elevation West Texas grape-growing appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Bell Mountain estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-texas-hill-country",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-fredericksburg-in-the-texas-hill-country",
+   "why": "About 20 km to the south-west, centre to centre; also inside the Texas Hill Country AVA."
+  }
+ ]
 }

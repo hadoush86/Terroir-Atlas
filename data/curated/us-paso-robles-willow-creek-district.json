@@ -2,9 +2,6 @@
  "id": "us-paso-robles-willow-creek-district",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Paso Robles Willow Creek District (west-side Paso Robles calcareous-hill Syrah, Grenache, Mourvèdre and Cabernet Sauvignon)",
- "colour": "Red and white",
- "grape": "Syrah, Grenache, Cabernet Sauvignon",
  "say": [
   {
    "text": "Paso Robles Willow Creek District",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Structured, savoury Syrah, Grenache, Mourvèdre and Cabernet Sauvignon alongside mineral Viognier from steep calcareous hills cooled through the Templeton Gap.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.244",
-    "title": "27 CFR § 9.244 Paso Robles Willow Creek District",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Cool, high-rainfall southwestern Paso Robles sub-AVA on fractured limestone soils.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.244",
-    "title": "27 CFR § 9.244 Paso Robles Willow Creek District",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Syrah, Grenache, Mourvèdre, Cabernet Sauvignon, Zinfandel and Viognier.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.244",
-    "title": "27 CFR § 9.244 Paso Robles Willow Creek District",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Paso Robles Willow Creek District AVA (27 CFR § 9.244, effective 10 November 2014): nested within Paso Robles and Central Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Paso Robles Willow Creek District AVA (27 CFR § 9.244, effective 10 November 2014): within the Central Coast and Paso Robles AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.244",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Steep calcareous Santa Lucia foothills in southwestern Paso Robles, San Luis Obispo County, California.",
+  "text": "Steep Santa Lucia foothills in southwestern Paso Robles, San Luis Obispo County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.244",
     "title": "27 CFR § 9.244 Paso Robles Willow Creek District",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.244 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-adelaida-district",
-   "why": "Adjacent cool calcareous west-side Paso Robles sub-AVA immediately north"
-  },
-  {
-   "id": "us-templeton-gap-district",
-   "why": "Adjacent wind-cooled Paso Robles sub-AVA immediately east"
-  },
-  {
-   "id": "us-paso-robles",
-   "why": "Parent Paso Robles appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Paso Robles Willow Creek District estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-adelaida-district",
+   "why": "About 9 km to the north-west, centre to centre; also inside the Paso Robles AVA."
+  },
+  {
+   "id": "us-templeton-gap-district",
+   "why": "About 6 km to the south-east, centre to centre; also inside the Paso Robles AVA."
+  },
+  {
+   "id": "us-paso-robles",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

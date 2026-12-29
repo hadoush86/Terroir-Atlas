@@ -2,9 +2,6 @@
  "id": "us-texas-davis-mountains",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Texas Davis Mountains (high-altitude West Texas volcanic Cabernet Sauvignon, Tempranillo, Syrah and Sauvignon Blanc)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Tempranillo, Syrah",
  "say": [
   {
    "text": "Texas Davis Mountains",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Bright, structured Cabernet Sauvignon, Tempranillo and Syrah alongside crisp Sauvignon Blanc from volcanic mountain basins at 4,500–8,300 feet.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.155",
-    "title": "27 CFR § 9.155 Texas Davis Mountains",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "High-elevation West Texas sky-island volcanic basins with cool mountain nights.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.155",
-    "title": "27 CFR § 9.155 Texas Davis Mountains",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Tempranillo, Syrah, Merlot and Sauvignon Blanc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.155",
-    "title": "27 CFR § 9.155 Texas Davis Mountains",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Texas Davis Mountains AVA (27 CFR § 9.155, effective 11 March 1998): standalone far West Texas high-altitude AVA; ≥85% grapes grown in the AVA.",
+  "text": "Texas Davis Mountains AVA (27 CFR § 9.155, effective 11 March 1998): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.155",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "High-altitude volcanic basins in the Davis Mountains of Jeff Davis County, far West Texas.",
+  "text": "High basins in the Davis Mountains of Jeff Davis County, far West Texas.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.155",
@@ -145,27 +105,20 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.155 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-texas-high-plains",
-   "why": "High-elevation West Texas plateau appellation to the north"
-  },
-  {
-   "id": "us-mesilla-valley",
-   "why": "Rio Grande border appellation to the northwest"
-  },
-  {
-   "id": "us-texas-hill-country",
-   "why": "Central Texas limestone appellation to the east"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Texas Davis Mountains estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-escondido-valley",
+   "why": "About 150 km to the east, centre to centre."
+  },
+  {
+   "id": "us-mesilla-valley",
+   "why": "About 300 km to the north-west, centre to centre."
+  }
+ ]
 }

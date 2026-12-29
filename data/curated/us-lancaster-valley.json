@@ -2,9 +2,6 @@
  "id": "us-lancaster-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Lancaster Valley (southeastern Pennsylvania limestone-valley Chardonnay, Cabernet Franc and Chambourcin)",
- "colour": "White and red",
- "grape": "Chardonnay, Cabernet Franc, Chambourcin",
  "say": [
   {
    "text": "Lancaster Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Fresh Chardonnay and crisp Vidal Blanc alongside supple Cabernet Franc and Chambourcin from rolling limestone-valley farmland.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.41",
-    "title": "27 CFR § 9.41 Lancaster Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Southeastern Pennsylvania dry and off-dry whites and medium-bodied reds.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.41",
-    "title": "27 CFR § 9.41 Lancaster Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Chardonnay, Cabernet Franc, Chambourcin, Vidal Blanc and Merlot.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.41",
-    "title": "27 CFR § 9.41 Lancaster Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Lancaster Valley AVA (27 CFR § 9.41, effective 12 May 1982): standalone southeastern Pennsylvania limestone-valley AVA; ≥85% grapes grown in the AVA.",
+  "text": "Lancaster Valley AVA (27 CFR § 9.41, effective 12 May 1982): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.41",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Limestone valley across Lancaster and Chester counties in southeastern Pennsylvania.",
+  "text": "Valley across Lancaster and Chester counties in southeastern Pennsylvania.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.41",
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.41 rule names no specific dish pairings."
  },
- "foods": [
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-cumberland-valley",
-   "why": "Neighbouring south-central Pennsylvania AVA to the west"
-  },
-  {
-   "id": "us-catoctin",
-   "why": "Central Maryland Piedmont neighbour to the southwest"
-  },
-  {
-   "id": "us-central-delaware-valley",
-   "why": "Eastern Pennsylvania/New Jersey river-valley AVA to the northeast"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Lancaster Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-cumberland-valley",
+   "why": "About 110 km to the west, centre to centre."
+  },
+  {
+   "id": "us-catoctin",
+   "why": "About 125 km to the south-west, centre to centre."
+  },
+  {
+   "id": "us-central-delaware-valley",
+   "why": "About 115 km to the north-east, centre to centre."
+  }
+ ]
 }

@@ -2,9 +2,6 @@
  "id": "us-yountville",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Yountville (cool southern Napa floor Cabernet Sauvignon, Merlot and Sauvignon Blanc)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Merlot, Sauvignon Blanc",
  "say": [
   {
    "text": "Yountville",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Polished, finely tannic Cabernet Sauvignon and supple Merlot alongside crisp Sauvignon Blanc cooled by morning San Pablo Bay fog.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.160",
-    "title": "27 CFR § 9.160 Yountville",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Moderate, fog-cooled southern Napa Valley sub-AVA producing balanced, structured Bordeaux-variety reds.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.160",
-    "title": "27 CFR § 9.160 Yountville",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Merlot, Cabernet Franc, Malbec and Sauvignon Blanc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.160",
-    "title": "27 CFR § 9.160 Yountville",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Yountville AVA (27 CFR § 9.160, effective 18 May 1999): nested within Napa Valley and North Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Yountville AVA (27 CFR § 9.160, effective 18 May 1999): within the North Coast and Napa Valley AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.160",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Gravelly valley floor and alluvial fans around the town of Yountville in southern Napa Valley, California.",
+  "text": "Valley floor and alluvial fans around the town of Yountville in southern Napa Valley, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.160",
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.160 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-oakville",
-   "why": "Adjacent mid-Napa Valley sub-AVA immediately north"
-  },
-  {
-   "id": "us-oak-knoll-district-of-napa-valley",
-   "why": "Cooler southern Napa Valley neighbour immediately south"
-  },
-  {
-   "id": "us-napa-valley",
-   "why": "Parent Napa Valley appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Yountville estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-oakville",
+   "why": "About 5 km to the north, centre to centre; also inside the Napa Valley AVA."
+  },
+  {
+   "id": "us-oak-knoll-district-of-napa-valley",
+   "why": "About 7 km to the south-east, centre to centre; also inside the Napa Valley AVA."
+  },
+  {
+   "id": "us-napa-valley",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

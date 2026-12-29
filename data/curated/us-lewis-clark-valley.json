@@ -2,9 +2,6 @@
  "id": "us-lewis-clark-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Lewis-Clark Valley (Snake–Clearwater canyon Syrah, Cabernet Sauvignon, Merlot and Riesling)",
- "colour": "Red and white",
- "grape": "Syrah, Cabernet Sauvignon, Riesling",
  "say": [
   {
    "text": "Lewis-Clark Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Ripe, savoury Syrah, Cabernet Sauvignon and Merlot alongside crisp Riesling from deep, low-elevation river-canyon benches.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.256",
-    "title": "27 CFR § 9.256 Lewis-Clark Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Bi-state northern Idaho and southeastern Washington river-canyon dry reds and whites.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.256",
-    "title": "27 CFR § 9.256 Lewis-Clark Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Syrah, Cabernet Sauvignon, Merlot, Cabernet Franc, Chardonnay and Riesling.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.256",
-    "title": "27 CFR § 9.256 Lewis-Clark Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Lewis-Clark Valley AVA (27 CFR § 9.256, effective 20 May 2016): standalone northern Idaho and southeastern Washington river-canyon AVA; ≥85% grapes grown in the AVA.",
+  "text": "Lewis-Clark Valley AVA (27 CFR § 9.256, effective 20 May 2016): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.256",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,20 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.256 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-walla-walla-valley",
-   "why": "Major southeastern Washington/Oregon appellation to the southwest"
-  },
-  {
-   "id": "us-columbia-valley",
-   "why": "Overarching eastern Washington macro-AVA to the west"
-  },
-  {
-   "id": "us-snake-river-valley",
-   "why": "Southern Idaho/Oregon high-desert appellation to the south"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Lewis-Clark Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-walla-walla-valley",
+   "why": "About 130 km to the west, centre to centre."
+  },
+  {
+   "id": "us-columbia-valley",
+   "why": "About 200 km to the west, centre to centre."
+  }
+ ]
 }

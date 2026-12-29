@@ -2,9 +2,6 @@
  "id": "us-upper-hiwassee-highlands",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Upper Hiwassee Highlands (Blue Ridge mountain-valley Cabernet Franc, Merlot, Chambourcin and Chardonnay)",
- "colour": "Red and white",
- "grape": "Cabernet Franc, Chambourcin, Chardonnay",
  "say": [
   {
    "text": "Upper Hiwassee Highlands",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Fresh, medium-bodied Cabernet Franc, Merlot and Chambourcin alongside crisp Chardonnay and Seyval Blanc from cool Blue Ridge mountain valleys.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.234",
-    "title": "27 CFR § 9.234 Upper Hiwassee Highlands",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "High-elevation southern Blue Ridge dry reds and crisp whites straddling Georgia and North Carolina.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.234",
-    "title": "27 CFR § 9.234 Upper Hiwassee Highlands",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Franc, Merlot, Chambourcin, Chardonnay and Seyval Blanc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.234",
-    "title": "27 CFR § 9.234 Upper Hiwassee Highlands",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Upper Hiwassee Highlands AVA (27 CFR § 9.234, effective 18 August 2014): standalone Georgia–North Carolina Blue Ridge AVA; ≥85% grapes grown in the AVA.",
+  "text": "Upper Hiwassee Highlands AVA (27 CFR § 9.234, effective 18 August 2014): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.234",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.234 rule names no specific dish pairings."
  },
- "foods": [
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-dahlonega-plateau",
-   "why": "North Georgia mountain-foothill neighbour immediately south"
-  },
-  {
-   "id": "us-crest-of-the-blue-ridge-henderson-county",
-   "why": "Blue Ridge North Carolina neighbour to the northeast"
-  },
-  {
-   "id": "us-appalachian-high-country",
-   "why": "High-elevation Blue Ridge appellation to the northeast"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Upper Hiwassee Highlands estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-dahlonega-plateau",
+   "why": "About 45 km to the south, centre to centre."
+  },
+  {
+   "id": "us-crest-of-the-blue-ridge-henderson-county",
+   "why": "About 145 km to the east, centre to centre."
+  },
+  {
+   "id": "us-appalachian-high-country",
+   "why": "About 260 km to the north-east, centre to centre."
+  }
+ ]
 }

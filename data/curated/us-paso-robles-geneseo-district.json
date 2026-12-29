@@ -2,9 +2,6 @@
  "id": "us-paso-robles-geneseo-district",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Paso Robles Geneseo District (central-eastern Paso Robles hill Cabernet Sauvignon, Zinfandel, Syrah and Merlot)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Zinfandel, Syrah",
  "say": [
   {
    "text": "Paso Robles Geneseo District",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Concentrated, ripe Cabernet Sauvignon, Zinfandel, Syrah and Merlot with fine-grained structure from rolling calcareous hills tempered by Templeton Gap breezes.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.242",
-    "title": "27 CFR § 9.242 Paso Robles Geneseo District",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Warm rolling-hill Paso Robles sub-AVA located immediately east of Paso Robles city.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.242",
-    "title": "27 CFR § 9.242 Paso Robles Geneseo District",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Zinfandel, Syrah, Merlot and Petite Sirah.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.242",
-    "title": "27 CFR § 9.242 Paso Robles Geneseo District",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Paso Robles Geneseo District AVA (27 CFR § 9.242, effective 10 November 2014): nested within Paso Robles and Central Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Paso Robles Geneseo District AVA (27 CFR § 9.242, effective 10 November 2014): within the Central Coast and Paso Robles AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.242",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Rolling calcareous hills and alluvial terraces in central-eastern Paso Robles, San Luis Obispo County, California.",
+  "text": "Rolling hills and terraces in central-eastern Paso Robles, San Luis Obispo County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.242",
     "title": "27 CFR § 9.242 Paso Robles Geneseo District",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.242 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-paso-robles",
-   "why": "Parent Paso Robles appellation"
-  },
-  {
-   "id": "us-el-pomar-district",
-   "why": "Adjacent Paso Robles sub-AVA immediately south"
-  },
-  {
-   "id": "us-paso-robles-estrella-district",
-   "why": "Adjacent river-terrace Paso Robles sub-AVA immediately north"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Paso Robles Geneseo District estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-paso-robles",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-el-pomar-district",
+   "why": "About 8 km to the south, centre to centre; also inside the Paso Robles AVA."
+  },
+  {
+   "id": "us-paso-robles-estrella-district",
+   "why": "About 9 km to the north, centre to centre; also inside the Paso Robles AVA."
+  }
+ ]
 }

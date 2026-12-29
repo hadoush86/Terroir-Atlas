@@ -2,9 +2,6 @@
  "id": "us-northern-sonoma",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Northern Sonoma (multi-valley Sonoma macro-AVA for Pinot Noir, Chardonnay, Cabernet Sauvignon and Zinfandel)",
- "colour": "Red and white",
- "grape": "Pinot Noir, Cabernet Sauvignon, Zinfandel",
  "say": [
   {
    "text": "Northern Sonoma",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Bridges cool Russian River Pinot Noir and Chardonnay with warm Dry Creek Zinfandel and Alexander Valley Cabernet Sauvignon across eight nested sub-AVAs.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.70",
-    "title": "27 CFR § 9.70 Northern Sonoma",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Broad Sonoma County appellation encompassing northern and central Sonoma wine valleys.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.70",
-    "title": "27 CFR § 9.70 Northern Sonoma",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings span Pinot Noir, Chardonnay, Cabernet Sauvignon, Zinfandel, Sauvignon Blanc and Merlot.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.70",
-    "title": "27 CFR § 9.70 Northern Sonoma",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Northern Sonoma AVA (27 CFR § 9.70, effective 17 June 1985): nested within North Coast AVA (contains 8 sub-AVAs); ≥85% grapes grown in the AVA.",
+  "text": "Northern Sonoma AVA (27 CFR § 9.70, effective 17 June 1985): within the North Coast AVA; 8 smaller AVAs lie wholly or partly inside it. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.70",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Northern and central winegrowing valleys of Sonoma County, California.",
+  "text": "Northern and central valleys of Sonoma County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.70",
     "title": "27 CFR § 9.70 Northern Sonoma",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,28 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.70 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-russian-river-valley",
-   "why": "Cool fog-influenced nested Pinot Noir sub-AVA"
-  },
-  {
-   "id": "us-dry-creek-valley",
-   "why": "Nested Zinfandel and Sauvignon Blanc sub-AVA"
-  },
-  {
-   "id": "us-alexander-valley",
-   "why": "Warm nested Cabernet Sauvignon sub-AVA"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Northern Sonoma estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-russian-river-valley",
+   "why": "A smaller AVA inside it."
+  },
+  {
+   "id": "us-dry-creek-valley",
+   "why": "A smaller AVA inside it."
+  },
+  {
+   "id": "us-alexander-valley",
+   "why": "A smaller AVA inside it."
+  }
+ ]
 }

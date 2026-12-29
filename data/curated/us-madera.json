@@ -2,9 +2,6 @@
  "id": "us-madera",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Madera (San Joaquin Valley warm-climate Zinfandel, Cabernet Sauvignon and fortified wines)",
- "colour": "Red and white",
- "grape": "Zinfandel, Cabernet Sauvignon, French Colombard",
  "say": [
   {
    "text": "Madera",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Ripe, generous Zinfandel and Cabernet Sauvignon alongside crisp French Colombard and rich, sun-ripened fortified dessert wines.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.92",
-    "title": "27 CFR § 9.92 Madera",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Warm Central Valley appellation producing approachable dry wines and historic fortified styles.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.92",
-    "title": "27 CFR § 9.92 Madera",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Zinfandel, Cabernet Sauvignon, Ruby Cabernet, French Colombard, Barbera and Muscat.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.92",
-    "title": "27 CFR § 9.92 Madera",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Madera AVA (27 CFR § 9.92, effective 7 January 1985): standalone Central Valley alluvial-plain AVA; ≥85% grapes grown in the AVA.",
+  "text": "Madera AVA (27 CFR § 9.92, effective 7 January 1985): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.92",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Alluvial plains between the Fresno and San Joaquin rivers across Madera and Fresno counties, California.",
+  "text": "Plains between the Fresno and San Joaquin rivers across Madera and Fresno counties, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.92",
     "title": "27 CFR § 9.92 Madera",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.92 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-lodi",
-   "why": "Cooler Delta-influenced Central Valley appellation to the north"
-  },
-  {
-   "id": "us-sierra-foothills",
-   "why": "Mountain foothill appellation rising immediately east"
-  },
-  {
-   "id": "us-central-coast",
-   "why": "Coastal California macro-AVA across the Coast Ranges to the west"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Madera estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-lodi",
+   "why": "About 170 km to the north-west, centre to centre."
+  },
+  {
+   "id": "us-sierra-foothills",
+   "why": "About 160 km to the north, centre to centre."
+  },
+  {
+   "id": "us-central-coast",
+   "why": "About 120 km to the south-west, centre to centre."
+  }
+ ]
 }

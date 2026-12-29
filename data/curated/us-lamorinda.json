@@ -2,9 +2,6 @@
  "id": "us-lamorinda",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Lamorinda (East Bay oak-hillside Cabernet Sauvignon, Merlot, Syrah and Chardonnay)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Merlot, Chardonnay",
  "say": [
   {
    "text": "Lamorinda",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Balanced, medium-to-full-bodied Cabernet Sauvignon, Merlot and Syrah alongside fresh Chardonnay from sheltered East Bay hillside parcels.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.254",
-    "title": "27 CFR § 9.254 Lamorinda",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Small-lot Contra Costa hillside dry reds and whites east of the Berkeley Hills.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.254",
-    "title": "27 CFR § 9.254 Lamorinda",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Merlot, Syrah, Zinfandel and Chardonnay.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.254",
-    "title": "27 CFR § 9.254 Lamorinda",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Lamorinda AVA (27 CFR § 9.254, effective 25 March 2016): nested within San Francisco Bay and Central Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Lamorinda AVA (27 CFR § 9.254, effective 25 March 2016): within the Central Coast and San Francisco Bay AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.254",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Oak-woodland hills around Lafayette, Moraga and Orinda in western Contra Costa County, California.",
+  "text": "Hills around Lafayette, Moraga and Orinda in western Contra Costa County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.254",
     "title": "27 CFR § 9.254 Lamorinda",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.254 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-san-francisco-bay",
-   "why": "Parent San Francisco Bay appellation"
-  },
-  {
-   "id": "us-contra-costa",
-   "why": "Adjacent eastern Contra Costa old-vine appellation"
-  },
-  {
-   "id": "us-livermore-valley",
-   "why": "Neighbouring East Bay valley appellation to the southeast"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Lamorinda estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-san-francisco-bay",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-contra-costa",
+   "why": "About 40 km to the east, centre to centre; also inside the San Francisco Bay AVA."
+  },
+  {
+   "id": "us-livermore-valley",
+   "why": "About 30 km to the south-east, centre to centre; also inside the San Francisco Bay AVA."
+  }
+ ]
 }

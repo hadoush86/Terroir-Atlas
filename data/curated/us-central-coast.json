@@ -2,9 +2,6 @@
  "id": "us-central-coast",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Central Coast (coastal California macro-AVA for Chardonnay, Pinot Noir, Cabernet Sauvignon and Syrah)",
- "colour": "Red and white",
- "grape": "Chardonnay, Pinot Noir, Cabernet Sauvignon",
  "say": [
   {
    "text": "Central Coast",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Spans crisp, fog-cooled coastal Chardonnay and Pinot Noir to rich inland Cabernet Sauvignon, Syrah and Zinfandel across diverse Pacific-influenced valleys.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.75",
-    "title": "27 CFR § 9.75 Central Coast",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Overarching coastal California appellation linking 44 nested sub-AVAs from San Francisco Bay to Santa Barbara County.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.75",
-    "title": "27 CFR § 9.75 Central Coast",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings span Chardonnay, Pinot Noir, Cabernet Sauvignon, Syrah, Merlot, Sauvignon Blanc and Zinfandel.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.75",
-    "title": "27 CFR § 9.75 Central Coast",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Central Coast AVA (27 CFR § 9.75, effective 24 October 1985): broad coastal California macro-AVA (contains 44 sub-AVAs); ≥85% grapes grown in the AVA.",
+  "text": "Central Coast AVA (27 CFR § 9.75, effective 24 October 1985): not inside a larger AVA; 45 smaller AVAs lie wholly or partly inside it. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.75",
@@ -94,6 +47,13 @@
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -106,6 +66,13 @@
     "title": "27 CFR § 9.75 Central Coast",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,28 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.75 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-paso-robles",
-   "why": "Major nested San Luis Obispo County sub-AVA"
-  },
-  {
-   "id": "us-monterey",
-   "why": "Major nested Salinas Valley and coastal sub-AVA"
-  },
-  {
-   "id": "us-santa-ynez-valley",
-   "why": "Major nested Santa Barbara County sub-AVA"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Central Coast estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-paso-robles",
+   "why": "A smaller AVA inside it."
+  },
+  {
+   "id": "us-monterey",
+   "why": "A smaller AVA inside it."
+  },
+  {
+   "id": "us-santa-ynez-valley",
+   "why": "A smaller AVA inside it."
+  }
+ ]
 }

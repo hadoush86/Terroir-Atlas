@@ -2,9 +2,6 @@
  "id": "us-middleburg-virginia",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Middleburg Virginia (northern Virginia Piedmont Cabernet Franc, Petit Verdot, Viognier and Petit Manseng)",
- "colour": "Red and white",
- "grape": "Cabernet Franc, Petit Verdot, Viognier",
  "say": [
   {
    "text": "Middleburg Virginia",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Savoury, medium-to-full-bodied Cabernet Franc and Petit Verdot alongside crisp Petit Manseng, Viognier and Chardonnay from granitic Piedmont hills.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.225",
-    "title": "27 CFR § 9.225 Middleburg Virginia",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Northern Virginia Piedmont dry reds and aromatic whites between the Blue Ridge and Bull Run mountains.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.225",
-    "title": "27 CFR § 9.225 Middleburg Virginia",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Franc, Petit Verdot, Merlot, Viognier, Chardonnay and Petit Manseng.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.225",
-    "title": "27 CFR § 9.225 Middleburg Virginia",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Middleburg Virginia AVA (27 CFR § 9.225, effective 13 September 2012): standalone northern Virginia Piedmont AVA; ≥85% grapes grown in the AVA.",
+  "text": "Middleburg Virginia AVA (27 CFR § 9.225, effective 13 September 2012): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.225",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.225 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-monticello",
-   "why": "Central Virginia Piedmont appellation to the southwest"
-  },
-  {
-   "id": "us-shenandoah-valley",
-   "why": "Appalachian valley AVA immediately west across the Blue Ridge"
-  },
-  {
-   "id": "us-linganore",
-   "why": "Central Maryland Piedmont neighbour across the Potomac to the northeast"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Middleburg Virginia estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-monticello",
+   "why": "About 140 km to the south-west, centre to centre."
+  },
+  {
+   "id": "us-shenandoah-valley",
+   "why": "About 100 km to the south-west, centre to centre."
+  },
+  {
+   "id": "us-linganore",
+   "why": "About 60 km to the north-east, centre to centre."
+  }
+ ]
 }

@@ -2,9 +2,6 @@
  "id": "us-knights-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Knights Valley (warm inland Sonoma volcanic-alluvial Cabernet Sauvignon, Merlot and Sauvignon Blanc)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Merlot, Sauvignon Blanc",
  "say": [
   {
    "text": "Knights Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Ripe, structured Cabernet Sauvignon and supple Merlot alongside crisp, citrus-driven Sauvignon Blanc from gravelly volcanic alluvial soils.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.76",
-    "title": "27 CFR § 9.76 Knights Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Warmest inland Sonoma County appellation linking Alexander Valley and Calistoga.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.76",
-    "title": "27 CFR § 9.76 Knights Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Merlot, Cabernet Franc, Sauvignon Blanc and Chardonnay.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.76",
-    "title": "27 CFR § 9.76 Knights Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Knights Valley AVA (27 CFR § 9.76, effective 21 November 1983): nested within Northern Sonoma and North Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Knights Valley AVA (27 CFR § 9.76, effective 21 November 1983): within the North Coast and Northern Sonoma AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.76",
@@ -94,6 +47,13 @@
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -106,6 +66,13 @@
     "title": "27 CFR § 9.76 Knights Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.76 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-alexander-valley",
-   "why": "Adjacent northern Sonoma Cabernet neighbour immediately northwest"
-  },
-  {
-   "id": "us-calistoga",
-   "why": "Adjacent northern Napa Valley neighbour immediately southeast"
-  },
-  {
-   "id": "us-chalk-hill",
-   "why": "Volcanic-ash Sonoma neighbour immediately southwest"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Knights Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-alexander-valley",
+   "why": "About 19 km to the north-west, centre to centre; also inside the Northern Sonoma AVA."
+  },
+  {
+   "id": "us-calistoga",
+   "why": "About 13 km to the south-east, centre to centre; also inside the North Coast AVA."
+  },
+  {
+   "id": "us-chalk-hill",
+   "why": "About 11 km to the south-west, centre to centre; also inside the Northern Sonoma AVA."
+  }
+ ]
 }

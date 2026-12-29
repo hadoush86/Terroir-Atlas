@@ -2,9 +2,6 @@
  "id": "us-north-coast",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "North Coast (northern California coastal macro-AVA for Cabernet Sauvignon, Pinot Noir and Chardonnay)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Pinot Noir, Chardonnay",
  "say": [
   {
    "text": "North Coast",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Spans fog-cooled coastal Pinot Noir and Chardonnay to structured hillside Cabernet Sauvignon, Sauvignon Blanc and old-vine Zinfandel across 53 nested AVAs.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.30",
-    "title": "27 CFR § 9.30 North Coast",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Overarching northern California coastal appellation uniting Napa, Sonoma, Mendocino, Lake, Marin and western Solano counties.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.30",
-    "title": "27 CFR § 9.30 North Coast",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings span Cabernet Sauvignon, Pinot Noir, Chardonnay, Sauvignon Blanc, Merlot, Zinfandel and Syrah.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.30",
-    "title": "27 CFR § 9.30 North Coast",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "North Coast AVA (27 CFR § 9.30, effective 21 September 1983): broad northern California macro-AVA (contains 53 sub-AVAs); ≥85% grapes grown in the AVA.",
+  "text": "North Coast AVA (27 CFR § 9.30, effective 21 September 1983): not inside a larger AVA; 56 smaller AVAs lie wholly or partly inside it. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.30",
@@ -94,6 +47,13 @@
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -106,6 +66,13 @@
     "title": "27 CFR § 9.30 North Coast",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,28 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.30 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-napa-valley",
-   "why": "Major nested Cabernet Sauvignon sub-AVA"
-  },
-  {
-   "id": "us-sonoma-coast",
-   "why": "Major nested cool-climate coastal sub-AVA"
-  },
-  {
-   "id": "us-mendocino",
-   "why": "Major nested northern sub-AVA"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of North Coast estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-napa-valley",
+   "why": "A smaller AVA inside it."
+  },
+  {
+   "id": "us-sonoma-coast",
+   "why": "A smaller AVA inside it."
+  },
+  {
+   "id": "us-mendocino",
+   "why": "A smaller AVA inside it."
+  }
+ ]
 }

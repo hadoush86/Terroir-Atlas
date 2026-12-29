@@ -2,9 +2,6 @@
  "id": "us-saddle-rock-malibu",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Saddle Rock-Malibu (Santa Monica Mountains upland Cabernet Sauvignon, Merlot, Syrah and Chardonnay)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Merlot, Chardonnay",
  "say": [
   {
    "text": "Saddle Rock-Malibu",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Ripe, balanced Cabernet Sauvignon, Merlot and Syrah alongside bright Chardonnay grown on upland Santa Monica Mountain benches above coastal fog.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.203",
-    "title": "27 CFR § 9.203 Saddle Rock-Malibu",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Elevated Santa Monica Mountains sub-AVA within Malibu Coast.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.203",
-    "title": "27 CFR § 9.203 Saddle Rock-Malibu",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Merlot, Syrah, Cabernet Franc and Chardonnay.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.203",
-    "title": "27 CFR § 9.203 Saddle Rock-Malibu",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Saddle Rock-Malibu AVA (27 CFR § 9.203, effective 16 August 2006): nested within Malibu Coast AVA; ≥85% grapes grown in the AVA.",
+  "text": "Saddle Rock-Malibu AVA (27 CFR § 9.203, effective 16 August 2006): within the Malibu Coast AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.203",
@@ -94,6 +47,13 @@
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -106,6 +66,13 @@
     "title": "27 CFR § 9.203 Saddle Rock-Malibu",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.203 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-malibu-coast",
-   "why": "Parent Malibu Coast appellation"
-  },
-  {
-   "id": "us-malibu-newton-canyon",
-   "why": "Adjacent canyon-bowl Malibu Coast sub-AVA immediately south"
-  },
-  {
-   "id": "us-palos-verdes-peninsula",
-   "why": "Coastal Los Angeles County marine-terrace AVA to the southeast"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Saddle Rock-Malibu estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-malibu-coast",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-malibu-newton-canyon",
+   "why": "About 3 km to the south-east, centre to centre; also inside the Malibu Coast AVA."
+  },
+  {
+   "id": "us-palos-verdes-peninsula",
+   "why": "About 55 km to the south-east, centre to centre."
+  }
+ ]
 }

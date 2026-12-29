@@ -2,9 +2,6 @@
  "id": "us-hudson-river-region",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Hudson River Region (Hudson Valley river-moderated Cabernet Franc, Riesling, Chardonnay and Seyval Blanc)",
- "colour": "White and red",
- "grape": "Cabernet Franc, Riesling, Seyval Blanc",
  "say": [
   {
    "text": "Hudson River Region",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp, mineral Riesling, Chardonnay and Seyval Blanc alongside savoury, cool-climate Cabernet Franc and Baco Noir from river-facing shale slopes.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.47",
-    "title": "27 CFR § 9.47 Hudson River Region",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Historic eastern New York river-corridor dry and off-dry whites and medium-bodied reds.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.47",
-    "title": "27 CFR § 9.47 Hudson River Region",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Franc, Riesling, Chardonnay, Seyval Blanc, Vidal Blanc and Baco Noir.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.47",
-    "title": "27 CFR § 9.47 Hudson River Region",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Hudson River Region AVA (27 CFR § 9.47, effective 6 July 1982): standalone eastern New York river-valley AVA; ≥85% grapes grown in the AVA.",
+  "text": "Hudson River Region AVA (27 CFR § 9.47, effective 6 July 1982): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.47",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,20 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.47 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-finger-lakes",
-   "why": "Central New York glacial-lake appellation to the northwest"
-  },
-  {
-   "id": "us-champlain-valley-of-new-york",
-   "why": "Northeastern New York lake-shore appellation to the north"
-  },
-  {
-   "id": "us-long-island",
-   "why": "Maritime southern New York coastal appellation to the southeast"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Hudson River Region estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-finger-lakes",
+   "why": "About 275 km to the north-west, centre to centre."
+  },
+  {
+   "id": "us-long-island",
+   "why": "About 110 km to the south-east, centre to centre."
+  }
+ ]
 }

@@ -2,9 +2,6 @@
  "id": "us-cienega-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Cienega Valley (Gabilan Mountains limestone-slope Pinot Noir, Zinfandel, Cabernet Sauvignon and Chardonnay)",
- "colour": "Red and white",
- "grape": "Pinot Noir, Zinfandel, Cabernet Sauvignon",
  "say": [
   {
    "text": "Cienega Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Savoury, mineral-edged Pinot Noir and spice-driven Zinfandel alongside structured Cabernet Sauvignon from limestone-rich San Andreas Fault hills.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.38",
-    "title": "27 CFR § 9.38 Cienega Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "San Benito County hillside dry reds and crisp whites cooled by Monterey Bay breezes.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.38",
-    "title": "27 CFR § 9.38 Cienega Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Pinot Noir, Zinfandel, Cabernet Sauvignon, Merlot and Chardonnay.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.38",
-    "title": "27 CFR § 9.38 Cienega Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Cienega Valley AVA (27 CFR § 9.38, effective 20 September 1982): nested within San Benito and Central Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Cienega Valley AVA (27 CFR § 9.38, effective 20 September 1982): within the Central Coast and San Benito AVAs; contains the Lime Kiln Valley AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.38",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "San Andreas Fault valley in the Gabilan Mountains south of Hollister in San Benito County, California.",
+  "text": "Valley in the Gabilan Mountains south of Hollister in San Benito County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.38",
     "title": "27 CFR § 9.38 Cienega Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.38 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-san-benito",
-   "why": "Parent San Benito County appellation"
-  },
-  {
-   "id": "us-mt-harlan",
-   "why": "Higher-elevation Gabilan Mountains limestone neighbour to the south"
-  },
-  {
-   "id": "us-lime-kiln-valley",
-   "why": "Nested limestone sub-AVA within Cienega Valley"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Cienega Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-san-benito",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-mt-harlan",
+   "why": "About 5 km to the south-west, centre to centre; also inside the Central Coast AVA."
+  },
+  {
+   "id": "us-lime-kiln-valley",
+   "why": "A smaller AVA inside it."
+  }
+ ]
 }

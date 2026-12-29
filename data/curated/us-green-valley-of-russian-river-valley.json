@@ -2,9 +2,6 @@
  "id": "us-green-valley-of-russian-river-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Green Valley of Russian River Valley (fog-cooled Goldridge-soil Pinot Noir and Chardonnay)",
- "colour": "Red and white",
- "grape": "Pinot Noir, Chardonnay",
  "say": [
   {
    "text": "Green Valley of Russian River Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Bright-acid, red-fruited Pinot Noir and tense, citrus-driven Chardonnay from sandy Goldridge soils in the coolest pocket of Russian River Valley.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.57",
-    "title": "27 CFR § 9.57 Green Valley of Russian River Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Coolest, foggiest southwestern sub-AVA of Russian River Valley producing dry Pinot Noir, Chardonnay and sparkling wines.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.57",
-    "title": "27 CFR § 9.57 Green Valley of Russian River Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Pinot Noir and Chardonnay, with smaller plantings of Syrah and Zinfandel.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.57",
-    "title": "27 CFR § 9.57 Green Valley of Russian River Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Green Valley of Russian River Valley AVA (27 CFR § 9.57, effective 21 December 1983): nested within Russian River Valley, Sonoma Coast and North Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Green Valley of Russian River Valley AVA (27 CFR § 9.57, effective 21 December 1983): within the North Coast, Northern Sonoma, Sonoma Coast and Russian River Valley AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.57",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Cool southwestern Russian River Valley around Sebastopol and Forestville in Sonoma County, California.",
+  "text": "Southwestern Russian River Valley around Sebastopol and Forestville in Sonoma County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.57",
     "title": "27 CFR § 9.57 Green Valley of Russian River Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.57 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-russian-river-valley",
-   "why": "Parent Russian River Valley appellation"
-  },
-  {
-   "id": "us-sonoma-coast",
-   "why": "Overlapping cool Sonoma Coast appellation"
-  },
-  {
-   "id": "us-petaluma-gap",
-   "why": "Wind-cooled Sonoma neighbour immediately south"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Green Valley of Russian River Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-russian-river-valley",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-sonoma-coast",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-petaluma-gap",
+   "why": "About 25 km to the south-east, centre to centre; also inside the North Coast AVA."
+  }
+ ]
 }

@@ -2,9 +2,6 @@
  "id": "us-happy-canyon-of-santa-barbara",
  "kind": "typical",
  "checked": "2026-12-27",
- "wine": "Happy Canyon of Santa Barbara (warm eastern Santa Ynez Bordeaux reds)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Sauvignon Blanc, Cabernet Franc",
  "say": [
   {
    "text": "Happy Canyon of Santa Barbara",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Ripe, full-bodied Cabernet Sauvignon, Cabernet Franc and Merlot with dark plum, cassis and herbal structure, alongside crisp, tropical-citrus Sauvignon Blanc from warm inland hills.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.217",
-    "title": "27 CFR § 9.217 Happy Canyon of Santa Barbara",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Warm inland Santa Barbara dry Bordeaux-variety reds and aromatic dry Sauvignon Blanc.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.217",
-    "title": "27 CFR § 9.217 Happy Canyon of Santa Barbara",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Sauvignon Blanc, Cabernet Franc, Merlot and Petit Verdot.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.217",
-    "title": "27 CFR § 9.217 Happy Canyon of Santa Barbara",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Happy Canyon of Santa Barbara AVA (27 CFR § 9.217, effective 9 November 2009): nested within Santa Ynez Valley and Central Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Happy Canyon of Santa Barbara AVA (27 CFR § 9.217, effective 9 November 2009): within the Central Coast and Santa Ynez Valley AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.217",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Warm eastern end of the Santa Ynez Valley in Santa Barbara County (California) on clay-loam and magnesium-rich serpentine soils.",
+  "text": "Eastern end of the Santa Ynez Valley in Santa Barbara County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.217",
     "title": "27 CFR § 9.217 Happy Canyon of Santa Barbara",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.217 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-ballard-canyon",
-   "why": "Cooler mid-Santa Ynez Valley neighbour focused on Syrah"
-  },
-  {
-   "id": "us-sta-rita-hills",
-   "why": "Cold Pacific-facing western Santa Ynez AVA for Pinot Noir and Chardonnay"
-  },
-  {
-   "id": "us-santa-ynez-valley",
-   "why": "Parent transverse-valley AVA spanning cool coast to warm inland"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Happy Canyon of Santa Barbara estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-ballard-canyon",
+   "why": "About 14 km to the west, centre to centre; also inside the Santa Ynez Valley AVA."
+  },
+  {
+   "id": "us-sta-rita-hills",
+   "why": "About 30 km to the west, centre to centre; also inside the Santa Ynez Valley AVA."
+  },
+  {
+   "id": "us-santa-ynez-valley",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

@@ -2,9 +2,6 @@
  "id": "us-crest-of-the-blue-ridge-henderson-county",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Crest of the Blue Ridge Henderson County (Blue Ridge Continental Divide Cabernet Franc, Merlot, Chardonnay and Vidal Blanc)",
- "colour": "Red and white",
- "grape": "Cabernet Franc, Chardonnay, Vidal Blanc",
  "say": [
   {
    "text": "Crest of the Blue Ridge Henderson County",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Fresh-acid Chardonnay and Vidal Blanc alongside savoury, medium-bodied Cabernet Franc and Merlot from elevated Blue Ridge slopes.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.266",
-    "title": "27 CFR § 9.266 Crest of the Blue Ridge Henderson County",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Western North Carolina mountain dry whites and reds grown between 1,800 and 3,000 feet.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.266",
-    "title": "27 CFR § 9.266 Crest of the Blue Ridge Henderson County",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Franc, Merlot, Cabernet Sauvignon, Chardonnay and Vidal Blanc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.266",
-    "title": "27 CFR § 9.266 Crest of the Blue Ridge Henderson County",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Crest of the Blue Ridge Henderson County AVA (27 CFR § 9.266, effective 19 July 2019): standalone western North Carolina Blue Ridge AVA; ≥85% grapes grown in the AVA.",
+  "text": "Crest of the Blue Ridge Henderson County AVA (27 CFR § 9.266, effective 19 July 2019): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.266",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.266 rule names no specific dish pairings."
  },
- "foods": [
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-appalachian-high-country",
-   "why": "Higher-elevation Blue Ridge AVA to the north"
-  },
-  {
-   "id": "us-yadkin-valley",
-   "why": "Lower-elevation North Carolina Piedmont AVA to the northeast"
-  },
-  {
-   "id": "us-upper-hiwassee-highlands",
-   "why": "Fellow southern Appalachian mountain AVA to the west"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Crest of the Blue Ridge Henderson County estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-appalachian-high-country",
+   "why": "About 135 km to the north-east, centre to centre."
+  },
+  {
+   "id": "us-yadkin-valley",
+   "why": "About 175 km to the north-east, centre to centre."
+  },
+  {
+   "id": "us-upper-hiwassee-highlands",
+   "why": "About 145 km to the west, centre to centre."
+  }
+ ]
 }

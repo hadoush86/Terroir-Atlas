@@ -2,9 +2,6 @@
  "id": "us-eagle-peak-mendocino-county",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Eagle Peak Mendocino County (steep Mendocino upland Pinot Noir, Syrah, Cabernet Sauvignon and Chardonnay)",
- "colour": "Red and white",
- "grape": "Pinot Noir, Syrah, Cabernet Sauvignon",
  "say": [
   {
    "text": "Eagle Peak Mendocino County",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Taut, mountain-grown Pinot Noir, peppery Syrah and structured Cabernet Sauvignon shaped by shallow soils and persistent coastal-range winds.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.237",
-    "title": "27 CFR § 9.237 Eagle Peak Mendocino County",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Steep upland Mendocino County dry reds and crisp whites northwest of Ukiah.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.237",
-    "title": "27 CFR § 9.237 Eagle Peak Mendocino County",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Pinot Noir, Syrah, Cabernet Sauvignon, Merlot and Chardonnay.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.237",
-    "title": "27 CFR § 9.237 Eagle Peak Mendocino County",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Eagle Peak Mendocino County AVA (27 CFR § 9.237, effective 10 November 2014): nested within North Coast AVA; ≥85% grapes grown in the AVA.",
+  "text": "Eagle Peak Mendocino County AVA (27 CFR § 9.237, effective 10 November 2014): within the North Coast AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.237",
@@ -94,6 +47,13 @@
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -106,6 +66,13 @@
     "title": "27 CFR § 9.237 Eagle Peak Mendocino County",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.237 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-redwood-valley",
-   "why": "Adjacent inland Mendocino County AVA immediately east"
-  },
-  {
-   "id": "us-mendocino",
-   "why": "Surrounding Mendocino County appellation"
-  },
-  {
-   "id": "us-north-coast",
-   "why": "Parent North Coast appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Eagle Peak Mendocino County estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-redwood-valley",
+   "why": "About 10 km to the east, centre to centre; also inside the North Coast AVA."
+  },
+  {
+   "id": "us-mendocino",
+   "why": "About 25 km to the south, centre to centre; also inside the North Coast AVA."
+  },
+  {
+   "id": "us-north-coast",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

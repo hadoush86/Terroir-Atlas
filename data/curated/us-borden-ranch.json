@@ -2,9 +2,6 @@
  "id": "us-borden-ranch",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Borden Ranch (northeastern Lodi cobble-terrace Cabernet Sauvignon, Zinfandel and Petite Sirah)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Zinfandel, Petite Sirah",
  "say": [
   {
    "text": "Borden Ranch",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Concentrated, dark-berried Cabernet Sauvignon, Zinfandel, Merlot and Petite Sirah from well-drained volcanic-cobble foothill terraces.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.196",
-    "title": "27 CFR § 9.196 Borden Ranch",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Rolling Sierra foothill sub-AVA of Lodi producing structured, ripe dry reds.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.196",
-    "title": "27 CFR § 9.196 Borden Ranch",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Zinfandel, Merlot, Petite Sirah and Syrah.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.196",
-    "title": "27 CFR § 9.196 Borden Ranch",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Borden Ranch AVA (27 CFR § 9.196, effective 16 August 2006): nested within Lodi AVA; ≥85% grapes grown in the AVA.",
+  "text": "Borden Ranch AVA (27 CFR § 9.196, effective 16 August 2006): within the Lodi AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.196",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Rolling terrain and ancient cobble-strewn riverbeds in northeastern Lodi across Sacramento and San Joaquin counties, California.",
+  "text": "Rolling terrain in northeastern Lodi across Sacramento and San Joaquin counties, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.196",
     "title": "27 CFR § 9.196 Borden Ranch",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.196 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-lodi",
-   "why": "Parent Lodi appellation"
-  },
-  {
-   "id": "us-alta-mesa",
-   "why": "Adjacent northern Lodi sub-AVA immediately west"
-  },
-  {
-   "id": "us-clements-hills",
-   "why": "Neighbouring foothill Lodi sub-AVA immediately south"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Borden Ranch estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-lodi",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-alta-mesa",
+   "why": "About 16 km to the west, centre to centre; also inside the Lodi AVA."
+  },
+  {
+   "id": "us-clements-hills",
+   "why": "About 20 km to the south, centre to centre; also inside the Lodi AVA."
+  }
+ ]
 }

@@ -2,9 +2,6 @@
  "id": "us-moon-mountain-district-sonoma-county",
  "kind": "typical",
  "checked": "2026-12-27",
- "wine": "Moon Mountain District Sonoma County (Mayacamas volcanic-slope Cabernet Sauvignon, Zinfandel and Syrah)",
- "colour": "Red",
- "grape": "Cabernet Sauvignon, Zinfandel, Syrah",
  "say": [
   {
    "text": "Moon Mountain District Sonoma County",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Structured, mineral-framed Cabernet Sauvignon, spiced Zinfandel and savoury Syrah from rocky volcanic slopes facing southwest above Sonoma Valley.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.231",
-    "title": "27 CFR § 9.231 Moon Mountain District Sonoma County",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Elevated western Mayacamas dry red wines grown on rocky volcanic soils up to 2,200 feet.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.231",
-    "title": "27 CFR § 9.231 Moon Mountain District Sonoma County",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Zinfandel and Syrah.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.231",
-    "title": "27 CFR § 9.231 Moon Mountain District Sonoma County",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Moon Mountain District Sonoma County AVA (27 CFR § 9.231, effective 1 November 2013): nested within Sonoma Valley and North Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Moon Mountain District Sonoma County AVA (27 CFR § 9.231, effective 1 November 2013): within the North Coast and Sonoma Valley AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.231",
@@ -94,6 +47,13 @@
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -106,6 +66,13 @@
     "title": "27 CFR § 9.231 Moon Mountain District Sonoma County",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.231 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "pork",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-sonoma-valley",
-   "why": "Parent valley AVA directly below the slopes"
-  },
-  {
-   "id": "us-bennett-valley",
-   "why": "Cool sheltered basin AVA to the northwest"
-  },
-  {
-   "id": "us-napa-valley",
-   "why": "Adjacent appellation across the Mayacamas ridge"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Moon Mountain District Sonoma County estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-sonoma-valley",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-bennett-valley",
+   "why": "About 15 km to the west, centre to centre; also inside the Sonoma Valley AVA."
+  },
+  {
+   "id": "us-napa-valley",
+   "why": "About 15 km to the north-east, centre to centre; also inside the North Coast AVA."
+  }
+ ]
 }

@@ -2,9 +2,6 @@
  "id": "us-umpqua-valley",
  "kind": "typical",
  "checked": "2026-12-27",
- "wine": "Umpqua Valley (Southern Oregon Pinot Noir, Pinot Gris, Tempranillo and Syrah)",
- "colour": "Red and white",
- "grape": "Pinot Noir, Tempranillo, Pinot Gris",
  "say": [
   {
    "text": "Umpqua Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Transitional style pairing cool-climate Pinot Noir, Pinot Gris and Riesling in the north with structured Tempranillo and Syrah in warmer southern pockets.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.89",
-    "title": "27 CFR § 9.89 Umpqua Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Diverse river-basin dry red and white wines linking Willamette Valley to southern Oregon.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.89",
-    "title": "27 CFR § 9.89 Umpqua Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings span Pinot Noir, Pinot Gris, Tempranillo, Syrah and Riesling.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.89",
-    "title": "27 CFR § 9.89 Umpqua Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Umpqua Valley AVA (27 CFR § 9.89, effective 16 March 1984): nested within Southern Oregon AVA; ≥85% grapes grown in the AVA.",
+  "text": "Umpqua Valley AVA (27 CFR § 9.89, effective 16 March 1984): within the Southern Oregon AVA; contains the Elkton Oregon and Red Hill Douglas County, Oregon AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.89",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.89 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "seafood"
- ],
- "try": [
-  {
-   "id": "us-southern-oregon",
-   "why": "Parent Southern Oregon appellation"
-  },
-  {
-   "id": "us-rogue-valley",
-   "why": "Warmer Southern Oregon neighbour to the south"
-  },
-  {
-   "id": "us-willamette-valley",
-   "why": "Cooler Pinot Noir appellation immediately north"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Umpqua Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-southern-oregon",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-rogue-valley",
+   "why": "About 115 km to the south, centre to centre; also inside the Southern Oregon AVA."
+  },
+  {
+   "id": "us-willamette-valley",
+   "why": "About 165 km to the north, centre to centre."
+  }
+ ]
 }

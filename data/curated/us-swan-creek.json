@@ -2,9 +2,6 @@
  "id": "us-swan-creek",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Swan Creek (Brushy Mountains foothill Cabernet Franc, Merlot, Chardonnay and Viognier)",
- "colour": "Red and white",
- "grape": "Cabernet Franc, Merlot, Chardonnay",
  "say": [
   {
    "text": "Swan Creek",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Medium-bodied, aromatic Cabernet Franc and Merlot alongside crisp Chardonnay and Viognier shaped by cool evening breezes off the Brushy Mountains.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.211",
-    "title": "27 CFR § 9.211 Swan Creek",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Cool-evening western North Carolina foothill sub-AVA inside Yadkin Valley.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.211",
-    "title": "27 CFR § 9.211 Swan Creek",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Franc, Merlot, Cabernet Sauvignon, Chardonnay and Viognier.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.211",
-    "title": "27 CFR § 9.211 Swan Creek",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Swan Creek AVA (27 CFR § 9.211, effective 27 May 2008): nested within Yadkin Valley AVA; ≥85% grapes grown in the AVA.",
+  "text": "Swan Creek AVA (27 CFR § 9.211, effective 27 May 2008): partly within the Yadkin Valley AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.211",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.211 rule names no specific dish pairings."
  },
- "foods": [
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-yadkin-valley",
-   "why": "Parent Yadkin Valley appellation"
-  },
-  {
-   "id": "us-haw-river-valley",
-   "why": "Central North Carolina Piedmont neighbour to the east"
-  },
-  {
-   "id": "us-crest-of-the-blue-ridge-henderson-county",
-   "why": "Higher-elevation Blue Ridge North Carolina neighbour to the southwest"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Swan Creek estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-yadkin-valley",
+   "why": "A larger AVA it lies partly in."
+  },
+  {
+   "id": "us-haw-river-valley",
+   "why": "About 135 km to the east, centre to centre."
+  },
+  {
+   "id": "us-crest-of-the-blue-ridge-henderson-county",
+   "why": "About 160 km to the south-west, centre to centre."
+  }
+ ]
 }

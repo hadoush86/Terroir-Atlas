@@ -2,9 +2,6 @@
  "id": "us-san-ysidro-district",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "San Ysidro District (southern Santa Clara foothill Cabernet Sauvignon, Merlot, Zinfandel and Chardonnay)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Merlot, Chardonnay",
  "say": [
   {
    "text": "San Ysidro District",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Balanced Cabernet Sauvignon, Merlot and Zinfandel alongside crisp Chardonnay moderated by afternoon winds off Monterey Bay.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.130",
-    "title": "27 CFR § 9.130 San Ysidro District",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Compact alluvial-foothill sub-AVA east of Gilroy in southern Santa Clara County.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.130",
-    "title": "27 CFR § 9.130 San Ysidro District",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Merlot, Zinfandel, Syrah and Chardonnay.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.130",
-    "title": "27 CFR § 9.130 San Ysidro District",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "San Ysidro District AVA (27 CFR § 9.130, effective 17 December 1990): nested within Santa Clara Valley, San Francisco Bay and Central Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "San Ysidro District AVA (27 CFR § 9.130, effective 17 December 1990): within the Central Coast, San Francisco Bay and Santa Clara Valley AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.130",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Alluvial foothills east of Gilroy in southern Santa Clara County, California.",
+  "text": "Foothills east of Gilroy in southern Santa Clara County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.130",
     "title": "27 CFR § 9.130 San Ysidro District",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.130 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-santa-clara-valley",
-   "why": "Parent Santa Clara Valley appellation"
-  },
-  {
-   "id": "us-pacheco-pass",
-   "why": "Adjacent Diablo Range wind-corridor AVA immediately southeast"
-  },
-  {
-   "id": "us-san-francisco-bay",
-   "why": "Overarching San Francisco Bay appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of San Ysidro District estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-santa-clara-valley",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-pacheco-pass",
+   "why": "About 11 km to the east, centre to centre; also inside the Santa Clara Valley AVA."
+  },
+  {
+   "id": "us-san-francisco-bay",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

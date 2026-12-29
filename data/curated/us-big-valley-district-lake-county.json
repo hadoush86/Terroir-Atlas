@@ -2,9 +2,6 @@
  "id": "us-big-valley-district-lake-county",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Big Valley District-Lake County (Lake County lake-basin Sauvignon Blanc, Chardonnay and Cabernet Sauvignon)",
- "colour": "White and red",
- "grape": "Sauvignon Blanc, Chardonnay, Cabernet Sauvignon",
  "say": [
   {
    "text": "Big Valley District-Lake County",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Zesty, citrus-and-melon Sauvignon Blanc and crisp Chardonnay alongside supple reds moderated by afternoon breezes off Clear Lake.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.232",
-    "title": "27 CFR § 9.232 Big Valley District-Lake County",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Lake-moderated northern California basin dry whites and balanced reds on deep alluvial loam.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.232",
-    "title": "27 CFR § 9.232 Big Valley District-Lake County",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Sauvignon Blanc, Chardonnay, Cabernet Sauvignon, Merlot and Petite Sirah.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.232",
-    "title": "27 CFR § 9.232 Big Valley District-Lake County",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Big Valley District-Lake County AVA (27 CFR § 9.232, effective 1 November 2013): nested within Clear Lake and North Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Big Valley District-Lake County AVA (27 CFR § 9.232, effective 1 November 2013): within the North Coast and Clear Lake AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.232",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Flat alluvial lake-basin floor southwest of Clear Lake in Lake County, California.",
+  "text": "Flat lake-basin floor southwest of Clear Lake in Lake County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.232",
     "title": "27 CFR § 9.232 Big Valley District-Lake County",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.232 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-clear-lake",
-   "why": "Parent Clear Lake appellation"
-  },
-  {
-   "id": "us-red-hills-lake-county",
-   "why": "Volcanic hillside Lake County neighbour immediately southeast"
-  },
-  {
-   "id": "us-north-coast",
-   "why": "Overarching North Coast appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Big Valley District-Lake County estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-clear-lake",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-red-hills-lake-county",
+   "why": "About 15 km to the south-east, centre to centre; also inside the Clear Lake AVA."
+  },
+  {
+   "id": "us-north-coast",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

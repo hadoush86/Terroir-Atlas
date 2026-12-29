@@ -2,9 +2,6 @@
  "id": "us-marthas-vineyard",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Martha's Vineyard (maritime Massachusetts island Chardonnay, Cabernet Sauvignon, Merlot and Pinot Noir)",
- "colour": "White and red",
- "grape": "Chardonnay, Cabernet Sauvignon, Merlot",
  "say": [
   {
    "text": "Martha's Vineyard",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp, saline-edged Chardonnay alongside cool-climate Merlot, Cabernet Sauvignon and Pinot Noir moderated by Atlantic ocean currents.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.73",
-    "title": "27 CFR § 9.73 Martha's Vineyard",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Maritime New England island appellation off the southern coast of Cape Cod.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.73",
-    "title": "27 CFR § 9.73 Martha's Vineyard",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Chardonnay, Cabernet Sauvignon, Merlot, Pinot Noir and Cabernet Franc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.73",
-    "title": "27 CFR § 9.73 Martha's Vineyard",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Martha's Vineyard AVA (27 CFR § 9.73, effective 3 January 1985): nested within Southeastern New England AVA; ≥85% grapes grown in the AVA.",
+  "text": "Martha's Vineyard AVA (27 CFR § 9.73, effective 3 January 1985): within the Southeastern New England AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.73",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.73 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-southeastern-new-england",
-   "why": "Parent Southeastern New England coastal appellation"
-  },
-  {
-   "id": "us-long-island",
-   "why": "Fellow Atlantic maritime island appellation to the southwest"
-  },
-  {
-   "id": "us-eastern-connecticut-highlands",
-   "why": "Inland southern New England appellation to the northwest"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Martha's Vineyard estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-southeastern-new-england",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-long-island",
+   "why": "About 235 km to the west, centre to centre."
+  },
+  {
+   "id": "us-eastern-connecticut-highlands",
+   "why": "About 140 km to the west, centre to centre."
+  }
+ ]
 }

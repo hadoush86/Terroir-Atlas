@@ -2,9 +2,6 @@
  "id": "us-cape-may-peninsula",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Cape May Peninsula (coastal New Jersey peninsula Cabernet Franc, Merlot, Chardonnay and Albariño)",
- "colour": "White and red",
- "grape": "Cabernet Franc, Chardonnay, Albariño",
  "say": [
   {
    "text": "Cape May Peninsula",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Fresh-acid Chardonnay and crisp Albariño alongside supple, maritime-ripened Cabernet Franc and Merlot.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.262",
-    "title": "27 CFR § 9.262 Cape May Peninsula",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Maritime-moderated southern New Jersey peninsula dry whites and medium-bodied reds with a long frost-free season.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.262",
-    "title": "27 CFR § 9.262 Cape May Peninsula",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Franc, Merlot, Chardonnay, Albariño, Chambourcin and Cabernet Sauvignon.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.262",
-    "title": "27 CFR § 9.262 Cape May Peninsula",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Cape May Peninsula AVA (27 CFR § 9.262, effective 6 April 2018): nested within Outer Coastal Plain AVA; ≥85% grapes grown in the AVA.",
+  "text": "Cape May Peninsula AVA (27 CFR § 9.262, effective 6 April 2018): within the Outer Coastal Plain AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.262",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.262 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-outer-coastal-plain",
-   "why": "Parent southern New Jersey Outer Coastal Plain appellation"
-  },
-  {
-   "id": "us-central-delaware-valley",
-   "why": "Inland New Jersey/Pennsylvania river-valley AVA to the north"
-  },
-  {
-   "id": "us-long-island",
-   "why": "Fellow maritime Mid-Atlantic coastal AVA to the northeast"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Cape May Peninsula estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-outer-coastal-plain",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-central-delaware-valley",
+   "why": "About 145 km to the north, centre to centre."
+  },
+  {
+   "id": "us-long-island",
+   "why": "About 220 km to the north-east, centre to centre."
+  }
+ ]
 }

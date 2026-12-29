@@ -2,9 +2,6 @@
  "id": "us-champlain-valley-of-new-york",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Champlain Valley of New York (Lake Champlain cold-hardy Marquette, Frontenac and La Crescent wines)",
- "colour": "White and red",
- "grape": "Marquette, La Crescent, Frontenac",
  "say": [
   {
    "text": "Champlain Valley of New York",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp, aromatic La Crescent and Frontenac Gris whites alongside bright-berry, high-acid Marquette reds moderated by deep Lake Champlain.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.258",
-    "title": "27 CFR § 9.258 Champlain Valley of New York",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Cold-climate northern New York dry and off-dry hybrid wines along the western shore of Lake Champlain.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.258",
-    "title": "27 CFR § 9.258 Champlain Valley of New York",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on cold-hardy hybrids including Marquette, Frontenac, Frontenac Gris, La Crescent and Brianna.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.258",
-    "title": "27 CFR § 9.258 Champlain Valley of New York",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Champlain Valley of New York AVA (27 CFR § 9.258, effective 22 August 2016): standalone northeastern New York lake-shore AVA; ≥85% grapes grown in the AVA.",
+  "text": "Champlain Valley of New York AVA (27 CFR § 9.258, effective 22 August 2016): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.258",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,20 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.258 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-finger-lakes",
-   "why": "Deep glacial lake appellation in central New York"
-  },
-  {
-   "id": "us-hudson-river-region",
-   "why": "Eastern New York river-valley appellation to the south"
-  },
-  {
-   "id": "us-alexandria-lakes",
-   "why": "Fellow cold-climate lake-moderated hybrid AVA in Minnesota"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Champlain Valley of New York estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-upper-hudson",
+   "why": "About 190 km to the south, centre to centre."
+  },
+  {
+   "id": "us-hudson-river-region",
+   "why": "About 330 km to the south, centre to centre."
+  }
+ ]
 }

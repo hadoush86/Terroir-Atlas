@@ -2,9 +2,6 @@
  "id": "us-oak-knoll-district-of-napa-valley",
  "kind": "typical",
  "checked": "2026-12-27",
- "wine": "Oak Knoll District of Napa Valley (cool southern Napa Chardonnay, Merlot and Cabernet Sauvignon)",
- "colour": "Red and white",
- "grape": "Chardonnay, Merlot, Cabernet Sauvignon",
  "say": [
   {
    "text": "Oak Knoll District of Napa Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Fresh-acid, bay-cooled Chardonnay, supple Merlot and balanced Cabernet Sauvignon shaped by marine breezes from San Pablo Bay.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.161",
-    "title": "27 CFR § 9.161 Oak Knoll District of Napa Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Cool southern Napa Valley floor dry whites and balanced Bordeaux-variety reds from wide alluvial fan soils.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.161",
-    "title": "27 CFR § 9.161 Oak Knoll District of Napa Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Chardonnay, Merlot and Cabernet Sauvignon.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.161",
-    "title": "27 CFR § 9.161 Oak Knoll District of Napa Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Oak Knoll District of Napa Valley AVA (27 CFR § 9.161, effective 26 April 2004): nested within Napa Valley and North Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Oak Knoll District of Napa Valley AVA (27 CFR § 9.161, effective 26 April 2004): within the North Coast and Napa Valley AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.161",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Wide alluvial fan at the cool southern end of the Napa Valley floor just north of the city of Napa, California.",
+  "text": "Wide alluvial fan at the southern end of the Napa Valley floor just north of the city of Napa, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.161",
     "title": "27 CFR § 9.161 Oak Knoll District of Napa Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.161 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-napa-valley",
-   "why": "Parent Napa Valley appellation"
-  },
-  {
-   "id": "us-yountville",
-   "why": "Neighbouring mid-southern Napa floor AVA immediately north"
-  },
-  {
-   "id": "us-coombsville",
-   "why": "Cool volcanic-caldera Napa AVA directly southeast"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Oak Knoll District of Napa Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-napa-valley",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-yountville",
+   "why": "About 7 km to the north-west, centre to centre; also inside the Napa Valley AVA."
+  },
+  {
+   "id": "us-coombsville",
+   "why": "About 8 km to the south-east, centre to centre; also inside the Napa Valley AVA."
+  }
+ ]
 }

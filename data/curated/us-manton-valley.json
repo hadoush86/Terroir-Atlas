@@ -2,9 +2,6 @@
  "id": "us-manton-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Manton Valley (high-elevation volcanic Cascade Cabernet Sauvignon, Zinfandel, Syrah and Viognier)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Zinfandel, Syrah",
  "say": [
   {
    "text": "Manton Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Fresh-acid, dark-fruited Cabernet Sauvignon, Zinfandel and Syrah alongside aromatic Viognier from 2,000–3,500 ft volcanic ridges below Mount Lassen.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.236",
-    "title": "27 CFR § 9.236 Manton Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Far northern California high-elevation volcanic dry reds and whites.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.236",
-    "title": "27 CFR § 9.236 Manton Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Zinfandel, Syrah, Merlot, Barbera and Viognier.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.236",
-    "title": "27 CFR § 9.236 Manton Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Manton Valley AVA (27 CFR § 9.236, effective 2 September 2014): standalone Mount Lassen volcanic-ridge AVA; ≥85% grapes grown in the AVA.",
+  "text": "Manton Valley AVA (27 CFR § 9.236, effective 2 September 2014): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.236",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Volcanic ridges on the southwestern flank of Mount Lassen across Shasta and Tehama counties, California.",
+  "text": "Ridges on the southwestern flank of Mount Lassen across Shasta and Tehama counties, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.236",
     "title": "27 CFR § 9.236 Manton Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.236 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-inwood-valley",
-   "why": "Adjacent Mount Lassen volcanic foothill AVA immediately north"
-  },
-  {
-   "id": "us-trinity-lakes",
-   "why": "Mountain northern California AVA to the northwest"
-  },
-  {
-   "id": "us-sierra-foothills",
-   "why": "Sierra Nevada foothill appellation to the south"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Manton Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-inwood-valley",
+   "why": "About 15 km to the north-west, centre to centre."
+  },
+  {
+   "id": "us-trinity-lakes",
+   "why": "About 90 km to the north-west, centre to centre."
+  },
+  {
+   "id": "us-sierra-foothills",
+   "why": "About 255 km to the south-east, centre to centre."
+  }
+ ]
 }

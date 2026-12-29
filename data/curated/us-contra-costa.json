@@ -2,9 +2,6 @@
  "id": "us-contra-costa",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Contra Costa (sandy Oakley-soil old-vine Zinfandel, Mourvèdre, Carignan and Petite Sirah)",
- "colour": "Red and white",
- "grape": "Zinfandel, Mourvèdre, Carignan",
  "say": [
   {
    "text": "Contra Costa",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Ripe, spice-laden Zinfandel, savoury Mourvèdre and Carignan from deep windblown Oakley sands moderated by Sacramento–San Joaquin Delta winds.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.291",
-    "title": "27 CFR § 9.291 Contra Costa",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Warm East Bay and Delta dry reds from historic dry-farmed sandy vineyards.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.291",
-    "title": "27 CFR § 9.291 Contra Costa",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Zinfandel, Mourvèdre, Carignan, Petite Sirah, Grenache and Chardonnay.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.291",
-    "title": "27 CFR § 9.291 Contra Costa",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Contra Costa AVA (27 CFR § 9.291, effective 15 April 2024): standalone San Francisco East Bay / Delta AVA; ≥85% grapes grown in the AVA.",
+  "text": "Contra Costa AVA (27 CFR § 9.291, effective 15 April 2024): within the Central Coast and San Francisco Bay AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.291",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Sandy alluvial plains and rolling hills east of Mount Diablo in Contra Costa County, California.",
+  "text": "Plains and rolling hills east of Mount Diablo in Contra Costa County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.291",
     "title": "27 CFR § 9.291 Contra Costa",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.291 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-san-francisco-bay",
-   "why": "Overlapping San Francisco Bay coastal appellation"
-  },
-  {
-   "id": "us-livermore-valley",
-   "why": "Adjacent East Bay valley appellation immediately south"
-  },
-  {
-   "id": "us-lodi",
-   "why": "Fellow old-vine Zinfandel Delta appellation to the east"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Contra Costa estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-san-francisco-bay",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-livermore-valley",
+   "why": "About 30 km to the south-west, centre to centre; also inside the San Francisco Bay AVA."
+  },
+  {
+   "id": "us-lodi",
+   "why": "About 55 km to the north-east, centre to centre."
+  }
+ ]
 }

@@ -2,9 +2,6 @@
  "id": "us-cucamonga-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Cucamonga Valley (historic San Gabriel foothill dry-farmed Zinfandel, Grenache, Mourvèdre and Syrah)",
- "colour": "Red and white",
- "grape": "Zinfandel, Grenache, Mourvèdre",
  "say": [
   {
    "text": "Cucamonga Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Ripe, brambly Zinfandel and earthy Grenache and Mourvèdre from warm, deep sandy alluvial fans at the foot of the San Gabriel Mountains.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.150",
-    "title": "27 CFR § 9.150 Cucamonga Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Historic Southern California dry reds from dry-farmed, sandy-soil vineyards east of Los Angeles.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.150",
-    "title": "27 CFR § 9.150 Cucamonga Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Zinfandel, Grenache, Mourvèdre, Syrah, Mission and Palomino.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.150",
-    "title": "27 CFR § 9.150 Cucamonga Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Cucamonga Valley AVA (27 CFR § 9.150, effective 1 May 1995): standalone Southern California alluvial-fan AVA; ≥85% grapes grown in the AVA.",
+  "text": "Cucamonga Valley AVA (27 CFR § 9.150, effective 1 May 1995): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.150",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Sandy alluvial fans below the San Gabriel Mountains in San Bernardino and Riverside counties, Southern California.",
+  "text": "Alluvial fans below the San Gabriel Mountains in San Bernardino and Riverside counties, Southern California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.150",
     "title": "27 CFR § 9.150 Cucamonga Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.150 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-temecula-valley",
-   "why": "Southern California coastal-gap AVA to the south"
-  },
-  {
-   "id": "us-sierra-pelona-valley",
-   "why": "Elevated Los Angeles County AVA to the northwest"
-  },
-  {
-   "id": "us-antelope-valley-of-the-california-high-desert",
-   "why": "High-desert Southern California AVA to the north"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Cucamonga Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-temecula-valley",
+   "why": "About 70 km to the south-east, centre to centre."
+  },
+  {
+   "id": "us-sierra-pelona-valley",
+   "why": "About 90 km to the north-west, centre to centre."
+  },
+  {
+   "id": "us-antelope-valley-of-the-california-high-desert",
+   "why": "About 90 km to the north-west, centre to centre."
+  }
+ ]
 }

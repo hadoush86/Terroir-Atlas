@@ -2,9 +2,6 @@
  "id": "us-yadkin-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Yadkin Valley (North Carolina Piedmont Cabernet Franc, Merlot, Chardonnay and Viognier)",
- "colour": "Red and white",
- "grape": "Cabernet Franc, Merlot, Chardonnay",
  "say": [
   {
    "text": "Yadkin Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Balanced, medium-bodied Cabernet Franc and Merlot alongside crisp Chardonnay, aromatic Viognier and Chambourcin from rolling Blue Ridge foothills.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.174",
-    "title": "27 CFR § 9.174 Yadkin Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "North Carolina’s first AVA: Piedmont and Blue Ridge foothill vinifera and hybrid dry wines.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.174",
-    "title": "27 CFR § 9.174 Yadkin Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Franc, Merlot, Cabernet Sauvignon, Chardonnay, Viognier and Chambourcin.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.174",
-    "title": "27 CFR § 9.174 Yadkin Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Yadkin Valley AVA (27 CFR § 9.174, effective 9 December 2002): standalone western North Carolina Piedmont AVA (contains 1 sub-AVA); ≥85% grapes grown in the AVA.",
+  "text": "Yadkin Valley AVA (27 CFR § 9.174, effective 9 December 2002): not inside a larger AVA; overlaps part of the Swan Creek AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.174",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.174 rule names no specific dish pairings."
  },
- "foods": [
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-swan-creek",
-   "why": "Nested Brushy Mountains foothill sub-AVA inside Yadkin Valley"
-  },
-  {
-   "id": "us-haw-river-valley",
-   "why": "Central North Carolina Piedmont neighbour to the east"
-  },
-  {
-   "id": "us-appalachian-high-country",
-   "why": "High-elevation Blue Ridge neighbour to the northwest"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Yadkin Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-swan-creek",
+   "why": "A smaller AVA partly inside it."
+  },
+  {
+   "id": "us-haw-river-valley",
+   "why": "About 125 km to the east, centre to centre."
+  },
+  {
+   "id": "us-appalachian-high-country",
+   "why": "About 80 km to the west, centre to centre."
+  }
+ ]
 }

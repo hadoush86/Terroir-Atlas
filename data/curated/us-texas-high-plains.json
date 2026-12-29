@@ -2,9 +2,6 @@
  "id": "us-texas-high-plains",
  "kind": "typical",
  "checked": "2026-12-27",
- "wine": "Texas High Plains (high-plateau Tempranillo, Rhône reds and Viognier)",
- "colour": "Red, white and rosé",
- "grape": "Tempranillo, Mourvèdre, Viognier",
  "say": [
   {
    "text": "Texas High Plains",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Sun-ripened, savoury Tempranillo, Mourvèdre and Sangiovese reds tempered by cool high-plateau nights, alongside aromatic dry Viognier, Roussanne and crisp rosés.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.144",
-    "title": "27 CFR § 9.144 Texas High Plains",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Warm semi-arid high-altitude dry Mediterranean-variety reds, aromatic whites and dry rosés.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.144",
-    "title": "27 CFR § 9.144 Texas High Plains",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Tempranillo, Mourvèdre, Sangiovese, Cabernet Sauvignon, Viognier and Roussanne.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.144",
-    "title": "27 CFR § 9.144 Texas High Plains",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Texas High Plains AVA (27 CFR § 9.144, effective 2 March 1993): ≥85% grapes grown in the AVA.",
+  "text": "Texas High Plains AVA (27 CFR § 9.144, effective 2 March 1993): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.144",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Semi-arid Llano Estacado plateau around Lubbock in north-western Texas at 3,000–4,000 feet elevation on sandy-loam soils over caliche.",
+  "text": "Llano Estacado plateau around Lubbock in north-western Texas.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.144",
@@ -145,28 +105,20 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.144 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "pork",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-texas-hill-country",
-   "why": "Central Texas limestone-hill AVA to the south-east"
-  },
-  {
-   "id": "us-middle-rio-grande-valley",
-   "why": "High-desert New Mexico neighbour to the west"
-  },
-  {
-   "id": "us-snake-river-valley",
-   "why": "Fellow high-elevation continental US AVA"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Texas High Plains estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-escondido-valley",
+   "why": "About 335 km to the south, centre to centre."
+  },
+  {
+   "id": "us-texas-davis-mountains",
+   "why": "About 395 km to the south-west, centre to centre."
+  }
+ ]
 }

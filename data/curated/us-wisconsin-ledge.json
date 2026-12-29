@@ -2,9 +2,6 @@
  "id": "us-wisconsin-ledge",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Wisconsin Ledge (Lake Michigan escarpment Marquette, Frontenac, La Crescent and Riesling)",
- "colour": "White and red",
- "grape": "Marquette, La Crescent, Riesling",
  "say": [
   {
    "text": "Wisconsin Ledge",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp, mineral La Crescent, Brianna and Riesling whites alongside bright Marquette and Frontenac reds moderated by Lake Michigan and Green Bay.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.224",
-    "title": "27 CFR § 9.224 Wisconsin Ledge",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Eastern Wisconsin Niagara Escarpment limestone-ridge appellation specialising in cold-hardy wines.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.224",
-    "title": "27 CFR § 9.224 Wisconsin Ledge",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Marquette, Frontenac, La Crescent, Brianna, Marechal Foch and Riesling.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.224",
-    "title": "27 CFR § 9.224 Wisconsin Ledge",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Wisconsin Ledge AVA (27 CFR § 9.224, effective 23 April 2012): standalone eastern Wisconsin Niagara Escarpment AVA; ≥85% grapes grown in the AVA.",
+  "text": "Wisconsin Ledge AVA (27 CFR § 9.224, effective 23 April 2012): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.224",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Niagara Escarpment limestone ridge along Lake Michigan and Green Bay across eleven counties in eastern Wisconsin.",
+  "text": "Niagara Escarpment ridge along Lake Michigan and Green Bay across eleven counties in eastern Wisconsin.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.224",
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.224 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-lake-wisconsin",
-   "why": "South-central Wisconsin river-valley neighbour to the southwest"
-  },
-  {
-   "id": "us-upper-mississippi-river-valley",
-   "why": "Driftless Area four-state appellation to the west"
-  },
-  {
-   "id": "us-old-mission-peninsula",
-   "why": "Lake Michigan peninsula neighbour across the lake"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Wisconsin Ledge estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-lake-wisconsin",
+   "why": "About 160 km to the south-west, centre to centre."
+  },
+  {
+   "id": "us-upper-mississippi-river-valley",
+   "why": "About 265 km to the west, centre to centre."
+  },
+  {
+   "id": "us-old-mission-peninsula",
+   "why": "About 215 km to the north-east, centre to centre."
+  }
+ ]
 }

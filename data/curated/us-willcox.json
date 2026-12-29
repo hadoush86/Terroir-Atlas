@@ -2,9 +2,6 @@
  "id": "us-willcox",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Willcox (southeastern Arizona high-basin Syrah, Grenache, Mourvèdre and Tempranillo)",
- "colour": "Red and white",
- "grape": "Syrah, Grenache, Tempranillo",
  "say": [
   {
    "text": "Willcox",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Generous, sun-ripened Syrah, Grenache, Mourvèdre and Tempranillo alongside crisp Malvasia Bianca from 4,100–4,500-foot desert basin benches.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.259",
-    "title": "27 CFR § 9.259 Willcox",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Arizona’s largest grape-growing basin: warm high-desert Rhône and Iberian reds and aromatic whites.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.259",
-    "title": "27 CFR § 9.259 Willcox",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Syrah, Grenache, Mourvèdre, Tempranillo, Cabernet Sauvignon and Malvasia Bianca.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.259",
-    "title": "27 CFR § 9.259 Willcox",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Willcox AVA (27 CFR § 9.259, effective 12 October 2016): standalone southeastern Arizona high-basin AVA; ≥85% grapes grown in the AVA.",
+  "text": "Willcox AVA (27 CFR § 9.259, effective 12 October 2016): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.259",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "High-altitude basin surrounding the Willcox Playa in Cochise and Graham counties, southeastern Arizona.",
+  "text": "High basin surrounding the Willcox Playa in Cochise and Graham counties, southeastern Arizona.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.259",
@@ -145,27 +105,20 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.259 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-sonoita",
-   "why": "High-elevation southern Arizona grassland neighbour to the southwest"
-  },
-  {
-   "id": "us-verde-valley",
-   "why": "Central Arizona high-desert river-basin appellation to the northwest"
-  },
-  {
-   "id": "us-mimbres-valley",
-   "why": "High-desert southwestern New Mexico neighbour immediately east"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Willcox estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-sonoita",
+   "why": "About 90 km to the south-west, centre to centre."
+  },
+  {
+   "id": "us-mimbres-valley",
+   "why": "About 195 km to the east, centre to centre."
+  }
+ ]
 }

@@ -2,9 +2,6 @@
  "id": "us-goose-gap",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Goose Gap (north-facing Benton County basalt-slope Cabernet Sauvignon, Syrah and Chardonnay)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Syrah, Chardonnay",
  "say": [
   {
    "text": "Goose Gap",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Balanced, fresh-acid Cabernet Sauvignon, Syrah and Merlot alongside crisp Chardonnay from north-facing basalt slopes moderated from peak afternoon heat.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.277",
-    "title": "27 CFR § 9.277 Goose Gap",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Eastern Washington folded-basalt hillside AVA producing structured dry reds and crisp whites.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.277",
-    "title": "27 CFR § 9.277 Goose Gap",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Syrah, Merlot, Cabernet Franc and Chardonnay.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.277",
-    "title": "27 CFR § 9.277 Goose Gap",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Goose Gap AVA (27 CFR § 9.277, effective 2 August 2021): nested within Yakima Valley and Columbia Valley AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Goose Gap AVA (27 CFR § 9.277, effective 2 August 2021): within the Columbia Valley and Yakima Valley AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.277",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "East-west folded slopes of Goose Hill in Benton County, southeastern Washington.",
+  "text": "East-west slopes of Goose Hill in Benton County, southeastern Washington.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.277",
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.277 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-candy-mountain",
-   "why": "Adjacent southwest-facing Benton County AVA immediately east"
-  },
-  {
-   "id": "us-red-mountain",
-   "why": "Warm southwest-facing Yakima Valley neighbour immediately northwest"
-  },
-  {
-   "id": "us-yakima-valley",
-   "why": "Parent Yakima Valley appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Goose Gap estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-candy-mountain",
+   "why": "About 3 km to the north-east, centre to centre; also inside the Yakima Valley AVA."
+  },
+  {
+   "id": "us-red-mountain",
+   "why": "About 5 km to the north-west, centre to centre; also inside the Yakima Valley AVA."
+  },
+  {
+   "id": "us-yakima-valley",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

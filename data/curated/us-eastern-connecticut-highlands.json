@@ -2,9 +2,6 @@
  "id": "us-eastern-connecticut-highlands",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Eastern Connecticut Highlands (glaciated Connecticut upland Cabernet Franc, Chardonnay, Cayuga White and Marquette)",
- "colour": "White and red",
- "grape": "Cabernet Franc, Chardonnay, Cayuga White",
  "say": [
   {
    "text": "Eastern Connecticut Highlands",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp, high-acid Chardonnay and Cayuga White alongside fresh Cabernet Franc and cold-hardy Marquette from stony glacial-till hills.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.267",
-    "title": "27 CFR § 9.267 Eastern Connecticut Highlands",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Cool-climate New England upland dry and off-dry whites and medium-bodied reds.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.267",
-    "title": "27 CFR § 9.267 Eastern Connecticut Highlands",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Franc, Chardonnay, Cayuga White, Marquette, St. Croix and Riesling.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.267",
-    "title": "27 CFR § 9.267 Eastern Connecticut Highlands",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Eastern Connecticut Highlands AVA (27 CFR § 9.267, effective 11 October 2019): standalone eastern Connecticut upland AVA; ≥85% grapes grown in the AVA.",
+  "text": "Eastern Connecticut Highlands AVA (27 CFR § 9.267, effective 11 October 2019): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.267",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Glaciated upland hills across northeastern and east-central Connecticut.",
+  "text": "Upland hills across northeastern and east-central Connecticut.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.267",
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.267 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-southeastern-new-england",
-   "why": "Maritime coastal Connecticut/Rhode Island AVA immediately south"
-  },
-  {
-   "id": "us-western-connecticut-highlands",
-   "why": "Fellow glaciated upland AVA in western Connecticut"
-  },
-  {
-   "id": "us-hudson-river-region",
-   "why": "Neighbouring New York river-valley AVA to the west"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Eastern Connecticut Highlands estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-southeastern-new-england",
+   "why": "About 90 km to the east, centre to centre."
+  },
+  {
+   "id": "us-western-connecticut-highlands",
+   "why": "About 85 km to the west, centre to centre."
+  },
+  {
+   "id": "us-hudson-river-region",
+   "why": "About 140 km to the west, centre to centre."
+  }
+ ]
 }

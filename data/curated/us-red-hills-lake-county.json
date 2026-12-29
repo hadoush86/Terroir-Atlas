@@ -2,9 +2,6 @@
  "id": "us-red-hills-lake-county",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Red Hills Lake County (volcanic obsidian-soil Lake County Cabernet Sauvignon, Syrah and Petite Sirah)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Syrah, Petite Sirah",
  "say": [
   {
    "text": "Red Hills Lake County",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Concentrated, dark-fruited Cabernet Sauvignon, Syrah, Petite Sirah and Zinfandel with firm volcanic minerality from rocky red slopes at 1,350–3,000 feet.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.169",
-    "title": "27 CFR § 9.169 Red Hills Lake County",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "High-elevation volcanic hillside sub-AVA on the southwestern flank of Mount Konocti.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.169",
-    "title": "27 CFR § 9.169 Red Hills Lake County",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Syrah, Petite Sirah, Zinfandel and Sauvignon Blanc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.169",
-    "title": "27 CFR § 9.169 Red Hills Lake County",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Red Hills Lake County AVA (27 CFR § 9.169, effective 10 September 2004): nested within Clear Lake and North Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Red Hills Lake County AVA (27 CFR § 9.169, effective 10 September 2004): within the North Coast and Clear Lake AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.169",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Iron-rich volcanic hillsides south of Clear Lake on Mount Konocti’s flank in Lake County, California.",
+  "text": "Hillsides south of Clear Lake on Mount Konocti’s flank in Lake County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.169",
     "title": "27 CFR § 9.169 Red Hills Lake County",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.169 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-clear-lake",
-   "why": "Parent Clear Lake appellation"
-  },
-  {
-   "id": "us-kelsey-bench-lake-county",
-   "why": "Adjacent volcanic-bench Lake County sub-AVA immediately west"
-  },
-  {
-   "id": "us-big-valley-district-lake-county",
-   "why": "Alluvial floor Lake County sub-AVA immediately northwest"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Red Hills Lake County estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-clear-lake",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-kelsey-bench-lake-county",
+   "why": "About 13 km to the west, centre to centre; also inside the Clear Lake AVA."
+  },
+  {
+   "id": "us-big-valley-district-lake-county",
+   "why": "About 15 km to the north-west, centre to centre; also inside the Clear Lake AVA."
+  }
+ ]
 }

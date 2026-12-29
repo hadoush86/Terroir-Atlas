@@ -2,9 +2,6 @@
  "id": "us-upper-cumberland",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Upper Cumberland (Tennessee Highland Rim Chambourcin, Seyval Blanc, Vidal Blanc and Muscadine)",
- "colour": "Red and white",
- "grape": "Chambourcin, Vidal Blanc, Muscadine",
  "say": [
   {
    "text": "Upper Cumberland",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Fruit-forward Chambourcin and Cabernet Franc reds alongside crisp Vidal Blanc, Seyval Blanc and aromatic Muscadine from elevated limestone ridges.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.294",
-    "title": "27 CFR § 9.294 Upper Cumberland",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "North-central Tennessee Highland Rim and Cumberland Plateau hybrid, native and vinifera wines.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.294",
-    "title": "27 CFR § 9.294 Upper Cumberland",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Chambourcin, Vidal Blanc, Seyval Blanc, Muscadine and Cabernet Franc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.294",
-    "title": "27 CFR § 9.294 Upper Cumberland",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Upper Cumberland AVA (27 CFR § 9.294, effective 15 May 2024): standalone north-central Tennessee highland AVA; ≥85% grapes grown in the AVA.",
+  "text": "Upper Cumberland AVA (27 CFR § 9.294, effective 15 May 2024): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.294",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,16 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.294 rule names no specific dish pairings."
  },
- "foods": [
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-upper-hiwassee-highlands",
-   "why": "Appalachian mountain neighbour to the southeast"
-  },
-  {
-   "id": "us-ohio-river-valley",
-   "why": "Midwest river-valley appellation to the north"
-  },
-  {
-   "id": "us-shawnee-hills",
-   "why": "Unglaciated upland Midwest neighbour to the northwest"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Upper Cumberland estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-upper-hiwassee-highlands",
+   "why": "About 185 km to the south-east, centre to centre."
+  }
+ ]
 }

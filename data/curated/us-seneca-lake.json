@@ -2,9 +2,6 @@
  "id": "us-seneca-lake",
  "kind": "typical",
  "checked": "2026-12-27",
- "wine": "Seneca Lake (Finger Lakes crisp Riesling and cool-climate Cabernet Franc)",
- "colour": "White, red and sparkling",
- "grape": "Riesling, Cabernet Franc, Chardonnay",
  "say": [
   {
    "text": "Seneca Lake",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Racy, mineral dry and off-dry Riesling with lime, green apple and wet-shale lift, crisp traditional-method sparkling wines, and savoury, bright-berry cool-climate Cabernet Franc.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.128",
-    "title": "27 CFR § 9.128 Seneca Lake",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Cool glacial-lake dry and off-dry Riesling, crisp Chardonnay, sparkling wines and light-to-medium Cabernet Franc.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.128",
-    "title": "27 CFR § 9.128 Seneca Lake",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Riesling, Cabernet Franc, Chardonnay, Gewürztraminer and Pinot Noir.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-27",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.128",
-    "title": "27 CFR § 9.128 Seneca Lake",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Seneca Lake AVA (27 CFR § 9.128, effective 2 September 2003): nested within Finger Lakes AVA; ≥85% grapes grown in the AVA.",
+  "text": "Seneca Lake AVA (27 CFR § 9.128, effective 2 September 2003): within the Finger Lakes AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.128",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-27",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Shale-rich glacial-till slopes surrounding deep, lake-moderated Seneca Lake in upstate New York’s Finger Lakes.",
+  "text": "Slopes surrounding Seneca Lake in upstate New York’s Finger Lakes.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.128",
@@ -145,28 +105,20 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.128 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "pork",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-cayuga-lake",
-   "why": "Neighbouring Finger Lakes sub-AVA immediately to the east"
-  },
-  {
-   "id": "us-finger-lakes",
-   "why": "Parent upstate New York glacial-lake AVA"
-  },
-  {
-   "id": "ca-niagara-peninsula",
-   "why": "Cross-border Lake Ontario cool-climate Riesling and Cabernet Franc benchmark"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Seneca Lake estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-cayuga-lake",
+   "why": "About 20 km to the east, centre to centre; also inside the Finger Lakes AVA."
+  },
+  {
+   "id": "us-finger-lakes",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

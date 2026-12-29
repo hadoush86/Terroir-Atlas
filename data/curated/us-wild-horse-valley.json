@@ -2,9 +2,6 @@
  "id": "us-wild-horse-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Wild Horse Valley (cool Napa–Solano mountain-basin Pinot Noir, Chardonnay and Syrah)",
- "colour": "Red and white",
- "grape": "Pinot Noir, Chardonnay, Syrah",
  "say": [
   {
    "text": "Wild Horse Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Fresh, vibrant Pinot Noir, crisp Chardonnay and cool-climate peppery Syrah grown at 850–2,100 feet under regular San Pablo Bay fog.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.124",
-    "title": "27 CFR § 9.124 Wild Horse Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Coolest high-elevation mountain basin in southern Napa Valley suited to Pinot Noir and Chardonnay.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.124",
-    "title": "27 CFR § 9.124 Wild Horse Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Pinot Noir, Chardonnay, Syrah and Cabernet Sauvignon.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.124",
-    "title": "27 CFR § 9.124 Wild Horse Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Wild Horse Valley AVA (27 CFR § 9.124, effective 30 December 1988): nested within Napa Valley and North Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Wild Horse Valley AVA (27 CFR § 9.124, effective 30 December 1988): within the North Coast AVA; partly within the Napa Valley AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.124",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.124 rule names no specific dish pairings."
  },
- "foods": [
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-coombsville",
-   "why": "Cool southeastern Napa Valley sub-AVA immediately west"
-  },
-  {
-   "id": "us-solano-county-green-valley",
-   "why": "Cool marine-gap Solano County neighbour immediately east"
-  },
-  {
-   "id": "us-napa-valley",
-   "why": "Parent Napa Valley appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Wild Horse Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-coombsville",
+   "why": "About 4 km to the west, centre to centre; also inside the North Coast AVA."
+  },
+  {
+   "id": "us-solano-county-green-valley",
+   "why": "About 4 km to the south-east, centre to centre; also inside the North Coast AVA."
+  },
+  {
+   "id": "us-napa-valley",
+   "why": "A larger AVA it lies partly in."
+  }
+ ]
 }

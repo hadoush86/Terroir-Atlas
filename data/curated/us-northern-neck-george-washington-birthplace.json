@@ -2,9 +2,6 @@
  "id": "us-northern-neck-george-washington-birthplace",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Northern Neck George Washington Birthplace (tidewater Virginia peninsula Chardonnay, Merlot, Cabernet Franc and Petit Verdot)",
- "colour": "White and red",
- "grape": "Chardonnay, Cabernet Franc, Petit Verdot",
  "say": [
   {
    "text": "Northern Neck George Washington Birthplace",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Fresh Chardonnay and crisp Vidal Blanc alongside supple Merlot, Cabernet Franc and Petit Verdot ripened over a long tidewater growing season.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.109",
-    "title": "27 CFR § 9.109 Northern Neck George Washington Birthplace",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Eastern Virginia Chesapeake Bay peninsula dry whites and medium-to-full-bodied reds.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.109",
-    "title": "27 CFR § 9.109 Northern Neck George Washington Birthplace",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Chardonnay, Cabernet Franc, Merlot, Petit Verdot, Vidal Blanc and Chambourcin.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.109",
-    "title": "27 CFR § 9.109 Northern Neck George Washington Birthplace",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Northern Neck George Washington Birthplace AVA (27 CFR § 9.109, effective 21 April 1987): standalone eastern Virginia Chesapeake-peninsula AVA; ≥85% grapes grown in the AVA.",
+  "text": "Northern Neck George Washington Birthplace AVA (27 CFR § 9.109, effective 21 April 1987): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.109",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,28 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.109 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-monticello",
-   "why": "Central Virginia Piedmont appellation to the west"
-  },
-  {
-   "id": "us-middleburg-virginia",
-   "why": "Northern Virginia Piedmont appellation to the northwest"
-  },
-  {
-   "id": "us-linganore",
-   "why": "Central Maryland Piedmont appellation to the north"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Northern Neck George Washington Birthplace estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-monticello",
+   "why": "About 160 km to the west, centre to centre."
+  },
+  {
+   "id": "us-middleburg-virginia",
+   "why": "About 150 km to the north-west, centre to centre."
+  },
+  {
+   "id": "us-linganore",
+   "why": "About 165 km to the north, centre to centre."
+  }
+ ]
 }

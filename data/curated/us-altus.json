@@ -2,9 +2,6 @@
  "id": "us-altus",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Altus (Arkansas River terrace Cynthiana, Muscadine and hybrid wines)",
- "colour": "Red and white",
- "grape": "Cynthiana (Norton), Muscadine, Seyval Blanc",
  "say": [
   {
    "text": "Altus",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Earthy, bright-acid Cynthiana (Norton) reds alongside aromatic, fruit-forward Muscadine and crisp white hybrids.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.77",
-    "title": "27 CFR § 9.77 Altus",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Historic Arkansas River terrace dry and off-dry wines from elevated sandstone-and-clay benches.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.77",
-    "title": "27 CFR § 9.77 Altus",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cynthiana (Norton), Muscadine, Seyval Blanc, Vignoles and Chambourcin.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.77",
-    "title": "27 CFR § 9.77 Altus",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Altus AVA (27 CFR § 9.77, effective 30 May 1984): nested within Arkansas Mountain and Ozark Mountain AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Altus AVA (27 CFR § 9.77, effective 30 May 1984): within the Ozark Mountain and Arkansas Mountain AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.77",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "High river terraces above the Arkansas River around Altus in Franklin and Johnson counties, northwestern Arkansas.",
+  "text": "High river terraces above the Arkansas River around Altus in Franklin County, northwestern Arkansas.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.77",
@@ -145,27 +105,20 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.77 rule names no specific dish pairings."
  },
- "foods": [
-  "poultry",
-  "meat",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-arkansas-mountain",
-   "why": "Parent Arkansas Mountain appellation"
-  },
-  {
-   "id": "us-ozark-mountain",
-   "why": "Overarching Ozark Mountain appellation"
-  },
-  {
-   "id": "us-augusta",
-   "why": "Fellow historic Midwest Norton/Cynthiana AVA in Missouri"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Altus estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-arkansas-mountain",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-ozark-mountain",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

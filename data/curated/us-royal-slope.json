@@ -2,9 +2,6 @@
  "id": "us-royal-slope",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Royal Slope (Frenchman Hills south-slope Syrah, Cabernet Sauvignon, Merlot and Riesling)",
- "colour": "Red and white",
- "grape": "Syrah, Cabernet Sauvignon, Riesling",
  "say": [
   {
    "text": "Royal Slope",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Savoury, concentrated Syrah, structured Cabernet Sauvignon and Merlot alongside crisp Riesling and Chardonnay from elevated windblown-loess slopes.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.271",
-    "title": "27 CFR § 9.271 Royal Slope",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "High-elevation central Washington sub-AVA on the south-facing Frenchman Hills.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.271",
-    "title": "27 CFR § 9.271 Royal Slope",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Syrah, Cabernet Sauvignon, Merlot, Cabernet Franc, Chardonnay and Riesling.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.271",
-    "title": "27 CFR § 9.271 Royal Slope",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Royal Slope AVA (27 CFR § 9.271, effective 2 October 2020): nested within Columbia Valley AVA; ≥85% grapes grown in the AVA.",
+  "text": "Royal Slope AVA (27 CFR § 9.271, effective 2 October 2020): within the Columbia Valley AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.271",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.271 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-wahluke-slope",
-   "why": "Adjacent warm arid Grant County benchland AVA immediately south"
-  },
-  {
-   "id": "us-beverly-washington",
-   "why": "Adjacent wind-swept Columbia River bench AVA immediately southwest"
-  },
-  {
-   "id": "us-columbia-valley",
-   "why": "Parent Columbia Valley appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Royal Slope estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-wahluke-slope",
+   "why": "About 25 km to the south-west, centre to centre; also inside the Columbia Valley AVA."
+  },
+  {
+   "id": "us-beverly-washington",
+   "why": "About 20 km to the west, centre to centre; also inside the Columbia Valley AVA."
+  },
+  {
+   "id": "us-columbia-valley",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

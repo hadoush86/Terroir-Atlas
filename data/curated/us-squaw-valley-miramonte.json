@@ -2,9 +2,6 @@
  "id": "us-squaw-valley-miramonte",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Squaw Valley-Miramonte (Sierra foothill Cabernet Sauvignon, Zinfandel, Syrah and Barbera)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Zinfandel, Syrah",
  "say": [
   {
    "text": "Squaw Valley-Miramonte",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Ripe, mountain-fresh Cabernet Sauvignon, Zinfandel, Syrah and Barbera grown on decomposed granite slopes at 1,500–3,500 feet above the Central Valley.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.251",
-    "title": "27 CFR § 9.251 Squaw Valley-Miramonte",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Mid-elevation Sierra Nevada granitic-foothill dry reds east of Fresno.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.251",
-    "title": "27 CFR § 9.251 Squaw Valley-Miramonte",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Zinfandel, Syrah, Barbera and Merlot.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.251",
-    "title": "27 CFR § 9.251 Squaw Valley-Miramonte",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Squaw Valley-Miramonte AVA (27 CFR § 9.251, effective 8 September 2015): standalone eastern Fresno County Sierra foothill AVA; ≥85% grapes grown in the AVA.",
+  "text": "Squaw Valley-Miramonte AVA (27 CFR § 9.251, effective 8 September 2015): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.251",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Granitic western Sierra Nevada foothill slopes at 1,500–3,500 feet in eastern Fresno County, California.",
+  "text": "Western Sierra Nevada foothill slopes in eastern Fresno County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.251",
     "title": "27 CFR § 9.251 Squaw Valley-Miramonte",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.251 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-madera",
-   "why": "Central Valley appellation immediately northwest"
-  },
-  {
-   "id": "us-sierra-foothills",
-   "why": "Northern Sierra Nevada foothill appellation"
-  },
-  {
-   "id": "us-tehachapi-mountains",
-   "why": "High-elevation southern Sierra neighbour to the south"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Squaw Valley-Miramonte estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-madera",
+   "why": "About 95 km to the west, centre to centre."
+  },
+  {
+   "id": "us-sierra-foothills",
+   "why": "About 225 km to the north-west, centre to centre."
+  },
+  {
+   "id": "us-tehachapi-mountains",
+   "why": "About 190 km to the south, centre to centre."
+  }
+ ]
 }

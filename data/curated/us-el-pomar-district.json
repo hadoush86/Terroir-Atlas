@@ -2,9 +2,6 @@
  "id": "us-el-pomar-district",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "El Pomar District (Paso Robles calcareous-terrace Cabernet Sauvignon, Merlot, Syrah and Zinfandel)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Merlot, Syrah",
  "say": [
   {
    "text": "El Pomar District",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Structured, balanced Cabernet Sauvignon, Merlot and Syrah with chalky grip from rolling calcareous terraces cooled via the Templeton Gap.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.240",
-    "title": "27 CFR § 9.240 El Pomar District",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Central-southeast Paso Robles sub-AVA producing structured dry reds on limestone-bearing terraces.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.240",
-    "title": "27 CFR § 9.240 El Pomar District",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Merlot, Syrah, Zinfandel and Cabernet Franc.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.240",
-    "title": "27 CFR § 9.240 El Pomar District",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "El Pomar District AVA (27 CFR § 9.240, effective 10 November 2014): nested within Paso Robles and Central Coast AVAs; ≥85% grapes grown in the AVA.",
+  "text": "El Pomar District AVA (27 CFR § 9.240, effective 10 November 2014): within the Central Coast and Paso Robles AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.240",
@@ -95,17 +48,31 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Rolling calcareous terraces southeast of Paso Robles town in San Luis Obispo County, California.",
+  "text": "Rolling terraces southeast of Paso Robles town in San Luis Obispo County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.240",
     "title": "27 CFR § 9.240 El Pomar District",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
+    "title": "Established American Viticultural Areas",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+    "accessed": "2026-12-29",
     "tier": "official"
    }
   ]
@@ -145,27 +112,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.240 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-paso-robles",
-   "why": "Parent Paso Robles appellation"
-  },
-  {
-   "id": "us-creston-district",
-   "why": "Adjacent Paso Robles sub-AVA immediately southeast"
-  },
-  {
-   "id": "us-central-coast",
-   "why": "Overarching Central Coast appellation"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of El Pomar District estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-paso-robles",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-creston-district",
+   "why": "About 14 km to the south-east, centre to centre; also inside the Paso Robles AVA."
+  },
+  {
+   "id": "us-central-coast",
+   "why": "A larger AVA it lies in."
+  }
+ ]
 }

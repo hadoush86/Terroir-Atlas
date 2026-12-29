@@ -2,9 +2,6 @@
  "id": "us-snipes-mountain",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Snipes Mountain (Yakima cobble-ridge Cabernet Sauvignon, Syrah, Merlot and Muscat)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Syrah, Merlot",
  "say": [
   {
    "text": "Snipes Mountain",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Concentrated, mineral-edged Cabernet Sauvignon, Syrah and Merlot alongside aromatic Muscat from frost-free slopes of ancient Columbia River cobbles.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.213",
-    "title": "27 CFR § 9.213 Snipes Mountain",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Historic rocky anticline ridge inside Yakima Valley producing concentrated dry reds and aromatic whites.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.213",
-    "title": "27 CFR § 9.213 Snipes Mountain",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Syrah, Merlot, Chardonnay and Muscat.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.213",
-    "title": "27 CFR § 9.213 Snipes Mountain",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Snipes Mountain AVA (27 CFR § 9.213, effective 20 February 2009): nested within Yakima Valley and Columbia Valley AVAs; ≥85% grapes grown in the AVA.",
+  "text": "Snipes Mountain AVA (27 CFR § 9.213, effective 20 February 2009): within the Columbia Valley and Yakima Valley AVAs. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.213",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.213 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-yakima-valley",
-   "why": "Parent Yakima Valley appellation"
-  },
-  {
-   "id": "us-rattlesnake-hills",
-   "why": "Adjacent Yakima Valley upland sub-AVA to the northwest"
-  },
-  {
-   "id": "us-red-mountain",
-   "why": "Warm, structured Yakima Valley sub-AVA to the east"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Snipes Mountain estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-yakima-valley",
+   "why": "A larger AVA it lies in."
+  },
+  {
+   "id": "us-rattlesnake-hills",
+   "why": "About 17 km to the north-west, centre to centre; also inside the Yakima Valley AVA."
+  },
+  {
+   "id": "us-red-mountain",
+   "why": "About 50 km to the east, centre to centre; also inside the Yakima Valley AVA."
+  }
+ ]
 }

@@ -2,9 +2,6 @@
  "id": "us-central-delaware-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Central Delaware Valley (Delaware River valley Chardonnay, Cabernet Franc, Chambourcin and Vidal Blanc)",
- "colour": "White and red",
- "grape": "Chardonnay, Cabernet Franc, Chambourcin",
  "say": [
   {
    "text": "Central Delaware Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Crisp, balanced Chardonnay and Vidal Blanc alongside medium-bodied Cabernet Franc and Chambourcin from river-moderated Piedmont hills.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.49",
-    "title": "27 CFR § 9.49 Central Delaware Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "Bi-state Delaware River corridor dry whites and reds across Hunterdon, Mercer and Bucks counties.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.49",
-    "title": "27 CFR § 9.49 Central Delaware Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Chardonnay, Cabernet Franc, Chambourcin, Vidal Blanc and Pinot Gris.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.49",
-    "title": "27 CFR § 9.49 Central Delaware Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Central Delaware Valley AVA (27 CFR § 9.49, effective 19 March 1984): standalone New Jersey and Pennsylvania river-valley AVA; ≥85% grapes grown in the AVA.",
+  "text": "Central Delaware Valley AVA (27 CFR § 9.49, effective 19 March 1984): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.49",
@@ -95,6 +48,13 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.49 rule names no specific dish pairings."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-lehigh-valley",
-   "why": "Neighbouring eastern Pennsylvania AVA immediately northwest"
-  },
-  {
-   "id": "us-warren-hills",
-   "why": "Neighbouring northwestern New Jersey AVA immediately north"
-  },
-  {
-   "id": "us-outer-coastal-plain",
-   "why": "Southern New Jersey coastal appellation to the south"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Central Delaware Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-lehigh-valley",
+   "why": "About 65 km to the west, centre to centre."
+  },
+  {
+   "id": "us-warren-hills",
+   "why": "About 40 km to the north, centre to centre."
+  },
+  {
+   "id": "us-outer-coastal-plain",
+   "why": "About 95 km to the south, centre to centre."
+  }
+ ]
 }

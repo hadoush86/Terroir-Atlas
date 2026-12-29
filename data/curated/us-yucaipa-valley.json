@@ -2,9 +2,6 @@
  "id": "us-yucaipa-valley",
  "kind": "typical",
  "checked": "2026-12-28",
- "wine": "Yucaipa Valley (high-foothill Southern California Cabernet Sauvignon, Syrah, Zinfandel and Petite Sirah)",
- "colour": "Red and white",
- "grape": "Cabernet Sauvignon, Syrah, Zinfandel",
  "say": [
   {
    "text": "Yucaipa Valley",
@@ -21,58 +18,14 @@
   }
  ],
  "taste": {
-  "text": "Concentrated, balanced Cabernet Sauvignon, Syrah, Zinfandel and Petite Sirah with bright acidity from 2,000–4,600-foot granitic foothill benches.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.293",
-    "title": "27 CFR § 9.293 Yucaipa Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
- },
- "style": {
-  "text": "High-elevation San Bernardino Mountains foothill dry reds in inland Southern California.",
-  "general": true,
-  "src": [
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.293",
-    "title": "27 CFR § 9.293 Yucaipa Valley",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas",
-    "title": "Established American Viticultural Areas",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   }
-  ]
+  "na": "Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste."
  },
  "grapes": {
-  "text": "An AVA sets no legal grape list (27 CFR § 4.25). Plantings centre on Cabernet Sauvignon, Syrah, Zinfandel, Petite Sirah and Merlot.",
+  "text": "An AVA sets no legal grape list (27 CFR § 4.25).",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
     "title": "27 CFR § 4.25 Appellations of origin (85% AVA rule)",
-    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-    "accessed": "2026-12-28",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.293",
-    "title": "27 CFR § 9.293 Yucaipa Valley",
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
@@ -80,7 +33,7 @@
   ]
  },
  "levels": {
-  "text": "Yucaipa Valley AVA (27 CFR § 9.293, effective 28 May 2024): standalone San Bernardino Mountains foothill AVA; ≥85% grapes grown in the AVA.",
+  "text": "Yucaipa Valley AVA (27 CFR § 9.293, effective 28 May 2024): not inside a larger AVA. A wine that names it needs at least 85% of its grapes from the AVA.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.293",
@@ -95,11 +48,18 @@
     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly"
    }
   ]
  },
  "area": {
-  "text": "Elevated granitic foothill benches at 2,000–4,600 feet at the base of the San Bernardino Mountains, San Bernardino County, California.",
+  "text": "Elevated foothill benches at the base of the San Bernardino Mountains, San Bernardino County, California.",
   "src": [
    {
     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.293",
@@ -145,27 +105,24 @@
  "food": {
   "na": "Not available: the checked TTB / eCFR 27 CFR § 9.293 rule names no specific dish pairings."
  },
- "foods": [
-  "meat",
-  "poultry",
-  "cheese"
- ],
- "try": [
-  {
-   "id": "us-cucamonga-valley",
-   "why": "Historic Inland Empire appellation immediately west"
-  },
-  {
-   "id": "us-temecula-valley",
-   "why": "Southern California coastal-gap appellation to the south"
-  },
-  {
-   "id": "us-south-coast",
-   "why": "Southern California macro-AVA to the south and west"
-  }
- ],
+ "foods": [],
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Yucaipa Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "origin_only": true,
+ "try": [
+  {
+   "id": "us-cucamonga-valley",
+   "why": "About 45 km to the west, centre to centre."
+  },
+  {
+   "id": "us-temecula-valley",
+   "why": "About 60 km to the south, centre to centre."
+  },
+  {
+   "id": "us-south-coast",
+   "why": "About 90 km to the south, centre to centre."
+  }
+ ]
 }

@@ -9,6 +9,7 @@ Grand Valley (CO), Sonoita (AZ), Cayuga Lake (NY), Old Mission Peninsula (MI).
 Run after t7_cee_med_asia7.py, before build_curated.py. Safe to run again: every value is set, not appended.
 All TTB / eCFR 27 CFR Part 9 records cited here were read on 27 December 2026.
 """
+import us_origin
 import json
 
 import batch11_spain_italy as b11
@@ -222,6 +223,7 @@ def apply(rid, x):
     d = load(p)
     text, dates, src = x['history']
     d['history'] = {'text': text, 'key_dates': [{'year': a, 'event': b} for a, b in dates], 'sources': src}
+    us_origin.history(rid, d)
     if x['year'] is not None:
         y, note, s = x['year']
         d['classification']['year_created'] = {'value': y, 'unit': 'year', 'sources': [s], 'note': note}
