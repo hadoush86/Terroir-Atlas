@@ -30793,6 +30793,142 @@ def _fr_monthelie_1er(climat, local_name):
 for _rid, _cl, _loc in t13fr126.CLIMATS:
     C[_rid] = _fr_monthelie_1er(_cl, _loc)
 
+# ---------------------------------------------------------------- Tier 13, France Pack 26 (Vin de Savoie), group 127 (28 Dec 2026)
+import t13_fr23_g127 as t13fr127
+
+C['fr-vin-de-savoie']['levels'] = {
+    'text': (
+        'AOC Vin de Savoie or Savoie (recognised 1957, confirmed 4 September 1973; Crémant designation 2015; '
+        'current cahier homologated by arrêté of 14 June 2023, JORF 22 June 2023, BO Agri 6 July 2023): still '
+        'white, red, and rosé, quality sparkling rosé, Crémant quality sparkling white (≥12 months on lees from '
+        'tirage), plus 16 named communal DGCs — 10 still white only (Jacquère group: Abymes/Les Abymes, Apremont, '
+        'Cruet, Montmélian, Saint-Jeoire-Prieuré; Chasselas group: Crépy, Marignan, Marin, Ripaille; Roussanne '
+        'only: Chignin-Bergeron), 1 still and quality sparkling white (Ayze, Gringet ≥50%, ≥9 months on lees), '
+        '2 still red only (Arbin, Saint-Jean-de-la-Porte, Mondeuse only), and 3 still white and red (Chautagne, '
+        'Chignin, Jongieux). Sparkling lees periods are ageing before sale, not keeping claims.'
+    ),
+    'src': [t5fr4.INAO_SAV, t13fr127.CDC_SAV],
+}
+
+
+def _fr_savoie_dgc(dgc, local_name, gkey, communes):
+    if gkey in ('jacquere_isere', 'jacquere'):
+        wine = f'{local_name} (Savoie Communal White)'
+        colour = 'White only'
+        grape = 'Jacquère'
+        style = f'Communal dénomination géographique complémentaire (DGC) of AOC Vin de Savoie / Savoie producing still white wine only (cahier III).'
+        grapes = t13fr127.GRAPE_NOTES[gkey]
+        levels = (
+            'Communal DGC (still white only under cahier III) of AOC Vin de Savoie / Savoie (arrêté of 14 June '
+            '2023, JORF 22 June 2023, BO Agri 6 July 2023; 16 communal DGCs). Minimums: 144 g/l sugar (Jacquère) / '
+            '9% natural alcohol; base yield 68 hl/ha (ceiling 75 hl/ha); max 12% total alcohol after enrichment; '
+            'min density 5,000 vines/ha; release per Code rural D.645-17.'
+        )
+        temp, glass = WHITE_TEMP, WHITE_GLASS
+    elif gkey == 'chasselas':
+        wine = f'{local_name} (Haute-Savoie Communal White)'
+        colour = 'White only'
+        grape = 'Chasselas'
+        style = f'Communal dénomination géographique complémentaire (DGC) of AOC Vin de Savoie / Savoie in Haute-Savoie producing still white wine only (cahier III).'
+        grapes = t13fr127.GRAPE_NOTES[gkey]
+        levels = (
+            'Communal DGC (still white only under cahier III) of AOC Vin de Savoie / Savoie (arrêté of 14 June '
+            '2023, JORF 22 June 2023, BO Agri 6 July 2023; 16 communal DGCs). Minimums: 153 g/l sugar / 9.5% '
+            'natural alcohol; base yield 68 hl/ha (ceiling 75 hl/ha); max 12.5% total alcohol after enrichment; '
+            'min density 5,000 vines/ha; release per Code rural D.645-17.'
+        )
+        temp, glass = WHITE_TEMP, WHITE_GLASS
+    elif gkey == 'roussanne':
+        wine = f'{local_name} (Savoie Communal Roussanne White)'
+        colour = 'White only'
+        grape = 'Roussanne'
+        style = f'Communal dénomination géographique complémentaire (DGC) of AOC Vin de Savoie / Savoie producing still white wine exclusively from Roussanne (locally Bergeron; cahier III & V).'
+        grapes = t13fr127.GRAPE_NOTES[gkey]
+        levels = (
+            'Communal DGC (still white only under cahier III) of AOC Vin de Savoie / Savoie (arrêté of 14 June '
+            '2023, JORF 22 June 2023, BO Agri 6 July 2023; 16 communal DGCs). Minimums: 162 g/l sugar / 10% natural '
+            'alcohol; base yield 67 hl/ha (ceiling 72 hl/ha); max 13% total alcohol after enrichment; min density '
+            '5,000 vines/ha; release per Code rural D.645-17.'
+        )
+        temp, glass = WHITE_TEMP, WHITE_GLASS
+    elif gkey == 'ayze':
+        wine = f'{local_name} (Haute-Savoie Still & Sparkling White)'
+        colour = 'White and sparkling white'
+        grape = 'Gringet, Altesse'
+        style = f'Communal dénomination géographique complémentaire (DGC) of AOC Vin de Savoie / Savoie in Haute-Savoie producing still white and quality sparkling white wines (cahier III; excluded from Crémant de Savoie).'
+        grapes = t13fr127.GRAPE_NOTES[gkey]
+        levels = (
+            'Communal DGC (still white and quality sparkling white under cahier III; excluded from Crémant '
+            'geographic area) of AOC Vin de Savoie / Savoie (arrêté of 14 June 2023, JORF 22 June 2023, BO Agri '
+            '6 July 2023; 16 communal DGCs). Minimums: still 153 g/l sugar / 9.5% natural alcohol (max 12.5% '
+            'enriched), sparkling base 144 g/l / 9% (max 13% enriched); base yields 68 hl/ha still (ceiling 75), '
+            '75 hl/ha sparkling (78); min density 6,000 vines/ha; quality sparkling ≥9 months on lees in bottle '
+            'before release (ageing before sale, not a keeping claim).'
+        )
+        temp, glass = MIX_TEMP5, WHITE_GLASS
+    elif gkey == 'mondeuse':
+        wine = f'{local_name} (Savoie Communal Mondeuse Red)'
+        colour = 'Red only'
+        grape = 'Mondeuse'
+        style = f'Communal dénomination géographique complémentaire (DGC) of AOC Vin de Savoie / Savoie producing still red wine exclusively from Mondeuse (cahier III & V).'
+        grapes = t13fr127.GRAPE_NOTES[gkey]
+        levels = (
+            'Communal DGC (still red only under cahier III) of AOC Vin de Savoie / Savoie (arrêté of 14 June '
+            '2023, JORF 22 June 2023, BO Agri 6 July 2023; 16 communal DGCs). Minimums: 162 g/l sugar / 9.5% '
+            'natural alcohol; base yield 62 hl/ha (ceiling 69 hl/ha); max 12.5% total alcohol after enrichment; '
+            'min density 5,000 vines/ha; release per Code rural D.645-17.'
+        )
+        temp, glass = RED_TEMP, RED_GLASS
+    else:  # white_red
+        wine = f'{local_name} (Savoie Communal White & Red)'
+        colour = 'White and red'
+        grape = 'Jacquère, Mondeuse, Gamay'
+        style = f'Communal dénomination géographique complémentaire (DGC) of AOC Vin de Savoie / Savoie producing still white and still red wines (cahier III).'
+        grapes = t13fr127.GRAPE_NOTES[gkey]
+        levels = (
+            'Communal DGC (still white and red under cahier III) of AOC Vin de Savoie / Savoie (arrêté of 14 June '
+            '2023, JORF 22 June 2023, BO Agri 6 July 2023; 16 communal DGCs). Minimums: white 144 g/l (Jacquère) / '
+            '9% natural alcohol, red 171 g/l (Gamay/Pinot) or 162 g/l (others) / 10%; base yields 68 hl/ha white '
+            '(ceiling 75), 62 hl/ha red (69); max total alcohol after enrichment 12% white / 13% red (12.5% '
+            'other-grape indication); min density 5,000 vines/ha; release per Code rural D.645-17.'
+        )
+        temp, glass = MIX_TEMP9, MIX_GLASS9
+    return {
+        'checked': '2026-12-28',
+        'wine': wine,
+        'colour': colour,
+        'grape': grape,
+        'say': [{'text': local_name, 'na': f'The checked INAO cahier des charges gives no pronunciation guide for {local_name}.', 'src': [t13fr127.CDC_SAV]}],
+        'taste': {
+            'text': 'Per-DGC tasting profile is not stated in the checked INAO cahier des charges; see parent Vin de Savoie for the general Alpine appellation profile.',
+            'general': True,
+            'src': [t13fr127.CDC_SAV],
+        },
+        'style': {'text': style, 'src': [t13fr127.CDC_SAV]},
+        'grapes': {'text': grapes, 'src': [t13fr127.CDC_SAV]},
+        'levels': {'text': levels, 'src': [t13fr127.CDC_SAV]},
+        'area': {
+            'text': f'Named communal DGC ({dgc}) within AOC Vin de Savoie / Savoie covering {communes} (cahier IV.1d). Per-DGC soil details are not stated in the checked official specification.',
+            'src': [t13fr127.CDC_SAV],
+        },
+        'temp': temp,
+        'glass': glass,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-vin-de-savoie', 'why': 'Parent Alpine appellation encompassing all 16 communal DGCs'},
+            {'id': 'fr-roussette-de-savoie', 'why': 'Companion Savoie white appellation based on Altesse'},
+            {'id': 'fr-seyssel', 'why': 'Neighbouring Alpine white and sparkling appellation along the Rhône'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _dgc, _loc, _gk, _comm in t13fr127.DGCS:
+    C[_rid] = _fr_savoie_dgc(_dgc, _loc, _gk, _comm)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
