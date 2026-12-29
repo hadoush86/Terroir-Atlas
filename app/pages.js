@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['28 December 2026', '10.322', ['Group 127 curated France Pack 26 Vin de Savoie — all 16 named communal DGCs (per 14 June 2023 cahier: 5 Jacquère whites, 4 Chasselas whites, Chignin-Bergeron Roussanne, Ayze still/sparkling Gringet, 2 Mondeuse reds, 3 white/red) + parent 2023 cahier levels update (2,744 curated total).']],
   ['28 December 2026', '10.321', ['Group 126 curated France Pack 25 Monthélie — all 15 named premier cru climats (white or red per Décret n° 2011-1827 cahier III) + parent 1937 decree date and Décret 2011-1827 grapes/levels fix (generic premier-cru entry excluded; 2,728 curated total).']],
   ['28 December 2026', '10.320', ['Group 125 curated France Pack 24 Puligny-Montrachet — all 17 named premier cru climats (3 white-only in Blagny parcel area, 14 white-or-red per Décret n° 2011-1298 cahier III) + parent Décret 2011-1298 grapes/levels fix (generic premier-cru and Côte de Beaune DGC entries excluded; 2,713 curated total).']],
   ['28 December 2026', '10.319', ['Group 124 curated France Pack 23 Côtes du Rhône Villages — 20 mapped village DGCs (10 white/red/rosé, 10 white/red under 27 November 2026 cahier III) + parent 2026 cahier grapes/levels fix (missing Visan held for separate creation group; Laudun now standalone AOC; 2,696 curated total).']],

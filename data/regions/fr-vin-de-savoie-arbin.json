@@ -14,7 +14,7 @@
   "status": "national_only",
   "year_created": {
    "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "note": "AOC Vin de Savoie / Savoie initially recognised by decree of 4 September 1973; DGC parcel areas approved across 1951–2015 (cahier IV); current cahier des charges homologated by arrêté of 14 June 2023 (JORF 22 June 2023, BO Agri 6 July 2023). Individual DGC recognition date is not stated separately in the checked documents."
   },
   "governing_body": "INAO",
   "status_note": "Complementary geographical name within the AOC Vin de Savoie ou Savoie"
@@ -58,7 +58,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -87,15 +88,36 @@
    "verdesse"
   ],
   "unresolved": [],
-  "note": "As permitted for Vin de Savoie: this complementary geographical name is governed by that appellation's product specification, which can restrict a named unit further (for example to one colour).",
+  "note": "Still red only (arrêté of 14 June 2023, cahier III & V): Mondeuse N exclusively.",
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1713c806-226b-49c7-b55f-d02eee72b717/telechargement",
+    "title": "Cahier des charges de l’AOC Vin de Savoie ou Savoie (homologué par arrêté du 14 juin 2023, JORF 22 juin 2023, BO Agri 6 juillet 2023)",
+    "publisher": "Ministère de l’Agriculture / INAO, Bulletin officiel (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Vin de Savoie Arbin is one of 16 communal dénominations géographiques complémentaires (DGCs) within AOC Vin de Savoie / Savoie, covering Arbin, Cruet (part), and Montmélian (part) in Savoie (cahier IV.1d). AOC Vin de Savoie was initially recognised by decree of 4 September 1973, and the current cahier des charges was homologated by arrêté of 14 June 2023 (JORF 22 June 2023, BO Agri 6 July 2023). Still red wine only under cahier III (Mondeuse exclusively).",
+  "key_dates": [
+   {
+    "year": 1973,
+    "event": "AOC Vin de Savoie / Savoie initially recognised (decree of 4 September 1973)"
+   },
+   {
+    "year": 2023,
+    "event": "Current cahier des charges homologated (arrêté of 14 June 2023, JORF 22 June 2023)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1713c806-226b-49c7-b55f-d02eee72b717/telechargement",
+    "title": "Cahier des charges de l’AOC Vin de Savoie ou Savoie (homologué par arrêté du 14 juin 2023, JORF 22 juin 2023, BO Agri 6 juillet 2023)",
+    "publisher": "Ministère de l’Agriculture / INAO, Bulletin officiel (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
    }
   ]
  }
