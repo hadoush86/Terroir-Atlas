@@ -30706,6 +30706,93 @@ def _fr_puligny_1er(climat, local_name, white_only):
 for _rid, _cl, _loc, _wo in t13fr125.CLIMATS:
     C[_rid] = _fr_puligny_1er(_cl, _loc, _wo)
 
+# ---------------------------------------------------------------- Tier 13, France Pack 25 (Monthélie), group 126 (28 Dec 2026)
+import t13_fr22_g126 as t13fr126
+
+C['fr-monthelie']['grapes'] = {
+    'text': (
+        'Still white and red (Décret n° 2011-1827, cahier V). White: Chardonnay B and Pinot Blanc B. '
+        'Red: Pinot Noir N principal, with Chardonnay B, Pinot Blanc B, and Pinot Gris G accessory in '
+        'mixed plantings only (≤15% per parcel).'
+    ),
+    'src': [t13fr126.CDC_MTH, t13fr126.INAO_MTH],
+}
+C['fr-monthelie']['levels'] = {
+    'text': (
+        'Monthélie AOC (recognised 31 July 1937; Décret n° 2011-1827 of 7 December 2011, JORF 8 December 2011, '
+        'PDO-FR-A0654): still white and red village and premier cru wines within the commune of Monthélie '
+        '(general parcel area approved 15 September 1983; premier cru 9–10 November 2005), with 15 classified '
+        'premier cru climats (all permitting white or red; labelled as Monthélie premier cru, Monthélie premier '
+        'cru + climat, or Monthélie + climat alone), plus the red-only Côte de Beaune geographic denomination. '
+        'Base yields: village 57 hl/ha white (ceiling 64), 50 hl/ha red (58); premier cru 55 hl/ha white (62), '
+        '48 hl/ha red (56); max total alcohol after enrichment 13.5% village / 14.0% premier cru; élevage until '
+        'at least 15 June after harvest (≤25 °C), consumer release after 30 June (ageing before sale, not a keeping claim).'
+    ),
+    'src': [t13fr126.CDC_MTH, t13fr126.INAO_MTH],
+}
+
+
+def _fr_monthelie_1er(climat, local_name):
+    return {
+        'checked': '2026-12-28',
+        'wine': f'{local_name} (Côte de Beaune 1er Cru Red & White)',
+        'colour': 'Red and white',
+        'grape': 'Pinot Noir, Chardonnay',
+        'say': [{'text': local_name, 'na': f'The checked INAO cahier des charges gives no pronunciation guide for {local_name}.', 'src': [t13fr126.CDC_MTH]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked INAO cahier des charges; see parent Monthélie for the general Côte de Beaune profile.',
+            'general': True,
+            'src': [t13fr126.CDC_MTH],
+        },
+        'style': {
+            'text': (
+                f'Classified premier cru climat of AOC Monthélie (still white or red under cahier III, with no '
+                f'per-climat colour restriction). May be labelled as {local_name} or Monthélie {climat}.'
+            ),
+            'src': [t13fr126.CDC_MTH, t13fr126.INAO_MTH],
+        },
+        'grapes': {
+            'text': (
+                'Parent AOC Monthélie premier cru rules (Décret n° 2011-1827, cahier V): white — Chardonnay B and '
+                'Pinot Blanc B; red — Pinot Noir N principal, with Chardonnay B, Pinot Blanc B, and Pinot Gris G '
+                'accessory in mixed plantings only (≤15% per parcel).'
+            ),
+            'src': [t13fr126.CDC_MTH],
+        },
+        'levels': {
+            'text': (
+                'Premier cru climat (DGC, white or red under cahier III) of AOC Monthélie (Décret n° 2011-1827 of '
+                '7 December 2011, JORF 8 December 2011; premier cru parcel area approved 9–10 November 2005; 15 '
+                'classified climats). Premier cru minimums: 187 g/l sugar / 11.5% natural alcohol (white), 189 g/l / '
+                '11.0% (red); base yield 55 hl/ha white, 48 hl/ha red (ceilings 62 / 56 hl/ha); max 14.0% total '
+                'alcohol after enrichment; wood pieces and continuous presses prohibited; min density 9,000 vines/ha; '
+                'élevage until at least 15 June after harvest (≤25 °C), consumer release after 30 June (ageing before '
+                'sale, not a keeping claim).'
+            ),
+            'src': [t13fr126.CDC_MTH, t13fr126.INAO_MTH],
+        },
+        'area': {
+            'text': f'Classified premier cru climat ({climat}) within the delimited premier cru parcel area of AOC Monthélie (commune of Monthélie, Côte-d’Or, Côte de Beaune, Burgundy). Per-climat soil details are not stated in the checked official specification.',
+            'src': [t13fr126.CDC_MTH, t13fr126.INAO_MTH],
+        },
+        'temp': _CM_TEMP,
+        'glass': _CM_GLASS,
+        'decant': NO_DEC9(local_name),
+        'age': NO_AGE9(local_name),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {local_name}.'),
+        'foods': [],
+        'try': [
+            {'id': 'fr-monthelie', 'why': 'Parent village appellation encompassing all 15 premier cru climats'},
+            {'id': 'fr-volnay', 'why': 'Adjoining red-wine village immediately northeast'},
+            {'id': 'fr-meursault', 'why': 'Adjoining white-wine village immediately south'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _cl, _loc in t13fr126.CLIMATS:
+    C[_rid] = _fr_monthelie_1er(_cl, _loc)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
