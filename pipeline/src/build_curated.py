@@ -32931,6 +32931,89 @@ def _fr_touraine_dgc(rid, dgc, local_name, _yv, _yn, colour, grape_short, _gl, g
 for _row in t13fr146.DGCS:
     C[_row[0]] = _fr_touraine_dgc(*_row)
 
+import t13_fr43_g147 as t13fr147
+
+
+def _fr_auvergne_dgc(rid, dgc, local_name, is_rose, communes_txt, site_txt, extra_note, _aliases):
+    srcs = [t13fr147.CDC_AUVERGNE, t13fr147.INAO_AUVERGNE_2017]
+    en_part = f' {extra_note}' if extra_note else ''
+    if is_rose:
+        colour = 'Rosé'
+        taste_txt = (
+            f'{site_txt} Per-DGC tasting profile is not stated beyond the site note; at parent level cahier X.2 '
+            'describes Côtes d’Auvergne rosés as delicate with fruit-dominated aromas (citrus, exotic fruit, red fruit).'
+        )
+        style_txt = (
+            f'Still dry rosé only (cahier III.3; no red or white under this DGC name; oenological charcoal banned '
+            f'for rosé; bottled sugar ≤3 g/l).{en_part}'
+        )
+        grapes_txt = 'Still dry rosé only (cahier III.3 & V.1b): Gamay N (principal, ≥50% of encépagement) and Pinot Noir N (accessory).'
+        levels_txt = (
+            'Côtes d’Auvergne DGC (VDQS 17 May 1951; DGCs distinguished 14 March 1977; AOC 25 October 2011; DGC '
+            'parcel delimitations 3 May 2017 / 17 June 2020; cahier arrêté 11 January 2024, JORF 19 January 2024): '
+            'yield 52 hl/ha (ceiling 58), parcel load ≤8,500 kg/ha, density ≥4,400 vines/ha, irrigation banned; must '
+            'sugar ≥175 g/l (≥11.0% natural); max total alcohol after enrichment 12.5%; bottled sugar ≤3 g/l, total '
+            'acidity ≤112 meq/l; release per rural code D.645-17 (no minimum élevage stated).'
+        )
+        temp_txt = 'General guide: 10–12 °C for lively rosés.'
+        foods = ['seafood', 'poultry', 'cheese']
+    else:
+        colour = 'Red'
+        taste_txt = (
+            f'{site_txt} Per-DGC tasting profile is not stated beyond the site note; at parent level cahier X.2 '
+            'describes Côtes d’Auvergne reds as fairly deep with blackcurrant and redcurrant fruit evolving toward '
+            'jammy fruit, morello cherry and pepper.'
+        )
+        style_txt = (
+            f'Still dry red only (cahier III.2; no white or rosé under this DGC name; bottled sugar ≤3 g/l, '
+            f'malic acid ≤0.4 g/l).{en_part}'
+        )
+        grapes_txt = 'Still dry red only (cahier III.2 & V.1b): Gamay N (principal, ≥50% of encépagement) and Pinot Noir N (accessory).'
+        levels_txt = (
+            'Côtes d’Auvergne DGC (VDQS 17 May 1951; DGCs distinguished 14 March 1977; AOC 25 October 2011; DGC '
+            'parcel delimitations 3 May 2017 / 17 June 2020; cahier arrêté 11 January 2024, JORF 19 January 2024): '
+            'yield 52 hl/ha (ceiling 58), parcel load ≤8,500 kg/ha, density ≥4,400 vines/ha, irrigation banned; must '
+            'sugar ≥185 g/l (≥11.0% natural); max total alcohol after enrichment 12.5%; bottled sugar ≤3 g/l, red '
+            'malic acid ≤0.4 g/l; release per rural code D.645-17 (no minimum élevage stated).'
+        )
+        temp_txt = 'General guide: 16–17 °C for reds.'
+        foods = ['meat', 'poultry', 'cheese']
+    return {
+        'wine': local_name,
+        'colour': colour,
+        'grape': 'Gamay, Pinot Noir',
+        'say': [{'text': local_name, 'na': f'The checked Côtes d’Auvergne cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr147.CDC_AUVERGNE]}],
+        'taste': {'text': taste_txt, 'general': True, 'src': [t13fr147.CDC_AUVERGNE]},
+        'style': {'text': style_txt, 'src': srcs},
+        'grapes': {'text': grapes_txt, 'src': srcs},
+        'levels': {'text': levels_txt, 'src': srcs},
+        'area': {'text': communes_txt, 'src': [t13fr147.CDC_AUVERGNE]},
+        'temp': {
+            'text': temp_txt,
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites and rosés; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (cahier sets no minimum élevage or keeping duration).'},
+        'food': {'na': f'Not available: the checked Côtes d’Auvergne cahier names no specific dish pairings for {local_name}.'},
+        'foods': foods,
+        'try': [
+            {'id': 'fr-cotes-d-auvergne', 'why': 'Parent volcanic AOC across 53 Puy-de-Dôme communes'},
+            {'id': 'fr-saint-pourcain', 'why': 'Neighbouring Allier AOC to the north'},
+            {'id': 'fr-cotes-du-forez', 'why': 'Neighbouring volcanic Gamay AOC to the east'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _row in t13fr147.DGCS:
+    C[_row[0]] = _fr_auvergne_dgc(*_row)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
