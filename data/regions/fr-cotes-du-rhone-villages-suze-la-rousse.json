@@ -14,7 +14,7 @@
   "status": "national_only",
   "year_created": {
    "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "note": "AOC Côtes du Rhône Villages initially recognised by decree of 2 November 1966; current cahier des charges homologated by arrêté of 27 November 2026 (JORF 2 December 2026, BO Agri 10 December 2026; 21 named village DGCs, extending still white wine to all 21 DGCs). Individual DGC recognition date is not stated separately in the checked documents."
   },
   "governing_body": "INAO",
   "status_note": "Complementary geographical name within the AOC Côtes du Rhône Villages"
@@ -58,7 +58,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -89,21 +90,13 @@
    "viognier"
   ],
   "unresolved": [],
-  "note": "As permitted for Côtes du Rhône Villages: this complementary geographical name is governed by that appellation's product specification, which can restrict a named unit further (for example to one colour).",
+  "note": "Still white and red only, no rosé (2026 cahier III.3; white newly extended to this DGC in November 2026). Reds: Grenache N, Mourvèdre N, and Syrah N principal (≥80% of planting; red blend ≥2 varieties incl. Grenache with principal ≥66%), with southern Rhône accessory varieties (white grapes ≤10% of planting) and VIFA (Carignan blanc, Floréal, Vidoc) under convention. Whites: Bourboulenc B, Clairette B, Grenache blanc B, Marsanne B, Roussanne B, and Viognier B principal (≥60% of planting; majority in blend), with Clairette rose, Grenache gris, Piquepoul blanc, Ugni blanc, and Vermentino B accessory plus VIFA (Carignan blanc, Floréal) under convention (arrêté of 27 November 2026, cahier V & IX).",
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
-   },
-   {
     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
-    "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
-    "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
-    "accessed": "2026-12-23",
+    "title": "Cahier des charges de l’AOC Côtes du Rhône Villages (homologué par arrêté du 27 novembre 2026, JORF 2 décembre 2026, BO Agri 10 décembre 2026)",
+    "publisher": "Ministère de l’Agriculture / INAO, Bulletin officiel (BO Agri)",
+    "accessed": "2026-12-28",
     "tier": "official"
    }
   ]
@@ -181,5 +174,42 @@
    "accessed": "2026-12-23",
    "tier": "official"
   }
+ },
+ "history": {
+  "text": "Côtes du Rhône Villages Suze-la-Rousse is one of 21 named village geographical designations (dénomination géographique complémentaire, not a premier cru) within AOC Côtes du Rhône Villages, covering Bollène (Vaucluse); Bouchet, Suze-la-Rousse (part), and Tulette (part) (Drôme). AOC Côtes du Rhône Villages was initially recognised by decree of 2 November 1966 (following AOC Côtes du Rhône in 1937); the current cahier des charges was homologated by arrêté of 27 November 2026 (JORF 2 December 2026, BO Agri 10 December 2026). Still white and red only, no rosé (2026 cahier III.3; white newly extended to this DGC in November 2026).",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Parent regional AOC Côtes du Rhône recognised"
+   },
+   {
+    "year": 1966,
+    "event": "AOC Côtes du Rhône Villages initially recognised (decree of 2 November 1966)"
+   },
+   {
+    "year": 2025,
+    "event": "Laudun removed as DGC upon standalone AOC recognition (EU amendment PDO-FR-A0664-AM08, 19 March 2025)"
+   },
+   {
+    "year": 2026,
+    "event": "Updated cahier des charges homologated, extending white wine to all 21 DGCs (arrêté of 27 November 2026, JORF 2 December 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+    "title": "Cahier des charges de l’AOC Côtes du Rhône Villages (homologué par arrêté du 27 novembre 2026, JORF 2 décembre 2026, BO Agri 10 décembre 2026)",
+    "publisher": "Ministère de l’Agriculture / INAO, Bulletin officiel (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=OJ:C_202503215",
+    "title": "EU Official Journal (19 March 2025): Standard amendment PDO-FR-A0664-AM08 Côtes du Rhône Villages (removal of Laudun DGC)",
+    "publisher": "European Commission, EUR-Lex",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  }
 }
