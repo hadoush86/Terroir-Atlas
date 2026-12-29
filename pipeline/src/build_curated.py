@@ -32951,6 +32951,10 @@ if __name__ == '__main__':
                 no_price(v, f'{where}[{i}]')
     import r2_curated_parity
     r2_curated_parity.apply(C)
+    # guides taken out because no row cites a document about the area; the list says why, and how to bring one back
+    withdrawn = [i for ids in json.loads((ROOT / 'pipeline/config/withdrawn_guides.json').read_text())['ids'].values() for i in ids]
+    for rid in withdrawn:
+        del C[rid]
     for rid, c in C.items():
         no_price(c, rid)
     pages = {}  # everything is checked before the first file is written
