@@ -14,7 +14,7 @@
   "status": "national_only",
   "year_created": {
    "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "note": "AOC Pouilly-Fuissé recognised 11 September 1936; general parcel area approved by INAO 7 September 2016 (cahier IV.2a); premier cru parcel area approved by INAO 14 November 2019 (cahier IV.2b); premier cru recognition homologated by arrêté of 5 November 2020 (JORF 21 November 2020, BO agri 26 November 2020; EU amendment PDO-FR-A0653-AM01). Individual climat decree date is not stated separately in the checked documents."
   },
   "governing_body": "INAO",
   "status_note": "Complementary geographical name within the AOC Pouilly-Fuissé",
@@ -60,7 +60,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -68,15 +69,55 @@
    "chardonnay-blanc"
   ],
   "unresolved": [],
-  "note": "As permitted for Pouilly-Fuissé: this complementary geographical name is governed by that appellation's product specification, which can restrict a named unit further (for example to one colour).",
+  "note": "Still white only (cahier III). Sole permitted grape: Chardonnay B; no accessory varieties (arrêté of 5 November 2020, cahier V).",
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://www.cavb.fr/wp-content/uploads/2021/11/CDC-Pouilly-Fuisse-V2020-BO-Agri.pdf",
+    "title": "Cahier des charges de l’AOC Pouilly-Fuissé (homologué par arrêté du 5 novembre 2020, JORF 21 novembre 2020, BO agri 26 novembre 2020)",
+    "publisher": "Ministère de l’Agriculture / INAO (BO agri text via CAVB)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Pouilly-Fuissé premier cru Les Reisses is one of 22 classified premier cru climats (dénomination géographique complémentaire) within AOC Pouilly-Fuissé (commune of Fuissé, Mâconnais, Saône-et-Loire, Burgundy). The Union des Producteurs was founded on 13 January 1929 and AOC Pouilly-Fuissé was recognised by decree of 11 September 1936. The delimited general parcel area was approved by INAO on 7 September 2016, the premier cru parcel area on 14 November 2019, and the premier cru cahier des charges was homologated by arrêté of 5 November 2020 (JORF 21 November 2020, BO agri 26 November 2020; EU standard amendment PDO-FR-A0653-AM01 published 2 July 2021). Still white Chardonnay wines only.",
+  "key_dates": [
+   {
+    "year": 1929,
+    "event": "Union des Producteurs de Pouilly-Fuissé founded (13 January 1929)"
+   },
+   {
+    "year": 1936,
+    "event": "AOC Pouilly-Fuissé recognised (decree of 11 September 1936)"
+   },
+   {
+    "year": 2016,
+    "event": "Delimited general parcel area approved by INAO (7 September 2016)"
+   },
+   {
+    "year": 2019,
+    "event": "Premier cru parcel area approved by INAO (14 November 2019)"
+   },
+   {
+    "year": 2020,
+    "event": "Premier cru cahier des charges homologated (arrêté of 5 November 2020, JORF 21 November 2020)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.cavb.fr/wp-content/uploads/2021/11/CDC-Pouilly-Fuisse-V2020-BO-Agri.pdf",
+    "title": "Cahier des charges de l’AOC Pouilly-Fuissé (homologué par arrêté du 5 novembre 2020, JORF 21 novembre 2020, BO agri 26 novembre 2020)",
+    "publisher": "Ministère de l’Agriculture / INAO (BO agri text via CAVB)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?from=FI&uri=CELEX:52021XC0702(02)",
+    "title": "EU Official Journal C 258/21 (2 July 2021): Standard amendment PDO-FR-A0653-AM01 Pouilly-Fuissé",
+    "publisher": "European Commission, EUR-Lex",
+    "accessed": "2026-12-28",
+    "tier": "official"
    }
   ]
  }
