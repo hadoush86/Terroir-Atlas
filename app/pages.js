@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['29 December 2026', '10.341', ['Group 145 curated France Pack 44 Corse — all 5 official geographic denominations (Calvi, Coteaux du Cap Corse, Figari, Porto-Vecchio, Sartène; still dry white, red and rosé, all enrichment prohibited, arrêté 6 Dec 2019; stricter Coteaux du Cap Corse 80% Vermentino / no Morrastel regime) + parent 2019 cahier refresh (2,910 curated total).']],
   ['29 December 2026', '10.340', ['The slope layer in the 3D terrain (Expert) is now readable on dark land and in shade: brighter colours, with the area standing out from the land around it.']],
   ['29 December 2026', '10.339', ['Group 144 curated France Pack 43 Vougeot — all 4 official premier cru climats (Clos de la Perrière, Le Clos Blanc, Les Crâs, Les Petits Vougeots; still white or red per décret 2011-1456; sole commune Vougeot; generic premier-cru excluded; bare clos de la perriere / clos blanc / les cras aliases skipped) + parent cahier refresh flagging 1936 date conflict (2,905 curated total).']],
   ['29 December 2026', '10.338', ['Group 143 curated France Pack 42 Fixin — all 6 official premier cru climats (Arvelets, Clos de la Perrière, Clos du Chapitre, Clos Napoléon, Hervelets, Les Meix Bas; still white or red per arrêté 19 Nov 2024; generic premier-cru excluded; bare clos du chapitre alias skipped) + parent 2024 cahier & INAO “Fissin” pronunciation refresh (2,901 curated total).']],
