@@ -86,7 +86,7 @@ IBERIA3 = {
                     [TORO_LEG, TORO_GRAPE]),
         'year': (1987, 'Recognised by Orden of 25 May 1987 (D.O. Toro Consejo Regulador).', TORO_LEG),
         'expert_rule_note': (
-            'Scheduled regulatory update (not yet in force as of 26 December 2026): Orden AGR/1351/2026 of 3 December 2026 (published in BOCYL nº 237/2026 on 10 December 2026) approves a revised Regulation for DOP Toro and its Consejo Regulador covering governance, vineyard and winery registries, operator self-control and back-label rules, without changing the wine product specification (pliego de condiciones). It is scheduled to enter into force 20 days after publication, on 30 December 2026.',
+            'Regulatory update (in force since 30 December 2026): Orden AGR/1351/2026 of 3 December 2026 (published in BOCYL nº 237/2026 on 10 December 2026) approves a revised Regulation for DOP Toro and its Consejo Regulador covering governance, vineyard and winery registries, operator self-control and back-label rules, without changing the wine product specification (pliego de condiciones). It entered into force 20 days after publication, on 30 December 2026.',
             TORO_BOCYL,
         ),
         'search': ['do toro', 'tinta de toro'],
