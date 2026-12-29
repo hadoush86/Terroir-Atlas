@@ -31685,6 +31685,101 @@ for _rid, _cl, _loc, _rn in t13fr134.CLIMATS:
     C[_rid] = _fr_chablis_1er(_cl, _loc, _rn)
 
 
+
+# Group 135 (29 Dec 2026) — France DGC Pack 34: Clairette du Languedoc (11 named commune DGCs, complete).
+import t13_fr31_g135 as t13fr135
+
+# Parent stale fixes on fr-clairette-du-languedoc (cahier décret n° 2011-1389, JORF 29 Oct 2011).
+C['fr-clairette-du-languedoc']['grapes'] = {
+    'text': 'Clairette B exclusively (100%, no accessory varieties; clairette rose not admitted) across still, Rancio and white liqueur wines (cahier V). Enrichment prohibited (IX.1b).',
+    'src': [t13fr135.CDC_CLD, t13fr135.EAMB_CLD_FICHE],
+}
+C['fr-clairette-du-languedoc']['levels'] = {
+    'text': (
+        'Clairette du Languedoc AOC (recognised 28 September 1948; parcel area approved 3 April 1951; '
+        'cahier décret n° 2011-1389 of 26 October 2011, EU PDO-FR-A0486): still white (dry/moelleux ≤45 g/l '
+        'sugar, yield 50 hl/ha, ceiling 60; Rancio ≥238 g/l, aged before sale until 15 October of 3rd year, '
+        'consumer release 1 November — not Keeps for) and white liqueur wines (must ≥221 g/l, yield 50 hl '
+        'must/ha, ceiling 60, ≥17% acquired / ≥21.5% total alcohol, 9–40 g/l sugar; irrigation prohibited). '
+        '11 optional Hérault commune DGCs (cahier II.1/IV.1/XII): Adissan, Aspiran, Cabrières, Ceyras, Fontès, '
+        'Le Bosc, Lieuran-Cabrières, Nizas, Paulhan, Péret, Saint-André-de-Sangonis. Combined liqueur-wine + '
+        'Rancio form is not stated in the cahier read.'
+    ),
+    'src': [t13fr135.CDC_CLD, t13fr135.DEC_CLD_2011, t13fr135.EAMB_CLD_FICHE],
+}
+
+
+def _fr_cld_dgc(commune, local_name, extra_note):
+    srcs = [t13fr135.CDC_CLD, t13fr135.DEC_CLD_2011, t13fr135.EAMB_CLD_FICHE]
+    note_part = f' {extra_note}' if extra_note else ''
+    return {
+        'checked': '2026-12-28',
+        'wine': f'{local_name} (Hérault White & White Liqueur Wine)',
+        'colour': 'White and fortified',
+        'grape': 'Clairette',
+        'say': [{'text': local_name, 'na': f'The checked BO Agri Clairette du Languedoc cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr135.CDC_CLD]}],
+        'taste': {
+            'text': 'Per-commune tasting profile is not stated in the checked BO Agri cahier des charges; see parent Clairette du Languedoc for the general profile.',
+            'general': True,
+            'src': [t13fr135.CDC_CLD],
+        },
+        'style': {
+            'text': (
+                f'Official commune DGC of AOC Clairette du Languedoc (cahier II.1/XII): still white (dry to moelleux '
+                f'≤45 g/l sugar, or still « Rancio ») and white liqueur wines, 100% Clairette B. Combined liqueur-wine '
+                f'+ Rancio form is not stated in the cahier read.{note_part}'
+            ),
+            'src': srcs,
+        },
+        'grapes': {
+            'text': 'Still white and white liqueur wines only (cahier III & V): Clairette B exclusively (100%, no accessory varieties; clairette rose not admitted). Enrichment prohibited (IX.1b).',
+            'src': [t13fr135.CDC_CLD, t13fr135.EAMB_CLD_FICHE],
+        },
+        'levels': {
+            'text': (
+                'Clairette du Languedoc commune DGC (AOC recognised 28 September 1948; parcel area approved 3 April 1951; '
+                'cahier décret n° 2011-1389 of 26 October 2011): still wines 50 hl/ha (ceiling 60), min sugar 204 g/l '
+                '(12.0% potential), ≤45 g/l fermentable sugar; still Rancio min 238 g/l (14.0%), élevage until '
+                '15 October of 3rd year after harvest and consumer release from 1 November (ageing before sale, not '
+                'Keeps for); liqueur wines 50 hl must/ha (ceiling 60), must ≥221 g/l, ≥17% acquired / ≥21.5% total '
+                'alcohol, 9–40 g/l sugar, mutage ≥96% vol alcohol (5–8%) before 31 Dec, irrigation prohibited.'
+            ),
+            'src': srcs,
+        },
+        'area': {
+            'text': (
+                f'Commune of {commune} (Hérault), one of 11 official communes of AOC Clairette du Languedoc '
+                '(cahier IV.1: Adissan, Aspiran, Cabrières, Ceyras, Fontès, Le Bosc, Lieuran-Cabrières, Nizas, '
+                'Paulhan, Péret, Saint-André-de-Sangonis). Immediate-proximity winification communes are not DGCs.'
+            ),
+            'src': [t13fr135.CDC_CLD, t13fr135.EAMB_CLD_FICHE],
+        },
+        'temp': {
+            'text': 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a narrower bowl for whites; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (Rancio élevage/release dates are ageing before sale, not Keeps for).'},
+        'food': {'na': f'Not available: the checked BO Agri Clairette du Languedoc cahier names no specific dish pairings for {local_name}.'},
+        'foods': ['seafood', 'cheese', 'dessert'],
+        'try': [
+            {'id': 'fr-clairette-du-languedoc', 'why': 'Parent Hérault AOC across all 11 communes'},
+            {'id': 'fr-clairette-de-bellegarde', 'why': 'Dry-only sister Clairette appellation in Gard'},
+            {'id': 'fr-picpoul-de-pinet', 'why': 'Nearby Hérault white-only coastal AOC'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _cm, _loc, _en in t13fr135.COMMUNES:
+    C[_rid] = _fr_cld_dgc(_cm, _loc, _en)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
