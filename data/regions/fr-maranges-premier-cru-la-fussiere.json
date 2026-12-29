@@ -13,8 +13,8 @@
   "register_id": "INAO denom Maranges premier cru La Fussière",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1989,
+   "note": "AOC Maranges initially recognised by decree of 23 May 1989 (cahier I; three communes held AOC in 1937, premier cru list recognised 1943, parcel area approved 2–3 June 1988, premier cru parcel area 14–15 September 1988). Current cahier homologated by décret n° 2011-1703 of 30 November 2011 (JORF 2 December 2011). Later amendments not proven absent in 2026-12-28 searches."
   },
   "governing_body": "INAO",
   "status_note": "Complementary geographical name within the AOC Maranges",
@@ -60,26 +60,74 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
   "permitted": [
+   "pinot-noir",
    "chardonnay-blanc",
    "pinot-blanc",
-   "pinot-gris",
-   "pinot-noir"
+   "pinot-gris"
   ],
   "unresolved": [],
-  "note": "As permitted for Maranges: this complementary geographical name is governed by that appellation's product specification, which can restrict a named unit further (for example to one colour).",
+  "note": "Still white or red (cahier III & V, no per-climat colour restriction): whites Chardonnay B only (no Pinot Blanc in whites); reds Pinot Noir N principal, Chardonnay B / Pinot Blanc B / Pinot Gris G accessories (mixed plantings only, ≤15% total per parcel).",
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6015",
+    "title": "Cahier des charges de l’AOC « Maranges » (décret n° 2011-1703 du 30 novembre 2011, JORF 2 décembre 2011, eAmbrosia attachment 6015)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ad444512-1fcb-4224-9e1f-3dc537bd5b88",
+    "title": "BO Agri 5/9 décembre 2011 — Cahier des charges de l’AOC « Maranges » (décret n° 2011-1703)",
+    "publisher": "Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "La Fussière is one of 7 official premier cru climats of AOC Maranges (cahier II; 7/7 mapped). Distinct from Clos de la Fussière; spans Cheilly-lès-Maranges and Dezize-lès-Maranges (superseded 2009 IV table). AOC Maranges was recognised by decree of 23 May 1989 uniting three communes that held AOC in 1937 (premier cru list recognised 1943; premier cru parcel area approved 14–15 September 1988), with the current cahier homologated by décret n° 2011-1703 of 30 November 2011 (JORF 2 December 2011). Still white or red.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Three Maranges communes initially held AOC recognition (cahier X)"
+   },
+   {
+    "year": 1943,
+    "event": "Premier cru climat list recognised (cahier X)"
+   },
+   {
+    "year": 1988,
+    "event": "Parcel area (2–3 June) and premier cru parcel area (14–15 September) approved"
+   },
+   {
+    "year": 1989,
+    "event": "AOC Maranges recognised by decree of 23 May 1989"
+   },
+   {
+    "year": 2011,
+    "event": "Cahier homologated (décret n° 2011-1703 of 30 November 2011, JORF 2 December 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6015",
+    "title": "Cahier des charges de l’AOC « Maranges » (décret n° 2011-1703 du 30 novembre 2011, JORF 2 décembre 2011, eAmbrosia attachment 6015)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ad444512-1fcb-4224-9e1f-3dc537bd5b88",
+    "title": "BO Agri 5/9 décembre 2011 — Cahier des charges de l’AOC « Maranges » (décret n° 2011-1703)",
+    "publisher": "Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
    }
   ]
  }

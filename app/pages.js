@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['29 December 2026', '10.333', ['Group 138 curated France Pack 37 Maranges — all 7 official premier cru climats (still white or red, whites Chardonnay B only, décret 2011-1703; generic premier-cru and red-only Côte de Beaune DGC excluded) + parent cahier grapes/levels fix (2,867 curated total).']],
   ['29 December 2026', '10.332', ['Group 137 curated France Pack 36 Pernand-Vergelesses — all 8 official premier cru climats (3 white-only: Clos Berthet, Sous Frétille, Village de Pernand; 5 white/red; décret 2011-1790; generic premier-cru excluded; red-only Côte de Beaune DGC absent repo-wide) + parent cahier grapes/levels fix (2,860 curated total).']],
   ['29 December 2026', '10.331', ['Group 136 curated France Pack 35 Auxey-Duresses — all 9 official premier cru climats (still white or red, décret 2011-1776; generic premier-cru and red-only Côte de Beaune DGC excluded; bare la chapelle alias skipped) + parent cahier grapes/levels fix (2,852 curated total).']],
   ['29 December 2026', '10.330', ['Group 135 curated France Pack 34 Clairette du Languedoc — all 11 official Hérault commune DGCs (still white dry/moelleux/Rancio & white liqueur wines, 100% Clairette B, décret 2011-1389; bare cabrieres alias skipped to avoid AOC Languedoc collision) + parent cahier grapes/levels fix (2,843 curated total).']],
