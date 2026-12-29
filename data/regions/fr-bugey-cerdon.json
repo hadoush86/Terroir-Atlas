@@ -14,7 +14,7 @@
   "status": "national_only",
   "year_created": {
    "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "note": "Bugey initially recognised as VDQS by arrêté of 11 July 1958 and as AOC by Décret n° 2009-1275 of 20 October 2009 (parcel areas approved 26–27 February 2003; current cahier arrêté 1 September 2025, JORF 5 September 2025, BO Agri 11 September 2025). Per-DGC creation year is not separately stated in the checked cahier."
   },
   "governing_body": "INAO",
   "status_note": "Complementary geographical name within the AOC Bugey"
@@ -58,33 +58,64 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
   "permitted": [
-   "aligote",
-   "altesse",
-   "chardonnay-blanc",
    "gamay-noir",
-   "jacquere",
-   "molette",
-   "mondeuse-blanche",
-   "mondeuse-noire",
-   "pinot-gris",
-   "pinot-noir",
    "poulsard-noir"
   ],
   "unresolved": [],
-  "note": "As permitted for Bugey: this complementary geographical name is governed by that appellation's product specification, which can restrict a named unit further (for example to one colour).",
+  "note": "Quality sparkling rosé only (cahier III.4, V & IX.1a): Gamay N and Poulsard N only (never Poulsard alone).",
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-93ead857-66d1-4ff8-8cf0-ea5e3f1833e5/telechargement",
+    "title": "Cahier des charges de l’AOC « Bugey » (arrêté du 1er septembre 2025, JORF 5 septembre 2025, BO Agri 11 septembre 2025)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052194292",
+    "title": "Arrêté du 1er septembre 2025 homologuant le cahier des charges de l’AOC « Bugey » (JORF 5 septembre 2025)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Cerdon is one of 3 official geographic denominations (DGCs) of AOC Bugey (cahier II.1; 3/3 mapped in repo). Bugey was recognised as VDQS by arrêté of 11 July 1958 and as AOC on 20 October 2009 (parcel approvals 26–27 February 2003; current cahier homologated by arrêté of 1 September 2025, JORF 5 September 2025, BO Agri 11 September 2025).",
+  "key_dates": [
+   {
+    "year": 1958,
+    "event": "Bugey VDQS recognised (arrêté of 11 July 1958)"
+   },
+   {
+    "year": 2009,
+    "event": "AOC Bugey recognised (Décret n° 2009-1275 of 20 October 2009)"
+   },
+   {
+    "year": 2025,
+    "event": "Current cahier homologated (arrêté of 1 September 2025, JORF 5 September 2025)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-93ead857-66d1-4ff8-8cf0-ea5e3f1833e5/telechargement",
+    "title": "Cahier des charges de l’AOC « Bugey » (arrêté du 1er septembre 2025, JORF 5 septembre 2025, BO Agri 11 septembre 2025)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052194292",
+    "title": "Arrêté du 1er septembre 2025 homologuant le cahier des charges de l’AOC « Bugey » (JORF 5 septembre 2025)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
    }
   ]
  }
