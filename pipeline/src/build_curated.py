@@ -33083,6 +33083,69 @@ def _fr_pv_climat(rid, climat, local_name, _aliases):
 for _row in t13fr148.CLIMATS:
     C[_row[0]] = _fr_pv_climat(*_row)
 
+import t13_fr45_g149 as t13fr149
+
+
+def _fr_rds_dgc(rid, dgc, local_name, communes_txt, site_txt, taste_txt, _he, _aliases):
+    srcs = [t13fr149.CDC_RDS, t13fr149.BO_RDS_2021]
+    return {
+        'wine': local_name,
+        'colour': 'White',
+        'grape': 'Altesse',
+        'say': [{'text': local_name, 'na': f'The checked Roussette de Savoie cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr149.CDC_RDS]}],
+        'taste': {'text': f'{site_txt} {taste_txt}', 'src': [t13fr149.CDC_RDS]},
+        'style': {
+            'text': (
+                f'Still dry white only (cahier II, III & IX.1a): 100% Altesse B; official DGC « {dgc} » of AOC '
+                'Roussette de Savoie (finished sugar ≤ total acidity [g/l tartaric] + 2, capped at 8 g/l; '
+                'continuous presses prohibited).'
+            ),
+            'src': srcs,
+        },
+        'grapes': {
+            'text': 'Still white only (cahier III, V & II.2): Altesse B exclusively (100%); appellation name may add the grape indication.',
+            'src': srcs,
+        },
+        'levels': {
+            'text': (
+                'Roussette de Savoie DGC (AOC recognised 4 September 1973; parcel approvals 1988, 1990, 2003, 2009; '
+                'cahier arrêté 24 August 2021, JORF 31 August 2021, BO Agri 7 October 2021): yield 60 hl/ha (ceiling '
+                '66), parcel load ≤10,500 kg/ha, density ≥5,000 vines/ha; must sugar ≥170 g/l (≥10.5% natural); max '
+                'total alcohol after enrichment 13.5%; release per rural code D.645-17 (no minimum élevage period '
+                'or fixed release date stated in the cahier).'
+            ),
+            'src': srcs,
+        },
+        'area': {'text': communes_txt, 'src': [t13fr149.CDC_RDS]},
+        'temp': {
+            'text': 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a narrower bowl for whites; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (cahier sets no minimum élevage or keeping duration).'},
+        'food': {
+            'text': 'Parent-level note (cahier X.3): Roussette de Savoie pairs especially with fish and cheeses (no per-DGC pairings named).',
+            'general': True,
+            'src': [t13fr149.CDC_RDS],
+        },
+        'foods': ['seafood', 'cheese'],
+        'try': [
+            {'id': 'fr-roussette-de-savoie', 'why': 'Parent Alpine white AOC across 52 communes'},
+            {'id': 'fr-vin-de-savoie', 'why': 'Overlapping Savoie appellation (do not merge)'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _row in t13fr149.DGCS:
+    C[_row[0]] = _fr_rds_dgc(*_row)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
@@ -33107,9 +33170,6 @@ if __name__ == '__main__':
     withdrawn = [i for ids in json.loads((ROOT / 'pipeline/config/withdrawn_guides.json').read_text())['ids'].values() for i in ids]
     for rid in withdrawn:
         del C[rid]
-    import us_origin  # 235 American guides show origin only, no taste, grape or quality claim
-    for rid in us_origin.IDS:
-        us_origin.guide(rid, C[rid])
     for rid, c in C.items():
         no_price(c, rid)
     pages = {}  # everything is checked before the first file is written
