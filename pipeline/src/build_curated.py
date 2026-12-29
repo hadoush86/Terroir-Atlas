@@ -33295,6 +33295,65 @@ def _fr_bugey_dgc(rid, dgc, local_name, colour, _pids, grape_short, grapes_txt, 
 for _row in t13fr152.DGCS:
     C[_row[0]] = _fr_bugey_dgc(*_row)
 
+
+import t13_fr49_g153 as t13fr153
+
+
+def _fr_rdb_dgc(rid, dgc, local_name, communes_txt, site_taste_txt, _he, _aliases):
+    srcs = [t13fr153.CDC_RDB, t13fr153.JO_RDB_2025]
+    return {
+        'wine': local_name,
+        'colour': 'White',
+        'grape': 'Altesse',
+        'say': [{'text': local_name, 'na': f'The checked Roussette du Bugey cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr153.CDC_RDB]}],
+        'taste': {'text': site_taste_txt, 'src': [t13fr153.CDC_RDB]},
+        'style': {
+            'text': (
+                f'Still white only (cahier II, III & IX.1a): 100% Altesse B; official DGC « {dgc} » of AOC '
+                'Roussette du Bugey (generally dry; finished fermentable sugar ≤ total acidity + 2, capped at 8 g/l).'
+            ),
+            'src': srcs,
+        },
+        'grapes': {
+            'text': 'Still white only (cahier III & V): Altesse B exclusively (100%), locally called roussette for the russet colour of ripe berries.',
+            'src': srcs,
+        },
+        'levels': {
+            'text': (
+                'Roussette du Bugey DGC (VDQS 11 July 1958; AOC 20 October 2009; parcel approvals 26–27 February 2003; '
+                'cahier arrêté 1 September 2025, JORF 3 September 2025, BO Agri 11 September 2025): yield 53 hl/ha '
+                '(ceiling 58) vs parent 59 (65), parcel load ≤10,000 kg/ha (parent 10,500), density ≥5,000 vines/ha '
+                '(4,500 contour); must sugar ≥162 g/l (≥10.0% natural; parent 153 / 9.5%); max total alcohol after '
+                'enrichment 13.0% (parent 12.5%); release per rural code D.645-17 (no cahier minimum élevage date).'
+            ),
+            'src': srcs,
+        },
+        'area': {'text': communes_txt, 'src': [t13fr153.CDC_RDB]},
+        'temp': {
+            'text': 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a narrower bowl for whites; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (cahier sets no minimum élevage or keeping years).'},
+        'food': {'na': f'Not available: the checked Roussette du Bugey cahier names no specific dish pairings for {local_name}.'},
+        'foods': ['seafood', 'poultry', 'cheese'],
+        'try': [
+            {'id': 'fr-roussette-du-bugey', 'why': 'Parent still-white Altesse AOC in Ain'},
+            {'id': 'fr-bugey', 'why': 'Companion Ain appellation covering still and sparkling wines'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _row in t13fr153.DGCS:
+    C[_row[0]] = _fr_rdb_dgc(*_row)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
