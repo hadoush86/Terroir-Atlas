@@ -33205,6 +33205,54 @@ def _fr_crv_dgc(rid, dgc, local_name, _pids, grape_short, grapes_note, communes_
 for _row in t13fr150.DGCS:
     C[_row[0]] = _fr_crv_dgc(*_row)
 
+
+import t13_fr47_g151 as t13fr151
+
+
+def _fr_cdb_dgc(rid, dgc, local_name, colour, _pids, grape_short, grapes_txt, style_txt, levels_txt,
+                communes_txt, taste_txt, age_dict, foods, _fy, _fe, _he, _aliases):
+    srcs = [t13fr151.CDC_CDB, t13fr151.JO_CDB_2026]
+    if colour == 'Red':
+        temp_txt = 'General guide: 16–17 °C for reds.'
+        glass_txt = 'General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds; fill it to about a third.'
+    else:
+        temp_txt = 'General guide: 16–17 °C for reds; 10–12 °C for lively dry whites (8–10 °C for sweet).'
+        glass_txt = 'General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.'
+    return {
+        'wine': local_name,
+        'colour': colour,
+        'grape': grape_short,
+        'say': [{'text': local_name, 'na': f'The checked Côtes de Bordeaux cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr151.CDC_CDB]}],
+        'taste': {'text': taste_txt, 'src': [t13fr151.CDC_CDB]},
+        'style': {'text': style_txt, 'src': srcs},
+        'grapes': {'text': grapes_txt, 'src': srcs},
+        'levels': {'text': levels_txt, 'src': srcs},
+        'area': {'text': communes_txt, 'src': [t13fr151.CDC_CDB]},
+        'temp': {
+            'text': temp_txt,
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': glass_txt,
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': age_dict,
+        'food': {'na': f'Not available: the checked Côtes de Bordeaux cahier names no specific dish pairings for {local_name}.'},
+        'foods': foods,
+        'try': [
+            {'id': 'fr-cotes-de-bordeaux', 'why': 'Parent Bordeaux hillside AOC uniting five historic nuclei'},
+            {'id': 'fr-bordeaux', 'why': 'Broader Gironde appellation covering the same vineyards'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _row in t13fr151.DGCS:
+    C[_row[0]] = _fr_cdb_dgc(*_row)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
