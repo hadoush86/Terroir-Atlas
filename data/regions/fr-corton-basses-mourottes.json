@@ -14,7 +14,7 @@
   "status": "national_only",
   "year_created": {
    "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "note": "AOC Corton Grand Cru recognised 31 July 1937; general and climat parcel areas approved by INAO 20 September 1984 (cahier IV.2); homologated cahier des charges Décret n° 2011-1390 of 26 October 2011 (JORF 29 October 2011). Individual climat decree date is not stated separately in the checked documents."
   },
   "governing_body": "INAO",
   "status_note": "Complementary geographical name within the AOC Corton"
@@ -58,7 +58,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -69,15 +70,40 @@
    "pinot-noir"
   ],
   "unresolved": [],
-  "note": "As permitted for Corton: this complementary geographical name is governed by that appellation's product specification, which can restrict a named unit further (for example to one colour).",
+  "note": "Still red only for Corton + climat name (cahier III; white wine from climat parcels cannot carry a climat name under the Corton cahier). Red grapes: Pinot Noir N principal, with Chardonnay B, Pinot Blanc B, and Pinot Gris G accessory interplanted only, total max 15% per parcel (Décret n° 2011-1390, cahier V & IX.1a).",
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3166",
+    "title": "Cahier des charges de l’AOC Corton (homologué par décret n° 2011-1390 du 26 octobre 2011, JORF 29 octobre 2011)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Corton Basses Mourottes is one of 24 classified grand cru climats (dénomination géographique complémentaire) within AOC Corton (Côte de Beaune, Côte-d’Or, Burgundy). AOC Corton was initially recognised by decree of 31 July 1937, the delimited general and climat parcel areas were approved by INAO on 20 September 1984, and the current cahier des charges was homologated by Décret n° 2011-1390 of 26 October 2011 (JORF 29 October 2011). While parent AOC Corton permits both still red and still white wines, climat-named Corton wines are still red only.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "AOC Corton Grand Cru initially recognised (decree of 31 July 1937)"
+   },
+   {
+    "year": 1984,
+    "event": "Delimited general and climat parcel areas approved by INAO (20 September 1984)"
+   },
+   {
+    "year": 2011,
+    "event": "Homologated cahier des charges approved (Décret n° 2011-1390 of 26 October 2011, JORF 29 October 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3166",
+    "title": "Cahier des charges de l’AOC Corton (homologué par décret n° 2011-1390 du 26 octobre 2011, JORF 29 octobre 2011)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
    }
   ]
  }

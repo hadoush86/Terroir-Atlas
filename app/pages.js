@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['28 December 2026', '10.316', ['Group 121 curated France Pack 20 Corton — all 24 named grand cru climats (red-only mention) + parent Décret 2011-1390 grapes/levels fix (2,637 curated total).']],
   ['28 December 2026', '10.315', ['Group 120 curated France Pack 19 Pouilly-Fuissé — all 22 named premier cru climats + parent 5 November 2020 cahier grapes/levels fix (generic premier-cru and climat-mention entries excluded; 2,613 curated total).']],
   ['28 December 2026', '10.314', ['Group 119 curated France Pack 18 Savigny-lès-Beaune — all 22 named premier cru climats + parent Décret 2011-1792 grapes/levels fix (generic premier-cru and Côte de Beaune DGC entries excluded; 2,591 curated total).']],
   ['28 December 2026', '10.313', ['Group 118 curated France Pack 17 Rully — all 23 named premier cru climats + parent Décret 2011-1704 grapes/levels fix (generic premier-cru entry flagged non-guide; 2,569 curated total).']],
