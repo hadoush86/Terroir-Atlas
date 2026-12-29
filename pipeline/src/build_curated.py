@@ -33014,6 +33014,75 @@ def _fr_auvergne_dgc(rid, dgc, local_name, is_rose, communes_txt, site_txt, extr
 for _row in t13fr147.DGCS:
     C[_row[0]] = _fr_auvergne_dgc(*_row)
 
+import t13_fr44_g148 as t13fr148
+
+
+def _fr_pv_climat(rid, climat, local_name, _aliases):
+    srcs = [t13fr148.CDC_PV, t13fr148.ARR_PV_2024, t13fr148.EU_PV_AM01]
+    return {
+        'wine': local_name,
+        'colour': 'White',
+        'grape': 'Chardonnay',
+        'say': [{'text': local_name, 'na': f'The checked Pouilly-Vinzelles cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr148.CDC_PV]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked 2024 cahier des charges. At premier-cru level, cahier X.2 notes wines that may be opulent and silky, round or livelier with a mineral note, balanced with persistence.',
+            'general': True,
+            'src': [t13fr148.CDC_PV],
+        },
+        'style': {
+            'text': (
+                f'Still dry white only (cahier II, III & IX.1a): 100% Chardonnay B; official premier cru climat '
+                f'of AOP Pouilly-Vinzelles (label may use « premier cru {climat} » or climat name alone meeting '
+                f'premier cru rules; finished sugar ≤3 g/l, or ≤4 g/l if total acidity ≥55.10 meq/l).'
+            ),
+            'src': srcs,
+        },
+        'grapes': {
+            'text': 'Still dry white only (cahier III & V): Chardonnay B exclusively (100%).',
+            'src': srcs,
+        },
+        'levels': {
+            'text': (
+                'Pouilly-Vinzelles premier cru climat (AOC recognised 27 April 1940; premier cru parcel area approved '
+                '25 June 2024; premier cru introduced by arrêté 18 November 2024, JORF 20 November 2024; EU '
+                'PDO-FR-A0936-AM01 C/2025/5776): hand-harvested (4-harvest mechanical transition, XI.3); chemical '
+                'weeding banned; yield 58 hl/ha (ceiling 66), parcel load ≤9,500 kg/ha, density ≥8,000 vines/ha; '
+                'must sugar ≥195 g/l (≥12.0% natural), max total alcohol after enrichment 13.5%; wood pieces and '
+                'continuous presses prohibited; élevage until at least 1 July (≤25 °C) and consumer release from '
+                '15 July following harvest (ageing before sale, not Keeps for).'
+            ),
+            'src': srcs,
+        },
+        'area': {
+            'text': 'Sole commune of Vinzelles, Saône-et-Loire (2023 Official Geographic Code; cahier IV.1; Mâcon/Loché removed in the 2024 cahier).',
+            'src': [t13fr148.CDC_PV, t13fr148.EU_PV_AM01],
+        },
+        'temp': {
+            'text': 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a narrower bowl for whites; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (1 July élevage / 15 July release in cahier IX.1f/IX.4 are ageing before sale, not Keeps for).'},
+        'food': {'na': f'Not available: the checked Pouilly-Vinzelles cahier names no specific dish pairings for {local_name}.'},
+        'foods': ['seafood', 'poultry', 'cheese'],
+        'try': [
+            {'id': 'fr-pouilly-vinzelles', 'why': 'Parent Mâconnais AOC in the sole commune of Vinzelles'},
+            {'id': 'fr-pouilly-loche', 'why': 'Adjacent Mâconnais Chardonnay AOC (overlap ended in 2024)'},
+            {'id': 'fr-pouilly-fuisse', 'why': 'Neighbouring Mâconnais Chardonnay AOC'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _row in t13fr148.CLIMATS:
+    C[_row[0]] = _fr_pv_climat(*_row)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
