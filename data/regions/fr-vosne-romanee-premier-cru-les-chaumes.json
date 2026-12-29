@@ -14,7 +14,7 @@
   "status": "national_only",
   "year_created": {
    "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "note": "AOC Vosne-Romanée recognised 11 September 1936; premier cru climat list recognised 1943; delimited parcel area approved 1988 and updated 11 September 2024 (cahier IV); current cahier des charges homologated by arrêté of 24 December 2024 (JORF 1 January 2025, BO Agri 27 March 2025). Individual climat decree date is not stated separately in the checked documents."
   },
   "governing_body": "INAO",
   "status_note": "Complementary geographical name within the AOC Vosne-Romanée",
@@ -60,7 +60,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -71,15 +72,40 @@
    "pinot-noir"
   ],
   "unresolved": [],
-  "note": "As permitted for Vosne-Romanée: this complementary geographical name is governed by that appellation's product specification, which can restrict a named unit further (for example to one colour).",
+  "note": "Still red only (arrêté of 24 December 2024, cahier III & V): Pinot Noir N principal; Chardonnay B, Pinot Blanc B, and Pinot Gris G accessory in mixed plantings only (≤15% per parcel).",
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-aa3dec41-6530-42d2-b806-f02074478fba/telechargement",
+    "title": "Cahier des charges de l’AOC Vosne-Romanée (homologué par arrêté du 24 décembre 2024, JORF 1er janvier 2025, BO Agri 27 mars 2025)",
+    "publisher": "Ministère de l’Agriculture / INAO, Bulletin officiel (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Vosne-Romanée premier cru Les Chaumes is one of 14 classified premier cru climats (dénomination géographique complémentaire) within AOC Vosne-Romanée (Côte de Nuits, Côte-d’Or, Burgundy; communes of Vosne-Romanée and Flagey-Echézeaux). AOC Vosne-Romanée was initially recognised by decree of 11 September 1936, its premier cru climat list was recognised in 1943, parcel approvals were updated on 11 September 2024, and the current cahier des charges was homologated by arrêté of 24 December 2024 (JORF 1 January 2025, BO Agri 27 March 2025). Still red wine only.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "AOC Vosne-Romanée initially recognised (decree of 11 September 1936)"
+   },
+   {
+    "year": 1943,
+    "event": "Premier cru climat list recognised"
+   },
+   {
+    "year": 2024,
+    "event": "Parcel approvals updated (11 September 2024) and cahier homologated (arrêté of 24 December 2024, JORF 1 January 2025)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-aa3dec41-6530-42d2-b806-f02074478fba/telechargement",
+    "title": "Cahier des charges de l’AOC Vosne-Romanée (homologué par arrêté du 24 décembre 2024, JORF 1er janvier 2025, BO Agri 27 mars 2025)",
+    "publisher": "Ministère de l’Agriculture / INAO, Bulletin officiel (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
    }
   ]
  }
