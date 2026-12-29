@@ -31995,6 +31995,103 @@ def _fr_pvg_1er(climat, local_name, white_only, extra_note):
 for _rid, _cl, _loc, _wo, _en in t13fr137.CLIMATS:
     C[_rid] = _fr_pvg_1er(_cl, _loc, _wo, _en)
 
+
+# Group 138 (29 Dec 2026) — France DGC Pack 37: Maranges (7 named premier cru climats).
+import t13_fr34_g138 as t13fr138
+
+# Parent stale fixes on fr-maranges (cahier décret n° 2011-1703, JORF 2 Dec 2011).
+C['fr-maranges']['grapes'] = {
+    'text': (
+        'Whites: Chardonnay B only (cahier V.1a — no Pinot Blanc in whites). Reds: Pinot Noir N principal, '
+        'Chardonnay B / Pinot Blanc B / Pinot Gris G accessories (mixed plantings only, ≤15% total per parcel, V.1b/V.2).'
+    ),
+    'src': [t13fr138.CDC_MRG, t13fr138.BO_MRG_2011],
+}
+C['fr-maranges']['levels'] = {
+    'text': (
+        'Maranges AOC (recognised 23 May 1989 uniting three 1937 AOC communes; premier cru list 1943; '
+        'parcel areas approved June/September 1988; cahier décret n° 2011-1703 of 30 November 2011, EU PDO-FR-A0718): '
+        'village dry white/red (yield 57/50 hl/ha, ceiling 64/58; max total alcohol 13.5%), premier cru (white/red; '
+        '7 official climats in cahier II: Clos de la Boutière, Clos de la Fussière, La Fussière, Le Clos des Loyères, '
+        'Le Clos des Rois, Le Croix Moines, Les Clos Roussots; yield 55/48 hl/ha, ceiling 62/56; max total alcohol '
+        '14.0%), and red-only DGC « Côte de Beaune » (II.4/III, not combinable with premier cru/climat). Élevage '
+        'whites until 15 March (release 30 March), reds until 15 June (release 30 June) — ageing before sale, not Keeps for.'
+    ),
+    'src': [t13fr138.CDC_MRG, t13fr138.BO_MRG_2011],
+}
+
+
+def _fr_mrg_1er(climat, local_name, extra_note):
+    srcs = [t13fr138.CDC_MRG, t13fr138.BO_MRG_2011]
+    note_part = f' {extra_note}' if extra_note else ''
+    return {
+        'checked': '2026-12-28',
+        'wine': f'{local_name} (Côte de Beaune 1er Cru Red & White)',
+        'colour': 'Red and white',
+        'grape': 'Pinot Noir, Chardonnay',
+        'say': [{'text': local_name, 'na': f'The checked eAmbrosia Maranges cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr138.CDC_MRG]}],
+        'taste': {
+            'text': 'Per-climat tasting profile is not stated in the checked eAmbrosia cahier des charges; see parent Maranges for the general profile.',
+            'general': True,
+            'src': [t13fr138.CDC_MRG],
+        },
+        'style': {
+            'text': (
+                f'Official premier cru climat of AOC Maranges (still white or red, no per-climat colour restriction; '
+                f'labelled as Maranges premier cru {climat} or Maranges {climat} under cahier II/XII).{note_part}'
+            ),
+            'src': srcs,
+        },
+        'grapes': {
+            'text': (
+                'Whites: Chardonnay B only (cahier V.1a — no Pinot Blanc in whites). Reds: Pinot Noir N principal, '
+                'Chardonnay B / Pinot Blanc B / Pinot Gris G accessories (mixed plantings only, ≤15% total per parcel, V.1b/V.2).'
+            ),
+            'src': srcs,
+        },
+        'levels': {
+            'text': (
+                'Maranges premier cru mention (AOC recognised 23 May 1989; premier cru list 1943; premier cru parcel area '
+                'approved 14–15 September 1988; cahier décret n° 2011-1703 of 30 November 2011): base yield 55 hl/ha white '
+                '(ceiling 62), 48 hl/ha red (ceiling 56); min sugar 187 g/l (11.5% potential) white, 189 g/l (11.0%) red; '
+                'max total alcohol after enrichment 14.0%; élevage whites until 15 March (release 30 March), reds until '
+                '15 June (release 30 June, ≤25 °C) — ageing before sale, not Keeps for.'
+            ),
+            'src': srcs,
+        },
+        'area': {
+            'text': (
+                'Cheilly-lès-Maranges, Dezize-lès-Maranges and Sampigny-lès-Maranges (Saône-et-Loire), geographic area '
+                'of AOC Maranges (cahier IV.1).'
+            ),
+            'src': srcs,
+        },
+        'temp': {
+            'text': 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (cahier X ≥10 years is at premier cru level, not per climat; elevage/release dates are ageing before sale, not Keeps for).'},
+        'food': {'na': f'Not available: the checked eAmbrosia Maranges cahier names no specific dish pairings for {local_name}.'},
+        'foods': ['meat', 'poultry', 'cheese'],
+        'try': [
+            {'id': 'fr-maranges', 'why': 'Parent village AOC across three Saône-et-Loire communes'},
+            {'id': 'fr-santenay', 'why': 'Adjacent southern Côte de Beaune village AOC'},
+            {'id': 'fr-chassagne-montrachet', 'why': 'Nearby Côte de Beaune village AOC'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _rid, _cl, _loc, _en in t13fr138.CLIMATS:
+    C[_rid] = _fr_mrg_1er(_cl, _loc, _en)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
