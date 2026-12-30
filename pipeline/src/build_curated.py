@@ -29400,6 +29400,17 @@ def _fr_givry_1er(climat, local_name):
 
 for _rid, _climat, _local in t13fr110.CLIMATS:
     C[_rid] = _fr_givry_1er(_climat, _local)
+import t13_fr60_g164 as t13fr164
+C['fr-givry-premier-cru-le-vernoy'] = _fr_givry_1er('Le Vernoy', 'Givry premier cru Le Vernoy')
+C['fr-givry-premier-cru-le-vernoy']['checked'] = '2026-12-30'
+C['fr-givry-premier-cru-le-vernoy']['area'] = {
+    'text': (
+        'Classified premier cru climat (Le Vernoy) within the delimited premier cru parcel area of AOC Givry '
+        '(communes of Dracy-le-Fort, Givry and Jambles, Saône-et-Loire). Placed with a marker pin in Givry '
+        '(a marker, not the parcel boundary). Per-climat soil details are not stated in the checked official specification.'
+    ),
+    'src': [t13fr110.CDC_GIV, t13fr164.INAO_LV_R],
+}
 
 
 import t13_fr7_g111 as t13fr111
