@@ -529,6 +529,12 @@ function ruleUpdates(r) {
     ${srcList(u.flatMap(x => x.sources).filter((s, i, a) => a.findIndex(y => y.url === s.url) === i))}`;
 }
 
+/** The limits an area page holds outside a rule block, each with its official source (pipeline/src/t16_legal_limits.py). */
+function legalLimits(r) {
+  const l = r.legal_limits;
+  return l?.rows?.length ? `<h3>Limits in the official document</h3><dl class="cu">${l.rows.map(x => cuRow(esc(x.term), x)).join('')}</dl>${l.note ? `<p class="note">${escN(l.note)}</p>` : ''}` : '';
+}
+
 function rulesDetailBlock(r, sd) {
   const ru = r.styles?.rules, sm = r.sommelier, ot = r.official_texts;
   const out = [];
@@ -826,7 +832,7 @@ export async function regionSheet(id, meta) {
   const gpParts = [];
   const gBlk = grapeBlock(r, gn, 'h3');
   if (gBlk) gpParts.push(gBlk);
-  const legalParts = [ruleUpdates(r), keyRules(r, 'h3'), rulesDetailBlock(r, sd), sommBlock(sd, r, gn, { heading: 'h3' })].filter(Boolean);
+  const legalParts = [ruleUpdates(r), legalLimits(r), keyRules(r, 'h3'), rulesDetailBlock(r, sd), sommBlock(sd, r, gn, { heading: 'h3' })].filter(Boolean);
   // French areas with no rule block: the guide's "Levels" row holds the sourced limits, so it stands under "Legal rules and ageing" there (30 Dec 2026)
   const frLimits = !legalParts.length && r.country === 'FR' && cu?.levels?.text;
   if (cu && (cu.grapes || (cu.levels && !frLimits))) gpParts.push(`<dl class="cu">${cuRow('Grapes grown', cu.grapes)}${frLimits ? '' : cuRow('Levels', cu.levels)}</dl>`);
@@ -1258,7 +1264,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-366';
+export const APP_VERSION = 'ta-v10-367';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

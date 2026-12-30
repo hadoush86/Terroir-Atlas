@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['30 December 2026', '10.367', ['Eight pages outside France no longer say that no yield, alcohol or ageing rules are published: “Legal rules and ageing” now shows the limits those pages already gave, each with its official source (Bergland, Steirerland, Weinland, English Regional, Welsh Regional, Maltese Islands, Vale dos Vinhedos and Yantai). The Cadillac page now says plainly that its yield ceiling is not available.']],
   ['30 December 2026', '10.366', ['918 French pages no longer say that no yield, alcohol or ageing rules are published. On 845 of them, “Legal rules and ageing” now shows the limits from the guide, with their official sources. The other 73 say that the atlas does not hold the rules for that name yet.']],
   ['30 December 2026', '10.365', ['The food filter no longer lists 267 guides whose own page says that no source names a dish for them. It now covers 330 guides, each with a food line on its page.']],
   ['30 December 2026', '10.364', ['The 25 Chablis premier cru pages now say how long these wines keep: the official rule book gives 8 to 10 years for Chablis premier cru as a whole, not for one climat.', 'The same 25 pages no longer appear under the food filters, because no official source names a dish for them.', 'The ten older Chablis premier cru pages now give the right number of climats with a page: 25 of 40.']],
