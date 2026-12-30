@@ -118,7 +118,7 @@ DGCS = [
         'yields': '42 hl/ha (ceiling 50) (VIII).',
         'elevage': 'Élevage until 15 May N+1, consumer release 1 June N+1 (IX) — ageing before sale, not Keeps for.',
         'character': '50–100 m in the eastern Grés de Montpellier area; bright, intense, structured reds with black pepper and candied fruit, noted as apt for long ageing (cahier X; no year range stated).',
-        'extra': 'Lies inside the overlapping Grés de Montpellier AOC area (separate AOC since 2024; do not merge).',
+        'extra': 'Lies inside the overlapping Grés de Montpellier AOC area (separate AOC since 2024).',
         'try': [
             {'id': 'fr-languedoc', 'why': 'Parent regional AOC'},
             {'id': 'fr-gres-de-montpellier', 'why': 'Overlapping separate red AOC'},
@@ -141,7 +141,7 @@ DGCS = [
         'yields': '40 hl/ha (ceiling 45) — lowest yield cap among Languedoc DGCs (VIII).',
         'elevage': 'Élevage until 15 August N+1, consumer release 1 September N+1 (IX) — ageing before sale, not Keeps for.',
         'character': '70–160 m limestone soils northeast of Grés de Montpellier; ample, concentrated reds with black fruit, liquorice and spice (cahier X).',
-        'extra': 'Lies inside the overlapping Grés de Montpellier AOC area (separate AOC since 2024; do not merge). Transitional parcels to 2030 harvest (XI.1).',
+        'extra': 'Lies inside the overlapping Grés de Montpellier AOC area (separate AOC since 2024). Transitional parcels to 2030 harvest (XI.1).',
         'try': [
             {'id': 'fr-languedoc', 'why': 'Parent regional AOC'},
             {'id': 'fr-gres-de-montpellier', 'why': 'Overlapping separate red AOC'},
@@ -163,7 +163,7 @@ DGCS = [
         'yields': '42 hl/ha (ceiling 48) (VIII).',
         'elevage': 'Élevage until 15 June N+1, consumer release 1 July N+1 (IX) — ageing before sale, not Keeps for.',
         'character': '50–150 m west of Montpellier on limestone and Villafranchian terraces; Syrah/Grenache-led reds with freshness, structure and good keeping potential (cahier X; no year range stated; barrel seal dates to 1738).',
-        'extra': 'Lies inside the overlapping Grés de Montpellier AOC area (separate AOC since 2024; do not merge).',
+        'extra': 'Lies inside the overlapping Grés de Montpellier AOC area (separate AOC since 2024).',
         'try': [
             {'id': 'fr-languedoc', 'why': 'Parent regional AOC'},
             {'id': 'fr-gres-de-montpellier', 'why': 'Overlapping separate red AOC'},
@@ -188,7 +188,7 @@ DGCS = [
         'yields': 'Red 42 hl/ha (ceiling 50); rosé 50 hl/ha (ceiling 55) (VIII).',
         'elevage': 'Red élevage until 15 August N+1, consumer release 1 September N+1; rosé release per art. D. 645-17 (IX) — ageing before sale, not Keeps for.',
         'character': 'Terrasses du Larzac area under the Rocher des Deux Vierges (536 m); aromatic reds with ripe red fruit and present structure, and pastel floral/fruity rosés (cahier X).',
-        'extra': 'Lies inside the overlapping Terrasses du Larzac AOC area (separate AOC; do not merge). Neighbouring Montpeyroux became a separate AOC on 11 August 2026.',
+        'extra': 'Lies inside the overlapping Terrasses du Larzac AOC area (separate AOC). Neighbouring Montpeyroux became a separate AOC on 11 August 2026.',
         'try': [
             {'id': 'fr-languedoc', 'why': 'Parent regional AOC'},
             {'id': 'fr-terrasses-du-larzac', 'why': 'Overlapping separate red AOC'},
@@ -221,7 +221,7 @@ def apply_dgc(item):
     d['history'] = {
         'text': (
             f"{item['dgc']} is one of 9 official DGCs of AOC Languedoc under the 11 August 2026 cahier "
-            f"(7 of 9 currently mapped in this atlas; Pézenas and Sommières absent repo-wide).{extra_part} "
+            f"(this atlas has pages for 7 of the 9, not for Pézenas and Sommières).{extra_part} "
             'VDQS origins date to 1951–1955; AOC Coteaux du Languedoc was recognised 24 December 1985 and '
             'renamed AOC Languedoc on 30 April 2007.'
         ),

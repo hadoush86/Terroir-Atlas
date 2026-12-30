@@ -145,7 +145,7 @@ def apply_entry(rid, kind, long_name, short_name, local_name, commune_desc, x2_n
         )
         hist_text = (
             f'{long_name} (short form {short_name}) is one of 6 commune-of-origin names of AOC Coteaux du Layon '
-            f'(cahier II.1; 7/7 repo children mapped). {extra_note} {x2_note} AOC Coteaux du Layon was recognised '
+            f'(cahier II.1). {extra_note} {x2_note} AOC Coteaux du Layon was recognised '
             f'on 18 February 1950 (already allowing the 6 commune names); the current cahier was homologated by '
             f'arrêté of 5 December 2025 (JORF 17 December 2025). Still sweet white only, 100% Chenin B.'
         )

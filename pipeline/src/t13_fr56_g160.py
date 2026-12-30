@@ -49,8 +49,8 @@ EURL_CHB_AM02 = S(
 PARENT_ID = 'fr-chablis'
 MARKER_XY = [3.85199, 47.8027]
 MARKER_NOTE = (
-    'Marker pin at AOC Chablis centre (marker, not the parcel boundary); official INAO parcel '
-    'delimitation for this individual premier cru climat is not yet imported into the repo.'
+    'Marker pin at AOC Chablis centre (a marker, not the parcel boundary). The official INAO parcel '
+    'boundary of this premier cru climat is not available in this atlas.'
 )
 
 # (region_id, climat_name, name_local, role_note)

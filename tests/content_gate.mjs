@@ -21,6 +21,10 @@ const BANNED = [
   /\bnot (?:yet )?loaded yet\b/i, /\bloaded registers\b/i, /\bnot yet curated\b/i, /\baren't added\b/i,
   /more regions are being added/i, /\bfeature [A-Z]\.[A-Z0-9]+\b/, /\bpipeline\//, /\bAI\b/, /\bassistant\b/i,
 ];
+// notes of the builders in the page texts themselves (30 Dec 2026: 52 pages said things like "not yet imported into the repo").
+// Checked in every text of the page data, whatever its key; web addresses are left out.
+const NOTES = [/\brepo\b/i, /\brepo-wide\b/i, /\bnot yet imported\b/i, /\billegible in text\b/i, /\bnumeral illegible\b/i, /\bunverified in\b/i,
+  /\bnot (?:fully )?loaded (?:in|from|yet)\b/i, /\bdo not transfer\b/i, /\bchildren mapped\b/i];
 const OWN_KEYS = /note|scope|why|what|summary_en|caption|label|status_note|tier_note|boundary_note|selection_note|method/i;
 // locked owner decision: no prices or currency ranges anywhere in the app or curated guidance
 const PRICE_KEY = /^(?:price|prices|price_tier|price_range|cost|budget|pr)$/i;
@@ -38,6 +42,7 @@ function walk(v, file, keyPath) {
     if (isCuratedLike && key !== 'url' && (PRICE_TEXT.test(v) || CURRENCY_RANGE.test(v))) {
       hits.push(`${file} › ${keyPath.join('.')}: price/currency text not allowed in “${v.slice(0, 120)}”`);
     }
+    if (key !== 'url') for (const re of NOTES) if (re.test(v)) hits.push(`${file} › ${keyPath.join('.')}: builder's note ${re} in “${v.slice(Math.max(0, v.search(re) - 50), v.search(re) + 70)}”`);
     if (!OWN_KEYS.test(key)) return;
     v = plainNote(v);
     for (const re of BANNED) if (re.test(v)) hits.push(`${file} › ${keyPath.join('.')}: ${re} in “${v.slice(0, 120)}”`);

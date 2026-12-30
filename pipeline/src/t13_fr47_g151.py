@@ -61,8 +61,8 @@ DGCS = [
         (
             'Côtes de Bordeaux DGC (parent AOC recognised 29 October 2009; cahier arrêté 4 June 2026, '
             'AGRT2605255A, JORF 7 June 2026, BO Agri 11 June 2026): density ≥4,500 vines/ha; max pruning '
-            '12 buds/vine (DGC red). DGC red: yield 52 hl/ha (base 55; red ceiling numeral illegible in text '
-            'extraction), parcel load ≤8,500 kg/ha / 15 bunches per vine, must sugar ≥198 g/l Merlot / ≥189 g/l '
+            '12 buds/vine (DGC red). DGC red: yield 52 hl/ha (base 55; the red yield ceiling is not available: '
+            'the table in the official document could not be read with certainty), parcel load ≤8,500 kg/ha / 15 bunches per vine, must sugar ≥198 g/l Merlot / ≥189 g/l '
             'others (≥11.5% natural), max alcohol after enrichment 13.5%, élevage at least until 15 March of '
             'year after harvest, release from 31 March. Dry white: yield 62 hl/ha (ceiling 72), parcel load '
             '≤9,500 kg/ha, sugar ≥178 g/l Sauvignon/Sauvignon Gris / ≥170 g/l others (≥10.5% natural), max '
@@ -123,7 +123,8 @@ DGCS = [
             'Côtes de Bordeaux DGC (parent AOC recognised 29 October 2009; cahier arrêté 4 June 2026, '
             'AGRT2605255A, JORF 7 June 2026, BO Agri 11 June 2026): density ≥5,000 vines/ha (higher than '
             '4,500 elsewhere; lower-density transitional parcels to 2030 harvest, XI.2b–c,e); max pruning '
-            '12 buds/vine. DGC red: yield 52 hl/ha (base 55; red ceiling numeral illegible in text extraction), '
+            '12 buds/vine. DGC red: yield 52 hl/ha (base 55; the red yield ceiling is not available: '
+            'the table in the official document could not be read with certainty), '
             'parcel load ≤8,500 kg/ha / 15 bunches per vine, must sugar ≥198 g/l Merlot / ≥189 g/l others '
             '(≥11.5% natural), max alcohol after enrichment 13.5%, élevage at least until 15 March of year '
             'after harvest, release from 31 March.'
@@ -154,8 +155,8 @@ DGCS = [
         (
             'Côtes de Bordeaux DGC (parent AOC recognised 29 October 2009; cahier arrêté 4 June 2026, '
             'AGRT2605255A, JORF 7 June 2026, BO Agri 11 June 2026): density ≥4,500 vines/ha; max pruning '
-            '12 buds/vine (DGC red). DGC red: yield 52 hl/ha (base 55; red ceiling numeral illegible in text '
-            'extraction), load ≤8,500 kg/ha / 15 bunches, sugar ≥198 g/l Merlot / ≥189 g/l others (≥11.5% '
+            '12 buds/vine (DGC red). DGC red: yield 52 hl/ha (base 55; the red yield ceiling is not available: '
+            'the table in the official document could not be read with certainty), load ≤8,500 kg/ha / 15 bunches, sugar ≥198 g/l Merlot / ≥189 g/l others (≥11.5% '
             'natural), max alcohol 13.5%, élevage until 15 March / release 31 March. Dry white: yield 62 hl/ha '
             '(ceiling 72), load ≤9,500 kg/ha, sugar ≥178 g/l Sauvignon/Sauvignon Gris / ≥170 g/l others '
             '(≥10.5% natural), max alcohol 13.0%, release D.645-17. Liquoreux: yield 37 hl/ha (ceiling 40), '
@@ -195,7 +196,7 @@ def apply_dgc(rid, dgc, local_name, _col, permitted_ids, _gs, grapes_txt, _st, _
     d['history'] = {
         'text': (
             f'{dgc} is one of 5 official geographic denominations (DGCs) of AOC Côtes de Bordeaux (cahier II; '
-            f'4 mapped in repo, Sainte-Foy absent as a DGC entry). {hist_extra} United into AOC Côtes de '
+            f'this atlas has pages for 4 of the 5, not for Côtes de Bordeaux Sainte-Foy). {hist_extra} United into AOC Côtes de '
             'Bordeaux by decree of 29 October 2009 (cahier homologated by arrêté of 4 June 2026, JORF '
             '7 June 2026, BO Agri 11 June 2026).'
         ),

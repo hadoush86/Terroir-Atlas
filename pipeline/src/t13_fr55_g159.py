@@ -59,7 +59,7 @@ def apply_dgc():
     d['history'] = {
         'text': (
             'Pupillin is the sole official complementary geographical denomination (DGC) of AOC Arbois (cahier '
-            'II.3; 1/1 match). Harvest, vinification, elaboration and élevage must take place on the commune of '
+            'II.3). Harvest, vinification, elaboration and élevage must take place on the commune of '
             'Pupillin alone (IV.1b; parcel area approved 1–2 June 1989). Parent AOC Arbois was recognised by '
             'decree of 15 May 1936; current cahier arrêté 2 September 2022 (AGRT2221731A, JORF 9 September 2022, '
             'BO du MASA 15 September 2022).'

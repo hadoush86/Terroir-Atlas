@@ -40,7 +40,7 @@ DGCS = [
             'deep yellow with silver reflections, expressive minerality and freshness on nose and palate, and '
             'white-truffle aromas that may appear during élevage. Distinct from Bugey Montagnieu (red and sparkling).'
         ),
-        'Same 3 communes as Bugey Montagnieu (still Mondeuse red and sparkling white); do not merge.',
+        'Same 3 communes as Bugey Montagnieu (still Mondeuse red and sparkling white), which is a separate appellation.',
         ['Roussette du Bugey Montagnieu', 'Roussette Montagnieu'],
     ),
     (
@@ -80,8 +80,8 @@ def apply_dgc(rid, dgc, local_name, _ct, _st, hist_extra, _aliases):
     d['grapes']['sources'] = srcs
     d['history'] = {
         'text': (
-            f'{dgc} is one of 2 official geographic denominations (DGCs) of AOC Roussette du Bugey (cahier II; '
-            f'2/2 mapped in repo). {hist_extra} Roussette du Bugey was recognised as VDQS by arrêté of 11 July 1958 '
+            f'{dgc} is one of 2 official geographic denominations (DGCs) of AOC Roussette du Bugey (cahier II). '
+            f'{hist_extra} Roussette du Bugey was recognised as VDQS by arrêté of 11 July 1958 '
             'and as AOC on 20 October 2009 (parcel approvals 26–27 February 2003; current cahier homologated by '
             'arrêté of 1 September 2025, JORF 3 September 2025, BO Agri 11 September 2025).'
         ),

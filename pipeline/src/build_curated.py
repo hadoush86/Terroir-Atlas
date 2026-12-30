@@ -508,7 +508,7 @@ C['es-ribera-del-duero'] = {
     'taste': {'text': 'Reds run from purple-violet young wines with fresh red and black fruit, lively acidity and low-to-medium body, through Roble wines combining fresh fruit with oak notes, to garnet Crianza and tile-to-purple Reserva/Gran Reserva wines showing stewed fruit, oak ageing aromas and medium-to-high body and persistence. Rosés are strawberry pink with wild-berry fruit and crisp acidity; whites are fresh, balanced and medium-to-high in acidity.', 'src': [RD_WINES]},
     'style': {'text': 'Mainly reds built on Tempranillo (locally Tinto Fino or Tinta del País), alongside smaller volumes of fruity rosés and fresh or barrel-fermented whites. Every bottle carries a numbered, colour-coded Consejo Regulador back label (contraetiqueta) verifying origin, analytical testing and sensory approval.', 'src': [RD_WINES, RD_ICEX]},
     'grapes': {'text': 'By DO rules: reds must contain at least 95 % authorised red grapes and at least 75 % Tempranillo (Tinto Fino / Tinta del País), with Cabernet Sauvignon, Merlot, Malbec and Garnacha Tinta also permitted; rosés require at least 50 % authorised red grapes; whites require at least 75 % Albillo Mayor.', 'src': [RD_WINES, RD_PLIEGO]},
-    'levels': {'text': 'Categories in the DO rules: Tintos jóvenes (unoaked or under 3 months in barrel), Tintos Jóvenes Roble (over 3 months in barrel), Crianza, Reserva and Gran Reserva; whites are made unoaked or barrel-fermented/aged. Yields are capped at 7,000 kg/ha (49 hl/ha; max 70 L must/wine per 100 kg), minimum planting density is 2,000 vines/ha, minimum natural alcohol is 11 % vol, and all protected wines must be bottled inside the production zone. Exact per-category barrel/bottle ageing months from the updated Pliego were not loaded in full here.', 'src': [RD_WINES, RD_PLIEGO]},
+    'levels': {'text': 'Categories in the DO rules: Tintos jóvenes (unoaked or under 3 months in barrel), Tintos Jóvenes Roble (over 3 months in barrel), Crianza, Reserva and Gran Reserva; whites are made unoaked or barrel-fermented/aged. Yields are capped at 7,000 kg/ha (49 hl/ha; max 70 L must/wine per 100 kg), minimum planting density is 2,000 vines/ha, minimum natural alcohol is 11 % vol, and all protected wines must be bottled inside the production zone. The minimum ageing for each category is listed under Legal rules and ageing.', 'src': [RD_WINES, RD_PLIEGO]},
     'area': {'text': '22,040 ha under vine (ICEX/MAPA) along roughly 115 km of the Duero river in Castilla y León (Burgos, Segovia, Soria and Valladolid provinces), with more than 300 wineries and 2,225 brands (Consejo Regulador). Altitude runs from 720 m to over 1,000 m (750–1,000 m in ICEX/MAPA). Extreme continental-Mediterranean climate: summer highs up to 42 °C, winter lows to −20 °C, low rainfall (<400 mm/yr per CR; 460 mm/yr per ICEX/MAPA) and ~2,400 sunshine hours. Thirty-two soil types over Miocene sediments: fine clay (structure), white limestone/calizo (elegance and complexity) and stony soils (ripeness).', 'src': [RD_CLIMA, RD_SUELOS, RD_WINES, RD_ICEX]},
     'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': RED_GLASS,
     'food': {'text': 'Wood-roasted suckling lamb (lechazo), wild game, grilled red meats and dry-cured jamón Serrano or Ibérico (ICEX).', 'src': [RD_PAIR_ICEX, PANTRY_ICEX]},
@@ -9800,7 +9800,7 @@ C['ch-bielersee-lac-de-bienne'] = {
     'say': [{'text': 'Bielersee / Lac de Bienne', 'na': 'The checked Swiss FOAG/BLW register gives no pronunciation guide.', 'src': [t7cma7.BLW_CH]}],
     'taste': {'text': 'Crisp, mineral lakeside Chasselas whites alongside refined, bright-berry cool-climate Pinot Noir reds.', 'general': True, 'src': [t7cma7.BLW_CH]},
     'style': {'text': 'Swiss Three Lakes lakeside AOC vineyards on Jurassic limestone slopes overlooking Lake Biel.', 'src': [t7cma7.BLW_CH]},
-    'grapes': {'text': 'Not available: full Canton Bern AOC varietal list is not loaded in the checked summary.', 'src': [t7cma7.BLW_CH]},
+    'grapes': {'text': 'Not available: this atlas does not have the full official list of grape varieties for Canton Bern AOC wines.', 'src': [t7cma7.BLW_CH]},
     'levels': {'text': 'AOC Bielersee / Lac de Bienne (Canton Bern; Swiss FOAG/BLW wine register).', 'src': [t7cma7.BLW_CH]},
     'area': {'text': 'South-east-facing Jurassic limestone terraces along the northern shore of Lake Biel in Canton Bern, Switzerland.', 'src': [t7cma7.BLW_CH]},
     'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Bielersee wines'), 'age': NO_AGE9('Bielersee / Lac de Bienne'),
@@ -9982,7 +9982,7 @@ C['jp-osaka'] = {
     'say': [{'text': 'Osaka', 'na': 'The checked Japan NTA Liquor GI register gives no pronunciation guide.', 'src': [t7cma7.JP_NTA]}],
     'taste': {'text': 'Light, bright, aromatic Japanese hillside wines featuring crisp citrusy Delaware and Koshu whites alongside supple, berry-fruited Muscat Bailey A reds.', 'general': True, 'src': [t7cma7.JP_NTA]},
     'style': {'text': 'Historic Kansai-region Japanese wine GI spanning mountain-foothill vineyards in southern Osaka Prefecture.', 'src': [t7cma7.JP_NTA]},
-    'grapes': {'text': 'Not available: full Osaka Wine GI varietal list is not loaded in the checked English summary.', 'src': [t7cma7.JP_NTA]},
+    'grapes': {'text': 'Not available: this atlas does not have the full official list of grape varieties for GI Osaka wines.', 'src': [t7cma7.JP_NTA]},
     'levels': {'text': 'Osaka Wine Geographical Indication (National Tax Agency, Japan).', 'src': [t7cma7.JP_NTA]},
     'area': {'text': 'South-west-facing slopes of the Kongō and Ikoma mountain ranges in southern Osaka Prefecture, Japan.', 'src': [t7cma7.JP_NTA]},
     'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Osaka wines'), 'age': NO_AGE9('Osaka'),
@@ -31604,7 +31604,7 @@ C['fr-chablis']['levels'] = {
         '58 hl/ha (ceiling 73); max total alcohol after enrichment 13.0% village / 13.5% premier cru; 17 Yonne '
         'communes (2025 COG, incl. Beine). Cahier II lists 40 official premier cru climats in 17 principal-name '
         'groups (labelled as Chablis premier cru, Chablis premier cru + climat, or Chablis + climat alone); 10 of '
-        'the 40 currently have individual pages in this atlas (30 absent repo-wide). Chablis Grand Cru (7 climats) '
+        'the 40 currently have individual pages in this atlas (30 have no page). Chablis Grand Cru (7 climats) '
         'and Petit Chablis are separate AOCs.'
     ),
     'src': [t13fr134.CDC_CHB, t13fr134.ARR_CHB_2025, t13fr134.EURL_CHB_AM02],
@@ -32130,7 +32130,7 @@ C['fr-languedoc']['levels'] = {
         'current cahier 11 August 2026, BO Agri 20 August 2026): regional red/rosé/white (yields 50/54/60 hl/ha, '
         'ceilings 60/60/70), primeur/nouveau (red/rosé), and 9 named DGCs — 7 mapped here (Cabrières and '
         'Saint-Saturnin red/rosé; La Méjanelle, Quatourze, Saint-Christol, Saint-Drézéry, Saint-Georges-d’Orques '
-        'red only) plus Pézenas and Sommières (red only, absent repo-wide). Former DGCs Grés de Montpellier (2024), '
+        'red only) plus Pézenas and Sommières (red only; no pages in this atlas). Former DGCs Grés de Montpellier (2024), '
         'La Clape, Pic Saint-Loup, Terrasses du Larzac and Montpeyroux (11 August 2026) are separate AOCs. '
         'DGC red élevage/release dates (15 May–15 Nov / 1 June–1 Dec N+1) are ageing before sale, not Keeps for.'
     ),
@@ -33561,8 +33561,8 @@ def _fr_bdx_hb():
         'levels': {
             'text': (
                 'Bordeaux geographical denomination (cahier II.1; parent AOC Bordeaux decree 14 November 1936; '
-                'current cahier arrêté 13 May 2026, JORF 19 May 2026, BO Agri 21 May 2026; denomination creation '
-                'date unverified in Bordeaux sources read — do not transfer Entre-deux-Mers’ 1955 date): yield '
+                'current cahier arrêté 13 May 2026, JORF 19 May 2026, BO Agri 21 May 2026; the date '
+                'this name was first recognised is not available): yield '
                 '55 hl/ha (ceiling 60) vs plain Bordeaux white 67 (77); density ≥4,000 vines/ha from 1 August 2008 '
                 '(reducible to 3,300 with wider rows); max load 10,000 kg/ha (VI); ripeness 195 g/l / 11.5% '
                 'natural alcohol, acquired ≥11% (VII). Release per article D.645-17 with no cahier élevage date '
@@ -33722,7 +33722,7 @@ def _fr_arbois_pupillin():
             'text': (
                 'Arbois DGC (cahier II.3; parent AOC decree 15 May 1936; Pupillin parcel area approved 1–2 June 1989; '
                 'current cahier arrêté 2 September 2022, AGRT2221731A, JORF 9 September 2022, BO du MASA 15 September '
-                '2022; DGC recognition date unverified in cahier read): no separate Pupillin yield or ripeness — '
+                '2022; the date the Pupillin name was recognised is not available): no separate Pupillin yield or ripeness — '
                 'parent still rules apply: yield 60 hl/ha white (ceiling 78), 55 red/rosé (ceiling 66); density '
                 '≥5,000 vines/ha except terraces; max load 11,000 kg/ha (VI.1); ripeness white 161 g/l (10.5% natural), '
                 'black 153 g/l (10.0% natural) (VII.2). No general minimum élevage date for still Arbois/Pupillin; '
@@ -33769,8 +33769,8 @@ for _rid, _climat, _local_name, _role_note in t13fr160.CLIMATS:
     _g['area'] = {
         'text': (
             _g['area']['text']
-            + ' Map shows a marker pin at AOC Chablis centre (marker, not the parcel boundary; individual '
-            'INAO parcel delimitation is not yet imported into the repo).'
+            + ' Map shows a marker pin at AOC Chablis centre (a marker, not the parcel boundary). The official '
+            'INAO parcel boundary of this climat is not available in this atlas.'
         ),
         'src': _g['area']['src'],
     }
@@ -33778,7 +33778,7 @@ for _rid, _climat, _local_name, _role_note in t13fr160.CLIMATS:
 
 C['fr-chablis']['levels'] = {
     'text': C['fr-chablis']['levels']['text'].replace(
-        '10 of the 40 currently have individual pages in this atlas (30 absent repo-wide).',
+        '10 of the 40 currently have individual pages in this atlas (30 have no page).',
         '25 of the 40 currently have individual pages in this atlas (15 remain to be added).'
     ),
     'src': C['fr-chablis']['levels']['src'],

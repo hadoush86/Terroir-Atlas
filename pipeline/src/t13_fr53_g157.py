@@ -49,8 +49,8 @@ def apply_dgc():
         'value': None,
         'note': (
             'Creation date of the Bordeaux Haut-Benauge geographical denomination is not stated in the checked '
-            'Bordeaux cahier (arrêté of 13 May 2026, JORF 19 May 2026, BO Agri 21 May 2026). Do not transfer '
-            'Entre-deux-Mers’ 1955 date without a Bordeaux-side source. Parent AOC Bordeaux recognised by decree '
+            'Bordeaux cahier (arrêté of 13 May 2026, JORF 19 May 2026, BO Agri 21 May 2026). '
+            'Parent AOC Bordeaux recognised by decree '
             'of 14 November 1936.'
         ),
         'sources': srcs,
@@ -64,10 +64,10 @@ def apply_dgc():
     d['grapes']['sources'] = srcs
     d['history'] = {
         'text': (
-            'Haut-Benauge is the sole official geographical denomination of AOC Bordeaux (cahier II.1; 1/1 match). '
+            'Haut-Benauge is the sole official geographical denomination of AOC Bordeaux (cahier II.1). '
             'Parent AOC Bordeaux was recognised by decree of 14 November 1936; current cahier homologated by '
             'arrêté of 13 May 2026 (JORF 19 May 2026, BO Agri 21 May 2026). Distinct rules apply to '
-            'Entre-deux-Mers Haut-Benauge (separate appellation; do not merge).'
+            'Entre-deux-Mers Haut-Benauge (separate appellation).'
         ),
         'key_dates': [
             {'year': 1936, 'event': 'AOC Bordeaux recognised (decree of 14 November 1936)'},

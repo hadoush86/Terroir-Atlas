@@ -42,7 +42,7 @@ COMMUNES = [
     ('fr-clairette-du-languedoc-le-bosc', 'Le Bosc', 'Clairette du Languedoc Le Bosc',
      'Article « Le » with capital L is part of the official commune name (cahier IV.1).'),
     ('fr-clairette-du-languedoc-lieuran-cabrieres', 'Lieuran-Cabrières', 'Clairette du Languedoc Lieuran-Cabrières',
-     'Hyphenated form per eAmbrosia fiche and repo; distinct from both Clairette du Languedoc Cabrières and Languedoc Cabrières.'),
+     'The hyphenated spelling follows the EU register (eAmbrosia); distinct from both Clairette du Languedoc Cabrières and Languedoc Cabrières.'),
     ('fr-clairette-du-languedoc-nizas', 'Nizas', 'Clairette du Languedoc Nizas', ''),
     ('fr-clairette-du-languedoc-paulhan', 'Paulhan', 'Clairette du Languedoc Paulhan', ''),
     ('fr-clairette-du-languedoc-peret', 'Péret', 'Clairette du Languedoc Péret', ''),

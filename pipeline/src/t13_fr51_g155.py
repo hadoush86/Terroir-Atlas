@@ -120,9 +120,9 @@ def apply_dgc(rid, dgc, local_name, permitted_ids, _gs, grapes_txt, _st, _lv, _c
     d['grapes']['sources'] = srcs
     d['history'] = {
         'text': (
-            f'{dgc} is one of 2 official geographic denominations (DGCs) of AOC Saint-Chinian (cahier II; '
-            '2/2 mapped in repo). Both DGCs sit on the schist sector and were recognised on 2 February 2005 '
-            '(distinct grape, proportion and vine-age rules; do not merge). Parent AOC Saint-Chinian was '
+            f'{dgc} is one of 2 official geographic denominations (DGCs) of AOC Saint-Chinian (cahier II). '
+            'Both DGCs sit on the schist sector and were recognised on 2 February 2005 '
+            '(each has its own grape, proportion and vine-age rules). Parent AOC Saint-Chinian was '
             'recognised on 5 May 1982 (VDQS 1951; current cahier arrêté 9 December 2024, JORF 11 December 2024).'
         ),
         'key_dates': [

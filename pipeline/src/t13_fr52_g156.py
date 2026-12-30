@@ -178,8 +178,8 @@ def apply_dgc(rid, dgc, local_name, _colour, yr, yr_note, permitted_ids, _gs, gr
     d['history'] = {
         'text': (
             f'{dgc} is one of 5 official geographic denominations (DGCs) of AOC Côtes de Provence (PDO-FR-A0392; '
-            '2 mapped in repo: Cru Sainte-Victoire and La Londe; Fréjus, Pierrefeu and Notre-Dame des Anges are '
-            'absent in the repo). Parent AOC Côtes de Provence was recognised on 24 October 1977; current cahier '
+            'this atlas has pages for Cru Sainte-Victoire and La Londe, not for Fréjus, Pierrefeu and Notre-Dame des Anges). '
+            'Parent AOC Côtes de Provence was recognised on 24 October 1977; current cahier '
             'arrêté 28 July 2025 (AGRT2515047A, JORF 30 July 2025, BO Agri 7 August 2025).'
         ),
         'key_dates': dates,
