@@ -141,7 +141,7 @@ def make_region(rid, climat, local_name, role_note):
         'history': {
             'text': (
                 f'{climat} is one of 40 official premier cru climats in 17 principal-name groups under AOC Chablis '
-                f'(cahier II; 25 of 40 currently have individual pages in this atlas). {role_note} AOC Chablis was '
+                f'(cahier II; all 40 official climats have individual pages in this atlas). {role_note} AOC Chablis was '
                 'recognised by decree of 13 January 1938 (premier cru parcel area approved 31 January 1978), and the '
                 'current cahier was homologated by arrêté of 10 September 2025 (JORF 12 September 2025; EU AM02 '
                 '6 November 2025). Still dry white only, 100% Chardonnay.'
