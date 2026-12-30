@@ -33472,6 +33472,53 @@ def _fr_sc_dgc(rid, dgc, local_name, _pids, grape_short, grapes_txt, style_txt, 
 for _row in t13fr155.DGCS:
     C[_row[0]] = _fr_sc_dgc(*_row)
 
+import t13_fr52_g156 as t13fr156
+
+
+def _fr_cdp_dgc(rid, dgc, local_name, colour, _yr, _yr_note, _pids, grape_short, grapes_txt, style_txt,
+                levels_txt, communes_txt, taste_txt, _aliases, srcs_extra):
+    srcs = [t13fr156.CDC_CDP, t13fr156.JO_CDP_2025] + srcs_extra
+    if rid == 'fr-cotes-de-provence-sainte-victoire':
+        temp_txt = 'General guide: 8–10 °C for rosés; 16–17 °C for reds.'
+        foods = ['meat', 'poultry', 'seafood', 'cheese']
+    else:
+        temp_txt = 'General guide: 8–10 °C for rosés and dry whites; 16–17 °C for reds.'
+        foods = ['seafood', 'poultry', 'meat', 'cheese']
+    return {
+        'wine': local_name,
+        'colour': colour,
+        'grape': grape_short,
+        'say': [{'text': local_name, 'na': f'The checked Côtes de Provence cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr156.CDC_CDP]}],
+        'taste': {'text': taste_txt, 'src': [t13fr156.CDC_CDP]},
+        'style': {'text': style_txt, 'src': srcs},
+        'grapes': {'text': grapes_txt, 'src': srcs},
+        'levels': {'text': levels_txt, 'src': srcs},
+        'area': {'text': communes_txt, 'src': [t13fr156.CDC_CDP]},
+        'temp': {
+            'text': temp_txt,
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a narrower bowl for whites and rosés and a wider bowl for reds; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: the checked Côtes de Provence cahier gives no numbered keeping duration for {local_name} (red élevage until 15 August after harvest is a minimum before sale, not keeping years).'},
+        'food': {'na': f'Not available: the checked Côtes de Provence cahier names no specific dish pairings for {local_name}.'},
+        'foods': foods,
+        'try': [
+            {'id': 'fr-cotes-de-provence', 'why': 'Parent Provence appellation covering red, rosé and white'},
+            {'id': 'fr-bandol', 'why': 'Neighbouring coastal Var appellation led by Mourvèdre'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _row in t13fr156.DGCS:
+    C[_row[0]] = _fr_cdp_dgc(*_row)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
