@@ -14,7 +14,16 @@
   "status": "national_only",
   "year_created": {
    "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "note": "Creation/recognition date of the Pupillin DGC is not stated in the checked Arbois cahier (arrêté of 2 September 2022, AGRT2221731A, JORF 9 September 2022, BO du MASA 15 September 2022; Pupillin parcel area approved 1–2 June 1989). Parent AOC Arbois recognised by decree of 15 May 1936.",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f3ff41c6-ac5a-4378-aec8-0837f4d9d8d6/telechargement",
+     "title": "Cahier des charges de l’AOP « Arbois » (arrêté du 2 septembre 2022, AGRT2221731A, JORF 9 septembre 2022, BO du MASA 15 septembre 2022)",
+     "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+     "accessed": "2026-12-28",
+     "tier": "official"
+    }
+   ]
   },
   "governing_body": "INAO",
   "status_note": "Complementary geographical name within the AOC Arbois"
@@ -58,27 +67,53 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
   "permitted": [
    "chardonnay-blanc",
+   "savagnin-blanc",
    "pinot-noir",
    "poulsard-noir",
-   "savagnin-blanc",
    "trousseau-noir"
   ],
   "unresolved": [],
-  "note": "As permitted for Arbois: this complementary geographical name is governed by that appellation's product specification, which can restrict a named unit further (for example to one colour).",
+  "note": "Still white, red and rosé (cahier III & V.1): white principals Chardonnay B and Savagnin B, accessories Pinot Noir N, Poulsard N (locally Ploussard) and Trousseau N; red/rosé principals Pinot Noir N, Poulsard N and Trousseau N, accessories Chardonnay B and Savagnin B. Principals ≥80% of plantings; blends majority principal varieties, never accessories alone. Convention adaptation varieties (≤5% of plantings, <10% of each marketed blend): Aligoté B, Chenin B, Enfariné N, Marsanne B, Roussane B and Sacy B (white); Béclan N, Enfariné N, Franc Noir de Haute-Saône N and Gamay N (red/rosé).",
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f3ff41c6-ac5a-4378-aec8-0837f4d9d8d6/telechargement",
+    "title": "Cahier des charges de l’AOP « Arbois » (arrêté du 2 septembre 2022, AGRT2221731A, JORF 9 septembre 2022, BO du MASA 15 septembre 2022)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Pupillin is the sole official complementary geographical denomination (DGC) of AOC Arbois (cahier II.3; 1/1 match). Harvest, vinification, elaboration and élevage must take place on the commune of Pupillin alone (IV.1b; parcel area approved 1–2 June 1989). Parent AOC Arbois was recognised by decree of 15 May 1936; current cahier arrêté 2 September 2022 (AGRT2221731A, JORF 9 September 2022, BO du MASA 15 September 2022).",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "AOC Arbois recognised (decree of 15 May 1936)"
+   },
+   {
+    "year": 1989,
+    "event": "Pupillin parcel area approved (1–2 June 1989, cahier IV.2)"
+   },
+   {
+    "year": 2022,
+    "event": "Current Arbois cahier homologated (arrêté of 2 September 2022, JORF 9 September 2022)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f3ff41c6-ac5a-4378-aec8-0837f4d9d8d6/telechargement",
+    "title": "Cahier des charges de l’AOP « Arbois » (arrêté du 2 septembre 2022, AGRT2221731A, JORF 9 septembre 2022, BO du MASA 15 septembre 2022)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
    }
   ]
  }
