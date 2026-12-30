@@ -31735,7 +31735,7 @@ C['fr-clairette-du-languedoc']['levels'] = {
         'Clairette du Languedoc AOC (recognised 28 September 1948; parcel area approved 3 April 1951; '
         'cahier décret n° 2011-1389 of 26 October 2011, EU PDO-FR-A0486): still white (dry/moelleux ≤45 g/l '
         'sugar, yield 50 hl/ha, ceiling 60; Rancio ≥238 g/l, aged before sale until 15 October of 3rd year, '
-        'consumer release 1 November — not Keeps for) and white liqueur wines (must ≥221 g/l, yield 50 hl '
+        'consumer release 1 November) and white liqueur wines (must ≥221 g/l, yield 50 hl '
         'must/ha, ceiling 60, ≥17% acquired / ≥21.5% total alcohol, 9–40 g/l sugar; irrigation prohibited). '
         '11 optional Hérault commune DGCs (cahier II.1/IV.1/XII): Adissan, Aspiran, Cabrières, Ceyras, Fontès, '
         'Le Bosc, Lieuran-Cabrières, Nizas, Paulhan, Péret, Saint-André-de-Sangonis. Combined liqueur-wine + '
@@ -31776,8 +31776,7 @@ def _fr_cld_dgc(commune, local_name, extra_note):
                 'Clairette du Languedoc commune DGC (AOC recognised 28 September 1948; parcel area approved 3 April 1951; '
                 'cahier décret n° 2011-1389 of 26 October 2011): still wines 50 hl/ha (ceiling 60), min sugar 204 g/l '
                 '(12.0% potential), ≤45 g/l fermentable sugar; still Rancio min 238 g/l (14.0%), élevage until '
-                '15 October of 3rd year after harvest and consumer release from 1 November (ageing before sale, not '
-                'Keeps for); liqueur wines 50 hl must/ha (ceiling 60), must ≥221 g/l, ≥17% acquired / ≥21.5% total '
+                '15 October of 3rd year after harvest and consumer release from 1 November (ageing before sale); liqueur wines 50 hl must/ha (ceiling 60), must ≥221 g/l, ≥17% acquired / ≥21.5% total '
                 'alcohol, 9–40 g/l sugar, mutage ≥96% vol alcohol (5–8%) before 31 Dec, irrigation prohibited.'
             ),
             'src': srcs,
@@ -31801,7 +31800,7 @@ def _fr_cld_dgc(commune, local_name, extra_note):
             'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
         },
         'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
-        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (Rancio élevage/release dates are ageing before sale, not Keeps for).'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (Rancio élevage/release dates are ageing before sale).'},
         'food': {'na': f'Not available: the checked BO Agri Clairette du Languedoc cahier names no specific dish pairings for {local_name}.'},
         'foods': ['seafood', 'cheese', 'dessert'],
         'try': [
@@ -31836,7 +31835,7 @@ C['fr-auxey-duresses']['levels'] = {
         'Duresses, Climat du Val, Clos du Val, La Chapelle, Les Bréterins, Les Duresses, Les Ecussaux, Les Grands Champs, '
         'Reugne; yield 55/48 hl/ha, ceiling 62/56; max total alcohol 14.0%), and red-only DGC « Côte de Beaune » (II.4/III, '
         'not combinable with premier cru/climat). Élevage until at least 15 June following harvest and consumer release from '
-        '30 June (ageing before sale, not Keeps for).'
+        '30 June (ageing before sale).'
     ),
     'src': [t13fr136.CDC_AXD, t13fr136.DEC_AXD_2011, t13fr136.EAMB_AXD_FICHE],
 }
@@ -31876,7 +31875,7 @@ def _fr_axd_1er(climat, local_name, extra_note):
                 'parcel areas approved 4–5 November 1981; cahier décret n° 2011-1776 of 5 December 2011): base yield '
                 '55 hl/ha white (ceiling 62), 48 hl/ha red (ceiling 56); min sugar 187 g/l (11.5% potential) white, '
                 '189 g/l (11.0%) red; max total alcohol after enrichment 14.0%; élevage until at least 15 June '
-                'following harvest (≤25 °C) and consumer release from 30 June (ageing before sale, not Keeps for).'
+                'following harvest (≤25 °C) and consumer release from 30 June (ageing before sale).'
             ),
             'src': srcs,
         },
@@ -31895,7 +31894,7 @@ def _fr_axd_1er(climat, local_name, extra_note):
             'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
         },
         'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
-        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (elevage/release dates are ageing before sale, not Keeps for).'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (elevage/release dates are ageing before sale).'},
         'food': {'na': f'Not available: the checked eAmbrosia Auxey-Duresses cahier names no specific dish pairings for {local_name}.'},
         'foods': ['poultry', 'meat', 'cheese'],
         'try': [
@@ -31931,7 +31930,7 @@ C['fr-pernand-vergelesses']['levels'] = {
         'consumer release 31 March), premier cru (8 official climats in cahier II: 3 white-only — Clos Berthet, '
         'Sous Frétille, Village de Pernand; 5 white/red — Creux de la Net, En Caradeux, Ile des Vergelesses, '
         'Les Fichots, Vergelesses; yield 55/48 hl/ha, ceiling 62/56; max total alcohol 14.0%; élevage until 15 June, '
-        'release 30 June — ageing before sale, not Keeps for), and red-only DGC « Côte de Beaune » (II.4/III, not '
+        'release 30 June — ageing before sale), and red-only DGC « Côte de Beaune » (II.4/III, not '
         'combinable with premier cru/climat; no separate atlas entry yet).'
     ),
     'src': [t13fr137.CDC_PVG, t13fr137.DEC_PVG_2011, t13fr137.EAMB_PVG_FICHE],
@@ -31955,7 +31954,7 @@ def _fr_pvg_1er(climat, local_name, white_only, extra_note):
             'parcel areas approved 5–6 September 2001; cahier décret n° 2011-1790 of 5 December 2011): '
             'white-only climat — base yield 55 hl/ha (ceiling 62), min sugar 187 g/l (11.5% potential), '
             'max total alcohol after enrichment 14.0%, élevage until at least 15 June following harvest (≤25 °C) '
-            'and consumer release from 30 June (ageing before sale, not Keeps for).'
+            'and consumer release from 30 June (ageing before sale).'
         )
         temp_txt = 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites.'
         glass_txt = 'General guidance: a stemmed glass that closes in at the top, with a narrower bowl for whites; fill it to about a third.'
@@ -31975,7 +31974,7 @@ def _fr_pvg_1er(climat, local_name, white_only, extra_note):
             'parcel areas approved 5–6 September 2001; cahier décret n° 2011-1790 of 5 December 2011): '
             'base yield 55 hl/ha white (ceiling 62), 48 hl/ha red (ceiling 56); min sugar 187 g/l (11.5% potential) '
             'white, 189 g/l (11.0%) red; max total alcohol after enrichment 14.0%; élevage until at least 15 June '
-            'following harvest (≤25 °C) and consumer release from 30 June (ageing before sale, not Keeps for).'
+            'following harvest (≤25 °C) and consumer release from 30 June (ageing before sale).'
         )
         temp_txt = 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.'
         glass_txt = 'General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.'
@@ -32016,7 +32015,7 @@ def _fr_pvg_1er(climat, local_name, white_only, extra_note):
             'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
         },
         'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
-        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (elevage/release dates are ageing before sale, not Keeps for).'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (elevage/release dates are ageing before sale).'},
         'food': {'na': f'Not available: the checked eAmbrosia Pernand-Vergelesses cahier names no specific dish pairings for {local_name}.'},
         'foods': foods,
         'try': [
@@ -32051,7 +32050,7 @@ C['fr-maranges']['levels'] = {
         '7 official climats in cahier II: Clos de la Boutière, Clos de la Fussière, La Fussière, Le Clos des Loyères, '
         'Le Clos des Rois, Le Croix Moines, Les Clos Roussots; yield 55/48 hl/ha, ceiling 62/56; max total alcohol '
         '14.0%), and red-only DGC « Côte de Beaune » (II.4/III, not combinable with premier cru/climat). Élevage '
-        'whites until 15 March (release 30 March), reds until 15 June (release 30 June) — ageing before sale, not Keeps for.'
+        'whites until 15 March (release 30 March), reds until 15 June (release 30 June) — ageing before sale.'
     ),
     'src': [t13fr138.CDC_MRG, t13fr138.BO_MRG_2011],
 }
@@ -32091,7 +32090,7 @@ def _fr_mrg_1er(climat, local_name, extra_note):
                 'approved 14–15 September 1988; cahier décret n° 2011-1703 of 30 November 2011): base yield 55 hl/ha white '
                 '(ceiling 62), 48 hl/ha red (ceiling 56); min sugar 187 g/l (11.5% potential) white, 189 g/l (11.0%) red; '
                 'max total alcohol after enrichment 14.0%; élevage whites until 15 March (release 30 March), reds until '
-                '15 June (release 30 June, ≤25 °C) — ageing before sale, not Keeps for.'
+                '15 June (release 30 June, ≤25 °C) — ageing before sale.'
             ),
             'src': srcs,
         },
@@ -32113,7 +32112,7 @@ def _fr_mrg_1er(climat, local_name, extra_note):
             'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
         },
         'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
-        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (cahier X ≥10 years is at premier cru level, not per climat; elevage/release dates are ageing before sale, not Keeps for).'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (cahier X ≥10 years is at premier cru level, not per climat; elevage/release dates are ageing before sale).'},
         'food': {'na': f'Not available: the checked eAmbrosia Maranges cahier names no specific dish pairings for {local_name}.'},
         'foods': ['meat', 'poultry', 'cheese'],
         'try': [
@@ -32158,7 +32157,7 @@ C['fr-languedoc']['levels'] = {
         'Saint-Saturnin red/rosé; La Méjanelle, Pézenas, Quatourze, Saint-Christol, Saint-Drézéry, '
         'Saint-Georges-d’Orques and Sommières red only). Former DGCs Grés de Montpellier (2024), '
         'La Clape, Pic Saint-Loup, Terrasses du Larzac and Montpeyroux (11 August 2026) are separate AOCs. '
-        'DGC red élevage/release dates (15 May–15 Nov / 1 June–1 Dec N+1) are ageing before sale, not Keeps for.'
+        'DGC red élevage/release dates (15 May–15 Nov / 1 June–1 Dec N+1) are ageing before sale.'
     ),
     'src': [t13fr139.CDC_LNG, t13fr139.BO_LNG_2026],
 }
@@ -32226,7 +32225,7 @@ def _fr_lng_dgc(item):
             'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
         },
         'decant': {'na': f'Not available: no checked source gives decanting advice for {local}.'},
-        'age': {'na': f'Not available: no checked source gives a specific year range for how long {local} keeps (elevage/release dates are ageing before sale, not Keeps for).'},
+        'age': {'na': f'Not available: no checked source gives a specific year range for how long {local} keeps (elevage/release dates are ageing before sale).'},
         'food': {'na': f'Not available: the checked BO Agri Languedoc cahier names no specific dish pairings for {local}.'},
         'foods': foods,
         'try': item['try'],
@@ -32246,7 +32245,10 @@ C['fr-languedoc-pezenas'] = {
     'colour': 'Red',
     'grape': 'Grenache, Mourvèdre, Syrah',
     'say': [{'text': 'Languedoc Pézenas', 'na': 'The checked BO Agri Languedoc cahier gives no pronunciation guide for Languedoc Pézenas.', 'src': [t13fr139.CDC_LNG]}],
-    'taste': NA('Not available: the checked BO Agri Languedoc cahier excerpts do not list tasting descriptors for Pézenas.'),
+    'taste': {
+        'text': 'Purple colour with concentrated aromas recalling cinnamon and mineral notes, and smooth, melted tannins (cahier X).',
+        'src': [t13fr139.CDC_LNG],
+    },
     'style': {
         'text': (
             'Official DGC of AOC Languedoc (still red only; 11 August 2026 cahier II.2 & III). '
@@ -32256,8 +32258,9 @@ C['fr-languedoc-pezenas'] = {
     },
     'grapes': {
         'text': (
-            'Still red only (cahier III & V): Grenache N, Mourvèdre N and Syrah N principal; '
-            'Carignan N and Cinsaut N accessory.'
+            'Still red only (cahier III & V): Grenache N, Mourvèdre N and Syrah N principal; Carignan N and Cinsaut N '
+            'accessory. Planting rules (V.2): principal varieties ≥70%; each principal variety ≤75%; Mourvèdre + '
+            'Syrah ≥20%; Grenache ≥20% if Carignan is planted.'
         ),
         'src': [t13fr139.CDC_LNG, t13fr163.CDC_LNG_2024],
     },
@@ -32265,7 +32268,9 @@ C['fr-languedoc-pezenas'] = {
         'text': (
             'Languedoc Pézenas DGC within AOC Languedoc (Pézenas recognised 2006; parent AOC recognised '
             '24 December 1985 as Coteaux du Languedoc, renamed 30 April 2007; current cahier 11 August 2026, '
-            'BO Agri 20 August 2026, AGRT2607507A). Still red only (cahier III).'
+            'BO Agri 20 August 2026, AGRT2607507A). Still red only (cahier III). Ripeness: minimum sugar 207 g/l, '
+            'minimum natural alcohol 12.5% (VII.2); base yield 45 hl/ha, ceiling 54 hl/ha (VIII.1). Élevage until '
+            '15 August N+1, consumer release from 1 September N+1 (IX.2 & IX.5) — ageing before sale.'
         ),
         'src': [t13fr139.CDC_LNG, t13fr163.CDC_LNG_2024, t13fr139.BO_LNG_2026],
     },
@@ -32305,7 +32310,10 @@ C['fr-languedoc-sommieres'] = {
     'colour': 'Red',
     'grape': 'Grenache, Mourvèdre, Syrah',
     'say': [{'text': 'Languedoc Sommières', 'na': 'The checked BO Agri Languedoc cahier gives no pronunciation guide for Languedoc Sommières.', 'src': [t13fr139.CDC_LNG]}],
-    'taste': NA('Not available: the checked BO Agri Languedoc cahier excerpts do not list tasting descriptors for Sommières.'),
+    'taste': {
+        'text': 'Deep dark-red colour with complex aromas often combining ripe fruit and spice, and a firm structure requiring more than a year of élevage (cahier X).',
+        'src': [t13fr139.CDC_LNG],
+    },
     'style': {
         'text': (
             'Official DGC of AOC Languedoc (still red only; 11 August 2026 cahier II.2 & III). '
@@ -32325,7 +32333,9 @@ C['fr-languedoc-sommieres'] = {
         'text': (
             'Languedoc Sommières DGC within AOC Languedoc (Sommières recognised 2010; parent AOC recognised '
             '24 December 1985 as Coteaux du Languedoc, renamed 30 April 2007; current cahier 11 August 2026, '
-            'BO Agri 20 August 2026, AGRT2607507A). Minimum planting density 4,400 vines/ha, row spacing ≤2.25 m (VI.1a).'
+            'BO Agri 20 August 2026, AGRT2607507A). Minimum planting density 4,400 vines/ha, row spacing ≤2.25 m (VI.1a); '
+            'minimum sugar 202 g/l, minimum natural alcohol 12.0% (VII.2); base yield 45 hl/ha, ceiling 54 hl/ha (VIII.1). '
+            'Élevage until 15 November N+1, consumer release from 1 December N+1 (IX.2 & IX.5) — ageing before sale.'
         ),
         'src': [t13fr139.CDC_LNG, t13fr163.CDC_LNG_2024, t13fr139.BO_LNG_2026],
     },
@@ -32366,7 +32376,10 @@ C['fr-montpeyroux'] = {
     'colour': 'Red',
     'grape': 'Grenache, Mourvèdre, Syrah',
     'say': [{'text': 'Montpeyroux', 'na': 'The checked BO Agri Montpeyroux cahier gives no pronunciation guide for Montpeyroux.', 'src': [t13fr163.CDC_MTP]}],
-    'taste': NA('Not available: the checked BO Agri Montpeyroux cahier excerpt covers terroir and production rules without sensory descriptors.'),
+    'taste': {
+        'text': 'Deep purple in youth with complex aromas of garrigue, ripe fruit, liquorice (zan), pepper and dried flowers; firm structure with fine tannins, roundness and marked freshness (cahier X.2).',
+        'src': [t13fr163.CDC_MTP],
+    },
     'style': {
         'text': (
             'Standalone still red AOC (homologated 11 August 2026, BO Agri 20 August 2026, AGRT2607509A; formerly a '
@@ -32390,7 +32403,7 @@ C['fr-montpeyroux'] = {
             'BO Agri 20 August 2026, AGRT2607509A; formerly a Languedoc DGC). Still red only. Minimum planting density '
             '4,400 vines/ha (planted from 10 November 2011; row spacing ≤2.25 m); sugar ≥204 g/l, minimum natural '
             'alcohol 12.5% (VII.2); base yield 42 hl/ha, ceiling 45 hl/ha from 6th leaf (VIII.1). Élevage until '
-            '15 October N+1, consumer release from 1 November N+1 (IX.2b & IX.5a) — ageing before sale, not Keeps for.'
+            '15 October N+1, consumer release from 1 November N+1 (IX.2b & IX.5a) — ageing before sale.'
         ),
         'src': [t13fr163.CDC_MTP, t13fr139.BO_LNG_2026],
     },
@@ -32447,7 +32460,7 @@ C['fr-blagny']['levels'] = {
         '7 official climats in cahier II: Hameau de Blagny, La Garenne ou sur la Garenne, La Jeunellotte, '
         'La Pièce sous le Bois, Sous Blagny, Sous le Dos d’Ane, Sous le Puits — each with a white-only Meursault '
         'or Puligny-Montrachet counterpart on the same parcels), and labelling DGC « Côte de Beaune » (II.4/XII.2d). '
-        'Élevage until at least 15 June following harvest and consumer release from 30 June (ageing before sale, not Keeps for).'
+        'Élevage until at least 15 June following harvest and consumer release from 30 June (ageing before sale).'
     ),
     'src': [t13fr140.CDC_BLG, t13fr140.ARR_BLG_2026, t13fr140.EURL_BLG_AM01],
 }
@@ -32488,7 +32501,7 @@ def _fr_blg_1er(rid, climat, local_name, counterpart_id, counterpart_label, comm
                 'area approved 14–15 March 1979; cahier arrêté 8 June 2026, EU AM01 13 July 2026): base yield 48 hl/ha '
                 '(ceiling 56); min sugar 189 g/l (11.0% potential); max total alcohol after enrichment 14.0%; finished '
                 'wine ≤2 g/l fermentable sugar and ≤0.4 g/l malic acid; élevage until at least 15 June following harvest '
-                '(≤25 °C) and consumer release from 30 June (ageing before sale, not Keeps for).'
+                '(≤25 °C) and consumer release from 30 June (ageing before sale).'
             ),
             'src': srcs,
         },
@@ -32507,7 +32520,7 @@ def _fr_blg_1er(rid, climat, local_name, counterpart_id, counterpart_label, comm
             'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
         },
         'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
-        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (elevage/release dates are ageing before sale, not Keeps for).'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (elevage/release dates are ageing before sale).'},
         'food': {'na': f'Not available: the checked BO Agri Blagny cahier names no specific dish pairings for {local_name}.'},
         'foods': ['poultry', 'meat', 'cheese'],
         'try': [
@@ -32536,7 +32549,7 @@ C['fr-chablis-grand-cru']['levels'] = {
         'Chablis grand cru AOC (recognised 13 January 1938; parcel areas approved 30 November 2023; '
         'cahier arrêté 24 October 2024, JORF 9 November 2024, EU PDO-FR-A0505): still dry white only — '
         'single tier (yield 54 hl/ha, ceiling 64; min sugar 178 g/l / 11.0% potential; max total alcohol 13.5%; '
-        'élevage until 15 March following harvest, consumer release 31 March — ageing before sale, not Keeps for). '
+        'élevage until 15 March following harvest, consumer release 31 March — ageing before sale). '
         'May be followed by one of 7 official climats from that climat’s particular parcel area only (II/IV.2b): '
         'Blanchot, Bougros, Grenouilles, Les Clos, Preuses, Valmur, Vaudésir.'
     ),
@@ -32575,7 +32588,7 @@ def _fr_cgc_climat(rid, climat, local_name, extra_note, _aliases):
                 'cahier arrêté 24 October 2024, JORF 9 November 2024): base yield 54 hl/ha (ceiling 64); min sugar '
                 '178 g/l (11.0% potential); max total alcohol after enrichment 13.5%; finished wine ≤3 g/l fermentable '
                 'sugar (≤4 g/l if total acidity ≥55.10 meq/l); élevage until at least 15 March following harvest (≤25 °C) '
-                'and consumer release from 31 March (ageing before sale, not Keeps for).'
+                'and consumer release from 31 March (ageing before sale).'
             ),
             'src': srcs,
         },
@@ -32594,7 +32607,7 @@ def _fr_cgc_climat(rid, climat, local_name, extra_note, _aliases):
             'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
         },
         'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
-        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (cahier X mentions fullness at around 10 years at AOC level, not per climat; elevage/release dates are ageing before sale, not Keeps for).'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (cahier X mentions fullness at around 10 years at AOC level, not per climat; elevage/release dates are ageing before sale).'},
         'food': {'na': f'Not available: the checked Chablis grand cru cahier names no specific dish pairings for {local_name}.'},
         'foods': ['seafood', 'poultry', 'cheese'],
         'try': [
@@ -32620,7 +32633,7 @@ C['fr-coteaux-du-layon']['levels'] = {
     'text': (
         'AOC Coteaux du Layon (recognised 18 February 1950; cahier arrêté 5 December 2025, JORF 17 December 2025): '
         'base AOC (yield 35 hl/ha, ceiling 40; ≥238 g/l must sugar / 14.0% natural; ≥34 g/l fermentable sugar; '
-        'élevage to 15 January, consumer release 1 February — ageing before sale, not Keeps for), 6 commune-of-origin '
+        'élevage to 15 January, consumer release 1 February — ageing before sale), 6 commune-of-origin '
         'names (Beaulieu-sur-Layon / Beaulieu, Faye-d’Anjou / Faye, Rablay-sur-Layon / Rablay, Rochefort-sur-Loire / '
         'Rochefort, Saint-Aubin-de-Luigné / Saint-Aubin, Saint-Lambert-du-Lattay / Saint-Lambert), 1 premier cru DGC '
         '(Coteaux du Layon premier cru Chaume in Rochefort-sur-Loire), Sélection de grains nobles (≥323 g/l must '
@@ -32661,7 +32674,7 @@ def _fr_cdl_child(rid, kind, long_name, short_name, local_name, commune_desc, x2
             'prohibited; must sugar ≥272 g/l (≥16.5% natural alcohol; acquired ≥11.0% where natural <18%); fermentable '
             'sugar ≥80 g/l, volatile acidity ≤25 meq/l; all enrichment and <-5 °C thermal treatment prohibited '
             '(IX.1b–c); élevage until at least 1 July following harvest and consumer release from 1 September '
-            '(ageing before sale, not Keeps for). SGN + Chaume is not stated in II.4.'
+            '(ageing before sale). SGN + Chaume is not stated in II.4.'
         )
         tries = [
             {'id': 'fr-coteaux-du-layon', 'why': 'Parent AOC across 13 Maine-et-Loire communes'},
@@ -32684,7 +32697,7 @@ def _fr_cdl_child(rid, kind, long_name, short_name, local_name, commune_desc, x2
             'prohibited; must sugar ≥255 g/l (≥15.0% natural alcohol; acquired ≥11.0% where natural <18%); fermentable '
             'sugar ≥51 g/l, volatile acidity ≤25 meq/l; enrichment capped at 15% total (dry sugaring/RCM) or 18% total '
             '(partial must concentration ≤10% vol); élevage until at least 15 February following harvest and consumer '
-            'release from 1 March (ageing before sale, not Keeps for); SGN available (≥323 g/l, 19.0% natural; '
+            'release from 1 March (ageing before sale); SGN available (≥323 g/l, 19.0% natural; '
             'élevage to 1 June N+2, release 15 June N+2).'
         )
         if 'faye' in rid:
@@ -32732,7 +32745,7 @@ def _fr_cdl_child(rid, kind, long_name, short_name, local_name, commune_desc, x2
             'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
         },
         'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
-        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (elevage and release dates in cahier IX.2/IX.5 are ageing before sale, not Keeps for).'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (elevage and release dates in cahier IX.2/IX.5 are ageing before sale).'},
         'food': {'na': f'Not available: the checked Coteaux du Layon cahier names no specific dish pairings for {local_name}.'},
         'foods': ['seafood', 'cheese', 'dessert'],
         'try': tries,
@@ -32776,7 +32789,7 @@ C['fr-fixin']['levels'] = {
         '(ceiling 64), red 50 (ceiling 58); premier cru white 55 (ceiling 62), red 48 (ceiling 56). Must sugar: '
         'village white 178 g/l (11.0%), red 180 (10.5%); premier cru white 187 (11.5%), red 189 (11.0%). Enrichment '
         'cap 13.5% village / 14.0% premier cru. Élevage until at least 15 June and consumer release from 30 June '
-        'following harvest (ageing before sale, not Keeps for).'
+        'following harvest (ageing before sale).'
     ),
     'src': [t13fr143.CDC_FIXIN, t13fr143.ARR_FIXIN_2024],
 }
@@ -32822,8 +32835,7 @@ def _fr_fixin_climat(rid, climat, local_name, hist_extra, style_extra, _bare_ok,
                 '(ceiling 62), red 48 (ceiling 56); density ≥9,000 vines/ha, irrigation prohibited; must sugar white '
                 '187 g/l (11.5% natural), red 189 g/l (11.0% natural); max total alcohol after enrichment 14.0%; '
                 'finished sugar red ≤2 g/l, white ≤3 g/l (≤4 g/l if total acidity ≥55.10 meq/l); élevage until at '
-                'least 15 June (≤25 °C) and consumer release from 30 June following harvest (ageing before sale, '
-                'not Keeps for).'
+                'least 15 June (≤25 °C) and consumer release from 30 June following harvest (ageing before sale).'
             ),
             'src': srcs,
         },
@@ -32845,7 +32857,7 @@ def _fr_fixin_climat(rid, climat, local_name, hist_extra, style_extra, _bare_ok,
             'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
         },
         'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
-        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (cahier X describes Fixin reds as vins de garde at parent level, not per climat; elevage/release dates are ageing before sale, not Keeps for).'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (cahier X describes Fixin reds as vins de garde at parent level, not per climat; elevage/release dates are ageing before sale).'},
         'food': {'na': f'Not available: the checked Fixin cahier names no specific dish pairings for {local_name}.'},
         'foods': ['meat', 'poultry', 'cheese'],
         'try': [
@@ -32892,7 +32904,7 @@ C['fr-vougeot']['levels'] = {
         'Yields: village white 57 hl/ha (ceiling 64), red 50 (ceiling 58); premier cru white 55 (ceiling 62), red '
         '48 (ceiling 56). Must sugar: village white 178 g/l (11.0%), red 180 (10.5%); premier cru white 187 (11.5%), '
         'red 189 (11.0%). Enrichment cap 13.5% village / 14.0% premier cru. Élevage until at least 15 June (≤25 °C) '
-        'and consumer release from 30 June following harvest (ageing before sale, not Keeps for). Clos de Vougeot '
+        'and consumer release from 30 June following harvest (ageing before sale). Clos de Vougeot '
         'is a separate red-only Grand Cru AOC.'
     ),
     'src': [t13fr144.CDC_VOUGEOT, t13fr144.DEC_VOUGEOT_2011],
@@ -32945,7 +32957,7 @@ def _fr_vougeot_climat(rid, climat, local_name, hist_extra, style_extra, _bare_o
                 '(ceiling 56); density ≥9,000 vines/ha, irrigation prohibited; must sugar white 187 g/l (11.5% '
                 'natural), red 189 g/l (11.0% natural); max total alcohol after enrichment 14.0%; finished sugar '
                 'red ≤2 g/l, white ≤3 g/l (≤4 g/l if total acidity ≥55.10 meq/l); élevage until at least 15 June '
-                '(≤25 °C) and consumer release from 30 June following harvest (ageing before sale, not Keeps for).'
+                '(≤25 °C) and consumer release from 30 June following harvest (ageing before sale).'
             ),
             'src': srcs,
         },
@@ -32964,7 +32976,7 @@ def _fr_vougeot_climat(rid, climat, local_name, hist_extra, style_extra, _bare_o
             'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
         },
         'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
-        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (elevage/release dates in cahier IX.1h/IX.4 are ageing before sale, not Keeps for).'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (elevage/release dates in cahier IX.1h/IX.4 are ageing before sale).'},
         'food': {'na': f'Not available: the checked Vougeot cahier names no specific dish pairings for {local_name}.'},
         'foods': ['poultry', 'meat', 'cheese'],
         'try': [
@@ -32999,7 +33011,7 @@ C['fr-corse']['levels'] = {
         '(yield white/rosé 55 hl/ha, red 45, ceiling 55) plus 5 official geographic denominations (DGCs, ceiling 50, '
         'not separate PDOs): Calvi and Coteaux du Cap Corse (45 hl/ha all colours), and Figari, Porto-Vecchio and '
         'Sartène (50 white/rosé, 45 red). All enrichment is prohibited; fermentable sugar ≤4 g/l (≤5 g/l if >14% '
-        'natural). Élevage/release dates (ageing before sale, not Keeps for): parent/Coteaux/Porto-Vecchio reds '
+        'natural). Élevage/release dates (ageing before sale): parent/Coteaux/Porto-Vecchio reds '
         '(and Calvi all colours) to 15 Dec / release 1 Jan; Sartène reds to 15 Feb / 1 Mar; Figari reds to 15 Mar / '
         '1 Apr. Patrimonio, Ajaccio and Muscat du Cap Corse are separate AOCs.'
     ),
@@ -33078,7 +33090,7 @@ def _fr_corse_dgc(rid, dgc, display_name, is_coteaux, communes_txt, parcel_dates
             'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
         },
         'decant': {'na': f'Not available: no checked source gives decanting advice for {display_name}.'},
-        'age': {'na': f'Not available: no checked source says how long {display_name} keeps (elevage/release dates in cahier IX.2/IX.5 are ageing before sale, not Keeps for).'},
+        'age': {'na': f'Not available: no checked source says how long {display_name} keeps (elevage/release dates in cahier IX.2/IX.5 are ageing before sale).'},
         'food': {'na': f'Not available: the checked Corse cahier names no specific dish pairings for {display_name}.'},
         'foods': ['seafood', 'poultry', 'meat', 'cheese'],
         'try': tries,
@@ -33144,7 +33156,7 @@ def _fr_touraine_dgc(rid, dgc, local_name, _yv, _yn, colour, grape_short, _gl, g
             'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
         },
         'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
-        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (elevage/release dates in cahier IX.2/IX.5 are ageing before sale, not Keeps for).'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (elevage/release dates in cahier IX.2/IX.5 are ageing before sale).'},
         'food': {'na': f'Not available: the checked Touraine cahier names no specific dish pairings for {local_name}.'},
         'foods': foods,
         'try': tries,
@@ -33273,7 +33285,7 @@ def _fr_pv_climat(rid, climat, local_name, _aliases):
                 'weeding banned; yield 58 hl/ha (ceiling 66), parcel load ≤9,500 kg/ha, density ≥8,000 vines/ha; '
                 'must sugar ≥195 g/l (≥12.0% natural), max total alcohol after enrichment 13.5%; wood pieces and '
                 'continuous presses prohibited; élevage until at least 1 July (≤25 °C) and consumer release from '
-                '15 July following harvest (ageing before sale, not Keeps for).'
+                '15 July following harvest (ageing before sale).'
             ),
             'src': srcs,
         },
@@ -33292,7 +33304,7 @@ def _fr_pv_climat(rid, climat, local_name, _aliases):
             'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
         },
         'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
-        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (1 July élevage / 15 July release in cahier IX.1f/IX.4 are ageing before sale, not Keeps for).'},
+        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (1 July élevage / 15 July release in cahier IX.1f/IX.4 are ageing before sale).'},
         'food': {'na': f'Not available: the checked Pouilly-Vinzelles cahier names no specific dish pairings for {local_name}.'},
         'foods': ['seafood', 'poultry', 'cheese'],
         'try': [
@@ -33729,7 +33741,7 @@ def _fr_cdp_dgc(rid, dgc, local_name, colour, _yr, _yr_note, _pids, grape_short,
             'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
         },
         'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
-        'age': {'na': f'Not available: the checked Côtes de Provence cahier gives no numbered keeping duration for {local_name} (red élevage until 15 August after harvest is a minimum before sale, not keeping years).'},
+        'age': {'na': f'Not available: the checked Côtes de Provence cahier gives no numbered keeping duration for {local_name} (red élevage until 15 August after harvest is a minimum before sale).'},
         'food': {'na': f'Not available: the checked Côtes de Provence cahier names no specific dish pairings for {local_name}.'},
         'foods': foods,
         'try': [
@@ -33780,7 +33792,7 @@ def _fr_bdx_hb():
                 '55 hl/ha (ceiling 60) vs plain Bordeaux white 67 (77); density ≥4,000 vines/ha from 1 August 2008 '
                 '(reducible to 3,300 with wider rows); max load 10,000 kg/ha (VI); ripeness 195 g/l / 11.5% '
                 'natural alcohol, acquired ≥11% (VII). Release per article D.645-17 with no cahier élevage date '
-                '(IX.5; not keeping years). Distinct rules from Entre-deux-Mers Haut-Benauge (separate appellation).'
+                '(IX.5). Distinct rules from Entre-deux-Mers Haut-Benauge (separate appellation).'
             ),
             'src': srcs,
         },
@@ -33803,7 +33815,7 @@ def _fr_bdx_hb():
             'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
         },
         'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
-        'age': {'na': f'Not available: the checked Bordeaux cahier gives no numbered keeping duration for {local_name} (D.645-17 release is not keeping years; parent dry-white 1–2 years is general parent character).'},
+        'age': {'na': f'Not available: the checked Bordeaux cahier gives no numbered keeping duration for {local_name} (D.645-17 is a release rule; parent dry-white 1–2 years is general parent character).'},
         'food': {'na': f'Not available: the checked Bordeaux cahier names no specific dish pairings for {local_name}.'},
         'foods': ['seafood', 'poultry', 'cheese'],
         'try': [
@@ -33854,7 +33866,7 @@ def _fr_edm_hb():
                 '2 September 2026, JORF 5 September 2026, BO Agri 10 September 2026): follows Entre-deux-Mers white '
                 'rules — yield 65 hl/ha (ceiling 75); density ≥4,500 vines/ha; max load 10,000 kg/ha (8,000 irrigated); '
                 'ripeness ≥170 g/l sugar / ≥10.5% natural alcohol (VII); made on lees until 15 November after harvest '
-                '(IX.2; minimum before sale, not keeping years), consumer release per D.645-17 (IX.5). Distinct rules '
+                '(IX.2; minimum before sale), consumer release per D.645-17 (IX.5). Distinct rules '
                 'from Bordeaux Haut-Benauge (separate appellation).'
             ),
             'src': srcs,
@@ -33877,7 +33889,7 @@ def _fr_edm_hb():
             'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
         },
         'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
-        'age': {'na': f'Not available: the checked Entre-deux-Mers cahier gives no numbered keeping duration for {local_name} (lees until 15 November and D.645-17 release are ageing before sale, not keeping years).'},
+        'age': {'na': f'Not available: the checked Entre-deux-Mers cahier gives no numbered keeping duration for {local_name} (lees until 15 November and D.645-17 release are ageing before sale).'},
         'food': {'na': f'Not available: the checked Entre-deux-Mers cahier names no specific dish pairings for {local_name}.'},
         'foods': ['seafood', 'poultry', 'cheese'],
         'try': [
@@ -33940,7 +33952,7 @@ def _fr_arbois_pupillin():
                 'parent still rules apply: yield 60 hl/ha white (ceiling 78), 55 red/rosé (ceiling 66); density '
                 '≥5,000 vines/ha except terraces; max load 11,000 kg/ha (VI.1); ripeness white 161 g/l (10.5% natural), '
                 'black 153 g/l (10.0% natural) (VII.2). No general minimum élevage date for still Arbois/Pupillin; '
-                'release per article D.645-17 (not keeping years).'
+                'release per article D.645-17.'
             ),
             'src': srcs,
         },
@@ -33963,7 +33975,7 @@ def _fr_arbois_pupillin():
             'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
         },
         'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
-        'age': {'na': f'Not available: the checked Arbois cahier gives no numbered keeping duration for {local_name} (cahier X mentions 50–100 years for vin jaune only, not still Pupillin; D.645-17 release is not keeping years).'},
+        'age': {'na': f'Not available: the checked Arbois cahier gives no numbered keeping duration for {local_name} (cahier X mentions 50–100 years for vin jaune only, not still Pupillin; D.645-17 is a release rule).'},
         'food': {'na': f'Not available: the checked Arbois cahier names no specific dish pairings for {local_name}.'},
         'foods': ['poultry', 'cheese', 'meat', 'seafood'],
         'try': [
