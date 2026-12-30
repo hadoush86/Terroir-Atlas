@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['30 December 2026', '10.371', ['Added Côtes du Rhône Villages Visan (still white, red and rosé wines from Visan in the Vaucluse, from the official Côtes du Rhône Villages cahier des charges; placed with a marker pin where no parcel boundary is published). All 21 official Côtes du Rhône Villages named areas now have individual pages (1,781 curated total).']],
   ['30 December 2026', '10.370', ['Group 161 created the remaining 15 official Chablis premier cru climats (Côte des Prés-Girots, Morein, Chapelot, Côte de Bréchain, Pied d’Aloup, Butteaux, Forêts, Beugnons, Chatains, Les Épinottes, Les Lys, Mélinots, Roncières, Sécher, Vaux Ragons; 100% Chardonnay, dry white only, arrêté 10 Sept 2025; marker pins labelled as markers where no parcel boundary is available; all 40 official Chablis premier cru climats now have individual pages) (1,780 curated total).']],
   ['30 December 2026', '10.369', ['More of the atlas builders’ own notes are gone, from 107 French pages: lines such as “do not merge”, “9/9 mapped” or a page code in brackets. The wine facts in the same sentences stay. No fact was added or changed.']],
   ['30 December 2026', '10.368', ['The atlas builders’ own working notes are gone from 52 area pages, 49 of them French, such as 15 Chablis premier cru pages, Languedoc, Bordeaux and Provence. Where such a note stood in for a missing fact, the page now says plainly that it is not available. No fact was added or changed.']],
