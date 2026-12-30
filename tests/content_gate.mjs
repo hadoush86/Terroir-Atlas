@@ -1395,6 +1395,7 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
     for (const k of ['area', 'grapes', 'levels', 'foods']) {
       if (!(k in c)) { hits.push(`r2-parity:${id}: missing required key "${k}"`); parityMiss++; }
     }
+    if (c.foods?.length && (!c.food || c.food.na)) hits.push(`food-tags:${id}: in the food filter while its own food line names no dish`);
     for (const [k, v] of Object.entries(c)) {
       if (k === 'id' || k === 'kind' || k === 'checked') continue;
       const t = typeof v === 'string' ? v : (v && typeof v.text === 'string' ? v.text : '');
