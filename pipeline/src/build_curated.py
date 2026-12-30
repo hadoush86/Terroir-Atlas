@@ -33530,6 +33530,38 @@ C[t13fr168.RID] = _fr_cdb_dgc(
     t13fr168.ALIASES,
 )
 
+import t13_fr65_g169 as t13fr169
+C[t13fr169.RID] = {
+    'wine': f'{t13fr169.LOCAL_NAME} (still red — Saumur DGC)',
+    'colour': 'Red',
+    'grape': t13fr169.GRAPE_SHORT,
+    'taste': {'text': t13fr169.TASTE_TXT, 'src': t13fr169.SRCS},
+    'style': {'text': t13fr169.STYLE_TXT, 'src': t13fr169.SRCS},
+    'levels': {'text': t13fr169.LEVELS_TXT, 'src': t13fr169.SRCS},
+    'grapes': {'text': t13fr169.GRAPES_TXT, 'src': t13fr169.SRCS},
+    'area': {'text': t13fr169.COMMUNES_TXT, 'src': [t13fr169.CDC_SAUMUR]},
+    'temp': {
+        'text': 'General guide: 16–17 °C for reds.',
+        'general': True,
+        'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+    },
+    'glass': {
+        'text': 'General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds; fill it to about a third.',
+        'general': True,
+        'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+    },
+    'decant': {'na': f'Not available: no checked source gives decanting advice for {t13fr169.LOCAL_NAME}.'},
+    'age': t13fr169.AGE_DICT,
+    'food': {'na': f'Not available: the checked Saumur cahier names no specific dish pairings for {t13fr169.LOCAL_NAME}.'},
+    'foods': [],
+    'try': [
+        {'id': 'fr-saumur', 'why': 'Parent Loire AOC covering still white, red, rosé and sparkling wines'},
+        {'id': 'fr-saumur-champigny', 'why': 'Neighbouring Cabernet Franc red appellation on Saumur tuffeau'},
+        {'id': 'fr-anjou', 'why': 'Wider Anjou-Saumur Loire Valley appellation'},
+    ],
+    'producers': NO_TIERS8(t13fr169.LOCAL_NAME),
+}
+
 
 import t13_fr48_g152 as t13fr152
 
