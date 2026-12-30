@@ -215,7 +215,7 @@ async function countryGuideData(iso, c, list) {
     <ul class="typical">${grapeRows(g.grapes.slice(0, 3), g.grapes[0].pct)}</ul>${srcList([cg.source])}` : '';
   const expGrapes = g?.grapes?.length ? `<p class="typ-label"><span class="typ">Typical, not a rule</span> The most planted wine grapes, ${g.year} survey: share of ${fmt(g.total_ha)} ha of surveyed main varieties</p>
     <ul class="typical">${grapeRows(g.grapes, g.grapes[0].pct)}</ul><p class="note">Each bar is drawn against the most planted grape.</p>${srcList([cg.source])}`
-    : `<p class="note na">Not available: the national planting statistics loaded so far (Eurostat's vineyard survey) cover EU countries only.${['US', 'AR'].includes(iso) ? ' Region pages show what is planted under Grapes and planting, from official state or national statistics.' : ''}</p>`;
+    : `<p class="note na">Not available: the national planting statistics loaded so far (Eurostat's vineyard survey) cover EU countries only.${['US', 'AR'].includes(iso) ? ' Some region pages show what is planted under Grapes and planting, from official state or national statistics.' : ''}</p>`;
   const lv = new Map(); for (const r of list) lv.set(r.lvl, (lv.get(r.lvl) || 0) + 1);
   const inEU = EU_MEMBERS.has(iso);
   const lvDL = lv.size ? `<dl>${[...lv].sort((a, b) => b[1] - a[1]).map(([l, n]) => {
@@ -1049,7 +1049,7 @@ async function plantedBody(id) {
       : (areaLabel ? esc(areaLabel) : 'Named as the main grape by the region’s wine body');
     return `<li>${regionButton(by.get(rid))}<span class="src">${note}</span></li>`;
   };
-  return `<p class="typ-label"><span class="typ">Typical, not a rule</span> ${rows.length} area${rows.length === 1 ? '' : 's'} in official vineyard statistics and wine-body reports (official DO/ICEX reports, USDA NASS for California, INV for Argentina) and regions with typical guidance. County- or department-level figures cover the entire administrative area, so sub-areas inside it share that figure. Other countries’ planting figures are not in the atlas.</p>
+  return `<p class="typ-label"><span class="typ">Typical, not a rule</span> ${rows.length} area${rows.length === 1 ? '' : 's'} in official vineyard statistics and wine-body reports (official DO/ICEX reports, USDA NASS for California, INV for Argentina) and regions with typical guidance. County- or department-level figures cover the entire administrative area, so sub-areas inside it share that figure. Other countries’ planting figures are not in the atlas, and American areas (AVAs) whose pages state origin only are left out.</p>
     <ul class="list">${head.map(li).join('')}</ul>${rest.length ? `<details class="fold"><summary>Show all ${rows.length}</summary><ul class="list">${rest.map(li).join('')}</ul></details>` : ''}`;
 }
 const ORIGIN_ISO_ALIAS = {
@@ -1198,7 +1198,7 @@ export async function grapeSheet(id) {
     sec('Serving', expServingHTML || '<p class="note na">Not available: no variety-specific serving guide from an official wine body has been added yet; the region pages where this grape is grown may have one.</p>'),
     sec('Food pairings', expFoodHTML || '<p class="note na">Not available: no food pairing guide from an official wine body has been added for this variety yet.</p>'),
     sec('Story and history', expStory),
-    sec('Where it is planted', plantedHTML || '<p class="note na">Not available: this variety does not appear in the vineyard planting statistics loaded so far (USDA NASS California, INV Argentina) or in curated main-grape guidance.</p>'),
+    sec('Where it is planted', plantedHTML || '<p class="note na">Not available: no area listed here has an official planting figure for this variety, and no area’s main-grape guidance names it.</p>'),
     sec('If you like this', (tryHTML + famHTML) || '<p class="note na">Not available: no grape family group or curated regional suggestions are recorded for this variety.</p>'),
     sec(`Synonyms (${syn.length})`, synHTML),
     sec(`Where the rules allow it (${g.regions.length} appellation${g.regions.length === 1 ? '' : 's'})`, legalHTML),
@@ -1256,7 +1256,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-358';
+export const APP_VERSION = 'ta-v10-359';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

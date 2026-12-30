@@ -3,14 +3,20 @@
 {grape_id: [[region_id, percent_of_planted_area], ...]} from data/typical/*.json (official planting statistics:
 USDA NASS, INV Argentina), plus the curated regions' named main grape. Shown apart from, and labelled differently to,
 the legal "permitted by the rules" list, so New World areas without grape rules are not silently left out.
+The county and state figures of the 235 American areas whose pages state origin only are left out (owner decision, 30 December
+2026; ids in pipeline/config/us_origin_only.json). Hudson River Region stays under Seyval Blanc: a wine body names it, with no figure.
 Run: python3 pipeline/src/build_planted.py
 """
 import json, pathlib, collections
+
+import us_origin
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 out = collections.defaultdict(list)
 for f in sorted((ROOT / 'data/typical').glob('*.json')):
     d = json.loads(f.read_text())
+    if d['id'] in us_origin.IDS:
+        continue
     for g in d['grapes']:
         if g.get('id') and g['pct'] >= 1:
             out[g['id']].append([d['id'], round(g['pct'], 1), d.get('area', {}).get('label')])

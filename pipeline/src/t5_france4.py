@@ -100,7 +100,7 @@ FRANCE4 = {
         'year': None,  # keep existing eAmbrosia 1936 record
         'search': ['bergerac rouge', 'bergerac sec', 'bergerac blanc'],
     },
-    'fr-entre-deux-mers': {
+    'fr-entre-deux-mers': {   # history and year are set again, with the red wine, by t14_fr_entre_deux_mers.py
         'history': ('Named for the land between the tidal Garonne and Dordogne rivers, Entre-deux-Mers was recognised as a dry white Bordeaux AOC by decree on 31 July 1937, built on Sauvignon Blanc, Sémillon and Muscadelle.',
                     [(1937, 'Entre-deux-Mers recognised as an AOC (31 July)')],
                     [INAO_EDM, INAO_EDMR]),

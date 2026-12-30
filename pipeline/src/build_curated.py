@@ -3252,7 +3252,7 @@ C['fr-picpoul-de-pinet'] = {
     'age': {'text': 'Drink it young, within about two years. “Patience” wines can keep longer.', 'src': [s6.PI_MG, s6.PI_DC]},
     'food': {'text': 'Oysters above all. Also mussels, squid, sushi and salads.', 'src': [s6.PI_DC, s6.PI_MG]},
     'foods': ['seafood', 'veg'],
-    'try': [{'id': 'fr-muscadet-sevre-et-maine', 'why': 'The other classic French white for oysters'}, {'id': 'fr-entre-deux-mers', 'why': 'A fresh, dry white from Bordeaux'}, {'id': 'fr-languedoc', 'why': 'The wide area around it, with many styles'}],
+    'try': [{'id': 'fr-muscadet-sevre-et-maine', 'why': 'The other classic French white for oysters'}, {'id': 'fr-entre-deux-mers', 'why': 'Fresh, dry whites from Bordeaux'}, {'id': 'fr-languedoc', 'why': 'The wide area around it, with many styles'}],
     'producers': NO_TIERS8('Picpoul de Pinet'),
 }
 C['fr-minervois'] = {
@@ -6597,17 +6597,19 @@ C['fr-bergerac'] = {
     'try': [{'id': 'fr-monbazillac', 'why': 'Botrytised sweet white enclave on Bergerac’s left bank'}, {'id': 'fr-bordeaux', 'why': 'Immediate western neighbour sharing the same grape family'}, {'id': 'fr-cahors', 'why': 'Inland South-West neighbour focused on Malbec'}],
     'producers': NO_TIERS8('Bergerac'),
 }
+import t14_fr_entre_deux_mers as edm14   # the rule book in force, with the dry red (30 Dec 2026)
+
 C['fr-entre-deux-mers'] = {
-    'checked': '2026-12-26', 'wine': 'Entre-deux-Mers (dry white)', 'colour': 'Dry white', 'grape': 'Sauvignon Blanc, Sémillon, Muscadelle',
+    'checked': '2026-12-30', 'wine': 'Entre-deux-Mers (dry white and dry red)', 'colour': 'White and red', 'grape': 'Sauvignon Blanc, Sémillon, Merlot',
     'say': [{'text': 'Entre-deux-Mers', 'na': 'The checked dictionary pages show no full pronunciation for this hyphenated name.', 'src': [t5fr4.INAO_EDM]}],
-    'taste': NA('Not available: the checked INAO Entre-deux-Mers summary confirms dry white style without listing specific aroma descriptors.'),
-    'style': {'text': 'Historic Bordeaux dry white appellation defined since 1937 for crisp, aromatic still dry whites.', 'src': [t5fr4.INAO_EDM, t5fr4.INAO_EDMR]},
-    'grapes': {'text': 'Sauvignon Blanc, Sauvignon Gris, Sémillon and Muscadelle lead the blend, with Colombard, Ugni Blanc, Mauzac and Merlot Blanc also permitted.', 'src': [t5fr4.INAO_EDM]},
-    'levels': {'text': 'AOC Entre-deux-Mers (decree of 31 July 1937); the sub-designation Entre-deux-Mers-Haut-Benauge was recognised on the same date.', 'src': [t5fr4.INAO_EDM, t5fr4.INAO_EDMR]},
+    'taste': {'text': 'White: white flowers such as acacia, citrus and exotic fruit; lively at first, then full and round. Red: red fruit when young, undergrowth with age; fresh, structured and supple.', 'src': [edm14.CDC]},
+    'style': {'text': 'A Bordeaux name long kept for dry whites. Dry reds have carried it too since August 2023.', 'src': [edm14.CDC, edm14.CDC23]},
+    'grapes': {'text': 'Whites: Sauvignon Blanc, Sauvignon Gris, Sémillon and Muscadelle, with a little Colombard and Ugni Blanc. Reds: mainly Merlot, Cabernet Sauvignon and Cabernet Franc, with Malbec, Petit Verdot and Carmenère also allowed.', 'src': [edm14.CDC]},
+    'levels': {'text': 'AOC Entre-deux-Mers (decree of 31 July 1937) for dry whites and, since the order of 16 August 2023, dry reds. The rule book in force is of 2 September 2026. Whites from eight villages may add the name Haut-Benauge.', 'src': [edm14.CDC, edm14.CDC23]},
     'area': {'text': 'The rolling hills between the tidal Garonne and Dordogne rivers in central Gironde, east and southeast of Bordeaux.', 'src': [t5fr4.INAO_EDM]},
-    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Entre-deux-Mers'), 'age': NO_AGE9('Entre-deux-Mers'),
-    'food': NA('Not available: the checked INAO Entre-deux-Mers summary names no specific dish pairings.'), 'foods': [],
-    'try': [{'id': 'fr-graves', 'why': 'Left-bank Bordeaux white and red neighbour across the Garonne'}, {'id': 'fr-pessac-leognan', 'why': 'Age-worthy dry Sauvignon-Sémillon whites on gravel'}, {'id': 'fr-bergerac', 'why': 'Upstream Dordogne neighbour sharing the same white grapes'}],
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Entre-deux-Mers'), 'age': NO_AGE9('Entre-deux-Mers'),
+    'food': NA('Not available: the checked rule book and INAO summary name no dishes.'), 'foods': [],
+    'try': [{'id': 'fr-graves', 'why': 'Left-bank Bordeaux white and red neighbour across the Garonne'}, {'id': 'fr-pessac-leognan', 'why': 'Age-worthy dry Sauvignon-Sémillon whites on gravel'}, {'id': 'fr-bergerac', 'why': 'Upstream Dordogne neighbour sharing the same grapes'}],
     'producers': NO_TIERS8('Entre-deux-Mers'),
 }
 C['fr-ajaccio'] = {
@@ -12460,7 +12462,7 @@ C['fr-cotes-de-blaye'] = {
     'area': {'text': 'Clay-limestone slopes overlooking the Gironde estuary around Blaye, Gironde.', 'src': [t9g50.EU_CDBL]},
     'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Côtes de Blaye wines'), 'age': NO_AGE9('Côtes de Blaye'),
     'food': NA('Not available: the checked EU eAmbrosia Côtes de Blaye specification names no specific dish pairings.'), 'foods': ['seafood', 'veg', 'cheese'],
-    'try': [{'id': 'fr-blaye', 'why': 'Overlapping red-focused Blaye appellation'}, {'id': 'fr-bourg', 'why': 'Immediate southern Right Bank neighbour'}, {'id': 'fr-entre-deux-mers', 'why': 'Dry Bordeaux white benchmark'}],
+    'try': [{'id': 'fr-blaye', 'why': 'Overlapping red-focused Blaye appellation'}, {'id': 'fr-bourg', 'why': 'Immediate southern Right Bank neighbour'}, {'id': 'fr-entre-deux-mers', 'why': 'Known for dry Bordeaux whites, and now reds too'}],
     'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
 }
 C['fr-cotes-de-bordeaux-saint-macaire'] = {
@@ -12499,7 +12501,7 @@ C['fr-graves-de-vayres'] = {
     'area': {'text': 'Gravel terraces in Vayres and Arveyres on the northern edge of Entre-Deux-Mers, Gironde.', 'src': [t9g50.EU_GDV]},
     'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Graves de Vayres wines'), 'age': NO_AGE9('Graves de Vayres'),
     'food': NA('Not available: the checked EU eAmbrosia Graves de Vayres specification names no specific dish pairings.'), 'foods': ['meat', 'poultry', 'seafood'],
-    'try': [{'id': 'fr-entre-deux-mers', 'why': 'Surrounding dry-white appellation'}, {'id': 'fr-graves', 'why': 'Left Bank gravel-terrace namesake to the southwest'}, {'id': 'fr-bordeaux-superieur', 'why': 'Broader regional Bordeaux tier'}],
+    'try': [{'id': 'fr-entre-deux-mers', 'why': 'Surrounding appellation for dry whites and reds'}, {'id': 'fr-graves', 'why': 'Left Bank gravel-terrace namesake to the southwest'}, {'id': 'fr-bordeaux-superieur', 'why': 'Broader regional Bordeaux tier'}],
     'producers': {'tiers': [], 'note': 'Tiers not given: no official ranking exists, and no verified producer list is loaded yet.'},
 }
 C['fr-premieres-cotes-de-bordeaux'] = {
@@ -33584,7 +33586,7 @@ def _fr_bdx_hb():
         'foods': ['seafood', 'poultry', 'cheese'],
         'try': [
             {'id': 'fr-bordeaux', 'why': 'Parent Gironde appellation covering white, rosé, clairet and red'},
-            {'id': 'fr-entre-deux-mers', 'why': 'Neighbouring dry-white appellation sharing the Haut-Benauge name with different rules'},
+            {'id': 'fr-entre-deux-mers', 'why': 'Neighbouring appellation whose whites share the Haut-Benauge name, with different rules'},
         ],
         'producers': NO_TIERS8(local_name),
     }

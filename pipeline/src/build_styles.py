@@ -12,6 +12,7 @@ Typical (planted) colours from data/typical are kept apart and labelled.
 if __name__ == '__main__':  # before the imports: these need packages the check may not have
     from published import base_step
     base_step(__file__)
+import us_origin
 import glob, json, os, re
 from collections import defaultdict
 
@@ -100,6 +101,8 @@ def compute():
     typ = defaultdict(list)
     for f in glob.glob(os.path.join(ROOT, 'data', 'typical', '*.json')):
         t = json.load(open(f))
+        if t['id'] in us_origin.IDS:  # their pages state origin only (owner decision, 30 December 2026)
+            continue
         for c, pct in t['colours'].items():
             if pct >= 50 and c in ('red', 'white'):
                 typ[c].append(t['id'])
@@ -113,7 +116,7 @@ def compute():
         if key in typ:
             e['typical'] = sorted(set(typ[key]) & known)
             e['typical_what'] = ('Also, from planting statistics (typical, not a rule): areas where '
-                                 + ('red' if key == 'red' else 'white') + ' grapes are at least half of the wine-grape area.')
+                                 + ('red' if key == 'red' else 'white') + ' grapes are at least half of the wine-grape area. American areas whose pages state origin only are left out.')
         out['styles'].append(e)
     return out
 

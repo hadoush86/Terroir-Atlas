@@ -5,7 +5,8 @@ pages may not show one as an official fact. The ids and the corrected lines are 
 the older text stays in the build sources, so taking an id out of that file and rebuilding brings its old page back.
 
 guide(rid, c)          step of build_curated.py for the guide page
-no_planting_figures()  keeps county and state planting figures off these pages (owner decision, 29 December 2026)
+no_planting_figures()  keeps county and state planting figures off these pages (owner decision, 29 December 2026); build_planted.py and
+                       build_styles.py leave these areas out of the grape and style pages too (30 December 2026)
 history(rid, d)        used by the t13_us steps for the area's short history
 """
 import json, pathlib
@@ -51,7 +52,7 @@ def guide(rid, c):
 
 def no_planting_figures():
     """The app shows an area's planting figures only when its id is in this index. The figures themselves stay in
-    data/typical: they are the county's or state's own, and the grape pages and style lists still name them as such."""
+    data/typical: they are the county's or state's own, and taking an id out of the list brings them back everywhere."""
     p = ROOT / 'data/web/typical.json'
     p.write_text(json.dumps([i for i in json.loads(p.read_text('utf8')) if i not in IDS]), 'utf8')
 
