@@ -31648,7 +31648,7 @@ def _fr_chablis_1er(climat, local_name, role_note):
                 'homologated 10 September 2025, EU AM02 6 November 2025): base yield 58 hl/ha (ceiling 73); min '
                 'sugar 170 g/l (10.5% potential); max total alcohol after enrichment 13.5%; finished wine ≤3 g/l '
                 'fermentable sugar (≤4 g/l if total acidity ≥55.10 meq/l); no fixed cahier consumer-release date '
-                '(follows rural code art. D. 645-17). 25 of 40 official climats currently have individual atlas pages.'
+                '(follows rural code art. D. 645-17). All 40 official climats have individual pages in this atlas.'
             ),
             'src': srcs,
         },
@@ -33779,10 +33779,24 @@ for _rid, _climat, _local_name, _role_note in t13fr160.CLIMATS:
 C['fr-chablis']['levels'] = {
     'text': C['fr-chablis']['levels']['text'].replace(
         '10 of the 40 currently have individual pages in this atlas (30 have no page).',
-        '25 of the 40 currently have individual pages in this atlas (15 remain to be added).'
+        'All 40 official climats have individual pages in this atlas.'
     ),
     'src': C['fr-chablis']['levels']['src'],
 }
+
+import t13_fr57_g161 as t13fr161
+
+for _rid, _climat, _local_name, _role_note in t13fr161.CLIMATS:
+    _g = _fr_chablis_1er(_climat, _local_name, _role_note)
+    _g['area'] = {
+        'text': (
+            _g['area']['text']
+            + ' Map shows a marker pin at AOC Chablis centre (a marker, not the parcel boundary). The official '
+            'INAO parcel boundary of this climat is not available in this atlas.'
+        ),
+        'src': _g['area']['src'],
+    }
+    C[_rid] = _g
 
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
