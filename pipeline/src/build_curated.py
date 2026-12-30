@@ -32129,9 +32129,9 @@ C['fr-languedoc']['levels'] = {
     'text': (
         'Languedoc AOC (recognised 24 December 1985 as Coteaux du Languedoc; renamed 30 April 2007; '
         'current cahier 11 August 2026, BO Agri 20 August 2026): regional red/rosé/white (yields 50/54/60 hl/ha, '
-        'ceilings 60/60/70), primeur/nouveau (red/rosé), and 9 named DGCs — this atlas has pages for 7 (Cabrières and '
-        'Saint-Saturnin red/rosé; La Méjanelle, Quatourze, Saint-Christol, Saint-Drézéry, Saint-Georges-d’Orques '
-        'red only) plus Pézenas and Sommières (red only; no pages in this atlas). Former DGCs Grés de Montpellier (2024), '
+        'ceilings 60/60/70), primeur/nouveau (red/rosé), and 9 named DGCs, all 9 with individual pages in this atlas (Cabrières and '
+        'Saint-Saturnin red/rosé; La Méjanelle, Pézenas, Quatourze, Saint-Christol, Saint-Drézéry, '
+        'Saint-Georges-d’Orques and Sommières red only). Former DGCs Grés de Montpellier (2024), '
         'La Clape, Pic Saint-Loup, Terrasses du Larzac and Montpeyroux (11 August 2026) are separate AOCs. '
         'DGC red élevage/release dates (15 May–15 Nov / 1 June–1 Dec N+1) are ageing before sale, not Keeps for.'
     ),
@@ -32180,7 +32180,7 @@ def _fr_lng_dgc(item):
         },
         'levels': {
             'text': (
-                f"Languedoc DGC (11 August 2026 cahier, BO Agri 20 August 2026; this atlas has pages for 7 of the 9 official DGCs): "
+                f"Languedoc DGC (11 August 2026 cahier, BO Agri 20 August 2026; all 9 official DGCs have individual pages in this atlas): "
                 f"{item['ripeness']} {item['yields']} {item['elevage']} "
                 'Max total alcohol after enrichment is not stated in the 2026 cahier text read.'
             ),
@@ -32211,6 +32211,194 @@ def _fr_lng_dgc(item):
 
 for _item in t13fr139.DGCS:
     C[_item['id']] = _fr_lng_dgc(_item)
+
+# ---------------------------------------------------------------- Tier 13, France Creations — Group 163 (Pézenas, Sommières, Montpeyroux)
+import t13_fr59_g163 as t13fr163
+
+C['fr-languedoc-pezenas'] = {
+    'checked': '2026-12-30',
+    'wine': 'Languedoc Pézenas (Languedoc DGC Red)',
+    'colour': 'Red',
+    'grape': 'Grenache, Mourvèdre, Syrah',
+    'say': [{'text': 'Languedoc Pézenas', 'na': 'The checked BO Agri Languedoc cahier gives no pronunciation guide for Languedoc Pézenas.', 'src': [t13fr139.CDC_LNG]}],
+    'taste': NA('Not available: the checked BO Agri Languedoc cahier excerpts do not list tasting descriptors for Pézenas.'),
+    'style': {
+        'text': (
+            'Official DGC of AOC Languedoc (still red only; 11 August 2026 cahier II.2 & III). '
+            'Wood pieces and >40 °C thermal treatment prohibited for all Languedoc DGCs (IX.1d).'
+        ),
+        'src': [t13fr139.CDC_LNG, t13fr163.CDC_LNG_2024, t13fr139.BO_LNG_2026],
+    },
+    'grapes': {
+        'text': (
+            'Still red only (cahier III & V): Grenache N, Mourvèdre N and Syrah N principal; '
+            'Carignan N and Cinsaut N accessory.'
+        ),
+        'src': [t13fr139.CDC_LNG, t13fr163.CDC_LNG_2024],
+    },
+    'levels': {
+        'text': (
+            'Languedoc Pézenas DGC within AOC Languedoc (Pézenas recognised 2006; parent AOC recognised '
+            '24 December 1985 as Coteaux du Languedoc, renamed 30 April 2007; current cahier 11 August 2026, '
+            'BO Agri 20 August 2026, AGRT2607507A). Still red only (cahier III).'
+        ),
+        'src': [t13fr139.CDC_LNG, t13fr163.CDC_LNG_2024, t13fr139.BO_LNG_2026],
+    },
+    'area': {
+        'text': (
+            '15 communes in the Hérault department (cahier IV.1c): Adissan, Aspiran, Caux, Fontès, Fouzilhon, '
+            'Gabian, Lieuran-Cabrières, Montesquieu, Neffiès, Nizas, Paulhan, Péret, Pézenas, Roujan and Vailhan. '
+            'Placed with a marker pin at Pézenas (a marker, not the parcel boundary).'
+        ),
+        'src': [t13fr139.CDC_LNG, t13fr163.CDC_LNG_2024],
+    },
+    'temp': {
+        'text': 'General guide: 16–17 °C for reds.',
+        'general': True,
+        'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+    },
+    'glass': {
+        'text': 'General guidance: a stemmed glass with a wide bowl that closes in at the top; fill it to about a third.',
+        'general': True,
+        'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+    },
+    'decant': NO_DEC9('Languedoc Pézenas'),
+    'age': NO_AGE9('Languedoc Pézenas'),
+    'food': NA('Not available: the checked BO Agri Languedoc cahier names no specific dish pairings for Languedoc Pézenas.'),
+    'foods': [],
+    'try': [
+        {'id': 'fr-languedoc', 'why': 'Parent regional AOC across Aude, Gard, Hérault and Pyrénées-Orientales'},
+        {'id': 'fr-languedoc-cabrieres', 'why': 'Neighbouring Languedoc DGC immediately north of Pézenas'},
+        {'id': 'fr-languedoc-sommieres', 'why': 'Fellow red-only Languedoc DGC in the Gard'},
+    ],
+    'producers': NO_TIERS8('Languedoc Pézenas'),
+}
+
+C['fr-languedoc-sommieres'] = {
+    'checked': '2026-12-30',
+    'wine': 'Languedoc Sommières (Languedoc DGC Red)',
+    'colour': 'Red',
+    'grape': 'Grenache, Mourvèdre, Syrah',
+    'say': [{'text': 'Languedoc Sommières', 'na': 'The checked BO Agri Languedoc cahier gives no pronunciation guide for Languedoc Sommières.', 'src': [t13fr139.CDC_LNG]}],
+    'taste': NA('Not available: the checked BO Agri Languedoc cahier excerpts do not list tasting descriptors for Sommières.'),
+    'style': {
+        'text': (
+            'Official DGC of AOC Languedoc (still red only; 11 August 2026 cahier II.2 & III). '
+            'Wood pieces and >40 °C thermal treatment prohibited for all Languedoc DGCs (IX.1d).'
+        ),
+        'src': [t13fr139.CDC_LNG, t13fr163.CDC_LNG_2024, t13fr139.BO_LNG_2026],
+    },
+    'grapes': {
+        'text': (
+            'Still red only (cahier III & V): Grenache N, Mourvèdre N and Syrah N principal; Carignan N and Cinsaut N '
+            'accessory. Planting rules (V.2): ≥2 principal varieties; Grenache + Syrah ≥50%; Syrah ≥20%; Grenache and '
+            'Syrah each ≤75%; Grenache + Mourvèdre + Syrah ≥70%; Grenache ≥20% if Carignan is planted.'
+        ),
+        'src': [t13fr139.CDC_LNG, t13fr163.CDC_LNG_2024],
+    },
+    'levels': {
+        'text': (
+            'Languedoc Sommières DGC within AOC Languedoc (Sommières recognised 2010; parent AOC recognised '
+            '24 December 1985 as Coteaux du Languedoc, renamed 30 April 2007; current cahier 11 August 2026, '
+            'BO Agri 20 August 2026, AGRT2607507A). Minimum planting density 4,400 vines/ha, row spacing ≤2.25 m (VI.1a).'
+        ),
+        'src': [t13fr139.CDC_LNG, t13fr163.CDC_LNG_2024, t13fr139.BO_LNG_2026],
+    },
+    'area': {
+        'text': (
+            '18 communes in the Gard department (cahier IV.1c): Aspères, Brouzet-lès-Quissac, Calvisson, Carnas, '
+            'Crespian, Fontanès, Gailhan, Junas, Langlade, Lecques, Montmirat, Nîmes, Saint-Clément, Salinelles, '
+            'Sardan, Sommières, Souvignargues and Vic-le-Fesq. '
+            'Placed with a marker pin at Sommières (a marker, not the parcel boundary).'
+        ),
+        'src': [t13fr139.CDC_LNG, t13fr163.CDC_LNG_2024],
+    },
+    'temp': {
+        'text': 'General guide: 16–17 °C for reds.',
+        'general': True,
+        'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+    },
+    'glass': {
+        'text': 'General guidance: a stemmed glass with a wide bowl that closes in at the top; fill it to about a third.',
+        'general': True,
+        'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+    },
+    'decant': NO_DEC9('Languedoc Sommières'),
+    'age': NO_AGE9('Languedoc Sommières'),
+    'food': NA('Not available: the checked BO Agri Languedoc cahier names no specific dish pairings for Languedoc Sommières.'),
+    'foods': [],
+    'try': [
+        {'id': 'fr-languedoc', 'why': 'Parent regional AOC across Aude, Gard, Hérault and Pyrénées-Orientales'},
+        {'id': 'fr-gres-de-montpellier', 'why': 'Adjacent separate red AOC overlapping western Gard communes'},
+        {'id': 'fr-languedoc-pezenas', 'why': 'Fellow red-only Languedoc DGC in the Hérault'},
+    ],
+    'producers': NO_TIERS8('Languedoc Sommières'),
+}
+
+C['fr-montpeyroux'] = {
+    'checked': '2026-12-30',
+    'wine': 'Montpeyroux (Red)',
+    'colour': 'Red',
+    'grape': 'Grenache, Mourvèdre, Syrah',
+    'say': [{'text': 'Montpeyroux', 'na': 'The checked BO Agri Montpeyroux cahier gives no pronunciation guide for Montpeyroux.', 'src': [t13fr163.CDC_MTP]}],
+    'taste': NA('Not available: the checked BO Agri Montpeyroux cahier excerpt covers terroir and production rules without sensory descriptors.'),
+    'style': {
+        'text': (
+            'Standalone still red AOC (homologated 11 August 2026, BO Agri 20 August 2026, AGRT2607509A; formerly a '
+            'Languedoc DGC). Dry reds (fermentable sugars ≤3 g/l, malic acid ≤0.4 g/l); wood pieces and >40 °C '
+            'must/grape heating prohibited (IX.1).'
+        ),
+        'src': [t13fr163.CDC_MTP, t13fr139.BO_LNG_2026],
+    },
+    'grapes': {
+        'text': (
+            'Still red only (cahier III & V): Grenache N, Mourvèdre N, Syrah N and Carignan N principal (≥75% of '
+            'planting; each ≤70%; Mourvèdre + Syrah ≥20%); Cinsaut N, Counoise N and Morrastel N accessory (Counoise + '
+            'Morrastel ≤10%); ≥3 varieties in planting. Blend (IX.1a): ≥3 varieties including ≥2 principal; principal '
+            '≥70%; no single variety >70%.'
+        ),
+        'src': [t13fr163.CDC_MTP],
+    },
+    'levels': {
+        'text': (
+            'Montpeyroux AOC (cahier des charges homologated by arrêté of 11 August 2026, JORF 15 August 2026, '
+            'BO Agri 20 August 2026, AGRT2607509A; formerly a Languedoc DGC). Still red only. Minimum planting density '
+            '4,400 vines/ha (planted from 10 November 2011; row spacing ≤2.25 m); sugar ≥204 g/l, minimum natural '
+            'alcohol 12.5% (VII.2); base yield 42 hl/ha, ceiling 45 hl/ha from 6th leaf (VIII.1). Élevage until '
+            '15 October N+1, consumer release from 1 November N+1 (IX.2b & IX.5a) — ageing before sale, not Keeps for.'
+        ),
+        'src': [t13fr163.CDC_MTP, t13fr139.BO_LNG_2026],
+    },
+    'area': {
+        'text': (
+            '4 communes in the Hérault department (cahier IV.1): Arboras, Lagamas, Montpeyroux and Saint-Jean-de-Fos '
+            '(immediate proximity: Jonquières, Saint-Saturnin). Southern foothills of the Larzac plateau, 40 km WNW of '
+            'Montpellier below Mont Baudille (848 m), vineyards at 100–350 m altitude (X.1a). '
+            'Placed with a marker pin at Montpeyroux (a marker, not the parcel boundary).'
+        ),
+        'src': [t13fr163.CDC_MTP],
+    },
+    'temp': {
+        'text': 'General guide: 16–17 °C for reds.',
+        'general': True,
+        'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+    },
+    'glass': {
+        'text': 'General guidance: a stemmed glass with a wide bowl that closes in at the top; fill it to about a third.',
+        'general': True,
+        'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+    },
+    'decant': NO_DEC9('Montpeyroux'),
+    'age': NO_AGE9('Montpeyroux'),
+    'food': NA('Not available: the checked BO Agri Montpeyroux cahier names no specific dish pairings.'),
+    'foods': [],
+    'try': [
+        {'id': 'fr-terrasses-du-larzac', 'why': 'Adjacent standalone red AOC along the Larzac foothills'},
+        {'id': 'fr-languedoc-saint-saturnin', 'why': 'Neighbouring Languedoc DGC sharing Arboras and immediate proximity'},
+        {'id': 'fr-languedoc', 'why': 'Broader regional Languedoc AOC from which Montpeyroux graduated in 2026'},
+    ],
+    'producers': NO_TIERS8('Montpeyroux'),
+}
 
 
 # Group 140 (29 Dec 2026) — France DGC Pack 39: Blagny (7 named premier cru climats, complete).
