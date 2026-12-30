@@ -1,0 +1,142 @@
+{
+ "id": "fr-languedoc-pezenas",
+ "name": {
+  "local": "Languedoc Pézenas"
+ },
+ "country": "FR",
+ "parent": "fr-languedoc",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Languedoc Pézenas",
+  "status": "national_only",
+  "year_created": {
+   "value": 2006,
+   "note": "Pézenas recognised as a Languedoc DGC in 2006 (parent AOC initially recognised 24 December 1985 as Coteaux du Languedoc, renamed AOC Languedoc by decree of 30 April 2007). Current cahier homologated by arrêté of 11 August 2026 (JORF 15 August 2026, BO Agri 20 August 2026, AGRT2607507A)."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Languedoc"
+ },
+ "identity_sources": [
+  {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ec0fa131-4766-401d-9f09-aa0f942d6504/telechargement",
+   "title": "Cahier des charges de l’AOC « Languedoc » (arrêté du 11 août 2026, JORF 15 août 2026, BO Agri 20 août 2026, AGRT2607507A)",
+   "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+   "accessed": "2026-12-28",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   3.425,
+   43.46
+  ],
+  "bbox": [
+   3.425,
+   43.46,
+   3.425,
+   43.46
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ec0fa131-4766-401d-9f09-aa0f942d6504/telechargement",
+    "title": "Cahier des charges de l’AOC « Languedoc » (arrêté du 11 août 2026, JORF 15 août 2026, BO Agri 20 août 2026, AGRT2607507A)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Marker pin at Pézenas commune (Hérault) (a marker, not the parcel boundary). The official INAO parcel boundary of this complementary geographical name is not available in this atlas."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "garnacha-tinta",
+   "monastrell",
+   "syrah",
+   "carignan-noir",
+   "cinsaut"
+  ],
+  "unresolved": [],
+  "note": "Still red only (cahier III & V): Grenache N, Mourvèdre N and Syrah N principal; Carignan N and Cinsaut N accessory.",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ec0fa131-4766-401d-9f09-aa0f942d6504/telechargement",
+    "title": "Cahier des charges de l’AOC « Languedoc » (arrêté du 11 août 2026, JORF 15 août 2026, BO Agri 20 août 2026, AGRT2607507A)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "colours": [
+   "red"
+  ],
+  "colours_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ec0fa131-4766-401d-9f09-aa0f942d6504/telechargement",
+   "title": "Cahier des charges de l’AOC « Languedoc » (arrêté du 11 août 2026, JORF 15 août 2026, BO Agri 20 août 2026, AGRT2607507A)",
+   "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+   "accessed": "2026-12-28",
+   "tier": "official"
+  }
+ },
+ "history": {
+  "text": "Languedoc Pézenas is one of 9 named geographical designations (dénomination géographique complémentaire, not a premier cru) within AOC Languedoc, recognised in 2006 and covering 15 communes in the Hérault department (Adissan, Aspiran, Caux, Fontès, Fouzilhon, Gabian, Lieuran-Cabrières, Montesquieu, Neffiès, Nizas, Paulhan, Péret, Pézenas, Roujan and Vailhan). Still red only (cahier III).",
+  "key_dates": [
+   {
+    "year": 1985,
+    "event": "Parent AOC Coteaux du Languedoc recognised (decree of 24 December 1985)"
+   },
+   {
+    "year": 2006,
+    "event": "Pézenas recognised as a complementary geographical designation"
+   },
+   {
+    "year": 2007,
+    "event": "Parent AOC renamed Languedoc (decree of 30 April 2007)"
+   },
+   {
+    "year": 2026,
+    "event": "Current AOC Languedoc cahier des charges homologated (arrêté of 11 August 2026, BO Agri 20 August 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ec0fa131-4766-401d-9f09-aa0f942d6504/telechargement",
+    "title": "Cahier des charges de l’AOC « Languedoc » (arrêté du 11 août 2026, JORF 15 août 2026, BO Agri 20 août 2026, AGRT2607507A)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0b8f0e08-a73c-40ac-9b15-30d4cd5191b3/telechargement",
+    "title": "Cahier des charges de l’AOC « Languedoc » (arrêté du 14 mai 2024, JORF 23 mai 2024, BO MASA 30 mai 2024, AGRT2405848A)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-30",
+    "tier": "official"
+   },
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/historique/26-08-1014",
+    "title": "BO Agri sommaire 13–20 août 2026 — Cahiers des charges AOC « Languedoc » (AGRT2607507A) et « Montpeyroux » (AGRT2607509A)",
+    "publisher": "Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}
