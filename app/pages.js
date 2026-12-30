@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['29 December 2026', '10.356', ['Group 156 curated France Pack 55 Côtes de Provence — 2 mapped official DGCs (Cru Sainte-Victoire renamed from Sainte-Victoire, red and rosé only, « Cru » added 2025; La Londe case fixed, white, red and rosé; arrêté 28 July 2025; old names kept as search aliases; 3 other official DGCs Fréjus, Pierrefeu, Notre-Dame des Anges absent in repo; parent fr-cotes-de-provence untouched) (1,747 curated total).']],
   ['29 December 2026', '10.355', ['106 area guides that said more than their official document supports now show only what that document says. Producers, food, decanting and anything else it does not cover read “Not available”. No guide was added or removed.', 'The 235 American areas shown by origin only no longer list grapes or planting shares from county or state figures.']],
   ['29 December 2026', '10.354', ['Group 155 curated France Pack 54 Saint-Chinian — both official DGCs (Berlou, Roquebrun; still dry red only, arrêté 9 Dec 2024; DGCs recognised 2005; 2/2 match; parent remains withdrawn per ta-v10-343) (1,745 curated total).']],
   ['29 December 2026', '10.353', ['Group 154 curated France Pack 53 Pouilly-Loché — sole official premier cru climat (Les Mûres; still dry white only, 100% Chardonnay B; premier cru introduced by arrêté 18 Nov 2024; case fixed les Mûres → Les Mûres; generic premier-cru excluded; parent remains withdrawn per ta-v10-343) (1,743 curated total).']],
