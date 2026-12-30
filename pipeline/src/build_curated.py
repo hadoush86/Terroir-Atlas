@@ -33519,6 +33519,79 @@ def _fr_cdp_dgc(rid, dgc, local_name, colour, _yr, _yr_note, _pids, grape_short,
 for _row in t13fr156.DGCS:
     C[_row[0]] = _fr_cdp_dgc(*_row)
 
+import t13_fr53_g157 as t13fr157
+
+
+def _fr_bdx_hb():
+    local_name = t13fr157.LOCAL_NAME
+    srcs = [t13fr157.CDC_BDX, t13fr157.JO_BDX_2026]
+    return {
+        'wine': local_name,
+        'colour': 'White',
+        'grape': t13fr157.GRAPE_SHORT,
+        'say': [{'text': local_name, 'na': f'The checked Bordeaux cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr157.CDC_BDX]}],
+        'taste': {'na': f'Not available: the checked Bordeaux cahier (X) gives no Haut-Benauge-specific tasting or soil description (do not substitute parent Bordeaux or Entre-deux-Mers character).', 'src': [t13fr157.CDC_BDX]},
+        'style': {
+            'text': (
+                'Still white only (cahier III.4 & IX.1d), dry in effect: finished fermentable sugar ≤3 g/l '
+                '(≤5 g/l if total acidity ≥2.7 g/l as H2SO4). Max alcohol after enrichment 13.0% (IX.1e). '
+                'Label shows « Haut-Benauge » immediately after « Bordeaux » in characters no larger than '
+                'the appellation’s (XII.2c); larger unit « Vin de Bordeaux » at two-thirds size (XII.2d).'
+            ),
+            'src': srcs,
+        },
+        'grapes': {
+            'text': (
+                'Still white only (cahier III.4 & V.1d): exclusively the four Bordeaux white principal varieties — '
+                'Sémillon B, Sauvignon B, Sauvignon Gris G and Muscadelle B (no Colombard, Merlot Blanc, Ugni Blanc '
+                'or convention adaptation varieties).'
+            ),
+            'src': srcs,
+        },
+        'levels': {
+            'text': (
+                'Bordeaux geographical denomination (cahier II.1; parent AOC Bordeaux decree 14 November 1936; '
+                'current cahier arrêté 13 May 2026, JORF 19 May 2026, BO Agri 21 May 2026; denomination creation '
+                'date unverified in Bordeaux sources read — do not transfer Entre-deux-Mers’ 1955 date): yield '
+                '55 hl/ha (ceiling 60) vs plain Bordeaux white 67 (77); density ≥4,000 vines/ha from 1 August 2008 '
+                '(reducible to 3,300 with wider rows); max load 10,000 kg/ha (VI); ripeness 195 g/l / 11.5% '
+                'natural alcohol, acquired ≥11% (VII). Release per article D.645-17 with no cahier élevage date '
+                '(IX.5; not keeping years). Distinct rules from Entre-deux-Mers Haut-Benauge (separate appellation).'
+            ),
+            'src': srcs,
+        },
+        'area': {
+            'text': (
+                '7 Gironde communes plus part of 1 (cahier IV.1b, 2025 code): Escoussans, Gornac, Ladaux, '
+                'Mourens, Saint-Pierre-de-Bat, Soulignac, Targon, and the part of Porte-de-Benauge corresponding '
+                'to the former commune before its 1 January 2025 merger with Saint-Génis-du-Bois.'
+            ),
+            'src': [t13fr157.CDC_BDX],
+        },
+        'temp': {
+            'text': 'General guide: 8–10 °C for dry whites.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a narrower bowl for whites; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: the checked Bordeaux cahier gives no numbered keeping duration for {local_name} (D.645-17 release is not keeping years; parent dry-white 1–2 years is general parent character).'},
+        'food': {'na': f'Not available: the checked Bordeaux cahier names no specific dish pairings for {local_name}.'},
+        'foods': ['seafood', 'poultry', 'cheese'],
+        'try': [
+            {'id': 'fr-bordeaux', 'why': 'Parent Gironde appellation covering white, rosé, clairet and red'},
+            {'id': 'fr-entre-deux-mers', 'why': 'Neighbouring dry-white appellation sharing the Haut-Benauge name with different rules'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+C[t13fr157.RID] = _fr_bdx_hb()
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
