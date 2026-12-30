@@ -30504,7 +30504,7 @@ C['fr-cotes-du-rhone-villages']['levels'] = {
         'JORF 2 December 2026, BO Agri 10 December 2026; 95 communes across Ardèche, Drôme, Gard, and Vaucluse; '
         '2025 production c. 240,000 hl incl. 7,000 hl white): still red, rosé, and white wines, with 21 named '
         'village DGCs (still white newly extended to all 21 DGCs in November 2026; 11 permit white/red/rosé and '
-        '10 permit white/red only; this atlas has pages for 20 of the 21, not for Visan; Laudun removed as DGC upon '
+        '10 permit white/red only; all 21 have individual pages in this atlas; Laudun removed as DGC upon '
         'standalone AOC recognition per EU amendment PDO-FR-A0664-AM08). Base yields: 44 hl/ha village (ceiling '
         '50), 41 hl/ha DGC (ceiling 45); ripeness 196 g/l / 12.0% village & DGC white/rosé, 196 g/l / 12.5% DGC '
         'red. Under cahier XII.2b, Cairanne, Vinsobres, Laudun, and (except whites) Beaumes-de-Venise wines may '
@@ -30599,6 +30599,7 @@ def _fr_cdrv_dgc(dgc, local_name, has_rose, communes):
 
 for _rid, _dgc, _local, _hr, _comm in t13fr124.DGCS:
     C[_rid] = _fr_cdrv_dgc(_dgc, _local, _hr, _comm)
+C['fr-cotes-du-rhone-villages-visan'] = _fr_cdrv_dgc('Visan', 'Côtes du Rhône Villages Visan', True, 'Visan (Vaucluse)')
 
 # ---------------------------------------------------------------- Tier 13, France Pack 24 (Puligny-Montrachet), group 125 (28 Dec 2026)
 import t13_fr21_g125 as t13fr125
