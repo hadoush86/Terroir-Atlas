@@ -1,0 +1,116 @@
+{
+ "id": "fr-meursault-premier-cru-clos-des-perrieres",
+ "name": {
+  "local": "Meursault premier cru Clos des Perrières"
+ },
+ "country": "FR",
+ "parent": "fr-meursault",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Meursault premier cru Clos des Perrières",
+  "status": "national_only",
+  "year_created": {
+   "value": null,
+   "note": "AOC Meursault recognised 31 July 1937; general parcel area approved by INAO 25–26 May 2000 and premier cru parcel area approved 5–6 September 2001 (cahier IV); current cahier des charges homologated by arrêté of 4 June 2026 (JORF 7 June 2026, BO Agri 11 June 2026, superseding Décret n° 2011-1689). Individual climat decree date is not stated separately in the checked documents."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Meursault",
+  "national_tier": "Premier cru climat",
+  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-meursault-premier-cru-clos-des-perrieres.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.75106,
+   46.95945
+  ],
+  "bbox": [
+   4.75024,
+   46.95878,
+   4.75188,
+   46.95999
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "Still white or red for this climat (cahier III per-climat list). White (arrêté of 4 June 2026, cahier V): Chardonnay B and Pinot Blanc B principal, plus Aligoté B, Melon B, and Sacy B under INAO/ODG/operator convention. Red: Pinot Noir N principal, Chardonnay B, Pinot Blanc B, and Pinot Gris G accessory in mixed plantings (≤15% per parcel), plus César N under convention (convention varieties ≤10% planting and ≤1 ha/operator; final blend convention varieties + low-density vines ≤15%).",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f14f68d0-cb2a-49ca-9fa5-edd6b2828624/telechargement",
+    "title": "Cahier des charges de l’AOC Meursault (homologué par arrêté du 4 juin 2026, JORF 7 juin 2026, BO Agri 11 juin 2026)",
+    "publisher": "Ministère de l’Agriculture / INAO, Bulletin officiel (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Meursault premier cru Clos des Perrières is one of 19 classified premier cru climats (dénomination géographique complémentaire) within AOC Meursault (Côte de Beaune, Côte-d’Or, Burgundy). AOC Meursault was initially recognised by decree of 31 July 1937; the delimited general parcel area was approved by INAO on 25–26 May 2000, the premier cru parcel area on 5–6 September 2001, and the current cahier des charges was homologated by arrêté of 4 June 2026 (JORF 7 June 2026, BO Agri 11 June 2026). Still white and red wines are permitted under cahier III.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "AOC Meursault initially recognised (decree of 31 July 1937)"
+   },
+   {
+    "year": 2000,
+    "event": "Delimited general parcel area approved by INAO (25–26 May 2000)"
+   },
+   {
+    "year": 2001,
+    "event": "Premier cru parcel area approved by INAO (5–6 September 2001)"
+   },
+   {
+    "year": 2026,
+    "event": "Updated cahier des charges homologated (arrêté of 4 June 2026, JORF 7 June 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f14f68d0-cb2a-49ca-9fa5-edd6b2828624/telechargement",
+    "title": "Cahier des charges de l’AOC Meursault (homologué par arrêté du 4 juin 2026, JORF 7 juin 2026, BO Agri 11 juin 2026)",
+    "publisher": "Ministère de l’Agriculture / INAO, Bulletin officiel (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

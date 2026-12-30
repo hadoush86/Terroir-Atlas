@@ -1,0 +1,110 @@
+{
+ "id": "dk-rosnaes",
+ "name": {
+  "local": "Røsnæs"
+ },
+ "country": "DK",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-DK-03048",
+  "status": "published",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-DK-03048 — Røsnæs",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 22454"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "hierarchy",
+   "boundary",
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "The EU register (eAmbrosia) holds no single document or product specification file for this name, and the national copy of the rules could not be reached from here."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.96122,
+   55.7374
+  ],
+  "bbox": [
+   10.71122,
+   55.4874,
+   11.21122,
+   55.9874
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/2614513",
+    "title": "Røsnæs (PEN)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Røsnæs, PEN); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "Denmark applied to the EU to protect the name Røsnæs for wine on 15 December 2023. The EU published the application on 30 September 2026. The name is not registered yet.",
+  "key_dates": [
+   {
+    "year": 2023,
+    "event": "Application dated 15 December 2023 (PDO-DK-03048)"
+   },
+   {
+    "year": 2026,
+    "event": "Application published in the EU Official Journal on 30 September 2026"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Røsnæs (PDO-DK-03048, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202605039",
+    "title": "Røsnæs, application and single document, OJ C/2026/5039, 30 September 2026",
+    "publisher": "Official Journal of the European Union (EUR-Lex)",
+    "accessed": "2026-12-29",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "id": "fr-roussette-de-savoie-frangy",
+ "name": {
+  "local": "Roussette de Savoie Frangy"
+ },
+ "country": "FR",
+ "parent": "fr-roussette-de-savoie",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Roussette de Savoie Frangy",
+  "status": "national_only",
+  "year_created": {
+   "value": null,
+   "note": "AOC Roussette de Savoie initially recognised by decree of 4 September 1973 (cahier I). DGC creation year is not separately stated in the checked 2021 cahier (parcel approvals 1988, 1990, 2003, 2009; current cahier homologated by arrêté of 24 August 2021, JORF 31 August 2021, BO Agri 7 October 2021)."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Roussette de Savoie"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-roussette-de-savoie-frangy.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.88183,
+   46.00925
+  ],
+  "bbox": [
+   5.86089,
+   45.9878,
+   5.96267,
+   46.03216
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "altesse"
+  ],
+  "unresolved": [],
+  "note": "Still white only (cahier III, V & II.2): Altesse B exclusively (100%); appellation name may also be completed by the grape indication. Fermentable sugar ≤ total acidity (g/l tartaric) + 2, capped at 8 g/l.",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6439ab55-354d-4ff9-80b9-9aa41578f181/telechargement",
+    "title": "Cahier des charges de l’AOC « Roussette de Savoie » (arrêté du 24 août 2021, JORF 31 août 2021, BO Agri 7 octobre 2021)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/historique/07-10-2021",
+    "title": "Bulletin officiel du Ministère de l’Agriculture — sommaire du 7 octobre 2021 (cahier des charges Roussette de Savoie)",
+    "publisher": "Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Frangy is one of 4 official geographic denominations (DGCs) of AOC Roussette de Savoie (cahier II). Cahier X.1 places Frangy on Tertiary molasse. AOC Roussette de Savoie was initially recognised by decree of 4 September 1973 (parcel approvals 1988–2009; cahier homologated by arrêté of 24 August 2021, JORF 31 August 2021, BO Agri 7 October 2021).",
+  "key_dates": [
+   {
+    "year": 1973,
+    "event": "AOC Roussette de Savoie initially recognised (decree of 4 September 1973)"
+   },
+   {
+    "year": 2021,
+    "event": "Current cahier homologated (arrêté of 24 August 2021, JORF 31 August 2021, BO Agri 7 October 2021)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6439ab55-354d-4ff9-80b9-9aa41578f181/telechargement",
+    "title": "Cahier des charges de l’AOC « Roussette de Savoie » (arrêté du 24 août 2021, JORF 31 août 2021, BO Agri 7 octobre 2021)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/historique/07-10-2021",
+    "title": "Bulletin officiel du Ministère de l’Agriculture — sommaire du 7 octobre 2021 (cahier des charges Roussette de Savoie)",
+    "publisher": "Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

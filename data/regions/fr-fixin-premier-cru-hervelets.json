@@ -1,0 +1,126 @@
+{
+ "id": "fr-fixin-premier-cru-hervelets",
+ "name": {
+  "local": "Fixin premier cru Hervelets"
+ },
+ "country": "FR",
+ "parent": "fr-fixin",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Fixin premier cru Hervelets",
+  "status": "national_only",
+  "year_created": {
+   "value": 1936,
+   "note": "AOC Fixin recognised by decree of 8 December 1936; premier cru climat list recognised in 1943 (cahier I, X.1b). Premier cru parcel areas approved 25 June 2024; current cahier homologated by arrêté of 19 November 2024 (JORF 21 November 2024, BO Agri 28 November 2024)."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Fixin",
+  "national_tier": "Premier cru climat",
+  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-fixin-premier-cru-hervelets.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.96752,
+   47.24793
+  ],
+  "bbox": [
+   4.96553,
+   47.24735,
+   4.9697,
+   47.24885
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "pinot-noir",
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris"
+  ],
+  "unresolved": [],
+  "note": "Still white or red (cahier III & V): white uses Chardonnay B and Pinot Blanc B; red uses Pinot Noir N (principal) with accessory Chardonnay B, Pinot Blanc B and Pinot Gris G permitted only as mixed plantings in the vines, ≤15% in total per parcel.",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5ae322f4-9fc0-4255-8b45-7f40385e17f6/telechargement",
+    "title": "Cahier des charges de l’AOC « Fixin » (arrêté du 19 novembre 2024, JORF 21 novembre 2024, BO Agri 28 novembre 2024)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050627173",
+    "title": "Arrêté du 19 novembre 2024 homologuant le cahier des charges de l’AOC « Fixin » (JORF n° 0275, 21 novembre 2024)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Hervelets is one of 6 official premier cru climats of AOC Fixin (cahier II). Official cahier II spelling is « Hervelets » without « Les ». AOC Fixin was recognised by decree of 8 December 1936 and its premier cru list in 1943 (parcel areas approved 25 June 2024; current cahier homologated 19 November 2024, JORF 21 November 2024). Still dry white or red; per-climat commune within Brochon and Fixin is not stated in the 2024 cahier.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "AOC Fixin initially recognised (decree of 8 December 1936)"
+   },
+   {
+    "year": 1943,
+    "event": "Fixin premier cru climat list recognised"
+   },
+   {
+    "year": 2024,
+    "event": "Parcel areas approved (25 June 2024) and current cahier homologated (arrêté of 19 November 2024, JORF 21 November 2024)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5ae322f4-9fc0-4255-8b45-7f40385e17f6/telechargement",
+    "title": "Cahier des charges de l’AOC « Fixin » (arrêté du 19 novembre 2024, JORF 21 novembre 2024, BO Agri 28 novembre 2024)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050627173",
+    "title": "Arrêté du 19 novembre 2024 homologuant le cahier des charges de l’AOC « Fixin » (JORF n° 0275, 21 novembre 2024)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

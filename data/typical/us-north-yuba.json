@@ -1,0 +1,96 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Yuba"
+  ],
+  "label": "Yuba County"
+ },
+ "year": 2025,
+ "total_ha": 22,
+ "grapes": [
+  {
+   "name": "Petite Sirah",
+   "colour": "red",
+   "pct": 33.3,
+   "ha": 7,
+   "id": "durif"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 25.9,
+   "ha": 6,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 20.4,
+   "ha": 4,
+   "id": "syrah"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 3.7,
+   "ha": 1,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Pinot Noir",
+   "colour": "red",
+   "pct": 3.7,
+   "ha": 1,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 1.9,
+   "ha": 0,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Roussanne",
+   "colour": "white",
+   "pct": 1.9,
+   "ha": 0,
+   "id": "roussanne"
+  },
+  {
+   "name": "Semillon",
+   "colour": "white",
+   "pct": 1.9,
+   "ha": 0,
+   "id": "semillon"
+  }
+ ],
+ "other_pct": 7.3,
+ "colours": {
+  "red": 90.7,
+  "white": 9.3
+ },
+ "note": "Share of wine-grape area planted in Yuba County in 2025. Published per county, so this describes the county as a whole, not only North Yuba. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-north-yuba"
+}

@@ -1,0 +1,123 @@
+{
+ "id": "fr-volnay-premier-cru-la-gigotte",
+ "name": {
+  "local": "Volnay premier cru La Gigotte"
+ },
+ "country": "FR",
+ "parent": "fr-volnay",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Volnay premier cru La Gigotte",
+  "status": "national_only",
+  "year_created": {
+   "value": null,
+   "note": "AOC Volnay recognised 9 September 1937; premier cru climat list established 1943 (cahier X); premier cru parcel area approved by INAO 20 September 1984 and 9–10 November 2005 (general area 16 September 1982, cahier IV.2); homologated cahier des charges arrêté du 20 février 2026 (JORF 25 février 2026; BO AGRI 5 mars 2026). Individual climat decree date is not stated separately in the checked documents."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Volnay",
+  "national_tier": "Premier cru climat",
+  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-volnay-premier-cru-la-gigotte.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.78802,
+   46.99715
+  ],
+  "bbox": [
+   4.78741,
+   46.99679,
+   4.78878,
+   46.99767
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "Still red only (cahier III). Pinot Noir N principal; Chardonnay B, Pinot Blanc B and Pinot Gris G permitted only as interplanted accessory varieties (mélange de plants), max 15% total per parcel (cahier V).",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-3c0ee7f6-d1d2-4a6f-b5ef-592027ddaf01/telechargement",
+    "title": "Cahier des charges de l’AOC Volnay (homologué par arrêté du 20 février 2026, JORF 25 février 2026, BO AGRI 5 mars 2026)",
+    "publisher": "Ministère de l’agriculture, Bulletin officiel (INAO cahier des charges)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Volnay premier cru La Gigotte is one of 29 classified premier cru climats (dénomination géographique complémentaire) within AOC Volnay (Côte de Beaune, Côte-d’Or, Burgundy). AOC Volnay was initially recognised by decree of 9 September 1937, the premier cru climat list was established in 1943, the delimited premier cru parcel area was approved by INAO on 20 September 1984 and 9–10 November 2005, and the current cahier des charges was homologated by arrêté of 20 February 2026 (BO AGRI 5 March 2026). Still red wine only is permitted at both village and premier cru level.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "AOC Volnay initially recognised (decree of 9 September 1937)"
+   },
+   {
+    "year": 1943,
+    "event": "Premier cru climat list established (cahier X)"
+   },
+   {
+    "year": 2005,
+    "event": "Premier cru parcel area approvals completed (20 September 1984 and 9–10 November 2005)"
+   },
+   {
+    "year": 2026,
+    "event": "Homologated cahier des charges approved (arrêté of 20 February 2026, BO AGRI 5 March 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-3c0ee7f6-d1d2-4a6f-b5ef-592027ddaf01/telechargement",
+    "title": "Cahier des charges de l’AOC Volnay (homologué par arrêté du 20 février 2026, JORF 25 février 2026, BO AGRI 5 mars 2026)",
+    "publisher": "Ministère de l’agriculture, Bulletin officiel (INAO cahier des charges)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/volnay-24736",
+    "title": "Volnay (in French)",
+    "publisher": "INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

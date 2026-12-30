@@ -1,0 +1,136 @@
+{
+ "id": "fr-vin-de-corse-calvi-ou-corse-calvi",
+ "name": {
+  "local": "Vin de Corse Calvi ou Corse Calvi"
+ },
+ "country": "FR",
+ "parent": "fr-corse",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Vin de Corse Calvi ou Corse Calvi",
+  "status": "national_only",
+  "year_created": {
+   "value": 1972,
+   "note": "AOC « Vin de Corse » / « Corse » initially recognised by decree of 22 December 1972 (cahier I; INAO fiche 1972); note cahier X dates AOC recognition with the 5 denominations to 1976. Parcel area for Calvi approved 2 June 1983 and 19 June 2019 (IV.2); current cahier homologated by arrêté of 6 December 2019 (JORF 8 December 2019, BO Agri 12 December 2019)."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Vin de Corse ou Corse"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-vin-de-corse-calvi-ou-corse-calvi.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   9.08705,
+   42.64569
+  ],
+  "bbox": [
+   8.67099,
+   42.40797,
+   9.15878,
+   42.65126
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino",
+   "sangiovese",
+   "sciaccarello",
+   "garnacha-tinta",
+   "trebbiano-toscano",
+   "carignan-noir",
+   "syrah",
+   "monastrell",
+   "cinsaut",
+   "barbaroux",
+   "biancu-gentile",
+   "cudiverta",
+   "genovese",
+   "aleatico",
+   "parraleta",
+   "graciano"
+  ],
+  "unresolved": [],
+  "note": "Still dry white, red and rosé (cahier III & V): whites ≥75% Vermentino B (principal), Ugni Blanc B ≤25%, Biancu Gentile B + Codivarta B + Genovèse B ≤10%; reds/rosés ≥50% Grenache N + Nielluccio N + Sciaccarello N (with Nielluccio + Sciaccarello ≥1/3), Carignan N ≤20%, Vermentino B ≤20%, Aléatico N + Carcajolo N + Morrastel N ≤10%, plus accessory Barbaroux Rs, Cinsaut N, Mourvèdre N, Syrah N.",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e04c94be-3623-4c86-890a-ab1dbfd4ab59/telechargement",
+    "title": "Cahier des charges de l’AOC « Vin de Corse » ou « Corse » (arrêté du 6 décembre 2019, JORF 8 décembre 2019, BO Agri 12 décembre 2019)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/node/5646/printable/pdf",
+    "title": "Vin de Corse ou Corse rosé — fiche produit INAO",
+    "publisher": "INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Calvi is one of 5 official geographic denominations (DGCs) within AOC « Vin de Corse » / « Corse » (cahier II; not a separate PDO). CIV Corse counts the 5 denominations as “appellations village”, but legally Calvi is a DGC within AOC Vin de Corse / Corse (not a separate PDO). AOC Vin de Corse / Corse was initially recognised by decree of 22 December 1972 (cahier I; cahier X dates AOC recognition with the 5 denominations to 1976); Calvi parcel area approved 2 June 1983 and 19 June 2019; current cahier homologated by arrêté of 6 December 2019 (JORF 8 December 2019, BO Agri 12 December 2019).",
+  "key_dates": [
+   {
+    "year": 1972,
+    "event": "AOC Vin de Corse / Corse initially recognised (decree of 22 December 1972 per cahier I)"
+   },
+   {
+    "year": 1976,
+    "event": "AOC recognition with the 5 geographic denominations noted in cahier X"
+   },
+   {
+    "year": 2019,
+    "event": "Current cahier homologated (arrêté of 6 December 2019, JORF 8 December 2019, BO Agri 12 December 2019)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e04c94be-3623-4c86-890a-ab1dbfd4ab59/telechargement",
+    "title": "Cahier des charges de l’AOC « Vin de Corse » ou « Corse » (arrêté du 6 décembre 2019, JORF 8 décembre 2019, BO Agri 12 décembre 2019)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/node/5646/printable/pdf",
+    "title": "Vin de Corse ou Corse rosé — fiche produit INAO",
+    "publisher": "INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

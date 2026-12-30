@@ -1,0 +1,194 @@
+{
+ "id": "nz-gimblett-gravels",
+ "name": {
+  "local": "Gimblett Gravels"
+ },
+ "country": "NZ",
+ "parent": "nz-hawke-s-bay",
+ "children": [],
+ "classification": {
+  "scheme": "Trademark of the Gimblett Gravels Winegrowers Association",
+  "level": "Wine-growing area",
+  "eu_type": null,
+  "status": "unregulated",
+  "status_note": "Gimblett Gravels is a trademark that its growers’ association has owned since 2001. It is not a registered geographical indication. The registered name for the wider area is Hawke’s Bay.",
+  "governing_body": "Gimblett Gravels Winegrowers Association",
+  "year_created": {
+   "value": 2001,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.decanter.com/premium/gimblett-gravels-from-wasteland-to-celebrated-wine-region-543220",
+     "title": "Gimblett Gravels: from wasteland to celebrated wine region",
+     "publisher": "Decanter",
+     "accessed": "2026-12-23",
+     "tier": "reliable"
+    }
+   ],
+   "note": "The year of the growers’ association and its trademark; this is not a legal registration."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://thegimblettgravels.com/terroir/",
+   "title": "Terroir",
+   "publisher": "Gimblett Gravels Winegrowers Association",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  },
+  {
+   "url": "https://thegimblettgravels.com/wp-content/uploads/2024/09/Gimblett-Gravels-map-2024.pdf",
+   "title": "Gimblett Gravels map 2024",
+   "publisher": "Gimblett Gravels Winegrowers Association",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   176.7529,
+   -39.6086
+  ],
+  "bbox": [
+   176.7029,
+   -39.6586,
+   176.8029,
+   -39.5586
+  ],
+  "sources": [
+   {
+    "url": "https://www.geotrips.org.nz/trip.html?id=542",
+    "title": "Gimblett Gravels",
+    "publisher": "GeoTrips, GNS Science",
+    "accessed": "2026-12-23",
+    "tier": "reliable"
+   }
+  ],
+  "boundary_note": "Point inside the gravel plain (from the GeoTrips page on Gimblett Gravels); position approximate, no outline in the data."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "The association’s mark covers soil and origin. It sets no official grape list."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-23"
+ },
+ "history": {
+  "text": "In 1867 a great flood moved the Ngaruroro River and left its old bed dry. For a long time the stones were thought useless: there was a rifle range here, and a rubbish tip. Chris Pask planted the first vines in 1981, and Alan Limmer started Stonecroft in 1982. In 1992 the growers won a fight against a company that wanted to dig up the gravel. In 2001 they set up an association and marked out the area.",
+  "key_dates": [
+   {
+    "year": 1867,
+    "event": "A flood moves the river and leaves the gravel dry"
+   },
+   {
+    "year": 1981,
+    "event": "Chris Pask plants the first vines"
+   },
+   {
+    "year": 1992,
+    "event": "The growers win against a gravel company"
+   },
+   {
+    "year": 2001,
+    "event": "The association and its trademark are set up"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.decanter.com/premium/gimblett-gravels-from-wasteland-to-celebrated-wine-region-543220",
+    "title": "Gimblett Gravels: from wasteland to celebrated wine region",
+    "publisher": "Decanter",
+    "accessed": "2026-12-23",
+    "tier": "reliable"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the growers’ association and an article in Decanter.\n\nGimblett Gravels is a stony plain of 800 hectares around Roys Hill, near Hastings in Hawke’s Bay. It lies about 15 km from the sea and only about 30 m high. The ground is almost pure gravel. It is poor and drains fast, so the vines need watering. Stones hold the heat: the association says that summer days are 2 to 3 °C warmer than in many other parts of Hawke’s Bay. The borders follow the soil: nearly all of it must be of three gravel types.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://thegimblettgravels.com/terroir/",
+     "title": "Terroir",
+     "publisher": "Gimblett Gravels Winegrowers Association",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    },
+    {
+     "url": "https://thegimblettgravels.com/wp-content/uploads/2024/09/Gimblett-Gravels-map-2024.pdf",
+     "title": "Gimblett Gravels map 2024",
+     "publisher": "Gimblett Gravels Winegrowers Association",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.decanter.com/premium/gimblett-gravels-from-wasteland-to-celebrated-wine-region-543220",
+     "title": "Gimblett Gravels: from wasteland to celebrated wine region",
+     "publisher": "Decanter",
+     "accessed": "2026-12-23",
+     "tier": "reliable"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Gimblett Gravels” on the label",
+     "rule": "A rule of the growers’ association, not a law: at least 95% of the grapes must come from the area."
+    },
+    {
+     "term": "The soil",
+     "rule": "At least 95% of a vineyard’s soil must be of the three gravel types that define the area."
+    },
+    {
+     "term": "“Hawke’s Bay” on the label",
+     "rule": "At least 85% of the wine must come from the area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The first two are rules of the growers’ association. The rest is New Zealand law for the registered name Hawke’s Bay."
+  },
+  "sources": [
+   {
+    "url": "https://www.decanter.com/premium/gimblett-gravels-from-wasteland-to-celebrated-wine-region-543220",
+    "title": "Gimblett Gravels: from wasteland to celebrated wine region",
+    "publisher": "Decanter",
+    "accessed": "2026-12-23",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.nzwine.com/media/gjcpxwb5/new-zealand-wine-textbook.pdf",
+    "title": "New Zealand Wine: a comprehensive guide to the regions and varieties",
+    "publisher": "New Zealand Winegrowers",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

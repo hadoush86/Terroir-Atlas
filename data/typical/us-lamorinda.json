@@ -1,0 +1,96 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Contra Costa"
+  ],
+  "label": "Contra Costa County"
+ },
+ "year": 2025,
+ "total_ha": 507,
+ "grapes": [
+  {
+   "name": "Zinfandel",
+   "colour": "red",
+   "pct": 31.3,
+   "ha": 159,
+   "id": "primitivo"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 15.1,
+   "ha": 76,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Mourvedre",
+   "colour": "red",
+   "pct": 14.8,
+   "ha": 75,
+   "id": "monastrell"
+  },
+  {
+   "name": "Petite Sirah",
+   "colour": "red",
+   "pct": 5.3,
+   "ha": 27,
+   "id": "durif"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 4.9,
+   "ha": 25,
+   "id": "syrah"
+  },
+  {
+   "name": "Carignane",
+   "colour": "red",
+   "pct": 4.8,
+   "ha": 24,
+   "id": "carignan-noir"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 4.2,
+   "ha": 21,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 3.7,
+   "ha": 19,
+   "id": "merlot-noir"
+  }
+ ],
+ "other_pct": 15.9,
+ "colours": {
+  "red": 76.5,
+  "white": 23.5
+ },
+ "note": "Share of wine-grape area planted in Contra Costa County in 2025. Published per county, so this describes the county as a whole, not only Lamorinda. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-lamorinda"
+}

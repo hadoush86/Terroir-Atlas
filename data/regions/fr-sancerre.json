@@ -1,0 +1,241 @@
+{
+ "id": "fr-sancerre",
+ "name": {
+  "local": "Sancerre"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0194",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/1403",
+     "title": "Cahier des charges: Sancerre",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.vins-centre-loire.com/en/les-vins-de-sancerre/",
+     "title": "Sancerre wines",
+     "publisher": "Bureau Interprofessionnel des Vins du Centre-Loire (BIVC)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC recognised by the decree of 14 November 1936 for the whites; reds and rosés followed in 1959."
+  },
+  "governing_body": "Bureau Interprofessionnel des Vins du Centre-Loire (BIVC)",
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0194 — Sancerre",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 841"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-sancerre.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   2.78589,
+   47.35633
+  ],
+  "bbox": [
+   2.66423,
+   47.22967,
+   2.86995,
+   47.40916
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "pinot-noir",
+   "sauvignon-blanc"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "pinot-noir": "Pinot Noir",
+   "sauvignon-blanc": "Sauvignon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0194",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0194_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 75.0,
+   "min_planting_density_vines_ha": 6100.0,
+   "irrigation": "prohibited",
+   "irrigation_rule": "prohibited",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/1403",
+    "title": "Cahier des charges (PDO-FR-A0194, eAmbrosia attachment 1403)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Sancerre: still white, red and rosé wines\n\nAnalysis: natural alcohol at least 10.5% vol; total alcohol after enrichment at most 13% vol. Fermentable sugar (glucose and fructose) is at most 4 g/L in whites and rosés and 2.5 g/L in reds. Reds hold at most 0.3 g/L of malic acid when ready for sale.\n\nThe wines are dry, round on the palate, with a fresh and well-balanced finish. They can be enjoyed young, but some vintages keep well. Whites are often pale gold, with aromas from citrus and exotic fruit to white flowers. Rosés open on delicate, fruity aromas.",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles, blancs, rouges et rosés dont les caractéristiques analytiques sont les suivantes : titre alcoométrique volumique naturel minimum : 10,5 %, et pour les lots prêts à être commercialisés en vrac ou au stade du conditionnement : teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 4 g/l pour les vins blancs et rosés, et inférieure ou égale à 2,5 g/l pour les vins rouges. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. Les teneurs en acidité volatile, acidité totale et anhydride sulfureux total sont celles fixées par la règlementation communautaire. Les lots de vin rouge prêts à être commercialisés en vrac ou au stade du conditionnement, présentent une teneur en acide malique inférieure ou égale à 0,3 gramme par litre. Caractéristiques organoleptiques Les vins sont tranquilles, secs, avec une rondeur en bouche et une finale fraîche et bien équilibrée. Ils peuvent être appréciés dans leur jeunesse mais certains millésimes possèdent un bon potentiel de garde. Les vins blancs à la robe souvent or pâle, déclinent une palette aromatique pouvant aller de notes fruitées rappelant les agrumes ou les fruits exotiques aux notes florales rappelant les fleurs blanches. Les vins rosés s’ouvrent sur des arômes délicats et fruités. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0194",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0194_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Sancerre lies on the south-eastern edge of the Paris Basin, on a chain of hills between 200 and 400 m high on the left bank of the Loire. Fourteen communes of the Cher département share large, curving slopes that face many directions. Vines grow between 180 and 350 m, often on steep ground: in places the slope passes 50%.\n\nNorth–south faults, an after-effect of the rise of the Alps, cross the region. The two best known, the faults of Sancerre and Thauvenay, run right through the vineyard and bring younger Cretaceous and Eocene layers up against the Jurassic rocks of the west.\n\nErosion has laid bare three main soils. Marls called terres blanches (“white earths”), of Kimmeridgian age, lie mostly on the steepest slopes and are full of tiny comma-shaped oyster shells. Limestone soils called caillottes or cris are of Oxfordian and Portlandian age. Flinty clay soils called chailloux or silex are of Cenomanian and Eocene age.\n\nThe climate is oceanic, weakened by distance from the sea. The Pays Fort hills to the west, up to 435 m, shelter the vineyard from wet winds: about 650 mm of rain falls here against more than 750 mm on those hills. The Loire evens out temperatures by drawing cold air out of the side valleys.",
+   "original": "Informations détaillées sur la zone géographique: 1°-Informations sur la zone géographique a) -Description des facteurs naturels contribuant au lien. Située sur les rebords sud-est du Bassin Parisien, la zone géographique de l'appellation d’origine contrôlée « Sancerre » repose sur une succession de collines dont les sommets culminent entre 200 mètres et 400 mètres sur la rive gauche de la Loire. Le relief, assez marqué, est caractérisé par d’importants coteaux plus ou moins courbes, aux orientations multiples qui se répartissent sur 14 communes du département du Cher. Les pentes qui portent le vignoble, implanté entre 180 mètres et 350 mètres d’altitude, sont souvent très importantes, avec des déclivités pouvant, par endroits, dépasser 50%. La région est affectée par un système de failles nord-sud, contrecoup de la surrection alpine, à l'origine d'un petit fossé d'effondrement qu'emprunte la Loire sur une partie de son cours. En particulier, les deux célèbres failles dites « de Sancerre » et « de Thauvenay » traversent le vignoble de part en part. Elles mettent en contact les couches affaissées du Crétacé et de l’Eocène avec les formations du Jurassique de la partie occidentale de la zone géographique. L’érosion intense a mis à nu le socle, avec développement de trois grands types de sols sur lesquels les parcelles sélectionnées pour la récolte des raisins sont implantées : -les marnes dénommées aussi « terres blanches » issues du Kimméridgien, que l'on rencontre en particulier sur les plus fortes pentes et reconnaissables aux milliers de petites coquilles d’huitres en forme de virgule (ostrea virgula) -les sols développés sur calcaires dénommés « caillotes » ou « cris », issus de l'Oxfordien et du Portlandien, -les sols argilo-siliceux dénommés « chailloux » ou « silex », issus du Cénomanien et de l'Eocène. Le climat est de type océanique dégradé. Le massif du Pays Fort à l’ouest du vignoble nuance cette caractéristique océanique par un effet de foehn. La pluviométrie se situe autour de 650 millimètres et caractérise un ensemble abrité des vents humides alors qu’elle dépasse 750 millimètres sur les collines du massif du « Pays Fort » qui culmine à 435 mètres. Par ailleurs, la Loire joue un rôle prépondérant de régulateur thermique en drainant l’air froid des vallées viticoles perpendiculaires. Les températures, lors du cycle végétatif de la vigne, sont ainsi atténuées. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0194",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0194_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "history": {
+  "text": "Gregory of Tours wrote of the wines of Sancerre in the 6th century. In the 12th century the Augustinian monks of Saint-Satur and the counts of Sancerre developed the vineyard. The wine was then famous for its Pinot Noir and travelled down the Loire; Duke Jean de Berry thought it the finest in the kingdom. In the Renaissance it was shipped from the river port of Saint-Thibault to Flanders and England. Phylloxera destroyed the vines at the end of the 19th century, and growers replanted mostly with Sauvignon Blanc. In 1931 a court limited the name to wines from Sauvignon and Pinot Noir grown in the area.",
+  "key_dates": [
+   {
+    "year": 582,
+    "event": "First written evidence of the vineyard, according to the wine body"
+   },
+   {
+    "year": 1921,
+    "event": "Growers form the Union Viticole Sancerroise"
+   },
+   {
+    "year": 1931,
+    "event": "Court ruling of 20 July defines the grapes and communes"
+   },
+   {
+    "year": 1936,
+    "event": "AOC for the white wines"
+   },
+   {
+    "year": 1959,
+    "event": "AOC for the reds and rosés"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.vins-centre-loire.com/en/les-vins-de-sancerre/",
+    "title": "Sancerre wines",
+    "publisher": "Bureau Interprofessionnel des Vins du Centre-Loire (BIVC)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/1403",
+    "title": "Cahier des charges: Sancerre",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "rule_updates": [
+  {
+   "status": "pending",
+   "title": "Bottling inside the area",
+   "text": "The Sancerre growers’ union has asked the INAO to make bottling in Sancerre and its immediate surroundings compulsory. The trade press reports that the INAO has set up a commission to study it. We found no decision and no date for one.",
+   "sources": [
+    {
+     "url": "https://www.meininger.de/en/news/sancerre-aims-sharpen-its-profile",
+     "title": "Sancerre Aims to Sharpen Its Profile",
+     "publisher": "Meininger’s (trade press)",
+     "accessed": "2026-12-23",
+     "tier": "reliable"
+    }
+   ],
+   "checked": "2026-12-23"
+  }
+ ]
+}

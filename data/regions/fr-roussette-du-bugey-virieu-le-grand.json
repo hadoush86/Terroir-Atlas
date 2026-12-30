@@ -1,0 +1,121 @@
+{
+ "id": "fr-roussette-du-bugey-virieu-le-grand",
+ "name": {
+  "local": "Roussette du Bugey Virieu-le-Grand"
+ },
+ "country": "FR",
+ "parent": "fr-roussette-du-bugey",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Roussette du Bugey Virieu-le-Grand",
+  "status": "national_only",
+  "year_created": {
+   "value": null,
+   "note": "Roussette du Bugey initially recognised as VDQS by arrêté of 11 July 1958 and as AOC by Décret n° 2009-1275 of 20 October 2009 (parcel areas approved 26–27 February 2003; current cahier arrêté 1 September 2025, JORF 3 September 2025, BO Agri 11 September 2025). Per-DGC creation year is not separately stated in the checked cahier."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Roussette du Bugey"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-roussette-du-bugey-virieu-le-grand.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.64063,
+   45.84412
+  ],
+  "bbox": [
+   5.6363,
+   45.84296,
+   5.64683,
+   45.85564
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "altesse"
+  ],
+  "unresolved": [],
+  "note": "Still white only (cahier III & V): Altesse B exclusively (100%), locally called roussette for the russet colour of ripe berries.",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-777a879a-9cf2-4fc8-903c-157aee529b2f/telechargement",
+    "title": "Cahier des charges de l’AOC « Roussette du Bugey » (arrêté du 1er septembre 2025, JORF 3 septembre 2025, BO Agri 11 septembre 2025)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052180568",
+    "title": "Arrêté du 1er septembre 2025 homologuant le cahier des charges de l’AOC « Roussette du Bugey » (JORF 3 septembre 2025)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Virieu-le-Grand is one of 2 official geographic denominations (DGCs) of AOC Roussette du Bugey (cahier II). Cahier X notes a grafting school established at Virieu-le-Grand in 1888. Roussette du Bugey was recognised as VDQS by arrêté of 11 July 1958 and as AOC on 20 October 2009 (parcel approvals 26–27 February 2003; current cahier homologated by arrêté of 1 September 2025, JORF 3 September 2025, BO Agri 11 September 2025).",
+  "key_dates": [
+   {
+    "year": 1958,
+    "event": "Roussette du Bugey VDQS recognised (arrêté of 11 July 1958)"
+   },
+   {
+    "year": 2009,
+    "event": "AOC Roussette du Bugey recognised (Décret n° 2009-1275 of 20 October 2009)"
+   },
+   {
+    "year": 2025,
+    "event": "Current cahier homologated (arrêté of 1 September 2025, JORF 3 September 2025)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-777a879a-9cf2-4fc8-903c-157aee529b2f/telechargement",
+    "title": "Cahier des charges de l’AOC « Roussette du Bugey » (arrêté du 1er septembre 2025, JORF 3 septembre 2025, BO Agri 11 septembre 2025)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052180568",
+    "title": "Arrêté du 1er septembre 2025 homologuant le cahier des charges de l’AOC « Roussette du Bugey » (JORF 3 septembre 2025)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

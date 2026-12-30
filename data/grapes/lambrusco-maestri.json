@@ -1,0 +1,127 @@
+{
+ "id": "lambrusco-maestri",
+ "prime_name": "LAMBRUSCO MAESTRI",
+ "display_name": "Lambrusco Maestri",
+ "vivc": 6693,
+ "berry_colour": "noir",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "AGLIANICO",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 121",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "GRAPPELLO MAESTRI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GRAPPELO MAESTRI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GROPPELLO MAESTRI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "LAMBRUSCO DI SPAGNA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "ITALY",
+  "parents": [],
+  "pedigree_confirmed_by_markers": null,
+  "pedigree_as_given": null,
+  "breeder": null,
+  "year_crossed": null,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=6693",
+    "title": "VIVC passport 6693 — LAMBRUSCO MAESTRI",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-11",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=6693",
+   "title": "VIVC passport 6693 — LAMBRUSCO MAESTRI",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-11",
+   "tier": "scholarly"
+  }
+ ],
+ "regions": [
+  "it-alpi-retiche",
+  "it-alta-valle-della-greve",
+  "it-alto-livenza",
+  "it-alto-mincio",
+  "it-benevento",
+  "it-campania",
+  "it-civitella-d-agliano",
+  "it-colli-cimini",
+  "it-colli-di-parma",
+  "it-colli-di-scandiano-e-di-canossa",
+  "it-collina-del-milanese",
+  "it-costa-toscana",
+  "it-daunia",
+  "it-dell-emilia",
+  "it-dugenta",
+  "it-frusinate",
+  "it-lambrusco-mantovano",
+  "it-lazio",
+  "it-modena",
+  "it-murgia",
+  "it-orta-nova",
+  "it-provincia-di-mantova",
+  "it-provincia-di-pavia",
+  "it-puglia",
+  "it-quistello",
+  "it-reggiano",
+  "it-sabbioneta",
+  "it-salento",
+  "it-sant-antimo",
+  "it-sebino",
+  "it-tarantino",
+  "it-terre-lariane",
+  "it-toscano",
+  "it-trevenezie",
+  "it-valle-d-itria",
+  "it-veneto",
+  "it-venezia-giulia"
+ ],
+ "inclusion": {
+  "reasons": [
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

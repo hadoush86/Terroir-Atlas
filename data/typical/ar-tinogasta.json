@@ -1,0 +1,82 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Tinogasta"
+  ],
+  "label": "the department of Tinogasta"
+ },
+ "year": 2025,
+ "total_ha": 1228,
+ "grapes": [
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 67.1,
+   "ha": 824,
+   "id": "cereza"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 7.5,
+   "ha": 92,
+   "id": "corbeau"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 7.4,
+   "ha": 91,
+   "id": "syrah"
+  },
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 5.0,
+   "ha": 62,
+   "id": "cot"
+  },
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 3.9,
+   "ha": 48,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 2.5,
+   "ha": 31,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Dattier De Beyrouth",
+   "colour": "white",
+   "pct": 2.3,
+   "ha": 29,
+   "id": "afus-ali"
+  }
+ ],
+ "other_pct": 4.3,
+ "colours": {
+  "pink": 67.5,
+  "red": 24.9,
+  "white": 7.5
+ },
+ "note": "Share of vineyard area by variety in the department of Tinogasta, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 17% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-tinogasta"
+}

@@ -1,0 +1,353 @@
+{
+ "id": "pt-vinho-verde",
+ "name": {
+  "local": "Vinho Verde"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1545",
+  "status": "registered",
+  "year_created": {
+   "value": 1908,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.vinhoverde.pt/en/region/history-of-the-region/",
+     "title": "History of the Region",
+     "publisher": "Comissão de Viticultura da Região dos Vinhos Verdes (CVRVV)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Vinho-Verde.pdf",
+     "title": "Caderno de Especificações DO “Vinho Verde” (rule book, file of February 2026)",
+     "publisher": "Instituto da Vinha e do Vinho (IVV)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The region was marked out by a law of 18 September 1908."
+  },
+  "governing_body": "Comissão de Viticultura da Região dos Vinhos Verdes (CVRVV)",
+  "eu_protection_date": "1991-12-24",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1545 — Vinho Verde",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8211"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-vinho-verde.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -8.26169,
+   41.45918
+  ],
+  "bbox": [
+   -8.88095,
+   40.76317,
+   -7.70407,
+   42.15442
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-henri-bouschet",
+   "alvarelhao",
+   "alvarinho",
+   "amaral",
+   "arinto",
+   "avesso",
+   "azal-branco",
+   "baga",
+   "batoca",
+   "borracal",
+   "branco-escola",
+   "caino-blanco",
+   "cascal",
+   "docal-tinto",
+   "doce",
+   "esganinho",
+   "esganoso",
+   "espadeiro-tinto",
+   "fernao-pires",
+   "folgasao",
+   "gouveio",
+   "grand-noir",
+   "labrusco",
+   "lameiro",
+   "loureiro-blanco",
+   "malvasia-fina",
+   "manseng-noir",
+   "padeiro",
+   "palomino-fino",
+   "pedral",
+   "piquepoul-noir",
+   "rabo-de-anho",
+   "sao-mamede",
+   "semillon",
+   "sercial",
+   "tempranillo-tinto",
+   "tinta-barroca",
+   "touriga-nacional",
+   "trajadura",
+   "trebbiano-toscano",
+   "trincadeira",
+   "verdelho-tinto",
+   "verdial-tinto",
+   "vinhao"
+  ],
+  "unresolved": [
+   {
+    "name": "Diagalves",
+    "why": "ambiguous: [2520, 8888]"
+   },
+   {
+    "name": "Mourisco",
+    "why": "ambiguous: [8082, 8086, 12471, 23051]"
+   }
+  ],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Vinho-Verde.pdf",
+    "title": "Caderno de Especificações DO “Vinho Verde” (rule book, file of February 2026)",
+    "publisher": "Instituto da Vinha e do Vinho (IVV)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alvarelhao": "Alvarelhão",
+   "alvarinho": "Alvarinho",
+   "amaral": "Amaral",
+   "arinto": "Arinto",
+   "avesso": "Avesso",
+   "azal-branco": "Azal",
+   "baga": "Baga",
+   "batoca": "Batoca",
+   "borracal": "Borraçal",
+   "caino-blanco": "Cainho",
+   "cascal": "Cascal",
+   "doce": "Doce",
+   "docal-tinto": "Doçal",
+   "esganinho": "Esganinho",
+   "esganoso": "Esganoso",
+   "manseng-noir": "Espadeiro Mole",
+   "espadeiro-tinto": "Espadeiro",
+   "fernao-pires": "Fernão Pires",
+   "folgasao": "Folgasão",
+   "grand-noir": "Grand Noir",
+   "labrusco": "Labrusco",
+   "lameiro": "Lameiro",
+   "loureiro-blanco": "Loureiro",
+   "malvasia-fina": "Malvasia Fina",
+   "padeiro": "Padeiro",
+   "pedral": "Pedral",
+   "piquepoul-noir": "Pical",
+   "branco-escola": "Pintosa",
+   "rabo-de-anho": "Rabo de Anho",
+   "semillon": "Semillon",
+   "sercial": "Sercial",
+   "sao-mamede": "São Mamede",
+   "touriga-nacional": "Touriga Nacional",
+   "trajadura": "Trajadura",
+   "trincadeira": "Trincadeira",
+   "verdelho-tinto": "Verdelho Tinto",
+   "verdial-tinto": "Verdial Tinto",
+   "vinhao": "Vinhão",
+   "gouveio": "Godelho",
+   "palomino-fino": "Malvasia Rei",
+   "trebbiano-toscano": "Tália",
+   "tempranillo-tinto": "Aragonez (Tinta Roriz)",
+   "tinta-barroca": "Tinta Barroca"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-PT-A1545",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-PT-A1545_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10666,
+   "varieties_note": "The rule book lists other grapes for each of the nine sub-regions: Amarante, Ave, Baião, Basto, Cávado, Lima, Monção e Melgaço, Paiva and Sousa. With a sub-region on the label, only Monção e Melgaço may also name Alvarinho.",
+   "note": "Growers who meet extra conditions may harvest up to 13,500 kg/ha of Alvarinho or 15,000 kg/ha of other grapes. Wine with a sub-region on the label must be grown and made there. White wine may come only from white grapes, except the base wine for sparkling."
+  },
+  "sources": [
+   {
+    "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Vinho-Verde.pdf",
+    "title": "Caderno de Especificações DO “Vinho Verde” (rule book, file of February 2026)",
+    "publisher": "Instituto da Vinha e do Vinho (IVV)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Whites are pale lemon to slightly golden. They run from light and fresh, with fruit or flowers depending on the grape, to fuller, mineral wines with honey and ripe or dried fruit. Rosés are pale pink to light ruby, with red berries. Reds are ruby to very dark red, with wild berries, or ripe and dried fruit in the fuller wines.\n\nTotal alcohol lies between 8.5 and 14% vol. Actual alcohol is at least 8% vol: at least 9% with a sub-region on the label and 11.5% for Alvarinho. It may not pass 11.5%, except for wines that name a grape, a sub-region or a quality term. Fixed acidity is at least 4.5 g/l.",
+   "original": "Brancos: Límpidos ou ligeiramente opalinos. Com cor entre citrino descorado e ligeiramente dourado. Desde leves e frescos, com aromas frutados ou florais (dependendo da casta) e com acidez equilibrada, até mais estruturados e persistentes, minerais, com aromas melados, a frutos maduros ou secos […]. Rosados: […] Com cor entre rosado claro e rubi claro/rosado carregado. Desde leves e frescos, com aromas a frutos vermelhos […]. Tintos: […] Com cor entre rubi e vermelho retinto […]. Desde vinosos, com aromas a frutos silvestres, até estruturados e persistentes, com aromas a frutos maduros ou secos […].",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Vinho-Verde.pdf",
+     "title": "Caderno de Especificações DO “Vinho Verde” (rule book, file of February 2026)",
+     "publisher": "Instituto da Vinha e do Vinho (IVV)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The Vinho Verde region is one of the oldest in Portugal. It was first marked out by a law of 18 September 1908 and covers the whole north-west of the country, below 700 metres. The river Minho is its northern limit and the Atlantic its western one. In the south it ends at the river Douro and the Freita, Arada and Montemuro hills, in the east at the Peneda, Gerês, Cabreira and Marão. These mountains divide it from the drier, more Mediterranean inland.\n\nRain is heavy, about 1,200 mm a year, and falls mostly in winter and spring. The warmest months are the driest. Temperatures are never extreme, so the climate is mild. The valleys of the main rivers run from east to west and let the sea winds in.\n\nMost soils come from granite; two narrow strips of schist cross the region from south-east to north-west. The soils are usually shallow and vary a lot, so growers choose the ones that suit the vine: fairly deep, well drained and only moderately acid.",
+   "original": "Vinhos e vinhos espumantes DO Vinho Verde Elementos relativos à área geográfica: A Região Demarcada dos Vinhos Verdes, uma das mais antigas de Portugal, foi originariamente demarcada por força da Carta de Lei de 18 de Setembro de 1908 e corresponde à área geográfica da denominação de origem Vinho Verde, para vinho e vinho espumante de qualidade. A actual área geográfica de produção estende-se por todo o noroeste de Portugal, numa altitude inferior aos 700 metros. Os seus limites geográficos estão naturalmente definidos: -A Norte o rio Minho; -A Sul o rio Douro e as serras da Freita, Arada e Montemuro; -A Este as serras da Peneda, Gerês, Cabreira e Marão; -A Oeste o Oceano Atlântico. As zonas montanhosas a Este e a Sul constituem a separação natural com as zonas do país mais interiores de características mais mediterrânicas. O clima da região é fortemente condicionado pelas características orográficas e pela organização da rede fluvial. O aspecto mais marcante é o regime anual de chuvas, que se caracteriza por totais anuais bastante elevados (em média 1200 mm) e por uma distribuição irregular ao longo do ano, concentrada no Inverno e na Primavera. Por seu lado, a temperatura evolui em simetria com a precipitação, isto é, as temperaturas mais altas coincidem com as precipitações mais baixas e as temperaturas mais baixas com as precipitações mais altas. Relativamente à temperatura média anual e às médias das máximas e médias das mínimas, pode dizer-se não serem estas excessivas, o que se traduz num clima ameno. Os vinhos brancos, tintos e rosados bem como os vinhos espumantes são fortemente condicionados pelas características orográficas e pela organização da rede fluvial, fenómeno reforçado pela orientação dos vales dos principais rios, que correndo de nascente para poente, facilitam a penetração dos ventos marítimos. Sob o ponto de vista geológico, os solos são na sua maioria de origem granítica, existindo duas estreitas faixas de origem xistosa que a atravessam no sentido Sudeste-Noroeste, com origem a sul do rio Douro, uma do período silúrico, onde aparecem formações carboníferas e de lousa, e outra de xistos do período arcaico. O solo caracteriza-se, regra geral, por baixa profundidade e heterogeneidade, o que obriga à escolha dos solos que possuem maior aptidão vitícola, como sejam os solos medianamente profundos, com boa drenagem interna e acidez moderada. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1545",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1545_sd0.txt. Translated for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Diagalves",
+     "Mourisco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vindima tardia",
+     "Espumante de Vinho Verde",
+     "Escolha",
+     "Grande Escolha",
+     "Reserva",
+     "Superior",
+     "Colheita Seleccionada"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Wine has been made in the north-west of the peninsula for over two thousand years. The first Portuguese wines to be exported left from here in the 14th century. Red wine made the region’s name; whites began to attract notice only in the late 19th century and took over in the second half of the 20th. Research in the 1960s and 1970s on local white grapes such as Loureiro, Trajadura, Arinto and Alvarinho turned farming for the household into a modern export business.",
+  "key_dates": [
+   {
+    "year": 1908,
+    "event": "Law of 18 September marks out the region"
+   },
+   {
+    "year": 1926,
+    "event": "The Vinho Verde commission (CVRVV) is created"
+   },
+   {
+    "year": 1959,
+    "event": "Seal of origin introduced"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.vinhoverde.pt/en/region/history-of-the-region/",
+    "title": "History of the Region",
+    "publisher": "Comissão de Viticultura da Região dos Vinhos Verdes (CVRVV)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vinhoverde.pt/en/region/designation-of-origin-vinho-verde/",
+    "title": "Designation of Origin Vinho Verde",
+    "publisher": "Comissão de Viticultura da Região dos Vinhos Verdes (CVRVV)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

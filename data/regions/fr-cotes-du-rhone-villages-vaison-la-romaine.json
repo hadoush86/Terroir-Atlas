@@ -1,0 +1,215 @@
+{
+ "id": "fr-cotes-du-rhone-villages-vaison-la-romaine",
+ "name": {
+  "local": "Côtes du Rhône Villages Vaison-la-Romaine"
+ },
+ "country": "FR",
+ "parent": "fr-cotes-du-rhone-villages",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Côtes du Rhône Villages Vaison-la-Romaine",
+  "status": "national_only",
+  "year_created": {
+   "value": null,
+   "note": "AOC Côtes du Rhône Villages initially recognised by decree of 2 November 1966; current cahier des charges homologated by arrêté of 27 November 2026 (JORF 2 December 2026, BO Agri 10 December 2026; 21 named village DGCs, extending still white wine to all 21 DGCs). Individual DGC recognition date is not stated separately in the checked documents."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Côtes du Rhône Villages"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-du-rhone-villages-vaison-la-romaine.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.04131,
+   44.27964
+  ],
+  "bbox": [
+   4.97963,
+   44.26775,
+   5.07542,
+   44.29326
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "bourboulenc",
+   "brun-argente",
+   "caladoc",
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "counoise",
+   "garnacha-blanca",
+   "garnacha-roja",
+   "garnacha-tinta",
+   "marsanne",
+   "marselan",
+   "monastrell",
+   "muscardin",
+   "piquepoul-blanc",
+   "piquepoul-noir",
+   "plant-de-couston",
+   "roussanne",
+   "syrah",
+   "terret-noir",
+   "trebbiano-toscano",
+   "vermentino",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "Still white and red only, no rosé (2026 cahier III.3; white newly extended to this DGC in November 2026). Reds: Grenache N, Mourvèdre N, and Syrah N principal (≥80% of planting; red blend ≥2 varieties incl. Grenache with principal ≥66%), with southern Rhône accessory varieties (white grapes ≤10% of planting) and VIFA (Carignan blanc, Floréal, Vidoc) under convention. Whites: Bourboulenc B, Clairette B, Grenache blanc B, Marsanne B, Roussanne B, and Viognier B principal (≥60% of planting; majority in blend), with Clairette rose, Grenache gris, Piquepoul blanc, Ugni blanc, and Vermentino B accessory plus VIFA (Carignan blanc, Floréal) under convention (arrêté of 27 November 2026, cahier V & IX).",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+    "title": "Cahier des charges de l’AOC Côtes du Rhône Villages (homologué par arrêté du 27 novembre 2026, JORF 2 décembre 2026, BO Agri 10 décembre 2026)",
+    "publisher": "Ministère de l’Agriculture / INAO, Bulletin officiel (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "rule_updates": [
+  {
+   "status": "in_force",
+   "title": "White wine is allowed",
+   "text": "The rules of 27 November 2026 open this name to white wine. It may now stand on white and red wine, not rosé.",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+     "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+     "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    }
+   ],
+   "checked": "2026-12-23"
+  },
+  {
+   "status": "in_force",
+   "title": "Vermentino (Rolle) is allowed",
+   "text": "The rules of 27 November 2026 make Vermentino, known in France as Rolle, an accessory grape for white, red and rosé wines. Before, it was only a trial grape, listed under the name Rolle. In whites the six main grapes must fill at least 60% of the vineyard, down from 80%, so accessory grapes together stay at 40% or less. In reds and rosés, white grapes may fill at most 10%. On the label: EU law lets only wines from Italy, Australia, the United States and Croatia name the grape Vermentino. The EU table does not mention the name Rolle, so whether a label may use it is not settled here.",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+     "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+     "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    },
+    {
+     "url": "https://extranet.inao.gouv.fr/fichier/PNO2024CotesduRhoneVillages.pdf",
+     "title": "Côtes du Rhône Villages: the earlier rules and their 2024 changes (Rolle as a trial grape; main white grapes at least 80%)",
+     "publisher": "INAO (national opposition procedure)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg_del/2019/33/oj",
+     "title": "Delegated Regulation (EU) 2019/33, article 50(4) and Annex IV, part B",
+     "publisher": "European Union, EUR-Lex",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    }
+   ],
+   "checked": "2026-12-23"
+  },
+  {
+   "status": "in_force",
+   "title": "Caladoc, Couston and Marselan for reds and rosés",
+   "text": "The rules of 27 November 2026 list Caladoc, Couston and Marselan among the accessory grapes for red and rosé wines. The main grapes, Grenache, Syrah and Mourvèdre, must fill at least 80% of the vineyard.",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+     "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+     "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    }
+   ],
+   "checked": "2026-12-23"
+  }
+ ],
+ "styles": {
+  "colours": [
+   "red",
+   "white"
+  ],
+  "colours_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+   "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+   "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ },
+ "history": {
+  "text": "Côtes du Rhône Villages Vaison-la-Romaine is one of 21 named village geographical designations (dénomination géographique complémentaire, not a premier cru) within AOC Côtes du Rhône Villages, covering Buisson, Saint-Marcellin-lès-Vaison, Saint-Roman-de-Malegarde, Vaison-la-Romaine, and Villedieu (Vaucluse). AOC Côtes du Rhône Villages was initially recognised by decree of 2 November 1966 (following AOC Côtes du Rhône in 1937); the current cahier des charges was homologated by arrêté of 27 November 2026 (JORF 2 December 2026, BO Agri 10 December 2026). Still white and red only, no rosé (2026 cahier III.3; white newly extended to this DGC in November 2026).",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Parent regional AOC Côtes du Rhône recognised"
+   },
+   {
+    "year": 1966,
+    "event": "AOC Côtes du Rhône Villages initially recognised (decree of 2 November 1966)"
+   },
+   {
+    "year": 2025,
+    "event": "Laudun removed as DGC upon standalone AOC recognition (EU amendment PDO-FR-A0664-AM08, 19 March 2025)"
+   },
+   {
+    "year": 2026,
+    "event": "Updated cahier des charges homologated, extending white wine to all 21 DGCs (arrêté of 27 November 2026, JORF 2 December 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+    "title": "Cahier des charges de l’AOC Côtes du Rhône Villages (homologué par arrêté du 27 novembre 2026, JORF 2 décembre 2026, BO Agri 10 décembre 2026)",
+    "publisher": "Ministère de l’Agriculture / INAO, Bulletin officiel (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=OJ:C_202503215",
+    "title": "EU Official Journal (19 March 2025): Standard amendment PDO-FR-A0664-AM08 Côtes du Rhône Villages (removal of Laudun DGC)",
+    "publisher": "European Commission, EUR-Lex",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

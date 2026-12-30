@@ -1,0 +1,307 @@
+{
+ "id": "es-montsant",
+ "name": {
+  "local": "Montsant"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A1550",
+  "status": "registered",
+  "year_created": {
+   "value": 2001,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://incavi.gencat.cat/content/dam/incavi/home/normativa/plecs-de-condicions-de-les-do-catalanes/do-montsant/PLECS_CTROL_CANVIS_MONTSANT_07102026_ROSAT.pdf",
+     "title": "Pliego de condiciones DOP Montsant, version of October 2026 with changes marked (in Spanish)",
+     "publisher": "Institut Català de la Vinya i el Vi (INCAVI)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://incavi.gencat.cat/ca/coneix-el-vi-catala/denominacions-dorigen-catalanes/do-montsant",
+     "title": "DO Montsant (in Catalan)",
+     "publisher": "Institut Català de la Vinya i el Vi (INCAVI)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Created in 2001. Before that, the area was the “Falset” sub-zone of the DO Tarragona."
+  },
+  "governing_body": "Consell Regulador de la Denominació d’Origen Montsant",
+  "eu_protection_date": "2004-04-14"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A1550 — Montsant",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7301"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wines are greenish yellow to copper. They can smell of fresh or ripe fruit, plants and flowers. Older ones may show wood.\n\nReds range from violet red to brown, with a medium to deep colour. They can smell of fresh or ripe fruit, flowers, spice and balsamic herbs.\n\nRosé runs from raspberry pink to reddish brown, with fruit.\n\n“Brisat” whites ferment with the grape skins. They are yellow to old gold, with fruit, flowers and herbs.\n\nSweet strong wines are an old tradition here. They have flowers, fruit, honey and nuts. The dry-to-sweet Rancio has nuts, toast and spice.",
+   "original": "Blanco: Límpido, con tonalidades que van del amarillo verdoso al amarillo cobrizo. […] Aromas de fruta fresca y/o vegetales, fruta madura, florales. […] Tinto: Intensidad de color de media-baja a alta. […] Aromas de fruta fresca y/o vegetales, fruta madura, lácticos, florales, especiados, balsámicos. […] Rancio: Complejo, con notas de especias y/o frutos secos, tostados, miel, y notas oxidativas.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://incavi.gencat.cat/content/dam/incavi/home/normativa/plecs-de-condicions-de-les-do-catalanes/do-montsant/PLECS_CTROL_CANVIS_MONTSANT_07102026_ROSAT.pdf",
+     "title": "Pliego de condiciones DOP Montsant, version of October 2026 with changes marked (in Spanish)",
+     "publisher": "Institut Català de la Vinya i el Vi (INCAVI)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Montsant is ringed by mountains, which open in the south towards the river Ebro. The land is rough and steep, and gentler in the south.\n\nThe ground changes like a mosaic. There are three main kinds of soil: compact chalky ground, loose granite sand around Falset, and poor stony slate, known here as “llicorella”.\n\nThe climate is Mediterranean, but the mountains keep out part of the sea’s influence. Summers are dry and hot, winters cold. Days are warm and nights cool when the grapes ripen. Damp sea winds on summer afternoons help the vines. Rainfall is about 500 to 600 mm a year.\n\nReds are the leading wines. Old Garnacha and Carignan vines give wines with a lot of body.",
+   "original": "La orografía de la DOP Montsant es variada, accidentada y abrupta en general […] En el caso de Montsant, este terreno accidentado y el predominio de variedades como la garnacha o la cariñena contribuyen a dibujar vinos con mucho cuerpo y una marcada personalidad. […] Los vinos tintos son, sin ningún tipo de duda, los reyes de la DOP.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://incavi.gencat.cat/content/dam/incavi/home/normativa/plecs-de-condicions-de-les-do-catalanes/do-montsant/PLECS_CTROL_CANVIS_MONTSANT_07102026_ROSAT.pdf",
+     "title": "Pliego de condiciones DOP Montsant, version of October 2026 with changes marked (in Spanish)",
+     "publisher": "Institut Català de la Vinya i el Vi (INCAVI)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "carignan-noir",
+   "chardonnay-blanc",
+   "clairette-blanche",
+   "garnacha-blanca",
+   "garnacha-peluda",
+   "garnacha-roja",
+   "garnacha-tinta",
+   "merlot-noir",
+   "monastrell",
+   "muscat-a-petits-grains-blancs",
+   "parellada",
+   "piquepoul-noir",
+   "syrah",
+   "tempranillo-tinto",
+   "viura",
+   "xarello"
+  ],
+  "unresolved": [
+   {
+    "name": "Garnacha Roja",
+    "why": "ambiguous: [349, 4461]"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://incavi.gencat.cat/content/dam/incavi/home/normativa/plecs-de-condicions-de-les-do-catalanes/do-montsant/PLECS_CTROL_CANVIS_MONTSANT_07102026_ROSAT.pdf",
+    "title": "Pliego de condiciones DOP Montsant, version of October 2026 with changes marked (in Spanish)",
+    "publisher": "Institut Català de la Vinya i el Vi (INCAVI)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A1550",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29986; text saved as pipeline/raw/specs/PDO-ES-A1550_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "garnacha-blanca": "Garnacha Blanca",
+   "garnacha-peluda": "Garnacha Peluda",
+   "garnacha-tinta": "Garnacha Tinta",
+   "viura": "Macabeo",
+   "carignan-noir": "Mazuela",
+   "merlot-noir": "Merlot",
+   "monastrell": "Monastrell",
+   "parellada": "Parellada",
+   "clairette-blanche": "Picapoll Blanco",
+   "piquepoul-noir": "Picapoll Negro",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "xarello": "Xarello",
+   "muscat-a-petits-grains-blancs": "Moscatel de grano menudo",
+   "garnacha-roja": "Garnacha roja"
+  },
+  "principal": [
+   "cabernet-sauvignon",
+   "carignan-noir",
+   "garnacha-tinta",
+   "garnacha-blanca"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 88.8,
+   "max_yield_kg_ha": 12000.0,
+   "irrigation": "allowed",
+   "ageing": [
+    {
+     "term": "Minimum-intervention wine",
+     "rule": "Organic grapes picked by hand; natural yeast only, no winemaking additives, at most a light filtering"
+    }
+   ],
+   "note": "The figures above are for white grapes. Red grapes may give at most 10,000 kg (74 hl) per hectare. The rule book sets no ageing times of its own for still wines."
+  },
+  "sources": [
+   {
+    "url": "https://incavi.gencat.cat/content/dam/incavi/home/normativa/plecs-de-condicions-de-les-do-catalanes/do-montsant/PLECS_CTROL_CANVIS_MONTSANT_07102026_ROSAT.pdf",
+    "title": "Pliego de condiciones DOP Montsant, version of October 2026 with changes marked (in Spanish)",
+    "publisher": "Institut Català de la Vinya i el Vi (INCAVI)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   0.77291,
+   41.16649
+  ],
+  "bbox": [
+   0.62083,
+   41.01338,
+   0.93504,
+   41.35277
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 16 municipalities placed from the product specification's list (1 names could not be placed). This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Garnacha Roja"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Rancio",
+     "Mistela blanca y negra",
+     "Garnacha",
+     "Dulce natural"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Garnacha: Garnacha"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Wine was made here in Roman times: wine jars were found at Marçà. In the Middle Ages the monks of Scala Dei brought new ways to grow vines. In the 19th century much wine went to France. Then the vine pest phylloxera ruined many growers, and they formed cooperatives. Two of their fine winery buildings, at Falset and Cornudella, date from 1919 and still work. In 2001 Montsant got its own denomination of origin.",
+  "key_dates": [
+   {
+    "year": 1194,
+    "event": "The monastery of Scala Dei is founded"
+   },
+   {
+    "year": 1919,
+    "event": "Cooperative wineries at Falset and Cornudella"
+   },
+   {
+    "year": 2001,
+    "event": "Montsant becomes a denomination of origin"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.domontsant.com/historia-i-tradicio/",
+    "title": "Història i tradició (in Catalan)",
+    "publisher": "Consell Regulador DO Montsant",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://incavi.gencat.cat/content/dam/incavi/home/normativa/plecs-de-condicions-de-les-do-catalanes/do-montsant/PLECS_CTROL_CANVIS_MONTSANT_07102026_ROSAT.pdf",
+    "title": "Pliego de condiciones DOP Montsant, version of October 2026 with changes marked (in Spanish)",
+    "publisher": "Institut Català de la Vinya i el Vi (INCAVI)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Monterey"
+  ],
+  "label": "Monterey County"
+ },
+ "year": 2025,
+ "total_ha": 15864,
+ "grapes": [
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 38.4,
+   "ha": 6095,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Pinot Noir",
+   "colour": "red",
+   "pct": 26.0,
+   "ha": 4131,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 10.5,
+   "ha": 1669,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 7.0,
+   "ha": 1116,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 3.6,
+   "ha": 568,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 3.3,
+   "ha": 531,
+   "id": "syrah"
+  },
+  {
+   "name": "Pinot Gris",
+   "colour": "white",
+   "pct": 2.1,
+   "ha": 336,
+   "id": "pinot-gris"
+  },
+  {
+   "name": "White Riesling",
+   "colour": "white",
+   "pct": 1.6,
+   "ha": 249,
+   "id": "riesling-weiss"
+  }
+ ],
+ "other_pct": 7.5,
+ "colours": {
+  "red": 52.0,
+  "white": 48.0
+ },
+ "note": "Share of wine-grape area planted in Monterey County in 2025. Published per county, so this describes the county as a whole, not only Arroyo Seco. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-arroyo-seco"
+}

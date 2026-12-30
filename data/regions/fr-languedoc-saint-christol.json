@@ -1,0 +1,125 @@
+{
+ "id": "fr-languedoc-saint-christol",
+ "name": {
+  "local": "Languedoc Saint-Christol"
+ },
+ "country": "FR",
+ "parent": "fr-languedoc",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Languedoc Saint-Christol",
+  "status": "national_only",
+  "year_created": {
+   "value": 1985,
+   "note": "AOC initially recognised 24 December 1985 as Coteaux du Languedoc (VDQS origins 1951–1955); renamed AOC Languedoc by decree of 30 April 2007. Current cahier homologated by arrêté of 11 August 2026 (JORF 15 August 2026, BO Agri 20 August 2026, AGRT2607507A)."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Languedoc"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-languedoc-saint-christol.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.09073,
+   43.73434
+  ],
+  "bbox": [
+   4.05001,
+   43.70092,
+   4.09815,
+   43.74186
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "garnacha-tinta",
+   "monastrell",
+   "syrah",
+   "carignan-noir",
+   "cinsaut",
+   "counoise",
+   "graciano",
+   "piquepoul-noir"
+  ],
+  "unresolved": [],
+  "note": "Still red only (cahier III & V): Grenache, Mourvèdre and Syrah principal; Carignan, Cinsaut, Counoise, Morrastel and Piquepoul noir accessories.",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ec0fa131-4766-401d-9f09-aa0f942d6504/telechargement",
+    "title": "Cahier des charges de l’AOC « Languedoc » (arrêté du 11 août 2026, JORF 15 août 2026, BO Agri 20 août 2026, AGRT2607507A)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Saint-Christol is one of 9 official DGCs of AOC Languedoc under the 11 August 2026 cahier (this atlas has pages for 7 of the 9, not for Pézenas and Sommières). Lies inside the overlapping Grés de Montpellier AOC area (separate AOC since 2024). VDQS origins date to 1951–1955; AOC Coteaux du Languedoc was recognised 24 December 1985 and renamed AOC Languedoc on 30 April 2007.",
+  "key_dates": [
+   {
+    "year": 1951,
+    "event": "VDQS origins for historic Languedoc sub-areas (1951–1955, cahier X)"
+   },
+   {
+    "year": 1985,
+    "event": "AOC Coteaux du Languedoc recognised (24 December 1985)"
+   },
+   {
+    "year": 2007,
+    "event": "Renamed AOC Languedoc with enlarged area (decree of 30 April 2007)"
+   },
+   {
+    "year": 2026,
+    "event": "Current 9-DGC cahier homologated (arrêté of 11 August 2026, BO Agri 20 August 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ec0fa131-4766-401d-9f09-aa0f942d6504/telechargement",
+    "title": "Cahier des charges de l’AOC « Languedoc » (arrêté du 11 août 2026, JORF 15 août 2026, BO Agri 20 août 2026, AGRT2607507A)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/historique/26-08-1014",
+    "title": "BO Agri sommaire 13–20 août 2026 — Cahiers des charges AOC « Languedoc » (AGRT2607507A) et « Montpeyroux » (AGRT2607509A)",
+    "publisher": "Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

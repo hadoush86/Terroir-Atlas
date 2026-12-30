@@ -1,0 +1,147 @@
+{
+ "id": "gb-hampshire",
+ "name": {
+  "local": "Hampshire"
+ },
+ "country": "GB",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "County without a protected wine name of its own",
+  "level": "Wine-growing area",
+  "eu_type": null,
+  "status": "unregulated",
+  "status_note": "Hampshire is not a protected wine name. Its wines may use the national names “English” (PDO) or “English Regional” (PGI).",
+  "governing_body": null
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.visit-hampshire.co.uk/food-and-drink/vineyards",
+   "title": "Vineyards in Hampshire",
+   "publisher": "Visit Hampshire (tourist board)",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/5fd361f48fa8f54d6545da82/pfn-english-wine-pdo.pdf",
+   "title": "English wine: protected designation of origin (2011)",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -1.25,
+   51.0
+  ],
+  "bbox": [
+   -1.55,
+   50.7,
+   -0.95,
+   51.3
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/2647554",
+    "title": "Hampshire",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the place the area is named after (GeoNames: Hampshire); position approximate, no outline in the data."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "No official grape list exists for this area alone; the national rules apply."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "In 1952, Major-General Sir Guy Salisbury-Jones planted vines on the chalk slopes around his house in the village of Hambledon. It was England’s first commercial vineyard of modern times. Newer estates followed, such as Hattingley Valley in 2008. Today the county is known for sparkling wine.",
+  "key_dates": [
+   {
+    "year": 1952,
+    "event": "Hambledon, England’s first modern commercial vineyard, is planted"
+   },
+   {
+    "year": 2008,
+    "event": "Hattingley Valley is founded"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.decanter.com/premium/regional-profile-six-of-hampshires-finest-sparkling-wines-to-try-558458",
+    "title": "Regional profile: Hampshire",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Hampshire lies in the middle of southern England. Most vineyards are in the chalky east, in the South Downs National Park, and others in the Test Valley and the New Forest.\n\nMost vines grow at 50 to 150 metres. The soils are chalk, greensand, clay and sandy loam. The best-known chalk is of the same type as in the Côte des Blancs in Champagne.\n\nThe climate is mild and shaped by the sea. Spring frost is the main danger, and grapes ripen a little less easily than further east.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.decanter.com/premium/regional-profile-six-of-hampshires-finest-sparkling-wines-to-try-558458",
+     "title": "Regional profile: Hampshire",
+     "publisher": "Decanter",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    },
+    {
+     "url": "https://www.visit-hampshire.co.uk/food-and-drink/vineyards",
+     "title": "Vineyards in Hampshire",
+     "publisher": "Visit Hampshire (tourist board)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "max_yield_hl_ha": 80,
+   "ageing": [
+    {
+     "term": "Quality sparkling wine",
+     "rule": "Made sparkling in the bottle, with at least 9 months on the lees"
+    },
+    {
+     "term": "Still wine",
+     "rule": "The rule book sets no minimum ageing"
+    }
+   ],
+   "note": "The county has no protected wine name of its own. The rules shown are those of the national name “English”, which its wines may carry. Vines must grow below 220 metres."
+  },
+  "sources": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/5fd361f48fa8f54d6545da82/pfn-english-wine-pdo.pdf",
+    "title": "English wine: protected designation of origin (2011)",
+    "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

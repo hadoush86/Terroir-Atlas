@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Maipú"
+  ],
+  "label": "the department of Maipú"
+ },
+ "year": 2025,
+ "total_ha": 9955,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 41.5,
+   "ha": 4129,
+   "id": "cot"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 11.6,
+   "ha": 1150,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 8.2,
+   "ha": 811,
+   "id": "corbeau"
+  },
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 4.7,
+   "ha": 468,
+   "id": "cereza"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 4.6,
+   "ha": 457,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Pedro Gimenez",
+   "colour": "white",
+   "pct": 4.3,
+   "ha": 427,
+   "id": "pedro-gimenez"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 3.8,
+   "ha": 375,
+   "id": "syrah"
+  },
+  {
+   "name": "Tempranillo",
+   "colour": "red",
+   "pct": 3.7,
+   "ha": 370,
+   "id": "tempranillo-tinto"
+  }
+ ],
+ "other_pct": 17.6,
+ "colours": {
+  "red": 78.8,
+  "white": 14.6,
+  "pink": 6.6
+ },
+ "note": "Share of vineyard area by variety in the department of Maipú, as registered with INV in 2025 (vines in production). Published per department, so this covers more than Lunlunta alone. What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 6% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-lunlunta"
+}

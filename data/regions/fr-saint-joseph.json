@@ -1,0 +1,278 @@
+{
+ "id": "fr-saint-joseph",
+ "name": {
+  "local": "Saint-Joseph"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0200",
+  "status": "registered",
+  "year_created": {
+   "value": 1956,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2374",
+     "title": "Cahier des charges: Saint-Joseph, 2011 (in French)",
+     "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The protected name was created by a decree of 15 June 1956, for six villages. More villages joined in 1969."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1375 of 25 octobre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2374",
+     "title": "Cahier des charges (PDO-FR-A0200, eAmbrosia attachment 2374)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0200 — Saint-Joseph",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 241"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-saint-joseph.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.78783,
+   45.24619
+  ],
+  "bbox": [
+   4.70753,
+   44.91597,
+   4.85705,
+   45.43862
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "marsanne",
+   "roussanne",
+   "syrah"
+  ],
+  "unresolved": [],
+  "note": "Every variety the rule book permits, with its part in the wine shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "marsanne": "Marsanne",
+   "roussanne": "Roussanne",
+   "syrah": "Syrah"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     }
+    ]
+   },
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     }
+    ],
+    "accessory": []
+   }
+  ],
+  "roles_version": "25 October 2011",
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2374",
+   "title": "Cahier des charges: Saint-Joseph, 2011 (in French)",
+   "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2374",
+   "title": "Cahier des charges: Saint-Joseph, 2011 (in French)",
+   "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  "roles_not_in_version": [],
+  "principal": [
+   "syrah",
+   "marsanne",
+   "roussanne"
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 46.0,
+   "min_planting_density_vines_ha": 4500.0,
+   "note": "Natural alcohol of at least 10.5%, and at most 13% in total after any added sugar. Wood chips are not allowed. The usual yield is 40 hl per hectare."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2374",
+    "title": "Cahier des charges: Saint-Joseph, 2011 (in French)",
+    "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Reds are elegant and fine. They often recall fruit, spice, liquorice and the forest floor. The tannins are velvety, but firmer on soils with lime.\n\nWhites are dry and full of scent, with white flowers and honey. They feel rich rather than sharp.\n\nAbout 90% of the wine is red.",
+   "original": "Caractéristiques analytiques L’appellation d’origine « Saint-Joseph » est réservée aux vins tranquilles blancs et rouges. Les vins présentent un titre alcoométrique volumique naturel minimum de 10,5 %. Les vins rouges présentent, au stade du conditionnement, une teneur en acide malique inférieure ou égale à 0,4 gramme par litre. Au stade du conditionnement, les vins présentent une teneur en sucres fermentescibles (glucose et fructose) : -inférieure ou égale à 3 grammes par litre, pour les vins présentant un titre alcoométrique volumique naturel inférieur ou égal à 13,5 % ; -inférieure ou égale à 4 grammes par litre, pour les vins présentant un titre alcoométrique volumique naturel supérieur à 13,5 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. Les teneurs en acidité totale, acidité volatile et anhydride sulfureux total sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins rouges présentent un caractère aromatique très marqué par l’élégance et la finesse et rappelant souvent des notes fruitées, épicées, de réglisse ou de sous bois. En bouche, le velouté des tanins est recherché. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0200",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0200_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Saint-Joseph is a long, narrow strip on the right bank of the Rhône. It runs for about 60 kilometres through 26 villages, from Condrieu in the north almost to Valence in the south.\n\nMost vines stand on steep slopes of granite, gneiss and schist, held up by dry-stone walls that the growers call “cheys”. The soils are light, warm and poor. A few plots have limestone or loess.\n\nSummers are hot. A cold north wind, the bise, keeps the vines dry.",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique est localisée sur la rive droite du Rhône et est enserrée entre les zones géographiques des appellations d’origine contrôlées « Saint-Péray », au sud, et « Condrieu », au nord. Dans l’organisation des appellations d’origine contrôlées de la Vallée du Rhône, l’appellation d’origine contrôlée « Saint-Joseph » fait partie des « Crus des Côtes du Rhône ». Le vignoble s’étend sur 60 kilomètres environ, selon un axe nord-sud surplombant le Rhône, en privilégiant les sites climatiques les plus favorables exposés sud/sud-est et nichés sur la bordure orientale du Massif Central. La zone géographique est ainsi soigneusement délimitée sur le territoire de 23 communes du département de l’Ardèche et de 3 communes du département de la Loire. Le substratum géologique est essentiellement d’âge primaire, avec la présence de quelques îlots d’âge secondaire localisés dans la partie méridionale de la zone géographique sur les communes de Châteaubourg et Guilherand-Granges. Sporadiquement, il existe des dépôts du Quaternaire issus, soit de l’alluvionnement du Rhône et de ses affluents, soit de l’érosion. Sur ce substratum se sont surtout développés des arènes granitiques et des sols sablo-argileux, quelques sols issus de roches métamorphiques comme les gneiss et les micaschistes et très localement des sols calcaires d’éboulis ou des sols récents développés sur sables et cailloutis alluvionnaires, ou loess du Quaternaire. Le climat qualifié localement de « Lyonnais » est continental même s’il bénéficie des dernières influences méditerranéennes remontées par la vallée du Rhône. Le vent du nord localement dénommé « Bise » est le plus fréquent. Froid et sec, il permet de sécher le feuillage et de limiter le développement des maladies cryptogamiques mais il génère aussi des conditions de températures théoriquement peu propices à la maturité. Ce contexte venté implique le choix de situations relativement abritées et ensoleillées. Plus rare, le vent du sud, chaud et humide, favorise une bonne maturité mais est souvent vecteur de pluies. Description des facteurs humains contribuant au lien Le vignoble, implanté autour de la commune de Tournon, constitue la partie occidentale du territoire des Allobroges. Le début de la culture de la vigne y remonte au moins à la période de l’occupation romaine, entre 124 avant Jésus-Christ et 61 avant Jésus-Christ. A partir de cette date, les Allobroges deviennent Vienneses ou cité de Vienne. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0200",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0200_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Romans probably planted the first vines here. Around 1560 a writer said that no wine was finer than that of Mauves and Tournon, and that it was sold in Rome. Victor Hugo names the wine of Mauves in “Les Misérables”. The Jesuits of Tournon used the name Saint-Joseph in the 17th century, after a hillside in the town. In 1956 six villages took it as their protected name. In 1969 the area grew by 20 villages. Later the growers cut it back by about half, to return the vines to the steep slopes.",
+  "key_dates": [
+   {
+    "year": 1560,
+    "event": "The wines of Mauves and Tournon are praised in a manuscript (about 1560)"
+   },
+   {
+    "year": 1956,
+    "event": "The AOC is created for six villages (15 June)"
+   },
+   {
+    "year": 1969,
+    "event": "The area grows by 20 villages"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2374",
+    "title": "Cahier des charges: Saint-Joseph, 2011 (in French)",
+    "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/node/33851/printable/pdf",
+    "title": "Saint-Joseph: product page (in French)",
+    "publisher": "INAO (French institute of protected names)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "fr-cotes-du-roussillon-villages-les-aspres",
+ "name": {
+  "local": "Côtes du Roussillon Villages Les Aspres"
+ },
+ "country": "FR",
+ "parent": "fr-cotes-du-roussillon-villages",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Côtes du Roussillon Villages Les Aspres",
+  "status": "national_only",
+  "year_created": {
+   "value": 2017,
+   "unit": "year",
+   "note": "Les Aspres joined AOC Côtes du Roussillon Villages as a DGC in 2017 (formerly a Côtes du Roussillon denomination; parcel approvals 2014/2016; transitional parcel/marketing provisions to 2030 harvest, cahier X.1b, XI.2–3; current cahier arrêté 26 November 2025, JORF 3 December 2025).",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0987fc2a-14be-4f0a-9bc7-b08cc3abf745/telechargement",
+     "title": "Cahier des charges de l’AOC « Côtes du Roussillon Villages » (arrêté du 26 novembre 2025, JORF 3 décembre 2025, BO Agri 11 décembre 2025, AGRT2526031A)",
+     "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+     "accessed": "2026-12-28",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000052983292",
+     "title": "Arrêté du 26 novembre 2025 homologuant le cahier des charges de l’AOC « Côtes du Roussillon Villages » (JORF n°0283, 3 décembre 2025)",
+     "publisher": "Légifrance / Journal officiel",
+     "accessed": "2026-12-28",
+     "tier": "official"
+    }
+   ]
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Côtes du Roussillon Villages"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-du-roussillon-villages-les-aspres.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   2.74316,
+   42.60705
+  ],
+  "bbox": [
+   2.73154,
+   42.53744,
+   2.95495,
+   42.64681
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "garnacha-tinta",
+   "monastrell",
+   "syrah",
+   "carignan-noir"
+  ],
+  "unresolved": [],
+  "note": "Still dry red only (cahier III, V.1–V.2, VI.1b, IX.1a): principals Grenache N, Mourvèdre N and Syrah N (each ≤50%, two largest principals together ≤90%, Mourvèdre + Syrah together or separately ≥25%), complementary Carignan N (≤25%); Lledoner Pelut N is excluded from Les Aspres. At least 3 varieties in holding and blend (two largest together ≤90% in blend); Guyot pruning of Syrah is not allowed.",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0987fc2a-14be-4f0a-9bc7-b08cc3abf745/telechargement",
+    "title": "Cahier des charges de l’AOC « Côtes du Roussillon Villages » (arrêté du 26 novembre 2025, JORF 3 décembre 2025, BO Agri 11 décembre 2025, AGRT2526031A)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000052983292",
+    "title": "Arrêté du 26 novembre 2025 homologuant le cahier des charges de l’AOC « Côtes du Roussillon Villages » (JORF n°0283, 3 décembre 2025)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Les Aspres is one of 5 official geographic denominations (DGCs) of AOC Côtes du Roussillon Villages (cahier II; this atlas has pages for 4 of the 5, not for Latour-de-France). Cahier X.3 places Les Aspres in the southern Réart sector on deep, textured soils ensuring sufficient water supply against drought, with at least three varieties giving structure, freshness and amplitude. Formerly a Côtes du Roussillon denomination, Les Aspres joined Côtes du Roussillon Villages in 2017 (transitional provisions to 2030 harvest). Parent AOC Côtes du Roussillon Villages was initially recognised by decree of 28 March 1977 (cahier homologated by arrêté of 26 November 2025, JORF 3 December 2025, BO Agri 11 December 2025).",
+  "key_dates": [
+   {
+    "year": 1977,
+    "event": "AOC Côtes du Roussillon Villages initially recognised (decree of 28 March 1977)"
+   },
+   {
+    "year": 2017,
+    "event": "Les Aspres recognised as a Côtes du Roussillon Villages DGC (cahier X.1b)"
+   },
+   {
+    "year": 2025,
+    "event": "Current cahier homologated (arrêté of 26 November 2025, JORF 3 December 2025)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0987fc2a-14be-4f0a-9bc7-b08cc3abf745/telechargement",
+    "title": "Cahier des charges de l’AOC « Côtes du Roussillon Villages » (arrêté du 26 novembre 2025, JORF 3 décembre 2025, BO Agri 11 décembre 2025, AGRT2526031A)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000052983292",
+    "title": "Arrêté du 26 novembre 2025 homologuant le cahier des charges de l’AOC « Côtes du Roussillon Villages » (JORF n°0283, 3 décembre 2025)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

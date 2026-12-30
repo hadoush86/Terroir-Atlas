@@ -1,0 +1,255 @@
+{
+ "id": "es-malaga",
+ "name": {
+  "local": "Málaga"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A1481",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1986-06-13"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A1481 — Málaga",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7135"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The dry white is yellow to amber, depending on its age. The nose is penetrating, and the taste powerful, round and dry. All its alcohol comes from natural fermentation, with nothing added.\n\nDry fortified wine is clear and bright, in the colour that goes with its traditional name. The nose is intense and fine, with alcohol that shows but is well blended in. The taste is dry or slightly sweet, with fitting acidity. It is powerful, warm and lasting.\n\nSweet fortified wine is clear and bright too. The nose is intense, honeyed and complex. The taste is sweet or very sweet, powerful, unctuous and very lasting.",
+   "original": "Vino blanco seco\n\nBreve descripción textual De color amarillo a ámbar según vejez, de aroma penetrante, potente, redondo y seco en boca, con un grado alcohólico que se obtiene exclusivamente por fermentación natural, sin ningún aumento artificial de su graduación\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol): Acidez total mínima: Acidez volátil máxima (en\n\nFICHA TÉCNICA\n\nmiliequivalentes por litro): Contenido máximo total de anhídrido sulfuroso (en miligramos por litro): Vino de licor\n\nBreve descripción textual Seco: límpido, brillante, con el color característico de su mención o término tradicional; en nariz intenso y característico, con el alcohol patente pero integrado, fino; en boca puede resultar seco o levemente dulce, con acidez justa, resultando potente, cálido y persistente. Dulce: límpido, brillante, con el color característico de su mención o término tradicional; en nariz intenso, alcohol patente pero integrado, meloso, complejo; entrada en boca dulce o muy dulce, acidez justa, potente, untuoso, muy persistente. …",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A1481",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A1481_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Wine has been a key product here since the Phoenicians. The growers’ skill, their export tradition, and old practices such as blending and ageing give the wines of Málaga their character.\n\nThe climate is Mediterranean with strong sun. Mountains, the nearby sea and the shift towards the Atlantic temper it. Wines can reach high alcohol by natural fermentation. The grapes can be ripened further in several ways, such as drying them in the sun. From this come the sweet wines of overripe grapes and of raisins, and the dry and sweet fortified wines.",
+   "original": "El saber hacer de los vitivinicultores de la DOP Málaga (desde los fenicios, el vino ha sido producto estratégico en la zona), con su tradición exportadora, sus prácticas tradicionales como el arte del ensamblaje y del envejecimiento, son determinantes en la tipicidad de sus vinos. El clima Mediterráneo, con elevada insolación, matizado por la topografía montañosa, proximidad al Mar y transición atlántica, permite obtener vino de alta graduación por fermentación natural, y realizar distintas opciones de sobremaduración, como el asoleo de la uva, originando las características propias de sus vinos dulces de uvas sobremaduradas y de uvas pasificadas, y de sus vinos de licor (secos y dulces).",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A1481",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A1481_sd0.txt. Summed up in English for this atlas from the official Spanish text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "airen",
+   "doradilla",
+   "muscat-of-alexandria",
+   "pedro-ximenez",
+   "rome-16035",
+   "muscat-a-petits-grains-blancs"
+  ],
+  "unresolved": [
+   {
+    "name": "Lairén",
+    "why": "ambiguous: [157, 10690, 22710]"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A1481",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27145; text saved as pipeline/raw/specs/PDO-ES-A1481_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "airen": "Airén",
+   "doradilla": "Doradilla",
+   "muscat-of-alexandria": "Moscatel de Alejandria",
+   "pedro-ximenez": "Pedro Ximénez",
+   "rome-16035": "Rome",
+   "muscat-a-petits-grains-blancs": "Moscatel de Grano Menudo"
+  },
+  "principal": [
+   "rome-16035",
+   "pedro-ximenez",
+   "muscat-of-alexandria",
+   "doradilla"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Wine",
+   "Wine From Raisined Grapes",
+   "Wine Of Overripe Grapes"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 12000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -4.29891,
+   36.90377
+  ],
+  "bbox": [
+   -5.37243,
+   36.3477,
+   -3.84902,
+   37.29716
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 67 municipalities placed from the product specification's list. This is a marker, not the boundary.",
+  "photo_note": "This photo is also used for Sierras de Málaga, because both areas are placed at the same point."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Lairén"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vino de licor seco",
+     "Vino de licor dulce",
+     "Dulce Natural",
+     "Maestro",
+     "Tierno"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Vino Naturalmente Dulce: Moscatel"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1986-06-13; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Wine has been one of Málaga’s main products since the Phoenicians, says the rule book of the area. For centuries the name stood for sweet, fortified wine from Moscatel and Pedro Ximénez grapes. The European Union has protected it since 1986. A newer name, Sierras de Málaga, covers the lighter wines of the same land.",
+  "key_dates": [
+   {
+    "year": 1986,
+    "event": "The name is protected in the European Union"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27145",
+    "title": "Technical file Málaga",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.foodswinesfromspain.com/en/wine/regions/andalusia/malaga---sierras-de-malaga-do",
+    "title": "Málaga and Sierras de Málaga DO",
+    "publisher": "Foods and Wines from Spain (ICEX)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A1481",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
+ }
+}

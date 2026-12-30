@@ -1,0 +1,121 @@
+{
+ "id": "ca-pelee-island",
+ "name": {
+  "local": "Pelee Island"
+ },
+ "country": "CA",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "As protected in the UK GI register",
+  "level": "PGI",
+  "eu_type": null,
+  "register_id": "UK pelee-island",
+  "status": "registered",
+  "year_created": {
+   "value": 2000,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.ontario.ca/laws/regulation/r00406",
+     "title": "O. Reg. 406/00: Rules of Vintners Quality Alliance Ontario (VQA Act, 1999)",
+     "publisher": "Government of Ontario (e-Laws), Canada",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Codified as a VQA Ontario Viticultural Area in O. Reg. 406/00 (filed 30 June 2000); folded into Lake Erie North Shore under O. Reg. 403/12 (effective 1 January 2013)"
+  },
+  "governing_body": null,
+  "status_note": "UK registration 2021-04-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.gov.uk/protected-food-drink-names/pelee-island",
+   "title": "UK GI register: Pelee Island",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "hierarchy",
+   "boundary",
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "This name is listed here from the UK register of protected names, which records the name only, without grape rules."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -82.6831,
+   41.75008
+  ],
+  "bbox": [
+   -82.7431,
+   41.69008,
+   -82.6231,
+   41.81008
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/6100620",
+    "title": "Pelee Island (AREA)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Pelee Island, AREA); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "Pelee Island lies in western Lake Erie at 41.7° N—Canada’s southernmost inhabited point—where shallow lake waters create Ontario’s longest frost-free growing season over limestone bedrock and clay-loam soils. Commercial winemaking began here in the 1860s; codified under Ontario’s VQA Regulation 406/00 in 2000 and incorporated into Lake Erie North Shore under O. Reg. 403/12 (2013).",
+  "key_dates": [
+   {
+    "year": 2000,
+    "event": "Codified as a VQA Ontario Viticultural Area under O. Reg. 406/00 (filed 30 June 2000)"
+   },
+   {
+    "year": 2013,
+    "event": "Incorporated into Lake Erie North Shore VQA Viticultural Area under O. Reg. 403/12 (1 January 2013)"
+   },
+   {
+    "year": 2021,
+    "event": "Protected on the UK Geographical Indications register (1 April 2021)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ontario.ca/laws/regulation/r00406",
+    "title": "O. Reg. 406/00: Rules of Vintners Quality Alliance Ontario (VQA Act, 1999)",
+    "publisher": "Government of Ontario (e-Laws), Canada",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/regulation/r12403",
+    "title": "O. Reg. 403/12: Amending O. Reg. 406/00 (Lake Erie North Shore & Town of Pelee Island)",
+    "publisher": "Government of Ontario (e-Laws), Canada",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "province",
+  "names": [
+   "San Luis"
+  ],
+  "label": "the province of San Luis"
+ },
+ "year": 2025,
+ "total_ha": 102,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 29.1,
+   "ha": 30,
+   "id": "cot"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 23.5,
+   "ha": 24,
+   "id": "syrah"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 15.9,
+   "ha": 16,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Viognier",
+   "colour": "white",
+   "pct": 8.7,
+   "ha": 9,
+   "id": "viognier"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 3.8,
+   "ha": 4,
+   "id": "corbeau"
+  },
+  {
+   "name": "Tannat",
+   "colour": "red",
+   "pct": 3.8,
+   "ha": 4,
+   "id": "tannat"
+  },
+  {
+   "name": "Pinot Gris",
+   "colour": "pink",
+   "pct": 3.7,
+   "ha": 4,
+   "id": "pinot-gris"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 3.3,
+   "ha": 3,
+   "id": "cabernet-franc"
+  }
+ ],
+ "other_pct": 8.2,
+ "colours": {
+  "red": 85.1,
+  "white": 11.0,
+  "pink": 3.9
+ },
+ "note": "Share of vineyard area by variety in the province of San Luis, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 1% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-san-luis"
+}

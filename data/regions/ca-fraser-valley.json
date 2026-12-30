@@ -1,0 +1,154 @@
+{
+ "id": "ca-fraser-valley",
+ "name": {
+  "local": "Fraser Valley"
+ },
+ "country": "CA",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "As protected in the UK GI register",
+  "level": "PGI",
+  "eu_type": null,
+  "register_id": "UK fraser-valley",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The national creation date is not in the sources loaded so far."
+  },
+  "governing_body": "BC Wine Authority",
+  "status_note": "UK registration 2021-04-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.gov.uk/protected-food-drink-names/fraser-valley",
+   "title": "UK GI register: Fraser Valley",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "soil units from an official soil map"
+  ]
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "The rules of British Columbia set no grape list for this area alone."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -121.83587,
+   49.58299
+  ],
+  "bbox": [
+   -121.95587,
+   49.46299,
+   -121.71587,
+   49.70299
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/5957659",
+    "title": "Fraser Valley Regional District (ADM2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Fraser Valley Regional District, ADM2); position approximate, no defined boundary in the data.",
+  "photo_note": "The photo shows the land around one point in this area, not all of it."
+ },
+ "history": {
+  "text": "Claude and Inge Violet sold their winery in France and began again near Vancouver. They found that south Langley had the right climate for early grapes. Vines of Bacchus were planted there in 1984, and the winery, now called Chaberton, opened in 1991. It is one of the oldest and largest in the valley. The Violets sold it in 2005.",
+  "key_dates": [
+   {
+    "year": 1984,
+    "event": "Bacchus vines are planted at Chaberton"
+   },
+   {
+    "year": 1991,
+    "event": "The Chaberton winery is set up in Langley"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www2.gov.bc.ca/gov/content/export-catalogue/bc-agrifood-seafood-export-catalogue/alcoholic-beverage-companies/chaberton-estate-winery",
+    "title": "Chaberton Estate Winery",
+    "publisher": "Government of British Columbia, export catalogue",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://mywinepal.com/2026/08/06/a-visit-to-chaberton-estate-winery-tasting-their-wines/",
+    "title": "A visit to Chaberton Estate Winery",
+    "publisher": "MyWinePal",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "The Fraser Valley lies beside Vancouver, between the Coast Mountains and the Cascade Mountains. The Fraser River runs through it.\n\nThe Pacific Ocean is close, so the climate is mild and wetter than in the inland valleys of British Columbia. Days and nights differ little in temperature.\n\nThe soils are silty and rich, and they hold water. Early grapes such as Bacchus and Siegerrebe do well.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://winebc.com/discover-bc-wine-country/fraser-valley/",
+     "title": "Fraser Valley",
+     "publisher": "Wine Growers British Columbia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "Grapes",
+     "rule": "All from British Columbia, and at least 85% from the area named on the label"
+    },
+    {
+     "term": "One grape on the label",
+     "rule": "At least 85% of that grape"
+    },
+    {
+     "term": "Vintage year",
+     "rule": "At least 85% from the year on the label"
+    },
+    {
+     "term": "Check",
+     "rule": "Trained tasters try each wine blind"
+    }
+   ],
+   "note": "These are the BC VQA rules of the province. They are the same for every area. The share of local grapes was changed to 85% in 2025."
+  },
+  "sources": [
+   {
+    "url": "https://free.bcpublications.ca/civix/document/id/complete/statreg/168_2018",
+    "title": "Wines of Marked Quality Regulation, B.C. Reg. 168/2018 (current to 15 December 2026)",
+    "publisher": "Government of British Columbia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

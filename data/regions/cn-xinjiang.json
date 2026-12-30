@@ -1,0 +1,166 @@
+{
+ "id": "cn-xinjiang",
+ "name": {
+  "local": "Xinjiang"
+ },
+ "country": "CN",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "Autonomous region of China; its wine areas are described by the wine trade",
+  "level": "Wine-growing area",
+  "eu_type": null,
+  "status": "none_found",
+  "status_note": "No checked source shows a protected wine name for Xinjiang as a whole. Two smaller areas, Turpan and Hoxud, applied for one in China. The result is not in the checked sources.",
+  "governing_body": null
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.wynnresortsmacau.com/en/wynn-signature/chinese-wine-awards/chinese-wine-regions/xinjiang",
+   "title": "Chinese wine region: Xinjiang",
+   "publisher": "Wynn Signature Chinese Wine Awards",
+   "accessed": "2026-12-22",
+   "tier": "secondary"
+  },
+  {
+   "url": "https://www.decanterchina.com/en/news/first-xinjiang-wine-regions-expected-to-receive-geographic-indication-protection",
+   "title": "First Xinjiang wine regions expected to receive geographic indication protection",
+   "publisher": "Decanter China",
+   "accessed": "2026-12-22",
+   "tier": "secondary"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   86.57185,
+   42.06321
+  ],
+  "bbox": [
+   86.17185,
+   41.66321,
+   86.97185,
+   42.46321
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/1529031",
+    "title": "Yanqi",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at Yanqi, a place inside the area (GeoNames); position approximate, no outline in the data."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "No official grape list was found for Xinjiang."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Grapes have grown in Xinjiang for more than 2,000 years. The old Silk Road ran through it. Most of the grapes became raisins, and many still do. In 1959, a first modern winery was built in Turpan. Large vineyards for wine followed from 1997 on.",
+  "key_dates": [
+   {
+    "year": 1959,
+    "event": "The first modern winery is built in Turpan"
+   },
+   {
+    "year": 1964,
+    "event": "A winery opens in the Ili Valley"
+   },
+   {
+    "year": 1997,
+    "event": "Large-scale wine growing begins"
+   },
+   {
+    "year": 2010,
+    "event": "Tiansai Vineyards is set up in the Yanqi Basin"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.wynnresortsmacau.com/en/wynn-signature/chinese-wine-awards/chinese-wine-regions/xinjiang",
+    "title": "Chinese wine region: Xinjiang",
+    "publisher": "Wynn Signature Chinese Wine Awards",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.awri.com.au/wp-content/uploads/2018/07/Turpan.pdf",
+    "title": "Vineyards of the world: the Turpan Depression",
+    "publisher": "Peter Dry, Wine Industry Journal (1999), via the Australian Wine Research Institute",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.decanter.com/sponsored/china-producer-profile-tiansai-vineyards-yanqi-basin-541338/",
+    "title": "Producer profile: Tiansai Vineyards, Yanqi Basin",
+    "publisher": "Decanter (sponsored)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Xinjiang is the far north-west of China, a land of deserts and high mountains. The Tianshan range cuts it in two.\n\nThere are four wine areas: the north foot of the Tianshan, which is the largest, the Ili Valley, the Yanqi Basin, and Turpan and Hami in the east.\n\nTurpan is one of the hottest and driest places in China, and part of it lies below sea level. Less than 16 mm of rain falls there in a year. Water comes from the mountains, through old tunnels called karez. Winters are bitterly cold.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.wynnresortsmacau.com/en/wynn-signature/chinese-wine-awards/chinese-wine-regions/xinjiang",
+     "title": "Chinese wine region: Xinjiang",
+     "publisher": "Wynn Signature Chinese Wine Awards",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    },
+    {
+     "url": "https://www.awri.com.au/wp-content/uploads/2018/07/Turpan.pdf",
+     "title": "Vineyards of the world: the Turpan Depression",
+     "publisher": "Peter Dry, Wine Industry Journal (1999), via the Australian Wine Research Institute",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    },
+    {
+     "url": "https://news.cgtn.com/news/2021-08-28/Vibrant-Xinjiang-The-desert-vineyards-of-Turpan-135cP2u0DgA/index.html",
+     "title": "The desert vineyards of Turpan",
+     "publisher": "CGTN",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [],
+   "note": "No wine rules for Xinjiang as a whole were found in the checked sources."
+  },
+  "sources": [
+   {
+    "url": "https://www.wynnresortsmacau.com/en/wynn-signature/chinese-wine-awards/chinese-wine-regions/xinjiang",
+    "title": "Chinese wine region: Xinjiang",
+    "publisher": "Wynn Signature Chinese Wine Awards",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ }
+}

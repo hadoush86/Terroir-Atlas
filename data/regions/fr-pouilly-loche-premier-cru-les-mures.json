@@ -1,0 +1,136 @@
+{
+ "id": "fr-pouilly-loche-premier-cru-les-mures",
+ "name": {
+  "local": "Pouilly-Loché premier cru Les Mûres"
+ },
+ "country": "FR",
+ "parent": "fr-pouilly-loche",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Pouilly-Loché premier cru les Mûres",
+  "status": "national_only",
+  "year_created": {
+   "value": 2024,
+   "unit": "year",
+   "note": "Premier cru status introduced for Pouilly-Loché by arrêté of 18 November 2024 (JORF 21 November 2024, BO Agri 28 November 2024; premier cru parcel area approved 25 June 2024). AOC Pouilly-Loché was initially recognised by decree of 27 April 1940 (village parcel area approved 23 November 2016).",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e3cbcf4c-2303-4444-a37e-ec66b3910e6b/telechargement",
+     "title": "Cahier des charges de l’AOP « Pouilly-Loché » (arrêté du 18 novembre 2024, JORF 21 novembre 2024, BO Agri 28 novembre 2024)",
+     "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+     "accessed": "2026-12-28",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.legifrance.gouv.fr/jorf/jo/2024/11/21/0275",
+     "title": "JORF n°0275 du 21 novembre 2024 (arrêté du 18 novembre 2024 homologuant le cahier des charges « Pouilly-Loché »)",
+     "publisher": "Légifrance / Journal officiel",
+     "accessed": "2026-12-28",
+     "tier": "official"
+    }
+   ]
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Pouilly-Loché",
+  "national_tier": "Premier cru climat",
+  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-pouilly-loche-premier-cru-les-mures.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.76471,
+   46.27641
+  ],
+  "bbox": [
+   4.76097,
+   46.27528,
+   4.76668,
+   46.27745
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc"
+  ],
+  "unresolved": [],
+  "note": "Still dry white only (cahier III & V): Chardonnay B exclusively (100%), village and premier cru alike.",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e3cbcf4c-2303-4444-a37e-ec66b3910e6b/telechargement",
+    "title": "Cahier des charges de l’AOP « Pouilly-Loché » (arrêté du 18 novembre 2024, JORF 21 novembre 2024, BO Agri 28 novembre 2024)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/jo/2024/11/21/0275",
+    "title": "JORF n°0275 du 21 novembre 2024 (arrêté du 18 novembre 2024 homologuant le cahier des charges « Pouilly-Loché »)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Les Mûres is the sole official premier cru climat of AOP Pouilly-Loché (cahier II; sole commune Mâcon, former Loché, Saône-et-Loire). Recognised by judgment in 1931 and by AOC decree of 27 April 1940; premier cru introduced by arrêté of 18 November 2024 (parcel area approved 25 June 2024, JORF 21 November 2024, BO Agri 28 November 2024).",
+  "key_dates": [
+   {
+    "year": 1940,
+    "event": "AOC Pouilly-Loché recognised (decree of 27 April 1940)"
+   },
+   {
+    "year": 2024,
+    "event": "Premier cru introduced (arrêté of 18 November 2024, JORF 21 November 2024; parcel area 25 June 2024)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e3cbcf4c-2303-4444-a37e-ec66b3910e6b/telechargement",
+    "title": "Cahier des charges de l’AOP « Pouilly-Loché » (arrêté du 18 novembre 2024, JORF 21 novembre 2024, BO Agri 28 novembre 2024)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/jo/2024/11/21/0275",
+    "title": "JORF n°0275 du 21 novembre 2024 (arrêté du 18 novembre 2024 homologuant le cahier des charges « Pouilly-Loché »)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

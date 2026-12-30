@@ -1,0 +1,331 @@
+{
+ "id": "hu-szekszard",
+ "name": {
+  "local": "Szekszárd",
+  "alt": [
+   "Szekszárdi"
+  ]
+ },
+ "country": "HU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HU-A1349",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "sources": [
+    {
+     "url": "https://bor.hu/en/szekszardi-wine-district/",
+     "title": "Szekszárdi Wine district",
+     "publisher": "Wines of Hungary (bor.hu, Magyar Bor)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "No single earlier national founding year is given in the checked sources: vineyards are documented since 1061, the EU register dates PDO protection from 17 February 2006, and Wines of Hungary records Szekszárd’s first modern origin-protection rules in 2009 (updated 2012, 2016 and 2018)."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17",
+  "other_register_ids": [
+   "PDO-HU-A1349-AM02"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1349 — Szekszárd / Szekszárdi",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6422"
+  },
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HU-A1349-AM02 — Szekszárd / Szekszárdi",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 21114"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "hierarchy",
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-szekszard.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   18.77497,
+   46.30308
+  ],
+  "bbox": [
+   18.47404,
+   46.10848,
+   18.9222,
+   46.49756
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "biborkadarka",
+   "blauburger",
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "cserszegi-fueszeres",
+   "ezerfuertue",
+   "feteasca-regala",
+   "harslevelue",
+   "irsai-oliver",
+   "kadarka-kek",
+   "medoc-noir",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "odesskii-chernyi",
+   "pecsi-szagos",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "riesling-weiss",
+   "sagrantino",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "silvaner-gruen",
+   "syrah",
+   "tannat",
+   "turan",
+   "veltliner-gruen",
+   "viognier",
+   "welschriesling",
+   "zefir",
+   "zenit",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Leányka",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-HU-A1349",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1349_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "odesskii-chernyi": "Alibernet",
+   "blauburger": "Blauburger",
+   "biborkadarka": "Bíbor Kadarka",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "cserszegi-fueszeres": "Cserszegi Füszeres",
+   "ezerfuertue": "Ezerfürtü",
+   "harslevelue": "Hárslevelü",
+   "irsai-oliver": "Irsai Oliver",
+   "kadarka-kek": "Kadarka",
+   "feteasca-regala": "Királyleányka",
+   "blaufraenkisch": "Kékfrankos",
+   "portugieser-blau": "Kékoportó",
+   "medoc-noir": "Menoire",
+   "merlot-noir": "Merlot",
+   "welschriesling": "Olasz Rizling",
+   "muscat-ottonel": "Ottonel Muskotály",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Rajnai Rizling",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "sagrantino": "Sagrantino",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "pinot-gris": "Szürkebarát",
+   "muscat-a-petits-grains-blancs": "Sárga Muskotály",
+   "tannat": "Tannat",
+   "savagnin-blanc": "Tramini",
+   "turan": "Turán",
+   "viognier": "Viognier",
+   "zefir": "Zefir",
+   "zenit": "Zenit",
+   "zweigeltrebe-blau": "Zweigelt",
+   "pecsi-szagos": "Zöld Szagos",
+   "silvaner-gruen": "Zöld Szilváni",
+   "veltliner-gruen": "Zöld Veltelíni"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "zweigeltrebe-blau",
+   "pinot-noir",
+   "merlot-noir",
+   "blaufraenkisch",
+   "kadarka-kek",
+   "cabernet-franc",
+   "veltliner-gruen",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "welschriesling",
+   "chardonnay-blanc",
+   "cabernet-sauvignon",
+   "cserszegi-fueszeres"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-HU-A1349",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1349_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 100.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 3300.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Szekszárd makes white, rosé and red wines and Bikavér, a dry red. Whites, rosés and reds need at least 9% total and actual alcohol, and Bikavér 12.08%. Total acidity must be 4.6 to 10 g/L. Volatile acidity may reach 1.08 g/L in whites and rosés and 1.2 g/L in reds and Bikavér.\n\nWhite: greenish white to golden yellow, depending on ripeness and harvest date. Light fruit and flowers, or honey in aged wines. A little soft, as is typical of loess, but with a good balance of alcohol, sugar and glycerol.\n\nRosé: every shade from very pale onion skin to light red. Lively, fresh and fruity, made almost only with reductive methods, and to be drunk within a year.\n\nRed: ruby or garnet and intensely scented, fermented on the skins in the traditional way. Deep loess rich in lime gives a softer style with ripe tannin, aged in barrel and well balanced.\n\nBikavér: deep garnet and ruby. Black berries and mature barrel ageing on the nose, with firm but harmonious acidity and ripe, elegant flavours.",
+   "original": "Analitikai jellemzők: Maximális Tényleges Összes Összes Maximális Összes összes alkohol-tartalo Bortípus alkohol-tartalo savtartalom illósav-cukortartalom kénessav-tartam m [%vol] [g/l] tartalom [g/l] [g/l] lom [mg/l] [%vol] 1. fehérbor min. 9,0 4,6 – 10,0 1,08 * min. 9,0 *** 2. rozébor min. 9,0 4,6 – 10,0 1,08 * min. 9,0 *** 3. vörösbor min. 9,0 4,6 – 10,0 1,2 ** min. 9,0 *** 4. Bikavér min. 12,08 4,6 – 10,0 1,2 ** min. 12,08 **** *a hatályos jogszabályoknak megfelelően ** a hatályos jogszabályoknak megfelelően *** a 607/2009/EK bizottsági rendelet XIV. melléklet „B” részének táblázata szerint **** a 607/2009/EK bizottsági rendelet XIV. melléklet „B” részének táblázata szerinti száraz kategória Érzékszervi jellemzők: bortípus érzékszervi jellemzők 1. FEHÉRBOR Érettségi állapottól és a szüreti időponttól függően a jellemző szín a zöldesfehértől az aranysárga színig. Illatban meghatározó a fajtától és a technológiától függő könnyű gyümölcsös virágillat, a telt érlelet mézes jellegig. A lösztalajra jellemző kissé lágyabb karakterű, telt ízű, jó alkohol-cukor-glicerin egyensúlyú fehér borok a borvidék jellemzői. 2. ROZÉBOR Az egész halvány (hagyma pálhalevél) színtől a halvány pirosig (kettévágott földieper) minden árnyalat megtalálható érettségi állapottól, fajtától függően. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1349",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1349_sd0.txt. Summed up in English for this atlas from the official Hungarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The district covers the Szekszárd hills and the north-eastern part of the Geresd hills, between the foothills of the Mecsek and the Danube plain. Atlantic and Mediterranean influences lead, with a clear continental one. The Danube reflects sunlight and softens extremes of temperature.\n\nThere are 2,050 to 2,100 hours of sunshine a year, 598 mm of rain, and the average temperature is 11.3°C. The hot, sunny summer and autumn let even late grapes such as Kadarka, Cabernet, Olasz rizling and Rajnai rizling ripen fully.\n\nTwo stone coffins found here in 1845, one carved with a vine, show that the Romans at least extended vine growing. The founding charter of the abbey of Szekszárd names vineyards in 1061. Kadarka, and red wine fermented on the skins, spread during Ottoman rule.\n\nA thick cover of loess suits black grapes very well. It always holds at least 5 to 7% active lime, and some soils hold 10 to 30%, which gives richer and more complex flavours. Most wines have rounded acidity and ripe tannin. Whites are light and floral or fruity, rosés light and lively, and reds range from easy to drink to full, spicy and complex.",
+   "original": "A földrajzi terület részletei: A borvidék a Szekszárdi dombságon és a Geresdi dombság északkeleti részén terül el. Az észak-déli csapású dombvidéktől nyugatra a 680 m magas Mecsek hegység nyúlványai, keleti felében pedig a Sárköz síksága, a Gemenci tájvédelmi körzet húzódik, amelyet a Duna folyó határol. A Szekszárdi borvidék dűlőire a nagy formagazdagság jellemző. A Szekszárdi Borvidék klímája alakításában az atlanti és a mediterrán hatás a döntő, de jelentős a kontinentális klíma befolyása is. Különösen fontos a Duna éghajlat-befolyásoló hatása a borvidéken. A hatalmas folyó vízfelszíne visszatükrözi a napsugárzást, illetve a hatalmas víztömeg jelentősen csökkenti a szélsőséges hőmérsékletváltozások hatásait. A napsütéses órák száma a Szekszárdi Borvidéken sok év átlagát tekintve 2050-2100 óra. Ez a szőlőre nézve országos viszonylatban is az évek többségében a legkedvezőbb. A forró, a napfényben gazdag nyár és ősz, a „vénasszonyok nyara” még a kései érésű szőlőfajták Kadarka, Cabernet, Olasz rizling, Rajnai rizling bogyóinak fajtajelleges beérését, szép színének, finom ízgazdagságának kialakulását is lehetővé teszik. Az évi csapadékmennyiség Szekszárdon átlagosan 598 mm. Ez a csapadékmennyiség a szőlő normális fejlődéséhez elengedő, az évi 0 középhőmérséklet 11,3 C. Szekszárdi-dombság különböző, szabálytalan irányú dombhátakból és dombsorokból, valamint zegzugos futású eróziós völgyekből áll. A széles (100-200 m) platójú ép töréslépcsők 100-150 m magasságra emelkednek. A dombsorokat, völgyközi hátakat asztal sima platókat (20-40 m) lösztakaró borítja, míg a lejtőket, töréslépcsőket és az idősebb deráziós völgyek fenekét vékony (1-7 m) lejtőtörmelékes lösz fedi Jellemzőek a Ramann-féle barna erdőtalajok, különböző mértékben erodált változatai, de gyakoriak a löszkopárok is. Emberi tényező A mai borvidék területén a szőlőkultúra meghonosodását kedvező természeti adottságok a történelem előtti korokban is lehetővé tették 1845-ben két kőkoporsó (sarkophag) került itt elő, az egyik szépen faragott fehér márványból. Ennek egyik oldalán kettős kehelyből szerteágazó szőlővessző látható, a levelek között szőlőfürtökkel. A szőlőág és a koporsóban talált áttört művű üvegtálacska, az ún. \"vasdiatrea\" felirata -Áldozz a Pásztornak, igyál és élni fogsz! -azt bizonyítja, hogy a kőkoporsóban eltemetett előkelő nő már keresztény volt. A sarkophagban volt egy üvegkorsó is, melyben olaj -, méz-és borkeveréket találtak. Ez is bizonyítja, ha nem is a szőlőültetés kezdete, de annak kiterjesztése a rómaiakhoz fűződik. I. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1349",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1349_sd0.txt. Summed up in English for this atlas from the official Hungarian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Leányka"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "After Roman viticulture around ancient Alisca, Szekszárd and its vineyards first appear in written records in 1061 under King Béla I, with royal charters confirming Szekszárd Abbey in 1267 and 1272. Ottoman rule brought Kadarka (“the Turkish grape”) and red-wine vat fermentation; in the early 18th century German settlers from Hessen and the Pfalz built some 7,000 hillside cellars. A county phylloxera committee formed in 1881 and the Cellar Cooperative in 1929. Local origin-protection rules arrived in 2009, Premium Bikavér in 2012, and the committee-approved Szekszárd Bottle in 2014.",
+  "key_dates": [
+   {
+    "year": 1061,
+    "event": "First written records of Szekszárd and its vineyards"
+   },
+   {
+    "year": 1881,
+    "event": "Tolna County phylloxera committee established"
+   },
+   {
+    "year": 1929,
+    "event": "Szekszárd Cellar Cooperative (Pinceszövetkezet) founded"
+   },
+   {
+    "year": 2006,
+    "event": "EU wine register dates Szekszárd PDO protection from 17 February"
+   },
+   {
+    "year": 2012,
+    "event": "Premium Bikavér category introduced under mandatory PDO specification"
+   },
+   {
+    "year": 2014,
+    "event": "Committee-approved Szekszárd Bottle launched for Kadarka, Kékfrankos and Bikavér"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://bor.hu/en/szekszardi-wine-district/",
+    "title": "Szekszárdi Wine district",
+    "publisher": "Wines of Hungary (bor.hu, Magyar Bor)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ }
+}

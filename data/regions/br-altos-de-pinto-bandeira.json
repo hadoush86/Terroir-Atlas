@@ -1,0 +1,179 @@
+{
+ "id": "br-altos-de-pinto-bandeira",
+ "name": {
+  "local": "Altos de Pinto Bandeira"
+ },
+ "country": "BR",
+ "parent": null,
+ "children": [],
+ "identity_sources": [
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/AltosdePintoBandeira.pdf",
+   "title": "INPI technical sheet of the registered geographical indication Altos de Pinto Bandeira (BR412021000003-4)",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/AltosdePintoBandeira.pdf."
+  },
+  {
+   "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/AltosdePintoBandeira.pdf",
+   "title": "INPI: Caderno de Especificações Técnicas of Altos de Pinto Bandeira",
+   "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Linked from the technical sheet; sets the permitted varieties and production rules."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "classification": {
+  "scheme": "Brazil: geographical indications registered by INPI (Lei 9.279/1996, Portaria INPI 4/2022)",
+  "level": "DO (denominação de origem)",
+  "eu_type": null,
+  "register_id": "INPI BR412021000003-4",
+  "status": "registered",
+  "year_created": {
+   "value": 2022,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/AltosdePintoBandeira.pdf",
+     "title": "INPI technical sheet of the registered geographical indication Altos de Pinto Bandeira (BR412021000003-4)",
+     "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/AltosdePintoBandeira.pdf."
+    }
+   ],
+   "note": "Year INPI granted the registration (29/11/2022)."
+  },
+  "governing_body": "INPI (register); the applicant association manages the specification",
+  "status_note": "Granted 29/11/2022. Product: Espumante natural."
+ },
+ "location": {
+  "boundary_file": "boundaries/br/br-altos-de-pinto-bandeira.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -51.44778,
+   -29.13373
+  ],
+  "bbox": [
+   -51.51972,
+   -29.18556,
+   -51.37583,
+   -29.0161
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/AltosdePintoBandeira.pdf",
+    "title": "INPI technical sheet of the registered geographical indication Altos de Pinto Bandeira (BR412021000003-4)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Listed on https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas; saved as pipeline/raw/br_inpi/fichas/AltosdePintoBandeira.pdf."
+   },
+   {
+    "url": "https://servicodados.ibge.gov.br/api/docs/malhas?versao=3",
+    "title": "IBGE municipal meshes (API v3); districts from the 2022 census district shapefile (geoftp.ibge.gov.br)",
+    "publisher": "IBGE, Instituto Brasileiro de Geografia e Estatística",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Outline: municipalities the sheet names, clipped to the box of the extreme coordinates it states (IBGE). Approximate: the sheet describes the legal limit in words; this outline only follows administrative lines. The sheet gives 65 km²; this outline covers about 215 km².",
+  "area_text": "A área delimitada da Denominação de Origem de espumante natural Altos de Pinto Bandeira possui 65km² de área contínua, sendo 76,6% localizada no município de Pinto Bandeira, 19,0% no município de Farroupilha e 4,4% no município de Bento Gonçalves, cujas coordenadas máximas são: a) ao norte, 29º01'22 de latitude sul e 51º28'02 de longitude oeste Greenwich; b) a leste, 29º06'46 de latitude sul e 51º23'09 de longitude oeste Greenwich; c) ao sul, 29º10'32 de latitude sul e 51º26'38 de longitude oeste Greenwich e d) a oeste, 29º02'07 de latitude sul e 51º30'35 de longitude oeste Greenwich."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-noir",
+   "welschriesling"
+  ],
+  "unresolved": [],
+  "note": "Authorised varieties, Art. 6º of the Caderno de Especificações Técnicas. The regulatory council can authorise further varieties experimentally.",
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/AltosdePintoBandeira.pdf",
+    "title": "Caderno de Especificações Técnicas, Art. 6º (authorised varieties)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text in pipeline/raw/br_inpi/cadernos/br-altos-de-pinto-bandeira.txt (OCR for scanned files)."
+   }
+  ]
+ },
+ "history": {
+  "text": "Granted by Brazil’s INPI on 29 November 2022 (registration BR 412021000003-4, filed by Asprovinho on 12 April 2021), Altos de Pinto Bandeira is a Denominação de Origem dedicated exclusively to traditional-method natural sparkling wine (*espumante natural*).",
+  "key_dates": [
+   {
+    "year": 2021,
+    "event": "Asprovinho files D.O. Altos de Pinto Bandeira application with INPI"
+   },
+   {
+    "year": 2022,
+    "event": "INPI grants D.O. Altos de Pinto Bandeira (BR 412021000003-4) on 29 November 2022"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/certificados-de-ig/certificado_br4120210000034_altos-de-pinto-bandeira.pdf",
+    "title": "Certificado de Registro de Indicação Geográfica BR 412021000003-4 & Caderno de Especificações Técnicas — D.O. Altos de Pinto Bandeira (in Portuguese)",
+    "publisher": "Instituto Nacional da Propriedade Industrial (INPI)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of INPI Certificate BR 412021000003-4 and its Caderno de Especificações Técnicas.\n\nA continuous 65 km² highland plateau in Rio Grande do Sul’s Serra Gaúcha on the left bank of the Rio das Antas valley, spanning Pinto Bandeira (76.6%), Farroupilha (19.0%) and Bento Gonçalves (4.4%) at 520 to 770 m altitude. Soils are derived from Caxias-facies basalt (Argissolos Bruno-Acinzentados and Cambissolos Háplicos) in a mild highland mesoclimate with good air circulation.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/certificados-de-ig/certificado_br4120210000034_altos-de-pinto-bandeira.pdf",
+     "title": "Certificado de Registro de Indicação Geográfica BR 412021000003-4 & Caderno de Especificações Técnicas — D.O. Altos de Pinto Bandeira (in Portuguese)",
+     "publisher": "Instituto Nacional da Propriedade Industrial (INPI)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "Product & method",
+     "rule": "Exclusively natural sparkling wine (espumante natural) fermented in bottle by the Traditional Method inside the delimited D.O. area (INPI BR 412021000003-4)."
+    },
+    {
+     "term": "Origin & varieties",
+     "rule": "100% grapes grown in the delimited 65 km² area from Vitis vinifera Chardonnay, Pinot Noir and Riesling Itálico (Riesling Itálico capped at 25% of final volume)."
+    },
+    {
+     "term": "Viticulture & pressing",
+     "rule": "Vertical trellising (espaldeira or Ypsilon), manual harvest (mechanical harvesting prohibited) and whole-cluster (non-destemmed) pressing."
+    }
+   ],
+   "note": "The D.O. Altos de Pinto Bandeira Technical Specification fixes the boundary, permitted varieties, vertical trellising, manual harvest, whole-cluster pressing and exclusive Traditional Method production."
+  },
+  "sources": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/certificados-de-ig/certificado_br4120210000034_altos-de-pinto-bandeira.pdf",
+    "title": "Certificado de Registro de Indicação Geográfica BR 412021000003-4 & Caderno de Especificações Técnicas — D.O. Altos de Pinto Bandeira (in Portuguese)",
+    "publisher": "Instituto Nacional da Propriedade Industrial (INPI)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ }
+}

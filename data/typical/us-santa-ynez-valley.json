@@ -1,0 +1,96 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Santa Barbara"
+  ],
+  "label": "Santa Barbara County"
+ },
+ "year": 2025,
+ "total_ha": 6010,
+ "grapes": [
+  {
+   "name": "Pinot Noir",
+   "colour": "red",
+   "pct": 35.5,
+   "ha": 2133,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 28.1,
+   "ha": 1688,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 8.3,
+   "ha": 500,
+   "id": "syrah"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 6.6,
+   "ha": 399,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 5.5,
+   "ha": 328,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Pinot Gris",
+   "colour": "white",
+   "pct": 3.4,
+   "ha": 203,
+   "id": "pinot-gris"
+  },
+  {
+   "name": "Grenache",
+   "colour": "red",
+   "pct": 2.6,
+   "ha": 155,
+   "id": "garnacha-tinta"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 1.6,
+   "ha": 94,
+   "id": "merlot-noir"
+  }
+ ],
+ "other_pct": 8.4,
+ "colours": {
+  "red": 59.2,
+  "white": 40.8
+ },
+ "note": "Share of wine-grape area planted in Santa Barbara County in 2025. Published per county, so this describes the county as a whole, not only Santa Ynez Valley. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-santa-ynez-valley"
+}

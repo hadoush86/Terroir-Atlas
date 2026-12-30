@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Ullum"
+  ],
+  "label": "the department of Ullum"
+ },
+ "year": 2025,
+ "total_ha": 409,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 21.9,
+   "ha": 90,
+   "id": "cot"
+  },
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 18.7,
+   "ha": 76,
+   "id": "cereza"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 11.1,
+   "ha": 45,
+   "id": "syrah"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 8.9,
+   "ha": 36,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Moscatel De Alejandria",
+   "colour": "white",
+   "pct": 5.8,
+   "ha": 24,
+   "id": "muscat-of-alexandria"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 5.2,
+   "ha": 21,
+   "id": "corbeau"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 4.6,
+   "ha": 19,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Sultanina",
+   "colour": "white",
+   "pct": 4.5,
+   "ha": 18,
+   "id": "sultanina"
+  }
+ ],
+ "other_pct": 19.3,
+ "colours": {
+  "red": 53.3,
+  "white": 24.9,
+  "pink": 21.8
+ },
+ "note": "Share of vineyard area by variety in the department of Ullum, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 70% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-ullum"
+}

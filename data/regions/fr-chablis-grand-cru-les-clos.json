@@ -1,0 +1,123 @@
+{
+ "id": "fr-chablis-grand-cru-les-clos",
+ "name": {
+  "local": "Chablis Grand Cru Les Clos"
+ },
+ "country": "FR",
+ "parent": "fr-chablis-grand-cru",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Chablis Grand Cru Les Clos",
+  "status": "national_only",
+  "year_created": {
+   "value": 1938,
+   "note": "AOC Chablis grand cru initially recognised by decree of 13 January 1938 (cahier I); parcel area and climat particular parcel areas approved 30 November 2023 (IV.2, replacing 31 January 1978). Current cahier homologated by arrêté of 24 October 2024 (JORF 9 November 2024, BO MASAF 28 November 2024)."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Chablis Grand Cru",
+  "national_tier": "Grand cru climat",
+  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-chablis-grand-cru-les-clos.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   3.8098,
+   47.82052
+  ],
+  "bbox": [
+   3.80382,
+   47.8159,
+   3.81472,
+   47.82205
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc"
+  ],
+  "unresolved": [],
+  "note": "Still dry white only (cahier III, V & IX.1a): Chardonnay B exclusively (100%, locally beaunois; no accessory varieties). Finished wine ≤3 g/l fermentable sugar (or ≤4 g/l if total acidity ≥55.10 meq/l).",
+  "sources": [
+   {
+    "url": "https://www.cavb.fr/wp-content/uploads/2025/02/CDC_Chablisgrandcru_24.pdf",
+    "title": "Cahier des charges de l’AOC « Chablis grand cru » (arrêté du 24 octobre 2024, JORF 9 novembre 2024, BO MASAF 28 novembre 2024)",
+    "publisher": "Ministère de l’Agriculture (BO MASAF) via CAVB",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/jo/2024/11/9/0266",
+    "title": "JORF n° 0266 du 9 novembre 2024 (item 39) — Arrêté du 24 octobre 2024 homologuant le cahier des charges de l’AOC « Chablis grand cru »",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Les Clos is one of 7 official grand cru climats of AOC Chablis grand cru (cahier II; each climat name indicates origin from that climat’s particular parcel area only, IV.2b). Official cahier II spelling includes the article « Les Clos ». AOC Chablis grand cru was recognised by decree of 13 January 1938 on 7 historic lieux-dits in the commune of Chablis (parcel areas approved 30 November 2023; current cahier homologated by arrêté of 24 October 2024, JORF 9 November 2024). Still dry white only, 100% Chardonnay.",
+  "key_dates": [
+   {
+    "year": 1938,
+    "event": "AOC Chablis grand cru initially recognised on 7 historic lieux-dits (decree of 13 January 1938)"
+   },
+   {
+    "year": 2023,
+    "event": "Parcel area and climat particular parcel areas approved (30 November 2023)"
+   },
+   {
+    "year": 2024,
+    "event": "Current cahier homologated (arrêté of 24 October 2024, JORF 9 November 2024)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.cavb.fr/wp-content/uploads/2025/02/CDC_Chablisgrandcru_24.pdf",
+    "title": "Cahier des charges de l’AOC « Chablis grand cru » (arrêté du 24 octobre 2024, JORF 9 novembre 2024, BO MASAF 28 novembre 2024)",
+    "publisher": "Ministère de l’Agriculture (BO MASAF) via CAVB",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/jo/2024/11/9/0266",
+    "title": "JORF n° 0266 du 9 novembre 2024 (item 39) — Arrêté du 24 octobre 2024 homologuant le cahier des charges de l’AOC « Chablis grand cru »",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

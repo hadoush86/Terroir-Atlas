@@ -1,0 +1,275 @@
+{
+ "id": "fr-chinon",
+ "name": {
+  "local": "Chinon"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0395",
+  "status": "registered",
+  "year_created": {
+   "value": 1937,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4335",
+     "title": "Cahier des charges: Chinon",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC recognised on 31 July 1937."
+  },
+  "governing_body": "InterLoire (Interprofession des Vins du Val de Loire)",
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1557 of 15 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4335",
+     "title": "Cahier des charges (PDO-FR-A0395, eAmbrosia attachment 4335)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0395 — Chinon",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1214"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-chinon.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   0.36499,
+   47.1556
+  ],
+  "bbox": [
+   0.05594,
+   47.10216,
+   0.47807,
+   47.23906
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chenin-blanc"
+  ],
+  "unresolved": [],
+  "note": "Every variety the rule book permits, with its part in the wine shown below.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chenin-blanc": "Chenin"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges et rosés",
+    "wine_en": "red and rosé wines",
+    "principal": [
+     {
+      "name": "Cabernet Franc",
+      "id": "cabernet-franc"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet Sauvignon",
+      "id": "cabernet-sauvignon"
+     }
+    ]
+   },
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     }
+    ],
+    "accessory": []
+   }
+  ],
+  "roles_not_in_version": [],
+  "roles_version": "15 November 2011",
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4335",
+   "title": "Cahier des charges: Chinon",
+   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0395",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0395_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 69.0,
+   "min_planting_density_vines_ha": 4500.0,
+   "ageing": [
+    {
+     "term": "Red",
+     "rule": "Aged until at least 14 December of the harvest year; on sale from 1 January"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 67 hl per hectare for red and rosé, 69 for white"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4335",
+    "title": "Cahier des charges: Chinon",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Chinon is always still and dry. About 90% is red, 8% rosé and 2% white.\n\nReds are dark ruby to deep garnet. They are elegant and smell of small red and black fruit. There is often clear but soft tannin. Some fuller wines gain from a few years of rest and then show light notes of smoke, cocoa or spice.\n\nRosés are fresh, with red and white fruit and sometimes citrus or pepper.\n\nWhites are fresh and fruity when young. With age they can remind you of honey, roasted almond or quince.",
+   "original": "Les vins bénéficiant de l’appellation d’origine contrôlée « Chinon » sont des vins tranquilles et secs. Les vins blancs possèdent une certaine acidité naturelle qui leur permet d'enrichir avec le temps leur palette aromatique. Les arômes fruités et floraux de leur jeunesse peuvent alors faire place à des notes douces d'évolution pouvant rappeler le miel, l'amande grillée ou le coing. Les vins rosés, d'une couleur en général moyennement soutenue et franche, possèdent souvent des arômes de fruits rouges et blancs, frais et assez intenses, parfois soutenus par une note d'agrumes ou de poivre. Les vins rouges ont une couleur pouvant aller du rubis sombre au grenat profond. Ils sont élégants, avec une structure tannique souvent bien présente mais fondue, et une expression aromatique originale dominée par des notes de petits fruits rouges et noirs. Certains, plus opulents, gagnent à être gardés quelques années et peuvent alors révéler des notes plus complexes, légèrement fumées, cacaotées, ou épicées.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4335",
+     "title": "Cahier des charges: Chinon",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The vineyard follows the river Vienne, and it also lies on the left banks of the Indre and the Loire. On both sides of the Vienne, vines grow on slopes and on the edge of the plateau. Where the two rivers meet, the land is flat and open.\n\nThis is the west end of Touraine. It is warmer and drier than the rest. Spring is mild, so the vines start early. Fig trees and palms grow here too.\n\nTwo kinds of soil make two kinds of wine. Chalk slopes give reds with good tannin. Sand and gravel give lighter, fruity reds.",
+   "original": "Le vignoble est implanté le long de la vallée de la Vienne ainsi que sur les rives gauches de l’Indre et de la Loire. De part et d’autre de la Vienne, le vignoble occupe les coteaux et les rebords des plateaux, tandis que dans la région du Véron, qui est la zone de confluence avec la Loire, le vignoble est implanté au cœur d’un paysage plus ouvert. Sur les 18 communes du département d'Indre-et-Loire dont les territoires constituent la zone géographique, les sols les plus caractéristiques sont issus : - soit, des différentes formations sédimentaires du Crétacé supérieur : le Cénomanien, le Turonien et le Sénonien (craies tendres du Turonien, et formations argilo-siliceuses du Sénonien) ; - soit, des formations sablo-graveleuses filtrantes du lit majeur de la Vienne. Située à l’extrémité occidentale de la Touraine, la zone géographique bénéficie d’un climat de type océanique à semi-continental, particulièrement plus chaud et plus sec que le reste de la région. Au printemps, la douceur des températures permet un démarrage précoce de la végétation. La présence d’essences végétales méridionales et même subtropicales (Magnolia, figuiers, palmiers….) témoigne des caractéristiques climatiques particulières de la zone géographique. Ces caractéristiques particulières sont liées à l’influence bénéfique des courants d’air générés par les deux cours d’eau effectuant un drainage naturel des masses d’air froid.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4335",
+     "title": "Cahier des charges: Chinon",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Vines have grown around Chinon since Roman times. The town lies on two rivers, so wine could travel to Nantes by boat. Under the Plantagenet kings, in the Middle Ages, it was served at the royal court. The writer Rabelais came from this land. In his book “Gargantua”, he praised the “good Breton wine”: Breton is the local name of Cabernet Franc, which came up the Loire from Nantes. Growers dug cellars in the soft chalk under the slopes.",
+  "key_dates": [
+   {
+    "year": 1534,
+    "event": "Rabelais praises the wine in “Gargantua”"
+   },
+   {
+    "year": 1937,
+    "event": "Growers found their association (24 May); AOC recognised (31 July)"
+   },
+   {
+    "year": 2009,
+    "event": "The vineyard has grown from 550 to 2,400 hectares"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4335",
+    "title": "Cahier des charges: Chinon",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/491/chinon",
+    "title": "AOC Chinon (in French)",
+    "publisher": "Hachette Vins (wine guide)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "id": "fr-coteaux-du-layon-saint-lambert-du-lattay-ou-saint-lambert",
+ "name": {
+  "local": "Coteaux du Layon Saint-Lambert-du-Lattay ou Saint-Lambert"
+ },
+ "country": "FR",
+ "parent": "fr-coteaux-du-layon",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Coteaux du Layon Saint-Lambert-du-Lattay ou Saint-Lambert",
+  "status": "national_only",
+  "year_created": {
+   "value": 1950,
+   "note": "AOC Coteaux du Layon recognised by decree of 18 February 1950 (already allowing the 6 commune names). Current cahier des charges homologated by arrêté of 5 December 2025 (JORF 17 December 2025, BO Agri 25 December 2025)."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Coteaux du Layon"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-coteaux-du-layon-saint-lambert-du-lattay-ou-saint-lambert.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.63494,
+   47.28909
+  ],
+  "bbox": [
+   -0.67933,
+   47.27813,
+   -0.60232,
+   47.31882
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chenin-blanc"
+  ],
+  "unresolved": [],
+  "note": "Still sweet white only (cahier III, V, VII.1b): 100% Chenin B exclusively, hand-harvested in successive tries; ≥255 g/l must sugar (≥15.0% natural), ≥51 g/l fermentable sugar (IX.1b).",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-d26eabb2-cb5c-4667-8a66-121925a37a7c/telechargement",
+    "title": "Cahier des charges de l’AOC « Coteaux du Layon » (arrêté du 5 décembre 2025, JORF 17 décembre 2025, BO Agri 25 décembre 2025)",
+    "publisher": "Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053035960",
+    "title": "Arrêté du 5 décembre 2025 homologuant le cahier des charges de l’AOC « Coteaux du Layon » (JORF n° 295, 17 décembre 2025)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Saint-Lambert-du-Lattay (short form Saint-Lambert) is one of 6 commune-of-origin names of AOC Coteaux du Layon (cahier II.1). Labels use either « Saint-Lambert-du-Lattay » or « Saint-Lambert » (never joined by « ou » on a label, cahier II.1). Cahier X.2 groups Saint-Lambert-du-Lattay among the gently sloping left-bank slopes yielding powerful and harmonious wines. AOC Coteaux du Layon was recognised on 18 February 1950 (already allowing the 6 commune names); the current cahier was homologated by arrêté of 5 December 2025 (JORF 17 December 2025). Still sweet white only, 100% Chenin B.",
+  "key_dates": [
+   {
+    "year": 1950,
+    "event": "AOC Coteaux du Layon recognised (decree of 18 February 1950, allowing the 6 commune names)"
+   },
+   {
+    "year": 2025,
+    "event": "Current cahier homologated (arrêté of 5 December 2025, JORF 17 December 2025, BO Agri 25 December 2025)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-d26eabb2-cb5c-4667-8a66-121925a37a7c/telechargement",
+    "title": "Cahier des charges de l’AOC « Coteaux du Layon » (arrêté du 5 décembre 2025, JORF 17 décembre 2025, BO Agri 25 décembre 2025)",
+    "publisher": "Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053035960",
+    "title": "Arrêté du 5 décembre 2025 homologuant le cahier des charges de l’AOC « Coteaux du Layon » (JORF n° 295, 17 décembre 2025)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

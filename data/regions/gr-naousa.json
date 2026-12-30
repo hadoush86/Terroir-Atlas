@@ -1,0 +1,230 @@
+{
+ "id": "gr-naousa",
+ "name": {
+  "local": "Νάουσα",
+  "translit": "Naousa",
+  "alt": [
+   "Naoussa"
+  ]
+ },
+ "country": "GR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GR-A1610",
+  "status": "registered",
+  "year_created": {
+   "value": 1971,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11098",
+     "title": "Technical file PDO-GR-A1610 (Naoussa)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Royal Decree 502 of 16 July 1971."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1981-06-11"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GR-A1610 — Νάουσα",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7267"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/gr/gr-naousa.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   22.03949,
+   40.61585
+  ],
+  "bbox": [
+   21.882,
+   40.50221,
+   22.19979,
+   40.73428
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "xynomavro"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "xynomavro": "Xinomavro"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-GR-A1610",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-GR-A1610_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80,
+   "max_yield_kg_ha": 10000,
+   "ageing": [
+    {
+     "term": "Réserve (Epilegmenos)",
+     "rule": "Dry red: at least 2 years, with 12 months in oak barrels and 6 in bottle"
+    },
+    {
+     "term": "Grande Réserve (Eidika Epilegmenos)",
+     "rule": "Dry red: at least 4 years, with 18 months in oak barrels and 18 in bottle"
+    }
+   ],
+   "vineyard_practice": "Bush vines or rows on wires, pruned short.",
+   "note": "Maximum yield is 80 hl/ha (10,000 kg/ha). The rules set no minimum ageing for standard Naoussa."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11098",
+    "title": "Technical file PDO-GR-A1610 (Naoussa)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Naoussa is always red. It may be dry (up to 4 g/l of sugar), semi-dry (4.5 to 17.5 g/l) or semi-sweet (17.5 to 45 g/l). Each needs at least 11% vol of alcohol and 3.5 g/l of acidity.\n\nA classic dry Naoussa has high acidity, medium colour and a quiet scent of tomato paste and olive. Its tannins are hard at first and need time to soften. Some sites give deeper colour, more fruit and a softer feel.\n\nIn short: ruby to deep red, with brown glints when old. The nose joins tomato and olive to red fruit, spice, dried plum, smoke and nuts. The body is full, with structure and finesse, and the wine can age for a long time.",
+   "original": "Οίνος ερυθρός ξηρός, ημίξηρος, ημίγλυκος. […] Μια περιγραφή η οποία χαρακτηρίζει μια κλασσική Νάουσα είναι ότι πρόκειται για οίνο με υψηλή οξύτητα, μέτριας έντασης χρώμα, διακριτικό άρωμα που κυριαρχείται από φυτικούς χαρακτήρες (ντοματοπολτός, ελιά), σκληρές και πολλές φορές επιθετικές τανίνες, που απαιτούν περισσότερο χρόνο παλαίωσης για να «μαλακώσουν». […] Όψη: έντονο κόκκινο, ρουμπινί έως και βαθυκόκκινο χρώμα, καστανές ανταύγειες στην παλαίωση. Οσμή: πολύπλοκα αρώματα που συνδυάζουν τους τυπικούς χαρακτήρες ντοματοπολτού και ελιάς με αυτά των κόκκινων φρούτων και μπαχαρικών, αποξηραμένου δαμάσκηνου, καπνού και ξηρών καρπών ενώ κατά την παλαίωση αναπτύσσεται σύνθετο μπουκέτο. Γεύση: σώμα γεμάτο, με δομή, φινέτσα και αρωματική ένταση που διαρκεί, μεγάλη επιδεκτικότητα στην παλαίωση.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11098",
+     "title": "Technical file PDO-GR-A1610 (Naoussa)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The name of the grape means “sour-black”, and it fits: the wine has much acidity and much tannin. The grapes are rather poor in colour, so the tannins do most of the work. They make the wine sturdy and let it age for many years. With time it gains scents of plum, jam and honey.\n\nThe climate is Mediterranean with a continental touch. About 650 mm of rain falls a year, mostly in autumn and winter. A soil and climate study split the zone into 13 soil areas and six climate areas. The warmest lies at Trilofos and Stenimachos, at 100–150 metres. The coldest lies at Fytia and in the hills above Naoussa, over 350 metres up, where the vines bud late.\n\nThe soils are mostly medium to heavy and hold water well. Beneath them lie many kinds of rock, among them limestone, marl, schist, serpentine and river gravel. Most soils are neutral to alkaline; a few in the Polla Nera area are acid.",
+   "original": "Τα υφιστάμενα επιστημονικά δεδομένα για την ποικιλία τεκμηριώνουν την άποψη ότι η ονομασία της «ξινό-μαύρο» συνάδει με τα βασικά χαρακτηριστικά των σταφυλιών και των οίνων της. […] Ο έντονα τανικός χαρακτήρας της ποικιλίας προσδιορίζει το «ρωμαλέο» χαρακτήρα των οίνων της και καθιστά δυνατή τη μακρόχρονη παλαίωσή τους. […] Τα εδάφη της περιοχής είναι κυρίως μέσης ως βαριάς μηχανικής σύστασης με μεγάλη υδατοχωρητικότητα […]. Τα εδάφη της ζώνης είναι στην πλειονότητά τους ουδέτερης ως αλκαλικής αντίδρασης (με εξαίρεση κάποιες περιοχές των Πολλών Νερών […]). Η μελέτη όλων των διαθέσιμων χαρακτηριστικών του εδάφους, επέτρεψε τη διάκριση της ζώνης σε 13 υποπεριοχές. […] Το κλίμα της περιοχής χαρακτηρίζεται […] ως εύκρατο μεσογειακό, με τάσεις ηπειρωτικού κλίματος. Οι βροχοπτώσεις φθάνουν τα 650 mm, και κατανέμονται κυρίως στη διάρκεια του φθινοπώρου-χειμώνα […]. […] συνηγορούν στη διάκριση της αμπελουργικής ζώνης σε 6 «κλιματικές» περιοχές.",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11098",
+     "title": "Technical file PDO-GR-A1610 (Naoussa)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "A tax register of 1528 already lists vineyards here. A French traveller wrote in 1831 that Naoussa wine was to Macedonia what Burgundy was to France. Around 1900 it travelled to central and eastern Europe and to Alexandria. Then phylloxera, the vine pest, and two world wars destroyed the vineyards. Replanting began in the late 1960s, and in 1971 Naoussa became a protected name.",
+  "key_dates": [
+   {
+    "year": 1528,
+    "event": "Tax register lists Naoussa as a place of vineyards"
+   },
+   {
+    "year": 1831,
+    "event": "Cousinéry compares its wine with Burgundy"
+   },
+   {
+    "year": 1971,
+    "event": "Royal Decree 502 creates the protected name"
+   },
+   {
+    "year": 1987,
+    "event": "Naoussa is named an International City of Vine and Wine"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11098",
+    "title": "Technical file PDO-GR-A1610 (Naoussa)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.winesofnaoussa.com/en/region.html",
+    "title": "The Naoussa PDO zone: history, Vermio, climate, soils",
+    "publisher": "Winemakers and Winegrowers Association of Naoussa",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

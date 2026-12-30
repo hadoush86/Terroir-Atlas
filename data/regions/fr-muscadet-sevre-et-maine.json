@@ -1,0 +1,241 @@
+{
+ "id": "fr-muscadet-sevre-et-maine",
+ "name": {
+  "local": "Muscadet Sèvre et Maine"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [
+  "fr-muscadet-sevre-et-maine-clisson",
+  "fr-muscadet-sevre-et-maine-gorges",
+  "fr-muscadet-sevre-et-maine-le-pallet"
+ ],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0494",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-55d03fa0-d4a5-4687-81e0-55c6353e73e2/telechargement",
+     "title": "Cahier des charges: Muscadet Sèvre et Maine (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC recognised by the decree of 14 November 1936."
+  },
+  "governing_body": "Fédération des Vins de Nantes",
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin sur lie, Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges approved by the arrêté of 26 November 2025 (JORF 29 November 2025)",
+   "year": 2025,
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-55d03fa0-d4a5-4687-81e0-55c6353e73e2/telechargement",
+     "title": "Cahier des charges: Muscadet Sèvre et Maine (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0494 — Muscadet Sèvre et Maine",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1743"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-muscadet-sevre-et-maine.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -1.2016,
+   47.13816
+  ],
+  "bbox": [
+   -1.51394,
+   47.01451,
+   -1.15136,
+   47.30198
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "melon"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "melon": "Melon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0494",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0494_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 66.0,
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "Muscadet Sèvre et Maine, with or without “sur lie”",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 66.0
+    },
+    {
+     "wine": "",
+     "wine_en": "the seven complementary geographical names",
+     "base_hl_ha": 45.0,
+     "ceiling_hl_ha": 50.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-55d03fa0-d4a5-4687-81e0-55c6353e73e2/telechargement",
+    "title": "Cahier des charges: Muscadet Sèvre et Maine (arrêté of 26 November 2025)",
+    "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-22",
+    "tier": "official",
+    "note": "Version of 2025; later amendments may change these figures."
+   },
+   "note": "All the wines stay on their fine lees until at least 1 March after the harvest. “Sur lie” wines spend no more than one summer in tank or barrel and are bottled between 1 March after the harvest and 30 June of the second year after it. Wines from Château-Thébaud, Clisson, Gorges, Goulaine, Monnières–Saint-Fiacre, Mouzillon–Tillières and Le Pallet stay on their lees until at least 1 October of the second year after the harvest, are bottled at the winery where they were made, and are sold from the 60th day after bottling.",
+   "min_planting_density_vines_ha": 5000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Muscadet Sèvre et Maine is a still, dry white wine. Its balance is subtle, between roundness and freshness, with a complex bouquet that is mostly fruity or floral. It is bottled with care, to keep and bring out its aromas.\n\nWines labelled “sur lie” (aged on their lees) are usually rounder on the palate, with a more complex nose. They can have a slight prickle, from carbon dioxide left over from fermentation.\n\nLong ageing on the lees sometimes gives wines that keep well, such as those carrying one of the seven named-area labels.\n\nAnalysis: fermentable sugar (glucose and fructose) is at most 3 g/L, and total alcohol after enrichment at most 12% vol.",
+   "original": "Les vins de l’appellation d’origine contrôlée « Muscadet Sèvre et Maine » sont blancs, secs et tranquilles. Ils présentent un équilibre gustatif subtil, entre rondeur et fraîcheur, et développent un bouquet complexe d’arômes à dominante fruitée ou florale. Ils sont conditionnés soigneusement en bouteilles pour préserver et amplifier l’expression de leur richesse aromatique.\n\nLes vins bénéficiant de la mention « sur lie » présentent généralement un équilibre en bouche orienté davantage vers la rondeur, un bouquet olfactif plus complexe et ils peuvent présenter un léger perlant dû au gaz carbonique résiduel formé lors de la fermentation alcoolique. […]\n\nUn élevage prolongé confère parfois aux vins une bonne aptitude au vieillissement, comme pour les vins bénéficiant d’une dénomination géographique complémentaire […]\n\nLes vins présentent, après fermentation, une teneur maximale en sucres fermentescibles (glucose et fructose) de 3 grammes par litre. […] Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12 %.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-55d03fa0-d4a5-4687-81e0-55c6353e73e2/telechargement",
+     "title": "Cahier des charges: Muscadet Sèvre et Maine (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Published in the Bulletin officiel on 11 December 2025. Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Many rivers and streams cut through this land, so the relief is broken. East of Nantes, vines cover the slopes above the Loire and the Goulaine marsh; further south they follow the sides of the Sèvre, the Maine and their streams. This is the central part of the Muscadet area, in parts of the Loire-Atlantique, Maine-et-Loire and Vendée.\n\nThe Atlantic is close and shapes the climate, with some differences. Winters are generally very mild, above all in the north, near the Loire and the Goulaine marsh, and in the west. They are clearly colder towards the south-east. Summers usually stay cool thanks to sea breezes, with little rain and plenty of sun.\n\nThe rocks are old and varied. Mica schist leads in the north and north-east, with gneiss and veins of green rock around the Goulaine marsh. A large mass of gabbro lies in the east. The west rests mostly on gneiss and granodiorite, and a fault in the south marks off a block of coarse-grained granite.\n\nSandy clay with pebbles covers the old rock in places. Even so, the soils are mostly brown, sandy and stony, and drain well; over gabbro they can hold more clay.",
+   "original": "Le vignoble de l’appellation d’origine contrôlée « Muscadet Sèvre et Maine » est caractérisé par un relief tourmenté lié à un réseau hydrographique particulièrement dense. A l’est de la ville de Nantes, sur les pentes qui surplombent la Loire et le marais de Goulaine, ou plus au sud sur les versants de la Sèvre, de la Maine et de leurs affluents, les parcelles de vigne occupent les coteaux et modèlent les paysages. Ce territoire constitue la partie centrale de la zone géographique de l’appellation d’origine contrôlée « Muscadet » et s’étend sur une partie des départements de la Loire-Atlantique, de Maine-et-Loire et de la Vendée.\n\nFortement influencé par la proximité de l’océan Atlantique, le climat de la zone géographique présente cependant quelques nuances. Ainsi, les températures hivernales, généralement très douces, sont particulièrement tempérées au nord, à proximité de la Loire et du marais de Goulaine […] ainsi que dans l’ouest de la zone […] Elles sont sensiblement plus froides vers le sud-est […] Les étés restent généralement frais sous l’effet des brises océaniques, avec des précipitations déficitaires et un ensoleillement important.\n\nLa structure géologique de la zone géographique montre une grande diversité de roches mises en place à l’ère Primaire : les micaschistes dominent au nord et au nord-est, associés, sur les pourtours du marais de Goulaine, à des gneiss entrecoupés de filons de roches vertes […] ; à l’est, se trouve un important massif de gabbros […] ; la partie occidentale de la zone géographique repose sur un substratum composé surtout d’orthogneiss, ainsi que de gneiss peu acides et d’une granodiorite […] ; au sud, une faille isole un massif de granite à gros grains […]\n\nDes sédiments sablo-argileux plus ou moins riches en galets recouvrent localement le socle primaire. Malgré leur diversité, ces formations sont le plus souvent à l’origine de sols bruns filtrants, sableux et caillouteux, parfois enrichis en argiles sur les sous-sols composés de gabbros.",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-55d03fa0-d4a5-4687-81e0-55c6353e73e2/telechargement",
+     "title": "Cahier des charges: Muscadet Sèvre et Maine (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Published in the Bulletin officiel on 11 December 2025. Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "history": {
+  "text": "Saint Martin, the monk who founded the abbey of Vertou in the 6th century, was the first to organise vine growing on the slopes of the Sèvre and the Maine. Through the Middle Ages the vineyard spread along the stretches of these rivers that boats could use. From the 16th century, encouraged by the international merchants of Nantes, the Melon grape took hold for good. The name Muscadet first appears in 1635, on a lease kept in Gorges. The vineyard was wrecked in the wars of the Vendée in 1793–1794 and hit again by phylloxera, then replanted in rows. In 2023 about 390 growers worked some 6,000 hectares, and more than half of the wine was labelled “sur lie”.",
+  "key_dates": [
+   {
+    "year": 1635,
+    "event": "The name Muscadet first appears, on a lease kept in Gorges"
+   },
+   {
+    "year": 1793,
+    "event": "The wars of the Vendée damage the vineyard (1793–1794)"
+   },
+   {
+    "year": 1925,
+    "event": "Growers around La Haie-Fouassière win a court case to use the name “Muscadet Grands Crus de Sèvre et Maine”"
+   },
+   {
+    "year": 1936,
+    "event": "AOC Muscadet Sèvre et Maine"
+   },
+   {
+    "year": 1977,
+    "event": "The rules for “sur lie” are set"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-55d03fa0-d4a5-4687-81e0-55c6353e73e2/telechargement",
+    "title": "Cahier des charges: Muscadet Sèvre et Maine (arrêté of 26 November 2025)",
+    "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

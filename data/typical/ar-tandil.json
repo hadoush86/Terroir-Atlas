@@ -1,0 +1,88 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Tandil"
+  ],
+  "label": "the department of Tandil"
+ },
+ "year": 2025,
+ "total_ha": 8,
+ "grapes": [
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 21.9,
+   "ha": 2,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 21.3,
+   "ha": 2,
+   "id": "cot"
+  },
+  {
+   "name": "Tannat",
+   "colour": "red",
+   "pct": 17.2,
+   "ha": 1,
+   "id": "tannat"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 14.9,
+   "ha": 1,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 5.3,
+   "ha": 0,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 4.0,
+   "ha": 0,
+   "id": "cabernet-franc"
+  },
+  {
+   "name": "Viognier",
+   "colour": "white",
+   "pct": 3.6,
+   "ha": 0,
+   "id": "viognier"
+  },
+  {
+   "name": "Pinot Negro",
+   "colour": "red",
+   "pct": 3.6,
+   "ha": 0,
+   "id": "pinot-noir"
+  }
+ ],
+ "other_pct": 8.2,
+ "colours": {
+  "red": 74.0,
+  "white": 26.0
+ },
+ "note": "Share of vineyard area by variety in the department of Tandil, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. ",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-tandil"
+}

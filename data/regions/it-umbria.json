@@ -1,0 +1,469 @@
+{
+ "id": "it-umbria",
+ "name": {
+  "local": "Umbria"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0857",
+  "status": "registered",
+  "year_created": {
+   "value": 1995,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://italianwinecentral.com/denomination/igp-umbria/",
+     "title": "IGP Umbria",
+     "publisher": "Italian Wine Central",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ],
+   "note": "Established as an IGT in 1995, says Italian Wine Central. The EU document does not give the year."
+  },
+  "governing_body": "Regione Umbria (regional government), which applied for the name",
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0857 — Umbria",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5933"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vernaccia-nera",
+   "vermentino",
+   "verdicchio-bianco",
+   "canaiolo-nero",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "bellone",
+   "barbera-nera",
+   "alicante-42205",
+   "aleatico",
+   "albana-bianca",
+   "aglianico",
+   "grechetto-bianco",
+   "garganega",
+   "gamay-noir",
+   "gaglioppo",
+   "foglia-tonda",
+   "fiano",
+   "dolcetto",
+   "greco-nero",
+   "greco",
+   "grechetto-rosso",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "cesanese-d-affile",
+   "cesanese-comune",
+   "pecorino",
+   "passerina",
+   "mueller-thurgau-weiss",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "manzoni-bianco",
+   "sciaccarello",
+   "malvasia-22968",
+   "malvasia-del-lazio",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "cot",
+   "maiolica",
+   "maceratino",
+   "lacrima",
+   "tannat",
+   "syrah",
+   "silvaner-gruen",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "sagrantino",
+   "trebbiano-toscano",
+   "trebbiano-spoletino",
+   "trebbiano-giallo",
+   "gewuerztraminer",
+   "friulano",
+   "teroldego",
+   "welschriesling",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "rebo",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "viognier",
+   "vernaccia-di-san-gimignano"
+  ],
+  "unresolved": [
+   {
+    "name": "Biancame",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "Greco Bianco",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Every variety the EU document names for this wine. The rules do not say which of them must lead. 3 names in that list could not be matched to a variety in the atlas: Vernaccia di San Gimignano, Biancame, Greco Bianco.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0857",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0857_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0857",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0857_sd0.txt."
+   }
+  ],
+  "principal": [
+   "vernaccia-nera",
+   "vermentino",
+   "verdicchio-bianco",
+   "canaiolo-nero",
+   "vernaccia-di-san-gimignano",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "bellone",
+   "barbera-nera",
+   "alicante-42205",
+   "aleatico",
+   "albana-bianca",
+   "aglianico",
+   "grechetto-bianco",
+   "garganega",
+   "gamay-noir",
+   "gaglioppo",
+   "foglia-tonda",
+   "fiano",
+   "falanghina-flegrea",
+   "dolcetto",
+   "bruni-54",
+   "greco-nero",
+   "greco",
+   "grechetto-rosso",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "cesanese-d-affile",
+   "cesanese-comune",
+   "pecorino",
+   "passerina",
+   "mueller-thurgau-weiss",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "manzoni-bianco",
+   "sciaccarello",
+   "malvasia-22968",
+   "malvasia-del-lazio",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "cot",
+   "maiolica",
+   "maceratino",
+   "lacrima",
+   "tannat",
+   "syrah",
+   "silvaner-gruen",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "sagrantino",
+   "trebbiano-toscano",
+   "trebbiano-spoletino",
+   "trebbiano-giallo",
+   "gewuerztraminer",
+   "friulano",
+   "teroldego",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "rebo",
+   "primitivo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "viognier",
+   "welschriesling"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0857",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0857_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Vernaccia di San Gimignano",
+   "Biancame",
+   "Greco Bianco"
+  ],
+  "spec_names": {
+   "vernaccia-nera": "Vernaccia Nera",
+   "vermentino": "Vermentino",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "canaiolo-nero": "Canaiolo nero",
+   "vernaccia-di-san-gimignano": "Canaiolo Bianco",
+   "calabrese": "Calabrese",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "bombino-bianco": "Bombino Bianco",
+   "bellone": "Bellone",
+   "barbera-nera": "Barbera",
+   "alicante-42205": "Alicante",
+   "aleatico": "Aleatico",
+   "albana-bianca": "Albana",
+   "aglianico": "Aglianico",
+   "grechetto-bianco": "Grechetto",
+   "garganega": "Garganega",
+   "gamay-noir": "Gamay",
+   "gaglioppo": "Gaglioppo",
+   "foglia-tonda": "Foglia Tonda",
+   "fiano": "Fiano",
+   "falanghina-flegrea": "Falanghina",
+   "dolcetto": "Dolcetto",
+   "bruni-54": "Incrocio Bruni 54",
+   "greco-nero": "Greco Nero",
+   "greco": "Greco",
+   "grechetto-rosso": "Grechetto Rosso",
+   "ciliegiolo": "Ciliegiolo",
+   "chardonnay-blanc": "Chardonnay",
+   "cesanese-d-affile": "Cesanese d'Affile",
+   "cesanese-comune": "Cesanese Comune",
+   "pecorino": "Pecorino",
+   "passerina": "Passerina",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "mostosa": "Mostosa",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "montonico-bianco": "Montonico Bianco",
+   "montepulciano": "Montepulciano",
+   "merlot-noir": "Merlot",
+   "manzoni-bianco": "Manzoni Bianco",
+   "sciaccarello": "Mammolo",
+   "malvasia-22968": "Malvasia",
+   "malvasia-del-lazio": "Malvasia del Lazio",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-bianca-di-candia": "Malvasia Bianca di Candia",
+   "cot": "Malbech",
+   "maiolica": "Maiolica",
+   "maceratino": "Maceratino",
+   "lacrima": "Lacrima",
+   "tannat": "Tannat",
+   "syrah": "Syrah",
+   "silvaner-gruen": "Sylvaner Verde",
+   "semillon": "Semillon",
+   "sauvignon-blanc": "Sauvignon",
+   "sangiovese": "Sangiovese",
+   "sagrantino": "Sagrantino",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "trebbiano-spoletino": "Trebbiano Spoletino",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "gewuerztraminer": "Traminer Aromatico",
+   "friulano": "Tocai Friulano",
+   "teroldego": "Teroldego",
+   "riesling-weiss": "Riesling",
+   "refosco-dal-peduncolo-rosso": "Refosco dal Peduncolo Rosso",
+   "rebo": "Rebo",
+   "primitivo": "Primitivo",
+   "pinot-noir": "Pinot Nero",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-blanc": "Pinot Bianco",
+   "verdot-petit": "Petit Verdot",
+   "viognier": "Viogner",
+   "welschriesling": "Riesling Italico"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-umbria.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   12.43003,
+   42.99743
+  ],
+  "bbox": [
+   11.89189,
+   42.36497,
+   13.26416,
+   43.61672
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITE22 Terni, ITE21 Perugia). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0857",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0857_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine is straw yellow, with a pleasant scent. It is fresh and lightly fruity.\n\nRed wine is ruby. It has a delicate, winy scent, good body and a savoury taste.\n\nBoth can be dry, sweet or anything between. When a grape is named on the label, the wine should show the character of that grape.",
+   "original": "Vino Bianco: colore: giallo paglierino; odore: gradevole, caratteristico; sapore: dall’asciutto al dolce, fresco, di gusto leggermente fruttato; Vino Rosso: colore: rosso rubino più o meno intenso; odore: vinoso, delicato, con profumo caratteristico; sapore: dall’asciutto al dolce, sapido, di buon corpo.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/23557",
+     "title": "Umbria: single document (in Italian)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The name covers the whole region of Umbria: the provinces of Perugia and Terni.\n\nThe land has many kinds of soil, because the rocks, the slopes and the height change from place to place.\n\nVines have been part of the Umbrian countryside for many centuries.",
+   "original": "La Regione Umbria è caratterizzata da numerosi tipi di suolo come conseguenza delle diverse litologie affioranti, della morfologia e dell’altimetria. […] La coltivazione della vite caratterizza da molti secoli il paesaggio agrario umbro.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/23557",
+     "title": "Umbria: single document (in Italian)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Biancame",
+     "Greco Bianco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Vernaccia di San Gimignano",
+     "Biancame",
+     "Greco Bianco"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "The Etruscans already took great care of their vines in Umbria. Their ways of pruning stayed in use for a long time. In the 1st century, the Roman writer Pliny the Elder described how far local winegrowing had come. In the early 1960s, Giorgio Lungarotti planted vineyards and made Umbrian wine known abroad. In the 1970s, many farmers turned from wheat to vines.",
+  "key_dates": [
+   {
+    "year": 1995,
+    "event": "Umbria becomes an IGT"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/23557",
+    "title": "Umbria: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.decanter.com/features/the-essence-of-umbria-regional-profile-248118/",
+    "title": "The essence of Umbria: regional profile",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://italianwinecentral.com/denomination/igp-umbria/",
+    "title": "IGP Umbria",
+    "publisher": "Italian Wine Central",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine",
+   "Semi-Sparkling Wine"
+  ],
+  "rules": {
+   "ageing": [
+    {
+     "term": "Grape named on the label",
+     "rule": "At least 85% of that grape"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 17,000 kg of grapes per hectare for red, and 14,000 when a grape is named"
+    }
+   ],
+   "note": "The rules set no minimum ageing, says Italian Wine Central."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/23557",
+    "title": "Umbria: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

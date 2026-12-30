@@ -1,0 +1,457 @@
+{
+ "id": "de-rheinhessen",
+ "name": {
+  "local": "Rheinhessen"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-DE-A1274",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "sources": [
+    {
+     "url": "https://www.winesofgermany.com/our-regions/growing-area/70/rheinhessen",
+     "title": "Rheinhessen (growing area)",
+     "publisher": "Deutsches Weininstitut (Wines of Germany)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/weing_1994/BJNR146710994.html",
+     "title": "Weingesetz (WeinG 1994), § 3 Bestimmte Anbaugebiete (in German)",
+     "publisher": "Bundesministerium der Justiz (gesetze-im-internet.de)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "No single national founding year is given in the checked sources: the region took the name Rheinhessen in 1816 and is listed among Germany’s 13 quality wine regions in § 3 of the German Wine Act (Weingesetz 1994). The EU register dates its protection from 18 September 1973."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-DE-A1274 — Rheinhessen",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4654"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "hierarchy",
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-rheinhessen.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   8.14247,
+   49.81109
+  ],
+  "bbox": [
+   7.85509,
+   49.58638,
+   8.45806,
+   50.03554
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "acolon",
+   "albalonga",
+   "arnsburger",
+   "auxerrois",
+   "bacchus-weiss",
+   "blaufraenkisch",
+   "bolero",
+   "bouvier",
+   "cabernet-carbon",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "cabernet-dorio",
+   "cabernet-dorsa",
+   "cabernet-franc",
+   "cabernet-mitos",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "dakapo",
+   "deckrot",
+   "domina",
+   "dornfelder",
+   "dunkelfelder",
+   "ehrenbreitsteiner",
+   "ehrenfelser",
+   "faberrebe",
+   "freisamer",
+   "helios",
+   "heroldrebe",
+   "hibernal",
+   "hoelder",
+   "huxelrebe",
+   "johanniter",
+   "juwel",
+   "kanzler",
+   "kerner",
+   "kernling",
+   "mariensteiner",
+   "merlot-noir",
+   "merzling",
+   "monarch",
+   "morio-muskat",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-hamburg",
+   "muscat-ottonel",
+   "neronet",
+   "nobling",
+   "optima",
+   "orion",
+   "ortega",
+   "palas",
+   "perle",
+   "phoenix",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-meunier",
+   "pinot-noir",
+   "pinot-precoce-noir",
+   "portugieser-blau",
+   "prinzipal",
+   "prior",
+   "regent",
+   "regner",
+   "reichensteiner",
+   "rieslaner",
+   "riesling-weiss",
+   "rondo",
+   "rotberger",
+   "rubinet",
+   "saint-laurent",
+   "saphira",
+   "sauvignon-blanc",
+   "scheurebe",
+   "schiava-grossa",
+   "schoenburger",
+   "septimer",
+   "siegerrebe",
+   "silcher",
+   "silvaner-blau",
+   "silvaner-gruen",
+   "sirius",
+   "solaris",
+   "staufer",
+   "syrah",
+   "veltliner-gruen",
+   "wuerzer",
+   "zweigeltrebe-blau",
+   "bronner-17129",
+   "veltliner-fruehrot",
+   "hegel",
+   "muscat-a-petits-grains-rouges",
+   "savagnin-rose"
+  ],
+  "unresolved": [
+   {
+    "name": "Färbertraube",
+    "why": "ambiguous: [4053, 4380, 12304]"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-DE-A1274",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-DE-A1274_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "acolon": "Acolon",
+   "albalonga": "Albalonga",
+   "arnsburger": "Arnsburger",
+   "auxerrois": "Auxerrois",
+   "bacchus-weiss": "Bacchus",
+   "pinot-precoce-noir": "Blauer Frühburgunder",
+   "blaufraenkisch": "Blauer Limberger",
+   "portugieser-blau": "Blauer Portugieser",
+   "silvaner-blau": "Blauer Silvaner",
+   "pinot-noir": "Blauer Spätburgunder",
+   "schiava-grossa": "Blauer Trollinger",
+   "zweigeltrebe-blau": "Blauer Zweigelt",
+   "bolero": "Bolero",
+   "cabernet-carbon": "Cabernet Carbon",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-cubin": "Cabernet Cubin",
+   "cabernet-dorio": "Cabernet Dorio",
+   "cabernet-dorsa": "Cabernet Dorsa",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-mitos": "Cabernet Mitos",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "dakapo": "Dakapo",
+   "deckrot": "Deckrot",
+   "domina": "Domina",
+   "dornfelder": "Dornfelder",
+   "dunkelfelder": "Dunkelfelder",
+   "ehrenbreitsteiner": "Ehrenbreitsteiner",
+   "ehrenfelser": "Ehrenfelser",
+   "faberrebe": "Faberrebe",
+   "bouvier": "Findling",
+   "freisamer": "Freisamer",
+   "muscat-a-petits-grains-blancs": "Gelber Muskateller",
+   "silvaner-gruen": "Grüner Silvaner",
+   "veltliner-gruen": "Grüner Veltliner",
+   "helios": "Helios",
+   "heroldrebe": "Heroldrebe",
+   "hibernal": "Hibernal",
+   "huxelrebe": "Huxelrebe",
+   "hoelder": "Hölder",
+   "johanniter": "Johanniter",
+   "juwel": "Juwel",
+   "kanzler": "Kanzler",
+   "kerner": "Kerner",
+   "kernling": "Kernling",
+   "mariensteiner": "Mariensteiner",
+   "merlot-noir": "Merlot",
+   "merzling": "Merzling",
+   "monarch": "Monarch",
+   "morio-muskat": "Morio Muskat",
+   "muscat-ottonel": "Muskat Ottonel",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "pinot-meunier": "Müllerrebe",
+   "neronet": "Neronet",
+   "nobling": "Nobling",
+   "orion": "Orion",
+   "ortega": "Ortega",
+   "palas": "Palas",
+   "perle": "Perle",
+   "phoenix": "Phoenix",
+   "prinzipal": "Prinzipal",
+   "prior": "Prior",
+   "regent": "Regent",
+   "regner": "Regner",
+   "reichensteiner": "Reichensteiner",
+   "rieslaner": "Rieslaner",
+   "rondo": "Rondo",
+   "rotberger": "Rotberger",
+   "rubinet": "Rubinet",
+   "pinot-gris": "Ruländer",
+   "saint-laurent": "Saint Laurent",
+   "saphira": "Saphira",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "scheurebe": "Scheurebe",
+   "schoenburger": "Schönburger",
+   "septimer": "Septimer",
+   "siegerrebe": "Siegerrebe",
+   "silcher": "Silcher",
+   "sirius": "Sirius",
+   "solaris": "Solaris",
+   "staufer": "Staufer",
+   "syrah": "Syrah",
+   "pinot-blanc": "Weißer Burgunder",
+   "chasselas-blanc": "Weißer Gutedel",
+   "riesling-weiss": "Weißer Riesling",
+   "wuerzer": "Würzer",
+   "muscat-hamburg": "Muscat Hamburg",
+   "optima": "Optima",
+   "bronner-17129": "Bronner",
+   "veltliner-fruehrot": "Früher Roter Malvasier",
+   "hegel": "Hegel",
+   "muscat-a-petits-grains-rouges": "Roter Muskateller",
+   "savagnin-rose": "Roter Traminer"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "riesling-weiss",
+   "mueller-thurgau-weiss",
+   "pinot-noir",
+   "dornfelder",
+   "silvaner-gruen",
+   "pinot-gris",
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "schiava-grossa",
+   "pinot-meunier",
+   "blaufraenkisch",
+   "regent",
+   "chasselas-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-DE-A1274",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-DE-A1274_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 105.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Quality wine (Qualitätswein) must hold at least 7% alcohol. Beerenauslese and the like need only 5.5%. If the wine is enriched, which means its natural alcohol is raised in the cellar, total alcohol may reach 15%.\n\nDry means at most 4 g/L of sugar, or 9 g/L when total acidity is no more than 2 g/L below the sugar. Medium dry goes up to 12 g/L, or 18 g/L when total acidity is no more than 10 g/L below the sugar. Sweeter wines up to 45 g/L are called lieblich. The sugar may differ from the label by at most 3 g/L or 1 g/L, depending on which European list of taste terms applies.",
+   "original": "Analysemerkmale: 2.1. Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Mindestwerte, die bei den angegebenen Weinsorten erreicht werden müssen, um die Bezeichnung verwenden zu dürfen: •· Vorhandener Alkoholgehalt von mindestens 5,5%vol bei Beerenauslese etc. bzw. 7,0%vol bei Qualitätswein •· Gesamtalkoholgehalt nach Anreicherung max. 15%vol •· Gesamtzuckergehalt gemäß Anhang XIV Teil A +B der VO (EG) Nr. 607/2009 Unbeschadet der u. g. Verwendungsbedingungen in Anhang XIV Teil A darf der Zuckergehalt um nicht mehr als 3g/l und von Teil B um nicht mehr als 1g/l von der Angabe auf dem Etikett des Erzeugnisses abweichen. Geschmacksangabe bei Stillwein Zuckergehalt: trocken Wenn der Zuckergehalt folgende Werte nicht überschreitet: -4g/l oder 9g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 2 g/l niedriger ist als der Restzuckergehalt halbtrocken Wenn der Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte aber nicht überschreitet: -12g/l oder -18g/l, sofern der in g je Liter Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Restzuckergehalt. lieblich Wenn sein Zuckergehalt den vorgenannten Höchstwert überschreitet, aber nicht mehr als 45 g/l beträgt. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-DE-A1274",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1274_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "Rheinhessen covers much the same land as the hill country of the Mainz Basin. Plateaus of hard limestone are cut by broad valleys with gentle hills and lowlands. The highest plateaus reach 250 to 300 metres, and the lowlands lie at 100 to 150 metres.\n\nVines keep to the slopes, at 175 metres on average, mostly facing south-east to south-west. The average slope is only about 7%. Steep vineyards are found mainly around Nierstein and in Bingen.\n\nLimestone forms the plateaus and softer marl the slopes and lowlands. Loess, slope debris or river deposits cover most of both. Beneath lies older Rotliegend rock, which comes to the surface only in the far south-west and near Nierstein. Quartzite and slate appear near Bingen. Loess and loess loam matter most for the soils.\n\nThe year averages about 9.9 °C, and the growing season 14.6 °C. The coolest parts are in the south-west.",
+   "original": "Angaben zum geografischen Gebiet 8.1. Geografische Verhältnisse 8.1.1. Landschaft und Morphologie Das Weinanbaugebiet Rheinhessen ist in seiner Ausdehnung annähernd deck-ungsgleich mit dem rheinhessischen Tafel-und Hügelland bzw. dem Mainzer Becken. Das Relief Rheinhessens ist geprägt durch Plateaus aus widerständigem Kalkstein, welche durch breite Talungen mit sanften Hügeln und Niederungen durchschnitten werden. Die höchsten Plateaubereiche liegen zwischen 250 und 300 Metern über NN, wohingegen die Niederungen 100 bis 150 Meter über NN aufweisen. Der Weinbau konzentriert sich auf die Hangbereiche, die durch-schnittliche Hangneigung beträgt allerdings rund 7%. Steillagenanbau findet man insbesondere im Bereich um Nierstein und in Bingen. Im Durchschnitt wächst der Wein in einer Höhe von 175 Metern über NN. Es dominieren Expositionen von Südost bis Südwest. 8.1.2. Geologie Das Weinbaugebiet Rheinhessen wird überwiegend von tertiären und quartären Sedimenten aufgebaut, welche über einem Sockel aus Rotliegend-Gesteinen liegen. Diese Rotliegend-Gesteine treten lediglich im äußersten Südwesten von Rheinhessen und bei Nierstein an die Erdoberfläche (Niersteiner Horst). Der größte Teil von Rheinhessen ist von tertiären Gesteinen, welche überwiegend von quartären Sedimenten (Lösslehm, Flussterrassen, Auensedimente, Hangsedimente) überlagert werden. Die Plateaubereiche in Rheinhessen werden von tertiären Kalksteinen gebildet, wohingegen die Hang-, Hügel-und Niederungsbereiche in weicheren tertiären Mergeln entwickelt sind. Die Kalksteine der Plateaubereiche sind meist mit Löss überlagert, die Kalke und Mergel der Hangbereiche werden oft von Löss oder Hangsedimenten verschleiert, wohingegen die Mergel der Niederungszonen von Auen-, Terrassen-oder Um-lagerungssedimenten bedeckt sind. Im nordwestlichen Teil des Weinbaugebietes Rheinhessen in der Nähe von Bingen treten devonische Quarzite und Tonschiefer auf. Für die Bodenbildung stellt der Löss bzw. Lösslehm das wichtigste Ausgangs-substrat dar. 8.2. Natürliche Einflüsse Klimatisch lässt sich die weinbaulich genutzte Fläche im Anbaugebiet Rheinhessen wie folgt fassen: die Jahresdurchschnittstemperatur beträgt ca. 9,9 °C. Die Durchschnittstemperatur in der Vegetationsperiode liegt bei 14,6 °C. Die Areale mit den niedrigeren Jahresdurchschnittstemperaturen liegen im Südwesten des Anbaugebietes an der Grenze zum Saar-Nahe-Becken. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-DE-A1274",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1274_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Färbertraube"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Weissherbst",
+     "Qualitätswein",
+     "Kabinett",
+     "Spätlese",
+     "Auslese",
+     "Beerenauslese",
+     "Trockenbeerenauslese",
+     "Eiswein",
+     "Sekt b.A. (Sekt bestimmter Anbaugebiete)",
+     "Crémant",
+     "Qualitätsperlwein",
+     "Classic"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The Romans planted vines along the left bank of the Rhine, and Germany’s oldest documented vineyard site — the Niersteiner Glöck — lies in Rheinhessen. After the Congress of Vienna the left-bank territory passed to the Grand Duchy of Hesse-Darmstadt in 1816, giving the province its name, before joining Rhineland-Palatinate in 1946. Today it is Germany’s largest wine-growing region, listed among the 13 quality regions under § 3 of the German Wine Act (Weingesetz 1994).",
+  "key_dates": [
+   {
+    "year": 1816,
+    "event": "Territory becomes the province of Rheinhessen under Hesse-Darmstadt"
+   },
+   {
+    "year": 1946,
+    "event": "Rheinhessen becomes part of Rhineland-Palatinate"
+   },
+   {
+    "year": 1973,
+    "event": "EU wine register dates Rheinhessen PDO protection from 18 September"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.winesofgermany.com/our-regions/growing-area/70/rheinhessen",
+    "title": "Rheinhessen (growing area)",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.rheinhessen.de/staedte-entdecken",
+    "title": "Städte in Rheinhessen entdecken: Kultur, Wein und Geschichte (in German)",
+    "publisher": "Rheinhessen-Touristik GmbH",
+    "accessed": "2026-12-26",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.gesetze-im-internet.de/weing_1994/BJNR146710994.html",
+    "title": "Weingesetz (WeinG 1994), § 3 Bestimmte Anbaugebiete (in German)",
+    "publisher": "Bundesministerium der Justiz (gesetze-im-internet.de)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,606 @@
+{
+ "id": "de-rheingau",
+ "name": {
+  "local": "Rheingau"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-DE-A1273",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Rheingau.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Rheingau (file of 2011)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The specification names a wine-labelling notice of 7 January 1936 as the national decision behind the protected name. The name itself is older."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "spec_version": {
+   "text": "Produktspezifikation Rheingau (file of 2011)",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Rheingau.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Rheingau (file of 2011)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-DE-A1273 — Rheingau",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4653"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-rheingau.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   8.06408,
+   50.06182
+  ],
+  "bbox": [
+   7.77249,
+   49.97184,
+   9.53739,
+   51.19634
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "accent",
+   "acolon",
+   "affenthaler",
+   "albalonga",
+   "allegro",
+   "andre",
+   "arnsburger",
+   "auxerrois",
+   "bacchus-weiss",
+   "blauburger",
+   "blaufraenkisch",
+   "bolero",
+   "bouvier",
+   "cabernet-carbon",
+   "cabernet-carol",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "cabernet-dorio",
+   "cabernet-dorsa",
+   "cabernet-franc",
+   "cabernet-mitos",
+   "cabernet-sauvignon",
+   "cantaro-2065",
+   "chardonnay-blanc",
+   "chardonnay-rose",
+   "chasselas-blanc",
+   "dakapo",
+   "deckrot",
+   "domina",
+   "dornfelder",
+   "dunkelfelder",
+   "ehrenbreitsteiner",
+   "ehrenfelser",
+   "elbling-rot",
+   "elbling-weiss",
+   "faberrebe",
+   "fontanara",
+   "freisamer",
+   "goldriesling",
+   "gutenborner",
+   "helfensteiner",
+   "helios",
+   "heroldrebe",
+   "heunisch-weiss",
+   "hibernal",
+   "hoelder",
+   "huxelrebe",
+   "irsai-oliver",
+   "johanniter",
+   "juwel",
+   "kanzler",
+   "kerner",
+   "kernling",
+   "malingre-precoce",
+   "mariensteiner",
+   "merlot-noir",
+   "merzling",
+   "morio-muskat",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-hamburg",
+   "muscat-ottonel",
+   "neronet",
+   "nobling",
+   "optima",
+   "orion",
+   "orleans-gelb",
+   "ortega",
+   "osteiner",
+   "palas",
+   "perle",
+   "phoenix",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-meunier",
+   "pinot-noir",
+   "pinot-precoce-noir",
+   "piroso",
+   "portugieser-blau",
+   "primitivo",
+   "prinzipal",
+   "prior",
+   "raeuschling-weiss",
+   "reberger",
+   "regent",
+   "regner",
+   "reichensteiner",
+   "rieslaner",
+   "riesling-rot",
+   "riesling-weiss",
+   "rondo",
+   "rotberger",
+   "saint-laurent",
+   "saphira",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "scheurebe",
+   "schiava-grossa",
+   "schoenburger",
+   "septimer",
+   "serena",
+   "sibera",
+   "siegerrebe",
+   "silcher",
+   "silvaner-blau",
+   "silvaner-gruen",
+   "sirius",
+   "solaris",
+   "staufer",
+   "sulmer",
+   "syrah",
+   "tauberschwarz",
+   "veltliner-gruen",
+   "villaris",
+   "welschriesling",
+   "wildmuskat",
+   "wuerzer",
+   "zweigeltrebe-blau",
+   "bronner-17129",
+   "veltliner-fruehrot",
+   "hegel",
+   "muscat-a-petits-grains-rouges",
+   "savagnin-rose"
+  ],
+  "unresolved": [
+   {
+    "name": "Blauer Elbling",
+    "why": "ambiguous: [3864, 12651]"
+   },
+   {
+    "name": "Färbertraube",
+    "why": "ambiguous: [4053, 4380, 12304]"
+   },
+   {
+    "name": "Roter Räuschling",
+    "why": "not found in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-DE-A1273",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-DE-A1273_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "accent": "Accent",
+   "acolon": "Acolon",
+   "albalonga": "Albalonga",
+   "allegro": "Allegro",
+   "andre": "André",
+   "arnsburger": "Arnsburger",
+   "auxerrois": "Auxerrois",
+   "bacchus-weiss": "Bacchus",
+   "blauburger": "Blauburger",
+   "affenthaler": "Blauer Affenthaler",
+   "pinot-precoce-noir": "Blauer Frühburgunder",
+   "schiava-grossa": "Blauer Gelbhölzer",
+   "blaufraenkisch": "Blauer Limberger",
+   "portugieser-blau": "Blauer Portugieser",
+   "silvaner-blau": "Blauer Silvaner",
+   "pinot-noir": "Blauer Spätburgunder",
+   "zweigeltrebe-blau": "Blauer Zweigelt",
+   "bolero": "Bolero",
+   "cabernet-carbon": "Cabernet Carbon",
+   "cabernet-carol": "Cabernet Carol",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-cubin": "Cabernet Cubin",
+   "cabernet-dorio": "Cabernet Dorio",
+   "cabernet-dorsa": "Cabernet Dorsa",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-mitos": "Cabernet Mitos",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cantaro-2065": "Cantaro",
+   "chardonnay-blanc": "Chardonnay",
+   "chardonnay-rose": "Chardonnay Rosé",
+   "dakapo": "Dakapo",
+   "deckrot": "Deckrot",
+   "domina": "Domina",
+   "dornfelder": "Dornfelder",
+   "dunkelfelder": "Dunkelfelder",
+   "ehrenbreitsteiner": "Ehrenbreitsteiner",
+   "ehrenfelser": "Ehrenfelser",
+   "faberrebe": "Faberrebe",
+   "bouvier": "Findling",
+   "fontanara": "Fontanara",
+   "freisamer": "Freisamer",
+   "malingre-precoce": "Früher Malingre",
+   "muscat-a-petits-grains-blancs": "Gelber Muskateller",
+   "orleans-gelb": "Gelber Orleans",
+   "goldriesling": "Goldriesling",
+   "silvaner-gruen": "Grüner Silvaner",
+   "veltliner-gruen": "Grüner Veltliner",
+   "gutenborner": "Gutenborner",
+   "helfensteiner": "Helfensteiner",
+   "helios": "Helios",
+   "heroldrebe": "Heroldrebe",
+   "hibernal": "Hibernal",
+   "huxelrebe": "Huxelrebe",
+   "hoelder": "Hölder",
+   "irsai-oliver": "Irsay Oliver",
+   "johanniter": "Johanniter",
+   "juwel": "Juwel",
+   "kanzler": "Kanzler",
+   "kerner": "Kerner",
+   "kernling": "Kernling",
+   "mariensteiner": "Mariensteiner",
+   "merlot-noir": "Merlot",
+   "merzling": "Merzling",
+   "morio-muskat": "Morio Muskat",
+   "muscat-ottonel": "Muskat Ottonel",
+   "muscat-hamburg": "Muskat Trollinger",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "pinot-meunier": "Müllerrebe",
+   "neronet": "Neronet",
+   "nobling": "Nobling",
+   "orion": "Orion",
+   "ortega": "Ortega",
+   "osteiner": "Osteiner",
+   "palas": "Palas",
+   "perle": "Perle",
+   "phoenix": "Phoenix",
+   "piroso": "Piroso",
+   "primitivo": "Primitivo",
+   "prinzipal": "Prinzipal",
+   "prior": "Prior",
+   "reberger": "Reberger",
+   "regent": "Regent",
+   "regner": "Regner",
+   "reichensteiner": "Reichensteiner",
+   "rieslaner": "Rieslaner",
+   "rondo": "Rondo",
+   "rotberger": "Rotberger",
+   "elbling-rot": "Roter Elbling",
+   "riesling-rot": "Roter Riesling",
+   "pinot-gris": "Ruländer",
+   "saint-laurent": "Saint Laurent",
+   "saphira": "Saphira",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "sauvignon-gris": "Sauvignon Gris",
+   "scheurebe": "Scheurebe",
+   "schoenburger": "Schönburger",
+   "septimer": "Septimer",
+   "serena": "Serena",
+   "sibera": "Sibera",
+   "siegerrebe": "Siegerrebe",
+   "silcher": "Silcher",
+   "sirius": "Sirius",
+   "solaris": "Solaris",
+   "staufer": "Staufer",
+   "syrah": "Syrah",
+   "tauberschwarz": "Tauberschwarz",
+   "villaris": "Villaris",
+   "pinot-blanc": "Weißer Burgunder",
+   "elbling-weiss": "Weißer Elbling",
+   "chasselas-blanc": "Weißer Gutedel",
+   "heunisch-weiss": "Weißer Heunisch",
+   "riesling-weiss": "Weißer Riesling",
+   "raeuschling-weiss": "Weißer Räuschling",
+   "welschriesling": "Welschriesling",
+   "wildmuskat": "Wildmuskat",
+   "wuerzer": "Würzer",
+   "optima": "Optima",
+   "sulmer": "Sulmer",
+   "bronner-17129": "Bronner",
+   "veltliner-fruehrot": "Früher Roter Malvasier",
+   "hegel": "Hegel",
+   "muscat-a-petits-grains-rouges": "Roter Muskateller",
+   "savagnin-rose": "Roter Traminer"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "riesling-weiss",
+   "mueller-thurgau-weiss",
+   "pinot-noir",
+   "dornfelder",
+   "silvaner-gruen",
+   "pinot-gris",
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "schiava-grossa",
+   "pinot-meunier",
+   "blaufraenkisch",
+   "regent",
+   "chasselas-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-DE-A1273",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-DE-A1273_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 100.0,
+   "must_weight": [
+    {
+     "term": "Qualitätswein, white",
+     "value": 57,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Qualitätswein, Spätburgunder red",
+     "value": 66,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Qualitätswein, other red and rosé",
+     "value": 62,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Kabinett, white",
+     "value": 75,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Kabinett, red",
+     "value": 80,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Spätlese, white and rosé",
+     "value": 85,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Spätlese, red",
+     "value": 90,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Auslese, Riesling",
+     "value": 95,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Auslese, other white and rosé",
+     "value": 100,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Auslese, red",
+     "value": 105,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Beerenauslese and Eiswein",
+     "value": 125,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Trockenbeerenauslese",
+     "value": 150,
+     "unit": "Oechsle"
+    }
+   ],
+   "enrichment": "Qualitätswein may be enriched, up to 15% vol of total alcohol. Wines with a Prädikat may not.",
+   "sweetening": "Only with grape must.",
+   "prohibited_for_praedikat": "Enrichment, concentration, partial removal of alcohol, and oak chips.",
+   "note": "Every wine must first pass an official test, and its test number (A.P. number) goes on the label. The VDP growers’ association also has a classification of its own (VDP.Grosse Lage, Erste Lage, Ortswein, Gutswein). It is a private rule of the association, not wine law."
+  },
+  "sources": [
+   {
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Rheingau.pdf?__blob=publicationFile",
+    "title": "Produktspezifikation Rheingau (file of 2011)",
+    "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.winesofgermany.com/our-wine/quality-standards/quality-standard/462/new-origin-pyramid-for-qualit%C3%A4t-and-pr%C3%A4dikat-wines",
+    "title": "New origin pyramid for Qualität and Prädikat wines",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vdp.de/de/die-weine/klassifikation",
+    "title": "VDP.Klassifikation",
+    "publisher": "VDP.Die Prädikatsweingüter",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wines reflect where they grow, with its rocks, land forms and climate, and the grower’s work in vineyard and cellar. Whites are light green to yellowish and often smell of peach, apricot or citrus. Reds are light to dark red, marked by cherry or dark berries. Weißherbst and rosé wines are pale to light red and mostly recall red berries. How strong the aromas and the mineral side are depends on the site and the grape.\n\nNo other wine landscape in the world, the rule book says, has tied its success so closely to a single grape as the Rheingau has to Riesling.",
+   "original": "Die Weine spiegeln ihren Standort mit seinen geologischen, morphologischen und natürlichen Einflüssen […] sowie die Arbeit des Winzers in Weinberg und Keller wider. Weißweine zeigen hellgrüne bis gelbliche Farbtöne und weisen oft Pfirsich-, Aprikosen- oder Zitrusaromen auf. Rotweine sind von hell- bis dunkelroter Farbe und werden durch Kirscharomen oder den Aromen dunkler Beerenfrüchte geprägt. Weißherbste und Roséweine sind von heller bis blassroter Farbe, ihre Aromen erinnern meist an rötliche Beerenfrüchte. Je nach Standort und Rebsorte sind die aromatischen und mineralischen Komponenten unterschiedlich stark ausgeprägt.\n\nKeine andere Weinlandschaft der Welt hat ihren wirtschaftlichen Erfolg, und damit auch ihre sozialen und gesellschaftlichen Strukturen so mit einer einzigen Rebsorte verbunden, wie der Rheingau mit dem Riesling.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Rheingau.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Rheingau (file of 2011)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The Rheingau belongs to the Rhine-Main lowlands. It lies on the right bank of the Rhine, mostly west of the river’s bend at Wiesbaden: a narrow strip of gentle hills running from the ridge of the Taunus down to the water. Here the Rhine leaves its northward course for 30 kilometres and flows west as far as the narrows at Bingen, so most slopes face south. The area also takes in the steep valley from there to Lorch and Lorchhausen, the vineyards of Wiesbaden, and those on the north bank of the Main from Flörsheim and Hochheim to Frankfurt and Felsberg.\n\nUnder the upper and middle Rheingau lie loose sands and clays left by a Tertiary sea. The old river terraces of the Rhine and Main make up the largest part of the area; they are covered with deep loess and loess loam. The foothills below the Taunus ridge are phyllite. In the lower Rheingau, where the river breaks through the hills, the rocks are quartzite, quartzitic sandstone, phyllite and slate, and the soils are mostly stony.\n\nThe climate is very mild, with warm, dry summers and mild winters. The wooded hills keep off the rain, and the forests slow the cold night air that flows down towards the vines. Because the river runs west as far as Rüdesheim, the slopes face south and take in a great deal of sun.",
+   "original": "Angaben zum geografischen Gebiet 8.1. Geografische Verhältnisse 8.1.1. Landschaft und Morphologie Naturräumlich wird der Rheingau zum Rhein-Main-Tiefland gezählt. Der Rheingau erstreckt sich rechtsrheinisch, hauptsächlich westlich des Rheinknies bei Wiesbaden und zieht sich auf einem schmalen Streifen als sanft gewelltes Hügelland von den Höhen des Taunushauptkammes hinunter bis zum Rhein, der hier für 30 Kilometer aus seiner allgemeinen Nordrichtung abgelenkt wird und bis zum Binger Loch nach Westen fließt. Die dominierende Geländeform im Rheingau ist hier der Südhang. Er schließt aber auch die Rebflächen des steilen Einschnitts des Rheins in den Taunushauptkamm vom Binger Loch bis Lorch bzw. Lorchhausen, als auch die Rebflächen der Landeshauptstadt Wiesbaden und am nördlichen Mainufer zwischen Flörsheim und Hochheim bis nach Frankfurt am Main und Felsberg ein. 8.1.2. Geologie Das Weinbaugebiet Rheingau hat Anteil an den beiden geologischen Großstrukturen Mainzer Becken und Rheinisches Schiefergebirge (Taunus). Der Untergrund des Oberen und des Mittleren Rheingaus wird von sandigen und tonigen marinen und brackischen Lockersedimenten des Tertiärs aufgebaut. Tone treten hauptsächlich an den westexponierten Talhängen der dem Rhein tributären Bäche zu Tage, „Meeressande“ sind auf den gehobenen Grabenschultern verbreitet. Kleine Vorkommen von Kalksteinen (Tertiär) beschränken sich auf den Oberen Rheingau. Die Rhein-und Mainterrassenverebnungen machen flächenmäßig den größten Teil des Anbaugebietes aus. Sie sind mit mächtigem Löss bzw. Lösslehm bedeckt. Die Vorbergzone vor dem Taunushauptkamm besteht aus Phyllit bzw. phyllitischen Tonschiefern (Unterdevon). Im Unteren Rheingau sind ab dem Durchbruchstal des Rheins Quarzite und quarzitische Sandsteine, Phyllite und Tonschiefer (Unterdevon) verbreitet. Die Weinbergsböden sind hier überwiegend als gesteinsreiche Schuttdecken ausgebildet, in den tiefer gelegenen Arealen mit zunehmender Lösskomponente. 8.2. Natürliche Einflüsse Das Klima im Rheingau ist sehr mild. Es ist geprägt durch trocken-warme Sommer und milde Winter. Der Rheingau liegt im Regenschatten der bewaldeten Höhen des von Südwesten nach Nordosten ausgerichteten Rheingaugebirges, einem Teil des Hohen Taunus. Die Wälder bremsen den Abfluss nächtlicher Kaltluft in die darunter gelegenen Weinberge. Dadurch, dass der Rhein bis Rüdesheim nach Westen verläuft, gibt es im Rheingau vorwiegend Südhänge, die einer starken Sonneneinstrahlung ausgesetzt sind, und somit optimale Bedingungen für den Weinbau bereit stellen. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-DE-A1273",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1273_sd0.txt. Translated for this atlas from the official German text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Blauer Elbling",
+     "Färbertraube"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Roter Räuschling"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Qualitätswein",
+     "Prädikatswein",
+     "Kabinett",
+     "Spätlese",
+     "Auslese",
+     "Beerenauslese",
+     "Trockenbeerenauslese",
+     "Eiswein",
+     "Sekt b.A. (Sekt bestimmter Anbaugebiete)",
+     "Winzersekt",
+     "Qualitätsperlwein"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "In 1775 the monks of Johannisberg discovered what a late harvest could do, and the hill is known as the birthplace of Spätlese. The Cistercian abbey of Kloster Eberbach is one of the best-preserved medieval monasteries in Germany; wine auctions are still held there. The research institute at Geisenheim still works on wine quality today.",
+  "key_dates": [
+   {
+    "year": 1775,
+    "event": "Late harvest at Johannisberg, the beginning of Spätlese"
+   },
+   {
+    "year": 1936,
+    "event": "Notice of 7 January on the labelling of wine, named in the rule book"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.winesofgermany.com/our-regions/growing-area/69/rheingau",
+    "title": "Rheingau (growing area)",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Rheingau.pdf?__blob=publicationFile",
+    "title": "Produktspezifikation Rheingau (file of 2011)",
+    "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "id": "br-serra-gaucha",
+ "name": {
+  "local": "Serra Gaúcha"
+ },
+ "country": "BR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "Hill country in Rio Grande do Sul; Brazil registers smaller wine areas inside it",
+  "level": "Wine-growing area",
+  "eu_type": null,
+  "status": "none_found",
+  "status_note": "Serra Gaúcha is the common name of the region. The protected names are smaller areas inside it: Vale dos Vinhedos, Pinto Bandeira, Altos de Pinto Bandeira, Altos Montes, Monte Belo and Farroupilha.",
+  "governing_body": null
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1142177/1/IGs-RS-Cap5.pdf",
+   "title": "The wine names of Rio Grande do Sul, chapter 5 (in Portuguese)",
+   "publisher": "Embrapa Uva e Vinho",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  {
+   "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/542747/1/cir076.pdf",
+   "title": "Monte Belo: the character of the area (Circular Técnica 76, in Portuguese)",
+   "publisher": "Embrapa Uva e Vinho",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -51.51917,
+   -29.17139
+  ],
+  "bbox": [
+   -51.91917,
+   -29.57139,
+   -51.11917,
+   -28.77139
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/6319219",
+    "title": "Bento Gonçalves",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the place the area is named after (GeoNames: Bento Gonçalves); position approximate, no outline in the data."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "Each protected area inside Serra Gaúcha has its own grape list; the region as a whole has none."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Farmers from Germany settled here from 1824, and farmers from northern Italy from 1875. The Italians brought their wine culture, and the American grape Isabella became the base of Brazilian wine. Over time it became the largest wine region of Brazil. From the 1970s, wineries planted more European grapes for fine wine. In 2002, Vale dos Vinhedos became the first protected wine name of the country.",
+  "key_dates": [
+   {
+    "year": 1875,
+    "event": "Farmers from northern Italy settle in the hills"
+   },
+   {
+    "year": 1970,
+    "event": "More European grapes from the 1970s on"
+   },
+   {
+    "year": 2002,
+    "event": "Vale dos Vinhedos becomes the first protected wine name of Brazil"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1142177/1/IGs-RS-Cap5.pdf",
+    "title": "The wine names of Rio Grande do Sul, chapter 5 (in Portuguese)",
+    "publisher": "Embrapa Uva e Vinho",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/539833/1/61232003p.9.pdf",
+    "title": "A new crop of Brazilian wines (in Portuguese)",
+    "publisher": "Jorge Tonietto, Embrapa Uva e Vinho",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/543122/1/101652008p.6390.pdf",
+    "title": "Grape varieties for wine and juice (in Portuguese)",
+    "publisher": "Embrapa Uva e Vinho",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.decanter.com/wine-travel/south-america/brazil-wineries-serra-gaucha-413347/",
+    "title": "Serra Gaúcha: travel guide",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Serra_Ga%C3%BAcha",
+    "title": "Serra Gaúcha",
+    "publisher": "Wikipedia",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of two texts by Embrapa, the Brazilian farm research institute.\n\nSerra Gaúcha is hill country in the north-east of Rio Grande do Sul, about two hours by car from Porto Alegre. The wine areas lie between about 120 and 885 m, many of them above 400 m, on hills of volcanic rock.\n\nSummers are mild and humid. About 1,770 mm of rain falls in a year, spread over all twelve months. Growers do not need to water the vines, but rain near the harvest can make a year difficult. Grapes for sparkling wine are picked early, which suits this climate.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1142177/1/IGs-RS-Cap5.pdf",
+     "title": "The wine names of Rio Grande do Sul, chapter 5 (in Portuguese)",
+     "publisher": "Embrapa Uva e Vinho",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/542747/1/cir076.pdf",
+     "title": "Monte Belo: the character of the area (Circular Técnica 76, in Portuguese)",
+     "publisher": "Embrapa Uva e Vinho",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.decanter.com/wine-travel/south-america/brazil-wineries-serra-gaucha-413347/",
+     "title": "Serra Gaúcha: travel guide",
+     "publisher": "Decanter",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [],
+   "note": "No rules exist for Serra Gaúcha as a whole. Each protected area inside it has its own rule book."
+  },
+  "sources": [
+   {
+    "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1142177/1/IGs-RS-Cap5.pdf",
+    "title": "The wine names of Rio Grande do Sul, chapter 5 (in Portuguese)",
+    "publisher": "Embrapa Uva e Vinho",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

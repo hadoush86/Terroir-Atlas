@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Futaleufú"
+  ],
+  "label": "the department of Futaleufú"
+ },
+ "year": 2025,
+ "total_ha": 15,
+ "grapes": [
+  {
+   "name": "Pinot Negro",
+   "colour": "red",
+   "pct": 49.5,
+   "ha": 7,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 27.7,
+   "ha": 4,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 13.8,
+   "ha": 2,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 2.0,
+   "ha": 0,
+   "id": "cabernet-franc"
+  },
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 2.0,
+   "ha": 0,
+   "id": "cereza"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 1.6,
+   "ha": 0,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Semillon",
+   "colour": "white",
+   "pct": 1.4,
+   "ha": 0,
+   "id": "semillon"
+  },
+  {
+   "name": "Riesling",
+   "colour": "white",
+   "pct": 1.2,
+   "ha": 0,
+   "id": "riesling-weiss"
+  }
+ ],
+ "other_pct": 0.8,
+ "colours": {
+  "red": 53.2,
+  "white": 44.8,
+  "pink": 2.0
+ },
+ "note": "Share of vineyard area by variety in the department of Futaleufú, as registered with INV in 2025 (vines in production). Published per department, so this covers more than Trevelin alone. What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 16% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-trevelin"
+}

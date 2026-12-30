@@ -1,0 +1,138 @@
+{
+ "id": "fr-blagny-premier-cru-sous-le-puits",
+ "name": {
+  "local": "Blagny premier cru Sous le Puits"
+ },
+ "country": "FR",
+ "parent": "fr-blagny",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Blagny premier cru Sous le Puits",
+  "status": "national_only",
+  "year_created": {
+   "value": 1937,
+   "note": "AOC Blagny initially recognised by decree of 31 July 1937 (cahier I); premier cru climat list recognised 1943 (X); premier cru parcel area approved 14–15 March 1979 (IV.2). Current cahier homologated by arrêté of 8 June 2026 (JORF 11 June 2026, BO Agri 25 June 2026; EU AM01 13 July 2026)."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Blagny",
+  "national_tier": "Premier cru climat",
+  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-blagny-premier-cru-sous-le-puits.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.73807,
+   46.95945
+  ],
+  "bbox": [
+   4.73433,
+   46.95796,
+   4.73976,
+   46.96095
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "pinot-noir",
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris",
+   "cesar"
+  ],
+  "unresolved": [],
+  "note": "Still red only (cahier III & V): Pinot noir N principal; Chardonnay B, Pinot blanc B and Pinot gris G accessories (mixed plantings only, ≤15% of vines per parcel). New in 2026: César N under signed INAO/ODG/operator convention (≤10% of planting, ≤1 ha per holding; ≤15% final-blend cap combined with 5,000–9,000 vines/ha convention-density grapes). White wine from the same parcels is Meursault or Puligny-Montrachet.",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-8014d4a0-f691-4399-b6d4-ca4ad830e24e/telechargement",
+    "title": "Cahier des charges de l’AOC « Blagny » (arrêté du 8 juin 2026, JORF 11 juin 2026, BO Agri 25 juin 2026)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/eli/C/2026/5246/oj/eng",
+    "title": "EU standard amendment communication, ‘Blagny’ PDO-FR-A1023-AM01 (13 July 2026, C/2026/5246)",
+    "publisher": "European Commission, EUR-Lex / eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Sous le Puits is one of 7 official premier cru climats of AOC Blagny (cahier II; still red only). Same-parcel white counterpart: Puligny-Montrachet premier cru Sous le Puits (white-only counterpart on the same parcels) — separate colour-split appellations. AOC Blagny was recognised by decree of 31 July 1937 (premier cru climat list 1943; premier cru parcel area approved 14–15 March 1979), with the current cahier homologated by arrêté of 8 June 2026 (BO Agri 25 June 2026; EU AM01 13 July 2026).",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "AOC Blagny initially recognised (decree of 31 July 1937)"
+   },
+   {
+    "year": 1943,
+    "event": "Premier cru climat list recognised (cahier X)"
+   },
+   {
+    "year": 1979,
+    "event": "Parcel and premier cru parcel areas approved (14–15 March 1979; village revised 25–26 May 2000)"
+   },
+   {
+    "year": 2026,
+    "event": "Current cahier homologated (arrêté of 8 June 2026; EU AM01 13 July 2026, adding convention César N)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-8014d4a0-f691-4399-b6d4-ca4ad830e24e/telechargement",
+    "title": "Cahier des charges de l’AOC « Blagny » (arrêté du 8 juin 2026, JORF 11 juin 2026, BO Agri 25 juin 2026)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054228981",
+    "title": "Arrêté du 8 juin 2026 homologuant le cahier des charges de l’AOP « Blagny » (JORF n° 0135 du 11 juin 2026)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/eli/C/2026/5246/oj/eng",
+    "title": "EU standard amendment communication, ‘Blagny’ PDO-FR-A1023-AM01 (13 July 2026, C/2026/5246)",
+    "publisher": "European Commission, EUR-Lex / eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "id": "gb-sussex",
+ "name": {
+  "local": "Sussex"
+ },
+ "country": "GB",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-GB-02365",
+  "status": "registered",
+  "year_created": {
+   "value": 2022,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/protected-food-drink-names/sussex",
+     "title": "UK register: Sussex",
+     "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The United Kingdom registered the name on 5 July 2022. The application dates from 15 April 2021."
+  },
+  "governing_body": "Sussex Wine Producers (SWP)",
+  "eu_protection_date": "2025-01-31"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-GB-02365 — Sussex",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 20594"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "acolon",
+   "alvarinho",
+   "arbane",
+   "auxerrois",
+   "bacchus-weiss",
+   "chardonnay-blanc",
+   "dornfelder",
+   "gamay-noir",
+   "huxelrebe",
+   "meslier-petit",
+   "mueller-thurgau-weiss",
+   "orion",
+   "ortega",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-meunier",
+   "pinot-noir",
+   "pinot-precoce-noir",
+   "regent",
+   "regner",
+   "reichensteiner",
+   "riesling-weiss",
+   "rondo",
+   "sauvignon-blanc",
+   "schoenburger",
+   "siegerrebe",
+   "solaris",
+   "veltliner-rot"
+  ],
+  "unresolved": [],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "pinot-noir": "Pinot Noir",
+   "pinot-meunier": "Pinot Meunier",
+   "arbane": "Arbanne",
+   "pinot-gris": "Pinot Gris",
+   "pinot-blanc": "Pinot Blanc",
+   "meslier-petit": "Petit Meslier",
+   "pinot-precoce-noir": "Pinot Noir Précoce",
+   "acolon": "Acolon",
+   "alvarinho": "Albariño",
+   "auxerrois": "Auxerrois",
+   "bacchus-weiss": "Bacchus",
+   "dornfelder": "Dornfelder",
+   "gamay-noir": "Gamay",
+   "huxelrebe": "Huxelrebe",
+   "mueller-thurgau-weiss": "Müller-Thurgau",
+   "orion": "Orion",
+   "ortega": "Ortega",
+   "regent": "Regent",
+   "regner": "Regner",
+   "reichensteiner": "Reichensteiner",
+   "riesling-weiss": "Riesling",
+   "rondo": "Rondo",
+   "veltliner-rot": "Roter Veltliner",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "schoenburger": "Schönburger",
+   "siegerrebe": "Siegerrebe",
+   "solaris": "Solaris"
+  },
+  "sources": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/64198e2ce90e0769f47f4755/Product_specification_for_Sussex_final_.docx",
+    "title": "Product specification for Sussex",
+    "publisher": "Sussex Wine Producers, via DEFRA, UK geographical indications register (GOV.UK)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia product specification PDO-GB-02365",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Grape varieties section; text saved as pipeline/raw/specs/PDO-GB-02365_sd0.txt."
+   }
+  ],
+  "note": "The rule book has two lists: eight grapes for sparkling wine and 26 for still wine. Both are shown together here."
+ },
+ "gaps": {
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -0.08333,
+   50.91667
+  ],
+  "bbox": [
+   -0.20333,
+   50.79667,
+   0.03667,
+   51.03667
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/2636510",
+    "title": "Sussex (ADMD)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Sussex, ADMD); position approximate, no defined boundary in the data.",
+  "photo_note": "The photo shows the land around one point in this area, not all of it."
+ },
+ "history": {
+  "text": "Sussex was a Saxon kingdom, set up around 477. It is now two counties, East and West Sussex. Wine skills grew fast in recent years, helped by Plumpton College near Brighton, which teaches wine making up to master’s level. In 2021 the growers asked the government to protect the name. The United Kingdom registered it in July 2022, and the EU in January 2025.",
+  "key_dates": [
+   {
+    "year": 2021,
+    "event": "Sussex Wine Producers apply for a protected name"
+   },
+   {
+    "year": 2022,
+    "event": "The United Kingdom registers “Sussex” (5 July)"
+   },
+   {
+    "year": 2025,
+    "event": "The EU adds “Sussex” to its register (31 January)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/64198e2ce90e0769f47f4755/Product_specification_for_Sussex_final_.docx",
+    "title": "Product specification for Sussex",
+    "publisher": "Sussex Wine Producers, via DEFRA, UK geographical indications register (GOV.UK)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.gov.uk/protected-food-drink-names/sussex",
+    "title": "UK register: Sussex",
+    "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Sussex makes sparkling and still wine.\n\nSparkling wines made mainly from Chardonnay are crisp, with lemon and green apple. Those led by the Pinots taste of red berries and baked apple. Time in the bottle adds brioche, toast and honey.\n\nStill whites are light, with lemon, elderflower, apple, pear and gooseberry. Rosé is delicate. Reds are light, with soft tannin.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/64198e2ce90e0769f47f4755/Product_specification_for_Sussex_final_.docx",
+     "title": "Product specification for Sussex",
+     "publisher": "Sussex Wine Producers, via DEFRA, UK geographical indications register (GOV.UK)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  },
+  "link": {
+   "text": "Most vineyards lie on the chalk of the South Downs, or on the greensand, a sandy rock rich in minerals, to the north of them. The chalk is part of the same band that runs under northern France.\n\nChalk soaks up water like a sponge and gives it back slowly, so the vines can drink even in a dry summer.\n\nSussex is one of the driest and warmest parts of England, with 600 to 850 mm of rain a year. Warm days, cool evenings and a long season keep the wines fresh.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/64198e2ce90e0769f47f4755/Product_specification_for_Sussex_final_.docx",
+     "title": "Product specification for Sussex",
+     "publisher": "Sussex Wine Producers, via DEFRA, UK geographical indications register (GOV.UK)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine",
+   "Quality Sparkling Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80,
+   "max_yield_kg_ha": 12000,
+   "ageing": [
+    {
+     "term": "Sparkling wine",
+     "rule": "At least 15 months in the bottle before sale, 12 of them on the lees"
+    },
+    {
+     "term": "Still wine",
+     "rule": "The rule book sets no minimum ageing"
+    }
+   ],
+   "note": "The limit of 80 hl per hectare is for sparkling wine. In special cases up to 14,000 kg of grapes per hectare may be allowed. Grapes for sparkling wine must be picked by hand. A wine named after one grape must hold at least 90% of it if it is sparkling. Every wine is tasted by a panel before it may use the name."
+  },
+  "sources": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/64198e2ce90e0769f47f4755/Product_specification_for_Sussex_final_.docx",
+    "title": "Product specification for Sussex",
+    "publisher": "Sussex Wine Producers, via DEFRA, UK geographical indications register (GOV.UK)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

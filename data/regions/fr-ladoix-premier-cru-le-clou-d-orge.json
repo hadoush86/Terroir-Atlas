@@ -1,0 +1,144 @@
+{
+ "id": "fr-ladoix-premier-cru-le-clou-d-orge",
+ "name": {
+  "local": "Ladoix premier cru Le Clou d'Orge"
+ },
+ "country": "FR",
+ "parent": "fr-ladoix",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Ladoix premier cru Le Clou d'Orge",
+  "status": "national_only",
+  "year_created": {
+   "value": 1943,
+   "note": "AOC Ladoix recognised 31 July 1937; premier cru climat list approved by INAO national committee in 1943 (cahier X). Current cahier homologated by arrêté of 2 September 2026 (JORF 5 September 2026), amending Décret n° 2011-1559 of 15 November 2011."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Ladoix",
+  "national_tier": "Premier cru climat",
+  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-ladoix-premier-cru-le-clou-d-orge.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.88333,
+   47.08341
+  ],
+  "bbox": [
+   4.88249,
+   47.08246,
+   4.88411,
+   47.08418
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "Still white or red (cahier III & V, IX.1°a). White: Chardonnay B and Pinot Blanc B principal, Pinot Gris G accessory (≤10% encépagement at holding level, ≤30% in white assemblage). Red: Pinot Noir N principal, Chardonnay B, Pinot Blanc B, and Pinot Gris G accessories in mixed plantings only (≤15% total per parcel).",
+  "sources": [
+   {
+    "url": "https://extranet.inao.gouv.fr/fichier/pno-CDC-Ladoix-cn260212.pdf",
+    "title": "Cahier des charges de l’AOC Ladoix (PNO CN INAO du 12 février 2026; homologué par arrêté du 2 septembre 2026)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/jo/id/JORFCONT000054796555",
+    "title": "JORF n° 0207 du 5 septembre 2026 (arrêté du 2 septembre 2026 homologuant le cahier des charges de l’AOC Ladoix)",
+    "publisher": "Légifrance / Ministère de l’Agriculture",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000024810292/",
+    "title": "Décret n° 2011-1559 du 15 novembre 2011 relatif à l’AOC « Ladoix » (tableau des climats et communes)",
+    "publisher": "Légifrance / Ministère de l’Agriculture",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Le Clou d'Orge is one of 11 classified premier cru climats of AOC Ladoix (2011 table: commune of Ladoix-Serrigny; 2026 parent geographic area adds Magny-les-Villers without restating per-climat communes). AOC Ladoix was recognised by decree of 31 July 1937, the premier cru list was approved in 1943, and the current cahier was homologated by arrêté of 2 September 2026 (JORF 5 September 2026). Still white or red wine is permitted under cahier III.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "AOC Ladoix recognised (decree of 31 July 1937)"
+   },
+   {
+    "year": 1943,
+    "event": "Premier cru climat list approved by INAO national committee"
+   },
+   {
+    "year": 2011,
+    "event": "Décret n° 2011-1559 (15 November 2011) published climat/commune/colour table"
+   },
+   {
+    "year": 2026,
+    "event": "Amended cahier homologated (arrêté of 2 September 2026, JORF 5 September 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://extranet.inao.gouv.fr/fichier/pno-CDC-Ladoix-cn260212.pdf",
+    "title": "Cahier des charges de l’AOC Ladoix (PNO CN INAO du 12 février 2026; homologué par arrêté du 2 septembre 2026)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/jo/id/JORFCONT000054796555",
+    "title": "JORF n° 0207 du 5 septembre 2026 (arrêté du 2 septembre 2026 homologuant le cahier des charges de l’AOC Ladoix)",
+    "publisher": "Légifrance / Ministère de l’Agriculture",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000024810292/",
+    "title": "Décret n° 2011-1559 du 15 novembre 2011 relatif à l’AOC « Ladoix » (tableau des climats et communes)",
+    "publisher": "Légifrance / Ministère de l’Agriculture",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

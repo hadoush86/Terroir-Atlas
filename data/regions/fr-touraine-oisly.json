@@ -1,0 +1,120 @@
+{
+ "id": "fr-touraine-oisly",
+ "name": {
+  "local": "Touraine Oisly"
+ },
+ "country": "FR",
+ "parent": "fr-touraine",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Touraine Oisly",
+  "status": "national_only",
+  "year_created": {
+   "value": null,
+   "note": "Recognition year is not stated in the 2026 Touraine cahier X read (InterLoire cites 2011). Current cahier homologated by arrêté of 27 October 2026 (JORF 29 October 2026, BO Agri 5 November 2026)."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Touraine"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-touraine-oisly.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   1.33501,
+   47.39235
+  ],
+  "bbox": [
+   1.27794,
+   47.32749,
+   1.51675,
+   47.41201
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "sauvignon-blanc"
+  ],
+  "unresolved": [],
+  "note": "Still dry white only (cahier III & V): Sauvignon B exclusively (100%; no other variety permitted).",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ce906fdf-2e1a-44e0-9165-4eeec5a3162b/telechargement",
+    "title": "Cahier des charges de l’AOC « Touraine » (arrêté du 27 octobre 2026, JORF 29 octobre 2026, BO Agri 5 novembre 2026)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055023602",
+    "title": "Arrêté du 27 octobre 2026 homologuant le cahier des charges de l’AOC « Touraine » (JORF 29 octobre 2026)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ],
+  "spec_names": {
+   "arbois-blanc": "Orbois"
+  }
+ },
+ "history": {
+  "text": "Touraine Oisly is one of 5 official geographic denominations (DGCs) of AOC Touraine (cahier II.2; separate AOC Touraine Noble Joué is not a Touraine DGC). Recognition year is not stated in the 2026 Touraine cahier X read (InterLoire cites 2011). Current cahier homologated by arrêté of 27 October 2026 (JORF 29 October 2026, BO Agri 5 November 2026).",
+  "key_dates": [
+   {
+    "year": 1939,
+    "event": "AOC Coteaux de Touraine recognised for still wines (decree of 24 December 1939; renamed Touraine 1953)"
+   },
+   {
+    "year": 2026,
+    "event": "Current Touraine cahier homologated (arrêté of 27 October 2026, JORF 29 October 2026, BO Agri 5 November 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ce906fdf-2e1a-44e0-9165-4eeec5a3162b/telechargement",
+    "title": "Cahier des charges de l’AOC « Touraine » (arrêté du 27 octobre 2026, JORF 29 octobre 2026, BO Agri 5 novembre 2026)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055023602",
+    "title": "Arrêté du 27 octobre 2026 homologuant le cahier des charges de l’AOC « Touraine » (JORF 29 octobre 2026)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

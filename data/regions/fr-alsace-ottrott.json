@@ -1,0 +1,128 @@
+{
+ "id": "fr-alsace-ottrott",
+ "name": {
+  "local": "Alsace Ottrott"
+ },
+ "country": "FR",
+ "parent": "fr-alsace",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Alsace Ottrott",
+  "status": "national_only",
+  "year_created": {
+   "value": 2011,
+   "note": "In 25 October 2011 DGC list (décret n° 2011-1373). Current cahier BO Agri 15 January 2026."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Alsace ou Vin d'Alsace"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-alsace-ottrott.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   7.44144,
+   48.45896
+  ],
+  "bbox": [
+   7.4316,
+   48.45303,
+   7.44512,
+   48.46157
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "Closed DGC variety list (cahier V): Pinot Noir. Still red only (III). Pinot Noir N only (V). Ripeness 185 g/l / 11.5% natural (VII); yield 60 hl/ha (ceiling 66; VIII); max total alcohol after enrichment 14.5% (IX).",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6fe90f2b-ac49-4fec-a13f-309ce19ef3e7/telechargement",
+    "title": "Cahier des charges de l’AOC « Alsace » ou « Vin d’Alsace » (BO Agri du 15 janvier 2026; arrêté du 29 décembre 2025, JORF 7 janvier 2026)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053313883",
+    "title": "Arrêté du 29 décembre 2025 modifiant le cahier des charges de l’AOC « Alsace » ou « Vin d’Alsace » (JORF 7 janvier 2026)",
+    "publisher": "Légifrance / Ministère de l’Agriculture",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Alsace Ottrott is one of 13 communal/sub-regional dénominations géographiques complémentaires (DGCs) under AOC « Alsace » ou « Vin d’Alsace » (cahier II.2; distinct from the 51 Alsace Grand Cru AOPs), covering Ottrott et Obernai (Bas-Rhin) (cahier IV.1b). Still red only (III). Pinot Noir N only (V). Ripeness 185 g/l / 11.5% natural (VII); yield 60 hl/ha (ceiling 66; VIII); max total alcohol after enrichment 14.5% (IX). No rosé, no VT/SGN (cahier III, II.5).",
+  "key_dates": [
+   {
+    "year": 1962,
+    "event": "AOC Alsace recognised (following ordonnance of 2 November 1945)"
+   },
+   {
+    "year": 2011,
+    "event": "Ottrott DGC codified in décret n° 2011-1373 (25 October 2011)"
+   },
+   {
+    "year": 2026,
+    "event": "Current cahier published (BO Agri 15 January 2026; arrêté 29 December 2025)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6fe90f2b-ac49-4fec-a13f-309ce19ef3e7/telechargement",
+    "title": "Cahier des charges de l’AOC « Alsace » ou « Vin d’Alsace » (BO Agri du 15 janvier 2026; arrêté du 29 décembre 2025, JORF 7 janvier 2026)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053313883",
+    "title": "Arrêté du 29 décembre 2025 modifiant le cahier des charges de l’AOC « Alsace » ou « Vin d’Alsace » (JORF 7 janvier 2026)",
+    "publisher": "Légifrance / Ministère de l’Agriculture",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vinsalsace.com/en/tastes-and-colours/aoc/aoc-alsace/",
+    "title": "AOC Alsace (communal geographical names since October 2011)",
+    "publisher": "Conseil Interprofessionnel des Vins d’Alsace (CIVA)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

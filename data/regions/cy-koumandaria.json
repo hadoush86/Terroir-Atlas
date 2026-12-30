@@ -1,0 +1,256 @@
+{
+ "id": "cy-koumandaria",
+ "name": {
+  "local": "Κουμανδαρία",
+  "translit": "Koumandaria"
+ },
+ "country": "CY",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-CY-A1622",
+  "status": "registered",
+  "year_created": {
+   "value": 1990,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://worldoffinewine.com/travel/commandaria-ancient-sweet-cyprus-wine",
+     "title": "Commandaria: the ancient sweet wine of Cyprus",
+     "publisher": "The World of Fine Wine",
+     "accessed": "2026-12-22",
+     "tier": "reliable"
+    },
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11435",
+     "title": "Koumandaria: official single document (in Greek)",
+     "publisher": "European Commission, eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "A national law of 1990 fixed the 14 villages, and the yield limits were set in the same year. The EU register dates its protection from 17 February 2006."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-CY-A1622 — Κουμανδαρία",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5983"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cy/cy-koumandaria.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   32.97373,
+   34.83187
+  ],
+  "bbox": [
+   32.86976,
+   34.77141,
+   33.0939,
+   34.89233
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "xynisteri",
+   "mauro"
+  ],
+  "unresolved": [],
+  "note": "Only these two grapes are allowed. The document calls the red one “Ntopio Mavro”, the local Mavro.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-CY-A1622",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-CY-A1622_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "xynisteri": "Xynisteri",
+   "mauro": "Ntopio Mavro"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "xynisteri",
+   "mauro"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11435",
+   "title": "Koumandaria: official single document (in Greek)",
+   "publisher": "European Commission, eAmbrosia",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Liquer Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 6000.0,
+   "min_planting_density_vines_ha": 2750.0,
+   "irrigation": "allowed",
+   "ageing": [
+    {
+     "term": "Both types",
+     "rule": "At least two years in oak barrels"
+    }
+   ],
+   "note": "At harvest, Xynisteri needs at least 212 g of sugar per litre of juice and Mavro 258 g. After drying in the sun it must be 390 to 450 g."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11435",
+    "title": "Koumandaria: official single document (in Greek)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "There are two types, and both are sweet.\n\nThe liqueur wine has alcohol added. On average it has 14.5% alcohol and 180 g of sugar per litre. It is deep in colour, full and rich, with a strong, complex smell and a very long finish.\n\nThe other type has no alcohol added. On average it has 12% alcohol and 220 g of sugar per litre. It is rich and complex too, with a finish of medium length.\n\nIn both, good acidity balances the sugar.",
+   "original": "Κατηγορία \"οίνος λικέρ\" Αναλυτικά χαρακτηριστικά: Διαχρονικά: -κτηθείς αλκοολικός τίτλος: Μέσος όρος 14,5% vol -ανάγοντα σάκχαρα: Μέσος όρος 180 g/l -ολικό θειώδες οξύ: Μέσος όρος 53 mg/l -πτητική οξύτητα: Μέσος όρος 18 meq/l -ολική οξύτητα: Μέσος όρος 70 meq/l -pH: Μέσος όρος 3,8 -πυκνότητα: Μέσος όρος 1,06 -μπωμέ: Μέσος όρος 9,4 Οργανοληπτικά χαρακτηριστικά: Διαχρονικά: -Βαθύ έντονο χρώμα -Έντονο μπουκέτο με συμπυκνωμένα και μεγάλης έντασης αρώματα -Εξαιρετική πολυπλοκότητα -Γεμάτο και πλούσιο σώμα -Ισορροπημένο με πολύ καλή οξύτητα -Μακράς διάρκειας επίγευση κατηγορία \"οίνος από λιαστά σταφύλια\" Αναλυτικά χαρακτηριστικά: Διαχρονικά -κτηθείς αλκοολικός τίτλος: Μέσος όρος 12% vol -ανάγοντα σάκχαρα: Μέσος όρος 220 g/l -ολικό θειώδες οξύ: Μέσος όρος 70 mg/l -πτητική οξύτητα: Μέσος όρος 23 meq/l -ολική οξύτητα: Μέσος όρος 76 meq/l -pH: Μέσος όρος 3,7 -πυκνότητα: Μέσος όρος 1,09 -μπωμέ: Μέσος όρος 11,9 Οργανοληπτικά χαρακτηριστικά: Διαχρονικά: -Έντονο χρώμα -Μέτρια έντασης μπουκέτο με συμπυκνωμένα αρώματα -Πολύ καλή πολυπλοκότητα -Πλούσιο σώμα -Ισορροπημένο με πολύ καλή οξύτητα -Μέτριας διάρκειας επίγευση",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-CY-A1622",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-CY-A1622_sd0.txt. Translated for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The vineyards lie in the hills north of Limassol, at 400 to 900 metres.\n\nIn the west the slopes are gentle, on poor limestone soil. In the east they are the steep, rocky end of the Troodos mountains, on volcanic ground, and growers build terraces.\n\nSummers are hot and dry. The yearly average is 17.7 °C, and about 650 mm of rain falls, mostly from December to March. The grapes are picked very ripe and then dry in the sun, which makes the juice far sweeter.",
+   "original": "Οίνος λικέρ Λεπτομέρειες της γεωγραφικής περιοχής: 1. Φυσικοί παράγοντες: Η περιοχή «Κουμανδαρία» βρίσκεται βόρεια της επαρχίας Λεμεσού με αμπελώνες σε υψόμετρο από 400μ μέχρι 900μ. Ανάγλυφο/ εδαφολογικά χαρακτηριστικά: Στα δυτικά, ημιορεινό εδαφικό ανάγλυφο, ήπιας φυσικής κλίσης σε υψόμετρα που κυμαίνονται από 400μ μέχρι 700μ., με ο ο μέση κλίση από 10 έως 30 , με φτωχά ασβεστολιθικά εδάφη. Στα ανατολικά, η περιοχή αποτελεί προέκταση της οροσειράς του Τροόδους με ηφαιστειογενή και ο πετρώδη επικλινή εδάφη πέραν των 30 και υψόμετρο που φθάνει τα 900μ. Το έδαφος διαμορφώνεται σε αναβαθμίδες προκειμένου να είναι εφικτή η εγκατάσταση αμπελώνων. Κλιματολογικά χαρακτηριστικά: Το καλοκαίρι είναι ζεστό και ξηρό ενώ το χειμώνα ήπιο μέχρι ψυχρό στις βόρειες περιοχές με υψόμετρο άνω των 800 μέτρων. Με βάση καταμετρήσεις την περίοδο 1991 – 2005, η μέση ημερήσια θερμοκρασία κυμαίνεται στους 17,7 βαθμούς Κελσίου. Η μέση ημερήσια θερμοκρασία κατά τη διάρκεια του καλοκαιριού κυμαίνεται μεταξύ 24,3 και 27 βαθμών Κελσίου, ενώ το χειμώνα κυμαίνεται μεταξύ 8,9 και 10,5 βαθμών Κελσίου. Η μέση ημερήσια διάρκεια ηλιοφάνειας ανέρχεται στις 8,4 ώρες την ημέρα. Η μέση ετήσια βροχόπτωση κυμαίνεται στα 650mm. Οι μήνες Δεκέμβριος, Ιανουάριος, Φεβρουάριος και Μάρτιος παρουσιάζουν την πιο ψηλή βροχόπτωση ενώ οι υπόλοιποι μήνες παρουσιάζουν ελάχιστες βροχοπτώσεις. 2. Ανθρωπογενείς παράγοντες: Η Κουμανδαρία πήρε το όνομα της από την «Μεγάλη Διοίκηση» (Grande Commanderie) των Ιπποτών του τάγματος του Αγίου Ιωάννη των Ιεροσολύμων που εγκαταστάθηκαν στην Κύπρο και είχαν κατακτήσει ένα μεγάλο τμήμα της επαρχίας Λεμεσού. Η Κουμανδαρία θεωρείται ως η αρχαιότερη ονομασία προέλευσης. Η Κουμανδαρία σήμερα, παράγεται με τον ίδιο τρόπο που μας περιγράφει ο ο Ησίοδος τον 10 αιώνα π.Χ. στο βιβλίο του «Έργα και Ημέραι»: «Άφηναν τα σταφύλια δέκα μέρες κάτω από τον ήλιο και δέκα νύκτες, και πέντε μέρες υπό σκιά και οκτώ μέρες μέσα σε δοχεία». Την περίοδο 1920 -1925 με την εμφάνιση και ανάπτυξη του Συνεργατισμού στην Κύπρο, η διαδικασία παραγωγής τέθηκε κάτω από Συνεργατικές Οινοποιητικές Εταιρείες. Οι γηγενείς ποικιλίες Ξυνιστέρι και Ντόπιο Μαύρο βρίσκονται φυτεμένες στην περιοχή από αρχαιοτάτων χρόνων και αποτελούν παραδοσιακά τις επιλεχθείσες ποικιλίες από τους παραγωγούς της περιοχής. Οι μέγιστες αποδόσεις καθορίστηκαν από τους ιδίους τους παραγωγούς (αμπελοκαλλιεργητές και οινοποιούς) στη βάση εμπειρικών στοιχείων που συλλέχθηκαν διαχρονικά και θεσμοθετήθηκαν το 1990. …",
+   "lang": "el",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-CY-A1622",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-CY-A1622_sd0.txt. Translated for this atlas from the official Greek text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Οίνος λικέρ",
+     "Οίνος από λιαστά σταφύλια"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Sweet wine from sun-dried grapes is very old in Cyprus. The official document compares it to a method that the Greek poet Hesiod described in ancient times. Tradition says it was poured at the wedding of King Richard the Lionheart, held on the island in the 12th century. The name comes from the “Grande Commanderie”, the lands near Limassol held by crusader knights: first the Templars, then the Knights of Saint John. From the 1920s growers worked together in cooperatives.",
+  "key_dates": [
+   {
+    "year": 1312,
+    "event": "The Knights of Saint John take over from the Templars"
+   },
+   {
+    "year": 1571,
+    "event": "The Ottomans conquer Cyprus"
+   },
+   {
+    "year": 1990,
+    "event": "A law fixes the 14 villages"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11435",
+    "title": "Koumandaria: official single document (in Greek)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Commandaria",
+    "title": "Commandaria",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://worldoffinewine.com/travel/commandaria-ancient-sweet-cyprus-wine",
+    "title": "Commandaria: the ancient sweet wine of Cyprus",
+    "publisher": "The World of Fine Wine",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
+ }
+}

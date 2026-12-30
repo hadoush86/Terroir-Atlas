@@ -1,0 +1,223 @@
+{
+ "id": "cn-huanren-bing-jiu",
+ "name": {
+  "local": "桓仁冰酒",
+  "translit": "Huanren Icewine",
+  "alt": [
+   "Huanren Bing Jiu"
+  ]
+ },
+ "country": "CN",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-CN-2715",
+  "status": "registered",
+  "year_created": {
+   "value": 2006,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65626",
+     "title": "Technical specifications: Huanren Bing Jiu (Huanren Icewine)",
+     "publisher": "People’s Government of Huanren Manchu Autonomous County, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "China protected the name on 31 December 2006 (AQSIQ Notice (2006) No. 221). The EU register followed on 1 March 2021."
+  },
+  "governing_body": "People’s Government of Huanren Manchu Autonomous County (applicant)",
+  "eu_protection_date": "2021-03-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-CN-2715 — 桓仁冰酒 / Huanren Bing Jiu",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 17908"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "vidal-blanc"
+  ],
+  "unresolved": [],
+  "spec_names": {
+   "vidal-blanc": "Vidal"
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia summary sheet PGI-CN-2715",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Grape varieties section; text saved as pipeline/raw/specs/PGI-CN-2715_sd0.txt."
+   }
+  ],
+  "note": "Every variety the summary sheet names in its grape section; it singles out no main variety."
+ },
+ "gaps": {
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   125.366,
+   41.264
+  ],
+  "bbox": [
+   125.306,
+   41.204,
+   125.426,
+   41.324
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/2036711",
+    "title": "Huanren Manzu Zizhixian (ADM3)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Huanren Manzu Zizhixian, ADM3); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "The first vineyards for ice wine were planted in Huanren only in 2001. The big wine company Changyu was one of the first to come. It built its own estate, Golden Icewine Valley, in 2006. China protected the name in the same year. Today a large share of the ice wine of the world comes from here, though few bottles reach the West.",
+  "key_dates": [
+   {
+    "year": 2001,
+    "event": "The first vineyards for ice wine are planted"
+   },
+   {
+    "year": 2006,
+    "event": "Changyu builds the estate Golden Icewine Valley"
+   },
+   {
+    "year": 2006,
+    "event": "China protects the name (31 December)"
+   },
+   {
+    "year": 2021,
+    "event": "The EU adds the name to its register (1 March)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.decanter.com/sponsored/china-producer-profile-golden-icewine-valley-huanren-541341/",
+    "title": "Producer profile: Golden Icewine Valley, Huanren",
+    "publisher": "Decanter (sponsored)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65626",
+    "title": "Technical specifications: Huanren Bing Jiu (Huanren Icewine)",
+    "publisher": "People’s Government of Huanren Manchu Autonomous County, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wine is golden and clear. It smells of honey, peach and apricot. It is full and mellow, with a good balance of sweet and sour, and a long finish.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65626",
+     "title": "Technical specifications: Huanren Bing Jiu (Huanren Icewine)",
+     "publisher": "People’s Government of Huanren Manchu Autonomous County, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  },
+  "link": {
+   "text": "Huanren lies in Liaoning, in the cold north-east of China. The vines grow on gentle slopes around a lake, the Huanlong Lake.\n\nWinters are cold but not dry, and that is rare. Every year it gets cold enough, -8 °C, to freeze the grapes on the vine. The damp air keeps juice in the berries.\n\nThe soils are rich in plant food and minerals.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65626",
+     "title": "Technical specifications: Huanren Bing Jiu (Huanren Icewine)",
+     "publisher": "People’s Government of Huanren Manchu Autonomous County, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.wynnresortsmacau.com/en/wynn-signature/chinese-wine-awards/chinese-wine-regions/northeastern-china",
+     "title": "Chinese wine region: north-eastern China",
+     "publisher": "Wynn Signature Chinese Wine Awards",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "Grape",
+     "rule": "Only Vidal"
+    },
+    {
+     "term": "Frost",
+     "rule": "The grapes freeze on the vine for more than 6 hours at -8 °C, then they are pressed"
+    },
+    {
+     "term": "Sugar in the juice",
+     "rule": "At least 36%"
+    },
+    {
+     "term": "Alcohol",
+     "rule": "9–13%"
+    },
+    {
+     "term": "Sugar in the wine",
+     "rule": "At least 150 g/L"
+    },
+    {
+     "term": "Fermentation",
+     "rule": "Slow and cool, at 10–15 °C"
+    },
+    {
+     "term": "Making",
+     "rule": "Grown, pressed, made, bottled and stored inside the area"
+    }
+   ],
+   "note": "Read from the English text in the EU register."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65626",
+    "title": "Technical specifications: Huanren Bing Jiu (Huanren Icewine)",
+    "publisher": "People’s Government of Huanren Manchu Autonomous County, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

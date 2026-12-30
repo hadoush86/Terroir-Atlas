@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "province",
+  "names": [
+   "Salta"
+  ],
+  "label": "the province of Salta"
+ },
+ "year": 2025,
+ "total_ha": 3662,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 48.4,
+   "ha": 1773,
+   "id": "cot"
+  },
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 21.9,
+   "ha": 800,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 14.2,
+   "ha": 518,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Tannat",
+   "colour": "red",
+   "pct": 3.7,
+   "ha": 136,
+   "id": "tannat"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 2.4,
+   "ha": 90,
+   "id": "cabernet-franc"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 1.2,
+   "ha": 45,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 1.1,
+   "ha": 42,
+   "id": "corbeau"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 1.1,
+   "ha": 39,
+   "id": "chardonnay-blanc"
+  }
+ ],
+ "other_pct": 6.0,
+ "colours": {
+  "red": 74.5,
+  "white": 25.4,
+  "pink": 0.1
+ },
+ "note": "Share of vineyard area by variety in the province of Salta, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 1% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-salta"
+}

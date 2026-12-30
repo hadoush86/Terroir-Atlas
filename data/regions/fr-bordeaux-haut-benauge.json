@@ -1,0 +1,136 @@
+{
+ "id": "fr-bordeaux-haut-benauge",
+ "name": {
+  "local": "Bordeaux Haut-Benauge"
+ },
+ "country": "FR",
+ "parent": "fr-bordeaux",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique",
+  "eu_type": null,
+  "register_id": "INAO denom Bordeaux Haut-Benauge",
+  "status": "national_only",
+  "year_created": {
+   "value": null,
+   "note": "Creation date of the Bordeaux Haut-Benauge geographical denomination is not stated in the checked Bordeaux cahier (arrêté of 13 May 2026, JORF 19 May 2026, BO Agri 21 May 2026). Parent AOC Bordeaux recognised by decree of 14 November 1936.",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b4abea2e-df6b-4d43-96b2-ec396770aa24/telechargement",
+     "title": "Cahier des charges de l’AOC « Bordeaux » (arrêté du 13 mai 2026, JORF 19 mai 2026, BO Agri 21 mai 2026)",
+     "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+     "accessed": "2026-12-28",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054110737",
+     "title": "Arrêté du 13 mai 2026 homologuant le cahier des charges de l’AOC « Bordeaux » (JORF 19 mai 2026)",
+     "publisher": "Légifrance / Journal officiel",
+     "accessed": "2026-12-28",
+     "tier": "official"
+    }
+   ]
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Bordeaux"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-bordeaux-haut-benauge.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.21651,
+   44.68584
+  ],
+  "bbox": [
+   -0.31647,
+   44.6254,
+   -0.16265,
+   44.76919
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "semillon",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "muscadelle"
+  ],
+  "unresolved": [],
+  "note": "Still white only (cahier III.4 & V.1d): exclusively the four Bordeaux white principal varieties — Sémillon B, Sauvignon B, Sauvignon Gris G and Muscadelle B (no Colombard, Merlot Blanc, Ugni Blanc or convention adaptation varieties). Distinct from Entre-deux-Mers Haut-Benauge, which allows accessories.",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b4abea2e-df6b-4d43-96b2-ec396770aa24/telechargement",
+    "title": "Cahier des charges de l’AOC « Bordeaux » (arrêté du 13 mai 2026, JORF 19 mai 2026, BO Agri 21 mai 2026)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054110737",
+    "title": "Arrêté du 13 mai 2026 homologuant le cahier des charges de l’AOC « Bordeaux » (JORF 19 mai 2026)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Haut-Benauge is the sole official geographical denomination of AOC Bordeaux (cahier II.1). Parent AOC Bordeaux was recognised by decree of 14 November 1936; current cahier homologated by arrêté of 13 May 2026 (JORF 19 May 2026, BO Agri 21 May 2026). Distinct rules apply to Entre-deux-Mers Haut-Benauge (separate appellation).",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "AOC Bordeaux recognised (decree of 14 November 1936)"
+   },
+   {
+    "year": 2026,
+    "event": "Current Bordeaux cahier homologated (arrêté of 13 May 2026, JORF 19 May 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b4abea2e-df6b-4d43-96b2-ec396770aa24/telechargement",
+    "title": "Cahier des charges de l’AOC « Bordeaux » (arrêté du 13 mai 2026, JORF 19 mai 2026, BO Agri 21 mai 2026)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054110737",
+    "title": "Arrêté du 13 mai 2026 homologuant le cahier des charges de l’AOC « Bordeaux » (JORF 19 mai 2026)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

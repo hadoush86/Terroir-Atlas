@@ -1,0 +1,97 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Humboldt",
+   "Trinity"
+  ],
+  "label": "Humboldt and Trinity counties"
+ },
+ "year": 2025,
+ "total_ha": 74,
+ "grapes": [
+  {
+   "name": "Pinot Noir",
+   "colour": "red",
+   "pct": 26.9,
+   "ha": 20,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 14.8,
+   "ha": 11,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 13.2,
+   "ha": 10,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 13.2,
+   "ha": 10,
+   "id": "syrah"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 8.8,
+   "ha": 6,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Zinfandel",
+   "colour": "red",
+   "pct": 6.0,
+   "ha": 4,
+   "id": "primitivo"
+  },
+  {
+   "name": "Pinot Gris",
+   "colour": "white",
+   "pct": 2.2,
+   "ha": 2,
+   "id": "pinot-gris"
+  },
+  {
+   "name": "White Riesling",
+   "colour": "white",
+   "pct": 2.2,
+   "ha": 2,
+   "id": "riesling-weiss"
+  }
+ ],
+ "other_pct": 12.7,
+ "colours": {
+  "red": 79.1,
+  "white": 20.9
+ },
+ "note": "Share of wine-grape area planted in Humboldt and Trinity counties in 2025. Published per county, so this describes these counties as a whole, not only Willow Creek. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-willow-creek"
+}

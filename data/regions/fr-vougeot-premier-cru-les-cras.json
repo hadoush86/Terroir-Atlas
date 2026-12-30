@@ -1,0 +1,130 @@
+{
+ "id": "fr-vougeot-premier-cru-les-cras",
+ "name": {
+  "local": "Vougeot premier cru Les Crâs"
+ },
+ "country": "FR",
+ "parent": "fr-vougeot",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Vougeot premier cru Les Crâs",
+  "status": "national_only",
+  "year_created": {
+   "value": 1936,
+   "note": "AOC Vougeot initially recognised by decree of 8 December 1936 (cahier I; note cahier X states 11 September 1936); premier cru climat list established in 1943 (X). Parcel areas approved 1–2 June 1988 (IV.2); cahier homologated by décret n° 2011-1456 of 4 November 2011 (JORF 8 November 2011)."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Vougeot",
+  "national_tier": "Premier cru climat",
+  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-vougeot-premier-cru-les-cras.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.96083,
+   47.17664
+  ],
+  "bbox": [
+   4.95888,
+   47.17537,
+   4.96223,
+   47.17761
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "pinot-noir",
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris"
+  ],
+  "unresolved": [],
+  "note": "Still dry white or red (cahier III & V): white uses Chardonnay B and Pinot Blanc B; red uses Pinot Noir N (principal) with accessory Chardonnay B, Pinot Blanc B and Pinot Gris G permitted only interplanted in the vines, ≤15% in total per parcel.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2699",
+    "title": "Cahier des charges de l’AOC « Vougeot » (décret n° 2011-1456 du 4 novembre 2011, JORF 8 novembre 2011, PDO-FR-A0176)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/jo/2011/11/08/0259",
+    "title": "JORF n° 0259 du 8 novembre 2011 — Décret n° 2011-1456 du 4 novembre 2011 relatif à l’AOC « Vougeot »",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Les Crâs is one of 4 official premier cru climats of AOC Vougeot (cahier II), all in the sole commune of Vougeot north of separate red-only Grand Cru AOC Clos de Vougeot. Official cahier II spelling carries the circumflex « Les Crâs »; distinct from Chambolle-Musigny premier cru Les Cras. AOC Vougeot was recognised by decree of 8 December 1936 (cahier I; cahier X notes 11 September 1936) and its premier cru list established in 1943 (parcel areas approved 1–2 June 1988; cahier décret n° 2011-1456 of 4 November 2011, JORF 8 November 2011).",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "AOC Vougeot initially recognised (decree of 8 December 1936 per cahier I; cahier X notes 11 September 1936)"
+   },
+   {
+    "year": 1943,
+    "event": "Vougeot premier cru climat list established"
+   },
+   {
+    "year": 1988,
+    "event": "Village and premier cru parcel areas approved (1–2 June 1988)"
+   },
+   {
+    "year": 2011,
+    "event": "Cahier homologated (décret n° 2011-1456 of 4 November 2011, JORF 8 November 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2699",
+    "title": "Cahier des charges de l’AOC « Vougeot » (décret n° 2011-1456 du 4 novembre 2011, JORF 8 novembre 2011, PDO-FR-A0176)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/jo/2011/11/08/0259",
+    "title": "JORF n° 0259 du 8 novembre 2011 — Décret n° 2011-1456 du 4 novembre 2011 relatif à l’AOC « Vougeot »",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

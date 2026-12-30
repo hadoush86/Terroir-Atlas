@@ -1,0 +1,96 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Mendocino"
+  ],
+  "label": "Mendocino County"
+ },
+ "year": 2025,
+ "total_ha": 6738,
+ "grapes": [
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 26.5,
+   "ha": 1783,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 18.1,
+   "ha": 1220,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Pinot Noir",
+   "colour": "red",
+   "pct": 17.1,
+   "ha": 1150,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Zinfandel",
+   "colour": "red",
+   "pct": 9.2,
+   "ha": 620,
+   "id": "primitivo"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 6.5,
+   "ha": 439,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 5.6,
+   "ha": 376,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Petite Sirah",
+   "colour": "red",
+   "pct": 3.2,
+   "ha": 218,
+   "id": "durif"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 2.7,
+   "ha": 182,
+   "id": "syrah"
+  }
+ ],
+ "other_pct": 11.1,
+ "colours": {
+  "red": 64.0,
+  "white": 36.0
+ },
+ "note": "Share of wine-grape area planted in Mendocino County in 2025. Published per county, so this describes the county as a whole, not only Covelo. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-covelo"
+}

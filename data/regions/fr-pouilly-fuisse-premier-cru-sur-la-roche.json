@@ -1,0 +1,124 @@
+{
+ "id": "fr-pouilly-fuisse-premier-cru-sur-la-roche",
+ "name": {
+  "local": "Pouilly-Fuissé premier cru Sur la Roche"
+ },
+ "country": "FR",
+ "parent": "fr-pouilly-fuisse",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Pouilly-Fuissé premier cru Sur la Roche",
+  "status": "national_only",
+  "year_created": {
+   "value": null,
+   "note": "AOC Pouilly-Fuissé recognised 11 September 1936; general parcel area approved by INAO 7 September 2016 (cahier IV.2a); premier cru parcel area approved by INAO 14 November 2019 (cahier IV.2b); premier cru recognition homologated by arrêté of 5 November 2020 (JORF 21 November 2020, BO agri 26 November 2020; EU amendment PDO-FR-A0653-AM01). Individual climat decree date is not stated separately in the checked documents."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Pouilly-Fuissé",
+  "national_tier": "Premier cru climat",
+  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-pouilly-fuisse-premier-cru-sur-la-roche.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.72601,
+   46.31129
+  ],
+  "bbox": [
+   4.72273,
+   46.30857,
+   4.72987,
+   46.31316
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc"
+  ],
+  "unresolved": [],
+  "note": "Still white only (cahier III). Sole permitted grape: Chardonnay B; no accessory varieties (arrêté of 5 November 2020, cahier V).",
+  "sources": [
+   {
+    "url": "https://www.cavb.fr/wp-content/uploads/2021/11/CDC-Pouilly-Fuisse-V2020-BO-Agri.pdf",
+    "title": "Cahier des charges de l’AOC Pouilly-Fuissé (homologué par arrêté du 5 novembre 2020, JORF 21 novembre 2020, BO agri 26 novembre 2020)",
+    "publisher": "Ministère de l’Agriculture / INAO (BO agri text via CAVB)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Pouilly-Fuissé premier cru Sur la Roche is one of 22 classified premier cru climats (dénomination géographique complémentaire) within AOC Pouilly-Fuissé (commune of Vergisson, Mâconnais, Saône-et-Loire, Burgundy). The Union des Producteurs was founded on 13 January 1929 and AOC Pouilly-Fuissé was recognised by decree of 11 September 1936. The delimited general parcel area was approved by INAO on 7 September 2016, the premier cru parcel area on 14 November 2019, and the premier cru cahier des charges was homologated by arrêté of 5 November 2020 (JORF 21 November 2020, BO agri 26 November 2020; EU standard amendment PDO-FR-A0653-AM01 published 2 July 2021). Still white Chardonnay wines only.",
+  "key_dates": [
+   {
+    "year": 1929,
+    "event": "Union des Producteurs de Pouilly-Fuissé founded (13 January 1929)"
+   },
+   {
+    "year": 1936,
+    "event": "AOC Pouilly-Fuissé recognised (decree of 11 September 1936)"
+   },
+   {
+    "year": 2016,
+    "event": "Delimited general parcel area approved by INAO (7 September 2016)"
+   },
+   {
+    "year": 2019,
+    "event": "Premier cru parcel area approved by INAO (14 November 2019)"
+   },
+   {
+    "year": 2020,
+    "event": "Premier cru cahier des charges homologated (arrêté of 5 November 2020, JORF 21 November 2020)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.cavb.fr/wp-content/uploads/2021/11/CDC-Pouilly-Fuisse-V2020-BO-Agri.pdf",
+    "title": "Cahier des charges de l’AOC Pouilly-Fuissé (homologué par arrêté du 5 novembre 2020, JORF 21 novembre 2020, BO agri 26 novembre 2020)",
+    "publisher": "Ministère de l’Agriculture / INAO (BO agri text via CAVB)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?from=FI&uri=CELEX:52021XC0702(02)",
+    "title": "EU Official Journal C 258/21 (2 July 2021): Standard amendment PDO-FR-A0653-AM01 Pouilly-Fuissé",
+    "publisher": "European Commission, EUR-Lex",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

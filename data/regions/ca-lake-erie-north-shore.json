@@ -1,0 +1,174 @@
+{
+ "id": "ca-lake-erie-north-shore",
+ "name": {
+  "local": "Lake Erie North Shore"
+ },
+ "country": "CA",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "As protected in the UK GI register",
+  "level": "PGI",
+  "eu_type": null,
+  "register_id": "UK lake-erie-north-shore",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The national creation date is not in the sources loaded so far."
+  },
+  "governing_body": "Ontario Wine Appellation Authority (VQA Ontario)",
+  "status_note": "UK registration 2021-04-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.gov.uk/protected-food-drink-names/lake-erie-north-shore",
+   "title": "UK GI register: Lake Erie North Shore",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "soil units from an official soil map"
+  ]
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "Ontario’s rules allow every permitted grape in every area, so there is no list for this area alone."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -82.91654,
+   42.03339
+  ],
+  "bbox": [
+   -83.01654,
+   41.93339,
+   -82.81654,
+   42.13339
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/5971462",
+    "title": "Harrow",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at Harrow, a place inside the area (GeoNames); position approximate, no outline in the data."
+ },
+ "history": {
+  "text": "This is where the wine trade of Canada began. In 1866, a group of men from Kentucky planted vines on Pelee Island and built Vin Villa, the first commercial winery of the country. Later, most growers changed to tobacco and tomatoes. Wine came back in 1980, when the Colio winery was set up on the shore and Pelee Island was planted again. The islands got a name of their own, South Islands, in 2015.",
+  "key_dates": [
+   {
+    "year": 1866,
+    "event": "Vin Villa, Canada’s first commercial winery, opens on Pelee Island"
+   },
+   {
+    "year": 1980,
+    "event": "Colio is founded, and Pelee Island is planted again"
+   },
+   {
+    "year": 2015,
+    "event": "South Islands becomes a named part of the area"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://vqaontario.ca/ontario-appellations/lake-erie-north-shore/south-islands/",
+    "title": "South Islands",
+    "publisher": "Ontario Wine Appellation Authority (VQA Ontario)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.lcbo.com/content/lcbo/en/food-and-drink/ontario-wine-country.html",
+    "title": "Ontario wine country",
+    "publisher": "LCBO, Food & Drink",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://thegrapevinemagazine.net/lake-erie-northshore/",
+    "title": "Lake Erie Northshore",
+    "publisher": "The Grapevine Magazine",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "The area follows the shore of Lake Erie, in the far south-west of Ontario. Water lies on almost every side.\n\nLake Erie is shallow and warms up quickly. The area gets more warmth than any other wine area of Ontario. Picking often starts at the end of August.\n\nThe land is gentle, at 172 to 196 metres. The soils near the shore are sandy loam and gravel over limestone, and water drains away well.\n\nPelee Island and eight smaller islands belong to the area too.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://vqaontario.ca/ontario-appellations/lake-erie-north-shore/",
+     "title": "Lake Erie North Shore",
+     "publisher": "Ontario Wine Appellation Authority (VQA Ontario)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://vqaontario.ca/ontario-appellations/lake-erie-north-shore/south-islands/",
+     "title": "South Islands",
+     "publisher": "Ontario Wine Appellation Authority (VQA Ontario)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "Grapes",
+     "rule": "All from Ontario, and at least 85% from the area named on the label"
+    },
+    {
+     "term": "Vintage year",
+     "rule": "At least 85% from the year on the label"
+    },
+    {
+     "term": "Check",
+     "rule": "Every wine is tested in a laboratory and by a tasting panel"
+    }
+   ],
+   "note": "These are the VQA rules of Ontario, which have the force of law. They are the same for every area of the province, and every permitted grape may be grown in every area."
+  },
+  "sources": [
+   {
+    "url": "https://vqaontario.ca/vqa-wine-program/wine-standards/",
+    "title": "Wine standards",
+    "publisher": "Ontario Wine Appellation Authority (VQA Ontario)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://vqaontario.ca/vqa-wine-program/wine-categories-and-labelling/",
+    "title": "Wine categories and labelling",
+    "publisher": "Ontario Wine Appellation Authority (VQA Ontario)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

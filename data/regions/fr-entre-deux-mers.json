@@ -1,0 +1,404 @@
+{
+ "id": "fr-entre-deux-mers",
+ "name": {
+  "local": "Entre-deux-Mers"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [
+  "fr-entre-deux-mers-haut-benauge"
+ ],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0406",
+  "status": "registered",
+  "year_created": {
+   "value": 1937,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2a9b0e7b-bdce-4f51-8b98-41ca7262b288/telechargement",
+     "title": "Cahier des charges: Entre-deux-Mers, order of 2 September 2026 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-30",
+     "tier": "official"
+    },
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-65434af2-3cc4-4a54-9fb7-f1e13ed9252e/telechargement",
+     "title": "Cahier des charges: Entre-deux-Mers, order of 16 August 2023 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-30",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC recognised by decree of 31 July 1937. Dry red wine joined it with the order of 16 August 2023, published on 25 August 2023."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges set by an order of 2 September 2026",
+   "year": 2026,
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2a9b0e7b-bdce-4f51-8b98-41ca7262b288/telechargement",
+     "title": "Cahier des charges: Entre-deux-Mers, order of 2 September 2026 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-30",
+     "tier": "official"
+    }
+   ],
+   "note": "Published in the official journal on 5 September 2026 and in the official bulletin of the French Ministry of Agriculture on 10 September 2026; checked on 30 December 2026."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0406 — Entre-deux-Mers",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8014"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "hierarchy",
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-entre-deux-mers.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.1913,
+   44.78368
+  ],
+  "bbox": [
+   -0.51684,
+   44.5496,
+   0.16902,
+   44.96738
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "colombard",
+   "cot",
+   "merlot-noir",
+   "muscadelle",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "semillon",
+   "trebbiano-toscano",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "Every variety the rule book in force permits, with its part in the white and in the red. It no longer names Mauzac and Merlot Blanc, which an older version allowed for the white.",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2a9b0e7b-bdce-4f51-8b98-41ca7262b288/telechargement",
+    "title": "Cahier des charges: Entre-deux-Mers, order of 2 September 2026 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-30",
+    "tier": "official"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "colombard": "Colombard",
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "muscadelle": "Muscadelle",
+   "sauvignon-blanc": "Sauvignon",
+   "sauvignon-gris": "Sauvignon Gris",
+   "semillon": "Sémillon",
+   "trebbiano-toscano": "Ugni Blanc",
+   "verdot-petit": "Petit Verdot"
+  },
+  "spec_names_source": "Variety names as written in the French rule book in force",
+  "principal": [
+   "muscadelle",
+   "semillon",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "cot",
+   "verdot-petit"
+  ],
+  "principal_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2a9b0e7b-bdce-4f51-8b98-41ca7262b288/telechargement",
+   "title": "Cahier des charges: Entre-deux-Mers, order of 2 September 2026 (in French)",
+   "publisher": "French Ministry of Agriculture, Bulletin officiel",
+   "accessed": "2026-12-30",
+   "tier": "official"
+  },
+  "roles": [
+   {
+    "wine": "blanc",
+    "wine_en": "white",
+    "principal": [
+     {
+      "name": "Muscadelle",
+      "id": "muscadelle"
+     },
+     {
+      "name": "Sémillon",
+      "id": "semillon"
+     },
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     },
+     {
+      "name": "Sauvignon Gris",
+      "id": "sauvignon-gris"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Colombard",
+      "id": "colombard"
+     },
+     {
+      "name": "Ugni Blanc",
+      "id": "trebbiano-toscano"
+     }
+    ]
+   },
+   {
+    "wine": "rouge",
+    "wine_en": "red",
+    "principal": [
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     },
+     {
+      "name": "Cabernet Sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Cabernet Franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Petit Verdot",
+      "id": "verdot-petit"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carmenère",
+      "id": "carmenere"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [],
+  "roles_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2a9b0e7b-bdce-4f51-8b98-41ca7262b288/telechargement",
+   "title": "Cahier des charges: Entre-deux-Mers, order of 2 September 2026 (in French)",
+   "publisher": "French Ministry of Agriculture, Bulletin officiel",
+   "accessed": "2026-12-30",
+   "tier": "official"
+  },
+  "roles_version": "2 September 2026"
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 75.0,
+   "min_planting_density_vines_ha": 4500.0,
+   "min_alcohol": "12% for reds, 10.5% for whites (natural alcohol)",
+   "yields": [
+    {
+     "wine": "rouge",
+     "wine_en": "red",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 65.0
+    },
+    {
+     "wine": "blanc",
+     "wine_en": "white",
+     "base_hl_ha": 65.0,
+     "ceiling_hl_ha": 75.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2a9b0e7b-bdce-4f51-8b98-41ca7262b288/telechargement",
+    "title": "Cahier des charges: Entre-deux-Mers, order of 2 September 2026 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-30",
+    "tier": "official",
+    "note": "Version of 2 September 2026."
+   },
+   "must_weight": [
+    {
+     "term": "Red: minimum grape sugar",
+     "value": 200,
+     "unit": "g/L sugar"
+    },
+    {
+     "term": "White: minimum grape sugar",
+     "value": 170,
+     "unit": "g/L sugar"
+    }
+   ],
+   "ageing": [
+    {
+     "term": "White",
+     "rule": "Kept on its lees at least until 15 November of the harvest year"
+    },
+    {
+     "term": "Red",
+     "rule": "Sold from 1 January of the second year after the harvest"
+    }
+   ],
+   "note": "The red joined the rules with the order of 16 August 2023. At least 4,500 vines per hectare. The main grapes cover at least 70% of an estate’s vines. A hectare may carry at most 10,000 kg of white grapes or 8,500 kg of red, less if watered. Watering the vines may be authorised in a lasting drought. If the must is enriched, total alcohol is at most 13%.",
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2a9b0e7b-bdce-4f51-8b98-41ca7262b288/telechargement",
+    "title": "Cahier des charges: Entre-deux-Mers, order of 2 September 2026 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-30",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2a9b0e7b-bdce-4f51-8b98-41ca7262b288/telechargement",
+    "title": "Cahier des charges: Entre-deux-Mers, order of 2 September 2026 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-30",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Entre-deux-Mers covers dry still wines, white and red. Natural alcohol is at least 10.5% for whites and 12% for reds, and total alcohol at most 13% if the must is enriched. Sugar is at most 4 g/L in whites and 3 g/L in reds. Volatile acidity is at most 13.26 milliequivalents per litre in whites and 16.33 in reds. Wine sold in bulk holds at most 180 mg/L of total sulphur dioxide if white and 140 mg/L if red. Reds hold at most 0.3 g/L of malic acid when bottled.\n\nThe whites are usually straw yellow with yellow-green glints. They start lively, then turn broad and round. They have white flowers, such as acacia, with citrus and exotic fruit.\n\nThe reds are deep in colour: purple when young, ruby at their peak, then garnet. Red fruit leads the nose, at times with fine notes of oak. With age come undergrowth and sometimes a little truffle or mint. The palate is fresh, structured and supple, with the typical tannins.",
+   "original": "Description textuelle concise Les vins sont des vins blancs secs tranquilles. Les vins présentent un titre alcoométrique volumique naturel minimum de 10,5 % et ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13 %. Tout lot de vin commercialisé en vrac ou conditionné présente une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 4 grammes par litre. Tout lot de vin commercialisé en vrac ou conditionné présente une teneur en acidité volatile inférieure ou égale à 13,26 milliéquivalents par litre (0,65 gramme par litre exprimé en H 2 SO 4 ). Tout lot de vin commercialisé en vrac présente une teneur une teneur en anhydride sulfureux total inférieure ou égale à 180 milligrammes par litre. Les teneurs en acidité totale sont celles fixées par la règlementation communautaire. Ces vins blancs secs tranquilles présentent généralement une robe jaune paille alliant des reflets jaune-vert. Ils sont généralement vifs à l’attaque et ensuite amples et ronds. Ils se caractérisent par des notes aromatiques de fleurs blanches (acacia par exemple,…) et par un fruité aux notes d’agrumes et de fruits exotiques. Ces vins sont destinés à être consommés jeunes. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2a9b0e7b-bdce-4f51-8b98-41ca7262b288/telechargement",
+     "title": "Cahier des charges: Entre-deux-Mers, order of 2 September 2026 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-30",
+     "tier": "official",
+     "note": "The English follows this version. The French shown is from the older EU document below."
+    },
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0406",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0406_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true,
+   "original_older": "This older EU document knows only the dry white. Dry red joined with the order of 16 August 2023, and the rule book in force is set by an order of 2 September 2026."
+  },
+  "link": {
+   "text": "The area is a wide plateau between the left bank of the Dordogne and the right bank of the Garonne: 133 communes of the Gironde. The name means “between two tides”, because the tidal waves of the rivers are felt far inland. They help even out the seasons. The climate is oceanic, but rain is moderate, and the drier south-east wind blows here more than elsewhere.\n\nThe plateau, of clay and limestone, stands at 60 to 100 m on average. Wind-blown silt called boulbènes often covers it. Many streams have cut slopes into it. The clay soils suit white grapes well, and vines take the slopes that face south and west, where rain has washed off the silt and left stonier ground. Woods and meadows take the slopes that face north and the damp ground.\n\nThe two rivers brought sand, gravel and clay from the Pyrenees and the Massif Central. The terraces are gravelly, in sand and clay. The Garonne's spread so far that the Dordogne's keep to the north-west edge.",
+   "original": "a) -Description des facteurs naturels contribuant au lien : La zone géographique de l’appellation d’origine contrôlée « Entre-deux-Mers » constitue un vaste plateau délimité par la rive gauche de la Dordogne au nord et la rive droite de la Garonne au sud. Dans le département de la Gironde, cette appellation concerne 133 communes. Malgré son climat de type océanique, la région de « l’Entre-deux-Mers » bénéficie d’une pluviosité modérée. Si les vents océaniques dominent, ce secteur de la Gironde bénéficie plus largement des vents du sud-est moins humides. A cela s’ajoute un nivellement relatif des fluctuations saisonnières grâce à sa situation « entre deux marées ». En effet, l’influence des mascarets, ces vagues montantes lors des grandes marées, est très sensible à l’intérieur des terres. Les caractéristiques principales de cette région sont surtout liées à sa topographie, sa géologie et aux formations lithologiques rencontrées. Les deux fleuves, qui enserrent le plateau calcaire d’âge tertiaire, ont déposé des nappes de sables, de graves et d’argiles à la fin du Tertiaire et au Quaternaire. La région a ainsi reçu les alluvions des Pyrénées par la Garonne, et celles du Massif Central par la Dordogne. Le plateau argilo-calcaire s’étend entre 60 mètres et 100 mètres d’altitude en moyenne. Les secteurs de plateau présentent des sols qui sont fréquemment constitués de formations de recouvrements limoneux d’origine éolienne plus ou moins épais, dénommés boulbènes. Le vignoble se situe sur de hautes terres disséquées par de nombreux cours d'eau qui ont formé les coteaux. Associant diverses expositions, les sols à prédominance argileuse sont très propices à l’implantation des cépages blancs. Les formations superficielles de versant sont plantées en vignes lorsqu’elles sont associées à des expositions sud et ouest, le ruissellement en ayant éliminé les recouvrements sablo-limoneux pour laisser place à des sols de nature plus caillouteuse. Dans les deux vallées principales, la dualité dans les apports d’alluvions est un trait essentiel car la Garonne a d’abord déposé ces alluvions avec une telle extension que celles de la Dordogne sont restreintes à la marge nord-ouest où elles sont déposées en terrasses étagées. Les sols sont graveleux dans une matrice sablo-argileuse. Enfin, l’érosion des coteaux peut mettre en évidence la couche de molasse sous-jacente aux calcaires, en particulier ceux regardant la Dordogne. Le paysage de « l’Entre-deux-Mers » est varié, les bois et prairies se partagent les coteaux exposés au nord, comme les parties humides ou alluviales. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0406",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0406_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-30"
+ },
+ "history": {
+  "text": "The name means the land between two tides: the tidal Garonne and Dordogne rivers. Entre-deux-Mers became an appellation on 31 July 1937. In 1953, at the growers’ own request, it was kept for dry whites only, and in 1955 nine villages were allowed to add the name Haut-Benauge. Red vines spread here all the same and were the majority by the 2000s. In August 2023 the appellation opened to dry reds as well.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Entre-deux-Mers recognised as an AOC (31 July)"
+   },
+   {
+    "year": 1953,
+    "event": "Kept for dry whites only, at the growers’ request"
+   },
+   {
+    "year": 1955,
+    "event": "The name Haut-Benauge is allowed for nine villages"
+   },
+   {
+    "year": 2023,
+    "event": "Dry red wine joins the appellation (order of 16 August, published 25 August)"
+   },
+   {
+    "year": 2026,
+    "event": "The rule book in force is set (order of 2 September, published 5 September)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2a9b0e7b-bdce-4f51-8b98-41ca7262b288/telechargement",
+    "title": "Cahier des charges: Entre-deux-Mers, order of 2 September 2026 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-30",
+    "tier": "official"
+   },
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-65434af2-3cc4-4a54-9fb7-f1e13ed9252e/telechargement",
+    "title": "Cahier des charges: Entre-deux-Mers, order of 16 August 2023 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-30",
+    "tier": "official"
+   }
+  ]
+ }
+}

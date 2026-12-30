@@ -1,0 +1,82 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "San Carlos"
+  ],
+  "label": "the department of San Carlos"
+ },
+ "year": 2025,
+ "total_ha": 630,
+ "grapes": [
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 45.8,
+   "ha": 289,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 32.8,
+   "ha": 207,
+   "id": "cot"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 8.9,
+   "ha": 56,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 2.8,
+   "ha": 18,
+   "id": "corbeau"
+  },
+  {
+   "name": "Tannat",
+   "colour": "red",
+   "pct": 2.5,
+   "ha": 16,
+   "id": "tannat"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 1.9,
+   "ha": 12,
+   "id": "cabernet-franc"
+  },
+  {
+   "name": "Moscatel De Alejandria",
+   "colour": "white",
+   "pct": 1.4,
+   "ha": 9,
+   "id": "muscat-of-alexandria"
+  }
+ ],
+ "other_pct": 3.9,
+ "colours": {
+  "red": 51.8,
+  "white": 48.0,
+  "pink": 0.2
+ },
+ "note": "Share of vineyard area by variety in the department of San Carlos, as registered with INV in 2025 (vines in production). Published per department, so this covers more than Valle de Pucará - Salta alone. What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 1% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-valle-de-pucara-salta"
+}

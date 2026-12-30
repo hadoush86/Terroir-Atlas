@@ -1,0 +1,193 @@
+{
+ "id": "au-adelaide-hills",
+ "name": {
+  "local": "Adelaide Hills",
+  "en": "Adelaide Hills"
+ },
+ "country": "AU",
+ "parent": "au-mount-lofty-ranges",
+ "children": [],
+ "classification": {
+  "scheme": "Australia: Register of Protected Geographical Indications and Other Terms (Wine Australia Act 2013)",
+  "level": "Region",
+  "eu_type": null,
+  "status": "registered",
+  "year_created": {
+   "value": 1998,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+     "title": "Register of Protected GIs and Other Terms: Australian geographical indications",
+     "publisher": "Wine Australia (Geographical Indications Committee register)",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Rows saved as pipeline/raw/au_gi/register.txt."
+    }
+   ],
+   "note": "Entered on the Register of Protected GIs on 1998-02-09."
+  },
+  "governing_body": "Geographical Indications Committee, Wine Australia",
+  "zone_as_listed": "Mount Lofty Ranges Zone"
+ },
+ "identity_sources": [
+  {
+   "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+   "title": "Register of Protected GIs and Other Terms: Australian geographical indications",
+   "publisher": "Wine Australia (Geographical Indications Committee register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Rows saved as pipeline/raw/au_gi/register.txt."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An Australian GI sets no list of grape varieties. How much of a wine must come from the GI to use its name is set by the blending rules of the Wine Australia Regulations.",
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/labelling/further-information/the-blending-rules",
+    "title": "The blending rules",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   138.88333,
+   -34.95
+  ],
+  "bbox": [
+   138.82333,
+   -35.01,
+   138.94333,
+   -34.89
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q353997",
+    "title": "Wikidata Q353997: Adelaide Hills (local government area in South Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the place the GI is named after (Wikidata: local government area in South Australia), not the GI boundary. Wine Australia publishes the boundaries, but its map service could not be reached from this build environment."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An Australian geographical indication certifies only where the grapes were grown; it sets no grape list."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "John Barton Hack planted the first vines here in 1840. In 1843 a case of the wine was sent to Queen Victoria. More than 200 growers and winemakers worked in the hills between 1840 and 1900, but by the 1930s the vines were gone. Leigh and Jan Verrall planted again in 1971. In 1976 Brian Croser founded Petaluma. Today more than 90 labels are made here.",
+  "key_dates": [
+   {
+    "year": 1840,
+    "event": "John Barton Hack plants the first vines"
+   },
+   {
+    "year": 1843,
+    "event": "A case of wine goes to Queen Victoria"
+   },
+   {
+    "year": 1971,
+    "event": "Leigh and Jan Verrall plant vines again"
+   },
+   {
+    "year": 1976,
+    "event": "Brian Croser founds Petaluma"
+   },
+   {
+    "year": 1998,
+    "event": "Adelaide Hills is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.australianwine.com/getContentAsset/4facfcf7-403d-466d-afb5-67dc6a3d5c7b/2a6464f5-7547-4f96-aacf-a0c3da1718f8/AWD_AdelaideHills_Guide.pdf",
+    "title": "Adelaide Hills region guide",
+    "publisher": "Wine Australia (Australian Wine Discovered)",
+    "accessed": "2026-12-23",
+    "tier": "official"
+   },
+   {
+    "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+    "title": "Register of Protected GIs",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the region guide by Wine Australia.\n\nThe hills start less than half an hour east of Adelaide and run for about 75 km, from Mount Pleasant to Macclesfield. Most vineyards lie at 230 to 650 m. Height makes them cool: the average in January is 20.4 °C, and nights are much colder than days. About 268 mm of rain falls from October to April. The soils are mostly grey-brown or brown loamy sand over clay, with stony hilltops. Lenswood and Piccadilly Valley are named parts of the region.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.australianwine.com/getContentAsset/4facfcf7-403d-466d-afb5-67dc6a3d5c7b/2a6464f5-7547-4f96-aacf-a0c3da1718f8/AWD_AdelaideHills_Guide.pdf",
+     "title": "Adelaide Hills region guide",
+     "publisher": "Wine Australia (Australian Wine Discovered)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.wineaustralia.com/discover-australian-wine/south-australia-wines/adelaide-hills",
+     "title": "Adelaide Hills",
+     "publisher": "Wine Australia",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Adelaide Hills” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the registered area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. A blend names its grapes in order of their share, and those named must reach 85% together."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/getmedia/fb571392-5d0c-4f9e-95fd-b7501076280a/REG_BlendingRules_v2.pdf",
+    "title": "The blending rules (sections 25 to 27 of the Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

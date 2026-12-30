@@ -1,0 +1,130 @@
+{
+ "id": "fr-alsace-vallee-noble",
+ "name": {
+  "local": "Alsace Vallée Noble"
+ },
+ "country": "FR",
+ "parent": "fr-alsace",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Alsace Vallée Noble",
+  "status": "national_only",
+  "year_created": {
+   "value": 2011,
+   "note": "In 25 October 2011 DGC list (décret n° 2011-1373). Current cahier BO Agri 15 January 2026."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Alsace ou Vin d'Alsace"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-alsace-vallee-noble.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   7.24994,
+   47.96183
+  ],
+  "bbox": [
+   7.23351,
+   47.95706,
+   7.26715,
+   47.97592
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "gewuerztraminer",
+   "pinot-gris",
+   "riesling-weiss"
+  ],
+  "unresolved": [],
+  "note": "Closed DGC variety list (cahier V): Gewurztraminer, Pinot Gris, Riesling. Still white only (III). Gewurztraminer Rs, Pinot Gris G, and Riesling B only (V). Ripeness Riesling 168/10.5%, Gewurztraminer/Pinot Gris 193/12.0% (VII); yield 72 hl/ha (ceiling 79; VIII); max total alcohol 13.5% Riesling, 15% Gewurztraminer/Pinot Gris (IX).",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6fe90f2b-ac49-4fec-a13f-309ce19ef3e7/telechargement",
+    "title": "Cahier des charges de l’AOC « Alsace » ou « Vin d’Alsace » (BO Agri du 15 janvier 2026; arrêté du 29 décembre 2025, JORF 7 janvier 2026)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053313883",
+    "title": "Arrêté du 29 décembre 2025 modifiant le cahier des charges de l’AOC « Alsace » ou « Vin d’Alsace » (JORF 7 janvier 2026)",
+    "publisher": "Légifrance / Ministère de l’Agriculture",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Alsace Vallée Noble is one of 13 communal/sub-regional dénominations géographiques complémentaires (DGCs) under AOC « Alsace » ou « Vin d’Alsace » (cahier II.2; distinct from the 51 Alsace Grand Cru AOPs), covering Westhalten et Soultzmatt (Haut-Rhin) (cahier IV.1b). Still white only (III). Gewurztraminer Rs, Pinot Gris G, and Riesling B only (V). Ripeness Riesling 168/10.5%, Gewurztraminer/Pinot Gris 193/12.0% (VII); yield 72 hl/ha (ceiling 79; VIII); max total alcohol 13.5% Riesling, 15% Gewurztraminer/Pinot Gris (IX). VT/SGN possible in principle with Gewurztraminer, Pinot Gris, or Riesling denomination (cahier II.5).",
+  "key_dates": [
+   {
+    "year": 1962,
+    "event": "AOC Alsace recognised (following ordonnance of 2 November 1945)"
+   },
+   {
+    "year": 2011,
+    "event": "Vallée Noble DGC codified in décret n° 2011-1373 (25 October 2011)"
+   },
+   {
+    "year": 2026,
+    "event": "Current cahier published (BO Agri 15 January 2026; arrêté 29 December 2025)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6fe90f2b-ac49-4fec-a13f-309ce19ef3e7/telechargement",
+    "title": "Cahier des charges de l’AOC « Alsace » ou « Vin d’Alsace » (BO Agri du 15 janvier 2026; arrêté du 29 décembre 2025, JORF 7 janvier 2026)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053313883",
+    "title": "Arrêté du 29 décembre 2025 modifiant le cahier des charges de l’AOC « Alsace » ou « Vin d’Alsace » (JORF 7 janvier 2026)",
+    "publisher": "Légifrance / Ministère de l’Agriculture",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vinsalsace.com/en/tastes-and-colours/aoc/aoc-alsace/",
+    "title": "AOC Alsace (communal geographical names since October 2011)",
+    "publisher": "Conseil Interprofessionnel des Vins d’Alsace (CIVA)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,357 @@
+{
+ "id": "pt-dao",
+ "name": {
+  "local": "Dão"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-PT-A1534",
+  "status": "registered",
+  "year_created": {
+   "value": 1908,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.cvrdao.pt/pt/regiao-demarcada/",
+     "title": "Região Demarcada",
+     "publisher": "Comissão Vitivinícola Regional do Dão",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The region was set up by a law of 18 September 1908; its rules followed on 25 May 1910."
+  },
+  "governing_body": "Comissão Vitivinícola Regional do Dão",
+  "eu_protection_date": "1991-12-24",
+  "national_tier": "DOC",
+  "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.ivv.gov.pt/glossario/",
+   "title": "Glossário: DOC ou Denominação de Origem Controlada",
+   "publisher": "Instituto da Vinha e do Vinho, I.P. (IVV); quotes Decreto-Lei n.º 212/2004, art. 8.º, alínea a); the site states no licence, so only the fact and a short quote are used",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "DOC is the Portuguese traditional term that any wine with a designation of origin may use on its label instead of 'DOP'. Applied to every PT record registered as a PDO (eAmbrosia). Page kept as pipeline/raw/ivv/glossario_2026-12-12.html."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-PT-A1534 — Dão",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8201"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-dao.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -7.86044,
+   40.50605
+  ],
+  "bbox": [
+   -8.35945,
+   40.13631,
+   -7.41985,
+   40.87479
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "agua-santa",
+   "alfrocheiro",
+   "alicante-henri-bouschet",
+   "alva-verdial",
+   "alvarelhao",
+   "arinto-do-interior",
+   "assaraka",
+   "baga",
+   "barcelo",
+   "bical",
+   "cabernet-sauvignon",
+   "camarate-tinto",
+   "campanario",
+   "castelao",
+   "cerceal-branco",
+   "cidreiro",
+   "cornifesto",
+   "encruzado",
+   "esganoso",
+   "fernao-pires",
+   "folha-de-figueira",
+   "jaen-tinto",
+   "jampal",
+   "luzidio",
+   "malvasia-fina",
+   "malvasia-preta",
+   "marufo",
+   "monvedro",
+   "pilongo",
+   "pinot-blanc",
+   "pinot-noir",
+   "planta-fina",
+   "rabo-de-ovelha",
+   "rufete",
+   "semillon",
+   "siria",
+   "tamarez",
+   "tempranillo-tinto",
+   "terrantez",
+   "tinta-carvalha",
+   "tinto-cao",
+   "touriga-femea",
+   "touriga-nacional",
+   "trincadeira",
+   "uva-cao",
+   "verdelho-branco",
+   "palomino-fino",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "agua-santa": "Agua Santa",
+   "alfrocheiro": "Alfrocheiro",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "planta-fina": "Alicante Branco",
+   "alvarelhao": "Alvarelhão",
+   "tempranillo-tinto": "Aragonez",
+   "arinto-do-interior": "Arinto Do Interior",
+   "assaraka": "Assaraky",
+   "baga": "Baga",
+   "barcelo": "Barcelo",
+   "bical": "Bical",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "camarate-tinto": "Camarate",
+   "campanario": "Campanário",
+   "castelao": "Castelão",
+   "cerceal-branco": "Cerceal Branco",
+   "cidreiro": "Cidreiro",
+   "cornifesto": "Cornifesto",
+   "encruzado": "Encruzado",
+   "esganoso": "Esganoso",
+   "fernao-pires": "Fernão Pires",
+   "folha-de-figueira": "Folha de Figueira",
+   "jaen-tinto": "Jaen",
+   "jampal": "Jampal",
+   "luzidio": "Luzidio",
+   "malvasia-fina": "Malvasia Fina",
+   "malvasia-preta": "Malvasia Preta",
+   "marufo": "Marufo",
+   "monvedro": "Monvedro",
+   "pilongo": "Pilongo",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "rabo-de-ovelha": "Rabo de Ovelha",
+   "rufete": "Rufete",
+   "semillon": "Semillon",
+   "siria": "Síria",
+   "tamarez": "Tamarez",
+   "terrantez": "Terrantez",
+   "tinta-carvalha": "Tinta Carvalha",
+   "tinto-cao": "Tinto Cao",
+   "touriga-femea": "Touriga Fêmea",
+   "touriga-nacional": "Touriga Nacional",
+   "trincadeira": "Trincadeira",
+   "uva-cao": "Uva Cão",
+   "verdelho-branco": "Verdelho",
+   "alva-verdial": "Verdial Branco",
+   "palomino-fino": "Malvasia Rei",
+   "trebbiano-toscano": "Tália"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-PT-A1534",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-PT-A1534_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.0,
+   "min_planting_density_vines_ha": 3000,
+   "ageing": [
+    {
+     "term": "Basic red",
+     "rule": "At least 8 months"
+    },
+    {
+     "term": "Reserva",
+     "rule": "Red at least 24 months, white 6 months"
+    },
+    {
+     "term": "Garrafeira",
+     "rule": "Red at least 36 months, 12 of them in bottle; white 12 months, 6 of them in bottle"
+    },
+    {
+     "term": "Nobre",
+     "rule": "Red at least 36 months, white 12 months"
+    },
+    {
+     "term": "Nobre Reserva",
+     "rule": "Red at least 42 months, white 12 months"
+    },
+    {
+     "term": "Nobre Garrafeira",
+     "rule": "Red at least 48 months, 18 of them in bottle; white 18 months, 9 of them in bottle"
+    }
+   ],
+   "varieties_note": "Vineyards planted or replanted since 5 November 1993 count for Dão only if they hold the first-choice grapes. Red: Alfrocheiro, Alvarelhão, Aragonez, Bastardo, Jaen, Rufete, Tinto Cão, Touriga Nacional and Trincadeira. White: Barcelo, Bical, Cerceal Branco, Encruzado, Malvasia Fina, Rabo de Ovelha, Terrantez, Uva Cão and Verdelho.",
+   "note": "Maximum yield is 80 hl/ha for red and rosé and 100 hl/ha for white and sparkling wine."
+  },
+  "sources": [
+   {
+    "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Dao.pdf",
+    "title": "Caderno de Especificações DO “Dão” (rule book, file of February 2026)",
+    "publisher": "Instituto da Vinha e do Vinho (IVV)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Reds, rosés and whites must reach at least 11% vol of alcohol. Two label terms have limits of their own. A wine labelled “Nobre” needs at least 12% vol if it is red, and 11.5% if it is white. A wine labelled “Novo” (new wine) needs at least 10.5% vol.\n\nThe same minimums apply to sparkling wine.",
+   "original": "Vinhos e vinhos espumantes DO Dão Características analíticas: Vinhos tintos e rosados: Os vinhos em que a denominação Dão é associada à menção “Nobre” devem ter um título alcoométrico volúmico mínimo 12% vol. Os vinhos em que a denominação Dão é associada à especificação “Novo”devem ter um título alcoométrico volúmico mínimo 10,5 % vol. Outros vinhos com direito à denominação Dão devem ter um título alcoométrico volúmico mínimo 11% vol. Vinhos Brancos: Os vinhos em que a denominação Dão é associada à menção “Nobre” devem ter um título alcoométrico volúmico mínimo: 11,5 % vol. Vinhos em que a denominação Dão é associada à especificação “Novo” devem ter um título alcoométrico volúmico mínimo 10,5 % vol. Outros vinhos com direito à denominação Dão devem ter um título alcoométrico volúmico mínimo 11% vol. Vinhos Espumantes: Os vinhos em que a denominação Dão é associada à menção “Nobre” devem ter um título alcoométrico volúmico mínimo12% vol. para os tintos e 11,5 % vol. para os brancos Os vinhos em que a denominação Dão é associada à especificação “Novo” devem ter um título alcoométrico volúmico mínimo 10,5 % vol. Outros vinhos com direito à denominação “Dão”devem ter um título alcoométrico volúmico mínimo 11% vol. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1534",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1534_sd0.txt. Translated for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Vines for Dão wine must stand mainly on granite soils, with some on schist.\n\nMountains ring the region and shield it: the Caramulo in the west, the Buçaco in the south, the Nave in the north and the Serra da Estrela in the east. They hold back damp air from the coast and harsh winds from inland. The two main rivers, the Dão and the Mondego, run side by side through the granite. Winters are cold and wet, summers very hot and dry.\n\nReds are bright ruby and full-bodied, with delicate aroma and flavour. They age superbly and become soft and velvety. Whites are light and fresh, lemon yellow, gently scented and fruity. Rosés are clear and pink, with simple fruit and a touch of flowers, fresh and lasting. Sparkling wines have fine, lasting bubbles and fresh, fruity flavours.\n\nThe ring of mountains and the broken land create many small climates, which matter greatly for the quality of the wines. The winding, deep valleys are a basic feature of the landscape. Rain weathers the soil easily, which makes it suit the vine. Together with small plots and the way the vines are trained, this gives balanced, scented, very elegant whites, and reds and rosés with both power and finesse.",
+   "original": "Vinhos e vinhos espumantes DO Dão Elementos relativos à área geográfica: As vinhas destinadas à elaboração dos vinhos brancos, tintos e rosados e vinhos espumantes DOP. Dão devem ser instaladas em terrenos predominantemente graníticos com solos litólicos pardos não húmicos e em alguns afloramentos xistosos mediterrânicos pardos não húmicos. A região é circundada por um conjunto de serras que a protegem das influências exteriores, a oeste a serra do Caramulo, a sul a serra do Buçaco, a norte a serra da Nave e a leste a Serra da Estrela, constituindo uma barreira às massas de ar húmidas do litoral e aos ventos agrestes continentais. A rede hidrográfica da região caracteriza-se por um traçado rígido indicando um ajustamento claro à estrutura do relevo por onde correm os principais rios – o Dão e o Mondego – cujos cursos apresentam um grande paralelismo enquanto percorrem todo o maciço granítico. Clima temperado, frio e chuvoso no inverno e muito quente e seco no verão. Dados sobre o produto: Os Vinhos Tintos são cintilantes, de cor rubi, encorpados, de aroma e sabor delicados. Envelhecem com extraordinária nobreza ganhando um bouquet esplendoroso, que os torna suaves e aveludados. Os vinhos brancos caracterizam-se pela sua leveza e frescura, apresentando uma cor amarelo citrino, aroma suave e sabor frutado. O Vinho Rosado apresenta aspecto límpido a brilhante, cor rosada e aroma simples a fruta com algum floral. São frescos e persistentes no sabor, com acidez equilibrada. Os Vinhos Espumantes têm aspecto límpido, bolha fina e persistente, aromas e sabores frutados, frescos, equilibrados e persistentes. Nexo causal: O facto da região ser rodeada por serras contribui para a preservação da identidade da região que alia a natureza e acidentalidade do seu relevo, determinando marcadas das variações micro-climáticas de grande importância para a qualidade dos vinhos brancos, tintos e rosados e ainda os vinhos espumantes. Os inúmeros vales sinuosos e profundos são um traço fundamental da paisagem por onde correm os dois principais rios da região: O Dão e o Mondego. A facilidade de meteorização dos solos por acção dos agentes naturais, em especial a água das chuvas, contribui para a sua adequação à cultura da vinha, associado à estrutura fundiária e ao modo de condução das videiras, originando vinhos brancos equilibrados, aromáticos de grande elegância e tintos e rosados com a pujança e finura que as castas nobres e o clima da região lhe conferem.",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-PT-A1534",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1534_sd0.txt. Translated for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Dão espumante",
+     "Nobre",
+     "Novo",
+     "Reserva",
+     "Garrafeira",
+     "Nobre Reserva",
+     "Nobre Garrafeira"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Wine was grown here before Portugal existed as a country. A law of 18 September 1908 marked out the region and a decree of 25 May 1910 gave it rules. The Dão commission calls it the first Portuguese region for unfortified wine to be both marked out and regulated. In the 1960s and 1970s cooperatives ruled the market and volume came before quality. From the mid-1990s small growers bottling wine from their own estates (quintas) led a revival.",
+  "key_dates": [
+   {
+    "year": 1908,
+    "event": "Law of 18 September marks out the Dão region"
+   },
+   {
+    "year": 1910,
+    "event": "Decree of 25 May sets the rules for its wine"
+   },
+   {
+    "year": 1993,
+    "event": "Decree-Law 376/93 of 5 November, still the base of today’s rules"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.cvrdao.pt/pt/regiao-demarcada/",
+    "title": "Região Demarcada",
+    "publisher": "Comissão Vitivinícola Regional do Dão",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Dao.pdf",
+    "title": "Caderno de Especificações DO “Dão” (rule book, file of February 2026)",
+    "publisher": "Instituto da Vinha e do Vinho (IVV)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

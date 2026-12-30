@@ -1,0 +1,38 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Godoy Cruz"
+  ],
+  "label": "the department of Godoy Cruz"
+ },
+ "year": 2025,
+ "total_ha": 1,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 100.0,
+   "ha": 1,
+   "id": "cot"
+  }
+ ],
+ "other_pct": 0.0,
+ "colours": {
+  "red": 100.0
+ },
+ "note": "Share of vineyard area by variety in the department of Godoy Cruz, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. ",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-godoy-cruz"
+}

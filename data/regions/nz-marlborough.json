@@ -1,0 +1,131 @@
+{
+ "id": "nz-marlborough",
+ "name": {
+  "local": "Marlborough",
+  "en": "Marlborough"
+ },
+ "country": "NZ",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "NZ Geographical Indications (Wine and Spirits) Registration Act 2006",
+  "level": "Registered GI",
+  "eu_type": null,
+  "register_id": "IPONZ IP 1004",
+  "status": "registered",
+  "year_created": {
+   "value": 2018,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+     "title": "New Zealand Geographical Indications Register (export)",
+     "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+     "accessed": "2026-12-10",
+     "tier": "official"
+    }
+   ],
+   "note": "Year of registration under the 2006 Act"
+  },
+  "governing_body": "IPONZ (register); NZ Winegrowers (industry body)"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+   "title": "New Zealand Geographical Indications Register (export)",
+   "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+   "accessed": "2026-12-10",
+   "tier": "official"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nz/nz-marlborough.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   173.59029,
+   -41.76398
+  ],
+  "bbox": [
+   172.71853,
+   -42.63611,
+   174.44289,
+   -40.66337
+  ],
+  "sources": [
+   {
+    "url": "https://www.iponz.govt.nz/assets/GIRegister/1830/Marlborough-GI-boundary.zip",
+    "title": "IPONZ GI boundary data, Marlborough (IP 1004)",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Māori knew the Wairau Valley as “Kei puta te Wairau” (“The place with the hole in the cloud”). Marlborough’s first vineyard was planted in 1873 by Scotsman David Herd at Fairhall, and George Freeth established the first winery near Picton in 1880. Commercial planting began at Montana’s Brancott Estate in 1973, and Marlborough Sauvignon Blanc gained international attention when Hunter’s swept three trophies at the 1986 London International Wine Show. Today Marlborough spans almost 31,000 ha—around two-thirds of New Zealand’s vineyard area—and was registered as a Geographical Indication in 2018.",
+  "key_dates": [
+   {
+    "year": 1873,
+    "event": "First vineyard planted in Marlborough by David Herd at Fairhall"
+   },
+   {
+    "year": 1880,
+    "event": "First winery established by George Freeth near Picton"
+   },
+   {
+    "year": 1973,
+    "event": "Commercial plantings begin at Montana’s Brancott Estate in Fairhall"
+   },
+   {
+    "year": 1986,
+    "event": "Marlborough Sauvignon Blanc wins top three trophies at the London International Wine Show"
+   },
+   {
+    "year": 2018,
+    "event": "Registered as a New Zealand Geographical Indication (IPONZ IP 1004)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.marlboroughwinenz.com/history",
+    "title": "Marlborough wine history",
+    "publisher": "Wine Marlborough (regional wine body)",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.nzwine.com/en/regions/marlborough/",
+    "title": "Marlborough",
+    "publisher": "New Zealand Winegrowers (nzwine.com)",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+    "title": "New Zealand Geographical Indications Register (export)",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
+  ]
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "A New Zealand geographical indication certifies only where the grapes were grown; it sets no grape list."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

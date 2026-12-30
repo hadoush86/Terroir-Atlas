@@ -1,0 +1,195 @@
+{
+ "id": "nz-hawke-s-bay",
+ "name": {
+  "local": "Hawke’s Bay",
+  "en": "Hawke’s Bay",
+  "alt": [
+   "Hawkes Bay"
+  ]
+ },
+ "country": "NZ",
+ "parent": null,
+ "children": [
+  "nz-central-hawke-s-bay",
+  "nz-gimblett-gravels"
+ ],
+ "classification": {
+  "scheme": "NZ Geographical Indications (Wine and Spirits) Registration Act 2006",
+  "level": "Registered GI",
+  "eu_type": null,
+  "register_id": "IPONZ IP 1005",
+  "status": "registered",
+  "year_created": {
+   "value": 2018,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+     "title": "New Zealand Geographical Indications Register (export)",
+     "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+     "accessed": "2026-12-10",
+     "tier": "official"
+    }
+   ],
+   "note": "Year of registration under the 2006 Act"
+  },
+  "governing_body": "IPONZ (register); NZ Winegrowers (industry body)"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+   "title": "New Zealand Geographical Indications Register (export)",
+   "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+   "accessed": "2026-12-10",
+   "tier": "official"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nz/nz-hawke-s-bay.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   176.55616,
+   -39.5079
+  ],
+  "bbox": [
+   176.04295,
+   -40.43129,
+   178.00167,
+   -38.58392
+  ],
+  "sources": [
+   {
+    "url": "https://www.iponz.govt.nz/assets/GIRegister/1833/Hawkes-Bay-GI-boundary.zip",
+    "title": "IPONZ GI boundary data, Hawke’s Bay / Hawkes Bay (IP 1005)",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "A New Zealand geographical indication certifies only where the grapes were grown; it sets no grape list."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Catholic missionaries of the Marist order planted the first vines in 1851. Their Mission winery, at Taradale, is still there. The stony land of Gimblett Gravels was once thought too dry for vines. It was marked out as a wine area in 2001, and is now one of New Zealand’s top areas for red wine.",
+  "key_dates": [
+   {
+    "year": 1851,
+    "event": "Marist missionaries plant the first vines"
+   },
+   {
+    "year": 2001,
+    "event": "Gimblett Gravels is marked out"
+   },
+   {
+    "year": 2018,
+    "event": "Hawke’s Bay is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.nzwine.com/en/regions/hawkes-bay",
+    "title": "Hawke’s Bay",
+    "publisher": "New Zealand Winegrowers",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.nzwine.com/media/5ucfksng/hawkes-bay.pdf",
+    "title": "Hawke’s Bay fact sheet",
+    "publisher": "New Zealand Winegrowers",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.nzwine.com/media/gjcpxwb5/new-zealand-wine-textbook.pdf",
+    "title": "New Zealand Wine: a comprehensive guide to the regions and varieties",
+    "publisher": "New Zealand Winegrowers",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+    "title": "Geographical Indications Register",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the pages and guide of New Zealand Winegrowers.\n\nHawke’s Bay is on the east coast of the North Island. It is sunny, with about 2,180 hours of sun and 1,051 mm of rain a year, and the sea cools the hot summer days. Four rivers left many kinds of soil: deep gravel at Gimblett Gravels, old, poor soils at Bridge Pa, clay and limestone on the hills, and gravel along the coast. Inland, in Central Hawke’s Bay, vines grow at up to 300 m, where it is cooler.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.nzwine.com/en/regions/hawkes-bay",
+     "title": "Hawke’s Bay",
+     "publisher": "New Zealand Winegrowers",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.nzwine.com/media/5ucfksng/hawkes-bay.pdf",
+     "title": "Hawke’s Bay fact sheet",
+     "publisher": "New Zealand Winegrowers",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.nzwine.com/media/gjcpxwb5/new-zealand-wine-textbook.pdf",
+     "title": "New Zealand Wine: a comprehensive guide to the regions and varieties",
+     "publisher": "New Zealand Winegrowers",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Hawke’s Bay” on the label",
+     "rule": "At least 85% of the wine must come from the area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.nzwine.com/media/gjcpxwb5/new-zealand-wine-textbook.pdf",
+    "title": "New Zealand Wine: a comprehensive guide to the regions and varieties",
+    "publisher": "New Zealand Winegrowers",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

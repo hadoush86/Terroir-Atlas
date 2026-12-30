@@ -1,0 +1,264 @@
+{
+ "id": "us-russian-river-valley",
+ "name": {
+  "local": "Russian River Valley",
+  "en": "Russian River Valley"
+ },
+ "country": "US",
+ "parent": "us-north-coast",
+ "children": [
+  "us-alexander-valley",
+  "us-chalk-hill",
+  "us-green-valley-of-russian-river-valley"
+ ],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.66",
+  "status": "registered",
+  "year_created": {
+   "value": 1983,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.federalregister.gov/documents/2011/11/16/2011-29519/expansions-of-the-russian-river-valley-and-northern-sonoma-viticultural-areas",
+     "title": "T.D. TTB-97, 16 November 2011: expansion of the Russian River Valley viticultural area",
+     "publisher": "Federal Register (US Government)",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "The AVA took effect on 21 November 1983 (T.D. ATF-159, published 21 October 1983; enlarged in 2003, 2005 and 2011)."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "also_within": [
+   "us-northern-sonoma",
+   "us-sonoma-coast"
+  ],
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.66",
+   "title": "27 CFR § 9.66 Russian River Valley",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-russian-river-valley.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -122.83627,
+   38.47939
+  ],
+  "bbox": [
+   -123.03101,
+   38.30056,
+   -122.67373,
+   38.65234
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) Starting point Healdsburg map-Healdsburg Avenue Bridge over the Russian River at Healdsburg. Proceed south along Russian River to the point where Russian River and Dry Creek converge, from this point proceed west in a straight line to Forman Lane. (2) Proceed west along Foreman Lane to where it crosses Westside Road and becomes Felta School Road. (3) Proceed west on Felta School Road to the point where it crosses Felta Creek. (4) Proceed 18000  up Felta Creek to its headwaters as shown on the  Guerneville, map  as “Springs.” (5) Proceed southwest in a straight line 58 degrees W 27000  to an intersection with Hulbert Creek on the Cazadero map. (6) Proceed south and southeast along Hulbert Creek to the point where it intersects California Hwy 116 on the Duncan Mills map. (7) Proceed in a westerly direction along California Hwy 116 to Monte Rio where it intersects the Bohemian Hwy. (8) Proceed southeast along the Bohemian Highway, crossing over the Camp Meeker map, to the town of Freestone, where the highway intersects at BM 214 with an unnamed medium-duty road (known locally as Bodega Road, section 12, T6N, R10W, on the Valley Ford map). (9) Proceed 0.9 mile northeast on Bodega Road to its intersection, at BM 486, with Jonvive Road to the north and an unnamed light duty road to the south, (known locally as Barnett Valley Road, T6N, R9W, on the Camp Meeker map). (10) Proceed 2.2 miles south, and then east, on Barnett Valley Road, crossing over the Valley Ford map, to its intersection with Burnside Road in section 17, T6N, R9W, on the Two Rock map. (11) Proceed 3.3 miles southeast on Burnside Road to its intersection with an unnamed medium duty road at BM 375, T6N, R9W, on the Two Rock map. (12) Proceed 0.6 mile straight southeast to an unnamed 610-foot elevation peak, 1.5 miles southwest of Canfield School, T6N, R9W, on the Two Rock map. (13) Proceed 0.75 mile straight east-southeast to an unnamed 641-foot elevation peak, 1.4 miles south-southwest of Canfield School, T6N, R9W, on the Two Rock map. (14) Proceed 0.85 mile straight northeast to the intersection with an unnamed intermittent stream and Canfield Road; continue 0.3 mile straight in the same northeast line of direction to its intersection with the common boundary of Ranges 8 and 9, just west of an unnamed unimproved dirt road, T6N, on the Two Rock map. (15) Proceed southeast 0.5 mile, crossing over the end of an unnamed, unimproved dirt road to an unnamed 524-foot elevation peak, T6N, R8W, on the Two Rock map. (16) Proceed southeast 0.75 mile in a straight line to the intersection of an unnamed unimproved dirt road (leading to four barn-like structures) and an unnamed medium-duty road (known locally as Roblar Road), T6N, R8W, on the Two Rock map. (17) Proceed south 0.5 mile to an unnamed 678-foot elevation peak just slightly north of the intersection of T5N and T6N, R8W, on the Two Rock map. (18) Proceed east-southeast 0.8 mile to an unnamed peak with a 599-foot elevation, T5N, R8W, on the Two Rock map. (19) Proceed east-southeast 0.7 mile to an unnamed peak with a 604-foot elevation, T5N, R8W, on the Two Rock map. (20) Proceed east-southeast 0.9 mile to the intersection of a short, unnamed light-duty road leading past a group of barn-like structures and a medium duty road known locally as Meacham Road, and cross on to the Cotati map T5N, R8W. (21) Proceed north-northeast 0.75 mile to the intersection of Meacham and Stony Point Roads, T5N, R8W, on the Cotati map. (22) Proceed southeast 1.1 miles along Stony Point Road to the point where the 200-foot elevation contour line intersects Stony Point Road, T5N, R8W, on the Cotati map. (23) Proceed north-northeast 0.5 mile to the point where an unnamed intermittent stream intersects U.S. 101, T5N, R8W, on the Cotati map. (24) Proceed north 4.25 miles along U.S. 101 to the point where Santa Rosa Avenue exits U.S. 101 (approximately 0.5 mile north of the Wilfred Avenue overpass) T6N, R8W, on the Cotati map. (25) Proceed north 1.1 miles along Santa Rosa Avenue to its intersection with Todd Road, crossing on to the Santa Rosa map, T6N, R8W, on the Santa Rosa map. (26) Proceed 5.8 miles generally north along Santa Rosa Avenue, which becomes Mendocino Avenue, to its intersection with an unnamed secondary road, known locally as Bicentennial Way, 0.3 mile north-northwest of BM 161 on Mendocino Avenue, section 11, T7N, R8W, on the Santa Rosa map. (27) Proceed 2.5 miles straight north, crossing over the 906-foot elevation peak in section 35 of the Santa Rosa map, to its intersection with Mark West Springs Road and the meandering 280-foot elevation in section 26, T8N, R8W, of the Mark West Springs map. (28) Proceed 4.8 miles north-northwest along Mark West Springs Road, which becomes Porter Creek Road, to its intersection with Franz Valley Road, a light-duty road to the north of Porter Creek Road, in section 12, T8N, R8W, on the Mark West Springs map. (29) Proceed in a northerly direction along Franz Vally Road to the northerly most crossing of Franz Creek. (30) Proceed west along Franz Creek until it intersects the line separating Section 21 and Section 22. (31) Proceed south on this line separating Section 21 and 22 to the corner common to Section 21 and 22 and Section 27 and 28. (32) Proceed west from the common corner of Section 21 and 22 and 27 and 28 and in a straight line to the peak of Chalk Hill on the  Healdsburg map. (33) Proceed west from the peak of Chalk Hill in a straight line to the point where Brooks Creek joins the Russian River. (34) Proceed north west in a straight line 8000  to a peak marked 772  elv. on the  Jimtown map. (35) Proceed north west in a straight line from hill top 772  elv. to hill top 596  elv. (36) Proceed north west in a straight line from hill top 596  elv. to hill top 516  elv. (37) Proceed north west in a straight line from hill top 516  elv. to hill top 530  elv. (38) Proceed west in a straight line from hill top 530  elv. to hill top 447  elv. (39) Proceed west in a straight line from hill top 447  elv. to the point where Alexander Valley Road meets Healdsburg Avenue. (40) Proceed south along Healdsburg Avenue through the city of Healdsburg on the  Healdsburg map  to the point where it crosses the Russian River at the point of beginning.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.66",
+     "title": "27 CFR § 9.66 Russian River Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the federal ruling that enlarged the AVA in 2011, which also quotes the ruling of 1983.\n\nFog from the Pacific is what ties the valley together: it moves inland along the river and through the low hills. The climate is called “coastal cool”, at 2,000 to 2,800 degree days (°F). After the last enlargement the AVA covers 169,028 acres (about 68,400 ha) of land, not all of it vines. The land added in 2011 lies in the south, from 75 to 715 feet (23 to 218 m) above the sea, partly on the flat Santa Rosa Plain.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.federalregister.gov/documents/2011/11/16/2011-29519/expansions-of-the-russian-river-valley-and-northern-sonoma-viticultural-areas",
+     "title": "T.D. TTB-97, 16 November 2011: expansion of the Russian River Valley viticultural area",
+     "publisher": "Federal Register (US Government)",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The growers’ own history starts in 1836, when Russian settlers planted vines at Graton. The Korbel brothers finished their winery in 1882, the Martinelli family planted a steep hill from 1887, and Foppiano opened in 1896. In 1959 Joe Rochioli Jr. planted Sauvignon Blanc that still bears fruit. Joseph Swan released his first Pinot Noir in 1973, and Iron Horse its first sparkling wine in 1980. It became an official wine area in 1983 and has been enlarged three times.",
+  "key_dates": [
+   {
+    "year": 1836,
+    "event": "Russian settlers plant vines at Graton"
+   },
+   {
+    "year": 1882,
+    "event": "The Korbel winery is finished"
+   },
+   {
+    "year": 1973,
+    "event": "Joseph Swan releases his first Pinot Noir"
+   },
+   {
+    "year": 1983,
+    "event": "Russian River Valley becomes an AVA"
+   },
+   {
+    "year": 2011,
+    "event": "Third enlargement, to about 169,000 acres (68,400 ha)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.federalregister.gov/documents/2011/11/16/2011-29519/expansions-of-the-russian-river-valley-and-northern-sonoma-viticultural-areas",
+    "title": "T.D. TTB-97, 16 November 2011: expansion of the Russian River Valley viticultural area",
+    "publisher": "Federal Register (US Government)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://russianrivervalley.org/about/history/",
+    "title": "History",
+    "publisher": "Russian River Valley Winegrowers",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Russian River Valley” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in California (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    },
+    {
+     "term": "“Sonoma County”",
+     "rule": "State law also asks for “Sonoma County” on the label of wine from any AVA inside the county, in type at least 2 mm high. It has applied since 1 January 2011, with three years to adapt (Sonoma County Vintners)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://sonomawine.com/decoding-a-sonoma-county-wine-label/",
+    "title": "Decoding a Sonoma County wine label",
+    "publisher": "Sonoma County Vintners",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
+ }
+}

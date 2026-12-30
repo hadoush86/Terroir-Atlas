@@ -1,0 +1,178 @@
+{
+ "id": "ar-chapadmalal",
+ "name": {
+  "local": "Chapadmalal"
+ },
+ "country": "AR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "Ley 25.163 (Argentina): Indicación Geográfica / Denominación de Origen Controlada",
+  "level": "I.G.",
+  "eu_type": null,
+  "register_id": "INV Res. C.20/2014",
+  "status": "registered",
+  "year_created": {
+   "value": 2014,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+     "title": "Indicaciones Geográficas y Denominaciones de Origen reconocidas y protegidas de la República Argentina (listado completo, actualizado a septiembre 2025)",
+     "publisher": "Instituto Nacional de Vitivinicultura (INV), Departamento de Protección del Origen",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Linked from https://www.argentina.gob.ar/inv/proteccion-del-origen-ig-y-doc"
+    }
+   ],
+   "note": "Year of the first INV recognition resolution listed"
+  },
+  "governing_body": "Instituto Nacional de Vitivinicultura (INV)",
+  "status_note": "Location per INV: Buenos Aires. Norm: Resolución INV Nº C.20/2014"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+   "title": "Indicaciones Geográficas y Denominaciones de Origen reconocidas y protegidas de la República Argentina (listado completo, actualizado a septiembre 2025)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Departamento de Protección del Origen",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Linked from https://www.argentina.gob.ar/inv/proteccion-del-origen-ig-y-doc"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -57.63977,
+   -38.17095
+  ],
+  "bbox": [
+   -58.04728,
+   -38.24552,
+   -57.51778,
+   -37.69955
+  ],
+  "sources": [
+   {
+    "url": "https://wms.ign.gob.ar/geoserver/ows",
+    "title": "IGN WFS: ign:departamento, ign:localidad_bahra, ign:sublocalidad_entidad_bahra",
+    "publisher": "Instituto Geográfico Nacional de la República Argentina (IGN); BAHRA",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Locality in the department of General Pueyrredon (Buenos Aires); point from the IGN/BAHRA gazetteer, no outline: the INV resolution's legal limit was not transcribed."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An Argentine geographical indication (I.G.) certifies where the grapes were grown; it sets no grape list of its own."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Argentina’s easternmost wine region developed in 2007 as a pioneering coastal vineyard venture near the Atlantic Ocean in Buenos Aires province. Chapadmalal was formally recognised as an Argentine Geographical Indication (I.G.) by INV Resolución 20/2014 on 17 July 2014.",
+  "key_dates": [
+   {
+    "year": 2007,
+    "event": "Modern oceanic vineyard development begins in Chapadmalal"
+   },
+   {
+    "year": 2014,
+    "event": "I.G. Chapadmalal is recognised by INV Resolución 20/2014"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://api.winesofargentina.org/uploads/web/regiones/patagonia-y-atlantica/pdf/bu/PATAGONIA-AND-ATLANTIC-REGION-ENG.pdf",
+    "title": "Patagonia & Atlantic Region: region sheet",
+    "publisher": "Wines of Argentina",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.argentina.gob.ar/normativa/nacional/norma-232690/texto",
+    "title": "Resolución 20/2014 — I.G. Chapadmalal (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the Wines of Argentina Patagonia & Atlantic sheet and INV Resolución 20/2014.\n\nLocated on the Atlantic edge of Buenos Aires province (which totals 98.1 ha of wine vineyards in 2020 INV data), Chapadmalal is Argentina’s easternmost G.I. Direct oceanic influence creates a cool maritime climate focused on crisp white wines, sparkling wines and Pinot Noir.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://api.winesofargentina.org/uploads/web/regiones/patagonia-y-atlantica/pdf/bu/PATAGONIA-AND-ATLANTIC-REGION-ENG.pdf",
+     "title": "Patagonia & Atlantic Region: region sheet",
+     "publisher": "Wines of Argentina",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-232690/texto",
+     "title": "Resolución 20/2014 — I.G. Chapadmalal (in Spanish)",
+     "publisher": "Instituto Nacional de Vitivinicultura (INV)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Chapadmalal” on the label",
+     "rule": "A place name may be used only if it is registered, for example as an I.G. (geographical indication), and the winery has been given the right to use it for that wine."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. Two or three grapes may be named in order of their share if together they reach 85%; any below 10% needs its percentage."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    },
+    {
+     "term": "“Gran Reserva”",
+     "rule": "For a red, at least 18 months of ageing once the wine is stable, and at least 140 kg of listed grapes for every 100 litres of wine."
+    }
+   ],
+   "note": "The geographical indication fixes the boundary and label rules, not a grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.argentina.gob.ar/inv/consultas-inv/etiquetado-de-productos-vitivinicolas",
+    "title": "Etiquetado de productos vitivinícolas: Resolución 37/2025, Anexo D (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.argentina.gob.ar/normativa/nacional/norma-232690/texto",
+    "title": "Resolución 20/2014 — I.G. Chapadmalal (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ }
+}

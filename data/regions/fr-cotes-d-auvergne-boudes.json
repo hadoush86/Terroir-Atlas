@@ -1,0 +1,130 @@
+{
+ "id": "fr-cotes-d-auvergne-boudes",
+ "name": {
+  "local": "Côtes d'Auvergne Boudes"
+ },
+ "country": "FR",
+ "parent": "fr-cotes-d-auvergne",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Côtes d'Auvergne Boudes",
+  "status": "national_only",
+  "year_created": {
+   "value": 1977,
+   "note": "AOC Côtes d’Auvergne initially recognised as VDQS on 17 May 1951 (cahier I); the 5 DGCs were distinguished in the VDQS arrêté of 14 March 1977 (INAO 2017). AOC recognised by decree of 25 October 2011; DGC parcel delimitations approved 3 May 2017 and 17 June 2020; current cahier homologated by arrêté of 11 January 2024 (JORF 19 January 2024, BO MASA 25 January 2024)."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Côtes d'Auvergne"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-d-auvergne-boudes.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   3.20184,
+   45.45673
+  ],
+  "bbox": [
+   3.16489,
+   45.44757,
+   3.21766,
+   45.46932
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "gamay-noir",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "Still dry red only (cahier III.2 & V.1b): Gamay N (principal, ≥50% of encépagement) and Pinot Noir N (accessory); no white or rosé under this DGC name.",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-bb9d8931-7d5e-4309-8c07-1dcdd9c4a183/telechargement",
+    "title": "Cahier des charges de l’AOC « Côtes d’Auvergne » (arrêté du 11 janvier 2024, AGRT2329963A, JORF 19 janvier 2024, BO MASA 25 janvier 2024)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://extranet.inao.gouv.fr/fichier/CNAOV-2017-212-CotesD-Auvergne-Delim.pdf",
+    "title": "Délimitation parcellaire — Dénominations géographiques complémentaires de l’AOC Côtes d’Auvergne (rapport 2017-CN212, 3 mai 2017)",
+    "publisher": "INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Boudes is one of 5 official geographic denominations (DGCs, locally called “crus”) of AOC Côtes d’Auvergne (cahier II). Still dry red only. Cahier X.1a describes Boudes parcels on a vast limestone hill protected at its summit by a basalt flow. Distinguished in the VDQS arrêté of 14 March 1977 (VDQS recognised 17 May 1951; AOC 25 October 2011; parcel delimitations 3 May 2017 / 17 June 2020; current cahier arrêté of 11 January 2024, JORF 19 January 2024).",
+  "key_dates": [
+   {
+    "year": 1951,
+    "event": "Côtes d’Auvergne initially recognised as VDQS (arrêté of 17 May 1951)"
+   },
+   {
+    "year": 1977,
+    "event": "The 5 DGCs distinguished in the VDQS arrêté (14 March 1977)"
+   },
+   {
+    "year": 2011,
+    "event": "AOC Côtes d’Auvergne recognised (decree of 25 October 2011)"
+   },
+   {
+    "year": 2017,
+    "event": "Definitive DGC parcel delimitations approved (3 May 2017)"
+   },
+   {
+    "year": 2024,
+    "event": "Current cahier homologated (arrêté of 11 January 2024, JORF 19 January 2024)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-bb9d8931-7d5e-4309-8c07-1dcdd9c4a183/telechargement",
+    "title": "Cahier des charges de l’AOC « Côtes d’Auvergne » (arrêté du 11 janvier 2024, AGRT2329963A, JORF 19 janvier 2024, BO MASA 25 janvier 2024)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://extranet.inao.gouv.fr/fichier/CNAOV-2017-212-CotesD-Auvergne-Delim.pdf",
+    "title": "Délimitation parcellaire — Dénominations géographiques complémentaires de l’AOC Côtes d’Auvergne (rapport 2017-CN212, 3 mai 2017)",
+    "publisher": "INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "id": "ar-san-rafael-doc",
+ "name": {
+  "local": "San Rafael"
+ },
+ "country": "AR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "Ley 25.163 (Argentina): Indicación Geográfica / Denominación de Origen Controlada",
+  "level": "D.O.C.",
+  "eu_type": null,
+  "register_id": "INV Res. C.31/2007",
+  "status": "registered",
+  "year_created": {
+   "value": 2007,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+     "title": "Indicaciones Geográficas y Denominaciones de Origen reconocidas y protegidas de la República Argentina (listado completo, actualizado a septiembre 2025)",
+     "publisher": "Instituto Nacional de Vitivinicultura (INV), Departamento de Protección del Origen",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Linked from https://www.argentina.gob.ar/inv/proteccion-del-origen-ig-y-doc"
+    }
+   ],
+   "note": "Year of the first INV recognition resolution listed"
+  },
+  "governing_body": "Instituto Nacional de Vitivinicultura (INV)",
+  "status_note": "Location per INV: Mendoza. Norm: Resolución INV Nº C.31/2007"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+   "title": "Indicaciones Geográficas y Denominaciones de Origen reconocidas y protegidas de la República Argentina (listado completo, actualizado a septiembre 2025)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Departamento de Protección del Origen",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Linked from https://www.argentina.gob.ar/inv/proteccion-del-origen-ig-y-doc"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ar/ar-san-rafael-doc.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -68.6678,
+   -35.04925
+  ],
+  "bbox": [
+   -70.24238,
+   -35.99925,
+   -66.75199,
+   -34.10134
+  ],
+  "sources": [
+   {
+    "url": "https://wms.ign.gob.ar/geoserver/ows",
+    "title": "IGN WFS: ign:departamento, ign:localidad_bahra, ign:sublocalidad_entidad_bahra",
+    "publisher": "Instituto Geográfico Nacional de la República Argentina (IGN); BAHRA",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Drawn as the IGN department of San Rafael (Mendoza), whose name the I.G. carries; the INV resolution's legal limit was not transcribed and may be smaller."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "This area's rules have not been read yet; only its name and place are loaded so far."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "San Rafael is one of only two Controlled Designations of Origin (D.O.C.) in Argentina alongside Luján de Cuyo. Its D.O.C. status was formally recognised and registered by INV Resolución C 31/2007 on 27 November 2007 (published 14 February 2008); Wines of Argentina notes that only Luján de Cuyo D.O.C. is actively used today.",
+  "key_dates": [
+   {
+    "year": 2007,
+    "event": "San Rafael D.O.C. is recognised and registered by INV Resolución C 31/2007"
+   },
+   {
+    "year": 2008,
+    "event": "Resolución C 31/2007 is published in the Boletín Oficial"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.argentina.gob.ar/normativa/nacional/norma-137668/texto",
+    "title": "Resolución C 31/2007 — D.O.C. San Rafael (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://api.winesofargentina.org/uploads/2021/07/F6odkpjYXf_WOFA_Argentine_Wine_Regions_2021.pdf",
+    "title": "Argentine Wine Regions 2021",
+    "publisher": "Wines of Argentina",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://api.winesofargentina.org/uploads/web/regiones/cuyo/mendoza/pdf/PROVINCE-MENDOZA-ENG.pdf",
+    "title": "Province of Mendoza: region sheet (INV 2024 data)",
+    "publisher": "Wines of Argentina",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of INV Resolución C 31/2007 and the Wines of Argentina Mendoza province sheet.\n\nLocated in Mendoza’s South Oasis with an annual average temperature of 14.5 to 15.5 °C. The delimited D.O.C. area sits around 692 m elevation and encompasses parts of the San Rafael districts of Cañada Seca, Cuadro Benegas, Cuadro Nacional, El Cerrito, Goudge, Jaime Prats, La Llave, Las Paredes, Rama Caída, Real del Padre, Villa Atuel and Ciudad.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-137668/texto",
+     "title": "Resolución C 31/2007 — D.O.C. San Rafael (in Spanish)",
+     "publisher": "Instituto Nacional de Vitivinicultura (INV)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://api.winesofargentina.org/uploads/web/regiones/cuyo/mendoza/pdf/PROVINCE-MENDOZA-ENG.pdf",
+     "title": "Province of Mendoza: region sheet (INV 2024 data)",
+     "publisher": "Wines of Argentina",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“D.O.C. San Rafael” on the label",
+     "rule": "Wines must be made inside registered D.O.C. San Rafael wineries from grapes grown in registered vineyards within the delimited San Rafael production area (INV Resolución C 31/2007, Ley 25.163)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. Two or three grapes may be named in order of their share if together they reach 85%; any below 10% needs its percentage."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    },
+    {
+     "term": "“Gran Reserva”",
+     "rule": "For a red, at least 18 months of ageing once the wine is stable, and at least 140 kg of listed grapes for every 100 litres of wine."
+    }
+   ],
+   "note": "The geographical indication fixes the boundary and label rules, not a grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.argentina.gob.ar/inv/consultas-inv/etiquetado-de-productos-vitivinicolas",
+    "title": "Etiquetado de productos vitivinícolas: Resolución 37/2025, Anexo D (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.argentina.gob.ar/normativa/nacional/norma-137668/texto",
+    "title": "Resolución C 31/2007 — D.O.C. San Rafael (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ }
+}

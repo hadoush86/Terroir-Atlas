@@ -1,0 +1,421 @@
+{
+ "id": "de-ahr",
+ "name": {
+  "local": "Ahr"
+ },
+ "country": "DE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-DE-A0867",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Ahr.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Ahr (file of 2011)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The specification names a wine-labelling notice of 7 January 1936 as the national decision behind the protected name. The name itself is older."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "spec_version": {
+   "text": "Produktspezifikation Ahr (file of 2011)",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Ahr.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Ahr (file of 2011)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-DE-A0867 — Ahr",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3386"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/de/de-ahr.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   7.08529,
+   50.53474
+  ],
+  "bbox": [
+   6.93765,
+   50.45645,
+   7.20873,
+   50.61231
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "acolon",
+   "bacchus-weiss",
+   "cabernet-cortis",
+   "cabernet-cubin",
+   "cabernet-dorsa",
+   "cabernet-franc",
+   "cabernet-mitos",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "dakapo",
+   "domina",
+   "dornfelder",
+   "dunkelfelder",
+   "huxelrebe",
+   "johanniter",
+   "kerner",
+   "malingre-precoce",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "neronet",
+   "optima",
+   "ortega",
+   "palas",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-meunier",
+   "pinot-noir",
+   "pinot-precoce-noir",
+   "portugieser-blau",
+   "regent",
+   "regner",
+   "riesling-weiss",
+   "rotberger",
+   "saint-laurent",
+   "saphira",
+   "solaris",
+   "wuerzer",
+   "zweigeltrebe-blau",
+   "hegel",
+   "savagnin-rose"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-DE-A0867",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-DE-A0867_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "acolon": "Acolon",
+   "bacchus-weiss": "Bacchus",
+   "pinot-precoce-noir": "Blauer Frühburgunder",
+   "portugieser-blau": "Blauer Portugieser",
+   "pinot-noir": "Blauer Spätburgunder",
+   "zweigeltrebe-blau": "Blauer Zweigelt",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-cubin": "Cabernet Cubin",
+   "cabernet-dorsa": "Cabernet Dorsa",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-mitos": "Cabernet Mitos",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "dakapo": "Dakapo",
+   "domina": "Domina",
+   "dornfelder": "Dornfelder",
+   "dunkelfelder": "Dunkelfelder",
+   "malingre-precoce": "Früher Malingre",
+   "huxelrebe": "Huxelrebe",
+   "johanniter": "Johanniter",
+   "kerner": "Kerner",
+   "merlot-noir": "Merlot",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "pinot-meunier": "Müllerrebe",
+   "neronet": "Neronet",
+   "ortega": "Ortega",
+   "palas": "Palas",
+   "regent": "Regent",
+   "regner": "Regner",
+   "rotberger": "Rotberger",
+   "pinot-gris": "Ruländer",
+   "saint-laurent": "Saint Laurent",
+   "saphira": "Saphira",
+   "solaris": "Solaris",
+   "pinot-blanc": "Weißer Burgunder",
+   "riesling-weiss": "Weißer Riesling",
+   "wuerzer": "Würzer",
+   "optima": "Optima",
+   "hegel": "Hegel",
+   "savagnin-rose": "Roter Traminer"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "riesling-weiss",
+   "mueller-thurgau-weiss",
+   "pinot-noir",
+   "dornfelder",
+   "pinot-gris",
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "pinot-meunier",
+   "regent"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-DE-A0867",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-DE-A0867_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 100.0,
+   "must_weight": [
+    {
+     "term": "Qualitätswein: Riesling",
+     "value": 55,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Qualitätswein: Spätburgunder, Frühburgunder, Pinot Blanc, Pinot Gris, Pinot Meunier",
+     "value": 65,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Qualitätswein: Dornfelder",
+     "value": 68,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Qualitätswein: other grapes",
+     "value": 60,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Kabinett, white",
+     "value": 76,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Kabinett, red",
+     "value": 80,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Spätlese: Riesling, Pinot Blanc, Müller-Thurgau",
+     "value": 80,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Spätlese: other white grapes",
+     "value": 87,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Spätlese, red",
+     "value": 85,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Auslese: Riesling, Pinot Blanc, Müller-Thurgau",
+     "value": 88,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Auslese: other white grapes",
+     "value": 93,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Auslese, red",
+     "value": 90,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Beerenauslese and Eiswein",
+     "value": 110,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Trockenbeerenauslese",
+     "value": 150,
+     "unit": "Oechsle"
+    }
+   ],
+   "enrichment": "Qualitätswein may be enriched, up to 15% vol of alcohol. Wines with a Prädikat may not.",
+   "sweetening": "Only with grape must.",
+   "prohibited_for_praedikat": "Enrichment, concentration, partial removal of alcohol, and oak chips.",
+   "note": "Red and white grapes may be mixed only to make Rotling. Every wine must first pass an official test, and its test number (A.P. number) goes on the label. The VDP growers’ association also has a classification of its own (VDP.Grosse Lage, Erste Lage, Ortswein, Gutswein). It is a private rule of the association, not wine law."
+  },
+  "sources": [
+   {
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Ahr.pdf?__blob=publicationFile",
+    "title": "Produktspezifikation Ahr (file of 2011)",
+    "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.winesofgermany.com/our-wine/quality-standards/quality-standard/462/new-origin-pyramid-for-qualit%C3%A4t-and-pr%C3%A4dikat-wines",
+    "title": "New origin pyramid for Qualität and Prädikat wines",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vdp.de/de/die-weine/klassifikation",
+    "title": "VDP.Klassifikation",
+    "publisher": "VDP.Die Prädikatsweingüter",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The Ahr makes mainly red wine, and by tradition also rosé and white.\n\nReds are light to dark ruby. They recall blueberry, dried fruit, strawberry and cherry, and are notably dense in taste. Rosé wines, pressed pale from red grapes, are pale to light red, fresher and lighter than the reds, with less tannin. Whites are light green to yellow and recall peach and citrus, with clearly noticeable acidity.",
+   "original": "An der Ahr werden insbesondere Rotweine und daneben auch traditionell Rosé- und Weißweine hergestellt. […]\n\nDer Rotwein der „Ahr“ ist in der Farbe hell- bis dunkel rubinrot. Die Fruchtaromen erinnern an Blaubeeren, Trockenfrüchte, Erdbeere und Kirsche. Im Geschmack entstehen hier Weine von besonderer Dichte. […] Der Roséwein der Ahr wird aus roten Rebsorten hell gekeltert. Er ist von heller bis blassroter Farbe. Er unterscheidet sich vom Rotwein durch seine frische, leichtere Art und seinen geringeren Taningehalt. […] Der Weißwein der Ahr hat hellgrün bis gelbe Farbe. Er erinnert an Pfirsich- und Zitrusaromen. Die Säure ist geschmacklich deutlich wahrnehmbar.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Ahr.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Ahr (file of 2011)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The Ahr lies in the Rhenish Slate Mountains, in the north of the East Eifel. Vines grow along about 18 km of the river between Altenahr and Bad Neuenahr. The valley floor is at about 150 metres in the west and 100 metres in the east. In the west it is only 50 to 150 metres wide, between Rech and Dernau 200 to 250 metres, with steep to very steep sides 150 to 200 metres high. In the east most vineyards lie on gentle slopes and high river terraces; the Lohrsdorfer Kopf and the Landskrone are steep exceptions. In all, 69% of the vineyards slope more than 30%.\n\nThe rock is mostly sandstone (greywacke) with some slate from the Lower Devonian. In the west it is hard and grey; in the east it has weathered deeply into softer, often colourful material. Many vineyards also stand on the gravel and loam of the valley floor and the old river terraces, which are often covered with deep loess and loess loam.\n\nThe mean temperature is 9.8 °C, with about 650 mm of rain and 1,450 hours of sun a year.\n\nPlots are small and steep, so machines are of little use and much work is done by hand. That care keeps yields steady and helps ripeness, aroma and balance. A long growing season, the shape of the land, small local climates and the soils give the wines their type: clear but fine aromas that stay true to the grape.",
+   "original": "Angaben zum geografischen Gebiet 8.1. Geografische Verhältnisse 8.1.1. Landschaft und Morphologie Das Gebiet liegt im Rheinischen Schiefergebirge und gehört land-schaftlich zur nördlichen Osteifel. Weinbau wird im ca. 18 km langen Flussab-schnitt der Ahr zwischen Altenahr und Bad Neuenahr betrieben. Die Talsohle liegt bei ca. 150 m NN im Westen und ca. 100 m NN im Osten. Sie ist im Westen 50 bis 150 m, zwischen Rech und Dernau 200 bis 250 m breit und besitzt steile bis sehr steile 150 bis 200 m hohe Talhänge. Die Rebflächen im östlichen Teil des Weinbaugebietes lie-gen vorwiegend auf flachen Hanglagen, wenigen Steillagen sowie Verebnungen der höheren Flussterrassen. Ausnahmen sind der Lohrsdorfer Kopf und die Landskrone mit überwiegend Steillagen. 69% der Rebflächen weisen eine Hangneigung über 30% aus. 8.1.2. Geologie Das Weinbaugebiet liegt vollständig im Bereich des Nordflügels des Ahr-Sattels mit überwiegend Sandsteinen („Grauwacken“) und nachgeordnet Tonschiefern des oberen Mittelsiegen (Unterdevon). Während im Westteil des Gebietes die Sandsteine und Tonschiefer als harte graue Festgesteine ausgebildet sind, treten sie im Ostteil vorwiegend als tiefreichend und intensiv verwitterte halbfeste bis lockere und häufig bunt verfärbte Gesteine (Saprolith) auf. Rebflächen auf Kie-sen und Lehmen der Talauen sowie der Mittel-und Hauptterrassen der Ahr ha-ben im gesamten Weinbaugebiet eine recht weite Verbreitung. Häufig sind die Mittel-und Hauptterrassenverebnungen mit mächtigem Löß und Lößlehm be-deckt. 8.2. Natürliche Einflüsse Die Wetterdaten stellen sich im Jahresmittel mit Tagesdurchschnittstemperaturen von 9,8° C, einer Jahresniederschlagsmenge von durchschnittlich 650 mm und etwa 1450 Sonnenscheinstunden dar. 8.3. Menschliche Einflüsse Die kleinräumige Struktur und die Steillage begrenzen die technische Mechanisierung der Rebanla-gen. Deshalb werden die Rebanlagen mit hohem Arbeitseinsatz gepflegt. Intensive Pflege wirkt sich stabilisierend auf Erträge aus. Sie fördert in hohem Maße die Qualität des Lesegutes hinsichtlich des natürlichen Mindestalkoholgehalts, der Ausprägung der Aromen und der Harmonie der Säure des Weines. Die lange Vegetationsperiode in Verbindung mit der besonderen Topographie des Anbaugebietes, den kleinklimatischen Bedingungen und der charakteristi-schen Zusammensetzung des Bodens bestimmen die Typologie der Weine mit der geografischen Angabe „Ahr“. Sie führen zu einer entsprechenden Ausprägung des Rebsortentyps mit feinen, aber klaren Aroma-und Geschmacksnoten. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-DE-A0867",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A0867_sd0.txt. Translated for this atlas from the official German text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Qualitätswein",
+     "Kabinett",
+     "Spätlese",
+     "Auslese",
+     "Beerenauslese",
+     "Trockenbeerenauslese",
+     "Eiswein",
+     "Sekt b.A. (Sekt bestimmter Anbaugebiete)",
+     "Winzersekt",
+     "Qualitätsperlwein",
+     "Weissherbst"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "The Romans already knew how mild the Ahr valley is and planted the first vines here. Pinot Noir is said to have come from Burgundy in the 18th century, and today it is the king of the valley. The region also looks after its old Frühburgunder (Pinot Noir Précoce) vineyards, which have become rare. The state wine estate has its seat in the 12th-century monastery of Marienthal.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "Notice of 7 January on the labelling of wine, named in the rule book"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.winesofgermany.com/our-regions/growing-area/64/ahr",
+    "title": "Ahr (growing area)",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.winesofgermany.com/our-wine/grape-varieties/grape-variety/94/sp%C3%A4tburgunder-pinot-noir",
+    "title": "Spätburgunder / Pinot Noir (grape variety)",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Ahr.pdf?__blob=publicationFile",
+    "title": "Produktspezifikation Ahr (file of 2011)",
+    "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

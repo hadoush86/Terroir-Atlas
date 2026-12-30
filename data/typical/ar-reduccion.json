@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Rivadavia"
+  ],
+  "label": "the department of Rivadavia"
+ },
+ "year": 2025,
+ "total_ha": 12386,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 19.5,
+   "ha": 2418,
+   "id": "cot"
+  },
+  {
+   "name": "Criolla Grande",
+   "colour": "pink",
+   "pct": 16.1,
+   "ha": 1999,
+   "id": "criolla-grande-sanjuanina"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 13.5,
+   "ha": 1677,
+   "id": "corbeau"
+  },
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 12.3,
+   "ha": 1520,
+   "id": "cereza"
+  },
+  {
+   "name": "Pedro Gimenez",
+   "colour": "white",
+   "pct": 8.4,
+   "ha": 1035,
+   "id": "pedro-gimenez"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 6.1,
+   "ha": 755,
+   "id": "syrah"
+  },
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 4.5,
+   "ha": 552,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 4.0,
+   "ha": 494,
+   "id": "cabernet-sauvignon"
+  }
+ ],
+ "other_pct": 15.6,
+ "colours": {
+  "red": 51.6,
+  "pink": 28.6,
+  "white": 19.8
+ },
+ "note": "Share of vineyard area by variety in the department of Rivadavia, as registered with INV in 2025 (vines in production). Published per department, so this covers more than Reducción alone. What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 10% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-reduccion"
+}

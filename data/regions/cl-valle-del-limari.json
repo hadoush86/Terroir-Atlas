@@ -1,0 +1,187 @@
+{
+ "id": "cl-valle-del-limari",
+ "name": {
+  "local": "Valle del Limarí"
+ },
+ "country": "CL",
+ "parent": "cl-region-coquimbo",
+ "children": [
+  "cl-ovalle",
+  "cl-monte-patria",
+  "cl-punitaqui",
+  "cl-rio-hurtado"
+ ],
+ "classification": {
+  "scheme": "Chile: Decreto 464 de 1994 (zonificación vitícola / denominación de origen)",
+  "level": "Subregión",
+  "eu_type": null,
+  "register_id": "D.464/1994 Art. 1",
+  "status": "registered",
+  "year_created": {
+   "value": 1994,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=13601",
+     "title": "Decreto 464 de 1994 (Ministerio de Agricultura): establece zonificación vitícola y fija normas para su utilización. Texto consolidado, última versión 14-JUL-2026",
+     "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)",
+     "accessed": "2026-12-11",
+     "tier": "official",
+     "note": "Article 1 (regions, subregions, zones, areas) and Article 3 bis (Secano Interior)."
+    }
+   ],
+   "note": "Named in the original text of Decreto 464 of 1994."
+  },
+  "governing_body": "Ministerio de Agricultura; Servicio Agrícola y Ganadero (SAG) controls use",
+  "status_note": "Legal limit: provincia de igual nombre."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=13601",
+   "title": "Decreto 464 de 1994 (Ministerio de Agricultura): establece zonificación vitícola y fija normas para su utilización. Texto consolidado, última versión 14-JUL-2026",
+   "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Article 1 (regions, subregions, zones, areas) and Article 3 bis (Secano Interior)."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cl/cl-valle-del-limari.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   -70.98742,
+   -30.822
+  ],
+  "bbox": [
+   -71.71745,
+   -31.4347,
+   -70.18114,
+   -30.20844
+  ],
+  "sources": [
+   {
+    "url": "https://www.bcn.cl/siit/mapas_vectoriales/index_html",
+    "title": "Mapas vectoriales: División comunal, provincial y regional de Chile (shapefiles)",
+    "publisher": "Biblioteca del Congreso Nacional de Chile (BCN), Sistema Integrado de Información Territorial",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Union of the comunas/provinces named in the unit's legal limit in Decreto 464."
+   }
+  ],
+  "boundary_note": "Union of the official BCN province polygons named in the decree's legal limit."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "Chile's wine zones (Decreto 464) certify where the grapes were grown; an area has no grape list of its own (the national list of varieties applies)."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The first vines came in the middle of the 16th century. Later the valley was best known for pisco, goat cheese and old rock drawings. In the 1990s, growers planted Chardonnay and Sauvignon Blanc, and within about 15 years Limarí became one of the best-known places for fresh Chilean Chardonnay.",
+  "key_dates": [
+   {
+    "year": 1994,
+    "event": "Chile puts Valle del Limarí on its wine map (Decreto 464)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Limar%C3%AD_Valley",
+    "title": "Limarí Province: the wine valley",
+    "publisher": "Wikipedia",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.winesofchile.org/winegrowing-regions/",
+    "title": "Winegrowing Regions",
+    "publisher": "Wines of Chile",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=13601",
+    "title": "Decreto 464 de 1994, consolidated text (in Spanish)",
+    "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of texts by Wines of Chile, a producer and Wikipedia.\n\nThe valley lies in the dry north of Chile, near the town of Ovalle. Only about 95 mm of rain falls in a year, so the vines need drip watering.\n\nEvery morning a sea fog called camanchaca comes in from the Pacific Ocean. It burns off later, and a sea breeze cools the afternoon. Limarí is one of the few places in Chile with chalky soils. High up near Río Hurtado, Malbec grows between 1,600 and 1,800 m.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.winesofchile.org/winegrowing-regions/",
+     "title": "Winegrowing Regions",
+     "publisher": "Wines of Chile",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Limar%C3%AD_Valley",
+     "title": "Limarí Province: the wine valley",
+     "publisher": "Wikipedia",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    },
+    {
+     "url": "https://www.emiliana.cl/cms/wp-content/uploads/2025/12/MAYCAS-CH-2023-ESP-VALLE-DEL-LIMARI-2.pdf",
+     "title": "Maycas del Limarí Chardonnay 2023, data sheet (in Spanish)",
+     "publisher": "Emiliana (producer)",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Valle del Limarí” on the label",
+     "rule": "At least 75% of the wine must come from grapes grown in the area (Decreto 464, Article 3)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and it must be on the decree’s list for wines with a denomination of origin."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 75% of the wine must be from that harvest (Article 5)."
+    },
+    {
+     "term": "“Embotellado en Origen” (bottled at origin)",
+     "rule": "The winery must own or hold the vineyards and the bottling plant, both inside the area, and make, bottle and store the wine itself in one continuous process (Article 6)."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.sag.gob.cl/sites/default/files/decreto_ndeg_464.pdf",
+    "title": "Decreto N° 464: zonificación vitícola y denominación de origen (in Spanish)",
+    "publisher": "Servicio Agrícola y Ganadero (SAG), Chile",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

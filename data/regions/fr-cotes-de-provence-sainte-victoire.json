@@ -1,0 +1,169 @@
+{
+ "id": "fr-cotes-de-provence-sainte-victoire",
+ "name": {
+  "local": "Côtes de Provence – Cru Sainte-Victoire"
+ },
+ "country": "FR",
+ "parent": "fr-cotes-de-provence",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Côtes de Provence Sainte-Victoire",
+  "status": "national_only",
+  "year_created": {
+   "value": 2004,
+   "unit": "year",
+   "note": "Geographic area approved 27–28 May 2004 (parcel area approved 3 June 2021); « Cru » recognised in 2025 (INAO committee 6 February 2025; arrêté 28 July 2025, JORF 30 July 2025, BO Agri 7 August 2025). Parent AOC Côtes de Provence recognised by decree of 24 October 1977 (PDO-FR-A0392).",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6546c7da-9efd-4feb-9dcf-cf665531a28d/telechargement",
+     "title": "Cahier des charges de l’AOP « Côtes de Provence » (arrêté du 28 juillet 2025, AGRT2515047A, JORF 30 juillet 2025, BO Agri 7 août 2025)",
+     "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+     "accessed": "2026-12-28",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.legifrance.gouv.fr/jorf/jo/2025/07/30/0175",
+     "title": "Journal officiel n° 0175 du 30 juillet 2025 (texte 52) — arrêté du 28 juillet 2025 homologuant le cahier des charges AOP « Côtes de Provence »",
+     "publisher": "Légifrance / Journal officiel",
+     "accessed": "2026-12-28",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.inao.gouv.fr/en/retour-cnaov-6-fevrier-2025",
+     "title": "Retour du CNAOV du 6 février 2025 — reconnaissance de la mention « cru » pour « Côtes de Provence - Cru Sainte-Victoire »",
+     "publisher": "INAO",
+     "accessed": "2026-12-28",
+     "tier": "official"
+    }
+   ]
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Côtes de Provence"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-de-provence-sainte-victoire.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   5.72565,
+   43.45899
+  ],
+  "bbox": [
+   5.49819,
+   43.40657,
+   5.81569,
+   43.53015
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cinsaut",
+   "garnacha-tinta",
+   "syrah",
+   "cabernet-sauvignon",
+   "carignan-noir",
+   "clairette-blanche",
+   "monastrell",
+   "semillon",
+   "tibouren",
+   "trebbiano-toscano",
+   "vermentino"
+  ],
+  "unresolved": [],
+  "note": "Still red and rosé only (cahier III.2 & V; no white): principals Cinsaut N, Grenache N and Syrah N; accessories Cabernet Sauvignon N, Carignan N, Clairette B, Mourvèdre N, Sémillon B, Ugni Blanc B and Vermentino B, plus Tibouren N for the rosé (no Barbaroux or Calitor). Vineyard: principals ≥80%, ≥2 principals, none >80%, Grenache + Syrah ≥50%; red Cabernet Sauvignon ≤10%; white varieties Clairette + Sémillon + Ugni Blanc ≤10% (≤20% with Vermentino).",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6546c7da-9efd-4feb-9dcf-cf665531a28d/telechargement",
+    "title": "Cahier des charges de l’AOP « Côtes de Provence » (arrêté du 28 juillet 2025, AGRT2515047A, JORF 30 juillet 2025, BO Agri 7 août 2025)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/jo/2025/07/30/0175",
+    "title": "Journal officiel n° 0175 du 30 juillet 2025 (texte 52) — arrêté du 28 juillet 2025 homologuant le cahier des charges AOP « Côtes de Provence »",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/en/retour-cnaov-6-fevrier-2025",
+    "title": "Retour du CNAOV du 6 février 2025 — reconnaissance de la mention « cru » pour « Côtes de Provence - Cru Sainte-Victoire »",
+    "publisher": "INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Cru Sainte-Victoire is one of 5 official geographic denominations (DGCs) of AOC Côtes de Provence (PDO-FR-A0392; this atlas has pages for Cru Sainte-Victoire and La Londe, not for Fréjus, Pierrefeu and Notre-Dame des Anges). Parent AOC Côtes de Provence was recognised on 24 October 1977; current cahier arrêté 28 July 2025 (AGRT2515047A, JORF 30 July 2025, BO Agri 7 August 2025).",
+  "key_dates": [
+   {
+    "year": 1977,
+    "event": "AOC Côtes de Provence recognised (decree of 24 October 1977)"
+   },
+   {
+    "year": 2004,
+    "event": "DGC Cru Sainte-Victoire geographic area approved"
+   },
+   {
+    "year": 2025,
+    "event": "« Cru » mention added to Côtes de Provence – Cru Sainte-Victoire (INAO 6 February 2025; arrêté 28 July 2025)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6546c7da-9efd-4feb-9dcf-cf665531a28d/telechargement",
+    "title": "Cahier des charges de l’AOP « Côtes de Provence » (arrêté du 28 juillet 2025, AGRT2515047A, JORF 30 juillet 2025, BO Agri 7 août 2025)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/jo/2025/07/30/0175",
+    "title": "Journal officiel n° 0175 du 30 juillet 2025 (texte 52) — arrêté du 28 juillet 2025 homologuant le cahier des charges AOP « Côtes de Provence »",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/en/retour-cnaov-6-fevrier-2025",
+    "title": "Retour du CNAOV du 6 février 2025 — reconnaissance de la mention « cru » pour « Côtes de Provence - Cru Sainte-Victoire »",
+    "publisher": "INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

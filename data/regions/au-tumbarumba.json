@@ -1,0 +1,170 @@
+{
+ "id": "au-tumbarumba",
+ "name": {
+  "local": "Tumbarumba",
+  "en": "Tumbarumba"
+ },
+ "country": "AU",
+ "parent": "au-southern-new-south-wales",
+ "children": [],
+ "classification": {
+  "scheme": "Australia: Register of Protected Geographical Indications and Other Terms (Wine Australia Act 2013)",
+  "level": "Region",
+  "eu_type": null,
+  "status": "registered",
+  "year_created": {
+   "value": 1998,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+     "title": "Register of Protected GIs and Other Terms: Australian geographical indications",
+     "publisher": "Wine Australia (Geographical Indications Committee register)",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Rows saved as pipeline/raw/au_gi/register.txt."
+    }
+   ],
+   "note": "Entered on the Register of Protected GIs on 1998-12-10."
+  },
+  "governing_body": "Geographical Indications Committee, Wine Australia",
+  "zone_as_listed": "Southern New South Wales Zone"
+ },
+ "identity_sources": [
+  {
+   "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+   "title": "Register of Protected GIs and Other Terms: Australian geographical indications",
+   "publisher": "Wine Australia (Geographical Indications Committee register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Rows saved as pipeline/raw/au_gi/register.txt."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An Australian GI sets no list of grape varieties. How much of a wine must come from the GI to use its name is set by the blending rules of the Wine Australia Regulations.",
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/labelling/further-information/the-blending-rules",
+    "title": "The blending rules",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   148.00111,
+   -35.765
+  ],
+  "bbox": [
+   147.94111,
+   -35.825,
+   148.06111,
+   -35.705
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q1444175",
+    "title": "Wikidata Q1444175: Tumbarumba (town in New South Wales, Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the place the GI is named after (Wikidata: town in New South Wales, Australia), not the GI boundary. Wine Australia publishes the boundaries, but its map service could not be reached from this build environment."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An Australian geographical indication certifies only where the grapes were grown; it sets no grape list."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "A young subalpine wine region in the foothills of the Snowy Mountains in southern New South Wales, Tumbarumba established its name for crisp cool-climate Chardonnay, delicate Pinot Noir and sparkling base wines. It was registered as an Australian Geographical Indication in 1998.",
+  "key_dates": [
+   {
+    "year": 1998,
+    "event": "Tumbarumba is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.australianwine.com/our-places/new-south-wales/tumbarumba-wine-region",
+    "title": "Tumbarumba wine region",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wineaustralia.com/australias-wine-sector/geographical-indications",
+    "title": "Australian Geographical Indications",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the Wine Australia region guide.\n\nNestled in the Snowy Mountains foothills of New South Wales halfway between Sydney and Melbourne, with 214 ha planted. Its subalpine mountain climate pairs crisp, sunny days with cold nights, warm summers and occasional winter snow (21.4 °C mean January temperature, 469 mm growing-season rain).",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.australianwine.com/our-places/new-south-wales/tumbarumba-wine-region",
+     "title": "Tumbarumba wine region",
+     "publisher": "Wine Australia",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Tumbarumba” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the registered area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. A blend names its grapes in order of their share, and those named must reach 85% together."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The geographical indication fixes the boundary and label rules, not a grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/getmedia/fb571392-5d0c-4f9e-95fd-b7501076280a/REG_BlendingRules_v2.pdf",
+    "title": "The blending rules (sections 25 to 27 of the Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

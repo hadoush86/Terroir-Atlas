@@ -1,0 +1,336 @@
+{
+ "id": "at-burgenland",
+ "name": {
+  "local": "Burgenland"
+ },
+ "country": "AT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-AT-A0207",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia PDO-AT-A0207 — Burgenland",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.weinburgenland.at/weinbaugebiete/",
+     "title": "Weinbaugebiete",
+     "publisher": "Wein Burgenland",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "No founding year is given: the checked sources do not name one. The EU register dates the protection from 19 February 1999. Burgenland has no DAC of its own; its smaller areas do."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-AT-A0207 — Burgenland",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4142"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/at/at-burgenland.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.48626,
+   47.47474
+  ],
+  "bbox": [
+   15.99624,
+   46.83064,
+   17.1608,
+   48.11868
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "blauburger",
+   "blaufraenkisch",
+   "bouvier",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "furmint",
+   "goldburger",
+   "jubilaeumsrebe",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "neuburger",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "rathay",
+   "riesling-weiss",
+   "roesler",
+   "rotgipfler",
+   "saint-laurent",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "scheurebe",
+   "silvaner-gruen",
+   "syrah",
+   "veltliner-fruehrot",
+   "veltliner-gruen",
+   "veltliner-rot",
+   "welschriesling",
+   "wildbacher-blau",
+   "zierfandler-rot",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-AT-A0207",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-AT-A0207_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "blauburger": "Blauburger",
+   "pinot-noir": "Blauer Burgunder",
+   "portugieser-blau": "Blauer Portugieser",
+   "wildbacher-blau": "Blauer Wildbacher",
+   "blaufraenkisch": "Blaufränkisch",
+   "bouvier": "Bouvier",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "veltliner-fruehrot": "Frühroter Veltliner",
+   "furmint": "Furmint",
+   "muscat-a-petits-grains-blancs": "Gelber Muskateller",
+   "goldburger": "Goldburger",
+   "pinot-gris": "Grauer Burgunder",
+   "veltliner-gruen": "Grüner Veltliner",
+   "jubilaeumsrebe": "Jubiläumsrebe",
+   "merlot-noir": "Merlot",
+   "muscat-ottonel": "Muskat Ottonel",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "neuburger": "Neuburger",
+   "roesler": "Roesler",
+   "veltliner-rot": "Roter Vetliner",
+   "rotgipfler": "Rotgipfler",
+   "rathay": "Ráthay",
+   "saint-laurent": "Sankt Laurent",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "scheurebe": "Scheurebe",
+   "silvaner-gruen": "Sylvaner",
+   "syrah": "Syrah",
+   "riesling-weiss": "Weißer Riesling",
+   "welschriesling": "Welschriesling",
+   "zierfandler-rot": "Zierfandler",
+   "zweigeltrebe-blau": "Zweigelt",
+   "savagnin-blanc": "Traminer",
+   "pinot-blanc": "Weißer Burgunder"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "blaufraenkisch",
+   "welschriesling",
+   "zweigeltrebe-blau",
+   "veltliner-gruen"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-AT-A0207",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-AT-A0207_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000.0,
+   "must_weight": [
+    {
+     "term": "Qualitätswein",
+     "value": 15,
+     "unit": "KMW"
+    },
+    {
+     "term": "Kabinett",
+     "value": 17,
+     "unit": "KMW"
+    },
+    {
+     "term": "Spätlese",
+     "value": 19,
+     "unit": "KMW"
+    }
+   ],
+   "note": "Wine sold simply as Burgenland follows these general quality-wine rules. The smaller areas Neusiedlersee, Leithaberg, Ruster Ausbruch, Rosalia, Mittelburgenland and Eisenberg have DAC rules of their own; see their pages."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-AT-A0207",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The grape juice must reach at least 15° KMW, which equals 9.5% vol of potential alcohol. The wine must have at least 9% vol of actual alcohol and at least 4 g/l of acidity.\n\nThe range runs from lively, fruity whites through powerful, full-bodied reds to noble-sweet wines.",
+   "original": "Analysemerkmale: \"Burgenland\" wird in erster Linie als „Qualitätswein\" produziert; dabei muss der Saft der Trauben ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. der vorhandene Mindestalkoholgehalt beträgt 9 % vol. und der Mindestsäuregehalt beträgt 4 g/l. Weitere Analysenmerkmale können der Produktspezifikation entnommen werden \"Burgenland\" wird daneben auch in anderen Ausprägungen (z.B. \"Kabinett\", \"Spätlese\", \"Eiswein\", etc.) produziert. Die zugehörigen Analysemerkmale sind der Produktspezifikation zu entnehmen. Organoleptische Eigenschaften: Das Zusammenwirken von Klima, Boden, Lage und intensiver Sonnenbestrahlung bewirkt, dass das Weinangebot im Burgenland groß und breitgefächert ist. Von spritzigen, fruchtigen Weißweinen, über kräftige, körperreiche Rotweine, bis hin zu edelsüßen Prädikatsweinen.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-AT-A0207",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0207_sd0.txt. Translated for this atlas from the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Loess and black earth lie mainly on the north-east shore of Lake Neusiedl. The Seewinkel, east of the lake, also has gravel, sand and salty soils. The slopes of the Leitha hills are limestone and slate, and the Mittelburgenland has heavy loam.\n\nSummers are dry and hot, winters cold with little snow. High humidity and autumn fog encourage noble rot, above all in the Seewinkel and around Rust, for sweet wines such as Beerenauslese and Trockenbeerenauslese. The lake, with its water and reed belt of 300 km², evens out the climate.\n\nWhite and red wines are made in about equal parts, the document says. The main whites are Welschriesling and Grüner Veltliner. Among the reds Zweigelt leads, either classic and fruity or powerful and dense. Trockenbeerenauslese and Eiswein are important too.\n\nLoess, loam and black earth suit powerful, dense reds; sand, slate and gravel give fruity, substantial whites. The lake keeps summer nights cool, which brings out the aroma of the grapes. On the slopes of the Eisenberg, in the south, the wines take on a fine mineral note.",
+   "original": "Angaben zum geografischen Gebiet Im Weinbaugebiet Burgenland sind vor allem am Nordostufer des Neusiedlersees Lößböden und Schwarzerdeböden zu finden. Im Seewinkel sind daneben noch Schotter-, Sand-und Salzböden vertreten. An den Hängen des Leithagebirges findet man Kalk-und Schieferböden vor, während im Mittelburgenland der Boden durch schwere Lehmböden gekennzeichnet ist. Trockene, heiße Sommer und kalte, schneearme Winter kennzeichnen das Klima. Hohe Luftfeuchtigkeit und herbstliche Nebeleinfälle begünstigen vor allem im Seewinkel und im Gebiet um Rust die Botrytisbildung für die Erzeugung von Prädikatsweinen wie Beerenauslese und Trockenbeerenauslese. Der Neusiedlersee mit seiner Wasser-und Schilffläche von 300km² spielt als Klimaregulator eine große Rolle und sorgt für ein spezielles Mikroklima. Angaben zum Erzeugnis: Im Weinbaugebiet Burgenland werden in etwa zu gleichen Teilen Weißweine und Rotweine erzeugt. Die Hauptsorte bei den Weißweinen sind der Welschriesling und der Grüne Veltliner. Bei Rotwein dominiert die Sorte Zweigelt, in klassisch ausgebauter, fruchtiger Ausprägung oder als kraftvoller, dichter Rotwein. Auch der Ausbau von Prädikatsweinen wie Trockenbeerenauslese und Eiswein spielt eine große Rolle. Die Organoleptik der Weine reicht von frischen, fruchtigen Weißweinen, über gehaltvolle Rotweine bis hin zu edelsüßen Prädikatsweinen. Kausaler Zusammenhang: Die Löß/Lehm-und Schwarzerdeböden sind gut geeignet für den Ausbau von kräftigen, dichten Rotweinen. Daneben bilden die Sand-Schiefer-und Schotterböden die Basis für fruchtige, gehaltvolle Weißweine. Die Sortenaromatik der Weine wird vor allem durch das Kleinklima des Neusiedlersees hervorgehoben, welches auch im Sommer für kühle Nächte sorgt. An den Hängen des Eisenberges, im Süden des Burgenlands bekommen die Weine eine feine mineralische Note.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-AT-A0207",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0207_sd0.txt. Translated for this atlas from the official German text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Qualitätswein",
+     "Kabinett",
+     "Spätlese",
+     "Auslese",
+     "Beerenauslese",
+     "Ausbruch",
+     "Trockenbeerenauslese",
+     "Eiswein",
+     "Strohwein",
+     "Schilfwein",
+     "Qualitätsschaumwein",
+     "Reserve",
+     "Classic (Klassik)"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "In 1524 the town of Rust was given the right to mark its wine barrels with a crowned “R”. In 1681 it bought its town rights from Emperor Leopold I, partly with 500 buckets of Ausbruch. That sweet wine was long the backbone of the local wine trade. From the late 1980s Burgenland’s growers were the driving force of Austria’s new red wines. Since 1989 the Mittelburgenland has called itself Blaufränkischland, after its main grape.",
+  "key_dates": [
+   {
+    "year": 1524,
+    "event": "Rust receives its wine privilege"
+   },
+   {
+    "year": 1681,
+    "event": "Rust buys its town rights"
+   },
+   {
+    "year": 1989,
+    "event": "Mittelburgenland begins to use the name Blaufränkischland"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.weinburgenland.at/weinbaugebiete/",
+    "title": "Weinbaugebiete",
+    "publisher": "Wein Burgenland",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.weinburgenland.at/wein-im-burgenland/",
+    "title": "Wein im Burgenland",
+    "publisher": "Wein Burgenland",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

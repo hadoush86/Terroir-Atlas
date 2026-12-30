@@ -1,0 +1,61 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Vinchina"
+  ],
+  "label": "the department of Vinchina"
+ },
+ "year": 2025,
+ "total_ha": 25,
+ "grapes": [
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 50.4,
+   "ha": 13,
+   "id": "cereza"
+  },
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 37.9,
+   "ha": 10,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Moscatel De Alejandria",
+   "colour": "white",
+   "pct": 7.3,
+   "ha": 2,
+   "id": "muscat-of-alexandria"
+  },
+  {
+   "name": "Criolla Chica",
+   "colour": "red",
+   "pct": 4.3,
+   "ha": 1,
+   "id": "listan-prieto"
+  }
+ ],
+ "other_pct": 0.1,
+ "colours": {
+  "pink": 50.4,
+  "white": 45.2,
+  "red": 4.3
+ },
+ "note": "Share of vineyard area by variety in the department of Vinchina, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. ",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-vinchina"
+}

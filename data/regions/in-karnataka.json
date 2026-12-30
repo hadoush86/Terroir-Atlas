@@ -1,0 +1,162 @@
+{
+ "id": "in-karnataka",
+ "name": {
+  "local": "Karnataka"
+ },
+ "country": "IN",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "State of India; the Karnataka Wine Board names its wine valleys",
+  "level": "Wine-growing area",
+  "eu_type": null,
+  "status": "none_found",
+  "status_note": "No checked source shows a protected wine name for Karnataka. The Karnataka Wine Board names three wine valleys: Nandi, Krishna and Hampi.",
+  "governing_body": "Karnataka Wine Board"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.deccanherald.com/content/532363/nandi-valley-set-wine-tourism.html",
+   "title": "Nandi valley set for wine tourism",
+   "publisher": "Deccan Herald",
+   "accessed": "2026-12-22",
+   "tier": "secondary"
+  },
+  {
+   "url": "https://www.karnataka.com/industry/wine/",
+   "title": "Wine industry in Karnataka",
+   "publisher": "Karnataka.com",
+   "accessed": "2026-12-22",
+   "tier": "secondary"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   77.68278,
+   13.36833
+  ],
+  "bbox": [
+   77.28278,
+   12.96833,
+   78.08278,
+   13.76833
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/6640022",
+    "title": "Nandi Hills",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the place the area is named after (GeoNames: Nandi Hills); position approximate, no outline in the data."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "No official grape list was found for Karnataka."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Kanwal Grover, a businessman, fell in love with wine on trips to France. He set up vineyards in the Nandi Hills near Bengaluru in 1988, with help from Champagne. The first wines came out in 1996. In 2008, the state wrote its own wine policy, to help growers and wineries.",
+  "key_dates": [
+   {
+    "year": 1988,
+    "event": "Grover starts its vineyards in the Nandi Hills"
+   },
+   {
+    "year": 1996,
+    "event": "The first Grover wines go on sale"
+   },
+   {
+    "year": 2008,
+    "event": "The state adopts a wine policy"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.decanter.com/premium/an-introduction-to-indian-wine-533603/",
+    "title": "An introduction to Indian wine",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://karnatakatourism.org/en/experiences/grover-zampa-vineyards",
+    "title": "Grover Zampa Vineyards",
+    "publisher": "Karnataka Tourism",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.karnataka.com/industry/wine/",
+    "title": "Wine industry in Karnataka",
+    "publisher": "Karnataka.com",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Karnataka is a large state in the south-west of India. The best-known vineyards lie in the Nandi Hills, about 920 metres high and an hour by car from Bengaluru. The height keeps them mild.\n\nFarther north, around Bijapur, the land is lower. The grapes get riper there, and the wines are fuller.\n\nThere is no cold winter, so the vines never sleep. Harvest runs from February to April.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.decanter.com/premium/an-introduction-to-indian-wine-533603/",
+     "title": "An introduction to Indian wine",
+     "publisher": "Decanter",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    },
+    {
+     "url": "https://karnatakatourism.org/en/experiences/grover-zampa-vineyards",
+     "title": "Grover Zampa Vineyards",
+     "publisher": "Karnataka Tourism",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.karnataka.com/industry/wine/",
+     "title": "Wine industry in Karnataka",
+     "publisher": "Karnataka.com",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [],
+   "note": "No wine rules for Karnataka were found in the checked sources."
+  },
+  "sources": [
+   {
+    "url": "https://www.karnataka.com/industry/wine/",
+    "title": "Wine industry in Karnataka",
+    "publisher": "Karnataka.com",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ }
+}

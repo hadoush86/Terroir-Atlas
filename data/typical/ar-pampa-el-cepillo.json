@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "San Carlos"
+  ],
+  "label": "the department of San Carlos"
+ },
+ "year": 2025,
+ "total_ha": 8619,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 67.0,
+   "ha": 5770,
+   "id": "cot"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 8.8,
+   "ha": 759,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Tempranillo",
+   "colour": "red",
+   "pct": 6.4,
+   "ha": 553,
+   "id": "tempranillo-tinto"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 3.0,
+   "ha": 256,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 2.9,
+   "ha": 249,
+   "id": "cabernet-franc"
+  },
+  {
+   "name": "Pinot Negro",
+   "colour": "red",
+   "pct": 2.3,
+   "ha": 194,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 2.2,
+   "ha": 190,
+   "id": "syrah"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 2.1,
+   "ha": 177,
+   "id": "merlot-noir"
+  }
+ ],
+ "other_pct": 5.3,
+ "colours": {
+  "red": 93.6,
+  "white": 6.1,
+  "pink": 0.3
+ },
+ "note": "Share of vineyard area by variety in the department of San Carlos, as registered with INV in 2025 (vines in production). Published per department, so this covers more than Pampa el Cepillo alone. What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 1% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-pampa-el-cepillo"
+}

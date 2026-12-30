@@ -1,0 +1,182 @@
+{
+ "id": "au-clare-valley",
+ "name": {
+  "local": "Clare Valley",
+  "en": "Clare Valley"
+ },
+ "country": "AU",
+ "parent": "au-mount-lofty-ranges",
+ "children": [],
+ "classification": {
+  "scheme": "Australia: Register of Protected Geographical Indications and Other Terms (Wine Australia Act 2013)",
+  "level": "Region",
+  "eu_type": null,
+  "status": "registered",
+  "year_created": {
+   "value": 1999,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+     "title": "Register of Protected GIs and Other Terms: Australian geographical indications",
+     "publisher": "Wine Australia (Geographical Indications Committee register)",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Rows saved as pipeline/raw/au_gi/register.txt."
+    }
+   ],
+   "note": "Entered on the Register of Protected GIs on 1999-03-25."
+  },
+  "governing_body": "Geographical Indications Committee, Wine Australia",
+  "zone_as_listed": "Mount Lofty Ranges Zone"
+ },
+ "identity_sources": [
+  {
+   "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+   "title": "Register of Protected GIs and Other Terms: Australian geographical indications",
+   "publisher": "Wine Australia (Geographical Indications Committee register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Rows saved as pipeline/raw/au_gi/register.txt."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An Australian GI sets no list of grape varieties. How much of a wine must come from the GI to use its name is set by the blending rules of the Wine Australia Regulations.",
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/labelling/further-information/the-blending-rules",
+    "title": "The blending rules",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   138.6,
+   -33.8833
+  ],
+  "bbox": [
+   138.54,
+   -33.9433,
+   138.66,
+   -33.8233
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q1612687",
+    "title": "Wikidata Q1612687: Clare Valley (region of South Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the place the GI is named after (Wikidata: region of South Australia), not the GI boundary. Wine Australia publishes the boundaries, but its map service could not be reached from this build environment."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An Australian geographical indication certifies only where the grapes were grown; it sets no grape list."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "John Horrocks and Edward Gleeson planted the first vines in the 1840s. Gleeson named the town of Clare after his home county in Ireland. Jesuit priests founded the first winery, Sevenhill, in 1851 to make wine for church services, and it still works today. In 2000 a group of 13 winemakers, led by Jeffrey Grosset, chose screw caps for their best Riesling.",
+  "key_dates": [
+   {
+    "year": 1851,
+    "event": "Jesuits found Sevenhill, the first winery"
+   },
+   {
+    "year": 1893,
+    "event": "Wendouree is founded"
+   },
+   {
+    "year": 1999,
+    "event": "Clare Valley is registered as a geographical indication"
+   },
+   {
+    "year": 2000,
+    "event": "13 winemakers choose screw caps for fine Riesling"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.australianwine.com/getContentAsset/6aec05fd-5806-48ea-bfed-edd5eeea638f/2a6464f5-7547-4f96-aacf-a0c3da1718f8/AWD_ClareValley_Guide.pdf",
+    "title": "Clare Valley region guide",
+    "publisher": "Wine Australia (Australian Wine Discovered)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+    "title": "Register of Protected GIs",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the region guide by Wine Australia.\n\nThe valley lies about 130 km north of Adelaide, in the Mount Lofty Ranges. The climate is warm, with an average of 22.3 °C in January, but breezes make the nights cool. About 232 mm of rain falls in the growing season. The guide counts 11 kinds of soil, which can change within a few steps. Watervale has red earth over limestone; Polish Hill River has poor soil with broken slate.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.australianwine.com/getContentAsset/6aec05fd-5806-48ea-bfed-edd5eeea638f/2a6464f5-7547-4f96-aacf-a0c3da1718f8/AWD_ClareValley_Guide.pdf",
+     "title": "Clare Valley region guide",
+     "publisher": "Wine Australia (Australian Wine Discovered)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Clare Valley” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the registered area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. A blend names its grapes in order of their share, and those named must reach 85% together."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/getmedia/fb571392-5d0c-4f9e-95fd-b7501076280a/REG_BlendingRules_v2.pdf",
+    "title": "The blending rules (sections 25 to 27 of the Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

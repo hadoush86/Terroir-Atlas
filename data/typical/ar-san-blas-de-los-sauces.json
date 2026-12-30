@@ -1,0 +1,81 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "San Blas de los Sauces"
+  ],
+  "label": "the department of San Blas de los Sauces"
+ },
+ "year": 2025,
+ "total_ha": 35,
+ "grapes": [
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 41.7,
+   "ha": 14,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Sultanina",
+   "colour": "white",
+   "pct": 20.7,
+   "ha": 7,
+   "id": "sultanina"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 14.1,
+   "ha": 5,
+   "id": "syrah"
+  },
+  {
+   "name": "Petit Verdot",
+   "colour": "red",
+   "pct": 10.1,
+   "ha": 4,
+   "id": "verdot-petit"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 6.6,
+   "ha": 2,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Criolla Chica",
+   "colour": "red",
+   "pct": 4.3,
+   "ha": 2,
+   "id": "listan-prieto"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 2.6,
+   "ha": 1,
+   "id": "merlot-noir"
+  }
+ ],
+ "other_pct": 0.0,
+ "colours": {
+  "white": 62.4,
+  "red": 37.6
+ },
+ "note": "Share of vineyard area by variety in the department of San Blas de los Sauces, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 42% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-san-blas-de-los-sauces"
+}

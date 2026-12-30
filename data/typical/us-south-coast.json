@@ -1,0 +1,98 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Orange",
+   "Riverside",
+   "San Diego"
+  ],
+  "label": "Orange, Riverside and San Diego counties"
+ },
+ "year": 2025,
+ "total_ha": 700,
+ "grapes": [
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 19.7,
+   "ha": 138,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 9.5,
+   "ha": 66,
+   "id": "syrah"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 7.4,
+   "ha": 52,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 6.9,
+   "ha": 48,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Sangiovese",
+   "colour": "red",
+   "pct": 4.5,
+   "ha": 32,
+   "id": "sangiovese"
+  },
+  {
+   "name": "Viognier",
+   "colour": "white",
+   "pct": 4.0,
+   "ha": 28,
+   "id": "viognier"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 4.0,
+   "ha": 28,
+   "id": "cabernet-franc"
+  },
+  {
+   "name": "Zinfandel",
+   "colour": "red",
+   "pct": 3.8,
+   "ha": 26,
+   "id": "primitivo"
+  }
+ ],
+ "other_pct": 40.2,
+ "colours": {
+  "red": 72.2,
+  "white": 27.8
+ },
+ "note": "Share of wine-grape area planted in Orange, Riverside and San Diego counties in 2025. Published per county, so this describes these counties as a whole, not only South Coast. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-south-coast"
+}

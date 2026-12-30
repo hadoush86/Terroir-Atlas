@@ -1,0 +1,96 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "San Luis Obispo"
+  ],
+  "label": "San Luis Obispo County"
+ },
+ "year": 2025,
+ "total_ha": 14129,
+ "grapes": [
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 43.7,
+   "ha": 6181,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 8.1,
+   "ha": 1150,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 7.4,
+   "ha": 1044,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Petite Sirah",
+   "colour": "red",
+   "pct": 6.0,
+   "ha": 847,
+   "id": "durif"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 5.9,
+   "ha": 834,
+   "id": "syrah"
+  },
+  {
+   "name": "Pinot Noir",
+   "colour": "red",
+   "pct": 5.1,
+   "ha": 722,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Zinfandel",
+   "colour": "red",
+   "pct": 4.8,
+   "ha": 675,
+   "id": "primitivo"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 3.2,
+   "ha": 446,
+   "id": "sauvignon-blanc"
+  }
+ ],
+ "other_pct": 15.8,
+ "colours": {
+  "red": 85.3,
+  "white": 14.7
+ },
+ "note": "Share of wine-grape area planted in San Luis Obispo County in 2025. Published per county, so this describes the county as a whole, not only Adelaida District. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-adelaida-district"
+}

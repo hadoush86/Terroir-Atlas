@@ -1,0 +1,343 @@
+{
+ "id": "it-fiano-di-avellino",
+ "name": {
+  "local": "Fiano di Avellino"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0232",
+  "status": "registered",
+  "year_created": {
+   "value": 1978,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Fiano di Avellino (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC created by the decree of 27 April 1978. DOCG since the decree of 18 July 2003."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1982-12-31",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  },
+  "spec_version": {
+   "text": "Disciplinare as last changed by Regulation (EU) 2025/1086 of 3 June 2025",
+   "year": 2025,
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Fiano di Avellino (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "The version on the page of the Italian ministry on 24 December 2026."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0232 — Fiano di Avellino",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5013"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-fiano-di-avellino.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   14.78385,
+   40.92064
+  ],
+  "bbox": [
+   14.6541,
+   40.83625,
+   14.96819,
+   41.00467
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "coda-di-volpe-bianca",
+   "fiano",
+   "greco",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "At least 85% Fiano. Greco, Coda di Volpe and Trebbiano Toscano may make up the other 15%.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0232",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0232_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "coda-di-volpe-bianca": "Coda di Volpe Bianca",
+   "fiano": "Fiano",
+   "greco": "Greco",
+   "trebbiano-toscano": "Trebbiano Toscano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "fiano"
+  ],
+  "principal_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Disciplinare di produzione: Fiano di Avellino (in Italian)",
+   "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+   "accessed": "2026-12-24",
+   "tier": "official"
+  },
+  "named_as": {
+   "greco": "Greco"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini a Denominazione di Origine Controllata e Garantita “Fiano di Avellino” devono essere ottenuti dalle uve provenienti, in ambito aziendale, dal vitigno Fiano per un minimo dell'85%. Possono concorrere alla produzione di detti vini le uve provenienti dai vitigni Greco B, Coda di Volpe B e Trebbiano toscano B, presenti nei vigneti in ambito aziendale, da soli o congiuntamente, fino ad un massimo complessivo del 15%. 1",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 2500.0,
+   "irrigation": "allowed",
+   "min_alcohol": "11.5%; 12% for Riserva and sparkling wine",
+   "max_yield_hl_ha": 70.0,
+   "irrigation_source": {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Fiano di Avellino (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   "ageing": [
+    {
+     "term": "Riserva",
+     "rule": "At least 12 months from 1 November of the harvest year"
+    },
+    {
+     "term": "Spumante",
+     "rule": "At least 18 months in bottle on the yeast"
+    },
+    {
+     "term": "Spumante Riserva",
+     "rule": "At least 36 months in bottle on the yeast"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 10,000 kg of grapes per hectare"
+    }
+   ],
+   "note": "Hillside vineyards only, with at least 2,500 vines per hectare. At most 70 litres of wine from 100 kg of grapes, or 70 hl per hectare. Watering the vines is allowed only in an emergency."
+  },
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Fiano di Avellino (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Fiano di Avellino is straw yellow, light to deep. The nose is pleasant, intense, fine and characteristic, and the taste fresh and harmonious. Total alcohol is at least 11.5%, dry extract without sugar at least 16 g/L and total acidity at least 5 g/L.",
+   "original": "\"Fiano di Avellino\" Bianco Breve descrizione testuale colore: giallo paglierino più o meno intenso; odore: gradevole, intenso, fine, caratteristico; sapore: fresco, armonico; titolo alcolometrico volumico totale minimo: 11,50% vol; estratto non riduttore minimo: 16,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,0 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Fiano di Avellino (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "The figures in the English were checked against this version. The Italian shown is from the older EU document below, which does not have the sparkling wine yet."
+    },
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0232",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0232_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "original_older": "This older text does not have the sparkling wine that the rule book in force allows."
+  },
+  "link": {
+   "text": "The area lies north of Avellino and reaches the border of the province of Benevento. The historian Fra’ Scipione Bellabona already described it in its present shape in 1642.\n\nBooks on the social and economic history of the area, from the Middle Ages to the 1800s, show that local people always lived by the vine. The wine school drove progress and helped to make Avellino one of Italy’s leading provinces for making and exporting wine.",
+   "original": "Fiano di Avellino Il territorio è ubicato a nord di Avellino e si estende fino ai confini della provincia di Benevento.L’attuale zona di produzione nella sua attuale conformazione fu così già descritta nel 1642 dallo storico Fra’ Scipione Bellabona nei “Raguagli della città di Avellino”. Testimonianza della presenza costante della vite quale sostentamento economico delle popolazioni locali è data dalla bibliografia che tratta dell’evoluzione sociale ed economica dell’area nel periodo a cavallo del medioevo e l’ottocento. La Scuola propulsore del progresso socio-economico porterà la filiera vitivinicola Avellinese a divenire uno delle prime provincie italiane per produzione ed esportazioni di vino.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Fiano di Avellino (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "The figures in the English were checked against this version. The Italian shown is from the older EU document below, which does not have the sparkling wine yet."
+    },
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0232",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0232_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "original_older": true
+  }
+ },
+ "gaps": {
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "rule_updates": [
+  {
+   "status": "in_force",
+   "checked": "2026-12-24",
+   "title": "United States: “Fiano” as a “priority term”",
+   "text": "The US Farm Bill of 2026 (H.R. 11270) was signed into law on 23 December 2026. Its section 3202 is about keeping foreign markets open to American goods sold under “priority terms”. For wine, these include the grape names approved for American wine labels, and Fiano is on that official list. The law tells the US agriculture secretary to support efforts to win the right to use such terms abroad through trade agreements, and it counts a foreign ban on them as an unfair trade practice. The section gives no date for such agreements. It does not change the rules of this area.",
+   "sources": [
+    {
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/",
+     "title": "Congressional Bill H.R. 11270 Signed into Law (23 December 2026)",
+     "publisher": "The White House",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/xhtml/BILLS-119hr11270enr.html",
+     "title": "H.R. 11270, Farm, Food, and National Security Act of 2026, text as passed by both houses, section 3202",
+     "publisher": "U.S. Government Publishing Office, govinfo",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-J/section-4.91",
+     "title": "27 CFR 4.91, List of approved names (grape names for American wines)",
+     "publisher": "Electronic Code of Federal Regulations",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ]
+  }
+ ],
+ "history": {
+  "text": "The village of Lapio, 590 metres up, is thought to be the home of the grape, which a writer of 1642 called Apiano. A register of the emperor Frederick II orders Greco and Fiano wine, and King Charles II of Anjou had 1,600 Fiano vines planted at Manfredonia. By 1970 only 17 hectares were planted with Fiano alone. Today there are more than 560. The DOC came in 1978 and the DOCG in 2003.",
+  "key_dates": [
+   {
+    "year": 1642,
+    "event": "A book on Avellino names the grape Apiano"
+   },
+   {
+    "year": 1978,
+    "event": "Fiano di Avellino becomes a DOC (27 April)"
+   },
+   {
+    "year": 2003,
+    "event": "It becomes a DOCG (18 July)"
+   },
+   {
+    "year": 2025,
+    "event": "The EU accepts sparkling Fiano di Avellino (June)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Fiano di Avellino (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Rivadavia"
+  ],
+  "label": "the department of Rivadavia"
+ },
+ "year": 2025,
+ "total_ha": 132,
+ "grapes": [
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 30.6,
+   "ha": 41,
+   "id": "cereza"
+  },
+  {
+   "name": "Moscatel De Alejandria",
+   "colour": "white",
+   "pct": 26.6,
+   "ha": 35,
+   "id": "muscat-of-alexandria"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 13.8,
+   "ha": 18,
+   "id": "syrah"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 4.5,
+   "ha": 6,
+   "id": "corbeau"
+  },
+  {
+   "name": "Criolla Grande",
+   "colour": "pink",
+   "pct": 4.3,
+   "ha": 6,
+   "id": "criolla-grande-sanjuanina"
+  },
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 4.3,
+   "ha": 6,
+   "id": "cot"
+  },
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 3.8,
+   "ha": 5,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 2.5,
+   "ha": 3,
+   "id": "cabernet-sauvignon"
+  }
+ ],
+ "other_pct": 9.6,
+ "colours": {
+  "pink": 35.0,
+  "white": 33.5,
+  "red": 31.5
+ },
+ "note": "Share of vineyard area by variety in the department of Rivadavia, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 26% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-rivadavia-mendoza"
+}

@@ -1,0 +1,88 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Añelo"
+  ],
+  "label": "the department of Añelo"
+ },
+ "year": 2025,
+ "total_ha": 1360,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 36.7,
+   "ha": 499,
+   "id": "cot"
+  },
+  {
+   "name": "Pinot Negro",
+   "colour": "red",
+   "pct": 15.6,
+   "ha": 212,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 15.5,
+   "ha": 211,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 13.5,
+   "ha": 184,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 6.9,
+   "ha": 93,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 5.0,
+   "ha": 68,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 2.0,
+   "ha": 27,
+   "id": "cabernet-franc"
+  },
+  {
+   "name": "Semillon",
+   "colour": "white",
+   "pct": 1.4,
+   "ha": 18,
+   "id": "semillon"
+  }
+ ],
+ "other_pct": 3.4,
+ "colours": {
+  "red": 85.7,
+  "white": 14.3
+ },
+ "note": "Share of vineyard area by variety in the department of Añelo, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. ",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-anelo"
+}

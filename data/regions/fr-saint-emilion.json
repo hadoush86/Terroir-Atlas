@@ -1,0 +1,278 @@
+{
+ "id": "fr-saint-emilion",
+ "name": {
+  "local": "Saint-Emilion"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0988",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2208c553-2ecb-4616-8577-5b7408762f09/telechargement",
+     "title": "Cahier des charges: Saint-Émilion (arrêté of 27 July 2023)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://vins-saint-emilion.com/en/unesco-heritage/the-history-of-saint-emilion-winegrowing/",
+     "title": "The history of Saint-Émilion winegrowing",
+     "publisher": "Conseil des Vins de Saint-Émilion",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC recognised by the decree of 14 November 1936. (The decree of 7 October 1954 created the separate Saint-Émilion Grand Cru.)"
+  },
+  "governing_body": "Conseil des Vins de Saint-Émilion",
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges approved by the arrêté of 27 July 2023 (JORF 9 August 2023)",
+   "year": 2023,
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2208c553-2ecb-4616-8577-5b7408762f09/telechargement",
+     "title": "Cahier des charges: Saint-Émilion (arrêté of 27 July 2023)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The copy linked in the EU register under this name is the text of Saint-Émilion Grand Cru, so the ministry’s own copy is used here."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0988 — Saint-Emilion",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1803"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-saint-emilion.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.09962,
+   44.88432
+  ],
+  "bbox": [
+   -0.24687,
+   44.83787,
+   -0.06758,
+   44.93086
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "cot",
+   "merlot-noir",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "verdot-petit": "Petit Verdot"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0988",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0988_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 65.0,
+   "min_planting_density_vines_ha": 5500.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 53.0,
+     "ceiling_hl_ha": 65.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2208c553-2ecb-4616-8577-5b7408762f09/telechargement",
+    "title": "Cahier des charges: Saint-Émilion (arrêté of 27 July 2023)",
+    "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-22",
+    "tier": "official",
+    "note": "Version approved on 27 July 2023; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2208c553-2ecb-4616-8577-5b7408762f09/telechargement",
+    "title": "Cahier des charges: Saint-Émilion (arrêté of 27 July 2023)",
+    "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   "note": "Aged until at least 31 March, and sold from 15 April, of the year after the harvest. Petit Verdot may be at most 10% of the vineyard and of the blend. Saint-Émilion Grand Cru, with stricter rules, is a separate appellation on the same land; the classified growths belong to it."
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Saint-Émilion is a still, dry red wine.\n\nAnalysis: natural alcohol at least 11% vol; total alcohol after enrichment at most 13.5% vol. Wine sold in bulk or bottled holds at most 0.30 g/L of malic acid and at most 3 g/L of fermentable sugar (glucose and fructose). In wine sold in bulk, volatile acidity is at most 0.79 g/L, expressed as acetic acid, and total sulphur dioxide at most 140 mg/L.\n\nMerlot, by far the main variety, gives the wine its deep red colour, richness, complex aromas of red and black fruit, and suppleness, roundness and silky tannins.",
+   "original": "Caractéristiques analytiques Le vin est un vin rouge tranquille sec. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 % et ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. Tout lot de vin commercialisé (en vrac) ou conditionné présente une teneur en acide malique inférieure ou égale à 0,30 gramme par litre. Tout lot de vin commercialisé (en vrac) ou conditionné présente une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale à 3 grammes par litre. Tout lot de vin commercialisé (en vrac) présente une teneur en acidité volatile inférieure ou égale à 13,26 milliéquivalents par litre, soit 0,79 gramme par litre exprimé en acide acétique (0,65 gramme par litre exprimé en H SO ). 2 4 Tout lot de vin commercialisé (en vrac) présente une teneur une teneur en SO 2 total inférieure ou égale à 140 milligrammes par litre. La teneur en acidité totale est celle fixée par la règlementation communautaire. Caractéristiques organoleptiques Le cépage merlot N très largement majoritaire apporte au vin sa couleur rouge intense, sa richesse alcoolique, sa complexité aromatique évoquant les fruits rouges et noirs ainsi que de la souplesse, de la rondeur et des tanins soyeux en bouche. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0988",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0988_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The area lies east of Libourne, around the town of Saint-Émilion: a limestone plateau above the Dordogne to the south, bounded by the Barbanne stream to the north. It covers eight communes and part of Libourne, in the Gironde.\n\nAlong the Dordogne valley stands a first line of steep slopes, cut by combes, valleys shaped like amphitheatres. The medieval limestone town was built in one of them, facing south. The rim of the plateau reaches 100 m.\n\nIn the middle lies a plateau of Tertiary starfish limestone (calcaire à astéries). Its soils vary: thin, light limestone soils west of the town, mostly thin clay-limestone to the east, and a rather thick silty clay cover in the centre. Around it, the soft rock called molasse du Fronsadais crops out on the slopes, steeper to the south and west, usually under limestone soils of clay and silt.\n\nIn the north-west the ground is sandy, with subsoils that are in places extremely rich in clay. Near Pomerol, on the Figeac terrace, there is a series of gravel ridges. In the south, by the Dordogne, lie gravels, sands and silts.\n\nStone has always been quarried here, leaving about 100 km of galleries under the town and its plateaus. Many serve as cellars: a constant 12 to 16 °C and the right humidity suit wine well.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien : La zone géographique de l’appellation d’origine contrôlée « Saint-Emilion » située à l’est de la ville de Libourne, autour de la cité de Saint-Emilion, est constituée d’un plateau calcaire dominant la Dordogne au sud et limité par le ruisseau de la Barbanne au nord. Ce territoire s’étend sur huit communes et une partie de la commune de Libourne en Gironde. Parallèle à la Dordogne, et sa vallée couverte de vignes, se dresse une première ligne de coteaux linéaires, abrupts, et formant des « combes », vallées en forme d’amphithéâtres. C’est dans l’une d’elles, orientée au sud, qu’a été construite la cité de Saint-Emilion, village médiéval calcaire aux toits de tuiles rousses ou grises, ceint de remparts. La corniche culmine à 100 mètres d’altitude, soulignée par les chênes verts de la ceinture dite « méditerranéenne ». Au centre du vignoble, subsiste un plateau calcaire à astéries datant de l’ère tertiaire. Sur ce plateau, on rencontre différents types de sols : -à l’ouest de la cité de Saint-Emilion, les sols calcaires, peu épais et de texture légère (le plus souvent sablo-limoneuse) ; -à l’est, essentiellement des sols argilo-calcaires, peu lourds et peu épais ; -au centre du plateau, une couverture limono-argileuse assez épaisse. Autour de ce plateau, la molasse dite du « Fronsadais » (oligocène) affleure sur les pentes généralement plus accentuées au sud et à l’ouest qu’au nord. Elle porte, le plus souvent des sols calcaires, dont la texture est fréquemment argilo-limoneuse. Le nord-ouest de la zone géographique est couvert par une nappe sableuse (alluvions quaternaires) qui renferme, localement, un niveau sablo-argileux. Par endroits, les sous-sols présentent une teneur en argile extrêmement élevée. A proximité de Pomerol (terrasse de Figeac), on rencontre une série de croupes graveleuses. Au sud (vallée de la Dordogne), des alluvions quaternaires, constituées de graves, sables et limons se répartissent de façon diversifiée. L’extraction de la pierre a eu lieu de tous temps, laissant un réseau de galeries estimé à une centaine de kilomètres sous Saint-Emilion et les plateaux environnants. Ce réseau est fréquemment utilisé comme chai car la température constante, entre 12 °C et 16 °C, et l’hygrométrie conviennent parfaitement à la conservation des vins. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0988",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0988_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "history": {
+  "text": "Vines probably arrived with the Romans, and the poet Ausonius is thought to have lived here. The town takes its name from the monk Émilion, a hermit who died in the 8th century. In 1152 Eleanor of Aquitaine’s marriage brought the region under English rule; the Charter of Falaise of 1199 gave the town its rights and its council, the Jurade, and trade with England made the vineyard grow. The port of Libourne opened the way for shipping from 1269. English and Dutch demand doubled the vineyard in the early 18th century. In 1884 growers founded the first wine-growers’ union in France here.",
+  "key_dates": [
+   {
+    "year": 1199,
+    "event": "Charter of Falaise; the Jurade is founded"
+   },
+   {
+    "year": 1884,
+    "event": "First wine-growers’ union in France"
+   },
+   {
+    "year": 1931,
+    "event": "First cooperative winery in the Bordeaux region"
+   },
+   {
+    "year": 1936,
+    "event": "AOC Saint-Émilion"
+   },
+   {
+    "year": 1954,
+    "event": "Saint-Émilion Grand Cru becomes an appellation of its own"
+   },
+   {
+    "year": 1955,
+    "event": "First classification of the estates"
+   },
+   {
+    "year": 1999,
+    "event": "UNESCO lists the Jurisdiction of Saint-Émilion as World Heritage"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2208c553-2ecb-4616-8577-5b7408762f09/telechargement",
+    "title": "Cahier des charges: Saint-Émilion (arrêté of 27 July 2023)",
+    "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://vins-saint-emilion.com/en/unesco-heritage/the-history-of-saint-emilion-winegrowing/",
+    "title": "The history of Saint-Émilion winegrowing",
+    "publisher": "Conseil des Vins de Saint-Émilion",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://vins-saint-emilion.com/en/welcome-in-the-vineyard/saint-emilion-wine-classification/",
+    "title": "Saint-Émilion wine classification",
+    "publisher": "Conseil des Vins de Saint-Émilion",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

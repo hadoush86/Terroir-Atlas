@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Chilecito"
+  ],
+  "label": "the department of Chilecito"
+ },
+ "year": 2025,
+ "total_ha": 4027,
+ "grapes": [
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 29.2,
+   "ha": 1177,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 14.4,
+   "ha": 580,
+   "id": "cot"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 11.8,
+   "ha": 476,
+   "id": "corbeau"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 11.8,
+   "ha": 475,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 8.9,
+   "ha": 358,
+   "id": "syrah"
+  },
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 4.3,
+   "ha": 173,
+   "id": "cereza"
+  },
+  {
+   "name": "Moscatel De Alejandria",
+   "colour": "white",
+   "pct": 4.3,
+   "ha": 172,
+   "id": "muscat-of-alexandria"
+  },
+  {
+   "name": "Sultanina",
+   "colour": "white",
+   "pct": 3.0,
+   "ha": 122,
+   "id": "sultanina"
+  }
+ ],
+ "other_pct": 12.3,
+ "colours": {
+  "red": 55.2,
+  "white": 39.4,
+  "pink": 5.4
+ },
+ "note": "Share of vineyard area by variety in the department of Chilecito, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 22% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-chilecito"
+}

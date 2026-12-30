@@ -1,0 +1,318 @@
+{
+ "id": "it-bolgheri",
+ "name": {
+  "local": "Bolgheri"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1348",
+  "status": "registered",
+  "year_created": {
+   "value": 1983,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Bolgheri (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC created by the decree of 1 August 1983."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  },
+  "spec_version": {
+   "text": "Disciplinare as last changed by the decree of 3 November 2021",
+   "year": 2021,
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Bolgheri (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "The version on the page of the Italian ministry on 24 December 2026."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1348 — Bolgheri",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 8223"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-bolgheri.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   10.59338,
+   43.17285
+  ],
+  "bbox": [
+   10.52825,
+   43.09836,
+   10.69063,
+   43.24737
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "sangiovese",
+   "sauvignon-blanc",
+   "syrah",
+   "vermentino",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "Reds may be made from Cabernet Sauvignon, Merlot or Cabernet Franc alone or together, with Syrah and Sangiovese up to half each. Whites rest on Vermentino, Sauvignon and Viognier. Other grapes allowed in Tuscany may join in a smaller share; the rule book does not name them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1348",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1348_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "merlot-noir": "Merlot",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "vermentino": "Vermentino",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "cabernet-franc",
+   "vermentino",
+   "sauvignon-blanc",
+   "viognier"
+  ],
+  "principal_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Disciplinare di produzione: Bolgheri (in Italian)",
+   "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+   "accessed": "2026-12-24",
+   "tier": "official"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 (Base ampelografica) 2.1 La denominazione di origine controllata «Bolgheri» bianco è riservata al vino ottenuto dalle uve provenienti dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: Vermentino: da 0 a 100 %; Sauvignon: da 0 a 100 %; Viognier: da 0 a 100 %. Possono concorrere altri vitigni con uve a bacca bianca, idonei alla coltivazione per la Regione Toscana, 1 presenti nei vigneti da soli o congiuntamente fino ad un massimo del 40%. 2.2 La denominazione di origine controllata «Bolgheri» Vermentino è riservata al vino proveniente dalle uve del vitigno Vermentino per almeno l’85%. Possono concorrere altri vitigni con uve a bacca bianca, idonei alla coltivazione per la Regione Toscana, presenti nei vigneti da soli o congiuntamente fino ad un massimo del 15%. 2.3 La denominazione di origine controllata «Bolgheri» Sauvignon è riservata al vino proveniente dalle uve del vitigno Sauvignon per almeno l’85 %. Possono concorrere altri vitigni con uve a bacca bianca, idonei alla coltivazione per la Regione Toscana, presenti nei vigneti da soli o congiuntamente fino ad un massimo del 15%. 2.4 La denominazione di origine controllata «Bolgheri» rosso, rosso superiore e rosato è riservata ai vini ottenuti dalle uve provenienti dai vigneti aventi nell'ambito aziendale, la seguente composizione ampelografica: Cabernet Sauvignon: da 0 al 100%; Merlot: da 0 al 100%; Cabernet Franc: da 0 al 100%; Syrah: da 0 al 50%; Sangiovese: da 0 al 50%. Possono concorrere altri vitigni con uve a bacca rossa, idonei alla coltivazione per la Regione Toscana, presenti nei vigneti da soli o congiuntamente fino ad un massimo del 30%.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 4500.0,
+   "irrigation": "allowed",
+   "min_alcohol": "11.5% for red and rosé; 12.5% for Superiore; 11% for Bianco and Vermentino; 10.5% for Sauvignon",
+   "irrigation_source": {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Bolgheri (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   "ageing": [
+    {
+     "term": "Rosso",
+     "rule": "Sold from 1 September of the year after the harvest"
+    },
+    {
+     "term": "Superiore",
+     "rule": "At least two years, one of them in oak barrels, counted from 1 January after the harvest"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 12,000 kg of grapes per hectare for whites, 9,000 for red and rosé, and 8,000 for Superiore"
+    }
+   ],
+   "note": "At least 4,500 vines per hectare. At most 70 litres of wine from 100 kg of grapes: 84 hl per hectare for whites, 63 for red and rosé, 56 for Superiore. “Toscana” and the vintage must stand on the label. Watering the vines is allowed only in an emergency."
+  },
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Bolgheri (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Bolgheri Bianco is straw yellow, with a fine, delicate nose and a dry, harmonious, savoury taste. Total alcohol is at least 11%, dry extract without sugar at least 16 g/L and total acidity at least 4.5 g/L. Volatile acidity is at most 18 milliequivalents per litre.\n\nBolgheri Vermentino is straw yellow, with a delicate, characteristic nose and a dry, harmonious, soft taste. Total alcohol is at least 11%, dry extract without sugar at least 18 g/L and total acidity at least 4.5 g/L. Volatile acidity is at most 18 milliequivalents per litre.\n\nBolgheri Sauvignon is straw yellow, with a delicate, lightly aromatic nose and a dry, harmonious taste.",
+   "original": "Bolgheri Bianco Breve descrizione testuale Colore: giallo paglierino. Odore: fine, delicato. Sapore: secco, armonico, sapido. Titolo alcolometrico volumico totale minimo (% vol)11,00; Estratto non riduttore minimo (g/l)16,00. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 18,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Bolgheri Vermentino Breve descrizione testuale Colore: giallo paglierino. Odore: delicato, caratteristico. Sapore: secco, armonico, morbido Titolo alcolometrico volumico totale minimo (% vol)11,00; Estratto non riduttore minimo (g/l)18,00. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 18,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Bolgheri Sauvignon Breve descrizione testuale Colore: giallo paglierino. Odore: delicato, caratteristico, leggermente aromatico. Sapore: asciutto, armonico. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Bolgheri (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "The figures in the English were checked against this version. The Italian shown is from the older EU document below."
+    },
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1348",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1348_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true,
+   "original_older": true
+  },
+  "link": {
+   "text": "Soil studies and climate indexes place Bolgheri in line with the best wine lands in the world, the text says. The area runs along the Tyrrhenian coast. Hills ring it like an amphitheatre. They keep out the cold in winter and help the sea to cool the land in summer.\n\nThe soils vary greatly and fall into 27 soil units, which gives the wines their complexity. Vines have been grown here for thousands of years, but today’s methods took hold from the 1980s. They rest above all on French grapes, brought in 1944 by Marquis Mario Incisa della Rocchetta.",
+   "original": "BOLGHERI L’analisi pedologica e gli indici bioclimatici dimostrano che Bolgheri presenta parametri in linea con i migliori terroir del mondo. L’area si sviluppa lungo la costa tirrenica ed è cinta ad anfiteatro da una linea di colline che d’inverno proteggono dal freddo e d’estate favoriscono l’azione mitigante del mare. L’alta variabilità dei suoli, classificabili in 27 unità pedologiche, garanisce ai vini la loro caratteristica complessità. Benché nella zona la coltivazione della vite sia praticata da millenni, è dagli anni ’80 che le attuali pratiche si sono consolidate, basandosi soprattutto sulla coltivazione di vitigni francesi, portati nel 1944 dal Marchese Mario Incisa della Rocchetta.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Bolgheri (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "The figures in the English were checked against this version. The Italian shown is from the older EU document below."
+    },
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1348",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1348_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "original_older": true
+  }
+ },
+ "gaps": {
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Etruscans and Romans made wine here, and the della Gherardesca family brought the vine back from the late 1600s. In 1816 there were trial vineyards at Castiglioncello. From 1944 the marquis Mario Incisa della Rocchetta planted French grapes, and the wine became Sassicaia. In 1978 it came first in a tasting held by Decanter magazine. Other estates followed in the 1980s, and the DOC came in 1983.",
+  "key_dates": [
+   {
+    "year": 1816,
+    "event": "Trial vineyards are planted at Castiglioncello"
+   },
+   {
+    "year": 1944,
+    "event": "Mario Incisa della Rocchetta starts to plant French grapes"
+   },
+   {
+    "year": 1978,
+    "event": "Sassicaia comes first in a Decanter tasting"
+   },
+   {
+    "year": 1983,
+    "event": "Bolgheri becomes a DOC (1 August)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Bolgheri (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
+ }
+}

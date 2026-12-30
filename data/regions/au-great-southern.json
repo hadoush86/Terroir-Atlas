@@ -1,0 +1,194 @@
+{
+ "id": "au-great-southern",
+ "name": {
+  "local": "Great Southern",
+  "en": "Great Southern"
+ },
+ "country": "AU",
+ "parent": "au-south-west-australia",
+ "children": [],
+ "classification": {
+  "scheme": "Australia: Register of Protected Geographical Indications and Other Terms (Wine Australia Act 2013)",
+  "level": "Region",
+  "eu_type": null,
+  "status": "registered",
+  "year_created": {
+   "value": 1996,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+     "title": "Register of Protected GIs and Other Terms: Australian geographical indications",
+     "publisher": "Wine Australia (Geographical Indications Committee register)",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Rows saved as pipeline/raw/au_gi/register.txt."
+    }
+   ],
+   "note": "Entered on the Register of Protected GIs on 1996-10-30."
+  },
+  "governing_body": "Geographical Indications Committee, Wine Australia",
+  "zone_as_listed": "South West Australia Zone"
+ },
+ "identity_sources": [
+  {
+   "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+   "title": "Register of Protected GIs and Other Terms: Australian geographical indications",
+   "publisher": "Wine Australia (Geographical Indications Committee register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Rows saved as pipeline/raw/au_gi/register.txt."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An Australian GI sets no list of grape varieties. How much of a wine must come from the GI to use its name is set by the blending rules of the Wine Australia Regulations.",
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/labelling/further-information/the-blending-rules",
+    "title": "The blending rules",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   117.0,
+   -35.0
+  ],
+  "bbox": [
+   116.94,
+   -35.06,
+   117.06,
+   -34.94
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q14935800",
+    "title": "Wikidata Q14935800: Great Southern (wine region in Western Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the place the GI is named after (Wikidata: wine region in Western Australia), not the GI boundary. Wine Australia publishes the boundaries, but its map service could not be reached from this build environment.",
+  "photo_note": "The photo shows the land around one point in this area, not all of it."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An Australian geographical indication certifies only where the grapes were grown; it sets no grape list."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "George Egerton-Warburton planted the first vines in 1859, near Mount Barker. In 1956 Professor Harold Olmo, invited by the state government, reported that Mount Barker and Frankland River showed promise for table wine. A trial vineyard followed at Forest Hill in 1965, and its first wine in 1972. The region was registered in 1996, and its five smaller areas between 1997 and 2003.",
+  "key_dates": [
+   {
+    "year": 1859,
+    "event": "First vines, near Mount Barker"
+   },
+   {
+    "year": 1956,
+    "event": "The Olmo report"
+   },
+   {
+    "year": 1965,
+    "event": "The Forest Hill vineyard is planted"
+   },
+   {
+    "year": 1996,
+    "event": "Great Southern is registered as a geographical indication"
+   },
+   {
+    "year": 2003,
+    "event": "Denmark becomes the fifth smaller area"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.australianwine.com/getcontentasset/efb93ad7-8bec-43a1-a2c5-4c036d60990a/2a6464f5-7547-4f96-aacf-a0c3da1718f8/awd_greatsouthern_guide.pdf",
+    "title": "Great Southern region guide",
+    "publisher": "Wine Australia (Australian Wine Discovered)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the region guide and sheet by Wine Australia.\n\nWine Australia calls it the country’s largest wine region and the coolest in Western Australia. There are five parts. Albany and Denmark lie near the sea, with vineyards at about 75 to 150 m. Frankland River, Mount Barker and Porongurup lie inland, at about 180 to 380 m. The average in January is 20.1 °C, and about 240 mm of rain falls from October to April. The soils are gravelly sand and loam over clay, with deep loam at Porongurup. About 2,545 ha are planted.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.australianwine.com/getcontentasset/efb93ad7-8bec-43a1-a2c5-4c036d60990a/2a6464f5-7547-4f96-aacf-a0c3da1718f8/awd_greatsouthern_guide.pdf",
+     "title": "Great Southern region guide",
+     "publisher": "Wine Australia (Australian Wine Discovered)",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.australianwine.com/getcontentasset/854a5673-dc8b-41e7-ac63-57579ad0838b/2a6464f5-7547-4f96-aacf-a0c3da1718f8/awd_regions_a4_greatsouthern.pdf",
+     "title": "Great Southern: region sheet",
+     "publisher": "Wine Australia (Australian Wine Discovered)",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.wineaustralia.com/getmedia/e95bdd5c-ae92-4809-8972-2c6a6da0da09/MI_Great-Southern-Region-Snapshot-2024-25.pdf",
+     "title": "Great Southern region snapshot 2024-25",
+     "publisher": "Wine Australia",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Great Southern” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the registered area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. A blend names its grapes in order of their share, and those named must reach 85% together."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/getmedia/fb571392-5d0c-4f9e-95fd-b7501076280a/REG_BlendingRules_v2.pdf",
+    "title": "The blending rules (sections 25 to 27 of the Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

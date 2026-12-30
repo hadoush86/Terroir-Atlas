@@ -1,0 +1,276 @@
+{
+ "id": "hr-hrvatsko-podunavlje",
+ "name": {
+  "local": "Hrvatsko Podunavlje"
+ },
+ "country": "HR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-HR-A1655",
+  "status": "registered",
+  "year_created": {
+   "value": 2010,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2010_12_141_3583.html",
+     "title": "Pravilnik o zaštićenim oznakama izvornosti i zaštićenim oznakama zemljopisnog podrijetla vina (NN 141/2010)",
+     "publisher": "Narodne novine, Republic of Croatia",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Listed as Croatian ZOI Hrvatsko Podunavlje under Pravilnik NN 141/2010 (EU PDO-HR-A1655 upon accession on 1 July 2013)"
+  },
+  "governing_body": null,
+  "eu_protection_date": "2013-07-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-HR-A1655 — Hrvatsko Podunavlje",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 14956"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "hierarchy",
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/hr/hr-hrvatsko-podunavlje.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   18.73285,
+   45.38401
+  ],
+  "bbox": [
+   17.90908,
+   44.84972,
+   19.44599,
+   45.91804
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-henri-bouschet",
+   "blaufraenkisch",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "furmint",
+   "gamay-noir",
+   "gewuerztraminer",
+   "kadarka-kek",
+   "kerner",
+   "koevidinka",
+   "manzoni-bianco",
+   "merlot-noir",
+   "moscato-giallo",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "muscat-noir",
+   "muscat-ottonel",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "portugieser-blau",
+   "riesling-weiss",
+   "savagnin-blanc",
+   "semillon",
+   "silvaner-gruen",
+   "syrah",
+   "welschriesling",
+   "zweigeltrebe-blau",
+   "sauvignon-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "Gamay Teinturier",
+    "why": "ambiguous: [4380, 4382]"
+   }
+  ],
+  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "portugieser-blau": "Blauer Portugieser",
+   "blaufraenkisch": "Blaufrankisch",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "furmint": "Furmint",
+   "gamay-noir": "Gamay",
+   "gewuerztraminer": "Gewürztraminer",
+   "kadarka-kek": "Kadarka",
+   "kerner": "Kerner",
+   "manzoni-bianco": "Manzoni Bijeli",
+   "merlot-noir": "Merlot",
+   "moscato-giallo": "Moscato Giallo",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "muscat-a-petits-grains-blancs": "Muscat Blanc",
+   "muscat-noir": "Muscat Noir",
+   "muscat-ottonel": "Muscat Ottonel",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling",
+   "welschriesling": "Riesling Italico",
+   "koevidinka": "Ružica Crvena",
+   "savagnin-blanc": "Savagnin Blanc",
+   "semillon": "Semillon",
+   "silvaner-gruen": "Silvaner",
+   "syrah": "Syrah",
+   "zweigeltrebe-blau": "Zweigeltrebe",
+   "sauvignon-blanc": "Sauvignon"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 12000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Quality wine with controlled geographical origin and premium wine with controlled geographical origin (white wine)\n\nDepending on site, microclimate, variety, and how the grapes are processed, vinified and matured, white wines of normal harvest from the Hrvatsko Podunavlje subregion reach the market crystal clear, yellow-green to golden yellow, of medium to high alcohol, with balanced acidity, rich in extract, with pronounced aromas (fruity, floral, spicy).\n\nQuality wine with controlled geographical origin and premium wine with controlled geographical origin (red wine)\n\nDepending on site, microclimate, variety, and how the grapes are processed, vinified and matured, red wines of normal harvest reach the market clear, ruby red of varying intensity, of medium to high alcohol, moderate acidity, balanced tannin ripeness, and pronounced fruit aromas.\n\nPremium wine with controlled geographical origin (late harvest, kasna berba)\n\nWines from special (predicate) harvests are much more complex in all basic sensory characteristics, of more intense golden-yellow colour and with a specific aromas. The wines are dense, viscous and exceptionally rich in composition. Minimum must sugar content is 94° Oe.\n\nEnrichment and sweetening, acidification and deacidification are not permitted.\n\nPremium wine with controlled geographical origin (selected harvest, izborna berba)\n\nWines from special (predicate) harvests are much more complex in all basic sensory characteristics, of more intense golden-yellow colour and with a specific aromas linked to noble rot. The wines are dense, viscous and exceptionally rich in composition. Minimum must sugar content is 105° Oe.\n\nEnrichment and sweetening, acidification and deacidification are not permitted.\n\nPremium wine with controlled geographical origin (selected berry harvest, izborna berba bobica)\n\nWines from special (predicate) harvests are much more complex in all basic sensory characteristics, of more intense golden-yellow colour and with a specific aromas linked to noble rot. The wines are dense, viscous and exceptionally rich in composition. Minimum must sugar content is 127° Oe.\n\nEnrichment and sweetening, acidification and deacidification are not permitted.\n\nPremium wine with controlled geographical origin (selected harvest of dried berries, izborna berba prosušenih bobica)\n\nWines from special (predicate) harvests are much more complex in all basic sensory characteristics, of more intense golden-yellow colour and with a specific aromas linked to noble rot. The wines are dense, viscous and exceptionally rich in composition. Minimum must sugar content is 154° Oe.\n\nEnrichment and sweetening, acidification and deacidification are not permitted.\n\nPremium wine with controlled geographical origin (ice wine, ledeno vino)\n\nWines from special (predicate) harvests are much more complex in all basic sensory characteristics, of more intense golden-yellow colour and with a specific aromas linked to noble rot. The wines are dense, viscous and exceptionally rich in composition. Minimum must sugar content is 127° Oe.\n\nEnrichment and sweetening, acidification and deacidification are not permitted.\n\nPremium sparkling wine. Sparkling wines are marked by pronounced typical freshness and attractive perlage. As they are mostly made from blends of varieties, their aroma and taste are complex and attractive.\n\nQuality semi-sparkling (biser) wine. They are marked by pronounced typical freshness and attractive perlage. As they are mostly made from blends of varieties, their aroma and taste are complex and attractive.",
+   "original": "Kvalitetno vino s kontroliranim zemljopisnim podrijetlom i Vrhunsko vino s kontroliranim zemljopisnim podrijetlom (bijelo vino)\n\nOvisno o položaju, mikroklimatskim uvjetima, sorti, načinu prerade grožđa, vinifikacije i dozrijevanja, bijela vina redovite berbe podregije Hrvatsko Podunavlje na tržište dolaze kao kristalno bistra, žuto zelene do zlatno žute boje, srednje su do jako alkoholna, uravnoteženih kiselina, ekstraktna, izraženih aroma (voćnih, cvjetnih, začinskih).\n\nKvalitetno vino s kontroliranim zemljopisnim podrijetlom i Vrhunsko vino s kontroliranim zemljopisnim podrijetlom (crno vino)\n\nOvisno o položaju, mikroklimatskim uvjetima, sorti, načinu prerade grožđa, vinifikacije i dozrijevanja, crna vina redovite berbe na tržište dolaze bistra, različitog intenziteta rubin crvene boje, srednje su do jako alkoholna, umjerene kiselosti, uravnoteženog intenziteta zrelosti tanina, te izraženih voćnih aroma.\n\nVrhunsko vino s kontroliranim zemljopisnim podrijetlom (Kasna berba)\n\nVina predikatnih berbi po svim temeljnim organoleptičnim svojstvima puno su kompleksnija, intenzivnije su zlatno žute boje, te specifičnih aroma. Vina su gusta, viskozna i izuzetno bogatog sastava. Minimalna sadržaj šećera u moštu je 94° Oe.\n\nNije dopušteno pojačavanje i doslađivanje, te dokiseljavanje i otkiseljavanje\n\nVrhunsko vino s kontroliranim zemljopisnim podrijetlom (Izborna berba)\n\nVina predikatnih berbi po svim temeljnim organoleptičnim svojstvima puno su kompleksnija, intenzivnije su zlatno žute boje, te specifičnih aroma koje se vežu s plemenitom plijesni. Vina su gusta, viskozna i izuzetno bogatog sastava. Minimalni sadržaj šećera u moštu je 105° Oe.\n\nNije dopušteno pojačavanje i doslađivanje, te dokiseljavanje i otkiseljavanje.\n\nVrhunsko vino s kontroliranim zemljopisnim podrijetlom (Izborna berba bobica)\n\nVina predikatnih berbi po svim temeljnim organoleptičnim svojstvima puno su kompleksnija, intenzivnije su zlatno žute boje, te specifičnih aroma koje se vežu s plemenitom plijesni. Vina su gusta, viskozna i izuzetno bogatog sastava. Minimalni sadržaj šećera u moštu je 127° Oe.\n\nNije dopušteno pojačavanje i doslađivanje, te dokiseljavanje i otkiseljavanje.\n\nVrhunsko vino s kontroliranim zemljopisnim podrijetlom (Izborna berba prosušenih bobica)\n\nVina predikatnih berbi po svim temeljnim organoleptičnim svojstvima puno su kompleksnija, intenzivnije su zlatno žute boje, te specifičnih aroma koje se vežu s plemenitom plijesni. Vina su gusta, viskozna i izuzetno bogatog sastava. Minimalni sadržaj šećera u moštu je 154° Oe.\n\nNije dopušteno pojačavanje i doslađivanje, te dokiseljavanje i otkiseljavanje.\n\nVrhunsko vino s kontroliranim zemljopisnim podrijetlom (Ledeno vino)\n\nVina predikatnih berbi po svim temeljnim organoleptičnim svojstvima puno su kompleksnija, intenzivnije su zlatno žute boje, te specifičnih aroma koje se vežu s plemenitom plijesni. Vina su gusta, viskozna i izuzetno bogatog sastava. Minimalni sadržaj šećera u moštu je 127° Oe.\n\nNije dopušteno pojačavanje i doslađivanje, te dokiseljavanje i otkiseljavanje.\n\nVrhunsko pjenušavo vino Pjenušava vina odlikuju se izraženom tipičnom svježinom i privlačnim perlanjem. Budući da se uglavnom proizvode od mješavina sorata, kompleksnog su i privlačnog mirisa i okusa.\n\nKvalitetno biser vino Odlikuju se izraženom tipičnom svježinom i privlačnim perlanjem. Budući da se uglavnom proizvode od mješavina sorata, kompleksnog su i privlačnog mirisa i okusa.",
+   "lang": "hr",
+   "machine_translated": true,
+   "translated_by": "assistant",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/gi-applications/id/14956",
+     "title": "eAmbrosia single document PDO-HR-A1655, section 4 (description of the wines)",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-15",
+     "tier": "official",
+     "note": "Section text saved in pipeline/raw/hr_sd/hr_wine_desc.json; analytical tables left out."
+    }
+   ]
+  },
+  "link": {
+   "text": "Zajedničko obilježje cijele vinogradarske podregije (i navedenih vinogorja) su veće praporne zaravni (platoi) na nadmorskoj visini od 100 do 200 m/nm, okruženi žitorodnom Stvoreno dana 02-08-2016 10:40:00 Postojeći nazivi vina – Tehnička dokumentacija 6 /10 Panonskom nizinom. S obzirom na eolsko podrijetlo i velike blago valovite komplekse obradiva tla na kojima su podignuti i još se mogu podizati vinogradi, moguća je primjena najsuvremenije mehanizacije (od sadnje i zaštite do berbe grožđa) što je jedan od uvjeta visoke produktivnosti. Klimatski i drugi prirodni čimbenici uz pravilnu fertilizaciju tla i orijentaciju na visokokvalitetan sortiment vinove loze osiguravaju postizanje iznimne kakvoće grožđa, iz kojeg se suvremenim načinom vinifikacije dobivaju vrhunska vina koja su cijenjena i na svjetskom tržištu. Vino: Ekološki čimbenici, izbor sortimenta, te odgovarajuća tehnologija proizvodnje grožđa, osiguravaju visoki potencijal za proizvodnju vina vrhunske kakvoće. Kontinentalna klima uzrokuje veće razlike između dnevnih i noćnih temperatura, što pogoduje očuvanju kiselina u vrijeme dozrijevanja grožđa, dok visoke dnevne temperature doprinose nakupljanju šećera u grožđu. (suma efektivnih temperatura tijekom vegetacije u regiji Slavonija iznosi od 1450 do 1550 ºC). Ovakvi klimatski i pedološki uvjeti rezultiraju vinima srednje do jako alkoholnim, umjerenih kiselina, ekstraktnim, diskretnih do izraženih aroma, ovisno o sorti. Vina s ovog područja se uglavnom piju kao mlada, no mogu se proizvesti i vina pogodna za odležavanje, budući da karakteristike klime i tla omogućavaju proizvodnju jače alkoholnih vina bogatih ekstraktom. U takvim vinima se primarne sortne arome odležavanjem i sljubljivanjem s onim iz hrastovih i inih bačvi tvore sasvim nove aromatske sklopove, najčešće začinske. U Hrvatskom Podunavlju se najviše proizvode bijela vina, a najzastupljenija sorta je Graševina, gdje na nekim položajima daje iznimnu kvalitetu. Od ostalih bijelih sorata mogu se istaknuti Rajnski rizling, Chardonnay, Traminac crveni, Pinot sivi i Pinot bijeli. Bijela vina su kristalno bistra, žuto zelene do zlatno žute boje. Vina su srednje do jako alkoholna, zahvaljujući vrlo dobrim klimatskim uvjetima za dozrijevanje grožđa (suma aktivnih temperatura od 1450 do 1550 ºC te oko 800 mm padalina, ravnomjerno raspoređenih u toku godine). Vina su ekstraktna, umjerenih kiselina te diskretnih do izraženih aroma (voćnih, cvjetnih, začinskih). …",
+   "original": null,
+   "lang": "hr",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HR-A1655",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HR-A1655_sd0.txt. Official text in Croatian (no offline translation model for this language)."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Gamay Teinturier"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vrhunsko pjenušavo vino",
+     "Kvalitetno biser vino"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Hrvatsko Podunavlje spans eastern Croatia’s Danube riverlands across Baranja, Erdut and Srijem (Ilok), where thick loess plateaus and warm continental summers moderated by the Danube ripen Graševina (Welschriesling), Traminac and Frankovka. Listed as a Croatian ZOI in 2010 and protected as an EU PDO on Croatia’s 2013 accession.",
+  "key_dates": [
+   {
+    "year": 2010,
+    "event": "Hrvatsko Podunavlje listed as Croatian ZOI under Pravilnik NN 141/2010"
+   },
+   {
+    "year": 2013,
+    "event": "Protected as an EU Protected Designation of Origin (PDO-HR-A1655, 1 July 2013)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2010_12_141_3583.html",
+    "title": "Pravilnik o zaštićenim oznakama izvornosti i zaštićenim oznakama zemljopisnog podrijetla vina (NN 141/2010)",
+    "publisher": "Narodne novine, Republic of Croatia",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://poljoprivreda.gov.hr/istaknute-teme/hrana-111/oznake-kvalitete/oznake-izvornosti-vina/229",
+    "title": "Oznake izvornosti vina: Hrvatsko Podunavlje ZOI (in Croatian)",
+    "publisher": "Ministarstvo poljoprivrede (Ministry of Agriculture, Croatia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Hrvatsko Podunavlje (PDO-HR-A1655, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
+ }
+}

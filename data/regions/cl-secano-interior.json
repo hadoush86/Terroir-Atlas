@@ -1,0 +1,179 @@
+{
+ "id": "cl-secano-interior",
+ "name": {
+  "local": "Secano Interior"
+ },
+ "country": "CL",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "Chile: Decreto 464 de 1994 (zonificación vitícola / denominación de origen)",
+  "level": "Denominación de origen especial",
+  "eu_type": null,
+  "register_id": "D.464/1994 Art. 3 bis",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The current text for this unit was set by Decreto 7 of 2015. The consolidated text does not show whether the name was already in the 1994 decree, so the year it was first named is not sourced yet. The zoning system itself dates from Decreto 464 of 1994."
+  },
+  "governing_body": "Ministerio de Agricultura; Servicio Agrícola y Ganadero (SAG) controls use",
+  "status_note": "Legal limit: áreas de secano de Rauco, Romeral, Molina, Sagrada Familia, Talca, Pencahue, San Clemente, San Rafael, San Javier, Villa Alegre, Parral, Linares, Cauquenes, Chillán, Quillón, Portezuelo, Coelemu o Yumbel; only for wines of País or Cinsault (Art. 3 bis)."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=13601",
+   "title": "Decreto 464 de 1994 (Ministerio de Agricultura): establece zonificación vitícola y fija normas para su utilización. Texto consolidado, última versión 14-JUL-2026",
+   "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Article 1 (regions, subregions, zones, areas) and Article 3 bis (Secano Interior)."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/cl/cl-secano-interior.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "municipality",
+  "centroid": [
+   -70.82215,
+   -35.68767
+  ],
+  "bbox": [
+   -72.88441,
+   -37.2489,
+   -70.31175,
+   -34.83191
+  ],
+  "sources": [
+   {
+    "url": "https://www.bcn.cl/siit/mapas_vectoriales/index_html",
+    "title": "Mapas vectoriales: División comunal, provincial y regional de Chile (shapefiles)",
+    "publisher": "Biblioteca del Congreso Nacional de Chile (BCN), Sistema Integrado de Información Territorial",
+    "accessed": "2026-12-11",
+    "tier": "official",
+    "note": "Union of the comunas/provinces named in the unit's legal limit in Decreto 464."
+   }
+  ],
+  "boundary_note": "Union of the official BCN comuna polygons named in the decree's legal limit. Only the dry-farmed (secano) parts of these comunas qualify; the outline is the union of the comunas and is larger than the legal area."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "Chile's wine zones (Decreto 464) certify where the grapes were grown; an area has no grape list of its own (the national list of varieties applies)."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Created as a Special Designation of Origin (Denominación de Origen Especial) under Article 3 bis of Decreto 464 to recognise Chile’s historic rain-fed (secano) bush-vine vineyards of País and Cinsault. On 14 July 2026, Decreto 4 expanded the eligible territory to seven additional communes in the Biobío Region.",
+  "key_dates": [
+   {
+    "year": 1994,
+    "event": "Decreto 464 establishes Chile’s wine zoning framework"
+   },
+   {
+    "year": 2006,
+    "event": "Secano Interior special denomination added to Decreto 464"
+   },
+   {
+    "year": 2026,
+    "event": "Decreto 4 (14 July 2026) adds seven Biobío communes to Secano Interior"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.sag.gob.cl/sites/default/files/decreto_ndeg_464.pdf",
+    "title": "Decreto N° 464: Zonificación Vitícola y Denominación de Origen (in Spanish)",
+    "publisher": "Servicio Agrícola y Ganadero (SAG)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1225985&idVersion=2026-07-14",
+    "title": "Decreto 4 (14 July 2026) — Modifica Decreto N° 464, Secano Interior (in Spanish)",
+    "publisher": "Biblioteca del Congreso Nacional de Chile (BCN)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of Decreto 464 (Article 3 bis) as amended by Decreto 4 (14 July 2026).\n\nA cross-regional rain-fed (unirrigated) interior zone spanning dry-farmed areas across Curicó, Maule, Itata/Ñuble and Biobío—including Cauquenes, San Javier, Pencahue, Portezuelo, Coelemu, Quirihue, Ránquil, Yumbel and, since July 2026, Hualqui, Nacimiento, Los Ángeles, Laja, San Rosendo, Santa Juana and Tomé.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.sag.gob.cl/sites/default/files/decreto_ndeg_464.pdf",
+     "title": "Decreto N° 464: Zonificación Vitícola y Denominación de Origen (in Spanish)",
+     "publisher": "Servicio Agrícola y Ganadero (SAG)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1225985&idVersion=2026-07-14",
+     "title": "Decreto 4 (14 July 2026) — Modifica Decreto N° 464, Secano Interior (in Spanish)",
+     "publisher": "Biblioteca del Congreso Nacional de Chile (BCN)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Secano Interior” on the label",
+     "rule": "Special Designation of Origin (Article 3 bis, Decreto 464 as amended by Decreto 4 of 14 July 2026) reserved exclusively for wines made from País or Cinsault grown in the defined rain-fed (secano) areas."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and it must be on the decree’s list for wines with a denomination of origin."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 75% of the wine must be from that harvest (Article 5)."
+    },
+    {
+     "term": "“Embotellado en Origen” (bottled at origin)",
+     "rule": "The winery must own or hold the vineyards and the bottling plant, both inside the area, and make, bottle and store the wine itself in one continuous process (Article 6)."
+    }
+   ],
+   "note": "The geographical indication fixes the boundary and label rules, not a grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.sag.gob.cl/sites/default/files/decreto_ndeg_464.pdf",
+    "title": "Decreto N° 464: zonificación vitícola y denominación de origen (in Spanish)",
+    "publisher": "Servicio Agrícola y Ganadero (SAG), Chile",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.sag.gob.cl/sites/default/files/decreto_ndeg_464.pdf",
+    "title": "Decreto N° 464: Zonificación Vitícola y Denominación de Origen (in Spanish)",
+    "publisher": "Servicio Agrícola y Ganadero (SAG)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1225985&idVersion=2026-07-14",
+    "title": "Decreto 4 (14 July 2026) — Modifica Decreto N° 464, Secano Interior (in Spanish)",
+    "publisher": "Biblioteca del Congreso Nacional de Chile (BCN)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "id": "fr-corton-le-corton",
+ "name": {
+  "local": "Corton Le Corton"
+ },
+ "country": "FR",
+ "parent": "fr-corton",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Corton Le Corton",
+  "status": "national_only",
+  "year_created": {
+   "value": null,
+   "note": "AOC Corton Grand Cru recognised 31 July 1937; general and climat parcel areas approved by INAO 20 September 1984 (cahier IV.2); homologated cahier des charges Décret n° 2011-1390 of 26 October 2011 (JORF 29 October 2011). Individual climat decree date is not stated separately in the checked documents."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Corton"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-corton-le-corton.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.86326,
+   47.07532
+  ],
+  "bbox": [
+   4.86053,
+   47.07333,
+   4.86878,
+   47.07998
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "Still red only for Corton + climat name (cahier III; white wine from climat parcels cannot carry a climat name under the Corton cahier). Red grapes: Pinot Noir N principal, with Chardonnay B, Pinot Blanc B, and Pinot Gris G accessory interplanted only, total max 15% per parcel (Décret n° 2011-1390, cahier V & IX.1a).",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3166",
+    "title": "Cahier des charges de l’AOC Corton (homologué par décret n° 2011-1390 du 26 octobre 2011, JORF 29 octobre 2011)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Corton Le Corton is one of 24 classified grand cru climats (dénomination géographique complémentaire) within AOC Corton (Côte de Beaune, Côte-d’Or, Burgundy). AOC Corton was initially recognised by decree of 31 July 1937, the delimited general and climat parcel areas were approved by INAO on 20 September 1984, and the current cahier des charges was homologated by Décret n° 2011-1390 of 26 October 2011 (JORF 29 October 2011). While parent AOC Corton permits both still red and still white wines, climat-named Corton wines are still red only.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "AOC Corton Grand Cru initially recognised (decree of 31 July 1937)"
+   },
+   {
+    "year": 1984,
+    "event": "Delimited general and climat parcel areas approved by INAO (20 September 1984)"
+   },
+   {
+    "year": 2011,
+    "event": "Homologated cahier des charges approved (Décret n° 2011-1390 of 26 October 2011, JORF 29 October 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3166",
+    "title": "Cahier des charges de l’AOC Corton (homologué par décret n° 2011-1390 du 26 octobre 2011, JORF 29 octobre 2011)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

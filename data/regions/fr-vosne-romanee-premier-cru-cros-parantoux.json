@@ -1,0 +1,112 @@
+{
+ "id": "fr-vosne-romanee-premier-cru-cros-parantoux",
+ "name": {
+  "local": "Vosne-Romanée premier cru Cros Parantoux"
+ },
+ "country": "FR",
+ "parent": "fr-vosne-romanee",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Vosne-Romanée premier cru Cros Parantoux",
+  "status": "national_only",
+  "year_created": {
+   "value": null,
+   "note": "AOC Vosne-Romanée recognised 11 September 1936; premier cru climat list recognised 1943; delimited parcel area approved 1988 and updated 11 September 2024 (cahier IV); current cahier des charges homologated by arrêté of 24 December 2024 (JORF 1 January 2025, BO Agri 27 March 2025). Individual climat decree date is not stated separately in the checked documents."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Vosne-Romanée",
+  "national_tier": "Premier cru climat",
+  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-vosne-romanee-premier-cru-cros-parantoux.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.94678,
+   47.16384
+  ],
+  "bbox": [
+   4.94548,
+   47.1634,
+   4.94757,
+   47.16444
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "Still red only (arrêté of 24 December 2024, cahier III & V): Pinot Noir N principal; Chardonnay B, Pinot Blanc B, and Pinot Gris G accessory in mixed plantings only (≤15% per parcel).",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-aa3dec41-6530-42d2-b806-f02074478fba/telechargement",
+    "title": "Cahier des charges de l’AOC Vosne-Romanée (homologué par arrêté du 24 décembre 2024, JORF 1er janvier 2025, BO Agri 27 mars 2025)",
+    "publisher": "Ministère de l’Agriculture / INAO, Bulletin officiel (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Vosne-Romanée premier cru Cros Parantoux is one of 14 classified premier cru climats (dénomination géographique complémentaire) within AOC Vosne-Romanée (Côte de Nuits, Côte-d’Or, Burgundy; communes of Vosne-Romanée and Flagey-Echézeaux). AOC Vosne-Romanée was initially recognised by decree of 11 September 1936, its premier cru climat list was recognised in 1943, parcel approvals were updated on 11 September 2024, and the current cahier des charges was homologated by arrêté of 24 December 2024 (JORF 1 January 2025, BO Agri 27 March 2025). Still red wine only.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "AOC Vosne-Romanée initially recognised (decree of 11 September 1936)"
+   },
+   {
+    "year": 1943,
+    "event": "Premier cru climat list recognised"
+   },
+   {
+    "year": 2024,
+    "event": "Parcel approvals updated (11 September 2024) and cahier homologated (arrêté of 24 December 2024, JORF 1 January 2025)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-aa3dec41-6530-42d2-b806-f02074478fba/telechargement",
+    "title": "Cahier des charges de l’AOC Vosne-Romanée (homologué par arrêté du 24 décembre 2024, JORF 1er janvier 2025, BO Agri 27 mars 2025)",
+    "publisher": "Ministère de l’Agriculture / INAO, Bulletin officiel (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

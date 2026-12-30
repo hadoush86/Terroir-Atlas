@@ -1,0 +1,124 @@
+{
+ "id": "fr-vin-de-savoie-ayze",
+ "name": {
+  "local": "Vin de Savoie Ayze"
+ },
+ "country": "FR",
+ "parent": "fr-vin-de-savoie",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Vin de Savoie Ayze",
+  "status": "national_only",
+  "year_created": {
+   "value": null,
+   "note": "AOC Vin de Savoie / Savoie initially recognised by decree of 4 September 1973; DGC parcel areas approved across 1951–2015 (cahier IV); current cahier des charges homologated by arrêté of 14 June 2023 (JORF 22 June 2023, BO Agri 6 July 2023). Individual DGC recognition date is not stated separately in the checked documents."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Vin de Savoie ou Savoie"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-vin-de-savoie-ayze.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   6.42566,
+   46.08139
+  ],
+  "bbox": [
+   6.35954,
+   46.07728,
+   6.47928,
+   46.10684
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "aligote",
+   "altesse",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "etraire-de-la-dui",
+   "gamay-noir",
+   "gringet",
+   "jacquere",
+   "joubertin",
+   "marsanne",
+   "molette",
+   "mondeuse-blanche",
+   "mondeuse-noire",
+   "persan",
+   "pinot-noir",
+   "roussanne",
+   "roussette-d-ayze",
+   "servanin",
+   "veltliner-fruehrot",
+   "verdesse"
+  ],
+  "unresolved": [],
+  "note": "Still white and quality sparkling white (arrêté of 14 June 2023, cahier III & V): Gringet B principal (≥50%); accessories Altesse B and Roussette d’Ayze B (each ≤30%). Excluded from Crémant de Savoie.",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1713c806-226b-49c7-b55f-d02eee72b717/telechargement",
+    "title": "Cahier des charges de l’AOC Vin de Savoie ou Savoie (homologué par arrêté du 14 juin 2023, JORF 22 juin 2023, BO Agri 6 juillet 2023)",
+    "publisher": "Ministère de l’Agriculture / INAO, Bulletin officiel (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Vin de Savoie Ayze is one of 16 communal dénominations géographiques complémentaires (DGCs) within AOC Vin de Savoie / Savoie, covering Ayse, Bonneville, and Marignier in Haute-Savoie (cahier IV.1d). AOC Vin de Savoie was initially recognised by decree of 4 September 1973, and the current cahier des charges was homologated by arrêté of 14 June 2023 (JORF 22 June 2023, BO Agri 6 July 2023). Still white and quality sparkling white wines under cahier III (Gringet principal ≥50%).",
+  "key_dates": [
+   {
+    "year": 1973,
+    "event": "AOC Vin de Savoie / Savoie initially recognised (decree of 4 September 1973)"
+   },
+   {
+    "year": 2023,
+    "event": "Current cahier des charges homologated (arrêté of 14 June 2023, JORF 22 June 2023)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1713c806-226b-49c7-b55f-d02eee72b717/telechargement",
+    "title": "Cahier des charges de l’AOC Vin de Savoie ou Savoie (homologué par arrêté du 14 juin 2023, JORF 22 juin 2023, BO Agri 6 juillet 2023)",
+    "publisher": "Ministère de l’Agriculture / INAO, Bulletin officiel (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

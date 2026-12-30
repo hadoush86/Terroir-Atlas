@@ -1,0 +1,97 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Solano",
+   "Yolo"
+  ],
+  "label": "Solano and Yolo counties"
+ },
+ "year": 2025,
+ "total_ha": 7370,
+ "grapes": [
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 33.4,
+   "ha": 2464,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Pinot Gris",
+   "colour": "white",
+   "pct": 11.4,
+   "ha": 842,
+   "id": "pinot-gris"
+  },
+  {
+   "name": "Pinot Noir",
+   "colour": "red",
+   "pct": 11.4,
+   "ha": 838,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 7.1,
+   "ha": 525,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 6.7,
+   "ha": 491,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Petite Sirah",
+   "colour": "red",
+   "pct": 6.1,
+   "ha": 446,
+   "id": "durif"
+  },
+  {
+   "name": "Chenin Blanc",
+   "colour": "white",
+   "pct": 3.4,
+   "ha": 254,
+   "id": "chenin-blanc"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 2.9,
+   "ha": 217,
+   "id": "syrah"
+  }
+ ],
+ "other_pct": 17.6,
+ "colours": {
+  "white": 64.0,
+  "red": 36.0
+ },
+ "note": "Share of wine-grape area planted in Solano and Yolo counties in 2025. Published per county, so this describes these counties as a whole, not only Winters Highlands. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-winters-highlands"
+}

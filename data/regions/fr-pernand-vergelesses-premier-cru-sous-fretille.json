@@ -1,0 +1,140 @@
+{
+ "id": "fr-pernand-vergelesses-premier-cru-sous-fretille",
+ "name": {
+  "local": "Pernand-Vergelesses premier cru Sous Frétille"
+ },
+ "country": "FR",
+ "parent": "fr-pernand-vergelesses",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Pernand-Vergelesses premier cru Sous Frétille",
+  "status": "national_only",
+  "year_created": {
+   "value": 1936,
+   "note": "AOC Pernand-Vergelesses initially recognised by decree of 8 December 1936 (cahier I; cahier X cites 1937); premier cru climat list recognised 1943 (X); parcel and premier cru parcel areas approved 5–6 September 2001 (IV.2). Current cahier homologated by décret n° 2011-1790 of 5 December 2011 (JORF 7 December 2011). This was last checked on 28 December 2026, so a later amendment may exist."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Pernand-Vergelesses",
+  "national_tier": "Premier cru climat",
+  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-pernand-vergelesses-premier-cru-sous-fretille.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.85479,
+   47.08106
+  ],
+  "bbox": [
+   4.85074,
+   47.07938,
+   4.85804,
+   47.08429
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris"
+  ],
+  "unresolved": [],
+  "note": "Still white only (cahier III per-climat row): Chardonnay B and Pinot Blanc B principal, Pinot Gris G accessory (≤10% of encépagement, ≤30% of assemblage, V/IX.1a). No red wine under this climat.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5478",
+    "title": "Cahier des charges de l’AOC « Pernand-Vergelesses » (décret n° 2011-1790 du 5 décembre 2011, JORF 7 décembre 2011, eAmbrosia attachment 5478)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11372",
+    "title": "Single document / fiche technique PDO-FR-A0643 Pernand-Vergelesses (eAmbrosia attachment 11372)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Sous Frétille is one of 8 official premier cru climats of AOC Pernand-Vergelesses (cahier II). Still white only (cahier III); spans multiple lieux-dits in the superseded 2009 cahier IV table. AOC Pernand-Vergelesses was recognised by decree of 8 December 1936 (cahier X cites 1937; commune added Vergelesses in 1922; premier cru list 1943; parcel areas approved 5–6 September 2001), with the current cahier homologated by décret n° 2011-1790 of 5 December 2011 (JORF 7 December 2011). Still white only.",
+  "key_dates": [
+   {
+    "year": 1922,
+    "event": "Commune of Pernand added Vergelesses to its name (cahier X)"
+   },
+   {
+    "year": 1936,
+    "event": "AOC Pernand-Vergelesses initially recognised (decree of 8 December 1936; cahier X cites 1937)"
+   },
+   {
+    "year": 1943,
+    "event": "Premier cru climat list recognised (cahier X)"
+   },
+   {
+    "year": 2001,
+    "event": "Parcel and premier cru parcel areas approved (5–6 September 2001)"
+   },
+   {
+    "year": 2011,
+    "event": "Cahier homologated (décret n° 2011-1790 of 5 December 2011, JORF 7 December 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5478",
+    "title": "Cahier des charges de l’AOC « Pernand-Vergelesses » (décret n° 2011-1790 du 5 décembre 2011, JORF 7 décembre 2011, eAmbrosia attachment 5478)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/jo/2011/12/07/0283",
+    "title": "JORF n° 0283 du 7 décembre 2011 — Décret n° 2011-1790 du 5 décembre 2011 relatif à l’AOC « Pernand-Vergelesses »",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11372",
+    "title": "Single document / fiche technique PDO-FR-A0643 Pernand-Vergelesses (eAmbrosia attachment 11372)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

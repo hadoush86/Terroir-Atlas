@@ -1,0 +1,298 @@
+{
+ "id": "it-salice-salentino",
+ "name": {
+  "local": "Salice Salentino"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0567",
+  "status": "registered",
+  "year_created": {
+   "value": 1976,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://italianwinecentral.com/denomination/salice-salentino-doc/",
+     "title": "Salice Salentino DOC",
+     "publisher": "Italian Wine Central",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    },
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27025",
+     "title": "Salice Salentino: single document (in Italian)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC since 8 April 1976. The EU document gives only the date of the EU listing."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1982-12-31",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0567 — Salice Salentino",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5017"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-salice-salentino.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   17.91284,
+   40.41298
+  ],
+  "bbox": [
+   17.77145,
+   40.30671,
+   18.06021,
+   40.51802
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aleatico",
+   "chardonnay-blanc",
+   "fiano",
+   "lagorthi",
+   "malvasia-nera-di-basilicata",
+   "malvasia-nera-di-brindisi",
+   "negro-amaro",
+   "pinot-blanc",
+   "primitivo"
+  ],
+  "unresolved": [],
+  "note": "Red and rosé: at least 85% Negroamaro, or 90% when the label names the grape or says Superiore. White: at least 70% Chardonnay, Pinot Blanc, Fiano and Verdeca. Wines named after another grape: at least 85% of it. Other grapes allowed in Puglia may join, and are not all listed here. Malvasia Nera is named without saying which one, so both types on the EU list are shown.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0567",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0567_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "aleatico": "Aleatico",
+   "chardonnay-blanc": "Chardonnay",
+   "fiano": "Fiano",
+   "malvasia-nera-di-basilicata": "Malvasia Nera di Basilicata",
+   "malvasia-nera-di-brindisi": "Malvasia Nera di Brindisi",
+   "negro-amaro": "Negroamaro",
+   "lagorthi": "Verdeca",
+   "pinot-blanc": "Pinot Bianco",
+   "primitivo": "Primitivo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "negro-amaro",
+   "chardonnay-blanc",
+   "fiano",
+   "pinot-blanc",
+   "aleatico"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27025",
+   "title": "Salice Salentino: single document (in Italian)",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  "named_as": {
+   "malvasia-nera-di-basilicata": "Malvasia nera",
+   "malvasia-nera-di-brindisi": "Malvasia nera"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica 1 a) La denominazione di origine controllata \"Salice Salentino\" rosso e rosato senza alcuna specificazione di vitigno è riservata ai vini ottenuti dalla vinificazione delle uve provenienti dai vigneti composti in ambito aziendale dal vitigno Negroamaro per almeno l’85%. Possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca nera idonei alla coltivazione nella Regione Puglia per la zona di produzione presenti in ambito aziendale, nella misura massima del 15%. b) La denominazione di origine controllata “Salice Salentino” Aleatico dolce e dolce liquoroso è riservata ai vini ottenuti dalla vinificazione delle uve provenienti dai vigneti composti dal vitigno Aleatico per almeno l'85%. Possono concorrere alla produzione di detto vino, da sole o congiuntamente, le uve provenienti dai vitigni Negroamaro, Malvasia nera e Primitivo, presenti in ambito aziendale, fino a un massimo complessivo del 15%. c) La denominazione di origine controllata \"Salice Salentino\" bianco senza alcuna specificazione di vitigno è riservata ai vini ottenuti dalla vinificazione delle uve provenienti dai vigneti composti in ambito aziendale dal vitigno Chardonnay, Pinot bianco, Fiano, Verdeca, da soli o congiuntamente per almeno il 70%. Possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca bianca, idonei alla coltivazione nella Regione Puglia per la zona di produzione, presenti in ambito aziendale, fino ad un massimo del 30%. d) I vini a denominazione di origine controllata \"Salice Salentino\" bianco con una delle seguenti specificazioni: Chardonnay Fiano Pinot Bianco Verdeca devono essere ottenuti dalla vinificazione delle uve provenienti dai vigneti composti dai corrispondenti vitigni per almeno l’85%. Possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca bianca, idonei alla coltivazione nella Regione Puglia per la zona di produzione, presenti in ambito aziendale, fino ad un massimo del 15%. e) I vini a denominazione di origine controllata \"Salice Salentino\" rosso e rosato con la seguente Specificazione: Negroamaro o Negro amaro devono essere ottenuti dalla vinificazione delle uve provenienti dai vigneti composti dal vitigno Negroamaro per almeno il 90%. Possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca nera idonei alla coltivazione nella Regione Puglia per la zona di produzione presenti in ambito aziendale, nella misura massima del 10%. f) La denominazione di origine controllata “Salice Salentino” Rosso con la menzione “Superiore” deve essere ottenuta dal vitigno Negroamaro per almeno il 90%. Possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca nera idonei alla coltivazione nella Regione Puglia per la zona di produzione, presenti in ambito aziendale, nella misura massima del 10%.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 84.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 3800.0,
+   "irrigation": "allowed",
+   "ageing": [
+    {
+     "term": "Superiore (red)",
+     "rule": "At least 12 months"
+    },
+    {
+     "term": "Riserva (red)",
+     "rule": "At least 24 months, 6 of them in wood"
+    },
+    {
+     "term": "Bottle-fermented sparkling",
+     "rule": "At least 12 months in the bottle, 9 of them on the yeast"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 84 hl per hectare"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27025",
+    "title": "Salice Salentino: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Red Salice Salentino is ruby, turning garnet. It is full, strong but velvety, warm, and dry or just off-dry. It smells of ripe red fruit.\n\nRosé is fresh and fruity. Rosé from Negroamaro recalls rose and cherry.\n\nWhites are fresh and lightly fruity. Aleatico gives a sweet red wine, and a stronger fortified one. There is sparkling wine too.",
+   "original": "Vino (1) DOP “Salice Salentino”, Rosso Breve descrizione testuale Colore: rosso rubino più o meno intenso con eventuali riflessi tendenti al granato con l'invecchiamento; Odore: gradevole e intenso; Sapore: pieno, secco o abboccato, robusto, vellutato, caldo, armonico. Titolo alcolometrico volumico totale minimo: 12,00% vol Estratto non riduttore minimo:24,00 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino (1) DOP “Salice Salentino”, Rosso con la specificazione del vitigno Negroamaro o Negro amaro. Breve descrizione testuale Colore: rosso rubino più o meno intenso con eventuali riflessi tendenti al granato con l'invecchiamento; Odore: caratteristico, gradevole e intenso con sentore di frutti rossi maturi; Sapore: pieno, secco o abboccato, robusto ma vellutato, caldo, armonico. Titolo alcolometrico volumico totale minimo: 12,00% vol Estratto non riduttore minimo:24,00 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0567",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0567_sd0.txt. Translated for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The area covers seven towns in the Salento, the heel of Italy. Four are in the province of Lecce: Salice Salentino, Veglie, Guagnano and Campi Salentina. Three are in the province of Brindisi: San Pancrazio Salentino, Cellino San Marco and Sandonaci.\n\nThis is a land of vineyards and olive groves, dotted with old farmhouses and watchtowers. Negroamaro rules here.\n\nThe EU document speaks of people and tradition. It says little about soil and weather.",
+   "original": "Vino DOP “Salice Salentino”: spumante; Aleatico Liquoroso Dolce. Fattori umani legati al territorio di produzione, che per consolidata tradizione hanno contribuito ad ottenere il vino “salice salentino” doc già a partire negli anni 30 e che producevano vini rossi e rosati a base di Negroamaro (Negro amaro) e Malvasia Nera. Nel 1976, grazie anche all’affermazione di tali vini su mercati Nazionali e Internazionali, è stato istituita la denominazione di Origine Salice Salentino. Il nome di questo vino deriva dalla omonima cittadina zona di vigneti e uliveti, in cui sono sparse masserie e antiche torri di vedetta, aree caratterizzate quasi unicamente da questo vitigno.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0567",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0567_sd0.txt. Translated for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Growers here were already making this wine in the 1930s, red and rosé, from Negroamaro and Malvasia Nera. In 1943 the Leone de Castris cellar in Salice Salentino bottled Five Roses, one of the first bottled rosés in Italy, and sold it to the American army. The DOC came in 1976. It took the name of the small town among vineyards, olive groves and old watchtowers.",
+  "key_dates": [
+   {
+    "year": 1943,
+    "event": "Leone de Castris bottles its Five Roses rosé"
+   },
+   {
+    "year": 1976,
+    "event": "Salice Salentino becomes a DOC"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27025",
+    "title": "Salice Salentino: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.thedrinksbusiness.com/2023/04/leone-de-castris-celebrates-80-years-of-italian-rose/",
+    "title": "Leone de Castris celebrates 80 years of Italian rosé",
+    "publisher": "The Drinks Business",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://italianwinecentral.com/denomination/salice-salentino-doc/",
+    "title": "Salice Salentino DOC",
+    "publisher": "Italian Wine Central",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ }
+}

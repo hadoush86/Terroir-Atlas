@@ -1,0 +1,123 @@
+{
+ "id": "fr-gevrey-chambertin-premier-cru-clos-des-varoilles",
+ "name": {
+  "local": "Gevrey-Chambertin premier cru Clos des Varoilles"
+ },
+ "country": "FR",
+ "parent": "fr-gevrey-chambertin",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Gevrey-Chambertin premier cru Clos des Varoilles",
+  "status": "national_only",
+  "year_created": {
+   "value": null,
+   "note": "AOC Gevrey-Chambertin initially recognised 11 September 1936 (cahier I; cahier X refers to 1937); premier cru climat list recognised 1943 (cahier X); general parcel area approved 15 September 1983 and premier cru parcel area approved 17–18 February 1987 (cahier IV.2); homologated cahier des charges Décret n° 2011-1381 of 25 October 2011 (JORF 28 October 2011). Individual climat decree date is not stated separately in the checked documents."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Gevrey-Chambertin",
+  "national_tier": "Premier cru climat",
+  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-gevrey-chambertin-premier-cru-clos-des-varoilles.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.95394,
+   47.22656
+  ],
+  "bbox": [
+   4.95145,
+   47.2255,
+   4.95776,
+   47.22758
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "Still red only (cahier III). Pinot Noir N principal; Chardonnay B, Pinot Blanc B and Pinot Gris G permitted only as interplanted accessory varieties (mélange de plants), max 15% total per parcel (cahier V).",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2697",
+    "title": "Cahier des charges de l’AOC Gevrey-Chambertin (homologué par décret n° 2011-1381 du 25 octobre 2011, JORF 28 octobre 2011)",
+    "publisher": "INAO / Ministère de l’agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Gevrey-Chambertin premier cru Clos des Varoilles is one of 26 classified premier cru climats (dénomination géographique complémentaire) within AOC Gevrey-Chambertin (Côte de Nuits, Côte-d’Or, Burgundy). AOC Gevrey-Chambertin was initially recognised by decree of 11 September 1936 (cahier I; following 1929–1930 court rulings), the premier cru climat list was recognised in 1943, the delimited premier cru parcel area was approved by INAO on 17–18 February 1987 (general area 15 September 1983), and the current cahier des charges was homologated by Décret n° 2011-1381 of 25 October 2011 (JORF 28 October 2011). Still red wine only is permitted at both village and premier cru level.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "AOC Gevrey-Chambertin initially recognised (decree of 11 September 1936, cahier I)"
+   },
+   {
+    "year": 1943,
+    "event": "Premier cru climat list recognised (cahier X)"
+   },
+   {
+    "year": 1987,
+    "event": "Delimited premier cru parcel area approved by INAO (17–18 February 1987)"
+   },
+   {
+    "year": 2011,
+    "event": "Homologated cahier des charges approved (Décret n° 2011-1381 of 25 October 2011, JORF 28 October 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2697",
+    "title": "Cahier des charges de l’AOC Gevrey-Chambertin (homologué par décret n° 2011-1381 du 25 octobre 2011, JORF 28 octobre 2011)",
+    "publisher": "INAO / Ministère de l’agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/gevrey-chambertin-7700",
+    "title": "Gevrey-Chambertin (in French)",
+    "publisher": "INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,267 @@
+{
+ "id": "us-paso-robles",
+ "name": {
+  "local": "Paso Robles",
+  "en": "Paso Robles"
+ },
+ "country": "US",
+ "parent": "us-central-coast",
+ "children": [
+  "us-adelaida-district",
+  "us-creston-district",
+  "us-el-pomar-district",
+  "us-paso-robles-estrella-district",
+  "us-paso-robles-geneseo-district",
+  "us-paso-robles-highlands-district",
+  "us-paso-robles-willow-creek-district",
+  "us-san-juan-creek",
+  "us-san-miguel-district",
+  "us-santa-margarita-ranch",
+  "us-templeton-gap-district"
+ ],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.84",
+  "status": "registered",
+  "year_created": {
+   "value": 1983,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-1983-10-04/pdf/FR-1983-10-04.pdf",
+     "title": "T.D. ATF-148, Paso Robles viticultural area, 48 FR 45239",
+     "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The AVA took effect on 3 November 1983 (T.D. ATF-148, published 4 October 1983; enlarged in 1996 and 2009)."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.84",
+   "title": "27 CFR § 9.84 Paso Robles",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-paso-robles.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -120.53971,
+   35.61706
+  ],
+  "bbox": [
+   -120.94614,
+   35.31599,
+   -120.19495,
+   35.79235
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "The Paso Robles viticultural area is located within San Luis Obispo County, California. From the point of beginning where the county lines of San Luis Obispo, Kings and Kern Counties converge, the county line also being the township line between T.24S. and T.25S., in R.16E.:\n(1) Then in a westerly direction along this county line for 42 miles to the range line between R.9E. and R.10E.;\n(2) Then in a southerly direction for 12 miles along the range line to the southwest of corner of T.26S. and R. 10E.;\n(3) Then in a southeasterly direction, approximately 5.5 miles to a point of intersection of the Dover Canyon Jeep Trail and Dover Canyon Road;\n(4) Then in an easterly direction along Dover Canyon Road, approximately 1.5 miles, to the western border line of Rancho Paso de Robles;\n(5) Then, following the border of the Paso Robles land grant, beginning in an easterly direction, to a point where it intersects the range line between R.11E. and R.12E.;\n(6) Then southeasterly for approximately 16.5 miles to the point of intersection of the township line between T.29S. and T.30S. and the range line between R.12E. and R.13E.;\n(7) Then in an easterly direction along the T.29S. and T.30S. line for approximately 3.1 miles to its intersection with the eastern boundary line of the Los Padres National Forest;\n(8) Then in a southeasterly direction along the eastern boundary line of the Los Padres National Forest for approximately 4.1 miles to its intersection with the R.13E. and R.14E. line;\n(9) Then in a northerly direction along the R.13E. and R.14E. line for approximately 8.7 miles to its intersection with the T.28S. and T.29S. line;\n(10) Then in an easterly direction for approximately 18 miles to the range line between R.16E. and R.17E.;\n(11) Then in a northerly direction for approximately 24 miles to the point of beginning.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.84",
+     "title": "27 CFR § 9.84 Paso Robles",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the federal ruling that set up the AVA.\n\nThe Santa Lucia Mountains shut out the sea fog, so summer days are hot. Nights are cool: the temperature drops by 40 to 50 °F (22 to 28 °C). Rain is 10 to 25 inches (250 to 640 mm) a year. The growing season is warm, at 3,001 to 3,500 degree days (°F, Region III). Most of the land lies 600 to 1,000 feet (180 to 300 m) above the sea.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-1983-10-04/pdf/FR-1983-10-04.pdf",
+     "title": "T.D. ATF-148, Paso Robles viticultural area, 48 FR 45239",
+     "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Grapes came with Mission San Miguel at the end of the 18th century. Andrew York started a winery in 1882 and planted some of the area’s first Zinfandel. In the 1920s the Polish pianist Ignace Paderewski planted Petite Sirah and Zinfandel here. Large plantings of Cabernet Sauvignon followed from the late 1960s. The AVA dates from 1983 and has been enlarged twice since.",
+  "key_dates": [
+   {
+    "year": 1882,
+    "event": "Andrew York’s winery, with early Zinfandel"
+   },
+   {
+    "year": 1983,
+    "event": "Paso Robles becomes an AVA"
+   },
+   {
+    "year": 2014,
+    "event": "Eleven smaller AVAs are approved inside it"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/FR-1983-10-04/pdf/FR-1983-10-04.pdf",
+    "title": "T.D. ATF-148, Paso Robles viticultural area, 48 FR 45239",
+    "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://pasowine.com/paso-robles/region-history/",
+    "title": "Region History",
+    "publisher": "Paso Robles Wine Country Alliance",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://pasowine.com/paso-robles/ava/",
+    "title": "AVA",
+    "publisher": "Paso Robles Wine Country Alliance",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Paso Robles” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in California (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    },
+    {
+     "term": "A smaller AVA on the label",
+     "rule": "State law (AB 87, 2007) also asks for “Paso Robles” on wine from any of the smaller AVAs inside it (Paso Robles Wine Country Alliance)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://pasowine.com/paso-robles/region-history/",
+    "title": "Region History",
+    "publisher": "Paso Robles Wine Country Alliance",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

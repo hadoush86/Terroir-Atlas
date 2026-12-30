@@ -1,0 +1,315 @@
+{
+ "id": "it-oltrepo-pavese",
+ "name": {
+  "local": "Oltrepò Pavese"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0971",
+  "status": "registered",
+  "year_created": {
+   "value": 1970,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/26788",
+     "title": "Oltrepò Pavese: single document (in Italian)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC recognised by the decree of 6 August 1970, named in the EU file."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0971 — Oltrepò Pavese",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3785"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-oltrepo-pavese.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   9.17385,
+   44.96208
+  ],
+  "bbox": [
+   8.96961,
+   44.81419,
+   9.38932,
+   45.1101
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "barbera-nera",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "cortese",
+   "croatina",
+   "malvasia-bianca-di-candia",
+   "malvasia-di-candia-aromatica",
+   "moscato-di-scanzo",
+   "moscato-giallo",
+   "muscat-a-petits-grains-blancs",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "uva-rara",
+   "vespolina",
+   "welschriesling"
+  ],
+  "unresolved": [],
+  "note": "Rosso blends Barbera and Croatina, with some Uva Rara, Vespolina and Pinot Nero. Most other wines carry the name of their grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0971",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0971_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "barbera-nera": "Barbera",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "cortese": "Cortese",
+   "croatina": "Croatina",
+   "malvasia-bianca-di-candia": "Malvasia Bianca di Candia",
+   "malvasia-di-candia-aromatica": "Malvasia di Candia Aromatica",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-di-scanzo": "Moscato di Scanzo",
+   "moscato-giallo": "Moscato Giallo",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "sauvignon-blanc": "Sauvignon",
+   "uva-rara": "Uva Rara",
+   "vespolina": "Vespolina",
+   "riesling-weiss": "Riesling",
+   "welschriesling": "Riesling Italico"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "barbera-nera",
+   "croatina",
+   "pinot-noir",
+   "muscat-a-petits-grains-blancs"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/26788",
+   "title": "Oltrepò Pavese: single document (in Italian)",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  "named_as": {
+   "malvasia-bianca-di-candia": "Malvasia",
+   "moscato-di-scanzo": "Moscato",
+   "moscato-giallo": "Moscato"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini di cui all’art. 1 devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: 1) Rosso; 2) Rosso riserva; 3) Rosato; 4) Rosato frizzante: - Barbera: dal 25% al 65%; - Croatina: dal 25% al 65%; - Uva rara, Ughetta (Vespolina) e Pinot nero: fino a un massimo del 45%; - altri vitigni a bacca rossa, non aromatici, idonei alla coltivazione nella Regione Lombardia: congiuntamente o disgiuntamente, fino a un massimo del 15%. 5) Bianco: - Riesling e/o Riesling italico: minimo 60%; - Pinot nero o altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione nella Regione Lombardia, fino ad un massimo del 40% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. 6) Barbera; 7) Barbera frizzante; 8) Barbera riserva: - Barbera: dall’85% al 100%; - altri vitigni a bacca rossa, non aromatici, idonei alla coltivazione nella Regione Lombardia: congiuntamente o disgiuntamente, fino a un massimo del 15%. 9) Riesling; 10) Riesling frizzante; 11) Riesling spumante; 2 12) Riesling superiore; 13) Riesling riserva: - Riesling e/o Riesling italico: minimo 85%; - Pinot nero, Pinot grigio e Pinot bianco: congiuntamente o disgiuntamente, fino a un massimo del 15%; 14) Cortese; 15) Cortese frizzante; 16) Cortese spumante: - Cortese: minimo 85%; - Altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione nella Regione Lombardia: congiuntamente o disgiuntamente, fino a un massimo del 15%. 17) Moscato; 18) Moscato frizzante; 19) Moscato spumate; 20) Moscato passito; 21) Moscato liquoroso: - Moscato bianco: minimo 85%; - Malvasia di Candia aromatica: massimo 15%. 22) Malvasia; 23) Malvasia frizzante; 24) Malvasia spumante: - Malvasia di Candia aromatica: minimo 85%; - altri vitigni a bacca bianca, idonei alla coltivazione nella Regione Lombardia: fino a un massimo del 15%. 25) Pinot nero (vinificato in bianco); 26) Pinot nero (vinificato in bianco) frizzante; 27) Pinot nero (vinificato in bianco) spumate; 28) Pinot nero (vinificato in rosato); 29) Pinot nero (vinificato in rosato) frizzante; 30) Pinot nero (vinificato in rosato) spumate: - Pinot nero: minimo 85%; - Pinot grigio, Pinot bianco e Chardonnay: congiuntamente o disgiuntamente, fino a un massimo del 15%; 31) Chardonnay; 32) Chardonnay frizzante; 33) Chardonnay spumante: - Chardonnay: minimo 85%; - altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione nella Regione Lombardia: congiuntamente o disgiuntamente, fino a un massimo del 15%; 34) Sauvignon; 35) Sauvignon spumante: - Sauvignon: minimo 85%; - altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione nella Regione Lombardia: congiuntamente o disgiuntamente, fino a un massimo del 15%; 36) Cabernet sauvignon: - Cabernet sauvignon: minimo 85%; - altri vitigni a bacca rossa, non aromatici, idonei alla coltivazione nella Regione Lombardia: congiuntamente o disgiuntamente, fino a un massimo del 15%. 3",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Quality Aromatic Sparkling Wine",
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 87.5,
+   "max_yield_kg_ha": 12500.0,
+   "min_planting_density_vines_ha": 3200.0,
+   "irrigation": "allowed",
+   "ageing": [
+    {
+     "term": "Riserva (Rosso, Barbera, Riesling)",
+     "rule": "At least 24 months, counted from 1 November of the harvest year"
+    },
+    {
+     "term": "Alcohol",
+     "rule": "At least 11.5% for Rosso, and 12.5% for its Riserva"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/26788",
+    "title": "Oltrepò Pavese: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Rosso and Rosso Riserva are deep ruby, with orange glints in the Riserva. The nose is intense, and the taste full and full-bodied. Total alcohol is at least 11.5%, dry extract without sugar at least 20 g/L and total acidity at least 4.5 g/L.\n\nBarbera (also lightly sparkling or Riserva) and Cabernet Sauvignon are deep ruby, with garnet glints in the Riserva. The taste is full and full-bodied, and may be lightly tannic. The lightly sparkling wine has lively foam that fades. Total alcohol is at least 11%, dry extract without sugar at least 20 g/L and total acidity at least 4.5 g/L.\n\nThe text goes on to the rosés.",
+   "original": "Oltrepò Pavese Rosso, Rosso Riserva Breve descrizione testuale Vino di colore rosso rubino intenso, se riserva riflessi aranciati; profumo intenso; sapore pieno, di corpo. Titolo alcolometrico volumico totale minimo: 11,5% vol; Estratto non riduttore minimo: 20. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Oltrepò Pavese Barbera, Barbera frizzante, Barbera Riserva, Cabernet Sauvignon. Breve descrizione testuale Vino di colore rosso rubino intenso, se riserva riflessi granati; profumo caratteristico; sapore pieno, anche leggermente tannico, di corpo; se frizzante spuma vivace ed evanescente. Titolo alcolometrico volumico totale minimo: 11% vol; Estratto non riduttore minimo: 20 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Oltrepò Pavese Rosato, Rosato frizzante. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0971",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0971_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  },
+  "link": {
+   "text": "The Oltrepò is hilly, with dry winters, breezy summers and large swings in temperature. This makes it well suited to grapes and wine. Training, spacing and pruning follow tradition, and the yields give the wine particular complexity.\n\nThe area has always been a choice place for the vine. It has a tradition of still and lightly sparkling reds and whites, and of sparkling wine by the traditional and the tank method.",
+   "original": "Oltrepò Pavese L’Oltrepò è un territorio collinare, con clima asciutto d’inverno e ventilato in estate e grandi escursioni termiche: queste caratteristiche lo rendono una zona vocata alla produzione di uva e di vino. Le forme di allevamento, i sesti d’impianto e i sistemi di potatura sono quelli tradizionali. Le rese produttive danno al vino particolare complessità. Dal punto di vista analitico e organolettico il vino ha caratteristiche che permettono l’individuazione del legame con l’ambiente. L’Oltrepò è da sempre un territorio di elezione per la viticoltura, per la tradizione di produzione di vini tranquilli e mossi rossi e bianchi e per quella di produzione dello spumante metodo classico e charmat.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0971",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0971_sd0.txt. Summed up in English for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Oltrepò Pavese Malvasia: Malvasia",
+     "Oltrepò Pavese Moscato: Moscato",
+     "Oltrepò Pavese Moscato passito: Moscato",
+     "Oltrepò Pavese Moscato liquoroso: Moscato"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Barbera came to these hills from Piedmont in the early 1800s, and was long the most planted vine. The count of Rocca de’ Giorgi, Vistarino, planted the first Pinot Nero in the middle of the same century. Pinot Nero is now the leading grape, with about 3,000 hectares. The DOC came in 1970. The bottle-fermented sparkling wine has since got a name of its own.",
+  "key_dates": [
+   {
+    "year": 1970,
+    "event": "Oltrepò Pavese becomes a DOC (6 August)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/26788",
+    "title": "Oltrepò Pavese: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.pv.camcom.gov.it/files/ProdottiTipici/BUONO_A_SAPERSI_vini.pdf",
+    "title": "Good to know: the wines (in Italian)",
+    "publisher": "Pavia Chamber of Commerce",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.decanter.com/magazine/oltrepo-pavese-a-wine-lovers-guide-541064/",
+    "title": "Oltrepò Pavese: a wine lover’s guide",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
+ }
+}

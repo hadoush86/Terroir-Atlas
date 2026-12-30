@@ -1,0 +1,137 @@
+{
+ "id": "fr-auxey-duresses-premier-cru-les-duresses",
+ "name": {
+  "local": "Auxey-Duresses premier cru Les Duresses"
+ },
+ "country": "FR",
+ "parent": "fr-auxey-duresses",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Auxey-Duresses premier cru Les Duresses",
+  "status": "national_only",
+  "year_created": {
+   "value": 1937,
+   "note": "AOC Auxey-Duresses initially recognised by decree of 31 July 1937; first premier cru climat list recognised 1943 (cahier X); parcel and premier cru parcel areas approved 4–5 November 1981 (IV.2). Current cahier homologated by décret n° 2011-1776 of 5 December 2011 (JORF 7 December 2011). This was last checked on 28 December 2026, so a later amendment may exist."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Auxey-Duresses",
+  "national_tier": "Premier cru climat",
+  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-auxey-duresses-premier-cru-les-duresses.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.75581,
+   46.98946
+  ],
+  "bbox": [
+   4.75384,
+   46.98828,
+   4.75791,
+   46.99198
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "pinot-noir",
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris"
+  ],
+  "unresolved": [],
+  "note": "Still white or red (cahier III & V, no per-climat colour restriction): whites Chardonnay B and Pinot Blanc B (no roles stated); reds Pinot Noir N principal, Chardonnay B / Pinot Blanc B / Pinot Gris G accessories (mixed plantings only, ≤15% total per parcel).",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5441",
+    "title": "Cahier des charges de l’AOC « Auxey-Duresses » (décret n° 2011-1776 du 5 décembre 2011, JORF 7 décembre 2011, eAmbrosia attachment 5441)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11574",
+    "title": "Single document / fiche technique PDO-FR-A0647 Auxey-Duresses (eAmbrosia attachment 11574)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Les Duresses is one of 9 official premier cru climats of AOC Auxey-Duresses (cahier II). Cahier X notes Les Duresses straddles Auxey-Duresses and Monthélie territories while IV.1 lists Auxey-Duresses only; separate from Bas des Duresses. AOC Auxey-Duresses was recognised by decree of 31 July 1937 (first premier cru list 1943; parcel areas approved 4–5 November 1981), with the current cahier homologated by décret n° 2011-1776 of 5 December 2011 (JORF 7 December 2011). Still white or red.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "AOC Auxey-Duresses initially recognised (decree of 31 July 1937)"
+   },
+   {
+    "year": 1943,
+    "event": "First premier cru climat list recognised (cahier X)"
+   },
+   {
+    "year": 1981,
+    "event": "Parcel and premier cru parcel areas approved (4–5 November 1981)"
+   },
+   {
+    "year": 2011,
+    "event": "Cahier homologated (décret n° 2011-1776 of 5 December 2011, JORF 7 December 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5441",
+    "title": "Cahier des charges de l’AOC « Auxey-Duresses » (décret n° 2011-1776 du 5 décembre 2011, JORF 7 décembre 2011, eAmbrosia attachment 5441)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000024926335/2011-12-07",
+    "title": "Décret n° 2011-1776 du 5 décembre 2011 relatif à l’AOC « Auxey-Duresses » (JORF n° 0283 du 7 décembre 2011)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11574",
+    "title": "Single document / fiche technique PDO-FR-A0647 Auxey-Duresses (eAmbrosia attachment 11574)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Rawson"
+  ],
+  "label": "the department of Rawson"
+ },
+ "year": 2025,
+ "total_ha": 853,
+ "grapes": [
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 58.1,
+   "ha": 495,
+   "id": "cereza"
+  },
+  {
+   "name": "Pedro Gimenez",
+   "colour": "white",
+   "pct": 10.1,
+   "ha": 86,
+   "id": "pedro-gimenez"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 6.1,
+   "ha": 52,
+   "id": "syrah"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 5.4,
+   "ha": 46,
+   "id": "corbeau"
+  },
+  {
+   "name": "Sultanina",
+   "colour": "white",
+   "pct": 4.8,
+   "ha": 41,
+   "id": "sultanina"
+  },
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 2.3,
+   "ha": 19,
+   "id": "cot"
+  },
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 2.2,
+   "ha": 19,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 1.9,
+   "ha": 16,
+   "id": "cabernet-sauvignon"
+  }
+ ],
+ "other_pct": 9.1,
+ "colours": {
+  "pink": 58.8,
+  "white": 21.8,
+  "red": 19.3
+ },
+ "note": "Share of vineyard area by variety in the department of Rawson, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 35% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-rawson"
+}

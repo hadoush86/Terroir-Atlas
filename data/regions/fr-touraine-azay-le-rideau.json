@@ -1,0 +1,129 @@
+{
+ "id": "fr-touraine-azay-le-rideau",
+ "name": {
+  "local": "Touraine Azay-le-Rideau"
+ },
+ "country": "FR",
+ "parent": "fr-touraine",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Touraine Azay-le-Rideau",
+  "status": "national_only",
+  "year_created": {
+   "value": 1953,
+   "note": "Oldest Touraine DGC, recognised in 1953 alongside the Touraine name (cahier X); current Touraine cahier homologated by arrêté of 27 October 2026 (JORF 29 October 2026, BO Agri 5 November 2026)."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Touraine"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-touraine-azay-le-rideau.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   0.4064,
+   47.27999
+  ],
+  "bbox": [
+   0.33394,
+   47.22235,
+   0.55521,
+   47.32531
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chenin-blanc",
+   "grolleau-noir",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cot",
+   "gamay-noir"
+  ],
+  "unresolved": [],
+  "note": "Still white and rosé only (no red; cahier III & V): white Chenin B only; rosé Grolleau N principal (≥60% of encépagement, majority of blend) with accessory Cabernet Franc N, Cabernet Sauvignon N (together ≤10%), Côt N and Gamay N (direct-press).",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ce906fdf-2e1a-44e0-9165-4eeec5a3162b/telechargement",
+    "title": "Cahier des charges de l’AOC « Touraine » (arrêté du 27 octobre 2026, JORF 29 octobre 2026, BO Agri 5 novembre 2026)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055023602",
+    "title": "Arrêté du 27 octobre 2026 homologuant le cahier des charges de l’AOC « Touraine » (JORF 29 octobre 2026)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ],
+  "spec_names": {
+   "arbois-blanc": "Orbois"
+  }
+ },
+ "history": {
+  "text": "Touraine Azay-le-Rideau is one of 5 official geographic denominations (DGCs) of AOC Touraine (cahier II.2; separate AOC Touraine Noble Joué is not a Touraine DGC). Oldest Touraine DGC, recognised in 1953 alongside the Touraine name (cahier X); current Touraine cahier homologated by arrêté of 27 October 2026 (JORF 29 October 2026, BO Agri 5 November 2026).",
+  "key_dates": [
+   {
+    "year": 1939,
+    "event": "AOC Coteaux de Touraine recognised for still wines (decree of 24 December 1939; renamed Touraine 1953)"
+   },
+   {
+    "year": 1953,
+    "event": "Touraine Azay-le-Rideau DGC recognised (cahier X)"
+   },
+   {
+    "year": 2026,
+    "event": "Current Touraine cahier homologated (arrêté of 27 October 2026, JORF 29 October 2026, BO Agri 5 November 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ce906fdf-2e1a-44e0-9165-4eeec5a3162b/telechargement",
+    "title": "Cahier des charges de l’AOC « Touraine » (arrêté du 27 octobre 2026, JORF 29 octobre 2026, BO Agri 5 novembre 2026)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055023602",
+    "title": "Arrêté du 27 octobre 2026 homologuant le cahier des charges de l’AOC « Touraine » (JORF 29 octobre 2026)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

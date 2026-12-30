@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Iglesia"
+  ],
+  "label": "the department of Iglesia"
+ },
+ "year": 2025,
+ "total_ha": 5,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 42.8,
+   "ha": 2,
+   "id": "cot"
+  },
+  {
+   "name": "Torrontes Sanjuanino",
+   "colour": "white",
+   "pct": 37.8,
+   "ha": 2,
+   "id": "torrontes-sanjuanino"
+  },
+  {
+   "name": "Criolla Grande",
+   "colour": "pink",
+   "pct": 7.4,
+   "ha": 0,
+   "id": "criolla-grande-sanjuanina"
+  },
+  {
+   "name": "Moscatel De Alejandria",
+   "colour": "white",
+   "pct": 2.9,
+   "ha": 0,
+   "id": "muscat-of-alexandria"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 2.8,
+   "ha": 0,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Pedro Gimenez",
+   "colour": "white",
+   "pct": 2.5,
+   "ha": 0,
+   "id": "pedro-gimenez"
+  },
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 1.8,
+   "ha": 0,
+   "id": "cereza"
+  },
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 1.8,
+   "ha": 0,
+   "id": "torrontes-riojano"
+  }
+ ],
+ "other_pct": 0.2,
+ "colours": {
+  "red": 45.9,
+  "white": 44.9,
+  "pink": 9.2
+ },
+ "note": "Share of vineyard area by variety in the department of Iglesia, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 1% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-iglesia"
+}

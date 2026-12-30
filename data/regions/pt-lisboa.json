@@ -1,0 +1,433 @@
+{
+ "id": "pt-lisboa",
+ "name": {
+  "local": "Lisboa"
+ },
+ "country": "PT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-PT-A1535",
+  "status": "registered",
+  "year_created": {
+   "value": 2009,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://wineanorak.com/2022/12/30/the-lisboa-wine-region-portugal-a-mini-study-with-six-wines/",
+     "title": "The Lisboa wine region: a mini study with six wines",
+     "publisher": "The Wine Anorak",
+     "accessed": "2026-12-22",
+     "tier": "reliable"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lisboa_VR",
+     "title": "Lisboa VR",
+     "publisher": "Wikipedia (CC BY-SA 4.0)",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    },
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/22310",
+     "title": "Lisboa: official single document (in Portuguese)",
+     "publisher": "European Commission, eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The name changed from Estremadura to Lisboa in 2009. The EU register dates its protection from 8 August 2009."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-08"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-PT-A1535 — Lisboa",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 10923"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "primitivo",
+   "vital",
+   "viosinho",
+   "viognier",
+   "verdelho-branco",
+   "camarate-tinto",
+   "caladoc",
+   "cabinda",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "boal-espinho",
+   "boal-branco",
+   "bical",
+   "baga",
+   "arinto",
+   "tempranillo-tinto",
+   "antao-vaz",
+   "amostrinha",
+   "alvarinho",
+   "alvadurao",
+   "almafra",
+   "planta-fina",
+   "alicante-henri-bouschet",
+   "alfrocheiro",
+   "grand-noir",
+   "gewuerztraminer",
+   "galego-dourado",
+   "fernao-pires-rosado",
+   "fernao-pires",
+   "encruzado",
+   "jampal",
+   "jaen-tinto",
+   "carrega-tinto",
+   "garnacha-tinta",
+   "cinsaut",
+   "chenin-blanc",
+   "chardonnay-blanc",
+   "cercial",
+   "cerceal-branco",
+   "castelao",
+   "carignan-noir",
+   "parreira-matias",
+   "muscat-of-alexandria",
+   "moreto",
+   "monvedro",
+   "merlot-noir",
+   "marquinhas",
+   "malvasia-fina",
+   "malvasia-22968",
+   "loureiro-blanco",
+   "tannat",
+   "tamarez",
+   "syrah",
+   "siria",
+   "sercial",
+   "semillon",
+   "seara-nova",
+   "sauvignon-blanc",
+   "rufete",
+   "valbom",
+   "trincadeira",
+   "trincadeira-das-pratas",
+   "trincadeira-branca",
+   "touriga-nacional",
+   "touriga-franca",
+   "tinto-cao",
+   "tintinha",
+   "tinta-pomar",
+   "graciano",
+   "tinta-carvalha",
+   "parraleta",
+   "tinta-barroca",
+   "riesling-weiss",
+   "ratinho",
+   "rabo-de-ovelha",
+   "preto-martinho",
+   "preto-cardana",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "trousseau-noir",
+   "mollar-cano",
+   "palomino-fino",
+   "trebbiano-toscano",
+   "vinhao",
+   "ramisco"
+  ],
+  "unresolved": [
+   {
+    "name": "Molar",
+    "why": "not in VIVC"
+   }
+  ],
+  "note": "Every variety the rule book permits. The official document gives this whole list as its main grapes, so it does not show which ones matter most.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1535",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1535_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1535",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-PT-A1535_sd0.txt."
+   }
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-PT-A1535",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-PT-A1535_sd0.txt."
+  },
+  "spec_names": {
+   "primitivo": "Zinfandel",
+   "vital": "Vital",
+   "viosinho": "Viosinho",
+   "viognier": "Viognier",
+   "verdelho-branco": "Verdelho",
+   "camarate-tinto": "Camarate",
+   "caladoc": "Caladoc",
+   "cabinda": "Cabinda",
+   "cabernet-sauvignon": "Cabernet-Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "parraleta": "Bonvedro",
+   "boal-espinho": "Boal Espinho",
+   "boal-branco": "Boal Branco",
+   "bical": "Bical",
+   "trousseau-noir": "Bastardo",
+   "baga": "Baga",
+   "arinto": "Arinto",
+   "tempranillo-tinto": "Aragonez",
+   "antao-vaz": "Antao Vaz",
+   "amostrinha": "Amostrinha",
+   "alvarinho": "Alvarinho",
+   "alvadurao": "Alvadurao",
+   "almafra": "Almafra",
+   "planta-fina": "Alicante Branco",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alfrocheiro": "Alfrocheiro",
+   "grand-noir": "Grand Noir",
+   "gewuerztraminer": "Gewürztraminer",
+   "galego-dourado": "Galego Dourado",
+   "fernao-pires-rosado": "Fernao Pires Rosado R",
+   "fernao-pires": "Fernao Pires",
+   "encruzado": "Encruzado",
+   "jampal": "Jampal",
+   "jaen-tinto": "Jaen",
+   "garnacha-tinta": "Grenache",
+   "cinsaut": "Cinsaut",
+   "chenin-blanc": "Chenin",
+   "chardonnay-blanc": "Chardonnay",
+   "cercial": "Cercial",
+   "cerceal-branco": "Cerceal Branco",
+   "castelao": "Castelao",
+   "carignan-noir": "Carignan",
+   "parreira-matias": "Parreira Matias",
+   "mollar-cano": "Negra Mole",
+   "muscat-of-alexandria": "Moscatel Graudo",
+   "moreto": "Moreto",
+   "monvedro": "Monvedro",
+   "merlot-noir": "Merlot",
+   "marquinhas": "Marquinhas",
+   "palomino-fino": "Malvasia Rei",
+   "malvasia-fina": "Malvasia Fina",
+   "malvasia-22968": "Malvasia",
+   "loureiro-blanco": "Loureiro",
+   "tannat": "Tannat",
+   "tamarez": "Tamarez",
+   "syrah": "Syrah",
+   "siria": "Siria",
+   "sercial": "Sercial",
+   "semillon": "Sémillon",
+   "seara-nova": "Seara Nova",
+   "sauvignon-blanc": "Sauvignon",
+   "rufete": "Rufete",
+   "valbom": "Valbom",
+   "trincadeira": "Trincadeira",
+   "trincadeira-das-pratas": "Trincadeira das Pratas",
+   "trincadeira-branca": "Trincadeira Branca",
+   "touriga-nacional": "Touriga Nacional",
+   "touriga-franca": "Touriga Franca",
+   "tinto-cao": "Tinto Cao",
+   "tintinha": "Tintinha",
+   "tinta-pomar": "Tinta Pomar",
+   "graciano": "Tinta Miuda",
+   "tinta-carvalha": "Tinta Carvalha",
+   "tinta-barroca": "Tinta Barroca",
+   "riesling-weiss": "Riesling",
+   "ratinho": "Ratinho",
+   "ramisco": "Ramisco Tinto",
+   "rabo-de-ovelha": "Rabo de Ovelha",
+   "preto-martinho": "Preto Martinho",
+   "preto-cardana": "Preto Cardana",
+   "pinot-noir": "Pinot Noir",
+   "pinot-gris": "Pinot Gris",
+   "pinot-blanc": "Pinot Blanc",
+   "verdot-petit": "Petit Verdot",
+   "trebbiano-toscano": "Talia",
+   "vinhao": "Sousao"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/pt/pt-lisboa.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -9.16695,
+   39.23414
+  ],
+  "bbox": [
+   -9.52069,
+   38.67508,
+   -8.85057,
+   39.74142
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (PT171 Grande Lisboa, PT16B Oeste). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-PT-A1535",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-PT-A1535_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2010, 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "The wines are light and balanced, sometimes a little firm when young.\n\nWhites are lemon yellow, fruity and scented. Reds are full, with a strong scent and good alcohol, and they improve with age. Wines and sparkling wines have at least 11% alcohol.\n\n“Vinho leve” is a local light wine, with 10% alcohol at most. It is fruity or floral, and sharp and fresh in taste.\n\nLiqueur wine is stronger and has 15 to 22% alcohol.",
+   "original": "Vinhos, vinho espumante e vinho licoroso com IG Lisboa Descrição textual sucinta Os vinhos e vinhos espumantes apresentam um título alcoométrico volúmico adquirido mínimo de 11% vol. O Vinho IG Lisboa com a designação vinho leve deve possuir um Título Alcoométrico volúmico adquirido máximo de 10%vol. O vinho licoroso com IG Lisboa possui título alcoométrico adquirido compreendido entre 15% vol. e 22% vol.; título alcoométrico volúmico total não inferior a 17,5% vol. Os vinhos apresentam uma cor aberta, são ligeiros e equilibardos, mas com alguma adstringência que se esbate com o envelhecimento. Os brancos são de cor amarelo citrino, frutados, aromáticos e com alguma persistência. Os vinhos tintos apresentam cor vermelha, violácea ou granada, são aromáticos, encorpados com sabor vinoso e força alcoólica acentuada e adquirem qualidade com o envelhecimento Características analíticas gerais Título alcoométrico total máximo (em % vol): Título alcoométrico adquirido mínimo (em % vol): Acidez total mínima: Acidez volátil máxima (em miliequivalentes por litro): Dióxido de enxofre total máximo (em miligramas por litro):",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-PT-A1535",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-PT-A1535_sd0.txt. Translated for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The region is a long strip beside the Atlantic, crossed by small streams. The hills of Candeeiros, Montejunto and Sintra rise behind it.\n\nIt has rocks of every age. Limestone is common on the slopes. There are also sandstone, clay, sand near the sea, river soils and some basalt.\n\nDamp winds blow in from the west, while summers are dry. So many kinds of hill, soil and grape give many kinds of wine.",
+   "original": "Vinho, vinho espumante e vinho licoroso IG Lisboa As vinhas destinadas à produção dos vinhos brancos, tintos e rosados, vinho licoroso e vinho espumante IG Lisboa devem estar, ou ser instaladas, em solos que se enquadrem num dos seguintes tipos: Solos calcários pardos ou vermelhos de margas e arenitos finos ou calcários duros interestratificados; Solos calcários pardos ou vermelhos de calcários friáveis ou margas; Solos litólicos não húmicos vermelhos ou pardos de arenitos finos e grosseiros interestratificados; Solos mediterrâneos pardos de arenitos finos, argilas ou argilitos; Solos mediterrâneos vermelhos de arenitos finos, argilas, argilitos, calcários duros ou dolomias; Podzóis com surraipa e sem surraipa de areias ou arenitos; Regossolos psamíticos de areias; Aluviossolos modernos; Solos salinos de aluviões; Barros castanho-avermelhados de basaltos. A região da IG Lisboa apresenta uma complexidade acentuada. No aspeto geológico, tem representação de todas as idades. Na apreciação climática pode-se considerar na transição entre a zona dos ventos húmidos e permanentes de oeste e Verões secos. As terras de aluvião contrastam com as encostas onde abunda o calcário secundário e as várzeas opõem-se aos maciços montanhosos da fronteira oriental. Possui uma faixa costeira (Oceano Atlântico), com bacias hidrográficas de pequenos cursos de água formados na encosta do sistema montanhoso (Serra dos Candeeiros, Montejunto, Sintra). O Vinho Regional Lisboa Leve é característico desta região, o qual apresenta um baixo teor alcoólico, com aroma frutado e/ou floral e sabor acídulo denotando uma frescura harmoniosa. Em termos globais, os vinhos brancos, tintos e rosados, vinho licoroso e vinho espumante com Indicação Geográfica Lisboa são vinhos agradáveis que apresentam elevado requinte ao nível da cor, aroma e sabor, ostentando toda a riqueza originária da região A indicação geográfica Lisboa contempla duas sub-regiões: Estremadura e Alta-Estremadura. A diversidade do relevo, dos solos e até do clima, bem como das castas e a vontade do homem, permitem que uma diversidade de vinhos (tintos, brancos, rosados, espumantes, licorosos, leve) que possibilitam uma larga gama de escolha, por forma, a que em qualquer refeição ou momento haja sempre o vinho adequado. A cultura da vinha a partir do século XII desenvolveu-se consideravelmente devendo-se este facto à ação de diversas Ordens Religiosas, com particular destaque para Alcobaça, onde os seguidores de S. Bernardo se instalaram no mosteiro mandado erigir pela Ordem de Cister. …",
+   "lang": "pt",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-PT-A1535",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-PT-A1535_sd0.txt. Translated for this atlas from the official Portuguese text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Diagalves",
+     "Grossa",
+     "Molar",
+     "Talia",
+     "Sousao",
+     "Tinta Lisboa"
+    ],
+    "why": "Named in the official list, but each fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vinho leve",
+     "Vinho espumante",
+     "Vinho licoroso"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Vines spread here from the 12th century, thanks above all to the Cistercian monks of Alcobaça. Soldiers under the Duke of Wellington came to know the white wine of Bucelas, and in Britain it was later sold as “Lisbon Hock”. In the 1860s the vine pest phylloxera arrived in Portugal, but it could not live in the deep sand of Colares, by the sea, so old vines survived there. For many years the wide region was called Estremadura. In 2009 it became Lisboa.",
+  "key_dates": [
+   {
+    "year": 2009,
+    "event": "Estremadura becomes Lisboa"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/22310",
+    "title": "Lisboa: official single document (in Portuguese)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://winesofportugal.com/en/discover/wine-regions/lisboa/",
+    "title": "Lisboa",
+    "publisher": "Wines of Portugal (ViniPortugal)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/travel/article/paid-content-guide-to-lisboa-wine-region",
+    "title": "A guide to the Lisboa wine region (paid content)",
+    "publisher": "National Geographic, for the Lisboa wine region",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lisboa_VR",
+    "title": "Lisboa VR",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine",
+   "Liqueur Wine",
+   "Quality Sparkling Wine"
+  ],
+  "rules": {
+   "note": "This is a wide regional name (PGI), so the rules are loose. The document shown gives no planting density."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/22310",
+    "title": "Lisboa: official single document (in Portuguese)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

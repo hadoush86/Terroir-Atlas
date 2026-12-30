@@ -1,0 +1,264 @@
+{
+ "id": "it-taurasi",
+ "name": {
+  "local": "Taurasi"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0237",
+  "status": "registered",
+  "year_created": {
+   "value": 1970,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/26840",
+     "title": "Taurasi: single document (in Italian)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC by the decree of March 1970, and DOCG by the decree of 11 March 1993. Both are named in the EU file."
+  },
+  "governing_body": "Consorzio di Tutela dei Vini d’Irpinia",
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0237 — Taurasi",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5004"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-taurasi.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   14.95271,
+   40.99707
+  ],
+  "bbox": [
+   14.85556,
+   40.87665,
+   15.08405,
+   41.11806
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aglianico"
+  ],
+  "unresolved": [],
+  "note": "At least 85% Aglianico. Up to 15% may come from other red grapes without a strong scent that are allowed in the province of Avellino, which are not listed here.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0237",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0237_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "aglianico"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0237",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0237_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica La Denominazione di Origine Controllata e Garantita “Taurasi” è riservata ai vini rossi ottenuti da uve di vitigni costituiti dal vitigno Aglianico. Possono concorrere altri vitigni a bacca rossa, non aromatici, idonei alla coltivazione per la provincia di Avellino, fino a un massimo del 15%.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000.0,
+   "irrigation": "allowed",
+   "ageing": [
+    {
+     "term": "Taurasi",
+     "rule": "At least 3 years, 1 of them in wood"
+    },
+    {
+     "term": "Riserva",
+     "rule": "At least 4 years, 18 months of them in wood"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 70 hl per hectare"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/26840",
+    "title": "Taurasi: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Taurasi is an intense ruby red. It turns garnet, and takes on orange glints with age.\n\nThe scent is typical, pleasant and can be strong. The taste is dry, full and balanced, and the finish lasts.\n\nRiserva has the same character and is aged for at least four years.",
+   "original": "\"Taurasi\" rosso e Rosso riserva Breve descrizione testuale “Taurasi” rosso colore: rubino intenso, tendente al granato fino ad acquistare riflessi arancioni con l’invecchiamento; odore: caratteristico, etereo, gradevole più o meno intenso; sapore: asciutto, pieno, armonico, equilibrato, con retrogusto persistente; “Taurasi” rosso riserva colore: rubino intenso, tendente al granato fino ad acquistare riflessi arancioni con l’invecchiamento; odore: caratteristico, etereo, gradevole più o meno intenso; sapore: asciutto, pieno, armonico, equilibrato, con retrogusto persistente; titolo alcolometrico volumico minimo totale: 12,00% vol i rosso e 12,50 % vol rosso riserva. estratto non riduttore minimo: 22 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,0 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0237",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0237_sd0.txt. Translated for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Taurasi comes from 17 villages in the province of Avellino, inland from Naples. This is the hill country called Irpinia.\n\nThe Aglianico vineyards stand between 400 and 700 metres high. Most face south-east to south-west, so they get wind and plenty of light.\n\nThe wine must also be made and aged in the province. The document says that land, climate and grape give wines that differ from place to place.",
+   "original": "Taurasi Taurasi è la millenaria fonte vivente dell’intimo connubio socio-economico instauratosi fin dall’antichità tra la terra, il vino e l’uomo in Irpinia. Frutto di una miscela perfetta d’ingredienti unici e irripetibili, la terra, il clima e le uve dei rigogliosi vigneti di Aglianico situati tra i 400 ed i 700 metri slm, l’alta qualità delle produzioni di Taurasi e la loro diversificazione, secondo i terroir di origine dei singoli vini. L’orografia collinare l’esposizione prevalente dei vigneti orientati ad Sud-Est/Sud-Ovest localizzati in zone vocate alla coltivazione della vite, concorrono a determinare un ambiente adeguatamente ventilato, luminoso, favorevole alla viticoltura.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0237",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0237_sd0.txt. Translated for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Vines and wine have belonged to Irpinia, the hill country around Avellino, since ancient times. The Mastroberardino cellar dates from 1878. For much of the 20th century it was the only one that sent Taurasi abroad. Taurasi became a DOC in 1970 and a DOCG in 1993.",
+  "key_dates": [
+   {
+    "year": 1878,
+    "event": "The Mastroberardino cellar is founded"
+   },
+   {
+    "year": 1970,
+    "event": "Taurasi becomes a DOC"
+   },
+   {
+    "year": 1993,
+    "event": "Taurasi becomes a DOCG"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/26840",
+    "title": "Taurasi: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.decanter.com/premium/taurasi-a-buyers-guide-495246/",
+    "title": "Taurasi: a buyer’s guide",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.decanter.com/wine/campania/whats-holding-taurasi-back/",
+    "title": "What’s holding Taurasi back?",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
+ }
+}

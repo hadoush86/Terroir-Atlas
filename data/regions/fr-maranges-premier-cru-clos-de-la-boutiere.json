@@ -1,0 +1,134 @@
+{
+ "id": "fr-maranges-premier-cru-clos-de-la-boutiere",
+ "name": {
+  "local": "Maranges premier cru Clos de la Boutière"
+ },
+ "country": "FR",
+ "parent": "fr-maranges",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Maranges premier cru Clos de la Boutière",
+  "status": "national_only",
+  "year_created": {
+   "value": 1989,
+   "note": "AOC Maranges initially recognised by decree of 23 May 1989 (cahier I; three communes held AOC in 1937, premier cru list recognised 1943, parcel area approved 2–3 June 1988, premier cru parcel area 14–15 September 1988). Current cahier homologated by décret n° 2011-1703 of 30 November 2011 (JORF 2 December 2011). This was last checked on 28 December 2026, so a later amendment may exist."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Maranges",
+  "national_tier": "Premier cru climat",
+  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-maranges-premier-cru-clos-de-la-boutiere.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.67116,
+   46.90688
+  ],
+  "bbox": [
+   4.67043,
+   46.90512,
+   4.67183,
+   46.90877
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "pinot-noir",
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris"
+  ],
+  "unresolved": [],
+  "note": "Still white or red (cahier III & V, no per-climat colour restriction): whites Chardonnay B only (no Pinot Blanc in whites); reds Pinot Noir N principal, Chardonnay B / Pinot Blanc B / Pinot Gris G accessories (mixed plantings only, ≤15% total per parcel).",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6015",
+    "title": "Cahier des charges de l’AOC « Maranges » (décret n° 2011-1703 du 30 novembre 2011, JORF 2 décembre 2011, eAmbrosia attachment 6015)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ad444512-1fcb-4224-9e1f-3dc537bd5b88",
+    "title": "BO Agri 5/9 décembre 2011 — Cahier des charges de l’AOC « Maranges » (décret n° 2011-1703)",
+    "publisher": "Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Clos de la Boutière is one of 7 official premier cru climats of AOC Maranges (cahier II). AOC Maranges was recognised by decree of 23 May 1989 uniting three communes that held AOC in 1937 (premier cru list recognised 1943; premier cru parcel area approved 14–15 September 1988), with the current cahier homologated by décret n° 2011-1703 of 30 November 2011 (JORF 2 December 2011). Still white or red.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Three Maranges communes initially held AOC recognition (cahier X)"
+   },
+   {
+    "year": 1943,
+    "event": "Premier cru climat list recognised (cahier X)"
+   },
+   {
+    "year": 1988,
+    "event": "Parcel area (2–3 June) and premier cru parcel area (14–15 September) approved"
+   },
+   {
+    "year": 1989,
+    "event": "AOC Maranges recognised by decree of 23 May 1989"
+   },
+   {
+    "year": 2011,
+    "event": "Cahier homologated (décret n° 2011-1703 of 30 November 2011, JORF 2 December 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6015",
+    "title": "Cahier des charges de l’AOC « Maranges » (décret n° 2011-1703 du 30 novembre 2011, JORF 2 décembre 2011, eAmbrosia attachment 6015)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ad444512-1fcb-4224-9e1f-3dc537bd5b88",
+    "title": "BO Agri 5/9 décembre 2011 — Cahier des charges de l’AOC « Maranges » (décret n° 2011-1703)",
+    "publisher": "Ministère de l’Agriculture (BO Agri)",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

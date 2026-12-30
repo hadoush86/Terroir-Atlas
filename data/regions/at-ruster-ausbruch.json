@@ -1,0 +1,126 @@
+{
+ "id": "at-ruster-ausbruch",
+ "name": {
+  "local": "Ruster Ausbruch"
+ },
+ "country": "AT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-AT-02769",
+  "status": "registered",
+  "year_created": {
+   "value": 2020,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011292",
+     "title": "DAC-Verordnung „Ruster Ausbruch“ (BGBl. II Nr. 431/2020; Gesetzesnummer 20011292)",
+     "publisher": "Rechtsinformationssystem des Bundes (RIS), Austria",
+     "accessed": "2026-12-27",
+     "tier": "official"
+    }
+   ],
+   "note": "Ruster Ausbruch DAC established by Federal Ordinance BGBl. II Nr. 431/2020 (in force 8 October 2020); EU PDO-AT-02769 registered 30 April 2024"
+  },
+  "governing_body": null,
+  "eu_protection_date": "2024-04-30",
+  "national_tier": "DAC",
+  "tier_note": "Districtus Austriae Controllatus: the area's regionally typical quality wine, with its own grapes and rules set by the DAC-Verordnung „Ruster Ausbruch“ (in force on 12 Dec 2026). Wines that do not meet it are sold under the wider region's name.",
+  "national_tier_source": {
+   "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011292",
+   "title": "DAC-Verordnung „Ruster Ausbruch“, consolidated text (Gesetzesnummer 20011292)",
+   "publisher": "Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt; official legal text, free of copyright under § 7 UrhG",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-AT-02769 — Ruster Ausbruch",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 19841"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "hierarchy",
+   "boundary",
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   16.66667,
+   47.8
+  ],
+  "bbox": [
+   16.60667,
+   47.74,
+   16.72667,
+   47.86
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rust,_Burgenland",
+    "title": "Rust, Burgenland",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at Rust. Position approximate, no defined boundary in the data."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "The EU register (eAmbrosia) holds no single document or product specification file for this name, and the national copy of the rules could not be reached from here."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Ruster Ausbruch DAC is a single-town botrytis sweet-wine appellation restricted exclusively to the Free City of Rust (Freistadt Rust) on the western shore of Lake Neusiedl in Burgenland, where autumn lake mist fosters noble rot on east-facing crystalline-slate and limestone slopes. Codified as a DAC in October 2020, it requires selective hand-harvesting of botrytised white Qualitätswein berries at a minimum 30° KMW must weight, vinified and bottled in Rust.",
+  "key_dates": [
+   {
+    "year": 2020,
+    "event": "Ruster Ausbruch DAC established by Federal Ordinance BGBl. II Nr. 431/2020 (in force 8 October 2020)"
+   },
+   {
+    "year": 2024,
+    "event": "Registered as an EU Protected Designation of Origin (PDO-AT-02769, 30 April 2024)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011292",
+    "title": "DAC-Verordnung „Ruster Ausbruch“ (BGBl. II Nr. 431/2020; Gesetzesnummer 20011292)",
+    "publisher": "Rechtsinformationssystem des Bundes (RIS), Austria",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "Ruster Ausbruch (PDO-AT-02769, EU eAmbrosia register)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-27",
+    "tier": "official"
+   }
+  ]
+ }
+}

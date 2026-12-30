@@ -1,0 +1,274 @@
+{
+ "id": "it-orvieto",
+ "name": {
+  "local": "Orvieto"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0846",
+  "status": "registered",
+  "year_created": {
+   "value": 1971,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/23372",
+     "title": "Orvieto: single document (in Italian)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://italianwinecentral.com/denomination/orvieto-doc/",
+     "title": "Orvieto DOC",
+     "publisher": "Italian Wine Central",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ],
+   "note": "DOC recognised by the decree of 7 August 1971, named in the EU file."
+  },
+  "governing_body": "Consorzio Vini di Orvieto",
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0846 — Orvieto",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5484"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-orvieto.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.15672,
+   42.73693
+  ],
+  "bbox": [
+   11.89191,
+   42.53096,
+   12.41112,
+   42.94307
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "grechetto-bianco",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "At least 60% Trebbiano Toscano, called Procanico here, and Grechetto together. Up to 40% may come from other white grapes allowed in Umbria or the province of Viterbo, which are not listed here.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0846",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0846_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "grechetto-bianco": "Grechetto",
+   "trebbiano-toscano": "Trebbiano Toscano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "trebbiano-toscano",
+   "grechetto-bianco"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/23372",
+   "title": "Orvieto: single document (in Italian)",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  "named_as": {
+   "grechetto-bianco": "Grechetto"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata «Orvieto» devono essere ottenuti dalle uve provenienti dai vigneti composti, nell’ambito aziendale, dai vitigni seguenti, nella proporzione indicata a fianco di ciascuno di essi: Trebbiano Toscano (Procanico) e Grechetto minimo 60%. Possono concorrere altri vitigni di colore analogo idonei alla coltivazione per la Regione Umbria e per la Provincia di Viterbo fino a massimo 40%, iscritti nel registro nazionale delle varietà di vite per uve da vino.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 77.0,
+   "max_yield_kg_ha": 11000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed",
+   "ageing": [
+    {
+     "term": "Release",
+     "rule": "Superiore is sold after 1 March of the year after the harvest"
+    },
+    {
+     "term": "Late harvest",
+     "rule": "Picked from 1 October"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 11,000 kg of grapes per hectare; Superiore 8,000, late harvest 7,000, noble rot 5,000"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/23372",
+    "title": "Orvieto: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Orvieto and Orvieto Superiore are straw yellow. The scent is pleasant and delicate, with some fruit. The taste runs from dry, with a slight bitter finish, to sweet. Acidity is moderate.\n\nVendemmia Tardiva, a late harvest wine, is scented and sweet.\n\nMuffa Nobile comes from grapes touched by noble rot. It is golden, turning amber with age, scented, elegant and sweet.",
+   "original": "DOC \"Orvieto\" Vino bianco, anche Superiore, Muffa Nobile e Vendemmia Tardiva Breve descrizione testuale Colore: giallo paglierino più o meno intenso per vino e vino con menzione Superiore, fino al dorato e tendente all’ambra con l’invecchiamento per la Muffa Nobile. Odore: gradevole e delicato, profumato ed elengante per Muffa nobile e Vendemmia tardiva. Sapore: da secco con leggero retrogusto amarognolo a dolce per vino e vino con menzione Superiore, dolce per Vendemmia tardiva e Muffa Nobile. Dalle uve dei due vitigni predominanti la base ampelografica si ottengono vini di colore giallo paglierino con delicati aromi fruttati e di moderata acidità, sufficientemente alcolici. Tit. alc. vol. tot. min.: da 11,50% vol Estratto:da 14 g/l del vino 20 g/l della muffa nobile e vendemmia tardiva Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0846",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0846_sd0.txt. Translated for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The area is hilly. It lies in the south-west of Umbria, and runs over into the north of Lazio. The Classico part lies around the Rupe, the great rock on which the town of Orvieto stands.\n\nThat rock is tufa, soft and volcanic. The Etruscans seem to have understood how well it suits the making and keeping of wine.\n\nThe dry style leads today. Medium-dry, medium-sweet and sweet wines carry on the old tradition, and some come from very ripe grapes with noble rot.",
+   "original": "DOC \"Orvieto\" Vino bianco, anche Superiore, Muffa Nobile e Vendemmia Tardiva La zona è situata in ambiente collinare a sud ovest dell’Umbria, fino all’alto Lazio; l’area “Orvieto Classico” rappresenta la zona intorno alla Rupe. Si ritiene che la civiltà etrusca abbia intuito che la particolare costituzione del masso tufaceo era favorevole alla lavorazione ed alla conservazione del vino. Predomina la versione secca, ma continua la tradizione della produzione di vino abboccato, amabile e dolce; si elaborano anche vini da uve sovra mature attaccate da Botrytis cinerea che conferisce caratteri unici di concentrazione ed eleganza. Le tecniche di coltivazione, e l’alta professionalità degli operatori, ha contributo ad accrescere l’immagine dei vini di Orvieto nel mondo.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0846",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0846_sd0.txt. Translated for this atlas from the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "The Etruscans probably saw that the soft volcanic rock under Orvieto was good for making and keeping wine, and dug cellars into it. For centuries the famous wine was golden and sweet. The poet Gabriele D’Annunzio called it the sun of Italy in a bottle. Today most Orvieto is dry. The DOC came in 1971, and Superiore joined it in 1997.",
+  "key_dates": [
+   {
+    "year": 1971,
+    "event": "Orvieto becomes a DOC (7 August)"
+   },
+   {
+    "year": 1997,
+    "event": "Superiore joins the rules"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/23372",
+    "title": "Orvieto: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Orvieto_DOC",
+    "title": "Orvieto DOC",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.gamberorosso.it/vino/vino-dorvieto-dalle-grotte-degli-etruschi-alle-tavole-del-mondo/",
+    "title": "The wine of Orvieto: from Etruscan caves to the tables of the world (in Italian)",
+    "publisher": "Gambero Rosso",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
+ }
+}

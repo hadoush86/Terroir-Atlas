@@ -1,0 +1,341 @@
+{
+ "id": "fr-saint-estephe",
+ "name": {
+  "local": "Saint-Estèphe"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0178",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+     "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "The protected name was created by decree in 1936."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges set by an order of 27 April 2026",
+   "year": 2026,
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+     "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "Published in the official bulletin of the French Ministry of Agriculture; checked on 24 December 2026."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0178 — Saint-Estèphe",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1723"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-saint-estephe.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.77666,
+   45.24806
+  ],
+  "bbox": [
+   -0.81601,
+   45.22499,
+   -0.75149,
+   45.27543
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "cot",
+   "merlot-noir",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "Cabernet Sauvignon leads most blends, and Merlot suits the limestone in the west of the village. The rule book describes this; it is not a rule.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "verdot-petit": "Petit Verdot"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+   "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+   "publisher": "French Ministry of Agriculture, Bulletin officiel",
+   "accessed": "2026-12-24",
+   "tier": "official"
+  },
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "accessory": [],
+    "other": [
+     {
+      "name": "Cabernet Sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     },
+     {
+      "name": "Cabernet Franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Petit Verdot",
+      "id": "verdot-petit"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Carmenère",
+      "id": "carmenere"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [],
+  "roles_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+   "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+   "publisher": "French Ministry of Agriculture, Bulletin officiel",
+   "accessed": "2026-12-24",
+   "tier": "official"
+  },
+  "roles_version": "27 April 2026",
+  "principal": [
+   "cabernet-sauvignon",
+   "merlot-noir"
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 63.0,
+   "min_planting_density_vines_ha": 7000.0,
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 57.0,
+     "ceiling_hl_ha": 63.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+    "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
+    "tier": "official",
+    "note": "Version of 27 April 2026."
+   },
+   "min_alcohol_pct": 11.0,
+   "must_weight": [
+    {
+     "term": "Merlot: minimum grape sugar",
+     "value": 189,
+     "unit": "g/L sugar"
+    },
+    {
+     "term": "Other varieties: minimum grape sugar",
+     "value": 180,
+     "unit": "g/L sugar"
+    }
+   ],
+   "ageing": [
+    {
+     "term": "Red",
+     "rule": "Aged at least until 1 June of the year after the harvest, bottled from that day at the earliest, and sold from 1 September"
+    }
+   ],
+   "note": "Red wine only. At least 7,000 vines per hectare. The usual limit is 57 hl per hectare, and never more than 63 hl. Watering the vines may be authorised. If the must is enriched, total alcohol is at most 13.5%.",
+   "irrigation": "allowed",
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+    "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  },
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+    "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Saint-Estèphe covers still red wines. Natural alcohol is at least 11%, and total alcohol at most 13.5% if the must is enriched. Every lot sold holds at most 0.30 g/L of malic acid and 2 g/L of sugar (glucose and fructose).\n\nIn wine sold in bulk, volatile acidity is at most 13.26 milliequivalents per litre until 31 July of the year after the harvest, and at most 16.33 after that. Limits for total acidity and total sulphur dioxide are those of EU law.\n\nThe colour is an intense red. Most wines are blends led by Cabernet Sauvignon, which gives them a sturdy frame and ample tannins. They are full-bodied and powerful, and need several years to become round, fruity and fine.",
+   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles rouges. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 % et ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13, 5 %. Tout lot de vin commercialisé présente une teneur en acide malique inférieure ou égale à 0,30 gramme par litre. Tout lot de vin commercialisé présente une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale à 2 grammes par litre. Tout lot de vin commercialisé en vrac présente une teneur en acidité volatile inférieure ou égale à 13, 26 milliéquivalents par litre, soit 0,79 gramme par litre exprimé en acide acétique (0,65 gramme par litre exprimé en H SO ) jusqu’au 31 2 4 juillet de l’année qui suit celle de la récolte, et inférieure ou égale à 16,33 milliéquivalents par litre, soit 0,98 gramme par litre exprimé en acide acétique (0,80 gramme par litre exprimé en H SO ) après cette date. 2 4 Les teneurs en acidité totale et en anhydride sulfureux total sont celles fixées par la règlementation communautaire. Caractéristiques organoleptiques Les vins sont de couleur rouge intense. Ils sont le plus souvent issus d’assemblages où le cépage cabernet-sauvignon N est majoritaire. Ce cépage confère aux vins une charpente robuste avec une structure tannique ample. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+     "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "Figures in the English that changed were put right from this version. The French shown is from the older EU document below."
+    },
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0178",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0178_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true,
+   "original_older": true
+  },
+  "link": {
+   "text": "The area is the commune of Saint-Estèphe, on the left bank of the Gironde, halfway between Bordeaux and the Pointe de Grave. It is the most northerly of the Médoc's village appellations and the second largest. A marsh divides it from Saint-Seurin-de-Cadourne to the north, and the Lafite marsh closes it to the south.\n\nGravel terraces run alongside the estuary at 4 to 40 m. They are about ten metres thick on average and lie on marl and limestone, which show in the west of the commune. Wind-blown sand from the Landes covers everything at the edge of the forest in the west. Recent river mud, called “palus”, lines the estuary.\n\nStreams known as “jalles” and “esteys” have cut the gravel into separate rises. Soils on the rises are sand and gravel or clay and gravel. In the west, sand and gravel or thin limestone soils partly cover the hard limestone. Place names such as “Cos” and “Pez” recall the rises and the gravel.\n\nVines take up most of the commune, on the high ground, with a dense web of small roads and hamlets between them.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique de l’appellation d’origine contrôlée « Saint-Estèphe » se situe sur la rive gauche de la Gironde dans la presqu’île du Médoc à mi-chemin entre Bordeaux et la Pointe de Grave. Cette zone géographique s’inscrit dans la géologie particulière de la presqu’île du Médoc viticole qui correspond à l’extension de terrasses graveleuses disposées parallèlement à l’estuaire de la Gironde, à des altitudes variant de 4 mètres à 40 mètres. Ces terrasses d’âge quaternaire et d’une épaisseur de l’ordre d’une dizaine de mètres en moyenne, reposent sur les marnes et calcaires de l’éocène et de l’oligocène qui affleurent notamment dans la partie occidentale de la commune de Saint-Estèphe. Le « Sable des Landes » (sable éolien du Quaternaire) recouvre toutes ces formations à l’ouest, en limite de forêt. En bordure de l’estuaire, les alluvions récentes appelées localement « palus » complètent la diversité des formations rencontrées. Les « jalles » et les « esteys », ruisseaux qui drainent l’ensemble des sols vers la Gironde, ont disséqué ces milieux pour individualiser les croupes de graves et coïncident avec plusieurs limites communales. Ainsi, la zone géographique de l’appellation d’origine contrôlée « Saint-Estèphe » correspond au territoire de la commune de Saint-Estèphe. Le territoire de cette commune est séparé de la commune de Saint-Seurin-de-Cadourne, au nord, par le marais drainé par « l’Estey de la Calupeyre » et au sud, par le marais de Lafite, drainé par la « Jalle du Breuil ». Sur les croupes de graves, les sols sont à dominante sablo-graveleuse ou argilo-graveleuse. Dans la partie occidentale, le socle de calcaire dur est recouvert irrégulièrement par des sols sablo-graveleux et des sols de rendzines superficielles. La richesse sédimentaire locale est, en partie, à l’origine de la diversité des paysages et des différents coloris de sols. La toponymie locale renvoie à la fois à la topographie en croupes et à la nature des sols graveleux avec des noms comme « Cos » ou « Pez ». L’appellation d’origine contrôlée « Saint-Estèphe » est la plus septentrionale des appellations d’origine contrôlées « communales » de la région du Médoc et la seconde par sa superficie. Le vignoble occupe l’essentiel du territoire communal sur les hauteurs des croupes et structure ainsi les paysages. Il est parcouru par un dense réseau de routes secondaires qui desservent plusieurs hameaux. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+     "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "Figures in the English that changed were put right from this version. The French shown is from the older EU document below."
+    },
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0178",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0178_sd0.txt. Summed up in English for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true,
+   "original_older": true
+  }
+ },
+ "gaps": {
+  "items": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "In the 13th century the lord of Calon ran the church district, and the village became known for its “good vines”. In the 17th and 18th centuries the tithe of Saint-Estèphe was the largest in the Médoc. Merchants of Bordeaux aged and sold the wines. The great estates and their houses date from the 19th century. Five were classed in 1855. The name became protected in 1936.",
+  "key_dates": [
+   {
+    "year": 1855,
+    "event": "Five estates are classed"
+   },
+   {
+    "year": 1936,
+    "event": "The AOC is created"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+    "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.bordeaux.com/en/designations/medoc/saint-estephe/",
+    "title": "Saint-Estèphe",
+    "publisher": "Conseil Interprofessionnel du Vin de Bordeaux (bordeaux.com)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
+ }
+}

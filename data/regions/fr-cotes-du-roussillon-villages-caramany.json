@@ -1,0 +1,124 @@
+{
+ "id": "fr-cotes-du-roussillon-villages-caramany",
+ "name": {
+  "local": "Côtes du Roussillon Villages Caramany"
+ },
+ "country": "FR",
+ "parent": "fr-cotes-du-roussillon-villages",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Côtes du Roussillon Villages Caramany",
+  "status": "national_only",
+  "year_created": {
+   "value": null,
+   "note": "AOC Côtes du Roussillon Villages initially recognised by decree of 28 March 1977 (cahier I); cahier X.1b notes Caramany held DGC status at the 1977 recognition and records parcel-area approval in 1995 (IV.1b/IV.2b; current cahier homologated by arrêté of 26 November 2025, JORF 3 December 2025)."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Côtes du Roussillon Villages"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-cotes-du-roussillon-villages-caramany.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   2.61077,
+   42.74395
+  ],
+  "bbox": [
+   2.5442,
+   42.70277,
+   2.66042,
+   42.75952
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "carignan-noir",
+   "garnacha-tinta",
+   "syrah",
+   "garnacha-peluda"
+  ],
+  "unresolved": [],
+  "note": "Still dry red only (cahier III, V.1–V.2, IX.1a): principals Carignan N, Grenache N and Syrah N (≥80% of holding; Syrah N ≥40%; largest principal ≤70%, Carignan N ≤60%), accessory Lledoner Pelut N (≤20% in blend); Mourvèdre N is excluded from Caramany. At least 2 varieties in holding and blend (largest ≤80% in blend); small non-vinifying growers (<1.50 ha, ≥50% principals) exempt from holding proportions.",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0987fc2a-14be-4f0a-9bc7-b08cc3abf745/telechargement",
+    "title": "Cahier des charges de l’AOC « Côtes du Roussillon Villages » (arrêté du 26 novembre 2025, JORF 3 décembre 2025, BO Agri 11 décembre 2025, AGRT2526031A)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000052983292",
+    "title": "Arrêté du 26 novembre 2025 homologuant le cahier des charges de l’AOC « Côtes du Roussillon Villages » (JORF n°0283, 3 décembre 2025)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Caramany is one of 5 official geographic denominations (DGCs) of AOC Côtes du Roussillon Villages (cahier II; this atlas has pages for 4 of the 5, not for Latour-de-France). Cahier X.3 places Caramany in the northern Agly/Verdouble sector on gneiss soils whose coolness favours Syrah aromatic finesse. Caramany held DGC status at the 1977 recognition (parcel approval 1995). Parent AOC Côtes du Roussillon Villages was initially recognised by decree of 28 March 1977 (cahier homologated by arrêté of 26 November 2025, JORF 3 December 2025, BO Agri 11 December 2025).",
+  "key_dates": [
+   {
+    "year": 1977,
+    "event": "AOC Côtes du Roussillon Villages initially recognised (decree of 28 March 1977)"
+   },
+   {
+    "year": 1995,
+    "event": "Caramany parcel-area approval (cahier IV.1b/IV.2b)"
+   },
+   {
+    "year": 2025,
+    "event": "Current cahier homologated (arrêté of 26 November 2025, JORF 3 December 2025)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0987fc2a-14be-4f0a-9bc7-b08cc3abf745/telechargement",
+    "title": "Cahier des charges de l’AOC « Côtes du Roussillon Villages » (arrêté du 26 novembre 2025, JORF 3 décembre 2025, BO Agri 11 décembre 2025, AGRT2526031A)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000052983292",
+    "title": "Arrêté du 26 novembre 2025 homologuant le cahier des charges de l’AOC « Côtes du Roussillon Villages » (JORF n°0283, 3 décembre 2025)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

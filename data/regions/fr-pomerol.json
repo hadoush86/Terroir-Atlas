@@ -1,0 +1,234 @@
+{
+ "id": "fr-pomerol",
+ "name": {
+  "local": "Pomerol"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0273",
+  "status": "registered",
+  "year_created": {
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3329",
+     "title": "Cahier des charges: Pomerol",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC recognised by the decree of 8 December 1936."
+  },
+  "governing_body": "Conseil Interprofessionnel du Vin de Bordeaux (CIVB)",
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1613 of 22 November 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3329",
+     "title": "Cahier des charges (PDO-FR-A0273, eAmbrosia attachment 3329)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0273 — Pomerol",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 1963"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-pomerol.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.19671,
+   44.93034
+  ],
+  "bbox": [
+   -0.23954,
+   44.90806,
+   -0.17208,
+   44.95102
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cot",
+   "merlot-noir",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cot": "Cot",
+   "merlot-noir": "Merlot",
+   "verdot-petit": "Petit Verdot"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-FR-A0273",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0273_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 60.0,
+   "min_planting_density_vines_ha": 5500.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 49.0,
+     "ceiling_hl_ha": 60.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3329",
+    "title": "Cahier des charges (PDO-FR-A0273, eAmbrosia attachment 3329)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 22 November 2011; later amendments may change these figures."
+   }
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Pomerol is a still, dry red wine.\n\nAnalysis: natural alcohol at least 11% vol; total alcohol after enrichment at most 13.5% vol. Wine sold in bulk or bottled holds at most 0.30 g/L of malic acid and at most 2 g/L of fermentable sugar (glucose and fructose). In wine sold in bulk, volatile acidity, expressed as acetic acid, is at most 0.79 g/L until 31 July of the year after the harvest and at most 0.97 g/L after that; total sulphur dioxide is at most 140 mg/L.",
+   "original": "Caractéristiques analytiques Les vins sont des vins rouges tranquilles secs. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 % et ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. Tout lot de vin commercialisé (en vrac ou conditionné) présente une teneur en acide malique inférieure ou égale à 0,30 gramme par litre. Tout lot de vin commercialisé (en vrac ou conditionné) présente une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 2 grammes par litre. Tout lot de vin commercialisé en vrac présente une teneur en acidité volatile inférieure ou égale à 13,26 milliéquivalents par litre, soit 0,79 gramme par litre exprimé en acide acétique (0,65 gramme par litre exprimé en H SO ) jusqu’au 31 2 4 juillet de l’année qui suit celle de la récolte, et inférieure ou égale à 16,30 milliéquivalents par litre, soit 0,97 gramme par litre exprimé en acide acétique (0,80 gramme par litre exprimé en H SO ) après cette date. 2 4 Tout lot de vin commercialisé en vrac présente une teneur en anhydride sulfureux total inférieure ou égale à 140 milligrammes par litre. Les teneurs en acidité totale sont celles fixées par la règlementation communautaire. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0273",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0273_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The area takes in the commune of Pomerol and the northern part of Libourne, in the north-east of the Gironde. It borders Saint-Émilion to the south-east, and the Barbanne stream separates it from Lalande-de-Pomerol to the north.\n\nThe land is rather flat and slopes gently towards the valley of the Isle, where that river meets the Dordogne. The Isle once wore away the older limestone completely, then left layers of gravel and sand from the Massif Central, in terraces running north to south. The high terrace, at 30 to 40 m, has reddened sand, grit and pebbles over clays rich in smectite. The middle terraces, at 20 to 25 m, hold sand, grit and pebbles in sandy clay. The slopes below carry sandy-clay and gravelly material washed down from above.\n\nThe climate is temperate and oceanic, with small swings in temperature, evened out further by the two rivers. Being in the north-east of the Gironde adds a continental touch: warmer summers and autumns, which help the grapes ripen.\n\nThe landscape is plain and even, covered in vines on gentle ground, dotted with châteaux and humbler houses of white limestone, under the spire of the village church.\n\nTwo Roman roads crossed the plateau. That period marks the start of wine drinking in Gaul and the planting of vines.",
+   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien : La zone géographique de l’appellation d’origine contrôlée « Pomerol » comprend les territoires de la commune de Pomerol et de la partie nord de celle de Libourne, au nord-est du département de la Gironde. Cette zone géographique jouxte celles de « Saint-Emilion » au sud-est et de « Lalande de Pomerol » au nord, dont elle est séparée par le ruisseau de La Barbanne. Le relief relativement plat de l’appellation, s’inclinant peu à peu vers la vallée de l’Isle au confluent avec la Dordogne, est le résultat de la destruction totale des formations tertiaires carbonatées par la rivière l’Isle, dont le cours se situe aujourd’hui plus à l’Ouest. Ont suivi le dépôt de différentes nappes alluviales au cours du Quaternaire. Ces matériaux détritiques, en provenance du Massif Central, ont formé des terrasses d’orientation nord-sud parallèles au cours de l’Isle. D’est en ouest, entre 30 et 40 mètres d’altitude, la haute terrasse du Günz est composée de sables, graviers et galets rubéfiés reposant, à des profondeurs variables, sur les formations argileuses tertiaires riches en smectites, puis entre 20 et 25 mètres, s’étagent les moyennes terrasses du Riss, de sables, graviers et galets dans une matrice sablo-argileuse. Sur les versants et bas de versants, s’épandent les formations colluviales sablo-argileuses et graveleuses sur sables, graviers et galets, puis sur argiles sableuses. Le climat, comme l’ensemble de la Gironde, en bordure de l’Océan Atlantique, est océanique tempéré, avec des écarts de températures modérés favorisant la culture de la vigne. La situation de la zone géographique au confluent des cours de l’Isle et de la Dordogne explique aussi la régulation des températures. Sa situation au nord-est de la Gironde lui confère des nuances continentales perceptibles par des températures plus élevées en été et en automne, favorisant la maturation des raisins. Le paysage de l’appellation « Pomerol » est caractérisé par une grande homogénéité territoriale, très sobre, entièrement couvert de vignobles au relief doux, parsemé d’élégants châteaux viticoles ou de plus humbles demeures de calcaire blanc et dominé par la flèche de l’église de son bourg. b) – Description des facteurs humains contribuant au lien : Le plateau de Pomerol était traversé par deux voies antiques à l’époque romaine. Cette époque marque les débuts de la consommation de vin en Gaule et de l’implantation de la vigne. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0273",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0273_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "history": {
+  "text": "Two Roman roads crossed the plateau, but the vineyard really grew from the 12th century, when the Knights Hospitaller of Saint John set up a house here. Its hospice was a stop for pilgrims to Santiago de Compostela. The Hundred Years’ War destroyed the vines. In the middle of the 18th century growers renewed the vineyard: a report of 7 May 1761 shows a Libourne merchant replacing white grapes with Malbec, Cabernet Franc and Merlot. After phylloxera, at the end of the 19th century, Merlot became dominant. Merchants from the Corrèze and the Libourne–Paris railway then carried the wines to northern France and Belgium.",
+  "key_dates": [
+   {
+    "year": 1761,
+    "event": "Report describes a vineyard replanted with red grapes"
+   },
+   {
+    "year": 1900,
+    "event": "Growers form the Syndicat Viticole et Agricole"
+   },
+   {
+    "year": 1928,
+    "event": "Court ruling of 29 December sets the limits of the name"
+   },
+   {
+    "year": 1936,
+    "event": "AOC Pomerol"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3329",
+    "title": "Cahier des charges: Pomerol",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

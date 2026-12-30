@@ -1,0 +1,130 @@
+{
+ "id": "fr-chablis-premier-cru-vaugiraut",
+ "name": {
+  "local": "Chablis premier cru Vaugiraut"
+ },
+ "country": "FR",
+ "parent": "fr-chablis",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Chablis premier cru Vaugiraut",
+  "status": "national_only",
+  "year_created": {
+   "value": 1938,
+   "note": "AOC Chablis initially recognised by decree of 13 January 1938; premier cru parcel area approved 31 January 1978 (cahier IV.2). Current cahier homologated by arrêté of 10 September 2025 (JORF 12 September 2025; EU amendment PDO-FR-A0736-AM02, 6 November 2025)."
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Chablis",
+  "national_tier": "Premier cru climat",
+  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-chablis-premier-cru-vaugiraut.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   3.81017,
+   47.79377
+  ],
+  "bbox": [
+   3.80695,
+   47.79212,
+   3.81242,
+   47.79541
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc"
+  ],
+  "unresolved": [],
+  "note": "Still dry white only (cahier III, V & IX.1a): Chardonnay B exclusively (100%, no accessory varieties). Finished wine ≤3 g/l fermentable sugar (or ≤4 g/l if total acidity ≥55.10 meq/l).",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-567c3bd8-0c51-425b-a397-05e3b4b23cf0/telechargement",
+    "title": "Cahier des charges de l’AOC « Chablis » (arrêté du 10 septembre 2025, JORF 12 septembre 2025, BO Agri 18 septembre 2025)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052235330",
+    "title": "Arrêté du 10 septembre 2025 homologuant le cahier des charges de l’AOC « Chablis » (JORF 12 septembre 2025)",
+    "publisher": "Légifrance / Ministère de l’Agriculture",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Vaugiraut is one of 40 official premier cru climats in 17 principal-name groups under AOC Chablis (cahier II; 25 of 40 currently have individual pages in this atlas). Subordinate climat in the « Vosgros » group (II.4): wines may be labelled « Vaugiraut » or with the principal name « Vosgros ». AOC Chablis was recognised by decree of 13 January 1938 (premier cru parcel area approved 31 January 1978), and the current cahier was homologated by arrêté of 10 September 2025 (JORF 12 September 2025; EU AM02 6 November 2025). Still dry white only, 100% Chardonnay.",
+  "key_dates": [
+   {
+    "year": 1938,
+    "event": "AOC Chablis initially recognised (decree of 13 January 1938)"
+   },
+   {
+    "year": 1978,
+    "event": "Chablis and premier cru parcel areas approved (31 January 1978)"
+   },
+   {
+    "year": 2025,
+    "event": "Current cahier homologated (arrêté of 10 September 2025; EU AM02 6 November 2025)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-567c3bd8-0c51-425b-a397-05e3b4b23cf0/telechargement",
+    "title": "Cahier des charges de l’AOC « Chablis » (arrêté du 10 septembre 2025, JORF 12 septembre 2025, BO Agri 18 septembre 2025)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052235330",
+    "title": "Arrêté du 10 septembre 2025 homologuant le cahier des charges de l’AOC « Chablis » (JORF 12 septembre 2025)",
+    "publisher": "Légifrance / Ministère de l’Agriculture",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/eli/C/2026/744/oj/eng",
+    "title": "EU standard amendment communication, ‘Chablis’ PDO-FR-A0736-AM02 (6 November 2025, C/2026/744)",
+    "publisher": "European Commission, EUR-Lex / eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

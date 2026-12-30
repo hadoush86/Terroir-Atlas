@@ -1,0 +1,79 @@
+{
+ "id": "eg-beni-hasan",
+ "name": {
+  "local": "بني حسن",
+  "en": "Beni Hasan (Nile valley)"
+ },
+ "country": "EG",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "No legal appellation system (wine-growing area named in secondary sources)",
+  "level": "Wine-growing area",
+  "eu_type": null,
+  "status": "unregulated",
+  "status_note": "Egypt has no wine appellation law. Vineyard area as named in secondary sources. Koroum of the Nile grows its grapes by the Nile in central Egypt, near Beni Hasan.",
+  "governing_body": null
+ },
+ "identity_sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Egyptian_wine",
+   "title": "Egyptian wine",
+   "publisher": "Wikipedia",
+   "accessed": "2026-12-12",
+   "tier": "secondary"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "grapes",
+   "all content groups"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   30.85334,
+   27.90218
+  ],
+  "bbox": [
+   30.74019,
+   27.80218,
+   30.96649,
+   28.00218
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Egyptian_wine",
+    "title": "Egyptian wine",
+    "publisher": "Wikipedia",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.geonames.org/359243",
+    "title": "Banī Ḩasan ash Shurūq (coordinates)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-24",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at Beni Hasan, the village beside the ancient tombs of that name (coordinates from GeoNames: Banī Ḩasan ash Shurūq). No defined boundary exists."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "No official wine rules apply to this area, so there is no grape list."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "id": "ca-similkameen-valley",
+ "name": {
+  "local": "Similkameen Valley"
+ },
+ "country": "CA",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "As protected in the UK GI register",
+  "level": "PGI",
+  "eu_type": null,
+  "register_id": "UK similkameen-valley",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The national creation date is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "status_note": "UK registration 2021-04-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.gov.uk/protected-food-drink-names/similkameen-valley",
+   "title": "UK GI register: Similkameen Valley",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "hierarchy",
+   "boundary",
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -119.82944,
+   49.2025
+  ],
+  "bbox": [
+   -119.94944,
+   49.0825,
+   -119.70944,
+   49.3225
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Keremeos",
+    "title": "Keremeos",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at Keremeos, in the Similkameen valley. Position approximate, no defined boundary in the data."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "This name is listed here from the UK register of protected names, which records the name only, without grape rules."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "An interior river valley immediately southwest of the Okanagan in southern British Columbia, Similkameen Valley is a protected British Columbia Geographical Indication (BC VQA) with 768 acres planted across more than 20 grape varieties.",
+  "key_dates": [
+   {
+    "year": 2021,
+    "event": "Similkameen Valley PGI registered in the UK GI register (1 April)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://winebc.com/wine-regions/similkameen-valley/",
+    "title": "Similkameen Valley Wine Region",
+    "publisher": "Wine Growers British Columbia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the Wine Growers British Columbia regional profile.\n\nA wind-swept interior valley of stone, gravel and silty loam soils deposited by glacial activity and rushing rivers, where marked diurnal temperature swings support both bold reds and crisp, aromatic whites across 768 planted acres.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://winebc.com/wine-regions/similkameen-valley/",
+     "title": "Similkameen Valley Wine Region",
+     "publisher": "Wine Growers British Columbia",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ }
+}

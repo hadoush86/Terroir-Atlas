@@ -1,0 +1,141 @@
+{
+ "id": "fr-saint-chinian-roquebrun",
+ "name": {
+  "local": "Saint-Chinian Roquebrun"
+ },
+ "country": "FR",
+ "parent": "fr-saint-chinian",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique complémentaire (DGC)",
+  "eu_type": null,
+  "register_id": "INAO denom Saint-Chinian Roquebrun",
+  "status": "national_only",
+  "year_created": {
+   "value": 2005,
+   "unit": "year",
+   "note": "DGC Roquebrun recognised on 2 February 2005 (cahier X; parcel area approved 11–12 February 2004). Parent AOC Saint-Chinian recognised by decree of 5 May 1982 (VDQS 1951); current cahier arrêté of 9 December 2024 (JORF 11 December 2024, BO Agri 19 December 2024).",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-7814466a-acd3-408c-b277-b5f50c54e624/telechargement",
+     "title": "Cahier des charges de l’AOC « Saint-Chinian » (arrêté du 9 décembre 2024, JORF 11 décembre 2024, BO Agri 19 décembre 2024)",
+     "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+     "accessed": "2026-12-28",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050764002",
+     "title": "Arrêté du 9 décembre 2024 homologuant le cahier des charges de l’AOC « Saint-Chinian » (JORF 11 décembre 2024)",
+     "publisher": "Légifrance / Journal officiel",
+     "accessed": "2026-12-28",
+     "tier": "official"
+    }
+   ]
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Saint-Chinian"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-saint-chinian-roquebrun.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   3.0162,
+   43.49496
+  ],
+  "bbox": [
+   2.9633,
+   43.476,
+   3.12295,
+   43.55696
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "garnacha-tinta",
+   "syrah",
+   "carignan-noir",
+   "monastrell"
+  ],
+  "unresolved": [],
+  "note": "Still dry red only (cahier III, V & IX): principals Grenache N and Syrah N; accessories Carignan N and Mourvèdre N. Planting: Grenache + Mourvèdre + Syrah ≥70%, Syrah ≥25%, Grenache ≥20%, Mourvèdre ≤30%. Blend: ≥2 principal varieties, principals majority. Non-vinifying growers ≤1.50 ha exempt from proportion rules.",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-7814466a-acd3-408c-b277-b5f50c54e624/telechargement",
+    "title": "Cahier des charges de l’AOC « Saint-Chinian » (arrêté du 9 décembre 2024, JORF 11 décembre 2024, BO Agri 19 décembre 2024)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050764002",
+    "title": "Arrêté du 9 décembre 2024 homologuant le cahier des charges de l’AOC « Saint-Chinian » (JORF 11 décembre 2024)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Roquebrun is one of 2 official geographic denominations (DGCs) of AOC Saint-Chinian (cahier II). Both DGCs sit on the schist sector and were recognised on 2 February 2005 (each has its own grape, proportion and vine-age rules). Parent AOC Saint-Chinian was recognised on 5 May 1982 (VDQS 1951; current cahier arrêté 9 December 2024, JORF 11 December 2024).",
+  "key_dates": [
+   {
+    "year": 1982,
+    "event": "AOC Saint-Chinian recognised (decree of 5 May 1982)"
+   },
+   {
+    "year": 2005,
+    "event": "DGC Roquebrun recognised (2 February 2005, cahier X)"
+   },
+   {
+    "year": 2024,
+    "event": "Current cahier homologated (arrêté of 9 December 2024, JORF 11 December 2024)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-7814466a-acd3-408c-b277-b5f50c54e624/telechargement",
+    "title": "Cahier des charges de l’AOC « Saint-Chinian » (arrêté du 9 décembre 2024, JORF 11 décembre 2024, BO Agri 19 décembre 2024)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050764002",
+    "title": "Arrêté du 9 décembre 2024 homologuant le cahier des charges de l’AOC « Saint-Chinian » (JORF 11 décembre 2024)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,0 +1,240 @@
+{
+ "id": "at-weinviertel",
+ "name": {
+  "local": "Weinviertel"
+ },
+ "country": "AT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-AT-A0206",
+  "status": "registered",
+  "year_created": {
+   "value": 2002,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.austrianwine.com/our-wine/winegrowing-regions/niederoesterreich-lower-austria/weinviertel",
+     "title": "Weinviertel (wine-growing region)",
+     "publisher": "Österreich Wein Marketing (Austrian Wine Marketing Board)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006693",
+     "title": "DAC-Verordnung „Weinviertel“, consolidated text (in German)",
+     "publisher": "Rechtsinformationssystem des Bundes (RIS), Republic of Austria",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Weinviertel DAC became Austria’s first DAC from the 2002 vintage (released in 2003); the current consolidated decree is BGBl. II Nr. 58/2010 (amended 2020). The EU register dates Weinviertel’s protection from 15 November 1996."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DAC",
+  "tier_note": "Districtus Austriae Controllatus: the area's regionally typical quality wine, with its own grapes and rules set by the DAC Verordnung „Weinviertel“ (in force on 12 Dec 2026). Wines that do not meet it are sold under the wider region's name.",
+  "national_tier_source": {
+   "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006693",
+   "title": "DAC Verordnung „Weinviertel“, consolidated text (Gesetzesnummer 20006693)",
+   "publisher": "Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt; official legal text, free of copyright under § 7 UrhG",
+   "accessed": "2026-12-12",
+   "tier": "official"
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-AT-A0206 — Weinviertel",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3861"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "hierarchy",
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/at/at-weinviertel.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   16.33353,
+   48.50714
+  ],
+  "bbox": [
+   15.4238,
+   48.11555,
+   16.97744,
+   48.89825
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "veltliner-gruen"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-AT-A0206",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-AT-A0206_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "veltliner-gruen": "Grüner Veltliner"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "veltliner-gruen"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-AT-A0206",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-AT-A0206_sd0.txt."
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 10000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Weinviertel may be used only for wines of Grüner Veltliner with a clearly fruity, spicy and peppery character.\n\nThe grape juice must reach at least 15° on the Klosterneuburg must scale, which equals 9.5% alcohol. The label must state 12% or 12.5% alcohol. In exceptional years, if the regional committee so decides, it may state 13%. Acidity is at least 4 g/L.",
+   "original": "Analysemerkmale: Der Saft der Trauben muss ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. Der vorhandene Alkoholgehalt ist mit 12,0%vol. oder 12,5%vol am Etikett anzugeben (in Ausnahmejahren und mit Beschluss des regionalen Komitees mit 13%vol.). Der Mindestsäuregehalt beträgt 4 g/l. Weitere Analysenmerkmale können der Produktspezifikation entnommen werden Organoleptische Eigenschaften: Die Ursprungsbezeichung Weinviertel darf nur für Weine der Sorte Grüner Veltliner mit ausgeprägt fruchtiger, würziger (pfeffriger) Sortencharakteristik verwendet werden. Weitere organoleptische Eigenschaften finden sich in der Produktspezifikation.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-AT-A0206",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0206_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true
+  },
+  "link": {
+   "text": "The wine is light yellow to green-yellow, with the typical scent of the grape. It tastes fruity, spicy and peppery. It must show no wood, no noble rot and no heavy alcohol.\n\nThe ground falls into five parts. The Bohemian Massif forms the step up to the Waldviertel, with granite, gneiss and slate. The Molasse zone covers the west, with loose clay, silt, sand, gravel and some limestone. The Waschberg zone runs from the Waschberg near Stockerau past the Leiser Berge, Staatz and Falkenstein to southern Moravia. The Flysch zone, two ridges of sandstone and marl around the Korneuburg basin, is the eastern end of the Alps. The east belongs to the Vienna Basin.\n\nThe climate counts as Pannonian. Loess soils and strong differences between day and night temperatures give the typical aromas of Grüner Veltliner. Weinviertel has always been Austria's most important area for this grape.",
+   "original": "Angaben zum geografischen Gebiet Die geologischen Verhältnisse im Weinviertel können in 5 unterschiedliche Bereiche gegliedert werden: Die „Böhmische Masse“ tritt im Weinviertel als grenzzeichnende Höhenstufe zum Waldviertel auf. Das „Urgestein“ (Granite, Gneise, Schiefer) erkennt man an der unterschiedlichen Verwitterungsfreudigkeit der verschiedenen Gesteinsarten. Die „Molassezone“ erstreckt sich über das westliche Weinviertel. Sie ist vorwiegend aus lockeren Sedimentgesteinen wie Tone, Schluffe, Sand, Kiese und tw. auch Kalke aufgebaut. Sie wurde in der Erdneuzeit gebildet und basiert auf Ablagerungen des Alpenkörpers im Süden und der Böhmischen Masse im Norden und Westen. Die „Waschbergzone“ erstreckt sich vom Waschberg bei Stockerau über die Leiser Berge, Staatz, Falkenstein bis nach Südmähren. Sie wurde vor 17 Mio. Jahren zwischen die Molassezone und das Wiener Becken geschoben, wobei sogenannte „Durchspießungsklippen“ entstanden wie z.B. der völlig isoliert aufragende Kalkkegel der Staatzer Klippe. Die „Flyschzone“ sind zwei Höhenzüge, welche das Korneuburger Becken umrahmen. Sind die östlichsten Ausläufer der Alpen. Flysch bezeichnet Gesteine, die zum Rutschen neigen: Angehäufte lockere Sedimente glitten durch tektonische Bewegungen in die Meerestiefe, gröbere Sande lagerten sich zu unterst, feinere Tone zu oberst ab. Es verfestigten sich mit der Zeit zu Sandstein und Tonmergel. Das östliche Weinviertel wird zum „Wiener Becken“ gerechnet. Eigenständiger Ablagerungsraum verschiedener Gesteine entstanden durch Dehnungen und Zerrungen des Untergrundes am Übergang der Alpen zu den Karpaten. Stellenweise sind Brüche erkennbar (Steinberg bei Zistersdorf), entlang derer sich der Untergrund absenkte. Das Weinviertel kann dem „pannonischen Klima“ zugerechnet werden. Es ist thermisch kontinental und hygrisch eher ozeanisch geprägt. Angaben zum Erzeugnis: Der Wein weist folgende typische Eigenart auf: -Farbe: hellgelb, grüngelb; -Geruch: typisches Sortenbukett; -Geschmack: fruchtig, würzig, pfeffrig; kein Holzton; nicht einseitig alkohollastig; keine Botrytisnote. Kausaler Zusammenhang: Das Weinviertel ist seit jeher das wichtigste österreichische Anbaugebiet für die Sorte Grüner Veltliner. Vor allem die Lössböden in Verbindung mit den durch das Klima bedingten starken Temperaturunterschiede zwischen Tag und Nacht bilden die Basis für die typische Aromatik des Grünen Veltliners. Die „pfeffrige“ Geschmacksnote des Grünen Veltliner findet sich vorwiegend im Anbaugebiet Weinviertel. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-AT-A0206",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0206_sd0.txt. Summed up in English for this atlas from the official German text; the original is shown alongside."
+    }
+   ],
+   "summary": true,
+   "cut_short": true
+  }
+ },
+ "gaps": {
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Austria’s oldest preserved grape pips were unearthed in the Weinviertel, and extensive historic cellar lanes and underground town cellars (such as those beneath Retz) testify to centuries of wine trade. Phylloxera reached the Weinviertel in 1882 at Langenzersdorf and Stammersdorf before vineyards were replanted on grafted rootstocks. With the 2002 vintage (released in 2003), Weinviertel DAC for peppery Grüner Veltliner became Austria’s very first Districtus Austriae Controllatus (DAC), joined by Reserve from the 2009 vintage and Große Reserve from 2020.",
+  "key_dates": [
+   {
+    "year": 1882,
+    "event": "Phylloxera first recorded in the Weinviertel"
+   },
+   {
+    "year": 2002,
+    "event": "Weinviertel DAC becomes Austria’s first DAC (from the 2002 vintage, released 2003)"
+   },
+   {
+    "year": 2009,
+    "event": "Weinviertel DAC Reserve category introduced"
+   },
+   {
+    "year": 2020,
+    "event": "Weinviertel DAC Große Reserve category added"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.austrianwine.com/our-wine/winegrowing-regions/niederoesterreich-lower-austria/weinviertel",
+    "title": "Weinviertel (wine-growing region)",
+    "publisher": "Österreich Wein Marketing (Austrian Wine Marketing Board)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.weinvierteldac.at/wein-im-weinviertel/schauplatz-weinviertel/geschichte-des-weinbaus/",
+    "title": "Entwicklung des Weinbaus im Weinviertel (in German)",
+    "publisher": "Regionales Weinkomitee Weinviertel (Weinviertel DAC)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006693",
+    "title": "DAC-Verordnung „Weinviertel“, consolidated text (in German)",
+    "publisher": "Rechtsinformationssystem des Bundes (RIS), Republic of Austria",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ }
+}

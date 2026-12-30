@@ -1,0 +1,156 @@
+{
+ "id": "nz-waitaki-valley-north-otago",
+ "name": {
+  "local": "Waitaki Valley North Otago",
+  "en": "Waitaki Valley North Otago",
+  "alt": [
+   "Waitaki Valley"
+  ]
+ },
+ "country": "NZ",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "NZ Geographical Indications (Wine and Spirits) Registration Act 2006",
+  "level": "Registered GI",
+  "eu_type": null,
+  "register_id": "IPONZ IP 1019",
+  "status": "registered",
+  "year_created": {
+   "value": 2018,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+     "title": "New Zealand Geographical Indications Register (export)",
+     "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+     "accessed": "2026-12-10",
+     "tier": "official"
+    }
+   ],
+   "note": "Year of registration under the 2006 Act"
+  },
+  "governing_body": "IPONZ (register); NZ Winegrowers (industry body)"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+   "title": "New Zealand Geographical Indications Register (export)",
+   "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+   "accessed": "2026-12-10",
+   "tier": "official"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/nz/nz-waitaki-valley-north-otago.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   170.43709,
+   -44.73288
+  ],
+  "bbox": [
+   169.86267,
+   -45.00599,
+   170.69816,
+   -44.45976
+  ],
+  "sources": [
+   {
+    "url": "https://www.iponz.govt.nz/assets/GIRegister/1875/Waitaki-Valley-North-Otago-GI-boundary.zip",
+    "title": "IPONZ GI boundary data, Waitaki Valley North Otago / Waitaki Valley (IP 1019)",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "A New Zealand geographical indication certifies only where the grapes were grown; it sets no grape list."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Stretching along the Waitaki River (known in Māori as Te Waitaki o Aoraki) between the Southern Alps and the Pacific Ocean on the border of South Canterbury and North Otago, this marginal cool-climate valley gained recognition for pure, finely structured Pinot Noir and aromatics. It was registered as a New Zealand Geographical Indication in 2018.",
+  "key_dates": [
+   {
+    "year": 2018,
+    "event": "Waitaki Valley North Otago is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.nzwine.com/en/regions/waitakivalley/",
+    "title": "Waitaki Valley wine region",
+    "publisher": "New Zealand Winegrowers",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+    "title": "Geographical Indications Register",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the New Zealand Winegrowers regional guide.\n\nFlanked by the cool South Pacific Ocean to the east and the Southern Alps to the west, tucked inside the mountains’ rain shadow. The very dry, cool climate reduces disease pressure over a long growing season, though spring and autumn frost remain constant risks.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.nzwine.com/en/regions/waitakivalley/",
+     "title": "Waitaki Valley wine region",
+     "publisher": "New Zealand Winegrowers",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Waitaki Valley North Otago” on the label",
+     "rule": "At least 85% of the wine must come from the area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The geographical indication fixes the boundary and label rules, not a grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.nzwine.com/media/gjcpxwb5/new-zealand-wine-textbook.pdf",
+    "title": "New Zealand Wine: a comprehensive guide to the regions and varieties",
+    "publisher": "New Zealand Winegrowers",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

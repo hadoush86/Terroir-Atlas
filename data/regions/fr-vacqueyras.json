@@ -1,0 +1,499 @@
+{
+ "id": "fr-vacqueyras",
+ "name": {
+  "local": "Vacqueyras"
+ },
+ "country": "FR",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "AOC/AOP",
+  "eu_type": "PDO",
+  "register_id": "PDO-FR-A0151",
+  "status": "registered",
+  "year_created": {
+   "value": 1990,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2922",
+     "title": "Cahier des charges: Vacqueyras, 2011 (in French)",
+     "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The protected name was created in August 1990. The rule book gives both 9 and 15 August as the date of the decree."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges homologated by decree n° 2011-1548 of 14 novembre 2011",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2922",
+     "title": "Cahier des charges (PDO-FR-A0151, eAmbrosia attachment 2922)",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-11",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-FR-A0151 — Vacqueyras",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 202"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/fr/fr-vacqueyras.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   4.97429,
+   44.12155
+  ],
+  "bbox": [
+   4.93046,
+   44.08751,
+   5.00072,
+   44.16336
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "grapes": {
+  "permitted": [
+   "bourboulenc",
+   "brun-argente",
+   "carignan-noir",
+   "cinsaut",
+   "clairette-blanche",
+   "clairette-rose",
+   "counoise",
+   "garnacha-blanca",
+   "garnacha-roja",
+   "garnacha-tinta",
+   "marsanne",
+   "monastrell",
+   "muscardin",
+   "piquepoul-noir",
+   "roussanne",
+   "syrah",
+   "terret-noir",
+   "viognier"
+  ],
+  "unresolved": [],
+  "note": "Every variety the rule book permits, with its part in the wine shown below. In reds, Grenache leads, and Syrah and Mourvèdre are its official partners.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ],
+  "spec_names": {
+   "bourboulenc": "Bourboulenc",
+   "brun-argente": "Brun Argenté",
+   "carignan-noir": "Carignan",
+   "cinsaut": "Cinsaut",
+   "clairette-blanche": "Clairette",
+   "clairette-rose": "Clairette Rose",
+   "counoise": "Counoise",
+   "garnacha-blanca": "Grenache Blanc",
+   "garnacha-roja": "Grenache Gris",
+   "garnacha-tinta": "Grenache",
+   "marsanne": "Marsanne",
+   "monastrell": "Mourvèdre",
+   "muscardin": "Muscardin",
+   "piquepoul-noir": "Piquepoul Noir",
+   "roussanne": "Roussanne",
+   "syrah": "Syrah",
+   "terret-noir": "Terret Noir",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Brun Argenté",
+      "id": "brun-argente"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Clairette Rose",
+      "id": "clairette-rose"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Grenache Blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Grenache Gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Muscardin",
+      "id": "muscardin"
+     },
+     {
+      "name": "Piquepoul Noir",
+      "id": "piquepoul-noir"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Terret Noir",
+      "id": "terret-noir"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     }
+    ]
+   },
+   {
+    "wine": "rosés",
+    "wine_en": "rosé wines",
+    "principal": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Brun Argenté",
+      "id": "brun-argente"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Clairette Rose",
+      "id": "clairette-rose"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Grenache Blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Grenache Gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Muscardin",
+      "id": "muscardin"
+     },
+     {
+      "name": "Piquepoul Noir",
+      "id": "piquepoul-noir"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Terret Noir",
+      "id": "terret-noir"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     }
+    ]
+   },
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Grenache Blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ],
+    "accessory": []
+   }
+  ],
+  "roles_version": "14 November 2011",
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2922",
+   "title": "Cahier des charges: Vacqueyras, 2011 (in French)",
+   "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2922",
+   "title": "Cahier des charges: Vacqueyras, 2011 (in French)",
+   "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  "roles_not_in_version": [],
+  "principal": [
+   "garnacha-tinta",
+   "syrah",
+   "monastrell"
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 40.0,
+   "irrigation": "allowed",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 36.0,
+     "ceiling_hl_ha": 40.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2922",
+    "title": "Cahier des charges (PDO-FR-A0151, eAmbrosia attachment 2922)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Version homologated by decree of 14 novembre 2011; later amendments may change these figures."
+   },
+   "irrigation_rule": "may_be_authorised_D645-5",
+   "irrigation_source": {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2922",
+    "title": "Cahier des charges (PDO-FR-A0151, eAmbrosia attachment 2922)",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   },
+   "ageing": [
+    {
+     "term": "Red",
+     "rule": "Sold from 31 January after the harvest"
+    },
+    {
+     "term": "White and rosé",
+     "rule": "Sold from 15 January after the harvest"
+    }
+   ],
+   "note": "Natural alcohol of at least 12.5% for reds and 12% for whites and rosés, and at most 14% in total after any added sugar."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2922",
+    "title": "Cahier des charges: Vacqueyras, 2011 (in French)",
+    "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Nearly all Vacqueyras is red. It is powerful, round and full of red or black fruit, often very ripe or like jam. The tannins are firm but not hard. With age come spice, leather and game.\n\nRosés are rich and full of fruit.\n\nWhites smell of flowers, with some citrus, and the taste lasts long.",
+   "original": "Caractéristiques analytiques L’appellation d’origine « Vacqueyras » est réservée aux vins tranquilles blancs, rouges et rosés. Les vins présentent un titre alcoométrique volumique naturel minimum de : -12,50 % pour les vins rouges ; -12 % pour les vins rosés et blancs. -Les vins rouges présentent, au stade du conditionnement, une teneur en acide malique inférieure ou égale à 0,4 gramme par litre. [table of figures left out] -Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumiqu …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0151",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0151_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Vacqueyras lies in the Vaucluse, between Gigondas and Beaumes de Venise. It covers the villages of Vacqueyras and Sarrians.\n\nMost vines grow at 60 to 160 metres on wide terraces of the river Ouvèze. The best known, called the Garrigues, has red clay with round stones. Around the village the soil is sandy. An old name for the place means “valley of stones”.\n\nThe climate is hot and dry, with 600 to 800 mm of rain a year. The Mistral, a strong north wind, blows on more than 100 days.",
+   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien Au sein des vignobles méridionaux de la Vallée du Rhône et reconnu comme « cru des Côtes du Rhône », le territoire de l’appellation d’origine contrôlée « Vacqueyras » est un des territoires qui ceinturent le remarquable massif calcaire des Dentelles de Montmirail. Cette montagne admirable, « mons mirabilis », témoigne de la première avancée alpine vers la Vallée du Rhône, qu’elle vient partiellement couper d’est en ouest. Relief imposant, culminant à 630 mètres d’altitude au Rocher du Turc, relief spectaculaire par le jeu de l’érosion, il constitue la structure géologique la plus complexe en rive gauche du Rhône avec des substrats issus des formations triasiques, jurassiques et crétacés, entourés d’une auréole de formations oligocènes et miocènes. Entre la zone géographique de l’appellation d’origine contrôlée « Gigondas » au nord et celle de l’appellation d’origine contrôlée « Beaumes de Venise » au sud-est, située sur la rive gauche de l’Ouvèze, la zone géographique est inscrite au sein des communes de Vacqueyras et de Sarrians, dans le département du Vaucluse. Entre massif calcaire imposant et terrasses de l’Ouvèze, les roches-mères constituant l’assise de ce territoire, sont d’origines assez diverses, de l’ère Secondaire (calcaire et graviers), au Tertiaire (sables et sols sablonneux) et au Quaternaire pour les grès et les argiles. Les alluvionnements lacustres et marins ont joué un grand rôle dans la stratification de ces matériaux composant un sol propice à la culture de la vigne. La terrasse alluvionnaire des « Garrigues » est constituée essentiellement des dépôts marins et des dépôts lacustres charriés par l’Ouvèze avec des sols pauvres, essentiellement argilo-calcaires, à matrice argileuse rouge et à galets roulés. Les terrasses glaciaires du Riss, formation quaternaire, sont plus récentes que les « Garrigues ». Les alluvions anciennes altérées ont fait place à des matériaux de teinte grise mis en place par ruissellement au cours des derniers millénaires. Ces matériaux (riches en argile) se sont déplacés lentement et ont recouvert une partie des « Garrigues », donnant à cette formation la forme d’un cône. Vacqueyras, comme les vallons situés entre le village et le rebord oriental des « Garrigues » est établi sur les safres du Comtat Venaissin, safres de l’ère Tertiaire. Il s’agit de matériaux d’origine calcaire correspondant à des grès et des calcaires fins alternant avec des marnes. …",
+   "lang": "fr",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-FR-A0151",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0151_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "A Roman farm found here grew olives first and vines later. In 1521 the village had 85 plots of vines. By 1724 it paid a guard to watch them. The wine was first sold as plain Côtes du Rhône. It became one of the Côtes du Rhône villages in 1955, could show its own name from 1967, and became a cru, one of the named top areas, in 1990.",
+  "key_dates": [
+   {
+    "year": 1521,
+    "event": "A land register counts 85 plots of vines"
+   },
+   {
+    "year": 1724,
+    "event": "The village pays a guard for the vineyard"
+   },
+   {
+    "year": 1955,
+    "event": "One of the Côtes du Rhône villages"
+   },
+   {
+    "year": 1967,
+    "event": "The village name may go on the label"
+   },
+   {
+    "year": 1990,
+    "event": "The AOC is created"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2922",
+    "title": "Cahier des charges: Vacqueyras, 2011 (in French)",
+    "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}

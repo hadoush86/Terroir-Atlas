@@ -1,0 +1,96 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Trinity"
+  ],
+  "label": "Trinity County"
+ },
+ "year": 2025,
+ "total_ha": 30,
+ "grapes": [
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 26.7,
+   "ha": 8,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Pinot Noir",
+   "colour": "red",
+   "pct": 18.7,
+   "ha": 6,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 16.0,
+   "ha": 5,
+   "id": "syrah"
+  },
+  {
+   "name": "Zinfandel",
+   "colour": "red",
+   "pct": 14.7,
+   "ha": 4,
+   "id": "primitivo"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 10.7,
+   "ha": 3,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Gewurztraminer",
+   "colour": "white",
+   "pct": 4.0,
+   "ha": 1,
+   "id": "gewuerztraminer"
+  },
+  {
+   "name": "White Riesling",
+   "colour": "white",
+   "pct": 4.0,
+   "ha": 1,
+   "id": "riesling-weiss"
+  },
+  {
+   "name": "Pinot Gris",
+   "colour": "white",
+   "pct": 1.3,
+   "ha": 0,
+   "id": "pinot-gris"
+  }
+ ],
+ "other_pct": 3.9,
+ "colours": {
+  "red": 64.0,
+  "white": 36.0
+ },
+ "note": "Share of wine-grape area planted in Trinity County in 2025. Published per county, so this describes the county as a whole, not only Trinity Lakes. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-trinity-lakes"
+}

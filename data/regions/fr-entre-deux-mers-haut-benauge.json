@@ -1,0 +1,126 @@
+{
+ "id": "fr-entre-deux-mers-haut-benauge",
+ "name": {
+  "local": "Entre-deux-Mers Haut-Benauge"
+ },
+ "country": "FR",
+ "parent": "fr-entre-deux-mers",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Dénomination géographique",
+  "eu_type": null,
+  "register_id": "INAO denom Entre-deux-Mers Haut-Benauge",
+  "status": "national_only",
+  "year_created": {
+   "value": 1955,
+   "unit": "year",
+   "note": "Use of « Haut-Benauge » under Entre-deux-Mers authorised in 1955 for nine communes (cahier X; current IV.1b list has eight commune names following mergers including Porte-de-Benauge). Parent AOC Entre-deux-Mers recognised by decree of 31 July 1937 (1953 reserved it to dry whites; current cahier arrêté 2 September 2026, JORF 5 September 2026, BO Agri 10 September 2026).",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2a9b0e7b-bdce-4f51-8b98-41ca7262b288/telechargement",
+     "title": "Cahier des charges de l’AOC « Entre-deux-Mers » (arrêté du 2 septembre 2026, JORF 5 septembre 2026, BO Agri 10 septembre 2026)",
+     "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+     "accessed": "2026-12-28",
+     "tier": "official"
+    }
+   ]
+  },
+  "governing_body": "INAO",
+  "status_note": "Complementary geographical name within the AOC Entre-deux-Mers"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+   "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+   "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+   "accessed": "2026-12-11",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": "boundaries/fr/fr-entre-deux-mers-haut-benauge.geojson",
+  "boundary_source_tier": "official",
+  "approx": false,
+  "resolution": "parcel",
+  "centroid": [
+   -0.21651,
+   44.68584
+  ],
+  "bbox": [
+   -0.31647,
+   44.6254,
+   -0.16265,
+   44.76919
+  ],
+  "sources": [
+   {
+    "url": "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao",
+    "title": "Délimitation Parcellaire des AOC Viticoles de l'INAO (file 2026-11-30)",
+    "publisher": "Institut national de l'origine et de la qualité (INAO), Licence Ouverte / Open Licence",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Official INAO parcel-level delimitation of this complementary geographical name."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscadelle",
+   "semillon",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "colombard",
+   "trebbiano-toscano"
+  ],
+  "unresolved": [],
+  "note": "Still dry white only (cahier II, IV.1b & V): follows Entre-deux-Mers white rules — principals Muscadelle B, Sémillon B, Sauvignon B and Sauvignon Gris G (≥70% of holding’s appellation vineyard); accessories Colombard B and Ugni Blanc B (≤30% of blend). Blend: ≥2 principals, none >80%. Mauzac and Merlot Blanc are absent from the 2026 cahier and removed.",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2a9b0e7b-bdce-4f51-8b98-41ca7262b288/telechargement",
+    "title": "Cahier des charges de l’AOC « Entre-deux-Mers » (arrêté du 2 septembre 2026, JORF 5 septembre 2026, BO Agri 10 septembre 2026)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Haut-Benauge is the sole official geographical denomination of AOC Entre-deux-Mers (cahier II), for white wines only even though the 2026 cahier also covers still red Entre-deux-Mers. Authorised in 1955 for nine communes (cahier X). Parent AOC Entre-deux-Mers was recognised on 31 July 1937; current cahier arrêté 2 September 2026 (JORF 5 September 2026, BO Agri 10 September 2026). Distinct rules from Bordeaux Haut-Benauge (separate appellation).",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "AOC Entre-deux-Mers recognised (decree of 31 July 1937, white wines)"
+   },
+   {
+    "year": 1953,
+    "event": "Entre-deux-Mers reserved to dry whites (cahier X)"
+   },
+   {
+    "year": 1955,
+    "event": "« Haut-Benauge » authorised for nine communes (cahier X)"
+   },
+   {
+    "year": 2026,
+    "event": "Current cahier homologated (arrêté of 2 September 2026, JORF 5 September 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2a9b0e7b-bdce-4f51-8b98-41ca7262b288/telechargement",
+    "title": "Cahier des charges de l’AOC « Entre-deux-Mers » (arrêté du 2 septembre 2026, JORF 5 septembre 2026, BO Agri 10 septembre 2026)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}

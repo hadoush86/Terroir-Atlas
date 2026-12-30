@@ -1,0 +1,88 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Castro Barros"
+  ],
+  "label": "the department of Castro Barros"
+ },
+ "year": 2025,
+ "total_ha": 242,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 29.3,
+   "ha": 71,
+   "id": "cot"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 21.6,
+   "ha": 52,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 15.1,
+   "ha": 36,
+   "id": "corbeau"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 7.6,
+   "ha": 18,
+   "id": "syrah"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 7.5,
+   "ha": 18,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 3.8,
+   "ha": 9,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 3.6,
+   "ha": 9,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Petit Verdot",
+   "colour": "red",
+   "pct": 3.3,
+   "ha": 8,
+   "id": "verdot-petit"
+  }
+ ],
+ "other_pct": 8.2,
+ "colours": {
+  "red": 87.9,
+  "white": 12.1
+ },
+ "note": "Share of vineyard area by variety in the department of Castro Barros, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 6% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-castro-barros"
+}
