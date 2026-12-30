@@ -33755,6 +33755,48 @@ def _fr_cdp_dgc(rid, dgc, local_name, colour, _yr, _yr_note, _pids, grape_short,
 for _row in t13fr156.DGCS:
     C[_row[0]] = _fr_cdp_dgc(*_row)
 
+import t13_fr62_g166 as t13fr166
+
+
+def _fr_cdp_dgc_new(row):
+    (rid, _dgc, local_name, _mc, _xy, _rk, _yr, _yr_note, _pids, _sk,
+     grape_short, grapes_txt, style_txt, levels_txt, communes_txt, taste_txt, elevage_note, _extra) = row
+    srcs = t13fr166.SRCS
+    return {
+        'wine': local_name,
+        'colour': 'Red and rosé',
+        'grape': grape_short,
+        'say': [{'text': local_name, 'na': f'The checked Côtes de Provence cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr166.CDC_CDP]}],
+        'taste': {'text': taste_txt, 'src': [t13fr166.CDC_CDP]},
+        'style': {'text': style_txt, 'src': srcs},
+        'grapes': {'text': grapes_txt, 'src': srcs},
+        'levels': {'text': levels_txt, 'src': srcs},
+        'area': {'text': communes_txt, 'src': [t13fr166.CDC_CDP]},
+        'temp': {
+            'text': 'General guide: 8–10 °C for rosés; 16–17 °C for reds.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a narrower bowl for rosés and a wider bowl for reds; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: the checked Côtes de Provence cahier gives no numbered keeping duration for {local_name} ({elevage_note}).'},
+        'food': {'na': f'Not available: the checked Côtes de Provence cahier names no specific dish pairings for {local_name}.'},
+        'foods': [],
+        'try': [
+            {'id': 'fr-cotes-de-provence', 'why': 'Parent Provence appellation covering red, rosé and white'},
+            {'id': 'fr-bandol', 'why': 'Neighbouring coastal Var appellation led by Mourvèdre'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+for _row in t13fr166.NEW_DGCS:
+    C[_row[0]] = _fr_cdp_dgc_new(_row)
+
 import t13_fr53_g157 as t13fr157
 
 
