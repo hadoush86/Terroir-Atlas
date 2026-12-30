@@ -196,7 +196,7 @@ def apply_dgc(rid, dgc, local_name, _col, permitted_ids, _gs, grapes_txt, _st, _
     d['history'] = {
         'text': (
             f'{dgc} is one of 5 official geographic denominations (DGCs) of AOC Côtes de Bordeaux (cahier II; '
-            f'this atlas has pages for 4 of the 5, not for Côtes de Bordeaux Sainte-Foy). {hist_extra} United into AOC Côtes de '
+            f'all 5 official DGCs have pages in this atlas). {hist_extra} United into AOC Côtes de '
             'Bordeaux by decree of 29 October 2009 (cahier homologated by arrêté of 4 June 2026, JORF '
             '7 June 2026, BO Agri 11 June 2026).'
         ),
