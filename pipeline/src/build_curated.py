@@ -33441,6 +33441,26 @@ def _fr_crv_dgc(rid, dgc, local_name, _pids, grape_short, grapes_note, communes_
 for _row in t13fr150.DGCS:
     C[_row[0]] = _fr_crv_dgc(*_row)
 
+import t13_fr63_g167 as t13fr167
+C[t13fr167.RID] = _fr_crv_dgc(
+    t13fr167.RID,
+    t13fr167.DGC_NAME,
+    t13fr167.LOCAL_NAME,
+    t13fr167.PERMITTED,
+    t13fr167.GRAPE_SHORT,
+    t13fr167.GRAPES_NOTE,
+    t13fr167.COMMUNES_TXT,
+    t13fr167.SITE_TXT,
+    t13fr167.TASTE_TXT,
+    t13fr167.STYLE_EXTRA,
+    t13fr167.ELEVAGE_TXT,
+    1977,
+    t13fr167.YEAR_NOTE,
+    '',
+    [],
+    t13fr167.ALIASES,
+)
+
 
 import t13_fr47_g151 as t13fr151
 
