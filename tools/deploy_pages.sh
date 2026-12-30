@@ -14,6 +14,7 @@ python3 tests/facts_gate.py   # guide figures, sources, dates and producer lists
 node tests/offline_gate.mjs    # areas saved for offline: every file of a page is kept, and a release never clears them
 node tests/plates_gate.mjs     # painted grape plates: picture, traits, sources and caption belong together
 node tests/content_gate.mjs   # publish checklist: no working notes or placeholders may ship
+node tests/legal_gate.mjs     # no page says that no rules are published while it gives a limit itself
 python3 tools/tile_sites.py   # data/web/tile_sites.json: which tiles the second and third sites serve
 node tests/tile_gate.mjs --online   # every referenced tile resolves, and the tile sites really serve their share
 cp -r index.html manifest.webmanifest sw.js version.json app vendor icons "$OUT/"

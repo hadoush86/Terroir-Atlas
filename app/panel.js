@@ -826,12 +826,14 @@ export async function regionSheet(id, meta) {
   const gpParts = [];
   const gBlk = grapeBlock(r, gn, 'h3');
   if (gBlk) gpParts.push(gBlk);
-  if (cu && (cu.grapes || cu.levels)) gpParts.push(`<dl class="cu">${cuRow('Grapes grown', cu.grapes)}${cuRow('Levels', cu.levels)}</dl>`);
+  const legalParts = [ruleUpdates(r), keyRules(r, 'h3'), rulesDetailBlock(r, sd), sommBlock(sd, r, gn, { heading: 'h3' })].filter(Boolean);
+  // French areas with no rule block: the guide's "Levels" row holds the sourced limits, so it stands under "Legal rules and ageing" there (30 Dec 2026)
+  const frLimits = !legalParts.length && r.country === 'FR' && cu?.levels?.text;
+  if (cu && (cu.grapes || (cu.levels && !frLimits))) gpParts.push(`<dl class="cu">${cuRow('Grapes grown', cu.grapes)}${frLimits ? '' : cuRow('Levels', cu.levels)}</dl>`);
   if (t) gpParts.push(typicalBlock(t, 'h3'));
   const expGrapes = gpParts.join('') || `<p class="note na">Not available: ${esc(r.gaps?.items?.find(x => x.what === 'Grape varieties')?.why || 'no permitted-variety list or vineyard planting breakdown has been added for this area yet.')}</p>`;
 
-  const legalParts = [ruleUpdates(r), keyRules(r, 'h3'), rulesDetailBlock(r, sd), sommBlock(sd, r, gn, { heading: 'h3' })].filter(Boolean);
-  const expLegal = legalParts.join('') || (cl.status === 'none_found' ? '<p class="note na">Not available: no wine rules for this area were found in the checked sources.</p>' : cl.status === 'unregulated' ? '<p class="note na">Not available: no wine law sets rules for this area, so there are no limits on yield, alcohol or ageing to show.</p>' : '<p class="note na">Not available: this area’s official register entry sets geographic boundaries without published yield, alcohol or ageing rules (common in New World AVAs and GIs). Checked: official national register.</p>');
+  const expLegal = legalParts.join('') || (frLimits ? `<dl class="cu">${cuRow('Levels and limits', cu.levels)}${cu.age?.text ? cuRow('Keeps for', cu.age, cu.age_src) : ''}</dl>` : cl.status === 'none_found' ? '<p class="note na">Not available: no wine rules for this area were found in the checked sources.</p>' : cl.status === 'unregulated' ? '<p class="note na">Not available: no wine law sets rules for this area, so there are no limits on yield, alcohol or ageing to show.</p>' : r.country === 'FR' ? '<p class="note na">Not available: the atlas does not hold the yield, alcohol and ageing rules for this name yet. This does not mean that there are none.</p>' : '<p class="note na">Not available: this area’s official register entry sets geographic boundaries without published yield, alcohol or ageing rules (common in New World AVAs and GIs). Checked: official national register.</p>');
 
   const ctsParts = [memberBlocks(id, meta, 'h3'), geoSoilClimateBlocks(r), vb].filter(Boolean);
   const expCTS = ctsParts.join('');
@@ -1256,7 +1258,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-365';
+export const APP_VERSION = 'ta-v10-366';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
