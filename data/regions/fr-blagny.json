@@ -100,6 +100,7 @@
  },
  "grapes": {
   "permitted": [
+   "cesar",
    "chardonnay-blanc",
    "pinot-blanc",
    "pinot-gris",
@@ -115,13 +116,28 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-8014d4a0-f691-4399-b6d4-ca4ad830e24e/telechargement",
+    "title": "Cahier des charges de l’AOC « Blagny » (arrêté du 8 juin 2026, JORF 11 juin 2026, BO Agri 25 juin 2026)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/eli/C/2026/5246/oj/eng",
+    "title": "EU standard amendment communication, ‘Blagny’ PDO-FR-A1023-AM01 (13 July 2026, C/2026/5246)",
+    "publisher": "European Commission, EUR-Lex / eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
    }
   ],
   "spec_names": {
    "chardonnay-blanc": "Chardonnay",
    "pinot-blanc": "Pinot Blanc",
    "pinot-gris": "Pinot Gris",
-   "pinot-noir": "Pinot Noir"
+   "pinot-noir": "Pinot Noir",
+   "cesar": "César"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "roles": [
@@ -171,7 +187,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A1023_sd0.txt."
-  }
+  },
+  "roles_not_in_version": [
+   "cesar"
+  ]
  },
  "styles": {
   "eu_categories": [

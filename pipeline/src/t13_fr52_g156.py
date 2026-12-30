@@ -52,13 +52,13 @@ DGCS = [
         [
             'cinsaut', 'garnacha-tinta', 'syrah',
             'cabernet-sauvignon', 'carignan-noir', 'clairette-blanche',
-            'monastrell', 'semillon', 'trebbiano-toscano', 'vermentino',
+            'monastrell', 'semillon', 'tibouren', 'trebbiano-toscano', 'vermentino',
         ],
         'Grenache, Syrah, Cinsaut',
         (
             'Still red and rosé only (cahier III.2 & V; no white): principals Cinsaut N, Grenache N and Syrah N; '
             'accessories Cabernet Sauvignon N, Carignan N, Clairette B, Mourvèdre N, Sémillon B, Ugni Blanc B and '
-            'Vermentino B (no Tibouren, Barbaroux or Calitor). Vineyard: principals ≥80%, ≥2 principals, none >80%, '
+            'Vermentino B, plus Tibouren N for the rosé (no Barbaroux or Calitor). Vineyard: principals ≥80%, ≥2 principals, none >80%, '
             'Grenache + Syrah ≥50%; red Cabernet Sauvignon ≤10%; white varieties Clairette + Sémillon + Ugni Blanc '
             '≤10% (≤20% with Vermentino).'
         ),

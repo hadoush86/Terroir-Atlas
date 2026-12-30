@@ -36,11 +36,13 @@ DGCS = [
         'dgc': 'Cabrières',
         'local': 'Languedoc Cabrières',
         'red_and_rose': True,
-        'permitted': ['garnacha-tinta', 'syrah', 'cinsaut', 'carignan-noir', 'monastrell', 'graciano'],
+        'permitted': ['garnacha-tinta', 'syrah', 'cinsaut', 'carignan-noir', 'monastrell', 'graciano',
+                      'bourboulenc', 'clairette-blanche', 'garnacha-blanca', 'marsanne', 'roussanne', 'terret-blanc', 'vermentino', 'viognier'],
         'grape_short': 'Grenache, Syrah, Cinsaut',
         'grapes_txt': (
             'Red: Grenache and Syrah principal; Carignan, Cinsaut, Morrastel and Mourvèdre accessories. '
-            'Rosé: Cinsaut and Grenache principal; accessories include authorised white varieties (cahier V).'
+            'Rosé: Cinsaut and Grenache principal; accessories Carignan, Morrastel, Mourvèdre and Syrah, and the whites Bourboulenc, '
+            'Clairette, Grenache Blanc, Marsanne, Roussanne, Terret Blanc, Vermentino and Viognier (cahier V).'
         ),
         'communes': 'Cabrières (Hérault).',
         'ripeness': 'Red 207 g/l (12.5% potential); rosé 202 g/l (12.0%) (VII).',
@@ -173,11 +175,13 @@ DGCS = [
         'dgc': 'Saint-Saturnin',
         'local': 'Languedoc Saint-Saturnin',
         'red_and_rose': True,
-        'permitted': ['garnacha-tinta', 'monastrell', 'syrah', 'garnacha-peluda', 'carignan-noir', 'cinsaut'],
+        'permitted': ['garnacha-tinta', 'monastrell', 'syrah', 'garnacha-peluda', 'carignan-noir', 'cinsaut', 'garnacha-roja',
+                      'carignan-blanc', 'clairette-blanche', 'garnacha-blanca', 'marsanne', 'roussanne', 'vermentino'],
         'grape_short': 'Grenache, Mourvèdre, Syrah',
         'grapes_txt': (
             'Red: Grenache, Mourvèdre and Syrah principal; Carignan and Cinsaut accessories. '
-            'Rosé: Grenache, Lledoner pelut and Syrah principal; accessories include authorised white varieties (cahier V).'
+            'Rosé: Grenache, Lledoner pelut and Syrah principal; accessories Carignan, Cinsaut, Grenache Gris and Mourvèdre, and the whites '
+            'Carignan Blanc, Clairette, Grenache Blanc, Marsanne, Roussanne and Vermentino, together at most 10% of the vines (cahier V).'
         ),
         'communes': 'Arboras, Jonquières, Saint-Guiraud and Saint-Saturnin (Hérault; listed as Saint-Saturnin-de-Lucian in parent IV.1a).',
         'ripeness': '202 g/l (12.0% potential) for both red and rosé (VII).',

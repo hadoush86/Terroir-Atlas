@@ -19,7 +19,7 @@ ACC = "2026-12-28"
 S = lambda u, t, p, tier="official": {"url": u, "title": t, "publisher": p, "accessed": ACC, "tier": tier}
 
 CDC_CDB = S(
-    "https://info.agriculture.gouv.fr/boagri/document_administratif-93c9cf03-448c-4a5e-88aa-60456dd707e6e",
+    "https://info.agriculture.gouv.fr/boagri/document_administratif-93c9cf03-448c-4a5e-88aa-60456dd707e6/telechargement",
     "Cahier des charges de l’AOC « Côtes de Bordeaux » (arrêté du 4 juin 2026, AGRT2605255A, JORF 7 juin 2026, BO Agri 11 juin 2026)",
     "Ministère de l’Agriculture (BO Agri) / INAO",
 )
