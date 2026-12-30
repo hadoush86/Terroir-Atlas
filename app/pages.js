@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['30 December 2026', '10.374', ["Added Beaujolais Chânes and Beaujolais Saint-Symphorien-d'Ancelles (still red, rosé and white under Beaujolais Villages conditions, arrêté du 5 août 2026; placed with clearly labelled marker pins where no parcel boundaries are published). All 30 official Beaujolais commune-of-origin designations now have individual pages (1,787 curated total)."]],
   ['30 December 2026', '10.373', ['Added Givry premier cru Le Vernoy (still red and white, Décret n° 2011-1497; placed with a clearly labelled marker pin where no parcel boundary is published). All 38 official Givry premier cru climats now have individual pages (1,785 curated total).']],
   ['30 December 2026', '10.372', ['Added Languedoc Pézenas, Languedoc Sommières (still red Languedoc DGCs, completing all 9 official 2026 Languedoc named areas) and Montpeyroux (standalone still red AOC since 11 August 2026; 4 communes in the Hérault), each placed with a clearly labelled marker pin where no parcel boundary is published (1,784 curated total).']],
   ['30 December 2026', '10.371', ['Added Côtes du Rhône Villages Visan (still white, red and rosé wines from Visan in the Vaucluse, from the official Côtes du Rhône Villages cahier des charges; placed with a marker pin where no parcel boundary is published). All 21 official Côtes du Rhône Villages named areas now have individual pages (1,781 curated total).']],
