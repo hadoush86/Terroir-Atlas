@@ -33584,6 +33584,29 @@ for (_rid, _local, _alt, _lvl, _colour, _gshort, _gtxt, _stxt,
         'producers': NO_TIERS8(_local),
     }
 
+import t13_za2_g171 as t13za171
+for (_rid, _local, _lvl, _colour, _gshort, _gtxt, _stxt,
+     _ltxt, _atxt, _htxt, _trylist, _aliases, _srcs, _is_pgi) in t13za171.ZA_PACK2:
+    _src_label = 'UK GI register and SAWIS/WOSA' if _is_pgi else 'SAWIS and WOSA Wine of Origin'
+    C[_rid] = {
+        'wine': f'{_local} ({_lvl})' if _is_pgi else f'{_local} WO ({_lvl})',
+        'colour': _colour,
+        'grape': _gshort,
+        'taste': {'na': f'Not available: the checked {_src_label} documents give no tasting profile for {_local}.'},
+        'style': {'text': _stxt, 'src': _srcs},
+        'levels': {'text': _ltxt, 'src': _srcs},
+        'grapes': {'text': _gtxt, 'src': _srcs},
+        'area': {'text': _atxt, 'src': _srcs},
+        'temp': MIX_TEMP9,
+        'glass': MIX_GLASS9,
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {_local} wines.'},
+        'age': {'na': f'Not available: no checked source states how many years {_local} wines keep.'},
+        'food': {'na': f'Not available: the checked {_src_label} documents name no specific dish pairings for {_local}.'},
+        'foods': [],
+        'try': _trylist,
+        'producers': NO_TIERS8(_local),
+    }
+
 
 import t13_fr48_g152 as t13fr152
 
