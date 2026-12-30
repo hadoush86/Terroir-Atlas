@@ -30504,7 +30504,7 @@ C['fr-cotes-du-rhone-villages']['levels'] = {
         'JORF 2 December 2026, BO Agri 10 December 2026; 95 communes across Ardèche, Drôme, Gard, and Vaucluse; '
         '2025 production c. 240,000 hl incl. 7,000 hl white): still red, rosé, and white wines, with 21 named '
         'village DGCs (still white newly extended to all 21 DGCs in November 2026; 11 permit white/red/rosé and '
-        '10 permit white/red only; 20 mapped here, Visan pending region creation; Laudun removed as DGC upon '
+        '10 permit white/red only; this atlas has pages for 20 of the 21, not for Visan; Laudun removed as DGC upon '
         'standalone AOC recognition per EU amendment PDO-FR-A0664-AM08). Base yields: 44 hl/ha village (ceiling '
         '50), 41 hl/ha DGC (ceiling 45); ripeness 196 g/l / 12.0% village & DGC white/rosé, 196 g/l / 12.5% DGC '
         'red. Under cahier XII.2b, Cairanne, Vinsobres, Laudun, and (except whites) Beaumes-de-Venise wines may '
@@ -31582,7 +31582,7 @@ def _fr_alsace_dgc(dgc, local_name, colour, gdisp, communes, vt_note, rules_note
         'foods': foods,
         'try': [
             {'id': 'fr-alsace', 'why': 'Parent regional AOC across Bas-Rhin and Haut-Rhin'},
-            {'id': 'fr-alsace-grand-cru-altenberg-de-bergheim', 'why': 'Separate Alsace Grand Cru AOP (do not confuse with Bergheim DGC)'},
+            {'id': 'fr-alsace-grand-cru-altenberg-de-bergheim', 'why': 'Separate Alsace Grand Cru AOP, distinct from the Bergheim DGC'},
             {'id': 'fr-cremant-d-alsace', 'why': 'Separate sparkling AOP of Alsace'},
         ],
         'producers': NO_TIERS8(local_name),
@@ -32128,7 +32128,7 @@ C['fr-languedoc']['levels'] = {
     'text': (
         'Languedoc AOC (recognised 24 December 1985 as Coteaux du Languedoc; renamed 30 April 2007; '
         'current cahier 11 August 2026, BO Agri 20 August 2026): regional red/rosé/white (yields 50/54/60 hl/ha, '
-        'ceilings 60/60/70), primeur/nouveau (red/rosé), and 9 named DGCs — 7 mapped here (Cabrières and '
+        'ceilings 60/60/70), primeur/nouveau (red/rosé), and 9 named DGCs — this atlas has pages for 7 (Cabrières and '
         'Saint-Saturnin red/rosé; La Méjanelle, Quatourze, Saint-Christol, Saint-Drézéry, Saint-Georges-d’Orques '
         'red only) plus Pézenas and Sommières (red only; no pages in this atlas). Former DGCs Grés de Montpellier (2024), '
         'La Clape, Pic Saint-Loup, Terrasses du Larzac and Montpeyroux (11 August 2026) are separate AOCs. '
@@ -32179,7 +32179,7 @@ def _fr_lng_dgc(item):
         },
         'levels': {
             'text': (
-                f"Languedoc DGC (11 August 2026 cahier, BO Agri 20 August 2026; 7 of 9 official DGCs mapped here): "
+                f"Languedoc DGC (11 August 2026 cahier, BO Agri 20 August 2026; this atlas has pages for 7 of the 9 official DGCs): "
                 f"{item['ripeness']} {item['yields']} {item['elevage']} "
                 'Max total alcohol after enrichment is not stated in the 2026 cahier text read.'
             ),
@@ -32451,7 +32451,7 @@ def _fr_cdl_child(rid, kind, long_name, short_name, local_name, commune_desc, x2
         )
         tries = [
             {'id': 'fr-coteaux-du-layon', 'why': 'Parent AOC across 13 Maine-et-Loire communes'},
-            {'id': 'fr-quarts-de-chaume', 'why': 'Separate Grand Cru AOC sharing the tènement de Chaume (do not merge)'},
+            {'id': 'fr-quarts-de-chaume', 'why': 'Separate Grand Cru AOC sharing the tènement de Chaume'},
             {'id': 'fr-coteaux-du-layon-rochefort-sur-loire-ou-rochefort', 'why': 'Commune-of-origin name for Rochefort-sur-Loire'},
         ]
     else:
@@ -32755,7 +32755,7 @@ def _fr_vougeot_climat(rid, climat, local_name, hist_extra, style_extra, _bare_o
         'foods': ['poultry', 'meat', 'cheese'],
         'try': [
             {'id': 'fr-vougeot', 'why': 'Parent village AOC in the commune of Vougeot'},
-            {'id': 'fr-clos-de-vougeot', 'why': 'Separate red-only Grand Cru AOC immediately south (do not merge)'},
+            {'id': 'fr-clos-de-vougeot', 'why': 'Separate red-only Grand Cru AOC immediately south'},
             {'id': 'fr-chambolle-musigny', 'why': 'Adjacent Côte de Nuits village AOC immediately north'},
         ],
         'producers': NO_TIERS8(local_name),
@@ -32813,7 +32813,7 @@ def _fr_corse_dgc(rid, dgc, display_name, is_coteaux, communes_txt, parcel_dates
         tries = [
             {'id': 'fr-corse', 'why': 'Parent regional AOC across 110 Corsican communes'},
             {'id': 'fr-patrimonio', 'why': 'Adjacent separate Cru AOC at the base of Cap Corse'},
-            {'id': 'fr-muscat-du-cap-corse', 'why': 'Separate sweet fortified AOC sharing Cap Corse communes (do not merge)'},
+            {'id': 'fr-muscat-du-cap-corse', 'why': 'Separate sweet fortified AOC sharing Cap Corse communes'},
         ]
     else:
         grapes_txt = (
@@ -33147,7 +33147,7 @@ def _fr_rds_dgc(rid, dgc, local_name, communes_txt, site_txt, taste_txt, _he, _a
         'foods': ['seafood', 'cheese'],
         'try': [
             {'id': 'fr-roussette-de-savoie', 'why': 'Parent Alpine white AOC across 52 communes'},
-            {'id': 'fr-vin-de-savoie', 'why': 'Overlapping Savoie appellation (do not merge)'},
+            {'id': 'fr-vin-de-savoie', 'why': 'Overlapping Savoie appellation'},
         ],
         'producers': NO_TIERS8(local_name),
     }

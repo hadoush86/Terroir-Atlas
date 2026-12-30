@@ -118,8 +118,8 @@ def apply_climat(rid, climat, local_name, counterpart_id, counterpart_label, com
     d['grapes']['sources'] = [CDC_BLG, EURL_BLG_AM01]
     d['history'] = {
         'text': (
-            f'{climat} is one of 7 official premier cru climats of AOC Blagny (cahier II; 7/7 mapped; still red only). '
-            f'Same-parcel white counterpart: {counterpart_label} — separate colour-split appellations, do not merge. '
+            f'{climat} is one of 7 official premier cru climats of AOC Blagny (cahier II; still red only). '
+            f'Same-parcel white counterpart: {counterpart_label} — separate colour-split appellations. '
             'AOC Blagny was recognised by decree of 31 July 1937 (premier cru climat list 1943; premier cru parcel '
             'area approved 14–15 March 1979), with the current cahier homologated by arrêté of 8 June 2026 '
             '(BO Agri 25 June 2026; EU AM01 13 July 2026).'

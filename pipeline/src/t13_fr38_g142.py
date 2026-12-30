@@ -104,7 +104,7 @@ ENTRIES = [
         'Chaume',
         'Chaume',
         'Coteaux du Layon premier cru Chaume',
-        'Sole commune of Rochefort-sur-Loire (Maine-et-Loire), on the tènement de Chaume shared with separate AOC Quarts de Chaume (do not merge).',
+        'Sole commune of Rochefort-sur-Loire (Maine-et-Loire), on the tènement de Chaume shared with separate AOC Quarts de Chaume.',
         'Cahier X.2 describes Coteaux du Layon premier cru Chaume as wines of finesse and elegance with great aromatic complexity, candied fruit and quince paste.',
         'Sole premier cru DGC of AOC Coteaux du Layon (cahier II.2–3); « Chaume » must not sit on the same line as « premier cru » (XII.2d); SGN + Chaume is not stated in II.4.',
         ['Coteaux du Layon premier cru Chaume', 'Coteaux du Layon Chaume', 'Premier Cru Chaume', 'Chaume'],
@@ -134,7 +134,7 @@ def apply_entry(rid, kind, long_name, short_name, local_name, commune_desc, x2_n
         hist_text = (
             f'{local_name} is the sole premier cru DGC of AOC Coteaux du Layon (cahier II.2–3), located solely '
             f'in the commune of Rochefort-sur-Loire on the tènement de Chaume alongside separate AOC Quarts de '
-            f'Chaume (do not merge). {extra_note} {x2_note} AOC Coteaux du Layon was recognised on 18 February '
+            f'Chaume. {extra_note} {x2_note} AOC Coteaux du Layon was recognised on 18 February '
             f'1950; the current cahier was homologated by arrêté of 5 December 2025 (JORF 17 December 2025). '
             f'Still sweet white only, 100% Chenin B.'
         )

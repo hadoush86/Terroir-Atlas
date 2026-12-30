@@ -65,7 +65,7 @@ DGCS = [
         'Coteaux du Cap Corse',
         'Corse Coteaux du Cap Corse (Vin de Corse Coteaux du Cap Corse)',
         True,
-        '21 Haute-Corse communes on Cap Corse (cahier IV.1: Barrettali, Brando, Cagnano, Canari, Centuri, Ersa, Luri, Meria, Morsiglia, Nonza, Ogliastro, Olcani, Olmeta-di-Capocorso, Pietracorbara, Pino, Rogliano, San-Martino-di-Lota, Santa-Maria-di-Lota, Sisco, Tomino, Ville-di-Pietrabugno); shares Cap communes with separate fortified AOC Muscat du Cap Corse (do not merge).',
+        '21 Haute-Corse communes on Cap Corse (cahier IV.1: Barrettali, Brando, Cagnano, Canari, Centuri, Ersa, Luri, Meria, Morsiglia, Nonza, Ogliastro, Olcani, Olmeta-di-Capocorso, Pietracorbara, Pino, Rogliano, San-Martino-di-Lota, Santa-Maria-di-Lota, Sisco, Tomino, Ville-di-Pietrabugno); shares Cap communes with separate fortified AOC Muscat du Cap Corse.',
         '14 February 1985',
         'stricter planting rules (whites ≥80% Vermentino B, Codivarta + Ugni Blanc ≤20%; reds/rosés ≥60% Grenache/Nielluccio/Sciaccarello, no Morrastel); yield 45 hl/ha all colours (ceiling 50); parcel load ≤7,500 kg/ha (lowest in the AOC); must sugar rosé ≥178 g/l (11.0%), white ≥178 g/l (Codivarta 161, 11.0%), red ≥198 g/l (11.5%); all enrichment prohibited; reds élevage until at least 15 December of harvest year and consumer release from 1 January following (ageing before sale, not Keeps for).',
         'Cahier X describes Coteaux du Cap Corse reds from the steep terraced schist slopes as ageworthy (« de longue garde », a character statement rather than a keeping duration) and whites as « d’une rare élégance ». CIV Corse notes structured reds and floral, mineral whites.',
@@ -144,7 +144,7 @@ def apply_dgc(rid, dgc, display_name, is_coteaux, communes_txt, parcel_dates, ru
     d['history'] = {
         'text': (
             f'{dgc} is one of 5 official geographic denominations (DGCs) within AOC « Vin de Corse » / « Corse » '
-            f'(cahier II; 5/5 mapped; not a separate PDO). {civ_note} AOC Vin de Corse / Corse was initially '
+            f'(cahier II; not a separate PDO). {civ_note} AOC Vin de Corse / Corse was initially '
             f'recognised by decree of 22 December 1972 (cahier I; cahier X dates AOC recognition with the 5 '
             f'denominations to 1976); {dgc} parcel area approved {parcel_dates}; current cahier homologated by '
             'arrêté of 6 December 2019 (JORF 8 December 2019, BO Agri 12 December 2019).'

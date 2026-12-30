@@ -60,7 +60,7 @@ def apply_climat(rid, climat, local_name, white_only, extra_note):
             'AOC Pernand-Vergelesses initially recognised by decree of 8 December 1936 (cahier I; cahier X '
             'cites 1937); premier cru climat list recognised 1943 (X); parcel and premier cru parcel areas '
             'approved 5–6 September 2001 (IV.2). Current cahier homologated by décret n° 2011-1790 of '
-            '5 December 2011 (JORF 7 December 2011). Later amendments not proven absent in 2026-12-28 searches.'
+            '5 December 2011 (JORF 7 December 2011). This was last checked on 28 December 2026, so a later amendment may exist.'
         ),
     }
     if white_only:
@@ -81,8 +81,8 @@ def apply_climat(rid, climat, local_name, white_only, extra_note):
     col_phrase = 'Still white only.' if white_only else 'Still white or red.'
     d['history'] = {
         'text': (
-            f'{climat} is one of 8 official premier cru climats of AOC Pernand-Vergelesses (cahier II; '
-            f'8/8 mapped).{note_part} AOC Pernand-Vergelesses was recognised by decree of 8 December 1936 '
+            f'{climat} is one of 8 official premier cru climats of AOC Pernand-Vergelesses (cahier II).'
+            f'{note_part} AOC Pernand-Vergelesses was recognised by decree of 8 December 1936 '
             '(cahier X cites 1937; commune added Vergelesses in 1922; premier cru list 1943; parcel areas '
             'approved 5–6 September 2001), with the current cahier homologated by décret n° 2011-1790 of '
             f'5 December 2011 (JORF 7 December 2011). {col_phrase}'

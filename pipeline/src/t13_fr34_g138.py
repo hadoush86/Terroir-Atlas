@@ -32,7 +32,7 @@ BO_MRG_2011 = S(
 CLIMATS = [
     ('fr-maranges-premier-cru-clos-de-la-boutiere', 'Clos de la Boutière', 'Maranges premier cru Clos de la Boutière', ''),
     ('fr-maranges-premier-cru-clos-de-la-fussiere', 'Clos de la Fussière', 'Maranges premier cru Clos de la Fussière',
-     'Separate official climat from La Fussière (tiny subset parcel by usage; do not merge).'),
+     'Separate official climat from La Fussière (tiny subset parcel by usage).'),
     ('fr-maranges-premier-cru-la-fussiere', 'La Fussière', 'Maranges premier cru La Fussière',
      'Distinct from Clos de la Fussière; spans Cheilly-lès-Maranges and Dezize-lès-Maranges (superseded 2009 IV table).'),
     ('fr-maranges-premier-cru-le-clos-des-loyeres', 'Le Clos des Loyères', 'Maranges premier cru Le Clos des Loyères',
@@ -56,7 +56,7 @@ def apply_climat(rid, climat, local_name, extra_note):
             'AOC Maranges initially recognised by decree of 23 May 1989 (cahier I; three communes held AOC in 1937, '
             'premier cru list recognised 1943, parcel area approved 2–3 June 1988, premier cru parcel area '
             '14–15 September 1988). Current cahier homologated by décret n° 2011-1703 of 30 November 2011 '
-            '(JORF 2 December 2011). Later amendments not proven absent in 2026-12-28 searches.'
+            '(JORF 2 December 2011). This was last checked on 28 December 2026, so a later amendment may exist.'
         ),
     }
     d['grapes']['permitted'] = ['pinot-noir', 'chardonnay-blanc', 'pinot-blanc', 'pinot-gris']
@@ -69,7 +69,7 @@ def apply_climat(rid, climat, local_name, extra_note):
     note_part = f' {extra_note}' if extra_note else ''
     d['history'] = {
         'text': (
-            f'{climat} is one of 7 official premier cru climats of AOC Maranges (cahier II; 7/7 mapped).{note_part} '
+            f'{climat} is one of 7 official premier cru climats of AOC Maranges (cahier II).{note_part} '
             'AOC Maranges was recognised by decree of 23 May 1989 uniting three communes that held AOC in 1937 '
             '(premier cru list recognised 1943; premier cru parcel area approved 14–15 September 1988), with the '
             'current cahier homologated by décret n° 2011-1703 of 30 November 2011 (JORF 2 December 2011). '

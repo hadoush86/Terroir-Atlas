@@ -36,7 +36,7 @@ COMMUNES = [
     ('fr-clairette-du-languedoc-adissan', 'Adissan', 'Clairette du Languedoc Adissan', ''),
     ('fr-clairette-du-languedoc-aspiran', 'Aspiran', 'Clairette du Languedoc Aspiran', ''),
     ('fr-clairette-du-languedoc-cabrieres', 'Cabrières', 'Clairette du Languedoc Cabrières',
-     'Distinct from the separate AOC « Languedoc » commune DGC Cabrières (red/rosé) and from Lieuran-Cabrières; do not merge.'),
+     'Distinct from the separate AOC « Languedoc » commune DGC Cabrières (red/rosé) and from Lieuran-Cabrières.'),
     ('fr-clairette-du-languedoc-ceyras', 'Ceyras', 'Clairette du Languedoc Ceyras', ''),
     ('fr-clairette-du-languedoc-fontes', 'Fontès', 'Clairette du Languedoc Fontès', ''),
     ('fr-clairette-du-languedoc-le-bosc', 'Le Bosc', 'Clairette du Languedoc Le Bosc',
@@ -62,7 +62,7 @@ def apply_commune(rid, commune, local_name, extra_note):
         'note': (
             'AOC Clairette du Languedoc initially recognised by decree of 28 September 1948; parcel area approved '
             '3 April 1951 (cahier IV.2). Current cahier homologated by décret n° 2011-1389 of 26 October 2011 '
-            '(JORF 29 October 2011). Later amendments not proven absent in 2026-12-28 searches.'
+            '(JORF 29 October 2011). This was last checked on 28 December 2026, so a later amendment may exist.'
         ),
     }
     d['grapes']['permitted'] = ['clairette-blanche']

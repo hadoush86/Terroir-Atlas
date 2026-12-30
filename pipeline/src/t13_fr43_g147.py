@@ -115,7 +115,7 @@ def apply_dgc(rid, dgc, local_name, is_rose, _ct, site_txt, extra_note, _aliases
     d['history'] = {
         'text': (
             f'{dgc} is one of 5 official geographic denominations (DGCs, locally called “crus”) of AOC Côtes '
-            f'd’Auvergne (cahier II; 5/5 identity match). {col_txt}.{en_part} {site_txt} Distinguished in the '
+            f'd’Auvergne (cahier II). {col_txt}.{en_part} {site_txt} Distinguished in the '
             'VDQS arrêté of 14 March 1977 (VDQS recognised 17 May 1951; AOC 25 October 2011; parcel delimitations '
             '3 May 2017 / 17 June 2020; current cahier arrêté of 11 January 2024, JORF 19 January 2024).'
         ),

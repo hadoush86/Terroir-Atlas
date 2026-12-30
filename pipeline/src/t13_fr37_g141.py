@@ -69,7 +69,7 @@ def apply_climat(rid, climat, local_name, extra_note, _aliases):
     note_part = f' {extra_note}' if extra_note else ''
     d['history'] = {
         'text': (
-            f'{climat} is one of 7 official grand cru climats of AOC Chablis grand cru (cahier II; 7/7 mapped; '
+            f'{climat} is one of 7 official grand cru climats of AOC Chablis grand cru (cahier II; '
             f'each climat name indicates origin from that climat’s particular parcel area only, IV.2b).{note_part} '
             'AOC Chablis grand cru was recognised by decree of 13 January 1938 on 7 historic lieux-dits in the '
             'commune of Chablis (parcel areas approved 30 November 2023; current cahier homologated by arrêté '

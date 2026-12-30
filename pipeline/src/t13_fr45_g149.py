@@ -93,8 +93,8 @@ def apply_dgc(rid, dgc, local_name, _ct, site_txt, _tt, hist_extra, _aliases):
     he_part = f' {hist_extra}' if hist_extra else ''
     d['history'] = {
         'text': (
-            f'{dgc} is one of 4 official geographic denominations (DGCs) of AOC Roussette de Savoie (cahier II; '
-            f'4/4 mapped). {site_txt}{he_part} AOC Roussette de Savoie was initially recognised by decree of '
+            f'{dgc} is one of 4 official geographic denominations (DGCs) of AOC Roussette de Savoie (cahier II). '
+            f'{site_txt}{he_part} AOC Roussette de Savoie was initially recognised by decree of '
             '4 September 1973 (parcel approvals 1988–2009; cahier homologated by arrêté of 24 August 2021, '
             'JORF 31 August 2021, BO Agri 7 October 2021).'
         ),

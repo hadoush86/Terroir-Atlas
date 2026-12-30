@@ -36,7 +36,7 @@ EAMB_AXD_FICHE = S(
 # (region_id, climat_name, name_local, extra_note)
 CLIMATS = [
     ('fr-auxey-duresses-premier-cru-bas-des-duresses', 'Bas des Duresses', 'Auxey-Duresses premier cru Bas des Duresses',
-     'Separate official climat from Les Duresses despite the shared element; do not merge or nest.'),
+     'Separate official climat from Les Duresses despite the shared element of the name.'),
     ('fr-auxey-duresses-premier-cru-climat-du-val', 'Climat du Val', 'Auxey-Duresses premier cru Climat du Val',
      'Named in cahier VI.1a/XI among climats where 3,000 vines/ha minimum density and lyre training may apply (vs general 9,000/ha).'),
     ('fr-auxey-duresses-premier-cru-clos-du-val', 'Clos du Val', 'Auxey-Duresses premier cru Clos du Val',
@@ -69,7 +69,7 @@ def apply_climat(rid, climat, local_name, extra_note):
             'AOC Auxey-Duresses initially recognised by decree of 31 July 1937; first premier cru climat list '
             'recognised 1943 (cahier X); parcel and premier cru parcel areas approved 4–5 November 1981 (IV.2). '
             'Current cahier homologated by décret n° 2011-1776 of 5 December 2011 (JORF 7 December 2011). '
-            'Later amendments not proven absent in 2026-12-28 searches.'
+            'This was last checked on 28 December 2026, so a later amendment may exist.'
         ),
     }
     d['grapes']['permitted'] = ['pinot-noir', 'chardonnay-blanc', 'pinot-blanc', 'pinot-gris']
@@ -82,8 +82,8 @@ def apply_climat(rid, climat, local_name, extra_note):
     note_part = f' {extra_note}' if extra_note else ''
     d['history'] = {
         'text': (
-            f'{climat} is one of 9 official premier cru climats of AOC Auxey-Duresses (cahier II; '
-            f'9/9 mapped).{note_part} AOC Auxey-Duresses was recognised by decree of 31 July 1937 (first premier cru '
+            f'{climat} is one of 9 official premier cru climats of AOC Auxey-Duresses (cahier II).'
+            f'{note_part} AOC Auxey-Duresses was recognised by decree of 31 July 1937 (first premier cru '
             'list 1943; parcel areas approved 4–5 November 1981), with the current cahier homologated by décret '
             'n° 2011-1776 of 5 December 2011 (JORF 7 December 2011). Still white or red.'
         ),

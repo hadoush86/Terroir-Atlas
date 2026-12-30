@@ -106,7 +106,7 @@ def apply_climat(rid, climat, local_name, hist_extra, style_extra, _bare_ok, _al
     s_part = f' {style_extra}' if style_extra else ''
     d['history'] = {
         'text': (
-            f'{climat} is one of 4 official premier cru climats of AOC Vougeot (cahier II; 4/4 mapped), all in the '
+            f'{climat} is one of 4 official premier cru climats of AOC Vougeot (cahier II), all in the '
             f'sole commune of Vougeot north of separate red-only Grand Cru AOC Clos de Vougeot.{h_part}{s_part} '
             'AOC Vougeot was recognised by decree of 8 December 1936 (cahier I; cahier X notes 11 September 1936) '
             'and its premier cru list established in 1943 (parcel areas approved 1–2 June 1988; cahier décret '

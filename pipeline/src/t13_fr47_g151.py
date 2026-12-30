@@ -56,7 +56,7 @@ DGCS = [
         (
             'Still red and still dry white only (cahier III; no moelleux or liquoreux Blaye). Malolactic '
             'fermentation compulsory on reds (malic acid ≤0.3 g/l); dry white fermentable sugar ≤4 g/l. '
-            'Distinct from separate AOC Blaye (fr-blaye).'
+            'Distinct from separate AOC Blaye.'
         ),
         (
             'Côtes de Bordeaux DGC (parent AOC recognised 29 October 2009; cahier arrêté 4 June 2026, '
@@ -87,7 +87,7 @@ DGCS = [
         f'Still red only (cahier III; no white under this DGC). {RED_GRAPES_TXT}',
         (
             'Still red only (cahier III; malolactic fermentation compulsory, malic acid ≤0.3 g/l). '
-            'Distinct from separate sweet-white AOC Cadillac (fr-cadillac).'
+            'Distinct from separate sweet-white AOC Cadillac.'
         ),
         (
             'Côtes de Bordeaux DGC (parent AOC recognised 29 October 2009; cahier arrêté 4 June 2026, '

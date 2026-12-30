@@ -76,7 +76,7 @@ def apply_climat(rid, climat, local_name, _aliases):
     d['grapes']['sources'] = srcs
     d['history'] = {
         'text': (
-            f'{climat} is one of 3 official premier cru climats of AOP Pouilly-Vinzelles (cahier II; 3/3 mapped), '
+            f'{climat} is one of 3 official premier cru climats of AOP Pouilly-Vinzelles (cahier II), '
             'all in the sole commune of Vinzelles, Saône-et-Loire (Mâcon/Loché was removed by the 2024 cahier). '
             'AOC Pouilly-Vinzelles was recognised by decree of 27 April 1940; the premier cru mention and its 3 '
             'climats were introduced by arrêté of 18 November 2024 (JORF 20 November 2024, EU PDO-FR-A0936-AM01).'

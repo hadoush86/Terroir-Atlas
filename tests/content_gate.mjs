@@ -24,7 +24,10 @@ const BANNED = [
 // notes of the builders in the page texts themselves (30 Dec 2026: 52 pages said things like "not yet imported into the repo").
 // Checked in every text of the page data, whatever its key; web addresses are left out.
 const NOTES = [/\brepo\b/i, /\brepo-wide\b/i, /\bnot yet imported\b/i, /\billegible in text\b/i, /\bnumeral illegible\b/i, /\bunverified in\b/i,
-  /\bnot (?:fully )?loaded (?:in|from|yet)\b/i, /\bdo not transfer\b/i, /\bchildren mapped\b/i];
+  /\bnot (?:fully )?loaded (?:in|from|yet)\b/i, /\bdo not transfer\b/i, /\bchildren mapped\b/i,
+  // the milder ones (30 Dec 2026, 94 pages): "do not merge", "9/9 mapped", "not proven absent in 2026-12-28 searches", "(fr-blaye)"
+  /\bdo not (?:merge|nest|dedupe)\b/i, /\bdo not confuse with [^.;)]*\bDGC\b/i, /\b(\d+)\/\1 (?:mapped|(?:identity )?match)\b/i, /\bmapped here\b/i,
+  /\bnot proven absent\b/i, /\bnot verified in cahier\b/i, /\bpending region\b/i, /\((?:at|au|be|bg|ch|cl|cy|cz|de|es|fr|gb|gr|hr|hu|it|lu|md|nz|pt|ro|rs|si|sk|us|za)-(?=[a-z-]*[a-z]{3})[a-z-]+\)/];
 const OWN_KEYS = /note|scope|why|what|summary_en|caption|label|status_note|tier_note|boundary_note|selection_note|method/i;
 // locked owner decision: no prices or currency ranges anywhere in the app or curated guidance
 const PRICE_KEY = /^(?:price|prices|price_tier|price_range|cost|budget|pr)$/i;
@@ -742,6 +745,12 @@ const tejS = searchDoc.find(x => x.k === 'region' && x.id === 'pt-dotejo');
 if (!tejS || tejS.t !== 'DO Tejo') hits.push(`search.json: pt-dotejo title expected "DO Tejo", got "${tejS?.t}"`);
 
 // 11. ta-v10-82 Batch 5 (Italy): clean English official texts, complete pages, honest gaps, no prices
+for (const bad of ['separate appellations, do not merge.', 'despite the shared element; do not merge or nest', 'Grand Cru AOP (do not confuse with Bergheim DGC)', '(cahier II; 7/7 mapped)', '(cahier II; 5/5 identity match)',
+  '7 of 9 official DGCs mapped here', 'Later amendments not proven absent in 2026-12-28 searches', 'Visan pending region creation', 'separate AOC Blaye (fr-blaye).'])
+  if (!NOTES.some(re => re.test(bad))) hits.push(`builders' notes self-test FAILED to catch "${bad}"`);
+for (const ok of ['The two streams merge below the village.', 'Growers do not blend the two.', 'Do not confuse it with the grape Montepulciano.', "About 77% of this area's mapped boundary lies inside it.", 'grown on precisely mapped plots',
+  'ceilings 60/60/70', 'granted the registration (05/05/2020)', 'an even match for lamb', 'opens on some days (di-wo-nu-so-jo)', 'grown in the south-east (sub-region)', 'the zone (ny-89)', 'the application is pending'])
+  for (const re of NOTES) if (re.test(ok)) hits.push(`builders' notes self-test: false alarm ${re} on "${ok}"`);
 const PRICE_SELFTEST = ['€ 12', '15 EUR', 'priced at the top', 'a price range'];
 for (const bad of PRICE_SELFTEST) if (!PRICE_TEXT.test(bad) && !CURRENCY_RANGE.test(bad)) hits.push(`price-gate self-test FAILED to catch "${bad}"`);
 for (const ok of ['12–14 °C', '45–95 %', 'prized locally']) if (PRICE_TEXT.test(ok) || CURRENCY_RANGE.test(ok)) hits.push(`price-gate self-test: false alarm on "${ok}"`);

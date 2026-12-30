@@ -75,7 +75,7 @@ DGCS = [
         'Chenonceaux',
         'Touraine Chenonceaux',
         None,
-        'Recognition year is not stated in the 2026 Touraine cahier X read (InterLoire cites 2011; not verified in cahier text). Current cahier homologated by arrêté of 27 October 2026 (JORF 29 October 2026, BO Agri 5 November 2026).',
+        'Recognition year is not stated in the 2026 Touraine cahier X read (InterLoire cites 2011). Current cahier homologated by arrêté of 27 October 2026 (JORF 29 October 2026, BO Agri 5 November 2026).',
         'White and red',
         'Sauvignon Blanc, Côt, Cabernet Franc',
         ['sauvignon-blanc', 'cot', 'cabernet-franc'],
@@ -117,7 +117,7 @@ DGCS = [
         'Oisly',
         'Touraine Oisly',
         None,
-        'Recognition year is not stated in the 2026 Touraine cahier X read (InterLoire cites 2011; not verified in cahier text). Current cahier homologated by arrêté of 27 October 2026 (JORF 29 October 2026, BO Agri 5 November 2026).',
+        'Recognition year is not stated in the 2026 Touraine cahier X read (InterLoire cites 2011). Current cahier homologated by arrêté of 27 October 2026 (JORF 29 October 2026, BO Agri 5 November 2026).',
         'White',
         'Sauvignon Blanc',
         ['sauvignon-blanc'],
@@ -151,7 +151,7 @@ def apply_dgc(rid, dgc, local_name, year_val, year_note, _col, _gs, grape_list, 
     d['history'] = {
         'text': (
             f'{local_name} is one of 5 official geographic denominations (DGCs) of AOC Touraine (cahier II.2; '
-            f'5/5 mapped; separate AOC Touraine Noble Joué is not a Touraine DGC). {year_note}'
+            f'separate AOC Touraine Noble Joué is not a Touraine DGC). {year_note}'
         ),
         'key_dates': dates,
         'sources': srcs,

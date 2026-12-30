@@ -136,7 +136,7 @@ def apply_climat(rid, climat, local_name, hist_extra, style_extra, _bare_ok, _al
     s_part = f' {style_extra}' if style_extra else ''
     d['history'] = {
         'text': (
-            f'{climat} is one of 6 official premier cru climats of AOC Fixin (cahier II; 6/6 mapped).{h_part}{s_part} '
+            f'{climat} is one of 6 official premier cru climats of AOC Fixin (cahier II).{h_part}{s_part} '
             'AOC Fixin was recognised by decree of 8 December 1936 and its premier cru list in 1943 (parcel areas '
             'approved 25 June 2024; current cahier homologated 19 November 2024, JORF 21 November 2024). Still dry '
             'white or red; per-climat commune within Brochon and Fixin is not stated in the 2024 cahier.'

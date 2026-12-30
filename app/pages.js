@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['30 December 2026', '10.369', ['More of the atlas builders’ own notes are gone, from 107 French pages: lines such as “do not merge”, “9/9 mapped” or a page code in brackets. The wine facts in the same sentences stay. No fact was added or changed.']],
   ['30 December 2026', '10.368', ['The atlas builders’ own working notes are gone from 52 area pages, 49 of them French, such as 15 Chablis premier cru pages, Languedoc, Bordeaux and Provence. Where such a note stood in for a missing fact, the page now says plainly that it is not available. No fact was added or changed.']],
   ['30 December 2026', '10.367', ['Eight pages outside France no longer say that no yield, alcohol or ageing rules are published: “Legal rules and ageing” now shows the limits those pages already gave, each with its official source (Bergland, Steirerland, Weinland, English Regional, Welsh Regional, Maltese Islands, Vale dos Vinhedos and Yantai). The Cadillac page now says plainly that its yield ceiling is not available.']],
   ['30 December 2026', '10.366', ['918 French pages no longer say that no yield, alcohol or ageing rules are published. On 845 of them, “Legal rules and ageing” now shows the limits from the guide, with their official sources. The other 73 say that the atlas does not hold the rules for that name yet.']],
