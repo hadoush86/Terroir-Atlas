@@ -33509,6 +33509,27 @@ def _fr_cdb_dgc(rid, dgc, local_name, colour, _pids, grape_short, grapes_txt, st
 for _row in t13fr151.DGCS:
     C[_row[0]] = _fr_cdb_dgc(*_row)
 
+import t13_fr64_g168 as t13fr168
+C[t13fr168.RID] = _fr_cdb_dgc(
+    t13fr168.RID,
+    t13fr168.DGC_NAME,
+    t13fr168.LOCAL_NAME,
+    'Red and white',
+    t13fr168.PERMITTED,
+    t13fr168.GRAPE_SHORT,
+    t13fr168.GRAPES_TXT,
+    t13fr168.STYLE_TXT,
+    t13fr168.LEVELS_TXT,
+    t13fr168.COMMUNES_TXT,
+    t13fr168.TASTE_TXT,
+    t13fr168.AGE_DICT,
+    [],
+    1937,
+    '',
+    '',
+    t13fr168.ALIASES,
+)
+
 
 import t13_fr48_g152 as t13fr152
 
