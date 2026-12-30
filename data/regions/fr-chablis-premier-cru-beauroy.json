@@ -1,0 +1,136 @@
+{
+ "id": "fr-chablis-premier-cru-beauroy",
+ "name": {
+  "local": "Chablis premier cru Beauroy"
+ },
+ "country": "FR",
+ "parent": "fr-chablis",
+ "children": [],
+ "classification": {
+  "scheme": "French AOC (INAO)",
+  "level": "Premier cru climat",
+  "eu_type": null,
+  "register_id": "INAO Chablis premier cru Beauroy",
+  "status": "national_only",
+  "year_created": {
+   "value": 1938,
+   "note": "AOC Chablis initially recognised by decree of 13 January 1938; premier cru parcel area approved 31 January 1978 (cahier IV.2). Current cahier homologated by arrêté of 10 September 2025 (JORF 12 September 2025; EU amendment PDO-FR-A0736-AM02, 6 November 2025)."
+  },
+  "governing_body": "INAO",
+  "status_note": "Official premier cru climat within AOC Chablis (cahier II)"
+ },
+ "identity_sources": [
+  {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-567c3bd8-0c51-425b-a397-05e3b4b23cf0/telechargement",
+   "title": "Cahier des charges de l’AOC « Chablis » (arrêté du 10 septembre 2025, JORF 12 septembre 2025, BO Agri 18 septembre 2025)",
+   "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+   "accessed": "2026-12-28",
+   "tier": "official"
+  },
+  {
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052235330",
+   "title": "Arrêté du 10 septembre 2025 homologuant le cahier des charges de l’AOC « Chablis » (JORF 12 septembre 2025)",
+   "publisher": "Légifrance / Ministère de l’Agriculture",
+   "accessed": "2026-12-28",
+   "tier": "official"
+  }
+ ],
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   3.85199,
+   47.8027
+  ],
+  "bbox": [
+   3.85199,
+   47.8027,
+   3.85199,
+   47.8027
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-567c3bd8-0c51-425b-a397-05e3b4b23cf0/telechargement",
+    "title": "Cahier des charges de l’AOC « Chablis » (arrêté du 10 septembre 2025, JORF 12 septembre 2025, BO Agri 18 septembre 2025)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Marker pin at AOC Chablis centre (marker, not the parcel boundary); official INAO parcel delimitation for this individual premier cru climat is not yet imported into the repo."
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc"
+  ],
+  "unresolved": [],
+  "note": "Still dry white only (cahier III, V & IX.1a): Chardonnay B exclusively (100%, no accessory varieties). Finished wine ≤3 g/l fermentable sugar (or ≤4 g/l if total acidity ≥55.10 meq/l).",
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-567c3bd8-0c51-425b-a397-05e3b4b23cf0/telechargement",
+    "title": "Cahier des charges de l’AOC « Chablis » (arrêté du 10 septembre 2025, JORF 12 septembre 2025, BO Agri 18 septembre 2025)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052235330",
+    "title": "Arrêté du 10 septembre 2025 homologuant le cahier des charges de l’AOC « Chablis » (JORF 12 septembre 2025)",
+    "publisher": "Légifrance / Ministère de l’Agriculture",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Beauroy is one of 40 official premier cru climats in 17 principal-name groups under AOC Chablis (cahier II; 25 of 40 have individual pages after Group 160). Principal climat of its cahier II group: the name « Beauroy » may also be given to wines from Côte de Savant and Troesmes (II.4). AOC Chablis was recognised by decree of 13 January 1938 (premier cru parcel area approved 31 January 1978), and the current cahier was homologated by arrêté of 10 September 2025 (JORF 12 September 2025; EU AM02 6 November 2025). Still dry white only, 100% Chardonnay.",
+  "key_dates": [
+   {
+    "year": 1938,
+    "event": "AOC Chablis initially recognised (decree of 13 January 1938)"
+   },
+   {
+    "year": 1978,
+    "event": "Chablis and premier cru parcel areas approved (31 January 1978)"
+   },
+   {
+    "year": 2025,
+    "event": "Current cahier homologated (arrêté of 10 September 2025; EU AM02 6 November 2025)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-567c3bd8-0c51-425b-a397-05e3b4b23cf0/telechargement",
+    "title": "Cahier des charges de l’AOC « Chablis » (arrêté du 10 septembre 2025, JORF 12 septembre 2025, BO Agri 18 septembre 2025)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052235330",
+    "title": "Arrêté du 10 septembre 2025 homologuant le cahier des charges de l’AOC « Chablis » (JORF 12 septembre 2025)",
+    "publisher": "Légifrance / Ministère de l’Agriculture",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/eli/C/2026/744/oj/eng",
+    "title": "EU standard amendment communication, ‘Chablis’ PDO-FR-A0736-AM02 (6 November 2025, C/2026/744)",
+    "publisher": "European Commission, EUR-Lex / eAmbrosia",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ }
+}
