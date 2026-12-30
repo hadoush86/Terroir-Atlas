@@ -153,16 +153,21 @@
   "na": "Not available: no checked source gives decanting advice for Chablis premier cru Beauroy."
  },
  "age": {
-  "na": "Not available: no checked source says how long Chablis premier cru Beauroy keeps (cahier X mentions 8–10 years only at level, not per climat)."
+  "text": "The official rule book says of Chablis premier cru wines as a whole that they are wines to keep, at their fullest after 8 to 10 years. It gives no separate figure for Beauroy.",
+  "src": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-567c3bd8-0c51-425b-a397-05e3b4b23cf0/telechargement",
+    "title": "Cahier des charges de l’AOC « Chablis » (arrêté du 10 septembre 2025, JORF 12 septembre 2025, BO Agri 18 septembre 2025)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
  },
  "food": {
   "na": "Not available: the checked BO Agri Chablis cahier names no specific dish pairings for Chablis premier cru Beauroy."
  },
- "foods": [
-  "seafood",
-  "poultry",
-  "cheese"
- ],
+ "foods": [],
  "try": [
   {
    "id": "fr-chablis",

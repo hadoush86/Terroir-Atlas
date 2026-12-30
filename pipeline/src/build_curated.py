@@ -31648,7 +31648,7 @@ def _fr_chablis_1er(climat, local_name, role_note):
                 'homologated 10 September 2025, EU AM02 6 November 2025): base yield 58 hl/ha (ceiling 73); min '
                 'sugar 170 g/l (10.5% potential); max total alcohol after enrichment 13.5%; finished wine ≤3 g/l '
                 'fermentable sugar (≤4 g/l if total acidity ≥55.10 meq/l); no fixed cahier consumer-release date '
-                '(follows rural code art. D. 645-17). 10 of 40 official climats currently have individual atlas pages.'
+                '(follows rural code art. D. 645-17). 25 of 40 official climats currently have individual atlas pages.'
             ),
             'src': srcs,
         },
@@ -31671,9 +31671,17 @@ def _fr_chablis_1er(climat, local_name, role_note):
             'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
         },
         'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
-        'age': {'na': f'Not available: no checked source says how long {local_name} keeps (cahier X mentions 8–10 years only at level, not per climat).'},
+        # Section X, on the premier cru wines as a whole: « Ces vins sont des vins de garde, atteignant leur plénitude
+        # lorsqu’ils sont conservés de 8 ans à 10 ans. » It names no climat, and no dish, so no Goes-with tags.
+        'age': {
+            'text': (
+                'The official rule book says of Chablis premier cru wines as a whole that they are wines to keep, at their '
+                f'fullest after 8 to 10 years. It gives no separate figure for {climat}.'
+            ),
+            'src': [t13fr134.CDC_CHB],
+        },
         'food': {'na': f'Not available: the checked BO Agri Chablis cahier names no specific dish pairings for {local_name}.'},
-        'foods': ['seafood', 'poultry', 'cheese'],
+        'foods': [],
         'try': [
             {'id': 'fr-chablis', 'why': 'Parent village AOC across 17 Yonne communes'},
             {'id': 'fr-chablis-grand-cru', 'why': 'Separate Grand Cru AOC (7 climats on the right bank)'},
@@ -33758,10 +33766,6 @@ import t13_fr56_g160 as t13fr160
 
 for _rid, _climat, _local_name, _role_note in t13fr160.CLIMATS:
     _g = _fr_chablis_1er(_climat, _local_name, _role_note)
-    _g['levels'] = {
-        'text': _g['levels']['text'].replace('10 of 40 official climats', '25 of 40 official climats'),
-        'src': _g['levels']['src'],
-    }
     _g['area'] = {
         'text': (
             _g['area']['text']
