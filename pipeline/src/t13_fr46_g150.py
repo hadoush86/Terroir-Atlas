@@ -174,7 +174,7 @@ def apply_dgc(rid, dgc, local_name, permitted_ids, _gs, grapes_note, _ct, site_t
     d['history'] = {
         'text': (
             f'{dgc} is one of 5 official geographic denominations (DGCs) of AOC Côtes du Roussillon Villages '
-            f'(cahier II; this atlas has pages for 4 of the 5, not for Latour-de-France). {site_txt} {hist_extra} Parent AOC Côtes du '
+            f'(cahier II; all 5 official DGCs have pages in this atlas). {site_txt} {hist_extra} Parent AOC Côtes du '
             'Roussillon Villages was initially recognised by decree of 28 March 1977 (cahier homologated by arrêté '
             'of 26 November 2025, JORF 3 December 2025, BO Agri 11 December 2025).'
         ),
