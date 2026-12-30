@@ -29725,6 +29725,20 @@ def _fr_beaujolais_commune(commune, local_name, dept):
 
 for _rid, _commune, _local, _dept in t13fr114.COMMUNES:
     C[_rid] = _fr_beaujolais_commune(_commune, _local, _dept)
+import t13_fr61_g165 as t13fr165
+for _rid, _commune, _local, _dept, _xy, _rk, _inao, _extra in t13fr165.NEW_COMMUNES:
+    _g = _fr_beaujolais_commune(_commune, _local, _dept)
+    _g['checked'] = '2026-12-30'
+    _g['area'] = {
+        'text': (
+            f'Delimited parcels within the commune of {_commune} ({_dept}), one of 30 northern Beaujolais '
+            'communes authorised to append their commune name to AOC Beaujolais. Placed with a marker pin '
+            f'in {_commune} (a marker, not the parcel boundary). Per-commune soil details are not stated in '
+            'the checked official specification.'
+        ),
+        'src': [t13fr114.CDC_BJ26, _inao],
+    }
+    C[_rid] = _g
 
 
 import t13_fr11_g115 as t13fr115
