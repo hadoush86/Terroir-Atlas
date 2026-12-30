@@ -33668,6 +33668,92 @@ def _fr_edm_hb():
 
 C[t13fr158.RID] = _fr_edm_hb()
 
+import t13_fr55_g159 as t13fr159
+
+
+def _fr_arbois_pupillin():
+    local_name = t13fr159.LOCAL_NAME
+    srcs = [t13fr159.CDC_ARBOIS]
+    return {
+        'wine': local_name,
+        'colour': 'White, red and rosé',
+        'grape': t13fr159.GRAPE_SHORT,
+        'say': [{'text': local_name, 'na': f'The checked Arbois cahier gives no pronunciation guide for {local_name}.', 'src': srcs}],
+        'taste': {
+            'text': (
+                'Cahier X suitability note (no full Pupillin-only tasting sheet): Pupillin sits south of Arbois on '
+                'deep, clayey, compact variegated marl over steep slopes rich in limestone scree, described as '
+                'especially favourable to red wines, notably Poulsard (generally vinified red, light ruby, fruity).'
+            ),
+            'general': True,
+            'src': srcs,
+        },
+        'style': {
+            'text': (
+                'Still white, red and rosé (cahier III; no Pupillin-only colour restriction): finished fermentable '
+                'sugar ≤3 g/l; red malic acid ≤0.4 g/l; wood pieces prohibited; max alcohol after enrichment 13.5% '
+                'red/rosé, 14.0% white (IX.1). Label shows « Pupillin » immediately after « Arbois » in characters '
+                'no larger than the appellation’s (XII.2b); cadastral lieu-dit may be added at half size (XII.2c). '
+                'Whether Pupillin may combine with « vin jaune » or « vin de paille » on one label is not expressly '
+                'addressed in the cahier text read.'
+            ),
+            'src': srcs,
+        },
+        'grapes': {
+            'text': (
+                'Still white, red and rosé (cahier III & V.1): white principals Chardonnay B and Savagnin B, accessories '
+                'Pinot Noir N, Poulsard N (locally Ploussard) and Trousseau N; red/rosé principals Pinot Noir N, '
+                'Poulsard N and Trousseau N, accessories Chardonnay B and Savagnin B. Principals ≥80% of plantings; '
+                'blends majority principal varieties, never accessories alone. Convention adaptation varieties (≤5% of '
+                'plantings, <10% of each marketed blend): Aligoté B, Chenin B, Enfariné N, Marsanne B, Roussane B and '
+                'Sacy B (white); Béclan N, Enfariné N, Franc Noir de Haute-Saône N and Gamay N (red/rosé).'
+            ),
+            'src': srcs,
+        },
+        'levels': {
+            'text': (
+                'Arbois DGC (cahier II.3; parent AOC decree 15 May 1936; Pupillin parcel area approved 1–2 June 1989; '
+                'current cahier arrêté 2 September 2022, AGRT2221731A, JORF 9 September 2022, BO du MASA 15 September '
+                '2022; DGC recognition date unverified in cahier read): no separate Pupillin yield or ripeness — '
+                'parent still rules apply: yield 60 hl/ha white (ceiling 78), 55 red/rosé (ceiling 66); density '
+                '≥5,000 vines/ha except terraces; max load 11,000 kg/ha (VI.1); ripeness white 161 g/l (10.5% natural), '
+                'black 153 g/l (10.0% natural) (VII.2). No general minimum élevage date for still Arbois/Pupillin; '
+                'release per article D.645-17 (not keeping years).'
+            ),
+            'src': srcs,
+        },
+        'area': {
+            'text': (
+                'Single commune in Jura (cahier IV.1b, 2021 code): Pupillin alone for harvest, vinification, '
+                'elaboration and élevage (immediate-proximity area excludes Pupillin; parcel area approved '
+                '1–2 June 1989).'
+            ),
+            'src': srcs,
+        },
+        'temp': {
+            'text': 'General guide: 8–10 °C for dry whites and rosés; 14–16 °C for light reds.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')],
+        },
+        'glass': {
+            'text': 'General guidance: a stemmed glass that closes in at the top, with a narrower bowl for whites and rosés and a wider bowl for reds; fill it to about a third.',
+            'general': True,
+            'src': [S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')],
+        },
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {local_name}.'},
+        'age': {'na': f'Not available: the checked Arbois cahier gives no numbered keeping duration for {local_name} (cahier X mentions 50–100 years for vin jaune only, not still Pupillin; D.645-17 release is not keeping years).'},
+        'food': {'na': f'Not available: the checked Arbois cahier names no specific dish pairings for {local_name}.'},
+        'foods': ['poultry', 'cheese', 'meat', 'seafood'],
+        'try': [
+            {'id': 'fr-arbois', 'why': 'Parent Jura appellation covering still wines, vin jaune and vin de paille'},
+            {'id': 'fr-chateau-chalon', 'why': 'Neighbouring Jura appellation dedicated to Savagnin vin jaune'},
+        ],
+        'producers': NO_TIERS8(local_name),
+    }
+
+
+C[t13fr159.RID] = _fr_arbois_pupillin()
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
