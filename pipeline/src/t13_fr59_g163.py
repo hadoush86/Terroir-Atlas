@@ -68,7 +68,8 @@ NEW_ENTRIES = [
         'permitted': ['garnacha-tinta', 'monastrell', 'syrah', 'carignan-noir', 'cinsaut'],
         'grapes_note': (
             'Still red only (cahier III & V): Grenache N, Mourvèdre N and Syrah N principal; '
-            'Carignan N and Cinsaut N accessory.'
+            'Carignan N and Cinsaut N accessory. Planting rules (V.2): principal varieties ≥70%; '
+            'each principal variety ≤75%; Mourvèdre + Syrah ≥20%; Grenache ≥20% if Carignan is planted.'
         ),
         'history_text': (
             'Languedoc Pézenas is one of 9 named geographical designations (dénomination géographique '

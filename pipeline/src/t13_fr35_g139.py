@@ -47,7 +47,7 @@ DGCS = [
         'communes': 'Cabrières (Hérault).',
         'ripeness': 'Red 207 g/l (12.5% potential); rosé 202 g/l (12.0%) (VII).',
         'yields': 'Red 42 hl/ha (ceiling 50); rosé 46 hl/ha (ceiling 50) (VIII).',
-        'elevage': 'Red élevage until 15 May N+1, consumer release 1 June N+1; rosé release per art. D. 645-17 (IX) — ageing before sale, not Keeps for.',
+        'elevage': 'Red élevage until 15 May N+1, consumer release 1 June N+1; rosé release per art. D. 645-17 (IX) — ageing before sale.',
         'character': 'Schist cirque; pastel fruity and floral rosés (Cinsaut always present), deep reds with silky tannins and grilled/mineral notes (cahier X).',
         'extra': 'Distinct from Clairette du Languedoc Cabrières (different AOC, white/liqueur). Remains a Languedoc DGC in the 11 August 2026 cahier.',
         'try': [
@@ -70,7 +70,7 @@ DGCS = [
         'communes': 'Castelnau-le-Lez, Mauguio, Montpellier and Saint-Aunès (Hérault).',
         'ripeness': '202 g/l (12.0% potential) (VII).',
         'yields': '42 hl/ha (ceiling 50) (VIII).',
-        'elevage': 'Élevage until 15 May N+1, consumer release 1 June N+1 (IX) — ageing before sale, not Keeps for.',
+        'elevage': 'Élevage until 15 May N+1, consumer release 1 June N+1 (IX) — ageing before sale.',
         'character': 'Villafranchian red clay and pebble terrace east of Montpellier; warm, round, ripe reds (cahier X).',
         'extra': '',
         'try': [
@@ -93,7 +93,7 @@ DGCS = [
         'communes': 'Narbonne (Aude).',
         'ripeness': '202 g/l (12.0% potential) (VII).',
         'yields': '42 hl/ha (ceiling 50) (VIII).',
-        'elevage': 'Élevage until 15 May N+1, consumer release 1 June N+1 (IX) — ageing before sale, not Keeps for.',
+        'elevage': 'Élevage until 15 May N+1, consumer release 1 June N+1 (IX) — ageing before sale.',
         'character': 'Old Aude terraces toward Étang de Bages with stony rolled pebbles and <500 mm rainfall; warm, often spicy reds where Mourvèdre and Syrah thrive (cahier X).',
         'extra': '',
         'try': [
@@ -116,7 +116,7 @@ DGCS = [
         'communes': 'Entre-Vignes (delegated commune of Saint-Christol, Hérault) per 2026 cahier IV.1c.',
         'ripeness': '202 g/l (12.0% potential) (VII).',
         'yields': '42 hl/ha (ceiling 50) (VIII).',
-        'elevage': 'Élevage until 15 May N+1, consumer release 1 June N+1 (IX) — ageing before sale, not Keeps for.',
+        'elevage': 'Élevage until 15 May N+1, consumer release 1 June N+1 (IX) — ageing before sale.',
         'character': '50–100 m in the eastern Grés de Montpellier area; bright, intense, structured reds with black pepper and candied fruit, noted as apt for long ageing (cahier X; no year range stated).',
         'extra': 'Lies inside the overlapping Grés de Montpellier AOC area (separate AOC since 2024).',
         'try': [
@@ -139,7 +139,7 @@ DGCS = [
         'communes': 'Castries, Saint-Drézéry and Sussargues (Hérault).',
         'ripeness': '207 g/l (12.5% potential) (VII).',
         'yields': '40 hl/ha (ceiling 45) — lowest yield cap among Languedoc DGCs (VIII).',
-        'elevage': 'Élevage until 15 August N+1, consumer release 1 September N+1 (IX) — ageing before sale, not Keeps for.',
+        'elevage': 'Élevage until 15 August N+1, consumer release 1 September N+1 (IX) — ageing before sale.',
         'character': '70–160 m limestone soils northeast of Grés de Montpellier; ample, concentrated reds with black fruit, liquorice and spice (cahier X).',
         'extra': 'Lies inside the overlapping Grés de Montpellier AOC area (separate AOC since 2024). Transitional parcels to 2030 harvest (XI.1).',
         'try': [
@@ -161,7 +161,7 @@ DGCS = [
         'communes': "Juvignac, Lavérune, Murviel-lès-Montpellier, Pignan and Saint-Georges-d'Orques (Hérault).",
         'ripeness': '207 g/l (12.5% potential) (VII).',
         'yields': '42 hl/ha (ceiling 48) (VIII).',
-        'elevage': 'Élevage until 15 June N+1, consumer release 1 July N+1 (IX) — ageing before sale, not Keeps for.',
+        'elevage': 'Élevage until 15 June N+1, consumer release 1 July N+1 (IX) — ageing before sale.',
         'character': '50–150 m west of Montpellier on limestone and Villafranchian terraces; Syrah/Grenache-led reds with freshness, structure and good keeping potential (cahier X; no year range stated; barrel seal dates to 1738).',
         'extra': 'Lies inside the overlapping Grés de Montpellier AOC area (separate AOC since 2024).',
         'try': [
@@ -186,7 +186,7 @@ DGCS = [
         'communes': 'Arboras, Jonquières, Saint-Guiraud and Saint-Saturnin (Hérault; listed as Saint-Saturnin-de-Lucian in parent IV.1a).',
         'ripeness': '202 g/l (12.0% potential) for both red and rosé (VII).',
         'yields': 'Red 42 hl/ha (ceiling 50); rosé 50 hl/ha (ceiling 55) (VIII).',
-        'elevage': 'Red élevage until 15 August N+1, consumer release 1 September N+1; rosé release per art. D. 645-17 (IX) — ageing before sale, not Keeps for.',
+        'elevage': 'Red élevage until 15 August N+1, consumer release 1 September N+1; rosé release per art. D. 645-17 (IX) — ageing before sale.',
         'character': 'Terrasses du Larzac area under the Rocher des Deux Vierges (536 m); aromatic reds with ripe red fruit and present structure, and pastel floral/fruity rosés (cahier X).',
         'extra': 'Lies inside the overlapping Terrasses du Larzac AOC area (separate AOC). Neighbouring Montpeyroux became a separate AOC on 11 August 2026.',
         'try': [
@@ -221,7 +221,7 @@ def apply_dgc(item):
     d['history'] = {
         'text': (
             f"{item['dgc']} is one of 9 official DGCs of AOC Languedoc under the 11 August 2026 cahier "
-            f"(this atlas has pages for 7 of the 9, not for Pézenas and Sommières).{extra_part} "
+            f"(all 9 official DGCs have pages in this atlas).{extra_part} "
             'VDQS origins date to 1951–1955; AOC Coteaux du Languedoc was recognised 24 December 1985 and '
             'renamed AOC Languedoc on 30 April 2007.'
         ),

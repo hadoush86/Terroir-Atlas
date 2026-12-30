@@ -74,7 +74,7 @@ DGCS = [
             'and ≥5 hl/ha below appellation yield); max load 8,500 kg/ha (6,500 kg/ha irrigated DGC); young-vine '
             'entry 3rd year; irrigation may be authorised (VI.3). Ripeness: rosé 187 g/l (11.5% natural); red '
             '207 g/l (12.0% natural). Red élevage at least until 15 August after harvest, release from 1 September '
-            '(minimum before sale, not keeping years); rosé release per D.645-17 (no cahier date).'
+            '(minimum before sale); rosé release per D.645-17 (no cahier date).'
         ),
         (
             '9 communes (cahier IV.1b): 7 in Bouches-du-Rhône (Châteauneuf-le-Rouge, Meyreuil, Peynier, Puyloubier, '
@@ -132,7 +132,7 @@ DGCS = [
             'below appellation yield); max load 8,500 kg/ha (6,500 kg/ha irrigated DGC); young-vine entry 3rd '
             'year; irrigation may be authorised (VI.3). Ripeness: white and rosé 187 g/l (11.5% natural); red '
             '207 g/l (12.0% natural). Red élevage at least until 15 August after harvest, release from 1 September '
-            '(minimum before sale, not keeping years); white and rosé release per D.645-17 (no cahier date).'
+            '(minimum before sale); white and rosé release per D.645-17 (no cahier date).'
         ),
         (
             '4 communes in Var (cahier IV.1d): Hyères and La Londe-les-Maures in full; Bormes-les-Mimosas and '

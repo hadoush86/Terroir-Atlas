@@ -54,8 +54,7 @@ DGCS = [
             'yield 40 hl/ha (ceiling 50) vs parent red 45 (54); density ≥4,000 vines/ha; parcel load ≤7,500 kg/ha '
             '(irrigated ≤5,500); short pruning max 6 spurs × 1 bud; vines from 9th year after planting (8th after '
             'grafting, VIII.3); must sugar ≥207 g/l (Carignan ≥214 g/l; ≥12.5% natural); élevage at least until '
-            '15 November following harvest, release from 1 December (IX dates; minimum before sale, not keeping '
-            'years; cahier X also mentions 12 months). No max-alcohol-after-enrichment cap stated in 2024 cahier IX.'
+            '15 November following harvest, release from 1 December (IX dates; minimum before sale; cahier X also mentions 12 months). No max-alcohol-after-enrichment cap stated in 2024 cahier IX.'
         ),
         '5 communes in Hérault (cahier IV.1b, 2023 code): Berlou, Cessenon-sur-Orb, Prades-sur-Vernazobre, Roquebrun and Vieussan.',
         (
@@ -88,8 +87,7 @@ DGCS = [
             'yield 40 hl/ha (ceiling 50) vs parent red 45 (54); density ≥4,000 vines/ha; parcel load ≤7,500 kg/ha '
             '(irrigated ≤5,500); short pruning max 6 spurs × 1 bud; vine age from 4th year for Grenache/Mourvèdre/'
             'Syrah and 9th year for Carignan (VIII.3); must sugar ≥207 g/l (≥12.5% natural); élevage at least '
-            'until 15 November following harvest, release from 1 December (IX dates; minimum before sale, not '
-            'keeping years; cahier X also mentions 12 months). No max-alcohol-after-enrichment cap stated in 2024 cahier IX.'
+            'until 15 November following harvest, release from 1 December (IX dates; minimum before sale; cahier X also mentions 12 months). No max-alcohol-after-enrichment cap stated in 2024 cahier IX.'
         ),
         '4 communes in Hérault (cahier IV.1c, 2023 code): Cessenon-sur-Orb, Roquebrun, Saint-Nazaire-de-Ladarez and Vieussan.',
         (
