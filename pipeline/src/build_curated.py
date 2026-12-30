@@ -33754,6 +33754,32 @@ def _fr_arbois_pupillin():
 
 C[t13fr159.RID] = _fr_arbois_pupillin()
 
+import t13_fr56_g160 as t13fr160
+
+for _rid, _climat, _local_name, _role_note in t13fr160.CLIMATS:
+    _g = _fr_chablis_1er(_climat, _local_name, _role_note)
+    _g['levels'] = {
+        'text': _g['levels']['text'].replace('10 of 40 official climats', '25 of 40 official climats'),
+        'src': _g['levels']['src'],
+    }
+    _g['area'] = {
+        'text': (
+            _g['area']['text']
+            + ' Map shows a marker pin at AOC Chablis centre (marker, not the parcel boundary; individual '
+            'INAO parcel delimitation is not yet imported into the repo).'
+        ),
+        'src': _g['area']['src'],
+    }
+    C[_rid] = _g
+
+C['fr-chablis']['levels'] = {
+    'text': C['fr-chablis']['levels']['text'].replace(
+        '10 of the 40 currently have individual pages in this atlas (30 absent repo-wide).',
+        '25 of the 40 currently have individual pages in this atlas (15 remain to be added).'
+    ),
+    'src': C['fr-chablis']['levels']['src'],
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
