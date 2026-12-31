@@ -33758,6 +33758,30 @@ for (_rid, _local, _scope, _loc_label, _yr, _reg_id, _alt_label, _trylist, _alia
         'producers': NO_TIERS8(_local),
     }
 
+import t13_ar_huaco_g178 as t13ar178
+C[t13ar178.RID] = {
+    'wine': 'Huaco I.G. (Sanagasta, La Rioja)',
+    'colour': 'Red, white and rosé',
+    'grape': 'Any INV-approved Vitis vinifera',
+    'taste': {'na': 'Not available: INV Resolución 6/2026 (RESOL-2026-6-APN-INV#MEC) and Ley 25.163 give no tasting profile for Huaco / Valle de Huaco I.G.'},
+    'style': {'text': 'Recognised Indicación Geográfica (I.G.) “Huaco” and official synonym “Valle de Huaco” in Departamento Sanagasta, La Rioja (INV RESOL-2026-6-APN-INV#MEC, 16 October 2026); Ley 25.163 sets no single wine style or colour.', 'src': t13ar178.SRCS_HUACO},
+    'levels': {'text': f'Huaco / Valle de Huaco Indicación Geográfica (I.G.) (Departamento Sanagasta, Provincia de La Rioja; INV RESOL-2026-6-APN-INV#MEC, sanctioned 16 October 2026, published in Boletín Oficial 22 October 2026). {t13ar178.IG_RULE_BASE}', 'src': t13ar178.SRCS_HUACO},
+    'grapes': {'text': t13ar178.IG_NO_SINGLE_GRAPE_LIST, 'src': t13ar178.SRCS_HUACO},
+    'area': {'text': 'Departamento Sanagasta, Provincia de La Rioja, Argentina (INV Resolución 6/2026, RESOL-2026-6-APN-INV#MEC). Map shows a marker pin at the INV resolution map centre (a marker, not the delimited polygon boundary).', 'src': t13ar178.SRCS_HUACO},
+    'temp': MIX_TEMP9,
+    'glass': MIX_GLASS9,
+    'decant': {'na': 'Not available: no checked source gives decanting advice for Huaco wines.'},
+    'age': {'na': 'Not available: no checked source states how many years Huaco wines keep.'},
+    'food': {'na': 'Not available: INV Resolución 6/2026 and Ley 25.163 name no specific dish pairings for Huaco.'},
+    'foods': [],
+    'try': [
+        {'id': 'ar-sanagasta', 'why': 'Encompassing Sanagasta department I.G. in La Rioja'},
+        {'id': 'ar-la-rioja-argentina', 'why': 'Encompassing La Rioja Argentina province I.G.'},
+        {'id': 'ar-famatina', 'why': 'Neighbouring La Rioja I.G.'},
+    ],
+    'producers': NO_TIERS8('Huaco'),
+}
+
 
 import t13_fr48_g152 as t13fr152
 
