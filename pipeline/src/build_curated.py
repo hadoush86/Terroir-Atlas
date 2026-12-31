@@ -33653,6 +33653,31 @@ for (_rid, _local, _pid, _pname, _afr, _trylist, _aliases, _use_wl) in t13za173.
         'producers': NO_TIERS8(_local),
     }
 
+import t13_za5_g174 as t13za174
+for (_rid, _local, _rname, _pname, _afr, _st_ov, _ar_ov, _trylist, _aliases, _use_wl) in t13za174.ZA_PACK5:
+    _srcs = t13za174.SRCS_WL if _use_wl else t13za174.SRCS_BASE
+    _afr_s = f' / {_afr}' if _afr and _afr not in _local else ''
+    _style_txt = _st_ov or f'Demarcated Wine of Origin ward within {_pname} in the {_rname} region; WO law sets no single wine style or colour.'
+    _area_txt = _ar_ov or f'{_local}{_afr_s} ward within {_pname}, {_rname}, Western Cape, South Africa (February 2026 SAWIS/WOSA list).'
+    C[_rid] = {
+        'wine': f'{_local} WO ({_rname} ward)',
+        'colour': 'Red, white and rosé',
+        'grape': 'Any designated WO cultivar',
+        'taste': {'na': f'Not available: the checked SAWIS and WOSA Wine of Origin documents give no tasting profile for {_local}.'},
+        'style': {'text': _style_txt, 'src': _srcs},
+        'levels': {'text': f'{_local}{_afr_s} WO ward (within {_pname}, {_rname}, Western Cape; February 2026 list). {t13za174.WARD_DEF} {t13za174.WO_RULE_BASE}', 'src': _srcs},
+        'grapes': {'text': t13za174.NO_SINGLE_GRAPE_LIST, 'src': _srcs},
+        'area': {'text': _area_txt, 'src': _srcs},
+        'temp': MIX_TEMP9,
+        'glass': MIX_GLASS9,
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {_local} wines.'},
+        'age': {'na': f'Not available: no checked source states how many years {_local} wines keep.'},
+        'food': {'na': f'Not available: the checked SAWIS and WOSA Wine of Origin documents name no specific dish pairings for {_local}.'},
+        'foods': [],
+        'try': _trylist,
+        'producers': NO_TIERS8(_local),
+    }
+
 
 import t13_fr48_g152 as t13fr152
 
