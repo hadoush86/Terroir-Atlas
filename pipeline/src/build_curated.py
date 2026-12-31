@@ -35358,6 +35358,48 @@ for (_rid, _disp, _local_name, _cc, _lvl, _reg_id, _year, _reg_date, _story, _ar
         'producers': NO_TIERS8(_disp),
     }
 
+import t13_al1_g206 as t13al206
+for (_rid, _disp, _slug, _tl, _aliases) in t13al206.AL_PACK1:
+    _srcs = t13al206.al_srcs(_slug, _disp)
+    C[_rid] = {
+        'story': (
+            f'{_disp} is protected as a wine Protected Geographical Indication (PGI) on the '
+            f'UK Protected Geographical Food and Drink Names register (DEFRA, registered 6 May 2021). '
+            f'The UK register entry protects the geographical name without prescribing a single '
+            f'wine style, colour, or permitted grape list.'
+        ),
+        'look': {
+            'na': f'Not available: the UK GI register entry does not prescribe a single colour or appearance for {_disp}.'
+        },
+        'smell': {
+            'na': f'Not available: the UK GI register entry does not define aroma descriptors for {_disp}.'
+        },
+        'taste': {
+            'na': f'Not available: the UK GI register entry does not define flavour descriptors for {_disp}.'
+        },
+        'grapes': {
+            'na': f'Not available: the checked UK GI register entry for {_disp} does not list permitted grape varieties.'
+        },
+        'levels': {
+            'text': f'UK GI register (DEFRA): Protected Geographical Indication (PGI), registered 6 May 2021.',
+            'src': _srcs,
+        },
+        'area': {
+            'text': f'Albanian wine geographical indication listed on the UK GI register (DEFRA, 6 May 2021) as {_disp}.',
+            'src': _srcs,
+        },
+        'wine': f'{_disp} — PGI (UK GI register)',
+        'rules': {
+            'text': f'Protected as a wine PGI on the UK GI register (DEFRA, 6 May 2021); the register summary lists protection status without yield or grape-list limits.',
+            'src': _srcs,
+        },
+        'age': {'na': f'Not available: no checked official source states how many years {_disp} wines keep.'},
+        'food': {'na': f'Not available: the UK GI register names no specific dish pairings for {_disp}.'},
+        'foods': [],
+        'try': _tl,
+        'producers': NO_TIERS8(_disp),
+    }
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
