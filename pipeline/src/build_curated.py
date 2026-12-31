@@ -34243,6 +34243,55 @@ for (_rid, _local, _alts, _code, _kind, _est, _pid, _xy, _rk, _mp, _sub, _trylis
         'producers': NO_TIERS8(_local),
     }
 
+import t13_rs_vinogorja_g195 as t13rs195
+for (_rid, _local, _prefix, _code, _pid, _plbl, _xy, _rk, _mp, _sub, _trylist, _aliases) in t13rs195.RS_VINOGORJA:
+    _srcs = t13rs194.SRCS_RS_OFFICIAL
+    _off = f'{_prefix} / {_local} ({_code})'
+    C[_rid] = {
+        'wine': f'{_local} ({_prefix})',
+        'colour': 'Red, white and rosé',
+        'grape': 'Nationally authorised Vitis vinifera',
+        'say': [{'text': _prefix, 'na': f'The checked Serbian rulebooks give no pronunciation guide for {_prefix}.', 'src': [t13rs192.RS_REJ_FAO]}],
+        'taste': {'na': f'Not available: the checked official Serbian rulebooks give no tasting profile for {_local}.'},
+        'style': {
+            'text': (
+                f'{_off} in {_plbl} is a PDO-level eligible vinogorje (K.P.K. / K.G.P.K.) listed in Prilog 2 '
+                f'of Serbia’s 2015 rejonizacija (eligibility does not by itself signify an established PDO); '
+                f'Prilog 2 specifies no single wine style or colour.'
+            ),
+            'src': _srcs,
+        },
+        'levels': {
+            'text': (
+                f'Serbia (national): PDO-level eligible vinogorje (K.P.K. / K.G.P.K.) — {_off} in {_plbl}. '
+                f'{t13rs192.RS_LEVEL_RULE}'
+            ),
+            'src': _srcs,
+        },
+        'grapes': {
+            'text': (
+                'Prilog 2 of Serbia’s 2015 rejonizacija prescribes no fixed grape variety list for this '
+                'vinogorje; permitted cultivars are defined in the national product specification if a PDO is established.'
+            ),
+            'src': _srcs,
+        },
+        'area': {
+            'text': (
+                f'Official Serbian vinogorje {_off} within {_plbl} ({_mp}; Prilog 2, 2015 rejonizacija). '
+                f'Approximate map marker only; no official vector boundary polygon is loaded in the atlas.'
+            ),
+            'src': _srcs,
+        },
+        'temp': MIX_TEMP9,
+        'glass': MIX_GLASS9,
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {_local} wines.'},
+        'age': {'na': f'Not available: no checked source states how many years {_local} wines keep.'},
+        'food': {'na': f'Not available: the checked official Serbian rulebooks name no specific dish pairings for {_local}.'},
+        'foods': [],
+        'try': _trylist,
+        'producers': NO_TIERS8(_local),
+    }
+
 import t13_fr48_g152 as t13fr152
 
 
