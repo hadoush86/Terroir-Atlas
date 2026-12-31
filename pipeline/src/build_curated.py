@@ -33914,6 +33914,31 @@ for (_rid, _local, _lvl, _scope, _limit, _term, _secano, _trylist, _aliases) in 
         'producers': NO_TIERS8(_local),
     }
 
+import t13_ch1_g186 as t13ch186
+for (_rid, _local, _lvl, _canton, _colour, _area, _trylist, _aliases) in t13ch186.CH_PACK1:
+    _style_txt = (
+        f'Protected Swiss {_lvl} ({_canton}) registered in the OFAG/BLW Federal Directory of Wine AOCs (1 January 2026); '
+        + (f'dedicated to {_colour.lower()} wines under Ticino cantonal DOC rules.' if _colour != 'Red, white and rosé' else 'Swiss federal AOC law sets no single wine style or colour (cantonal regulations define permitted styles).')
+    )
+    C[_rid] = {
+        'wine': f'{_local} AOC ({_lvl})',
+        'colour': _colour,
+        'grape': 'Cantonally authorised Vitis vinifera',
+        'taste': {'na': f'Not available: the checked OFAG/BLW Swiss federal AOC directory gives no tasting profile for {_local}.'},
+        'style': {'text': _style_txt, 'src': t13ch186.SRCS_CH},
+        'levels': {'text': f'{_local} ({_lvl}, {_canton}). {t13ch186.CH_RULE_BASE}', 'src': t13ch186.SRCS_CH},
+        'grapes': {'text': t13ch186.CH_NO_SINGLE_GRAPE_LIST, 'src': t13ch186.SRCS_CH},
+        'area': {'text': f'Demarcated Swiss {_lvl} covering {_area}.', 'src': t13ch186.SRCS_CH},
+        'temp': MIX_TEMP9,
+        'glass': MIX_GLASS9,
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {_local} AOC wines.'},
+        'age': {'na': f'Not available: no checked source states how many years {_local} AOC wines keep.'},
+        'food': {'na': f'Not available: the checked OFAG/BLW Swiss federal AOC directory names no specific dish pairings for {_local}.'},
+        'foods': [],
+        'try': _trylist,
+        'producers': NO_TIERS8(_local),
+    }
+
 
 import t13_fr48_g152 as t13fr152
 
