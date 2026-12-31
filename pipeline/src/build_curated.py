@@ -33974,6 +33974,46 @@ for (_rid, _local, _trylist, _aliases) in t13ch187.CH_PACK2:
         'producers': NO_TIERS8(_local),
     }
 
+import t13_ch3_g188 as t13ch188
+for (_rid, _local, _slug, _uk_reg, _kind_lbl, _canton_lbl, _pid, _parent_aoc, _area_txt, _trylist, _aliases) in t13ch188.CH_PACK3:
+    _srcs = t13ch188.srcs_for(_slug, _uk_reg)
+    C[_rid] = {
+        'wine': f'{_local} ({_kind_lbl})',
+        'colour': 'Red, white and rosé',
+        'grape': 'Cantonally authorised Vitis vinifera',
+        'say': [{'text': _local, 'na': f'The checked UK GI register and OFAG/BLW records give no pronunciation guide for {_local}.', 'src': [_srcs[0]]}],
+        'taste': {'na': f'Not available: the checked UK GI register (DEFRA, GOV.UK) and OFAG/BLW Swiss federal AOC directory give no tasting profile for {_local}.'},
+        'style': {
+            'text': (
+                f'Protected in the UK Geographical Indication (GI) register for wines as {_uk_reg} since 31 December 2020 '
+                f'under the UK–Switzerland trade agreement; used in Switzerland as a {_kind_lbl} ({_canton_lbl}) together '
+                f'with {_parent_aoc} (not listed as a separate AOC in the OFAG/BLW federal directory of 1 January 2026).'
+            ),
+            'src': _srcs,
+        },
+        'levels': {
+            'text': (
+                f'{_local} — UK-protected wine Geographical Indication (registered 31 December 2020, UK–Switzerland trade '
+                f'agreement; DEFRA, GOV.UK). In Switzerland, {_local} is a {_kind_lbl} ({_canton_lbl}) used with {_parent_aoc} '
+                f'and is not a standalone federal AOC in the OFAG/BLW directory (1 January 2026, Art. 25 RS 916.140).'
+            ),
+            'src': _srcs,
+        },
+        'grapes': {'text': t13ch188.CH_UKGI_NO_GRAPE, 'src': _srcs},
+        'area': {
+            'text': f'{_area_txt} (used alongside {_parent_aoc}; UK GI register, DEFRA, GOV.UK, and OFAG/BLW directory, 1 January 2026).',
+            'src': _srcs,
+        },
+        'temp': MIX_TEMP9,
+        'glass': MIX_GLASS9,
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {_local} wines.'},
+        'age': {'na': f'Not available: no checked source states how many years {_local} wines keep.'},
+        'food': {'na': f'Not available: the checked UK GI register and OFAG/BLW records name no specific dish pairings for {_local}.'},
+        'foods': [],
+        'try': _trylist,
+        'producers': NO_TIERS8(_local),
+    }
+
 
 import t13_fr48_g152 as t13fr152
 
