@@ -1,0 +1,126 @@
+{
+ "id": "ar-huaco",
+ "name": {
+  "local": "Huaco",
+  "alt": [
+   "Valle de Huaco"
+  ]
+ },
+ "country": "AR",
+ "parent": "ar-sanagasta",
+ "children": [],
+ "classification": {
+  "scheme": "Ley 25.163 (Argentina): Indicación Geográfica / Denominación de Origen Controlada",
+  "level": "I.G.",
+  "eu_type": null,
+  "register_id": "INV RESOL-2026-6-APN-INV#MEC",
+  "status": "registered",
+  "year_created": {
+   "value": 2026,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-431487/texto",
+     "title": "Resolución 6/2026 (RESOL-2026-6-APN-INV#MEC) — Área de Huaco y Valle de Huaco: Indicación Geográfica (in Spanish)",
+     "publisher": "Instituto Nacional de Vitivinicultura (INV)",
+     "accessed": "2026-12-31",
+     "tier": "official"
+    }
+   ],
+   "note": "Sanctioned 16 October 2026 and published in the Boletín Oficial on 22 October 2026 (INV Resolución 6/2026)."
+  },
+  "governing_body": "Instituto Nacional de Vitivinicultura (INV)",
+  "status_note": "Location per INV Resolución 6/2026: Departamento Sanagasta, Provincia de La Rioja. Recognised under the name \"Huaco\" and its official synonym \"Valle de Huaco\" (RESOL-2026-6-APN-INV#MEC). Parent set by geographic containment; Argentine law has two categories, I.G. and D.O.C., not nested legal tiers."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-431487/texto",
+   "title": "Resolución 6/2026 (RESOL-2026-6-APN-INV#MEC) — Área de Huaco y Valle de Huaco: Indicación Geográfica (in Spanish)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV)",
+   "accessed": "2026-12-31",
+   "tier": "official"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary (INV Resolución 6/2026 references an external map polygon)",
+   "permitted varieties per IG (Argentine I.G.s set no exclusive grape list)",
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -67.0831,
+   -29.20602
+  ],
+  "bbox": [
+   -67.0831,
+   -29.20602,
+   -67.0831,
+   -29.20602
+  ],
+  "sources": [
+   {
+    "url": "https://www.argentina.gob.ar/normativa/nacional/norma-431487/texto",
+    "title": "Resolución 6/2026 (RESOL-2026-6-APN-INV#MEC) — Área de Huaco y Valle de Huaco: Indicación Geográfica (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV)",
+    "accessed": "2026-12-31",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Marker pin in Departamento Sanagasta, La Rioja (from INV Resolución 6/2026 map centre; a marker, not the delimited polygon boundary). The official INV polygon boundary of Huaco / Valle de Huaco is not stored as a vector polygon in this atlas."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An Argentine geographical indication (I.G.) certifies where the grapes were grown; it sets no grape list of its own."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-31"
+ },
+ "history": {
+  "text": "Huaco (official synonym: Valle de Huaco) is a recognised Indicación Geográfica (I.G.) in Departamento Sanagasta, La Rioja, Argentina, protected under Ley 25.163 and registered by the Instituto Nacional de Vitivinicultura (INV) under Resolución 6/2026 (RESOL-2026-6-APN-INV#MEC, sanctioned 16 October 2026, published in the Boletín Oficial 22 October 2026).",
+  "key_dates": [
+   {
+    "year": 1999,
+    "event": "Ley 25.163 enacted establishing Argentina’s I.G. and D.O.C. system"
+   },
+   {
+    "year": 2026,
+    "event": "Recognised as Indicación Geográfica (I.G.) “Huaco” / “Valle de Huaco” by INV RESOL-2026-6-APN-INV#MEC (16 October 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.argentina.gob.ar/normativa/nacional/norma-431487/texto",
+    "title": "Resolución 6/2026 (RESOL-2026-6-APN-INV#MEC) — Área de Huaco y Valle de Huaco: Indicación Geográfica (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV)",
+    "accessed": "2026-12-31",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.argentina.gob.ar/normativa/nacional/norma-60510/texto",
+    "title": "Ley 25.163 — Normas generales para la designación y presentación de vinos y bebidas espirituosas de origen vínico de la Argentina (in Spanish)",
+    "publisher": "Congreso de la Nación Argentina (InfoLEG)",
+    "accessed": "2026-12-31",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.argentina.gob.ar/normativa/nacional/norma-196985/texto",
+    "title": "Resolución C.19/2012 — Procedimientos para la elaboración de vino con Indicación Geográfica (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV)",
+    "accessed": "2026-12-31",
+    "tier": "official"
+   }
+  ]
+ }
+}
