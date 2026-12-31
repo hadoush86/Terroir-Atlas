@@ -65,6 +65,28 @@ UK_BOBERG = _uk_gi('boberg', 'Boberg')
 UK_STILBAAI = _uk_gi('stilbaai-east', 'Stilbaai East')
 UK_TYGERBERG = _uk_gi('tygerberg', 'Tygerberg')
 
+ZA_GG_BOBERG_2019 = {
+    'url': 'https://www.gov.za/sites/default/files/gcis_document/201902/42217bon13.pdf',
+    'title': 'Board Notice 13 of 2019: Repeals Production Area: Boberg (Government Gazette No. 42217, 8 February 2019)',
+    'publisher': 'Wine and Spirit Board / Government Gazette of South Africa (gov.za)',
+    'accessed': '2026-12-31',
+    'tier': 'official',
+}
+ZA_SAWIS_2018 = {
+    'url': 'https://www.sawis.co.za/cert/download/Production_areas_-_Jul2018.pdf',
+    'title': 'Production areas defined in terms of the Wine of Origin Scheme (20 April 2018, noting Tygerberg repealed 26 May 2017)',
+    'publisher': 'SAWIS (South African Wine Industry Information & Systems)',
+    'accessed': '2026-12-31',
+    'tier': 'official',
+}
+ZA_GG_STILLBAY_2026 = {
+    'url': 'https://www.gov.za/sites/default/files/gcis_document/202603/54417bn897.pdf',
+    'title': 'Board Notice 897 of 2026: Defining of Production Area: Still Bay/Stilbaai and Repealing of Still Bay East/Stilbaai-Oos (Government Gazette No. 54417, 27 March 2026)',
+    'publisher': 'Wine Certification Authority / Government Gazette of South Africa (gov.za)',
+    'accessed': '2026-12-31',
+    'tier': 'official',
+}
+
 # Each entry:
 #   id, local, level_label, colour, grape_short, grapes_txt, style_txt,
 #   levels_txt, area_txt, history_txt, try_list, aliases, srcs, is_pgi
@@ -378,48 +400,48 @@ ZA_PACK2 = [
         'Fortified', 'Any designated WO cultivar',
         'Protected as a South African wine GI in the UK Geographical Indications Register (DEFRA, registered 31 December 2020); no single grape list is specified in the checked UK register entry.',
         'Historical South African fortified-wine geographical indication registered in the UK GI register (31 December 2020); not listed as an active production area on the February 2026 SAWIS/WOSA WO register.',
-        'Boberg PGI (UK GI register, DEFRA, registered 31 December 2020; does not appear on the February 2026 SAWIS/WOSA list of active Wine of Origin production areas).',
+        'Boberg PGI (UK GI register, DEFRA, registered 31 December 2020; does not appear on the February 2026 SAWIS/WOSA list of active Wine of Origin production areas). Its South African Wine of Origin production area designation was repealed on 8 February 2019 (Board Notice 13 of 2019, Government Gazette No. 42217).',
         'Western Cape, South Africa (traditionally spanning the Paarl, Franschhoek, Tulbagh and Wellington area; approximate map marker only).',
-        'Boberg is protected as a South African wine Geographical Indication on the UK GI register (DEFRA, registered 31 December 2020); it does not appear on the February 2026 SAWIS/WOSA list of active Wine of Origin production areas.',
+        'Boberg is protected as a South African wine Geographical Indication on the UK GI register (DEFRA, registered 31 December 2020); it does not appear on the February 2026 SAWIS/WOSA list of active Wine of Origin production areas. Its South African Wine of Origin production area designation was repealed on 8 February 2019 (Board Notice 13 of 2019, Government Gazette No. 42217).',
         [
             {'id': 'za-paarl', 'why': 'Coastal Region WO district in the historical Boberg area'},
             {'id': 'za-wellington', 'why': 'Coastal Region WO district in the historical Boberg area'},
             {'id': 'za-tulbagh', 'why': 'Coastal Region WO district in the historical Boberg area'},
         ],
         ['Boberg', 'Boberg PGI', 'Boberg WO'],
-        [UK_BOBERG, ZA_PROD_FEB26], True,
+        [UK_BOBERG, ZA_GG_BOBERG_2019, ZA_PROD_FEB26], True,
     ),
     (
         'za-stilbaai-east', 'Stilbaai East', 'PGI (UK GI register)',
         'Red, white and rosé', 'Any designated WO cultivar',
         'Protected as a South African wine GI in the UK Geographical Indications Register (DEFRA, registered 31 December 2020); no single grape list is specified in the checked UK register entry.',
         'South African wine geographical indication registered in the UK GI register (31 December 2020); not listed separately on the February 2026 SAWIS/WOSA WO register (which lists Still Bay/Stilbaai district).',
-        'Stilbaai East PGI (UK GI register, DEFRA, registered 31 December 2020; not listed separately on the February 2026 SAWIS/WOSA WO production areas list).',
+        'Stilbaai East PGI (UK GI register, DEFRA, registered 31 December 2020; not listed separately on the February 2026 SAWIS/WOSA WO production areas list). Its South African Wine of Origin designation (Still Bay East/Stilbaai-Oos) was repealed and superseded by the Still Bay/Stilbaai Wine of Origin district on 27 March 2026 (Board Notice 897 of 2026, Government Gazette No. 54417).',
         'Still Bay / Stilbaai area on the Cape South Coast, Western Cape, South Africa (approximate map marker only).',
-        'Stilbaai East is protected as a South African wine Geographical Indication on the UK GI register (DEFRA, registered 31 December 2020); the February 2026 SAWIS/WOSA WO register lists the Still Bay/Stilbaai district.',
+        'Stilbaai East is protected as a South African wine Geographical Indication on the UK GI register (DEFRA, registered 31 December 2020); the February 2026 SAWIS/WOSA WO register lists the Still Bay/Stilbaai district. Its South African Wine of Origin designation (Still Bay East/Stilbaai-Oos) was repealed and superseded by the Still Bay/Stilbaai Wine of Origin district on 27 March 2026 (Board Notice 897 of 2026, Government Gazette No. 54417).',
         [
             {'id': 'za-still-bay', 'why': 'Active Cape South Coast Still Bay / Stilbaai WO district'},
             {'id': 'za-cape-south-coast', 'why': 'Encompassing Cape South Coast WO region'},
             {'id': 'za-lower-duivenhoks-river', 'why': 'Neighbouring Cape South Coast WO district'},
         ],
         ['Stilbaai East', 'Stilbaai East PGI', 'Still Bay East'],
-        [UK_STILBAAI, ZA_PROD_FEB26], True,
+        [UK_STILBAAI, ZA_GG_STILLBAY_2026, ZA_PROD_FEB26], True,
     ),
     (
         'za-tygerberg', 'Tygerberg', 'PGI (UK GI register)',
         'Red, white and rosé', 'Any designated WO cultivar',
         'Protected as a South African wine GI in the UK Geographical Indications Register (DEFRA, registered 31 December 2020); no single grape list is specified in the checked UK register entry.',
         'South African wine geographical indication registered in the UK GI register (31 December 2020); not listed on the February 2026 SAWIS/WOSA WO register (Durbanville and Philadelphia now sit in Cape Town WO district).',
-        'Tygerberg PGI (UK GI register, DEFRA, registered 31 December 2020; not listed as an active production area on the February 2026 SAWIS/WOSA WO list).',
+        'Tygerberg PGI (UK GI register, DEFRA, registered 31 December 2020; not listed as an active production area on the February 2026 SAWIS/WOSA WO list). Its South African Wine of Origin designation was repealed on 26 May 2017 (SAWIS Production Areas Defined in Terms of the Wine of Origin Scheme).',
         'Northern Cape Town / Tygerberg hills area, Western Cape, South Africa (approximate map marker only).',
-        'Tygerberg is protected as a South African wine Geographical Indication on the UK GI register (DEFRA, registered 31 December 2020); it does not appear on the February 2026 SAWIS/WOSA list of active WO production areas.',
+        'Tygerberg is protected as a South African wine Geographical Indication on the UK GI register (DEFRA, registered 31 December 2020); it does not appear on the February 2026 SAWIS/WOSA list of active WO production areas. Its South African Wine of Origin designation was repealed on 26 May 2017 (SAWIS Production Areas Defined in Terms of the Wine of Origin Scheme).',
         [
             {'id': 'za-cape-town', 'why': 'Active Coastal Region WO district covering Durbanville and Philadelphia'},
             {'id': 'za-durbanville', 'why': 'Cool northern Cape Town WO ward in the Tygerberg hills'},
             {'id': 'za-coastal-region', 'why': 'Encompassing Coastal Region WO region'},
         ],
         ['Tygerberg', 'Tygerberg PGI', 'Tygerberg WO'],
-        [UK_TYGERBERG, ZA_PROD_FEB26], True,
+        [UK_TYGERBERG, ZA_SAWIS_2018, ZA_PROD_FEB26], True,
     ),
 ]
 
@@ -441,6 +463,12 @@ def apply_regions_and_search():
                 'not listed on the February 2026 SAWIS/WOSA WO production areas list).'
             )
             kd = [{'year': 2020, 'event': 'Protected on the UK Geographical Indications Register (DEFRA, 31 December 2020)'}]
+            if rid == 'za-boberg':
+                kd.insert(0, {'year': 2019, 'event': 'South African Wine of Origin production area Boberg repealed (Board Notice 13 of 2019, 8 February 2019)'})
+            elif rid == 'za-tygerberg':
+                kd.insert(0, {'year': 2017, 'event': 'South African Wine of Origin designation Tygerberg repealed (26 May 2017, SAWIS)'})
+            elif rid == 'za-stilbaai-east':
+                kd.append({'year': 2026, 'event': 'South African Wine of Origin designation Still Bay East/Stilbaai-Oos repealed and superseded by the Still Bay/Stilbaai district (Board Notice 897 of 2026, 27 March 2026)'})
         else:
             yc['note'] = (
                 'Exact demarcation date not stated in the February 2026 SAWIS/WOSA production areas list '
