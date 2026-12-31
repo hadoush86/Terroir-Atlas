@@ -1,0 +1,135 @@
+{
+ "id": "rs-sumadija",
+ "name": {
+  "local": "Šumadija",
+  "alt": [
+   "Šumadijski rejon"
+  ]
+ },
+ "country": "RS",
+ "parent": "rs-centralna-srbija",
+ "children": [],
+ "classification": {
+  "scheme": "Serbian Wine GI System (Sl. glasnik RS, br. 121/2012, 102/2014, 45/2015 & 18/2024): G.I. (PGI-level, regioni) / K.P.K. & K.G.P.K. (PDO-level, rejoni & vinogorja)",
+  "level": "PDO",
+  "eu_type": null,
+  "register_id": "RS Prilog 2 (1.13)",
+  "status": "registered",
+  "year_created": {
+   "value": 2015,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://faolex.fao.org/docs/pdf/srb142166-1.pdf",
+     "title": "Prilog 2: Official wine-growing geographical production areas of the Republic of Serbia eligible as geographical indications (Pravilnik o rejonizaciji, Sl. glasnik RS, br. 45/2015 & 18/2024)",
+     "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
+     "accessed": "2026-12-31",
+     "tier": "official"
+    }
+   ],
+   "note": "Listed in Prilog 2 of the 2015 Serbian wine rejonizacija (Sl. glasnik RS, br. 45/2015, amended br. 18/2024)."
+  },
+  "governing_body": "Ministry of Agriculture, Forestry and Water Management of the Republic of Serbia",
+  "status_note": "Official Serbian wine-growing rejon (Šumadijski rejon / Šumadija, Prilog 2 code 1.13): established PDO (K.P.K. / K.G.P.K.) confirmed by the Ministry of Agriculture of the Republic of Serbia."
+ },
+ "identity_sources": [
+  {
+   "url": "https://faolex.fao.org/docs/pdf/srb142166-1.pdf",
+   "title": "Prilog 2: Official wine-growing geographical production areas of the Republic of Serbia eligible as geographical indications (Pravilnik o rejonizaciji, Sl. glasnik RS, br. 45/2015 & 18/2024)",
+   "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
+   "accessed": "2026-12-31",
+   "tier": "official"
+  },
+  {
+   "url": "https://faolex.fao.org/docs/pdf/srb142153.pdf",
+   "title": "Rulebook on conditions and procedure for recognition of designations for still wines and certain special wines with geographical origin (Sl. glasnik RS, br. 121/2012 & 102/2014)",
+   "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
+   "accessed": "2026-12-31",
+   "tier": "official"
+  },
+  {
+   "url": "https://www.minpolj.gov.rs/download/Informator_2.pdf",
+   "title": "Informator o radu Ministarstva poljoprivrede, šumarstva i vodoprivrede (established Serbian wine PDOs including Šumadija and Tri Morave)",
+   "publisher": "Ministry of Agriculture, Forestry and Water Management of the Republic of Serbia (minpolj.gov.rs)",
+   "accessed": "2026-12-31",
+   "tier": "official"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary (official vector polygon not published in loaded rulebooks)",
+   "sommelier layer",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   20.73,
+   44.2
+  ],
+  "bbox": [
+   20.73,
+   44.2,
+   20.73,
+   44.2
+  ],
+  "sources": [
+   {
+    "url": "https://faolex.fao.org/docs/pdf/srb142166-1.pdf",
+    "title": "Prilog 2: Official wine-growing geographical production areas of the Republic of Serbia eligible as geographical indications (Pravilnik o rejonizaciji, Sl. glasnik RS, br. 45/2015 & 18/2024)",
+    "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
+    "accessed": "2026-12-31",
+    "tier": "official"
+   }
+  ],
+  "boundary_note": "Approximate marker pin in Šumadija (Topola–Kragujevac area), Centralna Srbija; a marker only, not an official delimited polygon boundary. No official vector boundary polygon is published in the loaded Serbian rulebooks."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "Prilog 2 of Serbia’s 2015 rejonizacija lists eligible geographical names without prescribing a fixed grape variety list per area."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-31"
+ },
+ "history": {
+  "text": "Šumadijski rejon / Šumadija (Prilog 2 code 1.13) is an official wine-growing rejon in Centralna Srbija and an established Serbian PDO (K.P.K. / K.G.P.K.) confirmed by the Ministry of Agriculture of the Republic of Serbia (minpolj.gov.rs), listed in Prilog 2 of the 2015 rejonizacija (Sl. glasnik RS, br. 45/2015 & 18/2024).",
+  "key_dates": [
+   {
+    "year": 2015,
+    "event": "Listed as Šumadijski rejon / Šumadija (code 1.13) in Prilog 2 of Serbia’s wine rejonizacija (Sl. glasnik RS, br. 45/2015); confirmed established PDO (K.P.K./K.G.P.K.) by the Ministry of Agriculture"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://faolex.fao.org/docs/pdf/srb142166-1.pdf",
+    "title": "Prilog 2: Official wine-growing geographical production areas of the Republic of Serbia eligible as geographical indications (Pravilnik o rejonizaciji, Sl. glasnik RS, br. 45/2015 & 18/2024)",
+    "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
+    "accessed": "2026-12-31",
+    "tier": "official"
+   },
+   {
+    "url": "https://faolex.fao.org/docs/pdf/srb142153.pdf",
+    "title": "Rulebook on conditions and procedure for recognition of designations for still wines and certain special wines with geographical origin (Sl. glasnik RS, br. 121/2012 & 102/2014)",
+    "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
+    "accessed": "2026-12-31",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.minpolj.gov.rs/download/Informator_2.pdf",
+    "title": "Informator o radu Ministarstva poljoprivrede, šumarstva i vodoprivrede (established Serbian wine PDOs including Šumadija and Tri Morave)",
+    "publisher": "Ministry of Agriculture, Forestry and Water Management of the Republic of Serbia (minpolj.gov.rs)",
+    "accessed": "2026-12-31",
+    "tier": "official"
+   }
+  ]
+ }
+}
