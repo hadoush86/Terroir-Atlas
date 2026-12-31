@@ -34098,6 +34098,39 @@ for (_rid, _local, _lvl, _reg_date, _reg_year, _area, _trylist, _aliases) in t13
         'producers': NO_TIERS8(_local),
     }
 
+import t13_rs1_g192 as t13rs192
+for (_rid, _disp, _reg_name, _slug, _trylist, _aliases) in t13rs192.RS_PACK1:
+    _srcs = t13rs192.rs_srcs(_slug, _reg_name)
+    C[_rid] = {
+        'wine': f'{_disp} PGI ({_reg_name})',
+        'colour': 'Red, white and rosé',
+        'grape': 'Nationally authorised Vitis vinifera',
+        'say': [{'text': _reg_name, 'na': f'The checked UK GI register gives no pronunciation guide for {_reg_name}.', 'src': [_srcs[0]]}],
+        'taste': {'na': f'Not available: the checked UK GI register (DEFRA, GOV.UK) gives no tasting profile for {_disp}.'},
+        'style': {
+            'text': (
+                f'Protected Serbian wine PGI ({_reg_name}) registered on the UK Geographical Indication register '
+                f'on 20 May 2021 under the UK–Serbia Partnership, Trade and Cooperation Agreement; the UK GI '
+                f'register specifies no single wine style or colour.'
+            ),
+            'src': _srcs,
+        },
+        'levels': {'text': f'{_reg_name} (PGI, Serbia). {t13rs192.RS_RULE_BASE}', 'src': _srcs},
+        'grapes': {'text': t13rs192.RS_NO_GRAPE, 'src': _srcs},
+        'area': {
+            'text': f'Serbian wine PGI ({_reg_name}) protected in the UK GI register (DEFRA, GOV.UK, registered 20 May 2021); detailed boundaries are governed by Serbia’s national register.',
+            'src': _srcs,
+        },
+        'temp': MIX_TEMP9,
+        'glass': MIX_GLASS9,
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {_disp} PGI wines.'},
+        'age': {'na': f'Not available: no checked source states how many years {_disp} PGI wines keep.'},
+        'food': {'na': f'Not available: the checked UK GI register names no specific dish pairings for {_disp}.'},
+        'foods': [],
+        'try': _trylist,
+        'producers': NO_TIERS8(_disp),
+    }
+
 
 import t13_fr48_g152 as t13fr152
 
