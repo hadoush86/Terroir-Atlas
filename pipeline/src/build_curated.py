@@ -33630,6 +33630,29 @@ for (_rid, _local, _pid, _pname, _afr, _colour, _gshort, _gtxt, _stxt,
         'producers': NO_TIERS8(_local),
     }
 
+import t13_za4_g173 as t13za173
+for (_rid, _local, _pid, _pname, _afr, _trylist, _aliases, _use_wl) in t13za173.ZA_PACK4:
+    _srcs = t13za173.SRCS_WL if _use_wl else t13za173.SRCS_BASE
+    _afr_s = f' / {_afr}' if _afr and _afr not in _local else ''
+    C[_rid] = {
+        'wine': f'{_local} WO (Breede River Valley ward)',
+        'colour': 'Red, white and rosé',
+        'grape': 'Any designated WO cultivar',
+        'taste': {'na': f'Not available: the checked SAWIS and WOSA Wine of Origin documents give no tasting profile for {_local}.'},
+        'style': {'text': f'Demarcated Wine of Origin ward within {_pname} in the Breede River Valley region; WO law sets no single wine style or colour.', 'src': _srcs},
+        'levels': {'text': f'{_local}{_afr_s} WO ward (within {_pname}, Breede River Valley, Western Cape; February 2026 list). {t13za173.WARD_DEF} {t13za173.WO_RULE_BASE}', 'src': _srcs},
+        'grapes': {'text': t13za173.NO_SINGLE_GRAPE_LIST, 'src': _srcs},
+        'area': {'text': f'{_local}{_afr_s} ward within {_pname}, Breede River Valley, Western Cape, South Africa (February 2026 SAWIS/WOSA list).', 'src': _srcs},
+        'temp': MIX_TEMP9,
+        'glass': MIX_GLASS9,
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {_local} wines.'},
+        'age': {'na': f'Not available: no checked source states how many years {_local} wines keep.'},
+        'food': {'na': f'Not available: the checked SAWIS and WOSA Wine of Origin documents name no specific dish pairings for {_local}.'},
+        'foods': [],
+        'try': _trylist,
+        'producers': NO_TIERS8(_local),
+    }
+
 
 import t13_fr48_g152 as t13fr152
 
