@@ -35035,6 +35035,77 @@ for _rid, _climat, _local_name, _role_note in t13fr161.CLIMATS:
     }
     C[_rid] = _g
 
+import t13_li_g199 as t13li199
+for (_rid, _disp, _uk_name, _slug, _kind, _landscape, _note, _trylist, _aliases) in t13li199.LI_ALL:
+    _srcs = t13li199.li_srcs(_slug, _uk_name)
+    if _kind == 'aoc':
+        _wine_label = f'{_disp} — KUB/AOC ({_landscape})'
+        _style_text = (
+            f'In Liechtenstein, {_disp} ({_landscape}) is governed as a Category 1 controlled '
+            f'designation of origin (KUB / AOC) under the Wine Quality Ordinance (WQV, LGBl. 2023 '
+            f'Nr. 174, LR 910.016, Arts. 17, 32–46). Separately, {_uk_name} is protected as a PGI '
+            f'on the UK GI register (DEFRA, 31 December 2020). Neither instrument prescribes a single '
+            f'wine style or colour. {t13li199.LI_CAT1_LIMITS}'
+        )
+        _levels_text = (
+            f'Liechtenstein (national): Category 1 KUB / AOC (WQV, LGBl. 2023 Nr. 174, LR 910.016, '
+            f'Arts. 17(1)(a), 32–46(1)); optional Qualitätsprädikat “Auslese Liechtenstein” / '
+            f'“Sélection Liechtenstein” (Arts. 40–44). UK GI register: protected as PGI ({_uk_name}, '
+            f'DEFRA, 31 December 2020).'
+        )
+        _area_text = (
+            f'{_note} Approximate map marker shown where no official parcel polygon is published '
+            f'in the atlas.'
+        )
+    else:
+        _wine_label = f'{_disp} — Landwein ({_landscape})'
+        _style_text = (
+            f'{_disp} is Liechtenstein’s Category 2 regional Landwein designation for wine vinified '
+            f'in Liechtenstein from Liechtenstein grapes associated with the {_landscape} '
+            f'(WQV, LGBl. 2023 Nr. 174, LR 910.016, Arts. 17(1)(b), 27–31, 46(2)(a)). '
+            f'Separately, it is protected as a PGI on the UK GI register (DEFRA, 31 December 2020). '
+            f'{t13li199.LI_CAT2_LIMITS}'
+        )
+        _levels_text = (
+            f'Liechtenstein (national): Category 2 Landwein (WQV Art. 17(1)(b) & Art. 46(2)(a)). '
+            f'UK GI register: protected as PGI ({_uk_name}, DEFRA, 31 December 2020).'
+        )
+        _area_text = f'{_note} Approximate map marker shown.'
+    C[_rid] = {
+        'story': _style_text,
+        'look': {
+            'na': f'Not available: neither the WQV nor the UK GI register prescribes a single colour or appearance for {_disp}.'
+        },
+        'smell': {
+            'na': f'Not available: no checked official source defines aroma descriptors for {_disp}.'
+        },
+        'taste': {
+            'na': f'Not available: no checked official source defines flavour descriptors for {_disp}.'
+        },
+        'grapes': {
+            'text': t13li199.LI_NO_GRAPE,
+            'src': _srcs,
+        },
+        'levels': {
+            'text': _levels_text,
+            'src': _srcs,
+        },
+        'area': {
+            'text': _area_text,
+            'src': _srcs,
+        },
+        'wine': _wine_label,
+        'rules': {
+            'text': t13li199.LI_CAT1_LIMITS if _kind == 'aoc' else t13li199.LI_CAT2_LIMITS,
+            'src': _srcs,
+        },
+        'age': {'na': f'Not available: no checked source states how many years {_disp} wines keep.'},
+        'food': {'na': f'Not available: the checked official registers name no specific dish pairings for {_disp}.'},
+        'foods': [],
+        'try': _trylist,
+        'producers': NO_TIERS8(_disp),
+    }
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
