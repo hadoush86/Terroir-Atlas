@@ -33736,6 +33736,28 @@ for (_rid, _local, _level, _scope, _loc_label, _yr, _reg_id, _extra, _trylist, _
         'producers': NO_TIERS8(_local),
     }
 
+import t13_ar2_g177 as t13ar177
+for (_rid, _local, _scope, _loc_label, _yr, _reg_id, _alt_label, _trylist, _aliases) in t13ar177.AR_PACK2:
+    _alt_s = f' / {_alt_label}' if _alt_label and _alt_label not in _local else ''
+    C[_rid] = {
+        'wine': f'{_local} I.G. ({_scope})',
+        'colour': 'Red, white and rosé',
+        'grape': 'Any INV-approved Vitis vinifera',
+        'taste': {'na': f'Not available: the checked INV register and Ley 25.163 documents give no tasting profile for {_local} I.G.'},
+        'style': {'text': f'Recognised Indicación Geográfica (I.G.) in {_loc_label} ({_reg_id}, {_yr}); Ley 25.163 sets no single wine style or colour.', 'src': t13ar177.SRCS_IG},
+        'levels': {'text': f'{_local}{_alt_s} Indicación Geográfica (I.G.) ({_loc_label}; {_reg_id}, {_yr}). {t13ar177.IG_RULE_BASE}', 'src': t13ar177.SRCS_IG},
+        'grapes': {'text': t13ar177.IG_NO_SINGLE_GRAPE_LIST, 'src': t13ar177.SRCS_IG},
+        'area': {'text': f'{_loc_label}, Argentina (INV September 2025 official register; {_reg_id}).', 'src': t13ar177.SRCS_IG},
+        'temp': MIX_TEMP9,
+        'glass': MIX_GLASS9,
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {_local} wines.'},
+        'age': {'na': f'Not available: no checked source states how many years {_local} wines keep.'},
+        'food': {'na': f'Not available: the checked INV register and Ley 25.163 documents name no specific dish pairings for {_local}.'},
+        'foods': [],
+        'try': _trylist,
+        'producers': NO_TIERS8(_local),
+    }
+
 
 import t13_fr48_g152 as t13fr152
 
