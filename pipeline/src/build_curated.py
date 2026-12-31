@@ -33782,6 +33782,28 @@ C[t13ar178.RID] = {
     'producers': NO_TIERS8('Huaco'),
 }
 
+import t13_ar3_g180 as t13ar180
+for (_rid, _local, _scope, _loc_label, _yr, _reg_id, _alt_label, _trylist, _aliases) in t13ar180.AR_PACK3:
+    _alt_s = f' / {_alt_label}' if _alt_label and _alt_label not in _local else ''
+    C[_rid] = {
+        'wine': f'{_local} I.G. ({_scope})',
+        'colour': 'Red, white and rosé',
+        'grape': 'Any INV-approved Vitis vinifera',
+        'taste': {'na': f'Not available: the checked INV register and Ley 25.163 give no tasting profile for {_local} I.G.'},
+        'style': {'text': f'Protected Argentine Indicación Geográfica (I.G.) in {_loc_label} ({_reg_id}, {_yr}); Argentine I.G. law sets no single wine style or colour.', 'src': t13ar180.SRCS_IG},
+        'levels': {'text': f'{_local}{_alt_s} I.G. ({_scope}; {_reg_id}, {_yr}). {t13ar180.IG_RULE_BASE}', 'src': t13ar180.SRCS_IG},
+        'grapes': {'text': t13ar180.IG_NO_SINGLE_GRAPE_LIST, 'src': t13ar180.SRCS_IG},
+        'area': {'text': f'Demarcated Indicación Geográfica covering {_loc_label}, Argentina (INV official register, September 2025).', 'src': t13ar180.SRCS_IG},
+        'temp': MIX_TEMP9,
+        'glass': MIX_GLASS9,
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {_local} I.G. wines.'},
+        'age': {'na': f'Not available: no checked source states how many years {_local} I.G. wines keep.'},
+        'food': {'na': f'Not available: the checked INV register and Ley 25.163 name no specific dish pairings for {_local} I.G.'},
+        'foods': [],
+        'try': _trylist,
+        'producers': NO_TIERS8(_local),
+    }
+
 
 import t13_fr48_g152 as t13fr152
 
