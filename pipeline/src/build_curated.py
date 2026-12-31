@@ -33607,6 +33607,29 @@ for (_rid, _local, _lvl, _colour, _gshort, _gtxt, _stxt,
         'producers': NO_TIERS8(_local),
     }
 
+import t13_za3_g172 as t13za172
+for (_rid, _local, _pid, _pname, _afr, _colour, _gshort, _gtxt, _stxt,
+     _atxt, _trylist, _aliases) in t13za172.ZA_PACK3:
+    _afr_s = f' / {_afr}' if _afr and _afr not in _local else ''
+    C[_rid] = {
+        'wine': f'{_local} WO (Coastal Region ward)',
+        'colour': _colour,
+        'grape': _gshort,
+        'taste': {'na': f'Not available: the checked SAWIS and WOSA Wine of Origin documents give no tasting profile for {_local}.'},
+        'style': {'text': _stxt, 'src': t13za172.SRCS_WL},
+        'levels': {'text': f'{_local}{_afr_s} WO ward (within {_pname}, Coastal Region, Western Cape; February 2026 list). {t13za172.WARD_DEF} {t13za172.WO_RULE_BASE}', 'src': t13za172.SRCS_WL},
+        'grapes': {'text': _gtxt, 'src': t13za172.SRCS_WL},
+        'area': {'text': _atxt, 'src': t13za172.SRCS_WL},
+        'temp': MIX_TEMP9,
+        'glass': MIX_GLASS9,
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {_local} wines.'},
+        'age': {'na': f'Not available: no checked source states how many years {_local} wines keep.'},
+        'food': {'na': f'Not available: the checked SAWIS and WOSA Wine of Origin documents name no specific dish pairings for {_local}.'},
+        'foods': [],
+        'try': _trylist,
+        'producers': NO_TIERS8(_local),
+    }
+
 
 import t13_fr48_g152 as t13fr152
 
