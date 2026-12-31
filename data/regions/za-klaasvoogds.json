@@ -14,7 +14,30 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "Date of demarcation not in the list; the regulator's register (SAWIS) is unreachable from this build environment."
+   "note": "Exact demarcation date not stated in the February 2026 SAWIS/WOSA production areas list (South Africa’s Wine of Origin Scheme was instituted in 1973 under the Liquor Products Act).",
+   "sources": [
+    {
+     "url": "https://www.wosa.co.za/DocumentLibrary/DownloadDoc/32B8A60F-4513-476E-9CDE-D567DB3B5249",
+     "title": "Production areas defined in terms of the Wine of Origin Scheme (February 2026)",
+     "publisher": "Wine Certification Authority / SAWIS (via WOSA)",
+     "accessed": "2026-12-30",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.sawis.co.za/winelaw/southafrica.php",
+     "title": "Wine Law: Liquor Products Act 60 of 1989, Regulations and Wine of Origin Scheme",
+     "publisher": "South African Wine Industry Information & Systems (SAWIS)",
+     "accessed": "2026-12-30",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.wosa.co.za/The-Industry/Wines-Of-Origin/Wine-Of-Origin-scheme/",
+     "title": "Wine of Origin scheme",
+     "publisher": "Wines of South Africa (WOSA)",
+     "accessed": "2026-12-30",
+     "tier": "official"
+    }
+   ]
   },
   "governing_body": "Wine Certification Authority (formerly the Wine and Spirit Board), administered by SAWIS",
   "status_note": "Also protected in the UK (UK registration 2020-12-31)."
@@ -80,5 +103,37 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Klaasvoogds is a demarcated Wine of Origin ward in Robertson district (Breede River Valley, Western Cape) under South Africa’s Liquor Products Act 60 of 1989 (February 2026 SAWIS/WOSA official production areas list).",
+  "key_dates": [
+   {
+    "year": 1973,
+    "event": "South African Wine of Origin Scheme instituted"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.wosa.co.za/DocumentLibrary/DownloadDoc/32B8A60F-4513-476E-9CDE-D567DB3B5249",
+    "title": "Production areas defined in terms of the Wine of Origin Scheme (February 2026)",
+    "publisher": "Wine Certification Authority / SAWIS (via WOSA)",
+    "accessed": "2026-12-30",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.sawis.co.za/winelaw/southafrica.php",
+    "title": "Wine Law: Liquor Products Act 60 of 1989, Regulations and Wine of Origin Scheme",
+    "publisher": "South African Wine Industry Information & Systems (SAWIS)",
+    "accessed": "2026-12-30",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wosa.co.za/The-Industry/Wines-Of-Origin/Wine-Of-Origin-scheme/",
+    "title": "Wine of Origin scheme",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-30",
+    "tier": "official"
+   }
+  ]
  }
 }
