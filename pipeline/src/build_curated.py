@@ -35320,6 +35320,44 @@ for (_rid, _disp, _local_ge, _reg_id, _year, _reg_date, _nwa_url, _uk_url, _area
         'producers': NO_TIERS8(_disp),
     }
 
+import t13_ua_tr_g205 as t13uatr205
+for (_rid, _disp, _local_name, _cc, _lvl, _reg_id, _year, _reg_date, _story, _area_desc, _gn, _srcs, _tl, _aliases) in t13uatr205.UA_TR_ENTRIES:
+    C[_rid] = {
+        'story': _story,
+        'look': {
+            'na': f'Not available: the checked official GI register summary does not prescribe further colour notes for {_disp}.'
+        },
+        'smell': {
+            'na': f'Not available: no checked official summary source defines aroma descriptors for {_disp}.'
+        },
+        'taste': {
+            'na': f'Not available: no checked official summary source defines flavour descriptors for {_disp}.'
+        },
+        'grapes': (
+            {'text': _gn, 'src': _srcs}
+            if _gn
+            else {'na': f'Not available: the checked official register entry for {_disp} ({_reg_id}) does not list permitted grape varieties.'}
+        ),
+        'levels': {
+            'text': f'{_lvl} ({_reg_id}), registered {_reg_date}.',
+            'src': _srcs,
+        },
+        'area': {
+            'text': _area_desc,
+            'src': _srcs,
+        },
+        'wine': f'{_disp} — {_reg_id}',
+        'rules': {
+            'text': f'Protected under {_reg_id} ({_reg_date}); see the linked official register entry for full product specification.',
+            'src': _srcs,
+        },
+        'age': {'na': f'Not available: no checked official source states how many years {_disp} wines keep.'},
+        'food': {'na': f'Not available: the checked official register names no specific dish pairings for {_disp}.'},
+        'foods': [],
+        'try': _tl,
+        'producers': NO_TIERS8(_disp),
+    }
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
