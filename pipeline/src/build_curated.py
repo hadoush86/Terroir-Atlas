@@ -33701,6 +33701,41 @@ for (_rid, _local, _scope, _plabel, _afr, _trylist, _aliases, _use_wl) in t13za1
         'producers': NO_TIERS8(_local),
     }
 
+import t13_ar1_g176 as t13ar176
+for (_rid, _local, _level, _scope, _loc_label, _yr, _reg_id, _extra, _trylist, _aliases) in t13ar176.AR_PACK1:
+    _is_doc = (_level == 'D.O.C.')
+    _srcs = t13ar176.SRCS_DOC_LUJAN if _is_doc else t13ar176.SRCS_IG
+    _cat_full = 'Denominación de Origen Controlada (D.O.C.)' if _is_doc else 'Indicación Geográfica (I.G.)'
+    _extra_s = f' {_extra}' if _extra else ''
+    _rule_base = t13ar176.DOC_RULE_BASE if _is_doc else t13ar176.IG_RULE_BASE
+    _grapes_txt = (
+        'INV Resolución C.15/2005 registers the delimited D.O.C. area without a separate varietal table in the resolution text; Ley 25.163 (Articles 14–15) reserves D.O.C. status for selected Vitis vinifera L. varieties governed by the Consejo de Promoción’s internal regulation.'
+        if _is_doc else t13ar176.IG_NO_SINGLE_GRAPE_LIST
+    )
+    _style_txt = (
+        f'Registered Controlled Designation of Origin (D.O.C.) in {_loc_label} ({_reg_id}, {_yr}); governed by the Consejo Denominación de Origen Luján de Cuyo under Ley 25.163.'
+        if _is_doc else
+        f'Recognised Indicación Geográfica (I.G.) in {_loc_label} ({_reg_id}, {_yr}); Ley 25.163 sets no single wine style or colour.'
+    )
+    C[_rid] = {
+        'wine': f'{_local} {_level} ({_scope})',
+        'colour': 'Red, white and rosé',
+        'grape': 'Selected Vitis vinifera varieties' if _is_doc else 'Any INV-approved Vitis vinifera',
+        'taste': {'na': f'Not available: the checked INV register and Ley 25.163 documents give no tasting profile for {_local} {_level}.'},
+        'style': {'text': _style_txt, 'src': _srcs},
+        'levels': {'text': f'{_local} {_cat_full} ({_loc_label}; {_reg_id}, {_yr}).{_extra_s} {_rule_base}', 'src': _srcs},
+        'grapes': {'text': _grapes_txt, 'src': _srcs},
+        'area': {'text': f'{_loc_label}, Argentina (INV September 2025 official register; {_reg_id}).', 'src': _srcs},
+        'temp': MIX_TEMP9,
+        'glass': MIX_GLASS9,
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {_local} wines.'},
+        'age': {'na': f'Not available: no checked source states how many years {_local} wines keep.'},
+        'food': {'na': f'Not available: the checked INV register and Ley 25.163 documents name no specific dish pairings for {_local}.'},
+        'foods': [],
+        'try': _trylist,
+        'producers': NO_TIERS8(_local),
+    }
+
 
 import t13_fr48_g152 as t13fr152
 
