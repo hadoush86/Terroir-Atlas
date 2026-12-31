@@ -34161,6 +34161,88 @@ for (_rid, _disp, _reg_name, _slug, _kind, _rs_official, _rs_parent_label, _tryl
     }
 
 
+import t13_rs_parents_g194 as t13rs194
+for (_rid, _local, _alts, _code, _kind, _est, _pid, _xy, _rk, _mp, _sub, _trylist, _aliases) in t13rs194.RS_PARENTS:
+    _srcs = t13rs194.SRCS_RS_ESTABLISHED if _est else t13rs194.SRCS_RS_OFFICIAL
+    _off = f'{_alts[0]} / {_local} ({_code})'
+    if _kind == 'region':
+        _wine_label = f'{_local} — G.I. ({_alts[0]})'
+        _style_text = (
+            f'{_off} is one of Serbia’s three PGI-level wine-growing regions (regioni, G.I.) under '
+            f'Serbia’s wine GI rulebook (Sl. glasnik RS, br. 121/2012 & 102/2014) and 2015 rejonizacija '
+            f'(Sl. glasnik RS, br. 45/2015 & 18/2024); neither rulebook prescribes a single wine style or colour.'
+        )
+        _levels_text = (
+            f'Serbia (national): PGI-level wine-growing region (G.I.) — {_off}. '
+            f'{t13rs192.RS_LEVEL_RULE}'
+        )
+        _grapes_text = (
+            'Prilog 2 of Serbia’s 2015 rejonizacija lists the three PGI-level regioni without prescribing '
+            'a fixed grape variety list; authorised cultivars are governed by Serbia’s national wine regulations.'
+        )
+        _area_text = (
+            f'Official Serbian wine-growing region {_off} (Prilog 2, 2015 rejonizacija, {_mp}). '
+            f'Approximate map marker only; no official vector boundary polygon is loaded in the atlas.'
+        )
+    elif _est:
+        _wine_label = f'{_local} — PDO ({_alts[0]})'
+        _style_text = (
+            f'{_off} is an established Serbian PDO rejon (K.P.K. / K.G.P.K.) in Centralna Srbija, '
+            f'confirmed by the Ministry of Agriculture of the Republic of Serbia (minpolj.gov.rs) and '
+            f'listed in Prilog 2 of the 2015 rejonizacija; it covers red, white and rosé wines.'
+        )
+        _levels_text = (
+            f'Serbia (national): established PDO rejon (K.P.K. / K.G.P.K.) — {_off}, confirmed by the '
+            f'Ministry of Agriculture (minpolj.gov.rs). {t13rs192.RS_LEVEL_RULE}'
+        )
+        _grapes_text = (
+            'Permitted grape varieties for this established Serbian PDO rejon are set in its national '
+            'product specification (elaborat) approved by the Ministry of Agriculture; Prilog 2 does not '
+            'reproduce the variety list.'
+        )
+        _area_text = (
+            f'Established Serbian PDO rejon {_off} in Centralna Srbija ({_mp}; Prilog 2, 2015 rejonizacija). '
+            f'Approximate map marker only; no official vector boundary polygon is loaded in the atlas.'
+        )
+    else:
+        _wine_label = f'{_local} ({_alts[0]})'
+        _style_text = (
+            f'{_off} is a PDO-level eligible rejon (K.P.K. / K.G.P.K.) listed in Prilog 2 of Serbia’s '
+            f'2015 rejonizacija (eligibility does not by itself signify an established PDO); Prilog 2 '
+            f'specifies no single wine style or colour.'
+        )
+        _levels_text = (
+            f'Serbia (national): PDO-level eligible rejon (K.P.K. / K.G.P.K.) — {_off}. '
+            f'{t13rs192.RS_LEVEL_RULE}'
+        )
+        _grapes_text = (
+            'Prilog 2 of Serbia’s 2015 rejonizacija prescribes no fixed grape variety list for this '
+            'rejon; permitted cultivars are defined in the national product specification if a PDO is established.'
+        )
+        _area_text = (
+            f'Official Serbian rejon {_off} ({_mp}; Prilog 2, 2015 rejonizacija). '
+            f'Approximate map marker only; no official vector boundary polygon is loaded in the atlas.'
+        )
+    C[_rid] = {
+        'wine': _wine_label,
+        'colour': 'Red, white and rosé',
+        'grape': 'Nationally authorised Vitis vinifera',
+        'say': [{'text': _alts[0], 'na': f'The checked Serbian rulebooks give no pronunciation guide for {_alts[0]}.', 'src': [t13rs192.RS_REJ_FAO]}],
+        'taste': {'na': f'Not available: the checked official Serbian rulebooks give no tasting profile for {_local}.'},
+        'style': {'text': _style_text, 'src': _srcs},
+        'levels': {'text': _levels_text, 'src': _srcs},
+        'grapes': {'text': _grapes_text, 'src': _srcs},
+        'area': {'text': _area_text, 'src': _srcs},
+        'temp': MIX_TEMP9,
+        'glass': MIX_GLASS9,
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {_local} wines.'},
+        'age': {'na': f'Not available: no checked source states how many years {_local} wines keep.'},
+        'food': {'na': f'Not available: the checked official Serbian rulebooks name no specific dish pairings for {_local}.'},
+        'foods': [],
+        'try': _trylist,
+        'producers': NO_TIERS8(_local),
+    }
+
 import t13_fr48_g152 as t13fr152
 
 
