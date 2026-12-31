@@ -35106,6 +35106,52 @@ for (_rid, _disp, _uk_name, _slug, _kind, _landscape, _note, _trylist, _aliases)
         'producers': NO_TIERS8(_disp),
     }
 
+import t13_br_g200 as t13br200
+for (_rid, _disp, _lvl, _reg_id, _granted, _year, _state, _product, _area_desc, _applicant, _ficha_url, _caderno_url, _gn, _tl, _aliases) in t13br200.BR_FINAL8:
+    _srcs = t13br200.br_srcs(_ficha_url, _caderno_url, _reg_id, _disp)
+    _lvl_full = 'Denominação de Origem (DO)' if _lvl == 'DO' else 'Indicação de Procedência (IP)'
+    C[_rid] = {
+        'story': (
+            f'{_disp} ({_state}) is registered by Brazil’s INPI as a {_lvl_full} ({_reg_id}), '
+            f'granted on {_granted} under Lei 9.279/1996 and Portaria INPI 4/2022. '
+            f'Registered product: {_product}. Applicant association: {_applicant}.'
+        ),
+        'look': {
+            'na': f'Not available: the INPI summary technical sheet does not prescribe a single colour or appearance note for {_disp}.'
+        },
+        'smell': {
+            'na': f'Not available: no checked official INPI summary sheet defines aroma descriptors for {_disp}.'
+        },
+        'taste': {
+            'na': f'Not available: no checked official INPI summary sheet defines flavour descriptors for {_disp}.'
+        },
+        'grapes': {
+            'text': _gn,
+            'src': _srcs,
+        },
+        'levels': {
+            'text': f'Brazil (INPI): {_lvl_full}, registration {_reg_id}, granted {_granted} (Lei 9.279/1996, Portaria INPI 4/2022).',
+            'src': _srcs,
+        },
+        'area': {
+            'text': _area_desc,
+            'src': _srcs,
+        },
+        'wine': f'{_disp} — {_lvl} ({_state})',
+        'rules': {
+            'text': (
+                f'Governed by the INPI-registered Caderno de Especificações Técnicas ({_reg_id}) '
+                f'managed by {_applicant}. Registered product: {_product}.'
+            ),
+            'src': _srcs,
+        },
+        'age': {'na': f'Not available: no checked official source states how many years {_disp} wines keep.'},
+        'food': {'na': f'Not available: the checked official INPI register names no specific dish pairings for {_disp}.'},
+        'foods': [],
+        'try': _tl,
+        'producers': NO_TIERS8(_disp),
+    }
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
