@@ -310,12 +310,24 @@ def apply_pack2():
                 if rid in by_r:
                     by_r[rid]['parent'] = parent_id
 
+        if renamed_from:
+            off_short = rs_official.split(' / ')[0]
+            r_alt = [off_short, renamed_from]
+            for extra in renamed_from.split('/'):
+                ex = extra.strip()
+                if ex and ex not in r_alt:
+                    r_alt.append(ex)
+            d['name'] = {'local': disp, 'alt': r_alt}
+            if rid in by_r:
+                by_r[rid]['local'] = disp
+                by_r[rid]['alt'] = r_alt
         p.write_text(json.dumps(d, ensure_ascii=False, indent=1), 'utf8')
 
         if ('region', rid) in by_s:
             se = by_s['region', rid]
             if renamed_from:
                 se['t'] = disp
+                se['s'] = f"PDO-level eligible (K.P.K./K.G.P.K.) · {rs_parent_label.split(' (')[0]}, Serbia"
             norms = list(se.get('n', []))
             for a in aliases:
                 na = b11.norm(a)

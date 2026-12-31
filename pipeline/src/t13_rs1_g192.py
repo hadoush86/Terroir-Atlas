@@ -409,9 +409,21 @@ RS_PACK1 = [
 
 
 def apply_regions_and_search():
+    rp = ROOT / 'data/web/regions.json'
+    rj = json.loads(rp.read_text('utf8'))
+    by_r = {x['id']: x for x in rj}
+
     sp = ROOT / 'data/web/search.json'
     sj = json.loads(sp.read_text('utf8'))
     by_s = {(x['k'], x['id']): x for x in sj}
+
+    renamed_p1 = {
+        'rs-chachanski': (
+            'Čačak – Kraljevo',
+            ['Čačansko-kraljevački rejon', 'Чачански / Cacak', 'Чачански', 'Cacak'],
+            'PDO-level eligible (K.P.K./K.G.P.K.) · Centralna Srbija, Serbia',
+        ),
+    }
 
     for (rid, disp, reg_name, slug, kind, rs_official, rs_parent_label, _trylist, aliases) in RS_PACK1:
         p = ROOT / f'data/regions/{rid}.json'
@@ -448,10 +460,19 @@ def apply_regions_and_search():
                 ],
                 'sources': srcs,
             }
+        if rid in renamed_p1:
+            r_local, r_alt, _r_sub = renamed_p1[rid]
+            d['name'] = {'local': r_local, 'alt': r_alt}
+            if rid in by_r:
+                by_r[rid]['local'] = r_local
+                by_r[rid]['alt'] = r_alt
         p.write_text(json.dumps(d, ensure_ascii=False, indent=1), 'utf8')
 
         if ('region', rid) in by_s:
             se = by_s['region', rid]
+            if rid in renamed_p1:
+                se['t'] = renamed_p1[rid][0]
+                se['s'] = renamed_p1[rid][2]
             norms = list(se.get('n', []))
             for a in aliases:
                 na = b11.norm(a)
@@ -459,6 +480,7 @@ def apply_regions_and_search():
                     norms.append(na)
             se['n'] = norms
 
+    rp.write_text(json.dumps(rj, ensure_ascii=False, separators=(',', ':')), 'utf8')
     sp.write_text(json.dumps(sj, ensure_ascii=False, separators=(',', ':')), 'utf8')
 
 
