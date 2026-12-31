@@ -34348,6 +34348,62 @@ for (_rid, _disp, _reg_name, _slug, _kind, _rs_official, _pid, _rs_parent_label,
         'producers': NO_TIERS8(_disp),
     }
 
+import t13_rs3_g197 as t13rs197
+for (_rid, _disp, _reg_name, _slug, _kind, _rs_official, _pid, _rs_parent_label, _renamed_from, _trylist, _aliases) in t13rs197.RS_PACK3:
+    _srcs = t13rs192.rs_srcs(_slug, _reg_name)
+    if _kind == 'legacy':
+        _wine_label = f'{_disp} — UK-registered PGI ({_reg_name})'
+        _style_text = (
+            f'{t13rs192.RS_LEGACY_STATUS} Registered under the UK–Serbia Partnership, Trade and Cooperation '
+            f'Agreement ({_reg_name}); the UK GI register specifies no single wine style or colour.'
+        )
+        _levels_text = f'{_reg_name} ({_disp}): {t13rs192.RS_LEGACY_STATUS} {t13rs192.RS_LEVEL_RULE}'
+        _grapes_text = t13rs192.RS_NO_GRAPE_LEGACY
+        _area_text = (
+            f'{t13rs192.RS_LEGACY_STATUS} Listed on the UK GI register as {_reg_name}; '
+            f'approximate map marker only, with no current Serbian boundary under Prilog 2.'
+        )
+    else:
+        _unit = 'rejon' if _kind == 'rejon' else 'vinogorje'
+        _ren_note = f' (former UK-register name: {_renamed_from})' if _renamed_from else ''
+        _wine_label = f'{_disp} ({_rs_official})'
+        _style_text = (
+            f'In Serbia, {_rs_official} ({_rs_parent_label}){_ren_note} is a PDO-level eligible {_unit} name '
+            f'(K.P.K. / K.G.P.K.) under Prilog 2 of the 2015 rejonizacija (eligibility does not by '
+            f'itself signify an established PDO). Separately, {_reg_name} is protected at PGI level '
+            f'on the UK GI register (DEFRA, 20 May 2021). Neither register prescribes a single wine style or colour.'
+        )
+        _levels_text = (
+            f'Serbia (national): PDO-level eligible {_unit} — {_rs_official} in {_rs_parent_label}{_ren_note} '
+            f'(K.P.K. / K.G.P.K., Prilog 2, 2015 rejonizacija). UK GI register: protected as PGI '
+            f'({_reg_name}, DEFRA, 20 May 2021). {t13rs192.RS_LEVEL_RULE}'
+        )
+        _grapes_text = t13rs192.RS_NO_GRAPE_CURRENT
+        _area_text = (
+            f'Serbian {_unit} {_rs_official} within {_rs_parent_label} (Prilog 2, 2015 rejonizacija); '
+            f'separately listed on the UK GI register as {_reg_name} (PGI, 20 May 2021). '
+            f'Approximate map marker only; no official boundary polygon is loaded in the atlas.'
+        )
+    C[_rid] = {
+        'wine': _wine_label,
+        'colour': 'Red, white and rosé',
+        'grape': 'Nationally authorised Vitis vinifera',
+        'say': [{'text': _reg_name, 'na': f'The checked UK GI register gives no pronunciation guide for {_reg_name}.', 'src': [_srcs[0]]}],
+        'taste': {'na': f'Not available: the checked official registers give no tasting profile for {_disp}.'},
+        'style': {'text': _style_text, 'src': _srcs},
+        'levels': {'text': _levels_text, 'src': _srcs},
+        'grapes': {'text': _grapes_text, 'src': _srcs},
+        'area': {'text': _area_text, 'src': _srcs},
+        'temp': MIX_TEMP9,
+        'glass': MIX_GLASS9,
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {_disp} wines.'},
+        'age': {'na': f'Not available: no checked source states how many years {_disp} wines keep.'},
+        'food': {'na': f'Not available: the checked official registers name no specific dish pairings for {_disp}.'},
+        'foods': [],
+        'try': _trylist,
+        'producers': NO_TIERS8(_disp),
+    }
+
 import t13_fr48_g152 as t13fr152
 
 
