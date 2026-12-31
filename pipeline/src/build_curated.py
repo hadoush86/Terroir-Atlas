@@ -33939,6 +33939,41 @@ for (_rid, _local, _lvl, _canton, _colour, _area, _trylist, _aliases) in t13ch18
         'producers': NO_TIERS8(_local),
     }
 
+import t13_ch2_g187 as t13ch187
+for (_rid, _local, _trylist, _aliases) in t13ch187.CH_PACK2:
+    C[_rid] = {
+        'wine': f'{_local} AOC (Genève AOC locale)',
+        'colour': 'White, red and rosé',
+        'grape': 'Chasselas, Gamay, Pinot Noir',
+        'say': [{'text': _local, 'na': f'The checked Canton of Geneva RVV and OFAG/BLW records give no pronunciation guide for {_local}.', 'src': [t13ch187.CH_GE_RVV]}],
+        'taste': {'na': f'Not available: the checked OFAG/BLW Swiss federal AOC directory and Canton of Geneva RVV (rsGE M 2 50.05) give no tasting profile for {_local}.'},
+        'style': {
+            'text': (
+                f'Protected Canton of Geneva local AOC (AOC locale / Geneva AOC Premier cru) recorded in the '
+                f'OFAG/BLW Federal Directory of Wine AOCs (1 January 2026) and governed by rsGE M 2 50.05; '
+                f'covers dry still whites, reds and rosés subject to cantonal AOC commission blind tasting (minimum 80/100).'
+            ),
+            'src': t13ch187.SRCS_CH_GE,
+        },
+        'levels': {'text': f'{_local} (AOC locale, Canton de Genève). {t13ch187.CH_GE_RULE_BASE}', 'src': t13ch187.SRCS_CH_GE},
+        'grapes': {'text': t13ch187.CH_GE_GRAPES_TXT, 'src': t13ch187.SRCS_CH_GE},
+        'area': {
+            'text': (
+                f'Demarcated local vineyard appellation (AOC locale) within the Canton of Geneva, western Switzerland '
+                f'(OFAG/BLW Federal Directory of Wine AOCs, 1 January 2026; Canton of Geneva RVV, rsGE M 2 50.05).'
+            ),
+            'src': t13ch187.SRCS_CH_GE,
+        },
+        'temp': MIX_TEMP9,
+        'glass': MIX_GLASS9,
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {_local} AOC wines.'},
+        'age': {'na': f'Not available: no checked source states how many years {_local} AOC wines keep.'},
+        'food': {'na': f'Not available: the checked Canton of Geneva RVV and OFAG/BLW records name no specific dish pairings for {_local}.'},
+        'foods': [],
+        'try': _trylist,
+        'producers': NO_TIERS8(_local),
+    }
+
 
 import t13_fr48_g152 as t13fr152
 
