@@ -35279,6 +35279,47 @@ for (_rid, _disp, _local_ge, _reg_id, _year, _reg_date, _nwa_url, _uk_url, _area
         'producers': NO_TIERS8(_disp),
     }
 
+import t13_ge2_g204 as t13ge204
+for (_rid, _disp, _local_ge, _reg_id, _year, _reg_date, _nwa_url, _uk_url, _area_note, _tl, _aliases) in t13ge204.GE_PACK2:
+    _srcs = t13ge203.ge_srcs(_nwa_url, _disp, _uk_url)
+    C[_rid] = {
+        'story': (
+            f'{_disp} ({_local_ge}) is a Protected Designation of Origin (Appellation of Origin) '
+            f'in Georgia, registered with Sakpatenti as {_reg_id} on {_reg_date} and published by '
+            f'the National Wine Agency of Georgia.'
+        ),
+        'look': {
+            'na': f'Not available: the checked National Wine Agency summary listing does not prescribe a single colour or appearance note for {_disp}.'
+        },
+        'smell': {
+            'na': f'Not available: no checked official summary source defines aroma descriptors for {_disp}.'
+        },
+        'taste': {
+            'na': f'Not available: no checked official summary source defines flavour descriptors for {_disp}.'
+        },
+        'grapes': {
+            'na': f'Not available: the checked National Wine Agency summary register entry for {_disp} ({_reg_id}) does not list individual permitted grape varieties; see the linked agency page.'
+        },
+        'levels': {
+            'text': f'Georgia (Sakpatenti): Appellation of origin / PDO ({_reg_id}), registered {_reg_date}.',
+            'src': _srcs,
+        },
+        'area': {
+            'text': _area_note,
+            'src': _srcs,
+        },
+        'wine': f'{_disp} — PDO ({_reg_id})',
+        'rules': {
+            'text': f'Registered with Sakpatenti as {_reg_id} ({_reg_date}); see the linked National Wine Agency page for full product specification.',
+            'src': _srcs,
+        },
+        'age': {'na': f'Not available: no checked official source states how many years {_disp} wines keep.'},
+        'food': {'na': f'Not available: the checked official register names no specific dish pairings for {_disp}.'},
+        'foods': [],
+        'try': _tl,
+        'producers': NO_TIERS8(_disp),
+    }
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
