@@ -35196,6 +35196,48 @@ for (_rid, _disp, _reg_id, _year, _reg_date, _agepi_url, _uk_url, _applicant, _p
         'producers': NO_TIERS8(_disp),
     }
 
+import t13_nz_g202 as t13nz202
+for (_rid, _disp, _lvl, _reg_id, _year, _area_desc, _tl, _aliases) in t13nz202.NZ_FINAL4:
+    _srcs = t13nz202.nz_srcs()
+    C[_rid] = {
+        'story': (
+            f'{_disp} is {"an" if _lvl[0] in "AEIOU" else "a"} {_lvl} ({_reg_id}) on the New Zealand Geographical Indications Register '
+            f'(IPONZ), registered in {_year} under the Geographical Indications (Wine and Spirits) '
+            f'Registration Act 2006. The registration identifies grape origin rather than prescribing '
+            f'a single wine style, colour, or quality tier.'
+        ),
+        'look': {
+            'na': f'Not available: the IPONZ GI register does not prescribe a single colour or appearance for {_disp}.'
+        },
+        'smell': {
+            'na': f'Not available: the IPONZ GI register does not define aroma descriptors for {_disp}.'
+        },
+        'taste': {
+            'na': f'Not available: the IPONZ GI register does not define flavour descriptors for {_disp}.'
+        },
+        'grapes': {
+            'na': f'Not available: the New Zealand Geographical Indications (Wine and Spirits) Registration Act 2006 does not restrict {_disp} ({_reg_id}) to a fixed list of grape varieties.'
+        },
+        'levels': {
+            'text': f'New Zealand (IPONZ): {_lvl} ({_reg_id}), registered {_year} under the Geographical Indications (Wine and Spirits) Registration Act 2006. The name identifies grape origin rather than a quality tier.',
+            'src': _srcs,
+        },
+        'area': {
+            'text': _area_desc,
+            'src': _srcs,
+        },
+        'wine': f'{_disp} — {_lvl} ({_reg_id})',
+        'rules': {
+            'text': f'Registered under the Geographical Indications (Wine and Spirits) Registration Act 2006 ({_reg_id}); the register records geographic origin rather than maximum yield or grape-list limits.',
+            'src': _srcs,
+        },
+        'age': {'na': f'Not available: no checked official source states how many years {_disp} wines keep.'},
+        'food': {'na': f'Not available: the IPONZ GI register names no specific dish pairings for {_disp}.'},
+        'foods': [],
+        'try': _tl,
+        'producers': NO_TIERS8(_disp),
+    }
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
