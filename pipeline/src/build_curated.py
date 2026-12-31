@@ -35152,6 +35152,50 @@ for (_rid, _disp, _lvl, _reg_id, _granted, _year, _state, _product, _area_desc, 
         'producers': NO_TIERS8(_disp),
     }
 
+import t13_md_g201 as t13md201
+for (_rid, _disp, _reg_id, _year, _reg_date, _agepi_url, _uk_url, _applicant, _product, _area_desc, _tl, _aliases) in t13md201.MD_FINAL4:
+    _srcs = t13md201.md_srcs(_agepi_url, _reg_id, _disp, _uk_url)
+    C[_rid] = {
+        'story': (
+            f'{_disp} is a Protected Designation of Origin (DOP / Denumire de Origine Protejată) '
+            f'in the Republic of Moldova (AGEPI {_reg_id}, registered {_reg_date}) under Law 66/2008. '
+            f'Applicant: {_applicant}. Registered product: {_product}'
+        ),
+        'look': {
+            'na': f'Not available: the AGEPI summary register entry does not prescribe a single colour or appearance note beyond the product class for {_disp}.'
+        },
+        'smell': {
+            'na': f'Not available: no checked official AGEPI summary entry defines aroma descriptors for {_disp}.'
+        },
+        'taste': {
+            'na': f'Not available: no checked official AGEPI summary entry defines flavour descriptors for {_disp}.'
+        },
+        'grapes': {
+            'na': f'Not available: the AGEPI summary register entry for {_disp} ({_reg_id}) does not list individual grape varieties; see the linked AGEPI Caietul de sarcini.'
+        },
+        'levels': {
+            'text': f'Republic of Moldova (AGEPI): DOP — Denumire de Origine Protejată ({_reg_id}), registered {_reg_date} under Law 66/2008.',
+            'src': _srcs,
+        },
+        'area': {
+            'text': _area_desc,
+            'src': _srcs,
+        },
+        'wine': f'{_disp} — DOP ({_reg_id})',
+        'rules': {
+            'text': (
+                f'Governed by the AGEPI-registered Caietul de sarcini ({_reg_id}), administered under '
+                f'Law 66/2008 with the National Office of Vine and Wine (ONVV). Product: {_product}'
+            ),
+            'src': _srcs,
+        },
+        'age': {'na': f'Not available: no checked official source states how many years {_disp} wines keep.'},
+        'food': {'na': f'Not available: the checked official AGEPI register names no specific dish pairings for {_disp}.'},
+        'foods': [],
+        'try': _tl,
+        'producers': NO_TIERS8(_disp),
+    }
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
