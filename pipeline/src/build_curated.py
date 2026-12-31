@@ -34070,6 +34070,34 @@ for (_rid, _local, _lvl, _reg_date, _reg_year, _area, _trylist, _aliases) in t13
         'producers': NO_TIERS8(_local),
     }
 
+import t13_au3_g191 as t13au191
+for (_rid, _local, _lvl, _reg_date, _reg_year, _area, _trylist, _aliases) in t13au191.AU_PACK3:
+    C[_rid] = {
+        'wine': f'{_local} GI ({_lvl})',
+        'colour': 'Red, white, rosé and sparkling',
+        'grape': 'Any Vitis vinifera (85% GI origin rule)',
+        'say': [{'text': _local, 'na': f'The checked Wine Australia GI register gives no pronunciation guide for {_local}.', 'src': [t13au191.AU_GI_REG]}],
+        'taste': {'na': f'Not available: the checked Wine Australia Register of Protected GIs gives no tasting profile for {_local}.'},
+        'style': {
+            'text': (
+                f'Protected Australian {_lvl} entered on the Wine Australia Register of Protected GIs on {_reg_date}; '
+                f'Australian GI law regulates geographical origin (85% minimum single-GI fruit) and sets no single wine style.'
+            ),
+            'src': t13au191.SRCS_AU,
+        },
+        'levels': {'text': f'{_local} ({_lvl}, registered {_reg_date}). {t13au191.AU_RULE_BASE}', 'src': t13au191.SRCS_AU},
+        'grapes': {'text': t13au191.AU_NO_SINGLE_GRAPE, 'src': t13au191.SRCS_AU},
+        'area': {'text': f'Demarcated Australian {_lvl} covering {_area} (Wine Australia Register of Protected GIs).', 'src': t13au191.SRCS_AU},
+        'temp': MIX_TEMP9,
+        'glass': MIX_GLASS9,
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {_local} GI wines.'},
+        'age': {'na': f'Not available: no checked source states how many years {_local} GI wines keep.'},
+        'food': {'na': f'Not available: the checked Wine Australia GI register names no specific dish pairings for {_local}.'},
+        'foods': [],
+        'try': _trylist,
+        'producers': NO_TIERS8(_local),
+    }
+
 
 import t13_fr48_g152 as t13fr152
 
