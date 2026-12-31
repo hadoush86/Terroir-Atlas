@@ -33870,6 +33870,28 @@ for (_rid, _local, _lvl, _scope, _limit, _term, _secano, _trylist, _aliases) in 
         'producers': NO_TIERS8(_local),
     }
 
+import t13_cl3_g184 as t13cl184
+for (_rid, _local, _lvl, _scope, _limit, _term, _secano, _trylist, _aliases) in t13cl184.CL_PACK3:
+    _extra = t13cl184._term_sentence(_term, _secano)
+    C[_rid] = {
+        'wine': f'{_local} D.O. ({_lvl})',
+        'colour': 'Red, white and rosé',
+        'grape': 'Any Decreto 464 Vitis vinifera',
+        'taste': {'na': f'Not available: the checked Chilean Decreto N° 464 (BCN/SAG) gives no tasting profile for {_local}.'},
+        'style': {'text': f'Protected Chilean Denominación de Origen ({_lvl}, {_scope}) under Decreto N° 464 de 1994; Chilean D.O. law sets no single wine style or colour.{_extra}', 'src': t13cl184.SRCS_CL},
+        'levels': {'text': f'{_local} ({_lvl}, {_scope}). {t13cl184.CL_RULE_BASE}{_extra}', 'src': t13cl184.SRCS_CL},
+        'grapes': {'text': t13cl184.CL_NO_SINGLE_GRAPE_LIST, 'src': t13cl184.SRCS_CL},
+        'area': {'text': f'Demarcated Chilean D.O. ({_lvl}) covering {_limit} (Decreto N° 464 de 1994, consolidated text, BCN/SAG).', 'src': t13cl184.SRCS_CL},
+        'temp': MIX_TEMP9,
+        'glass': MIX_GLASS9,
+        'decant': {'na': f'Not available: no checked source gives decanting advice for {_local} D.O. wines.'},
+        'age': {'na': f'Not available: no checked source states how many years {_local} D.O. wines keep.'},
+        'food': {'na': f'Not available: the checked Chilean Decreto N° 464 (BCN/SAG) names no specific dish pairings for {_local}.'},
+        'foods': [],
+        'try': _trylist,
+        'producers': NO_TIERS8(_local),
+    }
+
 
 import t13_fr48_g152 as t13fr152
 
