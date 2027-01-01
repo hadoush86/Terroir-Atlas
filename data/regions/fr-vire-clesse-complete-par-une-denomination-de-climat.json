@@ -13,11 +13,13 @@
   "register_id": "INAO denom Viré-Clessé complété par une dénomination de climat",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1999,
+   "note": "AOC Viré-Clessé recognised in 1999; current cahier des charges homologated by arrêté of 27 July 2026 (NOR AGRT2617945A, BO Agri 13 August 2026)."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Viré-Clessé"
+  "status_note": "Collective climat-naming layer within AOC Viré-Clessé (Saône-et-Loire, Mâconnais)",
+  "national_tier": "Collective climat tier",
+  "tier_note": "Collective climat tier of AOC Viré-Clessé mapping parcels authorised to append a registered climat name on the label; not a single vineyard."
  },
  "identity_sources": [
   {
@@ -75,6 +77,35 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "Viré-Clessé complété par une dénomination de climat is INAO’s collective parcel layer for AOC Viré-Clessé wines bearing a registered climat name across Clessé, Laizé, Montbellet, and Viré. Created in 1999 from the historic Mâcon-Viré and Mâcon-Clessé denominations, AOC Viré-Clessé is governed by its cahier des charges homologated on 27 July 2026.",
+  "key_dates": [
+   {
+    "year": 1999,
+    "event": "AOC Viré-Clessé recognised (1999)"
+   },
+   {
+    "year": 2026,
+    "event": "Updated cahier des charges homologated (arrêté of 27 July 2026, BO Agri 13 August 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.inao.gouv.fr/produit/vire-clesse-complete-par-une-denomination-de-climat-14458",
+    "title": "Fiche produit INAO : Viré-Clessé complété par une dénomination de climat (arrêté du 27 juillet 2026)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5696",
+    "title": "Cahier des charges de l’AOC Viré-Clessé (PDO-FR-A0661, eAmbrosia attachment 5696)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }
