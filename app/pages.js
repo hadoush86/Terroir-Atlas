@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['1 January 2027', '10.418', ['Added France Burgundy Premier Cru Umbrella Layers I (16 collective premier cru parcel layers, A–M): Aloxe-Corton, Auxey-Duresses, Beaune, Blagny, Chablis, Chambolle-Musigny, Chassagne-Montrachet, Fixin, Gevrey-Chambertin, Givry, Ladoix, Maranges, Mercurey, Meursault, Montagny, and Monthélie premier cru, grounded in their official INAO cahiers des charges (+16 → 2,510 curated).']],
   ['1 January 2027', '10.417', ['Added Albania Pack 2 (final 18 UK-registered wine PGIs, K–V; Albania 36/36 100% complete): Kurbin, Lezhë, Librazhd, Lushnjë, Mallakastër, Mat, Mirdite, Peqin, Përmet, Pogradec, Pukë, Sarandë, Shkodër, Skrapar, Tepelenë, Tiranë, Tropojë, and Vlorë, grounded in the DEFRA UK GI register (registered 6 May 2021) (+18 → 2,494 curated).']],
   ['1 January 2027', '10.416', ['Added Albania Pack 1 (18 UK-registered wine PGIs, A–K): Berat, Bulqizë, Delvinë, Devoll, Dibër, Durrës, Elbasan, Fier, Gjirokastër, Gramsh, Has, Kavajë, Kolonjë, Koplik, Korçë, Krujë, Kuçovë, and Kukës, grounded in the DEFRA UK GI register (registered 6 May 2021) (+18 → 2,476 curated).']],
   ['1 January 2027', '10.415', ['Added the final 3 statutory GI entries for Ukraine (2) and Turkey (1) — completing UA and TR: Novyj Svit (Novy Svet) and Soniachna Dolyna (Soniachna Dolina) (DEFRA UK GI register PGIs, 31 Dec 2020), and Avşa Adakarası Şarabı (TÜRKPATENT mahreç işareti No. 1735, registered 7 May 2025) (+3 → 2,458 curated).']],
