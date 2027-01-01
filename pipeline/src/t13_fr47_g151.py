@@ -100,7 +100,7 @@ DGCS = [
         ),
         '39 communes in Gironde (cahier IV.1c, 2025 Official Geographic Code), incl. Cadillac-sur-Garonne, Langoiran, Loupiac and Sainte-Croix-du-Mont (transitional parcels to 2030 harvest, XI.1a).',
         'Cahier X.2 describes a sustained, almost black robe, great aromatic finesse and a round structured palate, drinkable young on the fruit or aged as the structure softens.',
-        {'text': 'Cahier X.2 character statement: can be drunk young on the fruit, or aged between 4 and 10 years or more as the structure softens (minimum élevage until 15 March is separate).', 'src': [CDC_CDB]},
+        {'text': 'Cahier X.2 character statement: can be drunk young on the fruit, or aged between 4 and 10 years or more as the structure softens.', 'src': [CDC_CDB]},
         ['meat', 'poultry', 'cheese'],
         1937,
         'Former Premières Côtes de Bordeaux AOC recognised (31 July 1937; updated 10 August 1973)',

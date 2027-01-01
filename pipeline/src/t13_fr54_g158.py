@@ -36,7 +36,7 @@ def apply_dgc():
     p = f'data/regions/{RID}.json'
     d = load(p)
     srcs = [CDC_EDM]
-    d['classification']['level'] = 'Dénomination géographique'
+    d['classification']['level'] = 'Dénomination géographique complémentaire (DGC)'
     d['classification']['year_created'] = {
         'value': 1955,
         'unit': 'year',

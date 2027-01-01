@@ -5,8 +5,17 @@ pages and the Filter page kept the older 2021 list. 51 French areas, 480 links: 
 book its area page cites, so the link goes. In the other direction, grapes the official text names were missing from the area page:
   Bardolino (Molinara, at most 15%), Eger (Karat) and Blagny (Cesar, under a signed agreement, order of 8 June 2026) are added here;
   Cabrieres, Saint-Saturnin (t13_fr35_g139) and Cru Sainte-Victoire (t13_fr52_g156) are corrected in their own steps.
-Not settled and left alone (28 links): Moscato Rosa in Italy, Maturano, Spergola, Verdello, Nerello Cappuccio, Sanforte, Trebbiano
-Toscano in Bolgheri and Montefalco, and Malvasia in Alto Adige (the official text means a black Malvasia, the atlas entry is a white one).
+Batches 1-3 audit resolution (ta-v10-426, 30 confirmed-wrong links removed + hu-nagy-somlo OEM sync):
+  fr-barsac (savagnin-blanc), it-alto-adige + 18 non-curated IT regions (muscat-a-petits-grains-roses: Italian Moscato Rosa is VIVC 8057, not 8194),
+  it-alto-adige / pt-biscoitos / pt-pico / cz-morava (malvasia-22968: white Malvasia de Colares ≠ Alto Adige Malvasia N / Azores / Morava),
+  it-etna / it-bolgheri / it-montefalco (trebbiano-toscano), it-civitella-d-agliano / it-colli-cimini (maturana-blanca: Lazio Maturano B ≠ Rioja Maturana Blanca),
+  it-carmignano (vernaccia-di-san-gimignano: Canaiolo Bianco = Drupeggio).
+  hu-nagy-somlo: permitted synced to all 41 varieties in its official eAmbrosia PDO-HU-A1501 principal list (restoring Juhfark, Furmint, etc.).
+Verified confirmed-right links kept (4):
+  Spergola = Vernaccia di Oristano (VIVC 12997, it-colli-di-scandiano-e-di-canossa),
+  Verdello B (253) = Verdicchio Bianco B (254) (MASAF Decree 30 May 2018 / VIVC 12963, it-bianco-di-pitigliano),
+  Nerello Cappuccio = Magliocco Dolce (VIVC 8478, it-lamezia),
+  Sanforte = Maiolica (VIVC 7136, it-sant-antimo).
 Run after the t13 and t14 steps, before build_curated.py. Safe to run again.
 """
 import json
@@ -67,11 +76,39 @@ fr-touraine-chenonceaux: arbois-blanc cabernet-sauvignon chardonnay-blanc chenin
 fr-touraine-mesland: arbois-blanc cabernet-sauvignon grolleau-gris grolleau-noir pineau-d-aunis pinot-gris pinot-meunier pinot-noir sauvignon-gris
 fr-touraine-oisly: arbois-blanc cabernet-franc cabernet-sauvignon chardonnay-blanc chenin-blanc cot gamay-noir grolleau-gris grolleau-noir pineau-d-aunis pinot-gris pinot-meunier pinot-noir sauvignon-gris
 fr-vin-de-corse-coteaux-du-cap-corse-ou-corse-coteaux-du-cap-corse: graciano
+cz-morava: malvasia-22968
+fr-barsac: savagnin-blanc
+it-alpi-retiche: muscat-a-petits-grains-roses
+it-alto-adige: malvasia-22968 muscat-a-petits-grains-roses
+it-alto-livenza: muscat-a-petits-grains-roses
+it-alto-mincio: muscat-a-petits-grains-roses
+it-basilicata: muscat-a-petits-grains-roses
+it-bolgheri: trebbiano-toscano
+it-carmignano: vernaccia-di-san-gimignano
+it-civitella-d-agliano: maturana-blanca muscat-a-petits-grains-roses
+it-collina-del-milanese: muscat-a-petits-grains-roses
+it-colli-cimini: maturana-blanca
+it-etna: trebbiano-toscano
+it-frusinate: muscat-a-petits-grains-roses
+it-lazio: muscat-a-petits-grains-roses
+it-mitterberg: muscat-a-petits-grains-roses
+it-montefalco: trebbiano-toscano
+it-provincia-di-mantova: muscat-a-petits-grains-roses
+it-provincia-di-pavia: muscat-a-petits-grains-roses
+it-quistello: muscat-a-petits-grains-roses
+it-sabbioneta: muscat-a-petits-grains-roses
+it-sebino: muscat-a-petits-grains-roses
+it-terre-lariane: muscat-a-petits-grains-roses
+it-trevenezie: muscat-a-petits-grains-roses
+it-vallagarina: muscat-a-petits-grains-roses
+it-vigneti-delle-dolomiti: muscat-a-petits-grains-roses
+pt-biscoitos: malvasia-22968
+pt-pico: malvasia-22968
 """.strip().split('\n'))}
 PREMIERS = ['fr-blagny-premier-cru-' + x for x in ('hameau-de-blagny', 'la-garenne-ou-sur-la-garenne', 'la-jeunellotte',
             'la-piece-sous-le-bois', 'sous-blagny', 'sous-le-dos-d-ane', 'sous-le-puits')]
 ADD = {'it-bardolino': ('molinara', 'Molinara'), 'hu-eger': ('karat', 'Karát'), 'fr-blagny': ('cesar', 'César')}
-OWN = ['fr-languedoc-cabrieres', 'fr-languedoc-saint-saturnin', 'fr-cotes-de-provence-sainte-victoire']   # corrected in their own steps
+OWN = ['fr-languedoc-cabrieres', 'fr-languedoc-saint-saturnin', 'fr-cotes-de-provence-sainte-victoire', 'hu-nagy-somlo']   # corrected in their own steps
 SKIN = {'blanc': 'white', 'noir': 'black', 'rouge': 'black', 'rose': 'grey/pink', 'gris': 'grey/pink'}   # as in build_web.py
 
 
@@ -85,6 +122,10 @@ def areas():
                 g['roles_not_in_version'] = [gid]
                 g['sources'] = [s for s in g['sources'] if s['url'] not in (CDC_BLG['url'], EURL_BLG_AM01['url'])] + [CDC_BLG, EURL_BLG_AM01]
         edit(rid, add)
+    def sync_somlo(d):
+        g = d['grapes']
+        g['permitted'] = sorted({*g['permitted'], *g.get('principal', [])})
+    edit('hu-nagy-somlo', sync_somlo)
 
 
 def links():
