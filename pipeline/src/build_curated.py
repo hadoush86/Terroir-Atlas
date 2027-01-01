@@ -35508,6 +35508,36 @@ for _row in t13fr209.FR_1ER2:
         'producers': NO_TIERS8(_loc),
     }
 
+import t13_fr_cdb_g210 as t13fr210
+for _row in t13fr210.FR_CDB:
+    _rid = _row['id']
+    _loc = _row['local']
+    _srcs = _row['srcs']
+    C[_rid] = {
+        'checked': '2027-01-01',
+        'wine': _row['wine'],
+        'colour': _row['colour'],
+        'grape': _row['grape'],
+        'say': [{'text': _loc, 'na': f'The checked INAO cahier des charges gives no pronunciation guide for {_loc}.', 'src': _srcs}],
+        'taste': {
+            'text': f'Tasting profile for the optional « Côte de Beaune » mention is not stated separately in the checked INAO cahier des charges; see parent {_row["parent_name"]} for the village profile.',
+            'general': True,
+            'src': _srcs,
+        },
+        'style': {'text': _row['style'], 'src': _srcs},
+        'grapes': {'text': _row['grapes'], 'src': _srcs},
+        'levels': {'text': _row['levels'], 'src': _srcs},
+        'area': {'text': _row['area'], 'src': _srcs},
+        'temp': RED_TEMP,
+        'glass': RED_GLASS,
+        'decant': NO_DEC9(_loc),
+        'age': NO_AGE9(_loc),
+        'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {_loc}.'),
+        'foods': [],
+        'try': _row['try'],
+        'producers': NO_TIERS8(_loc),
+    }
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
