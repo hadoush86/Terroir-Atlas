@@ -13,11 +13,13 @@
   "register_id": "INAO denom Beaujolais Villages",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1937,
+   "note": "AOC Beaujolais recognised 12 September 1937; unified cahier des charges including Beaujolais Villages homologated by arrêté of 2 September 2022 (BO MASA 15 September 2022)."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Beaujolais"
+  "status_note": "Collective « Villages » tier within AOC Beaujolais across 38 northern communes (Rhône & Saône-et-Loire)",
+  "national_tier": "Collective village tier",
+  "tier_note": "Collective « Villages » tier of AOC Beaujolais spanning 38 northern communes; not a single village or single vineyard."
  },
  "identity_sources": [
   {
@@ -82,6 +84,35 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "Beaujolais Villages is the collective northern-hills tier of AOC Beaujolais spanning 38 communes in Rhône and Saône-et-Loire. Governed alongside regional Beaujolais (recognised 12 September 1937) in the unified cahier des charges (arrêté of 2 September 2022), it sets higher ripeness minimums and lower base yields than generic Beaujolais.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "AOC Beaujolais recognised (12 September 1937)"
+   },
+   {
+    "year": 2022,
+    "event": "Updated AOC Beaujolais cahier des charges homologated (2 September 2022)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-fc518a15-dce5-4d62-b5f6-18cdbc38c8f2/telechargement",
+    "title": "Cahier des charges de l’AOP « Beaujolais » (arrêté du 2 septembre 2022, BO MASA 15 septembre 2022)",
+    "publisher": "Ministère de l’agriculture, Bulletin officiel (INAO cahier des charges)",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.beaujolais.com/en/appellation/beaujolais/",
+    "title": "Beaujolais appellation overview",
+    "publisher": "Inter Beaujolais",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }

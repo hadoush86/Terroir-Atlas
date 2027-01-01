@@ -13,11 +13,13 @@
   "register_id": "INAO denom Marsannay (rouge et blanc)",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1987,
+   "note": "AOC Marsannay recognised in 1987; cahier des charges homologated by Décret n° 2011-1348 of 24 October 2011 (JORF 26 October 2011, PDO-FR-A0175)."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Marsannay"
+  "status_note": "INAO red-and-white parcel delimitation layer within village AOC Marsannay (Côte de Nuits, Burgundy)",
+  "national_tier": "Red & white parcel layer",
+  "tier_note": "INAO colour-specific parcel layer for still dry red and white wines of village AOC Marsannay across Chenôve, Couchey, and Marsannay-la-Côte; not a single vineyard or premier cru climat."
  },
  "identity_sources": [
   {
@@ -78,6 +80,35 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "Marsannay (rouge et blanc) is INAO’s red-and-white parcel delimitation layer within village AOC Marsannay across Chenôve, Couchey, and Marsannay-la-Côte (Côte-d’Or, Côte de Nuits, Burgundy). Recognised in 1987, it is governed by Décret n° 2011-1348 of 24 October 2011.",
+  "key_dates": [
+   {
+    "year": 1987,
+    "event": "AOC Marsannay recognised (1987)"
+   },
+   {
+    "year": 2011,
+    "event": "Cahier des charges homologated by Décret n° 2011-1348 (24 October 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2695",
+    "title": "Cahier des charges de l’AOC Marsannay (décret n° 2011-1348 du 24 octobre 2011, PDO-FR-A0175, eAmbrosia attachment 2695)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia PDO-FR-A0175 — Marsannay",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }

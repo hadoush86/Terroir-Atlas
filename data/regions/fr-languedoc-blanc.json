@@ -13,11 +13,13 @@
   "register_id": "INAO denom Languedoc (Blanc)",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1985,
+   "note": "AOC Coteaux du Languedoc recognised 24 December 1985; renamed Languedoc 30 April 2007; current cahier des charges homologated by arrêté of 11 August 2026 (BO Agri 20 August 2026)."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Languedoc"
+  "status_note": "INAO white-wine parcel delimitation layer within regional AOC Languedoc",
+  "national_tier": "White-wine parcel layer",
+  "tier_note": "INAO colour-specific parcel layer for still dry white wines of regional AOC Languedoc across Aude, Gard, Hérault, and Pyrénées-Orientales; not a single vineyard or sub-appellation."
  },
  "identity_sources": [
   {
@@ -109,6 +111,39 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "Languedoc (Blanc) is INAO’s white-wine parcel delimitation layer for regional AOC Languedoc across Aude, Gard, Hérault, and Pyrénées-Orientales. Recognised in 1985 as Coteaux du Languedoc and renamed Languedoc in 2007, its current cahier des charges was homologated on 11 August 2026.",
+  "key_dates": [
+   {
+    "year": 1985,
+    "event": "AOC Coteaux du Languedoc recognised (24 December 1985)"
+   },
+   {
+    "year": 2007,
+    "event": "Appellation renamed AOC Languedoc (30 April 2007)"
+   },
+   {
+    "year": 2026,
+    "event": "Updated cahier des charges homologated (arrêté of 11 August 2026, BO Agri 20 August 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ec0fa131-4766-401d-9f09-aa0f942d6504/telechargement",
+    "title": "Cahier des charges de l’AOC « Languedoc » (arrêté du 11 août 2026, JORF 15 août 2026, BO Agri 20 août 2026)",
+    "publisher": "Ministère de l’agriculture, Bulletin officiel (INAO cahier des charges)",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/languedoc-blanc-23326",
+    "title": "Fiche produit INAO : Languedoc blanc (arrêté du 11 août 2026)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }

@@ -13,11 +13,13 @@
   "register_id": "INAO denom Saumur (mousseux)",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1938,
+   "note": "AOC Saumur recognised 14 November 1936; Saumur sparkling white recognised 14 May 1938 and sparkling rosé 31 December 1957 (PDO-FR-A0260)."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Saumur"
+  "status_note": "INAO sparkling-wine parcel delimitation layer within AOC Saumur (Saumur Fines Bulles, Loire Valley)",
+  "national_tier": "Sparkling-wine parcel layer",
+  "tier_note": "INAO style-specific parcel layer for traditional-method white and rosé sparkling wines (Saumur Fines Bulles) within AOC Saumur; not a single vineyard."
  },
  "identity_sources": [
   {
@@ -84,6 +86,39 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "Saumur (mousseux) is INAO’s sparkling-wine parcel delimitation layer within AOC Saumur (Loire Valley), covering traditional-method white and rosé sparkling wines (Saumur Fines Bulles). White sparkling Saumur was recognised on 14 May 1938 and rosé sparkling on 31 December 1957.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "AOC Saumur initially recognised (14 November 1936)"
+   },
+   {
+    "year": 1938,
+    "event": "Saumur white sparkling wine recognised (14 May 1938)"
+   },
+   {
+    "year": 1957,
+    "event": "Saumur rosé sparkling wine recognised (31 December 1957)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2e4ae35e-c9bb-4ba8-96e0-5b53215289c1/telechargement",
+    "title": "Cahier des charges de l’AOC « Saumur » (BO Agri, INAO)",
+    "publisher": "Ministère de l’agriculture, Bulletin officiel (INAO cahier des charges)",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vinsdeloire.fr/en/loire-wines/saumur-fines-bulles/all-about-saumur-fines-bulles",
+    "title": "All about Saumur Fines Bulles",
+    "publisher": "Vins de Loire (InterLoire)",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }
