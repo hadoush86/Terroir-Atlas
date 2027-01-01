@@ -1039,6 +1039,14 @@ def apply_fr_1er1():
                 'value': row['year'],
                 'note': row['year_note'],
             }
+            _n = row['climats']
+            _pl = '' if _n == 1 else 's'
+            d['classification']['national_tier'] = 'Collective premier cru tier'
+            d['classification']['status_note'] = f"Collective premier cru tier within AOC {row['parent_name']}"
+            d['classification']['tier_note'] = (
+                f"Collective premier cru tier for AOC {row['parent_name']} (encompassing its {_n} classified "
+                f"premier cru climat{_pl}, not a single climat); legally governed by the AOC cahier des charges."
+            )
 
         d['history'] = {
             'text': row['hist'],
@@ -1049,6 +1057,7 @@ def apply_fr_1er1():
 
         if ('region', rid) in by_s:
             se = by_s['region', rid]
+            se['s'] = 'Collective premier cru tier · France'
             norms = list(se.get('n', []))
             for a in row['aliases']:
                 na = b11.norm(a)

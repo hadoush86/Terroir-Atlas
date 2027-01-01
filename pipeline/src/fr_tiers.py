@@ -24,7 +24,7 @@ def slug(s):
 
 
 def main():
-    n = {"Premier cru climat": 0, "Grand cru climat": 0}
+    n = {"Collective premier cru tier": 0, "Premier cru climat": 0, "Grand cru climat": 0}
     for f in sorted(REG.glob("fr-*.json")):
         raw = f.read_text()
         r = json.loads(raw)
@@ -32,13 +32,15 @@ def main():
         if "DGC" not in (cl.get("level") or ""):
             continue
         name = r["name"].get("local") or ""
-        tier = ("Premier cru climat" if re.search(r"\bpremier cru\b", name, re.I) and name.lower() != "chablis premier cru"
-                else "Premier cru" if name.lower() == "chablis premier cru"
+        tier = ("Collective premier cru tier" if re.search(r"\bpremier cru\s*$", name, re.I)
+                else "Premier cru climat" if re.search(r"\bpremier cru\b", name, re.I)
                 else "Grand cru climat" if re.search(r"\bgrand cru\b", name, re.I) else None)
         changed = False
         if tier and cl.get("national_tier") != tier:
             cl["national_tier"] = tier
-            cl["tier_note"] = ("Named as such in INAO's official name for it; legally a dénomination géographique "
+            cl["tier_note"] = ("Collective premier cru tier covering all designated premier cru climats of its AOC; "
+                               "not a single climat." if tier == "Collective premier cru tier" else
+                               "Named as such in INAO's official name for it; legally a dénomination géographique "
                                "complémentaire (DGC) of its AOC.")
             changed = True
         if tier in n:

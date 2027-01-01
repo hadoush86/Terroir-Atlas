@@ -226,11 +226,15 @@ def search(regs):
         keys = {norm(c["name"]), *(norm(x) for x in c["local"].split(" / "))}
         items.append({"k": "country", "id": c["iso"], "t": c["name"], "s": local_alt(c["local"], c["iso"]), "n": sorted(keys)})
     cname = {c["iso"]: c["name"] for c in json.loads((WEB / "countries.json").read_text())}
+    import re
     for r in regs:
         names = [r["local"], r.get("en"), r.get("tr"), *(r.get("alt") or [])]
         keys = {norm(x) for x in names if x}
+        lbl = ("Collective premier cru tier"
+               if (r["c"] == "FR" and "DGC" in (r.get("lvl") or "") and re.search(r"\bpremier cru\s*$", r["local"] or "", re.I))
+               else r["lvl"])
         items.append({"k": "region", "id": r["id"], "t": rname(r),
-                      "s": f"{r['lvl']} · {cname.get(r['c'], r['c'])}" + (f" · {r['local']}" if r.get("tr") and local_alt(r["local"], r["c"]) else ""),
+                      "s": f"{lbl} · {cname.get(r['c'], r['c'])}" + (f" · {r['local']}" if r.get("tr") and local_alt(r["local"], r["c"]) else ""),
                       "n": sorted(keys)})
     for g in json.loads((DATA / "grapes" / "index.json").read_text()):
         keys = {norm(g["name"]), norm(g["prime"]), *(norm(s) for s in g["syn"])}
