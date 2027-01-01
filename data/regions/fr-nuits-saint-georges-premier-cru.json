@@ -13,13 +13,13 @@
   "register_id": "INAO denom Nuits-Saint-Georges premier cru",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 2024,
+   "note": "Updated premier cru parcel area approved by INAO on 25 June 2024; current cahier homologated by arrêté of 24 December 2024 (JORF 3 January 2025)."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Nuits-Saint-Georges",
-  "national_tier": "Premier cru climat",
-  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+  "status_note": "Collective premier cru tier within AOC Nuits-Saint-Georges",
+  "national_tier": "Collective premier cru tier",
+  "tier_note": "Collective premier cru tier for AOC Nuits-Saint-Georges (encompassing its 41 classified premier cru climats, not a single climat); legally governed by the AOC cahier des charges."
  },
  "identity_sources": [
   {
@@ -80,6 +80,31 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "The Nuits-Saint-Georges premier cru parcel area (41 classified climats) was re-approved by INAO on 25 June 2024 and is governed by the AOC Nuits-Saint-Georges cahier des charges homologated by arrêté of 24 December 2024 (JORF 3 January 2025).",
+  "key_dates": [
+   {
+    "year": 2024,
+    "event": "Premier cru parcel area approved (25 June 2024) and amended cahier homologated (24 December 2024)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b1623bde-4ee9-46cb-806e-556ec29a84a4/telechargement",
+    "title": "Cahier des charges de l’AOC Nuits-Saint-Georges (homologué par arrêté du 24 décembre 2024, JORF 3 janvier 2025, BO MASA 27 février 2025)",
+    "publisher": "Ministère de l’agriculture, Bulletin officiel (INAO cahier des charges)",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/nuits-saint-georges-rouge-22276",
+    "title": "Nuits-Saint-Georges rouge (in French)",
+    "publisher": "INAO",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }

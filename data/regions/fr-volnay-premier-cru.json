@@ -13,13 +13,13 @@
   "register_id": "INAO denom Volnay premier cru",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1984,
+   "note": "Volnay premier cru parcel area approved by INAO on 20 September 1984 and 9–10 November 2005; current cahier homologated by arrêté of 20 February 2026 (BO AGRI 5 March 2026)."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Volnay",
-  "national_tier": "Premier cru climat",
-  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+  "status_note": "Collective premier cru tier within AOC Volnay",
+  "national_tier": "Collective premier cru tier",
+  "tier_note": "Collective premier cru tier for AOC Volnay (encompassing its 29 classified premier cru climats, not a single climat); legally governed by the AOC cahier des charges."
  },
  "identity_sources": [
   {
@@ -80,6 +80,35 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "The Volnay premier cru parcel area (29 classified climats) was approved by INAO on 20 September 1984 (updated 9–10 November 2005) and is governed by the AOC Volnay cahier des charges homologated by arrêté of 20 February 2026.",
+  "key_dates": [
+   {
+    "year": 1984,
+    "event": "Volnay premier cru parcel area approved by INAO (20 September 1984; updated 2005)"
+   },
+   {
+    "year": 2026,
+    "event": "Amended AOC Volnay cahier des charges homologated by arrêté (20 February 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-3c0ee7f6-d1d2-4a6f-b5ef-592027ddaf01/telechargement",
+    "title": "Cahier des charges de l’AOC Volnay (homologué par arrêté du 20 février 2026, JORF 25 février 2026, BO AGRI 5 mars 2026)",
+    "publisher": "Ministère de l’agriculture, Bulletin officiel (INAO cahier des charges)",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/volnay-24736",
+    "title": "Volnay (in French)",
+    "publisher": "INAO",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }

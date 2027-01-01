@@ -13,13 +13,13 @@
   "register_id": "INAO denom Vosne-Romanée premier cru",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1988,
+   "note": "Parcel approvals 1988 and 11 September 2024; current cahier homologated by arrêté of 24 December 2024 (JORF 1 January 2025, BO Agri 27 March 2025)."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Vosne-Romanée",
-  "national_tier": "Premier cru climat",
-  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+  "status_note": "Collective premier cru tier within AOC Vosne-Romanée",
+  "national_tier": "Collective premier cru tier",
+  "tier_note": "Collective premier cru tier for AOC Vosne-Romanée (encompassing its 14 classified premier cru climats, not a single climat); legally governed by the AOC cahier des charges."
  },
  "identity_sources": [
   {
@@ -80,6 +80,28 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "The Vosne-Romanée premier cru parcel area (14 classified climats) was approved in 1988 (re-approved 11 September 2024) and is governed by the AOC Vosne-Romanée cahier des charges homologated by arrêté of 24 December 2024 (JORF 1 January 2025).",
+  "key_dates": [
+   {
+    "year": 1988,
+    "event": "Vosne-Romanée premier cru parcel area approved by INAO (1988)"
+   },
+   {
+    "year": 2024,
+    "event": "Parcel area updated (11 September 2024) and amended cahier homologated (24 December 2024)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-aa3dec41-6530-42d2-b806-f02074478fba/telechargement",
+    "title": "Cahier des charges de l’AOC Vosne-Romanée (homologué par arrêté du 24 décembre 2024, JORF 1er janvier 2025, BO Agri 27 mars 2025)",
+    "publisher": "Ministère de l’Agriculture / INAO, Bulletin officiel (BO Agri)",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }
