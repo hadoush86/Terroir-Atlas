@@ -14,10 +14,12 @@
   "status": "national_only",
   "year_created": {
    "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "note": "AOC Mâcon recognised 31 July 1937; DGC village geographic areas approved by INAO 9–10 March 2005; parcel delimitation updated 30 November 2022 and 8 January 2026; cahier homologated by arrêté of 7 August 2026 (JORF 13 August 2026). Individual parcel-layer creation date is not stated separately."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Mâcon"
+  "status_note": "INAO red-only parcel delimitation layer within village DGC Mâcon Mancey (AOC Mâcon)",
+  "national_tier": "Red-only parcel layer",
+  "tier_note": "INAO red-only parcel layer (« rouge exclusif ») within village DGC Mâcon Mancey (AOC Mâcon); maps parcels reserved exclusively for still red wine, not a standalone single vineyard or premier cru climat."
  },
  "identity_sources": [
   {
@@ -77,6 +79,39 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "Mâcon Mancey - rouge exclusif is INAO’s red-only parcel delimitation layer within village DGC Mâcon Mancey of AOC Mâcon (Saône-et-Loire, Mâconnais, Burgundy) — not a single vineyard or premier cru climat. Delimited communes (cahier IV.1c): Boyer, La Chapelle-sous-Brancion, Étrigny, Jugy, Laives, Mancey, Montceaux-Ragny, Nanton, Royer, Sennecey-le-Grand, Vers, and Tournus in part. AOC Mâcon was recognised on 31 July 1937, village DGC areas were approved on 9–10 March 2005, parcel delimitations were updated on 8 January 2026, and the current cahier des charges was homologated on 7 August 2026.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "AOC Mâcon initially recognised (decree of 31 July 1937)"
+   },
+   {
+    "year": 2005,
+    "event": "DGC village geographic areas approved by INAO national committee (9–10 March 2005)"
+   },
+   {
+    "year": 2026,
+    "event": "Parcel delimitation updated (8 January 2026) and cahier homologated (arrêté of 7 August 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6dd3dd0c-592f-43d0-a6a2-baf46dd570b8/telechargement",
+    "title": "Cahier des charges de l’AOC Mâcon (homologué par arrêté du 7 août 2026, JORF 13 août 2026, BO Agri 20 août 2026)",
+    "publisher": "Ministère de l’agriculture, Bulletin officiel (INAO cahier des charges)",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054673158",
+    "title": "Arrêté du 7 août 2026 homologuant le cahier des charges de l’AOP Mâcon (NOR AGRT2619419A)",
+    "publisher": "Légifrance, République française",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }
