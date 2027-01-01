@@ -13,11 +13,12 @@
   "register_id": "INAO denom Maranges ou Maranges Côte de Beaune",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1989,
+   "note": "AOC Maranges recognised 23 May 1989; cahier des charges homologated by Décret n° 2011-1703 of 30 November 2011."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Maranges"
+  "status_note": "Red-wine complementary geographical denomination (« Côte de Beaune ») within AOC Maranges",
+  "tier_note": "Optional red-wine complementary geographical denomination (« Côte de Beaune ») of AOC Maranges; INAO’s « Maranges ou Maranges Côte de Beaune » layer maps the village parcel area eligible for red wines labelled with or without « Côte de Beaune »."
  },
  "identity_sources": [
   {
@@ -78,6 +79,35 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "AOC Maranges was recognised on 23 May 1989, uniting the vineyards of Cheilly-lès-Maranges, Dezize-lès-Maranges, and Sampigny-lès-Maranges. Its current cahier des charges (Décret n° 2011-1703 of 30 November 2011) authorises still red wines to append the complementary geographical denomination « Côte de Beaune ».",
+  "key_dates": [
+   {
+    "year": 1989,
+    "event": "AOC Maranges recognised (23 May 1989)"
+   },
+   {
+    "year": 2011,
+    "event": "Cahier des charges homologated by Décret n° 2011-1703 (30 November 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6015",
+    "title": "Cahier des charges de l’AOC « Maranges » (décret n° 2011-1703 du 30 novembre 2011, JORF 2 décembre 2011, PDO-FR-A0718)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ad444512-1fcb-4224-9e1f-3dc537bd5b88",
+    "title": "BO Agri 5/9 décembre 2011 — Cahier des charges de l’AOC « Maranges » (décret n° 2011-1703)",
+    "publisher": "Ministère de l’Agriculture, Bulletin officiel",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }

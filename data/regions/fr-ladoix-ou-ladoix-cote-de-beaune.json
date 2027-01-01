@@ -13,11 +13,12 @@
   "register_id": "INAO denom Ladoix ou Ladoix Côte de Beaune",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1937,
+   "note": "AOC Ladoix initially recognised 31 July 1937; amended cahier des charges homologated by arrêté of 2 September 2026 (JORF 5 September 2026)."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Ladoix"
+  "status_note": "Red-wine complementary geographical denomination (« Côte de Beaune ») within AOC Ladoix",
+  "tier_note": "Optional red-wine complementary geographical denomination (« Côte de Beaune ») of AOC Ladoix; INAO’s « Ladoix ou Ladoix Côte de Beaune » layer maps the village parcel area eligible for red wines labelled with or without « Côte de Beaune »."
  },
  "identity_sources": [
   {
@@ -78,6 +79,35 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "AOC Ladoix was recognised by decree of 31 July 1937. Its cahier des charges (homologated in 2011 and amended by arrêté of 2 September 2026, JORF 5 September 2026) authorises still red wines of AOC Ladoix to append the complementary geographical denomination « Côte de Beaune ».",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "AOC Ladoix recognised (31 July 1937)"
+   },
+   {
+    "year": 2026,
+    "event": "Amended AOC Ladoix cahier des charges homologated (2 September 2026, JORF 5 September 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://extranet.inao.gouv.fr/fichier/pno-CDC-Ladoix-cn260212.pdf",
+    "title": "Cahier des charges de l’AOC Ladoix (PNO CN INAO du 12 février 2026; homologué par arrêté du 2 septembre 2026)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/jo/id/JORFCONT000054796555",
+    "title": "JORF n° 0207 du 5 septembre 2026 — Arrêté du 2 septembre 2026 homologuant le cahier des charges de l’AOC Ladoix",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }

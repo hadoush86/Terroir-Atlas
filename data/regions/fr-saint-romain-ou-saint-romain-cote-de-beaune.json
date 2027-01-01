@@ -13,11 +13,12 @@
   "register_id": "INAO denom Saint-Romain ou Saint-Romain Côte de Beaune",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1947,
+   "note": "AOC Saint-Romain recognised 14 October 1947; cahier des charges updated by arrêté of 10 December 2024 (BO Agri n° 7 of 13 February 2025)."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Saint-Romain"
+  "status_note": "Red-wine complementary geographical denomination (« Côte de Beaune ») within AOC Saint-Romain",
+  "tier_note": "Optional red-wine complementary geographical denomination (« Côte de Beaune ») of AOC Saint-Romain; INAO’s « Saint-Romain ou Saint-Romain Côte de Beaune » layer maps the village parcel area eligible for red wines labelled with or without « Côte de Beaune »."
  },
  "identity_sources": [
   {
@@ -78,6 +79,39 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "AOC Saint-Romain was initially recognised by decree of 14 October 1947. Its cahier des charges (homologated by Décret n° 2011-1402 of 26 October 2011 and updated by arrêté of 10 December 2024, published in BO Agri n° 7 of 13 February 2025) authorises still red wines to append the complementary geographical denomination « Côte de Beaune ».",
+  "key_dates": [
+   {
+    "year": 1947,
+    "event": "AOC Saint-Romain recognised (14 October 1947)"
+   },
+   {
+    "year": 2011,
+    "event": "Cahier des charges homologated by Décret n° 2011-1402 (26 October 2011)"
+   },
+   {
+    "year": 2024,
+    "event": "Updated cahier des charges homologated by arrêté of 10 December 2024 (BO Agri 13 February 2025)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2714",
+    "title": "Cahier des charges de l’AOC « Saint-Romain » (décret n° 2011-1402 du 26 octobre 2011, PDO-FR-A0167, eAmbrosia attachment 2714)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/saint-romain-rouge-ou-saint-romain-cote-de-beaune-22286",
+    "title": "Fiche produit INAO : Saint-Romain rouge ou Saint-Romain Côte de Beaune (arrêté du 10 décembre 2024, BO Agri 13 février 2025)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }

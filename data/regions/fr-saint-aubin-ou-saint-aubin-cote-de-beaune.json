@@ -13,11 +13,12 @@
   "register_id": "INAO denom Saint-Aubin ou Saint-Aubin Côte de Beaune",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1937,
+   "note": "AOC Saint-Aubin recognised in 1937; cahier des charges homologated by Décret n° 2011-1764 (modified by Décret n° 2013-1111 of 2 December 2013)."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Saint-Aubin"
+  "status_note": "Red-wine complementary geographical denomination (« Côte de Beaune ») within AOC Saint-Aubin",
+  "tier_note": "Optional red-wine complementary geographical denomination (« Côte de Beaune ») of AOC Saint-Aubin; INAO’s « Saint-Aubin ou Saint-Aubin Côte de Beaune » layer maps the village parcel area eligible for red wines labelled with or without « Côte de Beaune »."
  },
  "identity_sources": [
   {
@@ -78,6 +79,39 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "AOC Saint-Aubin was recognised in 1937. Its current cahier des charges (Décret n° 2011-1764 of 2 December 2011, modified by Décret n° 2013-1111 of 2 December 2013, BO MAAF n° 49 of 6 December 2013) authorises still red wines of the appellation to append the complementary geographical denomination « Côte de Beaune ».",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "AOC Saint-Aubin recognised (1937)"
+   },
+   {
+    "year": 2011,
+    "event": "Cahier des charges homologated by Décret n° 2011-1764 (2 December 2011)"
+   },
+   {
+    "year": 2013,
+    "event": "Cahier des charges modified by Décret n° 2013-1111 (2 December 2013)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ebbf3fef-7ba9-449c-bbeb-75e54f694efb/telechargement",
+    "title": "Cahier des charges de l’AOC Saint-Aubin (décret n° 2011-1764 du 2 décembre 2011, modifié par décret n° 2013-1111 du 2 décembre 2013)",
+    "publisher": "Ministère de l’Agriculture, Bulletin officiel",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/saint-aubin-rouge-ou-saint-aubin-cote-de-beaune-9988",
+    "title": "Fiche produit INAO : Saint-Aubin rouge ou Saint-Aubin Côte de Beaune",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }

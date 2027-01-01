@@ -13,11 +13,12 @@
   "register_id": "INAO denom Santenay ou Santenay Côte de Beaune",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1936,
+   "note": "AOC Santenay recognised 8 December 1936; cahier des charges homologated by Décret n° 2011-1765 of 2 December 2011."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Santenay"
+  "status_note": "Red-wine complementary geographical denomination (« Côte de Beaune ») within AOC Santenay",
+  "tier_note": "Optional red-wine complementary geographical denomination (« Côte de Beaune ») of AOC Santenay; INAO’s « Santenay ou Santenay Côte de Beaune » layer maps the village parcel area eligible for red wines labelled with or without « Côte de Beaune »."
  },
  "identity_sources": [
   {
@@ -78,6 +79,35 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "AOC Santenay was initially recognised by decree of 8 December 1936. Its current cahier des charges (Décret n° 2011-1765 of 2 December 2011, JORF 6 December 2011, PDO-FR-A0589) authorises still red wines of the appellation to append the complementary geographical denomination « Côte de Beaune ».",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "AOC Santenay recognised (8 December 1936)"
+   },
+   {
+    "year": 2011,
+    "event": "Cahier des charges homologated by Décret n° 2011-1765 (2 December 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4582",
+    "title": "Cahier des charges de l’AOC Santenay (décret n° 2011-1765 du 2 décembre 2011, JORF 6 décembre 2011, PDO-FR-A0589)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/node/587",
+    "title": "Fiche produit INAO : Santenay (communes de Santenay et Remigny)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }
