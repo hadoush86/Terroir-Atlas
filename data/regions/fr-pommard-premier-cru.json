@@ -13,13 +13,13 @@
   "register_id": "INAO denom Pommard premier cru",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1982,
+   "note": "General and premier cru parcel areas approved by INAO on 16 September 1982; current cahier homologated by Décret n° 2011-1510 of 10 November 2011."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Pommard",
-  "national_tier": "Premier cru climat",
-  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+  "status_note": "Collective premier cru tier within AOC Pommard",
+  "national_tier": "Collective premier cru tier",
+  "tier_note": "Collective premier cru tier for AOC Pommard (encompassing its 28 classified premier cru climats, not a single climat); legally governed by the AOC cahier des charges."
  },
  "identity_sources": [
   {
@@ -80,6 +80,35 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "The Pommard premier cru parcel area (28 classified climats) was approved by INAO on 16 September 1982 and is governed by the AOC Pommard cahier des charges homologated by Décret n° 2011-1510 of 10 November 2011.",
+  "key_dates": [
+   {
+    "year": 1982,
+    "event": "Pommard premier cru parcel area approved by INAO (16 September 1982)"
+   },
+   {
+    "year": 2011,
+    "event": "AOC Pommard cahier des charges homologated by Décret n° 2011-1510 (10 November 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2743",
+    "title": "Cahier des charges de l’AOC Pommard (homologué par décret n° 2011-1510 du 10 novembre 2011, JORF 15 novembre 2011)",
+    "publisher": "INAO / Ministère de l’agriculture, via European Commission eAmbrosia",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000024796207",
+    "title": "Décret n° 2011-1510 du 10 novembre 2011 relatif à l’AOC Pommard",
+    "publisher": "Légifrance, République française",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }

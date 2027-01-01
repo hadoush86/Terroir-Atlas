@@ -13,13 +13,13 @@
   "register_id": "INAO denom Pouilly-Fuissé premier cru",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 2020,
+   "note": "Pouilly-Fuissé premier cru parcel area approved by INAO on 14 November 2019; premier cru classification homologated by arrêté of 5 November 2020 (JORF 21 November 2020)."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Pouilly-Fuissé",
-  "national_tier": "Premier cru climat",
-  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+  "status_note": "Collective premier cru tier within AOC Pouilly-Fuissé",
+  "national_tier": "Collective premier cru tier",
+  "tier_note": "Collective premier cru tier for AOC Pouilly-Fuissé (encompassing its 22 classified premier cru climats, not a single climat); legally governed by the AOC cahier des charges."
  },
  "identity_sources": [
   {
@@ -77,6 +77,35 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "The Pouilly-Fuissé premier cru parcel area (22 classified climats) was approved by INAO on 14 November 2019 and officially introduced into the AOC cahier des charges by arrêté of 5 November 2020 (EU standard amendment C 258/21 of 2 July 2021).",
+  "key_dates": [
+   {
+    "year": 2019,
+    "event": "Pouilly-Fuissé premier cru parcel area approved by INAO (14 November 2019)"
+   },
+   {
+    "year": 2020,
+    "event": "Pouilly-Fuissé premier cru tier homologated by arrêté (5 November 2020)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.cavb.fr/wp-content/uploads/2021/11/CDC-Pouilly-Fuisse-V2020-BO-Agri.pdf",
+    "title": "Cahier des charges de l’AOC Pouilly-Fuissé (homologué par arrêté du 5 novembre 2020, JORF 21 novembre 2020, BO agri 26 novembre 2020)",
+    "publisher": "Ministère de l’Agriculture / INAO (BO agri text via CAVB)",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?from=FI&uri=CELEX:52021XC0702(02)",
+    "title": "EU Official Journal C 258/21 (2 July 2021): Standard amendment PDO-FR-A0653-AM01 Pouilly-Fuissé",
+    "publisher": "European Commission, EUR-Lex",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }

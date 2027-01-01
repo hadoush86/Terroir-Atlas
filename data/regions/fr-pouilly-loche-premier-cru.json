@@ -13,13 +13,13 @@
   "register_id": "INAO denom Pouilly-Loché premier cru",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 2024,
+   "note": "AOC Pouilly-Loché recognised 27 April 1940; premier cru parcel area approved 25 June 2024; premier cru tier homologated by arrêté of 18 November 2024 (JORF 21 November 2024)."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Pouilly-Loché",
-  "national_tier": "Premier cru climat",
-  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+  "status_note": "Collective premier cru tier within AOC Pouilly-Loché",
+  "national_tier": "Collective premier cru tier",
+  "tier_note": "Collective premier cru tier for AOC Pouilly-Loché (encompassing its 1 classified premier cru climat, not a single climat); legally governed by the AOC cahier des charges."
  },
  "identity_sources": [
   {
@@ -77,6 +77,35 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "AOC Pouilly-Loché was recognised on 27 April 1940; its premier cru parcel area was approved by INAO on 25 June 2024 and introduced into the cahier des charges by arrêté of 18 November 2024 (JORF 21 November 2024).",
+  "key_dates": [
+   {
+    "year": 1940,
+    "event": "AOC Pouilly-Loché recognised (27 April 1940)"
+   },
+   {
+    "year": 2024,
+    "event": "Premier cru parcel area approved (25 June 2024) and homologated by arrêté (18 November 2024)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e3cbcf4c-2303-4444-a37e-ec66b3910e6b/telechargement",
+    "title": "Cahier des charges de l’AOP « Pouilly-Loché » (arrêté du 18 novembre 2024, JORF 21 novembre 2024, BO Agri 28 novembre 2024)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/jo/2024/11/21/0275",
+    "title": "JORF n°0275 du 21 novembre 2024 (arrêté du 18 novembre 2024 homologuant le cahier des charges « Pouilly-Loché »)",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }

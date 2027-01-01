@@ -13,13 +13,13 @@
   "register_id": "INAO denom Pernand-Vergelesses premier cru",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1936,
+   "note": "AOC Pernand-Vergelesses recognised 8 December 1936 (cahier X cites 1937); parcel areas approved 5–6 September 2001; cahier Décret n° 2011-1790 of 5 December 2011."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Pernand-Vergelesses",
-  "national_tier": "Premier cru climat",
-  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+  "status_note": "Collective premier cru tier within AOC Pernand-Vergelesses",
+  "national_tier": "Collective premier cru tier",
+  "tier_note": "Collective premier cru tier for AOC Pernand-Vergelesses (encompassing its 8 classified premier cru climats, not a single climat); legally governed by the AOC cahier des charges."
  },
  "identity_sources": [
   {
@@ -80,6 +80,39 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "AOC Pernand-Vergelesses was recognised on 8 December 1936, with parcel areas approved on 5–6 September 2001; the current cahier des charges was homologated by Décret n° 2011-1790 of 5 December 2011.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "AOC Pernand-Vergelesses recognised (8 December 1936)"
+   },
+   {
+    "year": 2001,
+    "event": "Pernand-Vergelesses parcel areas approved by INAO (5–6 September 2001)"
+   },
+   {
+    "year": 2011,
+    "event": "Cahier des charges homologated by Décret n° 2011-1790 (5 December 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5478",
+    "title": "Cahier des charges de l’AOC « Pernand-Vergelesses » (décret n° 2011-1790 du 5 décembre 2011, JORF 7 décembre 2011, eAmbrosia attachment 5478)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/jo/2011/12/07/0283",
+    "title": "JORF n° 0283 du 7 décembre 2011 — Décret n° 2011-1790 du 5 décembre 2011 relatif à l’AOC « Pernand-Vergelesses »",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }

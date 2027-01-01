@@ -13,13 +13,13 @@
   "register_id": "INAO denom Morey-Saint-Denis premier cru",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1982,
+   "note": "General and premier cru parcel areas approved by INAO on 3–4 November 1982; current cahier homologated by Décret n° 2011-1803 of 6 December 2011."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Morey-Saint-Denis",
-  "national_tier": "Premier cru climat",
-  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+  "status_note": "Collective premier cru tier within AOC Morey-Saint-Denis",
+  "national_tier": "Collective premier cru tier",
+  "tier_note": "Collective premier cru tier for AOC Morey-Saint-Denis (encompassing its 20 classified premier cru climats, not a single climat); legally governed by the AOC cahier des charges."
  },
  "identity_sources": [
   {
@@ -81,6 +81,28 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "The Morey-Saint-Denis premier cru parcel area (20 classified climats) was approved by INAO on 3–4 November 1982 and is governed by the AOC Morey-Saint-Denis cahier des charges homologated by Décret n° 2011-1803 of 6 December 2011.",
+  "key_dates": [
+   {
+    "year": 1982,
+    "event": "Morey-Saint-Denis premier cru parcel area approved by INAO (3–4 November 1982)"
+   },
+   {
+    "year": 2011,
+    "event": "AOC Morey-Saint-Denis cahier des charges homologated by Décret n° 2011-1803 (6 December 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/7017",
+    "title": "Cahier des charges de l’AOC Morey-Saint-Denis (homologué par décret n° 2011-1803 du 6 décembre 2011, JORF 8 décembre 2011)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }

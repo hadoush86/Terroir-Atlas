@@ -13,13 +13,13 @@
   "register_id": "INAO denom Pouilly-Vinzelles premier cru",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 2024,
+   "note": "AOC Pouilly-Vinzelles recognised 27 April 1940; premier cru parcel area approved 25 June 2024; premier cru tier homologated by arrêté of 18 November 2024 (EU PDO-FR-A0936-AM01)."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Pouilly-Vinzelles",
-  "national_tier": "Premier cru climat",
-  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+  "status_note": "Collective premier cru tier within AOC Pouilly-Vinzelles",
+  "national_tier": "Collective premier cru tier",
+  "tier_note": "Collective premier cru tier for AOC Pouilly-Vinzelles (encompassing its 3 classified premier cru climats, not a single climat); legally governed by the AOC cahier des charges."
  },
  "identity_sources": [
   {
@@ -77,6 +77,35 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "AOC Pouilly-Vinzelles was recognised on 27 April 1940; its premier cru parcel area (3 classified climats) was approved by INAO on 25 June 2024 and introduced by arrêté of 18 November 2024 (EU standard amendment C/2025/5776 of 7 August 2025).",
+  "key_dates": [
+   {
+    "year": 1940,
+    "event": "AOC Pouilly-Vinzelles recognised (27 April 1940)"
+   },
+   {
+    "year": 2024,
+    "event": "Premier cru parcel area approved (25 June 2024) and homologated by arrêté (18 November 2024)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5a8ac97a-e1f0-44bd-87fd-3e0602b468d2/telechargement",
+    "title": "Cahier des charges de l’AOP « Pouilly-Vinzelles » (arrêté du 18 novembre 2024, JORF 20 novembre 2024, BO Agri 28 novembre 2024)",
+    "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/eli/C/2025/5776/oj/eng",
+    "title": "Communication of approval of a standard amendment, ‘Pouilly-Vinzelles’, PDO-FR-A0936-AM01 (C/2025/5776, 7 August 2025)",
+    "publisher": "European Commission, EUR-Lex",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }

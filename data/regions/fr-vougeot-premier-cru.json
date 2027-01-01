@@ -13,13 +13,13 @@
   "register_id": "INAO denom Vougeot premier cru",
   "status": "national_only",
   "year_created": {
-   "value": null,
-   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
+   "value": 1943,
+   "note": "AOC Vougeot recognised 8 December 1936; premier cru list 1943; parcel areas approved 1–2 June 1988; cahier Décret n° 2011-1456 of 4 November 2011."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Vougeot",
-  "national_tier": "Premier cru climat",
-  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
+  "status_note": "Collective premier cru tier within AOC Vougeot",
+  "national_tier": "Collective premier cru tier",
+  "tier_note": "Collective premier cru tier for AOC Vougeot (encompassing its 4 classified premier cru climats, not a single climat); legally governed by the AOC cahier des charges."
  },
  "identity_sources": [
   {
@@ -80,6 +80,43 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "history": {
+  "text": "AOC Vougeot was recognised on 8 December 1936, with its premier cru list established in 1943 and parcel areas approved on 1–2 June 1988; the current cahier des charges was homologated by Décret n° 2011-1456 of 4 November 2011.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "AOC Vougeot recognised (8 December 1936)"
+   },
+   {
+    "year": 1943,
+    "event": "Vougeot premier cru list established (1943)"
+   },
+   {
+    "year": 1988,
+    "event": "Vougeot premier cru parcel area approved by INAO (1–2 June 1988)"
+   },
+   {
+    "year": 2011,
+    "event": "Cahier des charges homologated by Décret n° 2011-1456 (4 November 2011)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2699",
+    "title": "Cahier des charges de l’AOC « Vougeot » (décret n° 2011-1456 du 4 novembre 2011, JORF 8 novembre 2011, PDO-FR-A0176)",
+    "publisher": "INAO / Ministère de l’Agriculture, via European Commission eAmbrosia",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/jo/2011/11/08/0259",
+    "title": "JORF n° 0259 du 8 novembre 2011 — Décret n° 2011-1456 du 4 novembre 2011 relatif à l’AOC « Vougeot »",
+    "publisher": "Légifrance / Journal officiel",
+    "accessed": "2027-01-01",
+    "tier": "official"
    }
   ]
  }
