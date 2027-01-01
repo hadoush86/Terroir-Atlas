@@ -13,7 +13,11 @@
   "eu_type": null,
   "status": "unregulated",
   "status_note": "Egypt has no wine appellation law. Vineyard area as named in secondary sources. Koroum of the Nile grows its grapes by the Nile in central Egypt, near Beni Hasan.",
-  "governing_body": null
+  "governing_body": null,
+  "year_created": {
+   "value": null,
+   "note": "No statutory appellation exists in Egypt; shown as an approximate modern vineyard area named in secondary sources."
+  }
  },
  "identity_sources": [
   {
@@ -75,5 +79,25 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Beni Hasan is an ancient Middle Kingdom site in the Nile valley whose tomb paintings depict early Egyptian viticulture; modern drip-irrigated vineyards nearby supply fruit for contemporary Egyptian commercial wines. Egypt has no wine appellation law.",
+  "key_dates": [],
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (world vitivinicultural data)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Egyptian_wine",
+    "title": "Egyptian wine",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2027-01-01",
+    "tier": "reliable"
+   }
+  ]
  }
 }

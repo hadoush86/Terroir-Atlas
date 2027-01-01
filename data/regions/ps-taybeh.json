@@ -13,7 +13,11 @@
   "eu_type": null,
   "status": "unregulated",
   "status_note": "Palestine has no wine appellation law. Producer site as named in secondary sources. Taybeh Winery (Khoury family, Taybeh Brewery), Ramallah governorate.",
-  "governing_body": null
+  "governing_body": null,
+  "year_created": {
+   "value": 2012,
+   "note": "No statutory appellation exists in Palestine; Taybeh Winery was launched by the Khoury family in 2012."
+  }
  },
  "identity_sources": [
   {
@@ -90,5 +94,37 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Launched in 2012 by the Khoury family in the hilltop village of Taybeh northeast of Ramallah, Taybeh Winery is documented in reliable reporting (Heinrich Böll Stiftung, 2021; Decanter, 2026) as Palestine’s first modern boutique winery. Palestine has no wine appellation law.",
+  "key_dates": [
+   {
+    "year": 2012,
+    "event": "Taybeh Winery launched by the Khoury family in Taybeh"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.decanter.com/wine/mediterranean/from-galilee-to-bethlehem-the-palestinian-winemakers-preserving-ancient-roots/",
+    "title": "From Galilee to Bethlehem: The Palestinian winemakers preserving ancient roots (24 December 2026)",
+    "publisher": "Decanter",
+    "accessed": "2027-01-01",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://ps.boell.org/en/2021/08/21/wine-palestine",
+    "title": "Wine in Palestine (21 August 2021)",
+    "publisher": "Heinrich Böll Stiftung (Palestine & Jordan)",
+    "accessed": "2027-01-01",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Palestinian_wine",
+    "title": "Palestinian wine",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2027-01-01",
+    "tier": "reliable"
+   }
+  ]
  }
 }

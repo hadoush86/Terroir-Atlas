@@ -12,7 +12,11 @@
   "eu_type": null,
   "status": "unregulated",
   "status_note": "Syria has no wine appellation law. Site of the country's only commercial vineyard (as of 2023) as named in secondary sources. Domaine de Bargylus (Saadé family, first vintage 2006) on the slopes of Jebel al-Ansariyeh, the coastal range near Latakia once called Mount Bargylus; Syria's only commercial vineyard as of 2023.",
-  "governing_body": null
+  "governing_body": null,
+  "year_created": {
+   "value": 2003,
+   "note": "No statutory appellation exists in Syria; Domaine de Bargylus was established in 2003 with its first vintage in 2006."
+  }
  },
  "identity_sources": [
   {
@@ -89,5 +93,41 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The Latakia hinterland (ancient Laodicea ad Mare and Mount Bargylus) has Bronze Age and Roman viticultural roots. In 2003 the Saadé family launched Domaine de Bargylus on Jebel al-Ansariyeh (first vintage 2006), documented as Syria’s sole commercial wine estate (Decanter, 2012). Syria has no wine appellation law.",
+  "key_dates": [
+   {
+    "year": 2003,
+    "event": "Domaine de Bargylus established on Jebel al-Ansariyeh by the Saadé family"
+   },
+   {
+    "year": 2006,
+    "event": "First vintage harvested at Domaine de Bargylus"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.decanter.com/wine-news/first-syrian-wine-in-uk-32134/",
+    "title": "First Syrian wine to hit UK (12 March 2012)",
+    "publisher": "Decanter",
+    "accessed": "2027-01-01",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Domaine_de_Bargylus",
+    "title": "Domaine de Bargylus",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2027-01-01",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (world vitivinicultural data)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   }
+  ]
  }
 }

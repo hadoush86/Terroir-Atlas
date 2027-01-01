@@ -13,7 +13,11 @@
   "eu_type": null,
   "status": "unregulated",
   "status_note": "Lebanon has no wine appellation law; the Union Vinicole du Liban (1997) is a producers' association without regulatory power. Area as named in secondary sources. Batroun District, North Lebanon: one of the high-altitude areas named beside the Bekaa.",
-  "governing_body": null
+  "governing_body": null,
+  "year_created": {
+   "value": null,
+   "note": "No statutory appellation exists in Lebanon; shown as an approximate wine-growing area named in secondary sources."
+  }
  },
  "identity_sources": [
   {
@@ -75,5 +79,32 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Batroun is a historic Phoenician coastal district in northern Lebanon whose hillside terraces have seen renewed boutique winery plantings in recent decades. Lebanon has no wine appellation law.",
+  "key_dates": [],
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (world vitivinicultural data)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2027-01-01",
+    "tier": "official"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lebanese_wine",
+    "title": "Lebanese wine",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2027-01-01",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://shs.hal.science/halshs-00759834v1/document",
+    "title": "Aux origines de la viticulture méditerranéenne : le vignoble du Mont Liban (R. Harfouche, 2012, in French)",
+    "publisher": "HAL open archive (CNRS)",
+    "accessed": "2027-01-01",
+    "tier": "scholarly"
+   }
+  ]
  }
 }

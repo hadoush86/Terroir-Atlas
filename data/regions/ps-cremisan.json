@@ -12,7 +12,11 @@
   "eu_type": null,
   "status": "unregulated",
   "status_note": "Palestine has no wine appellation law. Producer site as named in secondary sources. Cremisan, a Salesian monastery near Bethlehem (Beit Jala) making wine since 1885, the oldest winery in Palestine.",
-  "governing_body": null
+  "governing_body": null,
+  "year_created": {
+   "value": 1885,
+   "note": "No statutory appellation exists in Palestine; Cremisan Winery was founded by the Salesian community in 1885."
+  }
  },
  "identity_sources": [
   {
@@ -89,5 +93,37 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Founded in 1885 by an Italian Salesian priest in Beit Jala near Bethlehem, Cremisan is the oldest modern winery in Palestine and has led genetic research identifying local indigenous grape varieties (Decanter, 2026; Heinrich Böll Stiftung, 2021). Palestine has no wine appellation law.",
+  "key_dates": [
+   {
+    "year": 1885,
+    "event": "Cremisan Winery founded by the Salesian community in Beit Jala near Bethlehem"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.decanter.com/wine/mediterranean/from-galilee-to-bethlehem-the-palestinian-winemakers-preserving-ancient-roots/",
+    "title": "From Galilee to Bethlehem: The Palestinian winemakers preserving ancient roots (24 December 2026)",
+    "publisher": "Decanter",
+    "accessed": "2027-01-01",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://ps.boell.org/en/2021/08/21/wine-palestine",
+    "title": "Wine in Palestine (21 August 2021)",
+    "publisher": "Heinrich Böll Stiftung (Palestine & Jordan)",
+    "accessed": "2027-01-01",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Palestinian_wine",
+    "title": "Palestinian wine",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2027-01-01",
+    "tier": "reliable"
+   }
+  ]
  }
 }
