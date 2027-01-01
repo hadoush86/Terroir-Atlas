@@ -1923,7 +1923,7 @@ C['lb-bekaa-valley'] = {
     'taste': {'text': 'White Obaideh: honey and lemon, dense, with low acidity. No checked source describes how the valley’s red wines usually taste.', 'src': [SFO12, LB_H]},
     'style': {'text': 'Mostly wines from western grapes. The local white grape Obaideh (also written Obeidi) was long used for arak, the aniseed spirit, and to eat. Some wineries now make white wine from it.', 'src': [LB_H, SFO12]},
     'grapes': {'text': 'Western varieties lead, with Syrah and Cabernet Sauvignon gaining ground. Obaideh is native to Lebanon. A DNA study of 2024 treats it as a grape of its own, not as Chardonnay.', 'src': [LB_H, LB_D, SFO12]},
-    'levels': {'na': 'This atlas has found no official appellation rules or quality levels for Lebanese wine.', 'src': [LB_H]},
+    'levels': {'na': 'Interim framework only (not a settled appellation register): under Lebanon Law No. 216 of 2000, Lebanon’s appellations of origin are based on the Muhafazat (governorate) division as an interim framework until the official geographic survey is complete.', 'src': [{'url': 'https://www.fao.org/faolex/en/documents/LEX-FAOC155512/law-no-216-2000-on-the-production-manufacture-sale-and-impor-lbn-2000', 'title': 'Law No. 216/2000 on the production, manufacture, sale and import of wine (29 May 2000)', 'publisher': 'Republic of Lebanon (via FAOLEX, FAO)', 'accessed': '2027-01-01', 'tier': 'official'}, LB_H]},
     'area': {'text': 'A high plain in the east of Lebanon. The large vineyards lie on the slopes at 900 to 1,400 m, and a few grow even higher, near Baalbek.', 'src': [LB_H]},
     'temp': {'na': 'No checked source gives a serving temperature for Bekaa wines.', 'src': [LB_H, SFO12]},
     'glass': RED_GLASS, 'decant': NO_DEC9('the Bekaa Valley'),
@@ -35653,6 +35653,9 @@ for _row in t13us214.US_PACK09:
         'origin_only': True,
         'try': _row['try'],
     }
+
+import t13_fr_medoc_blanc_g215 as t13mb215
+C['fr-medoc-blanc'] = {k: v for k, v in t13mb215.MEDOC_BLANC_CURATED.items() if k not in ('id', 'kind')}
 
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
