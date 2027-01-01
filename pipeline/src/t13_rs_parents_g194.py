@@ -452,13 +452,29 @@ def make_regions_and_wire():
             c['register']['note'] = (
                 'Official Serbian wine rejonizacija (Prilog 2, Sl. glasnik RS 45/2015 & 18/2024: '
                 '3 PGI-level regioni, 22 PDO-level eligible rejoni including established PDOs Šumadija and Tri Morave, '
-                'and 77 PDO-level eligible vinogorja) plus legacy UK-registered PGIs (DEFRA, 20 May 2021).'
+                'and 77 PDO-level eligible vinogorja) plus legacy UK-registered PGIs (DEFRA, 20 May 2021). '
+                'Since 21 October 2026 Serbia is party to the Geneva Act of the Lisbon Agreement, so its wine '
+                'appellations of origin and geographical indications can be protected internationally through WIPO.'
             )
             regs = list(c['register'].get('registers', []))
             r_serb = 'Serbian wine rejonizacija Prilog 2 (Sl. glasnik RS 45/2015 & 18/2024) via FAOLEX - https://faolex.fao.org/docs/pdf/srb142166-1.pdf'
+            r_wipo = 'WIPO Lisbon System — Geneva Act of the Lisbon Agreement (in force for Serbia 21 October 2026) - https://www.wipo.int/wipolex/en/treaties/notifications/details/treaty_lisbon_69'
             if r_serb not in regs:
                 regs.append(r_serb)
+            if r_wipo not in regs:
+                regs.append(r_wipo)
             c['register']['registers'] = regs
+            srcs = list(c.get('sources', []))
+            wipo_url = 'https://www.wipo.int/wipolex/en/treaties/notifications/details/treaty_lisbon_69'
+            if not any(s.get('url') == wipo_url for s in srcs):
+                srcs.append({
+                    'url': wipo_url,
+                    'title': 'Lisbon Notification No. 69: Accession by the Republic of Serbia to the Geneva Act of the Lisbon Agreement (entry into force 21 October 2026)',
+                    'publisher': 'World Intellectual Property Organization (WIPO Lisbon System)',
+                    'accessed': '2027-01-01',
+                    'tier': 'official',
+                })
+                c['sources'] = srcs
     cp.write_text(json.dumps(cj, ensure_ascii=False, separators=(',', ':')), 'utf8')
 
 

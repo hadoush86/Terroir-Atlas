@@ -56,6 +56,24 @@ HAL_LB = _s(
     'HAL open archive (CNRS)',
     'scholarly',
 )
+LAW216_LB = _s(
+    'https://www.fao.org/faolex/en/documents/LEX-FAOC155512/law-no-216-2000-on-the-production-manufacture-sale-and-impor-lbn-2000',
+    'Law No. 216/2000 on the production, manufacture, sale and import of wine (29 May 2000)',
+    'Republic of Lebanon (via FAOLEX, FAO)',
+    tier='official',
+)
+EC_EG_GI = _s(
+    'https://intellectual-property-helpdesk.ec.europa.eu/document/download/c7b97359-deac-45cc-abc4-6eda5174d11a_en?filename=IP%20Country%20Fiche_EGYPT_.pdf',
+    'IP Country Fiche: Egypt (Geographical Indications)',
+    'European IP Helpdesk, European Commission',
+    tier='official',
+)
+WIPO_EG_82 = _s(
+    'https://www.wipo.int/wipolex/en/text/538384',
+    'Law No. 82 of 2002 on the Protection of Intellectual Property Rights',
+    'World Intellectual Property Organization (WIPO Lex)',
+    tier='official',
+)
 BOELL_PS = _s(
     'https://ps.boell.org/en/2021/08/21/wine-palestine',
     'Wine in Palestine (21 August 2021)',
@@ -93,13 +111,14 @@ LEVANT = [
             'on drip-irrigated vineyards established to supply Egypt’s domestic and hospitality wine market.'
         ),
         'grapes': (
-            'No legally required or restricted grape list exists (Egypt has no wine appellation law). Checked '
-            'secondary sources do not publish an official vineyard-by-variety breakdown for the Alexandria '
-            'hinterland.'
+            'No legally required or restricted grape list exists (Egypt has no protected wine name or wine '
+            'appellation register). Checked secondary sources do not publish an official vineyard-by-variety '
+            'breakdown for the Alexandria hinterland.'
         ),
         'levels': (
-            'No geographical indication (GI) system or registered wine appellations exist in Egypt. The Alexandria '
-            'hinterland is shown as an approximate unregulated wine-growing area based on secondary sources.'
+            'Egypt has no protected wine name: Egypt’s first geographical indications covered Matrouh figs, '
+            'olives (Matrouh olive oil), and a table grape (black Barrani grapes), not wine. The Alexandria '
+            'hinterland is shown as an honest unregulated wine-growing area with no protected designation claimed.'
         ),
         'area': (
             'Approximate vineyard area in the hinterland of Alexandria and the western Nile Delta, northern Egypt '
@@ -107,16 +126,16 @@ LEVANT = [
             'annual Nile flooding in 1970).'
         ),
         'year': None,
-        'year_note': 'No statutory appellation exists in Egypt; commercial viticulture near Alexandria developed in the late 19th and 20th centuries (Gianaclis Vineyards).',
+        'year_note': 'Egypt has no protected wine name (its first GIs covered Matrouh figs, olives, and a table grape, not wine); commercial viticulture near Alexandria developed in the late 19th and 20th centuries (Gianaclis Vineyards).',
         'hist': (
             'Ancient Egyptian winemaking in the Nile Delta dates to roughly 3000 BC. Modern commercial viticulture '
-            'in the Alexandria hinterland grew around Gianaclis Vineyards; Egypt has no wine appellation law or '
-            'registered GI system.'
+            'in the Alexandria hinterland grew around Gianaclis Vineyards. Egypt has no protected wine name: its '
+            'first geographical indications covered Matrouh figs, olives, and a table grape, not wine.'
         ),
         'dates': [
             {'year': 1970, 'event': 'Completion of the Aswan High Dam ended annual Nile flooding, shifting vineyards to drip irrigation'},
         ],
-        'srcs': [OIV, WP_EG],
+        'srcs': [EC_EG_GI, WIPO_EG_82, OIV, WP_EG],
         'try': [
             {'id': 'eg-beni-hasan', 'why': 'Central Nile valley vineyard area in Egypt'},
             {'id': 'eg-luxor', 'why': 'Upper Egypt vineyard area along the Nile'},
@@ -136,26 +155,29 @@ LEVANT = [
             'fruit for modern Egyptian commercial bottlings.'
         ),
         'grapes': (
-            'No legally required or restricted grape list exists (Egypt has no wine appellation law). Checked '
-            'secondary sources do not publish an official variety census for Beni Hasan.'
+            'No legally required or restricted grape list exists (Egypt has no protected wine name or wine '
+            'appellation register). Checked secondary sources do not publish an official variety census for Beni '
+            'Hasan.'
         ),
         'levels': (
-            'No geographical indication (GI) system or registered wine appellations exist in Egypt. Beni Hasan '
-            'is shown as an approximate unregulated wine-growing area based on secondary sources.'
+            'Egypt has no protected wine name: Egypt’s first geographical indications covered Matrouh figs, '
+            'olives (Matrouh olive oil), and a table grape (black Barrani grapes), not wine. Beni Hasan is shown '
+            'as an honest unregulated wine-growing area with no protected designation claimed.'
         ),
         'area': (
             'Approximate vineyard area along the Nile valley in central Egypt (Minya Governorate), near the '
             'ancient rock-cut tombs of Beni Hasan; arid desert climate reliant on drip irrigation.'
         ),
         'year': None,
-        'year_note': 'No statutory appellation exists in Egypt; shown as an approximate modern vineyard area named in secondary sources.',
+        'year_note': 'Egypt has no protected wine name (its first GIs covered Matrouh figs, olives, and a table grape, not wine); shown as an approximate unregulated wine-growing area.',
         'hist': (
             'Beni Hasan is an ancient Middle Kingdom site in the Nile valley whose tomb paintings depict '
             'early Egyptian viticulture; modern drip-irrigated vineyards nearby supply fruit for contemporary '
-            'Egyptian commercial wines. Egypt has no wine appellation law.'
+            'Egyptian commercial wines. Egypt has no protected wine name: its first geographical indications '
+            'covered Matrouh figs, olives, and a table grape, not wine.'
         ),
         'dates': [],
-        'srcs': [OIV, WP_EG],
+        'srcs': [EC_EG_GI, WIPO_EG_82, OIV, WP_EG],
         'try': [
             {'id': 'eg-alexandria', 'why': 'Northern Egyptian vineyard area in the Alexandria hinterland'},
             {'id': 'eg-luxor', 'why': 'Upper Egypt Nile valley vineyard area'},
@@ -174,26 +196,28 @@ LEVANT = [
             'appellation rules. Hot, arid conditions require drip irrigation for commercial viticulture.'
         ),
         'grapes': (
-            'No legally required or restricted grape list exists (Egypt has no wine appellation law). Checked '
-            'secondary sources do not publish an official variety breakdown for Luxor.'
+            'No legally required or restricted grape list exists (Egypt has no protected wine name or wine '
+            'appellation register). Checked secondary sources do not publish an official variety breakdown for '
+            'Luxor.'
         ),
         'levels': (
-            'No geographical indication (GI) system or registered wine appellations exist in Egypt. Luxor is '
-            'shown as an approximate unregulated wine-growing area based on secondary sources.'
+            'Egypt has no protected wine name: Egypt’s first geographical indications covered Matrouh figs, '
+            'olives (Matrouh olive oil), and a table grape (black Barrani grapes), not wine. Luxor is shown as '
+            'an honest unregulated wine-growing area with no protected designation claimed.'
         ),
         'area': (
             'Approximate vineyard area along the Nile valley around Luxor in Upper Egypt; hot arid climate '
             'reliant on irrigation.'
         ),
         'year': None,
-        'year_note': 'No statutory appellation exists in Egypt; shown as an approximate wine-growing area named in secondary sources.',
+        'year_note': 'Egypt has no protected wine name (its first GIs covered Matrouh figs, olives, and a table grape, not wine); shown as an approximate unregulated wine-growing area.',
         'hist': (
             'Viticulture in Upper Egypt around ancient Thebes (modern Luxor) is attested in pharaonic records, '
-            'and secondary sources note modern drip-irrigated vineyards in the area. Egypt has no wine '
-            'appellation law or registered GI system.'
+            'and secondary sources note modern drip-irrigated vineyards in the area. Egypt has no protected wine '
+            'name: its first geographical indications covered Matrouh figs, olives, and a table grape, not wine.'
         ),
         'dates': [],
-        'srcs': [OIV, WP_EG],
+        'srcs': [EC_EG_GI, WIPO_EG_82, OIV, WP_EG],
         'try': [
             {'id': 'eg-beni-hasan', 'why': 'Central Nile valley vineyard area in Egypt'},
             {'id': 'eg-alexandria', 'why': 'Northern Egyptian vineyard area near Alexandria'},
@@ -372,26 +396,30 @@ LEVANT = [
             'still white, rosé, and red wines on Mediterranean-facing mountain terraces.'
         ),
         'grapes': (
-            'No legally required or restricted grape list exists (Lebanon has no statutory wine appellation law; '
-            'the Union Vinicole du Liban is a producers’ association without regulatory authority). Wineries in '
-            'Batroun grow international varieties alongside local Lebanese grapes; no official varietal register '
-            'is published.'
+            'No settled statutory varietal register exists: under Lebanon Law No. 216 of 2000, appellations of '
+            'origin rely on the Muhafazat (governorate) division as an interim framework until the official '
+            'geographic survey is complete (the Union Vinicole du Liban is a producers’ association). Wineries '
+            'in Batroun grow international varieties alongside local Lebanese grapes.'
         ),
         'levels': (
-            'No statutory geographical indication (GI) system or registered wine appellations exist in Lebanon. '
-            'Batroun is shown as an approximate unregulated wine-growing area based on secondary sources.'
+            'Interim framework only (not a settled appellation register): under Lebanon Law No. 216 of 2000, '
+            'Lebanon’s appellations of origin are based on the Muhafazat (governorate) division as an interim '
+            'framework until the official geographic survey is complete. Batroun is shown as an approximate '
+            'unregulated wine-growing area.'
         ),
         'area': (
             'Approximate coastal and mountain-slope vineyard area in Batroun District, North Governorate, Lebanon.'
         ),
         'year': None,
-        'year_note': 'No statutory appellation exists in Lebanon; shown as an approximate wine-growing area named in secondary sources.',
+        'year_note': 'Interim framework only: under Lebanon Law No. 216 of 2000, appellations of origin use the Muhafazat (governorate) division pending completion of the official geographic survey.',
         'hist': (
             'Batroun is a historic Phoenician coastal district in northern Lebanon whose hillside terraces have '
-            'seen renewed boutique winery plantings in recent decades. Lebanon has no wine appellation law.'
+            'seen renewed boutique winery plantings in recent decades. Under Lebanon Law No. 216 of 2000, '
+            'appellations of origin are based on the Muhafazat (governorate) division as an interim framework '
+            'until the official geographic survey is complete.'
         ),
         'dates': [],
-        'srcs': [OIV, WP_LB, HAL_LB],
+        'srcs': [LAW216_LB, OIV, WP_LB, HAL_LB],
         'try': [
             {'id': 'lb-bekaa-valley', 'why': 'Lebanon’s largest high-altitude wine-growing area'},
             {'id': 'lb-mount-lebanon', 'why': 'Central Lebanese mountain vineyard area'},
@@ -412,24 +440,29 @@ LEVANT = [
             'white, red, and rosé wines.'
         ),
         'grapes': (
-            'No legally required or restricted grape list exists (Lebanon has no statutory wine appellation law). '
-            'No official varietal register is published for Jezzine.'
+            'No settled statutory varietal register exists: under Lebanon Law No. 216 of 2000, appellations of '
+            'origin rely on the Muhafazat (governorate) division as an interim framework until the official '
+            'geographic survey is complete. No official varietal register is published for Jezzine.'
         ),
         'levels': (
-            'No statutory geographical indication (GI) system or registered wine appellations exist in Lebanon. '
-            'Jezzine is shown as an approximate unregulated wine-growing area based on secondary sources.'
+            'Interim framework only (not a settled appellation register): under Lebanon Law No. 216 of 2000, '
+            'Lebanon’s appellations of origin are based on the Muhafazat (governorate) division as an interim '
+            'framework until the official geographic survey is complete. Jezzine is shown as an approximate '
+            'unregulated wine-growing area.'
         ),
         'area': (
             'Approximate high-altitude mountain vineyard area around Jezzine in South Governorate, southern Lebanon.'
         ),
         'year': None,
-        'year_note': 'No statutory appellation exists in Lebanon; shown as an approximate wine-growing area named in secondary sources.',
+        'year_note': 'Interim framework only: under Lebanon Law No. 216 of 2000, appellations of origin use the Muhafazat (governorate) division pending completion of the official geographic survey.',
         'hist': (
             'Jezzine is a highland district in southern Lebanon cited in secondary sources as one of the country’s '
-            'smaller mountain wine-growing areas outside the Bekaa Valley. Lebanon has no wine appellation law.'
+            'smaller mountain wine-growing areas outside the Bekaa Valley. Under Lebanon Law No. 216 of 2000, '
+            'appellations of origin are based on the Muhafazat (governorate) division as an interim framework '
+            'until the official geographic survey is complete.'
         ),
         'dates': [],
-        'srcs': [OIV, WP_LB, HAL_LB],
+        'srcs': [LAW216_LB, OIV, WP_LB, HAL_LB],
         'try': [
             {'id': 'lb-bekaa-valley', 'why': 'Lebanon’s largest high-altitude wine-growing area'},
             {'id': 'lb-mount-lebanon', 'why': 'Central Lebanese mountain vineyard area'},
@@ -450,28 +483,31 @@ LEVANT = [
             'document small-scale still red, white, and rosé production alongside historic terraced viticulture.'
         ),
         'grapes': (
-            'No legally required or restricted grape list exists (Lebanon has no statutory wine appellation law). '
-            'Mount Lebanon’s terraces grow both local grapes (historically also used for arak and table grapes) '
-            'and international wine varieties; no official varietal register is published.'
+            'No settled statutory varietal register exists: under Lebanon Law No. 216 of 2000, appellations of '
+            'origin rely on the Muhafazat (governorate) division as an interim framework until the official '
+            'geographic survey is complete. Mount Lebanon’s terraces grow both local grapes (historically also '
+            'used for arak and table grapes) and international wine varieties.'
         ),
         'levels': (
-            'No statutory geographical indication (GI) system or registered wine appellations exist in Lebanon. '
-            'Mount Lebanon is shown as an approximate unregulated wine-growing area based on scholarly and '
-            'secondary sources.'
+            'Interim framework only (not a settled appellation register): under Lebanon Law No. 216 of 2000, '
+            'Lebanon’s appellations of origin are based on the Muhafazat (governorate) division as an interim '
+            'framework until the official geographic survey is complete. Mount Lebanon is shown as an approximate '
+            'unregulated wine-growing area.'
         ),
         'area': (
             'Approximate terraced mountain vineyard area across the Mount Lebanon range overlooking the '
             'Mediterranean coast in central Lebanon.'
         ),
         'year': None,
-        'year_note': 'No statutory appellation exists in Lebanon; shown as an approximate wine-growing area documented in scholarly and secondary sources.',
+        'year_note': 'Interim framework only: under Lebanon Law No. 216 of 2000, appellations of origin use the Muhafazat (governorate) division pending completion of the official geographic survey.',
         'hist': (
             'Terraced viticulture on Mount Lebanon has ancient Mediterranean roots documented by archaeological '
-            'and historical research (Harfouche, 2012), alongside modern boutique wineries. Lebanon has no '
-            'statutory wine appellation law.'
+            'and historical research (Harfouche, 2012), alongside modern boutique wineries. Under Lebanon Law No. '
+            '216 of 2000, appellations of origin are based on the Muhafazat (governorate) division as an interim '
+            'framework until the official geographic survey is complete.'
         ),
         'dates': [],
-        'srcs': [OIV, HAL_LB, WP_LB],
+        'srcs': [LAW216_LB, OIV, HAL_LB, WP_LB],
         'try': [
             {'id': 'lb-bekaa-valley', 'why': 'Lebanon’s largest high-altitude wine-growing area'},
             {'id': 'lb-batroun', 'why': 'Northern Lebanese coastal-hillside wine area'},
@@ -647,6 +683,53 @@ def apply_levant():
             se['n'] = norms
 
     sp.write_text(json.dumps(sj, ensure_ascii=False, separators=(',', ':')), 'utf8')
+
+    # Update classification.status_note on all 4 Lebanon guides (including lb-bekaa-valley)
+    # and all 3 Egypt guides, plus country-level notes in data/web/countries.json.
+    lb_interim_note = (
+        'Interim framework only (not a settled appellation register): under Lebanon Law No. 216 of 2000, '
+        'Lebanon’s appellations of origin are based on the Muhafazat (governorate) division as an interim '
+        'framework until the official geographic survey is complete. Shown as an approximate wine-growing area.'
+    )
+    eg_no_wine_gi_note = (
+        'Egypt has no protected wine name: Egypt’s first geographical indications covered Matrouh figs, '
+        'olives (Matrouh olive oil), and a table grape (black Barrani grapes), not wine. Shown as an honest '
+        'unregulated wine-growing area with no protected designation claimed.'
+    )
+    for lb_id in ('lb-batroun', 'lb-bekaa-valley', 'lb-jezzine', 'lb-mount-lebanon'):
+        lp = ROOT / f'data/regions/{lb_id}.json'
+        ld = json.loads(lp.read_text('utf8'))
+        if isinstance(ld.get('classification'), dict):
+            ld['classification']['scheme'] = (
+                'Interim governorate framework under Law No. 216 of 2000 (not a settled appellation register)'
+            )
+            ld['classification']['status_note'] = lb_interim_note
+        lp.write_text(json.dumps(ld, ensure_ascii=False, indent=1), 'utf8')
+
+    for eg_id in ('eg-alexandria', 'eg-beni-hasan', 'eg-luxor'):
+        ep = ROOT / f'data/regions/{eg_id}.json'
+        ed = json.loads(ep.read_text('utf8'))
+        if isinstance(ed.get('classification'), dict):
+            ed['classification']['status_note'] = eg_no_wine_gi_note
+        ep.write_text(json.dumps(ed, ensure_ascii=False, indent=1), 'utf8')
+
+    cp = ROOT / 'data/web/countries.json'
+    cj = json.loads(cp.read_text('utf8'))
+    for c in cj:
+        if c.get('iso') == 'LB' and isinstance(c.get('register'), dict):
+            c['register']['note'] = (
+                'Interim framework only under Law No. 216 of 2000: Lebanon’s appellations of origin are based on '
+                'the Muhafazat (governorate) division until the official geographic survey is complete (not a '
+                'settled appellation register). 4 wine-growing areas (Bekaa Valley, Batroun, Mount Lebanon, '
+                'Jezzine) are shown as approximate points.'
+            )
+        elif c.get('iso') == 'EG' and isinstance(c.get('register'), dict):
+            c['register']['note'] = (
+                'Egypt has no protected wine name: Egypt’s first geographical indications covered Matrouh figs, '
+                'olives, and a table grape, not wine. 3 unregulated vineyard areas (Alexandria hinterland, Beni '
+                'Hasan in the Nile valley, Luxor) are shown as approximate points.'
+            )
+    cp.write_text(json.dumps(cj, ensure_ascii=False, separators=(',', ':')), 'utf8')
 
 
 if __name__ == '__main__':
