@@ -74,6 +74,54 @@ WIPO_EG_82 = _s(
     'World Intellectual Property Organization (WIPO Lex)',
     tier='official',
 )
+WIPO_JO_8 = _s(
+    'https://www.wipo.int/wipolex/en/legislation/details/2602',
+    'Law No. 8 of 2000 on Geographical Indications, Jordan',
+    'World Intellectual Property Organization (WIPO Lex)',
+    tier='official',
+)
+WTO_JO_TPR = _s(
+    'https://www.wto.org/english/tratop_e/tpr_e/s446_e.pdf',
+    'Trade Policy Review: Jordan (WT/TPR/S/446, TRIPS & Geographical Indications)',
+    'World Trade Organization (WTO)',
+    tier='official',
+)
+FAO_GI_BG = _s(
+    'https://openknowledge.fao.org/bitstreams/ad9b5530-dd7c-4849-a92f-e25c9de7388e/download',
+    'FAO legal background study on geographical indications and registration frameworks',
+    'Food and Agriculture Organization of the United Nations (FAO)',
+    tier='official',
+)
+WIPO_SY_8 = _s(
+    'https://www.wipo.int/wipolex/en/legislation/details/5580',
+    'Law No. 8/2007 on Trademarks, Geographical Indications and Industrial Designs and Models, Syrian Arab Republic',
+    'World Intellectual Property Organization (WIPO Lex)',
+    tier='official',
+)
+WIPO_SY_8_REG = _s(
+    'https://www.wipo.int/wipolex/en/legislation/details/10781',
+    'Executive Regulation of Law No. 8/2007 on the Protection of Marks, Geographical Indication and Industrial Designs and Models',
+    'World Intellectual Property Organization (WIPO Lex)',
+    tier='official',
+)
+AGIP_IQ_80 = _s(
+    'https://www.agip.com/Agip-Country-Service/en/140/T/1',
+    'Iraq Trademarks & Geographical Indications (Law No. 21 of 1957 as amended by CPA Order No. 80 of 2004)',
+    'Abu-Ghazaleh Intellectual Property (AGIP)',
+    tier='reliable',
+)
+JETRO_IQ_21 = _s(
+    'https://www.jetro.go.jp/ext_images/world/middle_east/ip/law/iraq_trade_mark_law_EN-2.pdf',
+    'Law No. 21 of 1957 on Trademarks and Geographical Indications (English translation, as amended)',
+    'Japan External Trade Organization (JETRO)',
+    tier='official',
+)
+MONT_PS = _s(
+    'https://doi.org/10.1111/amet.12827',
+    'Liquid indigeneity: Wine, science, and colonial politics in Israel/Palestine (D. Monterescu & A. Handel, 2019)',
+    'American Ethnologist, 46(3): 313–327',
+    tier='scholarly',
+)
 BOELL_PS = _s(
     'https://ps.boell.org/en/2021/08/21/wine-palestine',
     'Wine in Palestine (21 August 2021)',
@@ -233,31 +281,38 @@ LEVANT = [
         'grape': 'Not legally specified (local vineyard grapes)',
         'taste': 'Not available: no checked official or reliable source publishes a standardised regional tasting profile for Shaqlawa wines.',
         'style': (
-            'Unregulated small-scale wine-growing area in the Kurdistan Region of Iraq with no statutory wine '
-            'appellation, style rules, or yield limits. Documented in news reporting (VOA, 2023) for family-run '
-            'traditional winemaking from homegrown mountain-slope vineyards.'
+            'Unregulated small-scale producer area in the Kurdistan Region of Iraq with no wine appellation, '
+            'style rules, or yield limits. Domestic wine production in Iraq is minimal (northern vineyards are '
+            'mostly table grapes and must); news reporting (VOA, 2023) documents small family-run traditional '
+            'winemaking around Shaqlawa.'
         ),
         'grapes': (
-            'No legally required or restricted grape list exists (Iraq has no wine appellation law). Local '
-            'family vineyards around Shaqlawa grow local grapes; no official varietal register is published.'
+            'No legally required or restricted wine grape list exists (no Iraqi wine appellation exists, and '
+            'northern vineyards are mostly table grapes and must). Local family vineyards around Shaqlawa grow '
+            'local grapes; no official varietal register is published.'
         ),
         'levels': (
-            'No geographical indication (GI) system or registered wine appellations exist in Iraq. Shaqlawa is '
-            'shown as an approximate unregulated producer area based on secondary reporting.'
+            'Iraq’s Law No. 21 of 1957 was renamed the Trademark and Geographical Indications Law by CPA Order '
+            'No. 80 (2004), making geographical indications protectable as certification marks through the '
+            'trademark system. No Iraqi wine appellation exists, and domestic wine production is minimal (northern '
+            'vineyards are mostly table grapes and must). Shaqlawa is shown as an approximate unregulated producer '
+            'area only.'
         ),
         'area': (
             'Approximate mountain-slope vineyard area around the town of Shaqlawa near Safeen Mountain in Erbil '
             'Governorate, Kurdistan Region of northern Iraq.'
         ),
         'year': None,
-        'year_note': 'No statutory appellation exists in Iraq; shown as an approximate unregulated producer area from secondary reporting.',
+        'year_note': 'No Iraqi wine appellation exists (Law No. 21 of 1957, renamed by CPA Order No. 80 of 2004, allows GI protection as certification marks, with no wine appellation registered); shown as an approximate unregulated producer area.',
         'hist': (
             'Shaqlawa is a mountain town in Erbil Governorate known for fruit orchards and vineyards where '
-            'small family producers have maintained traditional winemaking for decades (VOA, 2023). Iraq has '
-            'no wine appellation law or registered GI system.'
+            'small family producers have maintained traditional winemaking for decades (VOA, 2023), while '
+            'domestic wine production across Iraq remains minimal (northern vineyards are mostly table grapes and '
+            'must). Under Law No. 21 of 1957 as amended by CPA Order No. 80 (2004), GIs are protectable as '
+            'certification marks, but no Iraqi wine appellation exists.'
         ),
         'dates': [],
-        'srcs': [OIV, VOA_IQ],
+        'srcs': [JETRO_IQ_21, AGIP_IQ_80, OIV, VOA_IQ],
         'try': [
             {'id': 'sy-jebel-ansariyeh', 'why': 'Unregulated Levantine mountain producer site in western Syria'},
             {'id': 'lb-bekaa-valley', 'why': 'Major Levantine high-altitude wine area in neighbouring Lebanon'},
@@ -278,26 +333,30 @@ LEVANT = [
             'winemaking sector (such as Zumot Winery).'
         ),
         'grapes': (
-            'No legally required or restricted grape list exists (Jordan has no wine appellation law). Commercial '
-            'Jordanian vineyards primarily plant international varieties; no official varietal register for Jerash '
-            'is published.'
+            'No legally required or restricted wine grape list exists (no Jordanian wine name is registered as a '
+            'GI or appellation). Commercial Jordanian vineyards primarily plant international varieties; no '
+            'official varietal register for Jerash is published.'
         ),
         'levels': (
-            'No geographical indication (GI) system or registered wine appellations exist in Jordan. Jerash is '
-            'shown as an approximate unregulated vineyard area based on secondary sources.'
+            'Jordan has protected geographical indications in law since Law No. 8 of 2000 (giving wines and '
+            'spirits extra protection against misleading use, translation, or terms such as “imitation”, plus '
+            'trademark refusal), but the registration framework was never built (FAO) and GI protection operates '
+            'without a register. No Jordanian wine name is registered as a GI or appellation; Jerash is shown as '
+            'an approximate unregulated vineyard area only.'
         ),
         'area': (
             'Approximate highland vineyard area around Jerash in northern Jordan.'
         ),
         'year': None,
-        'year_note': 'No statutory appellation exists in Jordan; shown as an approximate commercial vineyard area named in secondary sources.',
+        'year_note': 'No Jordanian wine name is registered as a GI or appellation (Law No. 8 of 2000 protects GIs without a built registration framework); shown as an approximate commercial vineyard area.',
         'hist': (
             'The hills around ancient Jerash (Gerasa) have ancient viticultural roots and are cited in secondary '
-            'sources as a vineyard area for modern commercial winemaking in Jordan. Jordan has no wine '
-            'appellation law or registered GI system.'
+            'sources as a vineyard area for modern commercial winemaking in Jordan. While Law No. 8 of 2000 '
+            'protects geographical indications in Jordan (including enhanced wine protection), no registration '
+            'framework was built and no Jordanian wine name is registered as a GI or appellation.'
         ),
         'dates': [],
-        'srcs': [OIV, WP_ZUMOT, WP_JO],
+        'srcs': [WIPO_JO_8, WTO_JO_TPR, FAO_GI_BG, OIV, WP_ZUMOT, WP_JO],
         'try': [
             {'id': 'jo-mafraq', 'why': 'Northern Jordanian plateau vineyard area'},
             {'id': 'jo-madaba', 'why': 'Central Jordanian plateau vineyard area'},
@@ -317,26 +376,30 @@ LEVANT = [
             'commercial wineries.'
         ),
         'grapes': (
-            'No legally required or restricted grape list exists (Jordan has no wine appellation law). Commercial '
-            'Jordanian vineyards primarily cultivate international varieties; no official varietal register for '
-            'Madaba is published.'
+            'No legally required or restricted wine grape list exists (no Jordanian wine name is registered as a '
+            'GI or appellation). Commercial Jordanian vineyards primarily cultivate international varieties; no '
+            'official varietal register for Madaba is published.'
         ),
         'levels': (
-            'No geographical indication (GI) system or registered wine appellations exist in Jordan. Madaba is '
-            'shown as an approximate unregulated vineyard area based on secondary sources.'
+            'Jordan has protected geographical indications in law since Law No. 8 of 2000 (giving wines and '
+            'spirits extra protection against misleading use, translation, or terms such as “imitation”, plus '
+            'trademark refusal), but the registration framework was never built (FAO) and GI protection operates '
+            'without a register. No Jordanian wine name is registered as a GI or appellation; Madaba is shown as '
+            'an approximate unregulated vineyard area only.'
         ),
         'area': (
             'Approximate plateau vineyard area around Madaba, southwest of Amman in central Jordan.'
         ),
         'year': None,
-        'year_note': 'No statutory appellation exists in Jordan; shown as an approximate commercial vineyard area named in secondary sources.',
+        'year_note': 'No Jordanian wine name is registered as a GI or appellation (Law No. 8 of 2000 protects GIs without a built registration framework); shown as an approximate commercial vineyard area.',
         'hist': (
             'Madaba sits on Jordan’s central highland plateau and is cited in secondary sources as one of the '
-            'vineyard areas used by Jordan’s modern commercial wineries. Jordan has no wine appellation law or '
-            'registered GI system.'
+            'vineyard areas used by Jordan’s modern commercial wineries. While Law No. 8 of 2000 protects '
+            'geographical indications in Jordan (including enhanced wine protection), no registration framework '
+            'was built and no Jordanian wine name is registered as a GI or appellation.'
         ),
         'dates': [],
-        'srcs': [OIV, WP_ZUMOT, TOI_JO],
+        'srcs': [WIPO_JO_8, WTO_JO_TPR, FAO_GI_BG, OIV, WP_ZUMOT, TOI_JO],
         'try': [
             {'id': 'jo-mafraq', 'why': 'Northern Jordanian plateau vineyard area'},
             {'id': 'jo-jerash', 'why': 'Northern Jordanian highland vineyard area'},
@@ -356,26 +419,30 @@ LEVANT = [
             'Jordan’s two main commercial wineries.'
         ),
         'grapes': (
-            'No legally required or restricted grape list exists (Jordan has no wine appellation law). Commercial '
-            'Jordanian vineyards in the northern plateau cultivate international red and white varieties under '
-            'irrigation; no official varietal register is published.'
+            'No legally required or restricted wine grape list exists (no Jordanian wine name is registered as a '
+            'GI or appellation). Commercial Jordanian vineyards in the northern plateau cultivate international '
+            'red and white varieties under irrigation; no official varietal register is published.'
         ),
         'levels': (
-            'No geographical indication (GI) system or registered wine appellations exist in Jordan. Mafraq is '
-            'shown as an approximate unregulated vineyard area based on secondary sources.'
+            'Jordan has protected geographical indications in law since Law No. 8 of 2000 (giving wines and '
+            'spirits extra protection against misleading use, translation, or terms such as “imitation”, plus '
+            'trademark refusal), but the registration framework was never built (FAO) and GI protection operates '
+            'without a register. No Jordanian wine name is registered as a GI or appellation; Mafraq is shown as '
+            'an approximate unregulated vineyard area only.'
         ),
         'area': (
             'Approximate high-elevation northern plateau vineyard area around Mafraq in northeastern Jordan.'
         ),
         'year': None,
-        'year_note': 'No statutory appellation exists in Jordan; shown as an approximate commercial vineyard area named in secondary sources.',
+        'year_note': 'No Jordanian wine name is registered as a GI or appellation (Law No. 8 of 2000 protects GIs without a built registration framework); shown as an approximate commercial vineyard area.',
         'hist': (
             'Mafraq’s high-altitude semi-arid plateau is cited in secondary sources as a primary vineyard area '
-            'for Jordan’s modern commercial wineries (Zumot / Saint George and Haddad / Jordan River). Jordan '
-            'has no wine appellation law or registered GI system.'
+            'for Jordan’s modern commercial wineries (Zumot / Saint George and Haddad / Jordan River). While Law '
+            'No. 8 of 2000 protects geographical indications in Jordan (including enhanced wine protection), no '
+            'registration framework was built and no Jordanian wine name is registered as a GI or appellation.'
         ),
         'dates': [],
-        'srcs': [OIV, WP_JO, TOI_JO],
+        'srcs': [WIPO_JO_8, WTO_JO_TPR, FAO_GI_BG, OIV, WP_JO, TOI_JO],
         'try': [
             {'id': 'jo-madaba', 'why': 'Central Jordanian plateau vineyard area'},
             {'id': 'jo-jerash', 'why': 'Northern Jordanian highland vineyard area'},
@@ -529,30 +596,33 @@ LEVANT = [
             'still white, red, and rosé wines from indigenous local grapes and international varieties.'
         ),
         'grapes': (
-            'No legally required or restricted grape list exists (Palestine has no wine appellation law). '
-            'Cremisan is documented in reliable wine reporting (Decanter, Heinrich Böll Stiftung) for working '
-            'with indigenous local Palestinian varieties — including Hamdani, Jandali, Dabouki, and Baladi — '
-            'alongside international grapes.'
+            'No geographical indication or appellation law was found for Palestine, and no statutory grape list '
+            'exists. Cremisan (Beit Jala) is documented in producer and scholarly sources (Monterescu & Handel, '
+            '2019; Decanter; Heinrich Böll Stiftung) as a winemaking site working with indigenous varieties — '
+            'including Hamdani, Jandali, Dabouki, and Zeini — alongside international grapes.'
         ),
         'levels': (
-            'No geographical indication (GI) system or registered wine appellations exist in Palestine. Cremisan '
-            '(Beit Jala) is shown as an approximate unregulated producer site based on secondary sources.'
+            'No geographical indication or appellation law was found for Palestine, and no source assigns '
+            'appellation status or protected boundaries to any Palestinian wine place. Cremisan (Beit Jala, '
+            'winery since 1885) is shown as a documented grape source and winemaking site only.'
         ),
         'area': (
             'Approximate hillside monastic winery and vineyard site in Beit Jala near Bethlehem in the West Bank, '
             'Palestine.'
         ),
         'year': 1885,
-        'year_note': 'No statutory appellation exists in Palestine; Cremisan Winery was founded by the Salesian community in 1885.',
+        'year_note': 'No GI or appellation law was found for Palestine; Cremisan (Beit Jala) is a documented winemaking site operating since 1885, not an appellation.',
         'hist': (
             'Founded in 1885 by an Italian Salesian priest in Beit Jala near Bethlehem, Cremisan is the oldest '
-            'modern winery in Palestine and has led genetic research identifying local indigenous grape varieties '
-            '(Decanter, 2026; Heinrich Böll Stiftung, 2021). Palestine has no wine appellation law.'
+            'modern winery in Palestine and has led work documenting indigenous grapes including Hamdani, '
+            'Jandali, and Dabouki (Monterescu & Handel, 2019; Decanter, 2026; Heinrich Böll Stiftung, 2021). No '
+            'geographical indication or appellation law was found for Palestine, and Cremisan is documented as '
+            'a winemaking site only.'
         ),
         'dates': [
             {'year': 1885, 'event': 'Cremisan Winery founded by the Salesian community in Beit Jala near Bethlehem'},
         ],
-        'srcs': [DEC_PS, BOELL_PS, WP_PS],
+        'srcs': [MONT_PS, DEC_PS, BOELL_PS, WP_PS],
         'try': [
             {'id': 'ps-taybeh', 'why': 'High-altitude Palestinian boutique winery site northeast of Ramallah'},
             {'id': 'jo-madaba', 'why': 'Unregulated plateau wine area across the Jordan valley'},
@@ -567,34 +637,37 @@ LEVANT = [
         'grape': 'Zeini, Bitouni, Cabernet Sauvignon',
         'taste': 'Not available: no checked official or reliable source publishes a standardised appellation tasting profile for Taybeh.',
         'style': (
-            'Unregulated high-altitude producer site in the West Bank with no statutory wine appellation, yield '
-            'limits, or GI rules. Taybeh Winery (launched in 2012 by the Khoury family) makes still red, white, '
-            'and rosé wines from indigenous local grapes and international varieties.'
+            'Documented winemaking site in the West Bank with no geographical indication or appellation law and '
+            'no statutory wine rules. Taybeh Winery (founded 2013 by the Khoury family) makes still red, white, '
+            'and rosé wines from indigenous local grapes (including Zeini) and international varieties.'
         ),
         'grapes': (
-            'No legally required or restricted grape list exists (Palestine has no wine appellation law). '
-            'Reliable reporting (Heinrich Böll Stiftung, Decanter) notes wines from local varieties such as '
-            'Zeini (white) and Bitouni (red) alongside international grapes.'
+            'No geographical indication or appellation law was found for Palestine, and no statutory grape list '
+            'exists. Producer documentation and reporting (Monterescu & Handel, 2019; Heinrich Böll Stiftung; '
+            'Decanter) document Taybeh Winery working with indigenous grapes such as Zeini alongside international '
+            'varieties.'
         ),
         'levels': (
-            'No geographical indication (GI) system or registered wine appellations exist in Palestine. Taybeh '
-            'is shown as an approximate unregulated producer site based on secondary sources.'
+            'No geographical indication or appellation law was found for Palestine, and no source assigns '
+            'appellation status or protected boundaries to any Palestinian wine place. Taybeh Winery (founded '
+            '2013) is shown as a documented grape source and winemaking site only.'
         ),
         'area': (
             'Approximate high-altitude hillside producer site (~900 m elevation) in the village of Taybeh, '
             'northeast of Ramallah in the West Bank, Palestine.'
         ),
-        'year': 2012,
-        'year_note': 'No statutory appellation exists in Palestine; Taybeh Winery was launched by the Khoury family in 2012.',
+        'year': 2013,
+        'year_note': 'No GI or appellation law was found for Palestine; Taybeh Winery (founded 2013) is a documented winemaking site only, not an appellation.',
         'hist': (
-            'Launched in 2012 by the Khoury family in the hilltop village of Taybeh northeast of Ramallah, '
-            'Taybeh Winery is documented in reliable reporting (Heinrich Böll Stiftung, 2021; Decanter, 2026) '
-            'as Palestine’s first modern boutique winery. Palestine has no wine appellation law.'
+            'Founded in 2013 by the Khoury family in the hilltop village of Taybeh northeast of Ramallah, '
+            'Taybeh Winery is documented as a modern Palestinian boutique winemaking site (Monterescu & Handel, '
+            '2019; Heinrich Böll Stiftung, 2021; Decanter, 2026). No geographical indication or appellation law '
+            'was found for Palestine, and no source assigns appellation status or protected boundaries to Taybeh.'
         ),
         'dates': [
-            {'year': 2012, 'event': 'Taybeh Winery launched by the Khoury family in Taybeh'},
+            {'year': 2013, 'event': 'Taybeh Winery founded by the Khoury family in Taybeh'},
         ],
-        'srcs': [DEC_PS, BOELL_PS, WP_PS],
+        'srcs': [MONT_PS, DEC_PS, BOELL_PS, WP_PS],
         'try': [
             {'id': 'ps-cremisan', 'why': 'Historic Salesian monastic winery site in Beit Jala near Bethlehem'},
             {'id': 'jo-jerash', 'why': 'Unregulated highland wine area in neighbouring Jordan'},
@@ -610,42 +683,48 @@ LEVANT = [
         'grape': 'Cabernet Sauvignon, Syrah, Chardonnay',
         'taste': 'Not available: no checked official or reliable source publishes a standardised appellation tasting profile for Jebel Ansariyeh.',
         'style': (
-            'Unregulated high-altitude coastal-mountain producer site in western Syria with no statutory wine '
-            'appellation, yield limits, or GI rules. Domaine de Bargylus produces still dry red and white '
-            'blends on limestone-and-clay slopes facing the Mediterranean.'
+            'Documented production site (Deir Touma, Domaine de Bargylus) on the slopes of Jebel al-Ansariyeh '
+            'in western Syria, with no registered wine appellation, yield limits, or appellation rules. Domaine '
+            'de Bargylus produces still dry red and white blends on limestone-and-clay slopes facing the '
+            'Mediterranean.'
         ),
         'grapes': (
-            'No legally required or restricted grape list exists (Syria has no wine appellation law). Checked '
-            'secondary sources (Decanter, Wikipedia) report Cabernet Sauvignon, Syrah, and Merlot for the red '
-            'blend, and Chardonnay and Sauvignon Blanc for the white blend.'
+            'No registered Syrian wine appellation or statutory varietal list was found (Syria’s GI Law No. 8 '
+            'of 2007 covers wine GIs in principle, but no protected Syrian wine area is established in consulted '
+            'sources). Checked secondary sources (Decanter, Wikipedia) report Cabernet Sauvignon, Syrah, and '
+            'Merlot for the red blend, and Chardonnay and Sauvignon Blanc for the white blend at Deir Touma.'
         ),
         'levels': (
-            'No geographical indication (GI) system or registered wine appellations exist in Syria. Jebel '
-            'Ansariyeh (Bargylus) is shown as an approximate unregulated producer site based on secondary '
-            'sources.'
+            'GI law exists, no registered wine appellation found: Syria’s Law No. 8 of 2007 (Trademarks, '
+            'Geographical Indications and Industrial Designs) covers GIs including wine, and Article 80 provides '
+            'for GI registration terms to be set by ministerial decision, but no protected Syrian wine area is '
+            'established in any source consulted. Deir Touma (Domaine de Bargylus, Jebel al-Ansariyeh) is shown '
+            'as a documented production site only.'
         ),
         'area': (
             'Approximate high-altitude (~900–990 m) limestone-and-clay slopes of Jebel al-Ansariyeh (ancient '
             'Mount Bargylus) inland from the Mediterranean port city of Latakia, western Syria.'
         ),
         'year': 2003,
-        'year_note': 'No statutory appellation exists in Syria; Domaine de Bargylus was established in 2003 with its first vintage in 2006.',
+        'year_note': 'GI law exists (Law No. 8 of 2007), no registered wine appellation found; Deir Touma (Domaine de Bargylus, established 2003, first vintage 2006) is a documented production site only.',
         'hist': (
             'The Latakia hinterland (ancient Laodicea ad Mare and Mount Bargylus) has Bronze Age and Roman '
             'viticultural roots. In 2003 the Saadé family launched Domaine de Bargylus on Jebel al-Ansariyeh '
-            '(first vintage 2006), documented as Syria’s sole commercial wine estate (Decanter, 2012). Syria '
-            'has no wine appellation law.'
+            'at Deir Touma (first vintage 2006), documented as Syria’s sole commercial wine estate (Decanter, '
+            '2012). While Syria’s Law No. 8 of 2007 covers geographical indications including wine (with Article '
+            '80 delegating registration terms to ministerial decision), no protected Syrian wine area is '
+            'established in consulted sources.'
         ),
         'dates': [
             {'year': 2003, 'event': 'Domaine de Bargylus established on Jebel al-Ansariyeh by the Saadé family'},
             {'year': 2006, 'event': 'First vintage harvested at Domaine de Bargylus'},
         ],
-        'srcs': [DEC_SY, WP_SY, OIV],
+        'srcs': [WIPO_SY_8, WIPO_SY_8_REG, DEC_SY, WP_SY, OIV],
         'try': [
             {'id': 'lb-bekaa-valley', 'why': 'High-altitude Levantine wine area in neighbouring Lebanon'},
             {'id': 'lb-batroun', 'why': 'Coastal-mountain wine area in northern Lebanon'},
         ],
-        'aliases': ['Jebel Ansariyeh', 'Jebel al-Ansariyeh', 'Bargylus', 'Domaine de Bargylus', 'Mount Bargylus'],
+        'aliases': ['Jebel Ansariyeh', 'Jebel al-Ansariyeh', 'Bargylus', 'Domaine de Bargylus', 'Mount Bargylus', 'Deir Touma'],
     },
 ]
 
@@ -713,21 +792,116 @@ def apply_levant():
             ed['classification']['status_note'] = eg_no_wine_gi_note
         ep.write_text(json.dumps(ed, ensure_ascii=False, indent=1), 'utf8')
 
+    jo_note = (
+        'Jordan protects geographical indications under Law No. 8 of 2000 (including enhanced protection for '
+        'wines and spirits and trademark refusal for misleading wine GIs), but the registration framework was '
+        'never built (FAO) and protection operates without a register. No Jordanian wine name is registered '
+        'as a GI or appellation; shown as an approximate unregulated vineyard area only.'
+    )
+    sy_note = (
+        'GI law exists, no registered wine appellation found: Syria’s Law No. 8 of 2007 (Trademarks, '
+        'Geographical Indications and Industrial Designs) covers GIs including wine, with Article 80 '
+        'providing for registration terms by ministerial decision, but no protected Syrian wine area is '
+        'established in consulted sources. Deir Touma (Domaine de Bargylus, Jebel al-Ansariyeh) is a '
+        'documented production site only.'
+    )
+    iq_note = (
+        'Iraq’s Law No. 21 of 1957 was renamed the Trademark and Geographical Indications Law by CPA Order '
+        'No. 80 (2004), making GIs protectable as certification marks through the trademark system. No Iraqi '
+        'wine appellation exists, and domestic wine production is minimal (northern vineyards are mostly '
+        'table grapes and must). Shown as an approximate unregulated producer area only.'
+    )
+    ps_note = (
+        'No geographical indication or appellation law was found for Palestine, and no source assigns '
+        'appellation status or protected boundaries to any Palestinian wine place. Documented grape source '
+        'and winemaking site only.'
+    )
+
+    for jo_id in ('jo-jerash', 'jo-madaba', 'jo-mafraq'):
+        jp = ROOT / f'data/regions/{jo_id}.json'
+        jd = json.loads(jp.read_text('utf8'))
+        if isinstance(jd.get('classification'), dict):
+            jd['classification']['scheme'] = (
+                'GI Law No. 8 of 2000 (no GI register built; no registered wine appellation)'
+            )
+            jd['classification']['status_note'] = jo_note
+        jp.write_text(json.dumps(jd, ensure_ascii=False, indent=1), 'utf8')
+
+    syp = ROOT / 'data/regions/sy-jebel-ansariyeh.json'
+    syd = json.loads(syp.read_text('utf8'))
+    if isinstance(syd.get('classification'), dict):
+        syd['classification']['scheme'] = (
+            'GI Law No. 8 of 2007 (no registered wine appellation found)'
+        )
+        syd['classification']['status_note'] = sy_note
+    syp.write_text(json.dumps(syd, ensure_ascii=False, indent=1), 'utf8')
+
+    iqp = ROOT / 'data/regions/iq-shaqlawa.json'
+    iqd = json.loads(iqp.read_text('utf8'))
+    if isinstance(iqd.get('classification'), dict):
+        iqd['classification']['scheme'] = (
+            'Trademark & GI Law No. 21 of 1957 as amended by CPA Order No. 80 (2004) (no Iraqi wine appellation)'
+        )
+        iqd['classification']['status_note'] = iq_note
+    iqp.write_text(json.dumps(iqd, ensure_ascii=False, indent=1), 'utf8')
+
+    for ps_id in ('ps-cremisan', 'ps-taybeh'):
+        psp = ROOT / f'data/regions/{ps_id}.json'
+        psd = json.loads(psp.read_text('utf8'))
+        if isinstance(psd.get('classification'), dict):
+            psd['classification']['scheme'] = (
+                'No geographical indication or appellation law found (documented winemaking site only)'
+            )
+            psd['classification']['status_note'] = ps_note
+        psp.write_text(json.dumps(psd, ensure_ascii=False, indent=1), 'utf8')
+
     cp = ROOT / 'data/web/countries.json'
     cj = json.loads(cp.read_text('utf8'))
     for c in cj:
-        if c.get('iso') == 'LB' and isinstance(c.get('register'), dict):
+        iso = c.get('iso')
+        if iso == 'LB' and isinstance(c.get('register'), dict):
             c['register']['note'] = (
                 'Interim framework only under Law No. 216 of 2000: Lebanon’s appellations of origin are based on '
                 'the Muhafazat (governorate) division until the official geographic survey is complete (not a '
                 'settled appellation register). 4 wine-growing areas (Bekaa Valley, Batroun, Mount Lebanon, '
                 'Jezzine) are shown as approximate points.'
             )
-        elif c.get('iso') == 'EG' and isinstance(c.get('register'), dict):
+        elif iso == 'EG' and isinstance(c.get('register'), dict):
             c['register']['note'] = (
                 'Egypt has no protected wine name: Egypt’s first geographical indications covered Matrouh figs, '
                 'olives, and a table grape, not wine. 3 unregulated vineyard areas (Alexandria hinterland, Beni '
                 'Hasan in the Nile valley, Luxor) are shown as approximate points.'
+            )
+        elif iso == 'JO' and isinstance(c.get('register'), dict):
+            c['register']['note'] = (
+                'Jordan protects geographical indications under Law No. 8 of 2000 (with extra protection for '
+                'wines and spirits and trademark refusal for misleading wine GIs), but the registration framework '
+                'was never built (FAO) and GI protection operates without a register. No Jordanian wine name is '
+                'registered as a GI or appellation. 3 commercial vineyard areas (Mafraq, Madaba, Jerash) are '
+                'shown as approximate points.'
+            )
+        elif iso == 'SY' and isinstance(c.get('register'), dict):
+            c['register']['note'] = (
+                'GI law exists, no registered wine appellation found: Law No. 8 of 2007 (Trademarks, '
+                'Geographical Indications and Industrial Designs) covers GIs including wine, with Article 80 '
+                'providing for registration terms by ministerial decision, but no protected Syrian wine area is '
+                'established in consulted sources. Deir Touma (Domaine de Bargylus, Jebel al-Ansariyeh) is shown '
+                'as a documented production site only.'
+            )
+        elif iso == 'IQ' and isinstance(c.get('register'), dict):
+            c['register']['note'] = (
+                'Law No. 21 of 1957 was renamed the Trademark and Geographical Indications Law by CPA Order '
+                'No. 80 (2004), allowing GIs as certification marks through the trademark system. No Iraqi wine '
+                'appellation exists, and domestic wine production is minimal (northern vineyards are mostly '
+                'table grapes and must). 1 producer area (Shaqlawa, Kurdistan Region) is shown as an approximate '
+                'point.'
+            )
+        elif iso == 'PS' and isinstance(c.get('register'), dict):
+            c['register']['note'] = (
+                'No geographical indication or appellation law was found for Palestine, and no source assigns '
+                'appellation status or protected boundaries to any Palestinian wine place. 2 documented '
+                'winemaking sites — Cremisan (Beit Jala, winery since 1885) and Taybeh Winery (founded 2013) — '
+                'are shown as documented grape sources and winemaking sites only.'
             )
     cp.write_text(json.dumps(cj, ensure_ascii=False, separators=(',', ':')), 'utf8')
 
