@@ -35630,6 +35630,30 @@ for _row in t13lv213.LEVANT:
         'producers': NO_TIERS8(_loc),
     }
 
+import t13_us_pack09_g214 as t13us214
+for _row in t13us214.US_PACK09:
+    _rid = _row['id']
+    _loc = _row['local']
+    _fr = _row['fr_src']
+    _ecfr = _row['ecfr_src']
+    C[_rid] = {
+        'checked': '2027-01-01',
+        'say': [{'text': _loc, 'na': f'The checked TTB final rule ({_row["fr_cite"]}; {_row["cfr"]}) gives no pronunciation guide.', 'src': [_fr, _ecfr]}],
+        'taste': {'na': 'Not available: the federal rule that creates an AVA fixes its name and boundary, not how its wines taste.'},
+        'grapes': {'text': 'An AVA sets no legal grape list (27 CFR § 4.25).', 'src': [t13us214.S425]},
+        'levels': {'text': _row['levels'], 'src': [_fr, _ecfr, t13us214.S425, t13us214.TTB_LIST]},
+        'area': {'text': _row['area'], 'src': [_fr, _ecfr]},
+        'temp': _CM_TEMP,
+        'glass': _CM_GLASS,
+        'decant': NO_DEC9(_loc),
+        'age': NO_AGE9(_loc),
+        'food': NA(f'Not available: the checked TTB final rule ({_row["cfr"]}) names no specific dish pairings.'),
+        'foods': [],
+        'producers': NO_TIERS8(_loc),
+        'origin_only': True,
+        'try': _row['try'],
+    }
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
