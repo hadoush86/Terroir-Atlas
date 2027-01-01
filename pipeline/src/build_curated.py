@@ -35604,6 +35604,32 @@ for _row in t13fr212.FR_FINAL:
         'producers': NO_TIERS8(_loc),
     }
 
+import t13_levant_g213 as t13lv213
+for _row in t13lv213.LEVANT:
+    _rid = _row['id']
+    _loc = _row['disp']
+    _srcs = _row['srcs']
+    C[_rid] = {
+        'checked': '2027-01-01',
+        'wine': _row['wine'],
+        'colour': _row['colour'],
+        'grape': _row['grape'],
+        'say': [{'text': _loc, 'na': f'No checked official or scholarly source gives a standard pronunciation guide for {_loc}.', 'src': _srcs}],
+        'taste': {'na': _row['taste'], 'src': _srcs},
+        'style': {'text': _row['style'], 'src': _srcs},
+        'grapes': {'text': _row['grapes'], 'src': _srcs},
+        'levels': {'na': _row['levels'], 'src': _srcs},
+        'area': {'text': _row['area'], 'src': _srcs},
+        'temp': _CM_TEMP,
+        'glass': _CM_GLASS,
+        'decant': NO_DEC9(_loc),
+        'age': NO_AGE9(_loc),
+        'food': NA(f'Not available: no checked official or scholarly source gives specific dish pairings for {_loc}.'),
+        'foods': [],
+        'try': _row['try'],
+        'producers': NO_TIERS8(_loc),
+    }
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
