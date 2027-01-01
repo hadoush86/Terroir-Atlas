@@ -212,10 +212,10 @@ CEE_MED_ASIA7 = {
         'search': ['Stefan Voda', 'Ştefan Vodă', 'Stefan Voda PGI Moldova'],
     },
     'jp-osaka': {
-        'year': None,
+        'year': (2021, 'Designated as Japanese Geographical Indication GI “大阪 (Osaka)” for wine by the National Tax Agency on 30 June 2021. The UK register followed on 20 December 2024.', JP_NTA),
         'history': (
             'Osaka is one of Japan’s oldest commercial wine-growing prefectures, centred on the sunny south-west hillsides of the Kongō and Ikoma mountain ranges in southern Osaka. Recognised under Japan’s National Tax Agency Liquor GI system (Osaka Wine), it showcases Delaware, Koshu and Muscat Bailey A alongside European varieties.',
-            [],
+            [(2021, 'Designated as Japanese Geographical Indication GI “大阪 (Osaka)” for wine by the National Tax Agency on 30 June 2021')],
             [JP_NTA],
         ),
         'search': ['Osaka', 'Osaka Wine GI', '大阪ワイン'],

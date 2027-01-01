@@ -134,6 +134,17 @@ def areas():
             g['spec_names']['siegerrebe'] = 'Siegerrebe'
     for rid in SYNC_OFFICIAL:
         edit(rid, sync_official)
+    sp = ROOT / 'data/somm/be-cotes-de-sambre-et-meuse.json'
+    if sp.exists():
+        sd = json.loads(sp.read_text())
+        changed_somm = False
+        for sh in sd.get('shares') or []:
+            for gr in sh.get('grapes') or []:
+                if gr.get('name') == 'sieger':
+                    gr['name'] = 'Siegerrebe'
+                    changed_somm = True
+        if changed_somm:
+            sp.write_text(json.dumps(sd, ensure_ascii=False, separators=(',', ':')))
 
 
 def links():

@@ -98,7 +98,7 @@ def make_region(rid, climat, local_name, role_note):
         'children': [],
         'classification': {
             'scheme': 'French AOC (INAO)',
-            'level': 'Premier cru climat',
+            'level': 'Dénomination géographique complémentaire (DGC)',
             'eu_type': None,
             'register_id': f'INAO Chablis premier cru {climat}',
             'status': 'national_only',
@@ -112,6 +112,8 @@ def make_region(rid, climat, local_name, role_note):
             },
             'governing_body': 'INAO',
             'status_note': 'Official premier cru climat within AOC Chablis (cahier II)',
+            'national_tier': 'Premier cru climat',
+            'tier_note': "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC.",
         },
         'identity_sources': [CDC_CHB, ARR_CHB_2025],
         'location': {
@@ -178,7 +180,7 @@ def update_parent_and_web():
             'tr': None,
             'alt': None,
             'c': 'FR',
-            'lvl': 'Premier cru climat',
+            'lvl': 'Dénomination géographique complémentaire (DGC)',
             'eu': None,
             'st': 'national_only',
             'parent': PARENT_ID,
@@ -212,7 +214,7 @@ def update_parent_and_web():
             'k': 'region',
             'id': rid,
             't': local_name,
-            's': 'Premier cru climat · France',
+            's': 'Dénomination géographique complémentaire (DGC) · France',
             'n': aliases,
         }
         if ('region', rid) in by_s:
