@@ -108,7 +108,7 @@ pt-pico: malvasia-22968
 PREMIERS = ['fr-blagny-premier-cru-' + x for x in ('hameau-de-blagny', 'la-garenne-ou-sur-la-garenne', 'la-jeunellotte',
             'la-piece-sous-le-bois', 'sous-blagny', 'sous-le-dos-d-ane', 'sous-le-puits')]
 ADD = {'it-bardolino': ('molinara', 'Molinara'), 'hu-eger': ('karat', 'Karát'), 'fr-blagny': ('cesar', 'César')}
-OWN = ['fr-languedoc-cabrieres', 'fr-languedoc-saint-saturnin', 'fr-cotes-de-provence-sainte-victoire', 'hu-nagy-somlo']   # corrected in their own steps
+OWN = ['fr-languedoc-cabrieres', 'fr-languedoc-saint-saturnin', 'fr-cotes-de-provence-sainte-victoire', 'hu-nagy-somlo', 'es-sierra-norte-de-sevilla', 'es-serra-de-tramuntana-costa-nord', 'bg-dunavska-ravnina', 'bg-trakiyska-nizina', 'it-ortona', 'be-cotes-de-sambre-et-meuse', 'it-puglia', 'it-umbria', 'it-valle-d-itria', 'it-veneto-orientale']   # corrected in their own steps
 SKIN = {'blanc': 'white', 'noir': 'black', 'rouge': 'black', 'rose': 'grey/pink', 'gris': 'grey/pink'}   # as in build_web.py
 
 
@@ -122,10 +122,16 @@ def areas():
                 g['roles_not_in_version'] = [gid]
                 g['sources'] = [s for s in g['sources'] if s['url'] not in (CDC_BLG['url'], EURL_BLG_AM01['url'])] + [CDC_BLG, EURL_BLG_AM01]
         edit(rid, add)
-    def sync_somlo(d):
+    SYNC_OFFICIAL = (
+        'hu-nagy-somlo', 'es-sierra-norte-de-sevilla', 'es-serra-de-tramuntana-costa-nord', 'bg-dunavska-ravnina', 'bg-trakiyska-nizina', 'it-ortona', 'be-cotes-de-sambre-et-meuse', 'it-puglia', 'it-umbria', 'it-valle-d-itria', 'it-veneto-orientale',
+    )
+    def sync_official(d):
         g = d['grapes']
-        g['permitted'] = sorted({*g['permitted'], *g.get('principal', [])})
-    edit('hu-nagy-somlo', sync_somlo)
+        g['permitted'] = sorted({*g['permitted'], *g.get('principal', []), *(g.get('spec_names') or {}).keys()})
+        if 'trebbiano-toscano' in g['permitted'] and 'trebbiano-toscano' not in (g.get('spec_names') or {}):
+            g.setdefault('spec_names', {})['trebbiano-toscano'] = 'Trebbiano Toscano'
+    for rid in SYNC_OFFICIAL:
+        edit(rid, sync_official)
 
 
 def links():
