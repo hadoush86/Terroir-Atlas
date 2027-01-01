@@ -125,7 +125,7 @@ async function renderHero() {
     const chain = []; for (let p = BY.get(r.parent); p && chain.length < 3; p = BY.get(p.parent)) chain.unshift([nameOf(p), `#/r/${p.id}`]);
     const c = CN.get(r.c);
     if (r.xy) place = { iso: r.c, lon: r.xy[0], lat: r.xy[1], name: nameOf(r) };
-    const sub = [tplLvl || lvlName(r.lvl, r.c), r.en && r.en !== nameOf(r) ? r.en : null, r.alt && r.alt !== nameOf(r) ? r.alt : null].filter(Boolean).slice(0, 2).join(' · ');
+    const sub = [tplLvl || r.nt || lvlName(r.lvl, r.c), r.en && r.en !== nameOf(r) ? r.en : null, r.alt && r.alt !== nameOf(r) ? r.alt : null].filter(Boolean).slice(0, 2).join(' · ');
     html = eyebrow([[c?.name || r.c, `#/c/${r.c}`], ...chain]) + `<p class="ttl">${esc(nameOf(r))}</p>${sub ? `<p class="sub">${esc(sub)}</p>` : ''}${place ? '<p class="lt"></p>' : ''}`;
   } else {
     const t = sheetTitle() || document.title.replace(/ · Terroir Atlas$/, '');
@@ -191,7 +191,7 @@ function item(o) {
   return `<a href="${o.href}"${o.cur ? ' aria-current="page"' : ''} class="${o.ov ? 'ov' : ''}" title="${esc(o.title || o.label)}">${img}<span>${esc(o.label)}</span>${o.n ? `<span class="sr-only">, ${o.n} area${o.n === 1 ? '' : 's'}</span>` : ''}</a>`;
 }
 const regItem = (r, cur) => item({ href: `#/r/${r.id}`, src: pic(r), fb: cImg(r.c), label: nameOf(r), cur, n: kidsN(r) || 0, ov: kidsN(r) > 0, shows: borrowed(r),
-  title: `${nameOf(r)}, ${lvlName(r.lvl, r.c)}${borrowed(r) ? ` (photo: ${borrowed(r)})` : ''}` });
+  title: `${nameOf(r)}, ${r.nt || lvlName(r.lvl, r.c)}${borrowed(r) ? ` (photo: ${borrowed(r)})` : ''}` });
 function renderPlaces(w) {
   const key = w.kind === 'globe' ? 'g' : w.kind === 'c' ? 'c' + w.id : w.kind === 'r' ? 'r' + w.id : 'p';
   if (key === placesKey) return; placesKey = key;

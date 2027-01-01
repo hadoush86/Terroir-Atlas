@@ -129,7 +129,7 @@ export function syncTerrainNotes() { document.querySelectorAll('.t3d').forEach(x
 function regionButton(r, cname) {
   const n = rname(r);
   return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(n)}${r.tr && localAlt(r.local, r.c) ? `&nbsp;<wbr><span class="src">${esc(r.local)}</span>` : r.en && !sameName(r.en, n) ? `&nbsp;<wbr><span class="src">${esc(r.en)}</span>` : ''}
-   &nbsp;<wbr><span class="src"> · ${esc(lvlName(r.lvl, r.c))}${r.st !== 'registered' && r.st !== 'national_only' ? ' (' + esc(statusLabel(r.st).toLowerCase()) + ')' : ''}${cname ? ' · ' + esc(cname) : ''}${r.tile ? `<span class="t3d">${terrainNote()}</span>` : r.sat ? ' · satellite view' : ''}</span></button>`;
+   &nbsp;<wbr><span class="src"> · ${esc(r.nt || lvlName(r.lvl, r.c))}${r.st !== 'registered' && r.st !== 'national_only' ? ' (' + esc(statusLabel(r.st).toLowerCase()) + ')' : ''}${cname ? ' · ' + esc(cname) : ''}${r.tile ? `<span class="t3d">${terrainNote()}</span>` : r.sat ? ' · satellite view' : ''}</span></button>`;
 }
 
 // Phase 4 (17 Dec 2026): depth and limits, stated on the page for countries with thin official sources.
@@ -1264,7 +1264,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-420';
+export const APP_VERSION = 'ta-v10-421';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
