@@ -2051,7 +2051,7 @@ BIDO13 = S5('https://biddendenvineyards.com/product/ortega/', 'Biddenden Ortega'
 
 C['gb-sussex'] = {
     'checked': '2026-12-22',
-    'wine': 'Sussex', 'colour': 'Mostly sparkling: white and rosé; also still wine', 'grape': 'Chardonnay, Pinot noir, Pinot Meunier',
+    'wine': 'Sussex', 'colour': 'White, rosé and sparkling', 'grape': 'Chardonnay, Pinot noir, Pinot Meunier',
     'say': [{'text': 'Sussex', 'ipa': '/ˈsʌs.ɪks/ (English)', 'easy': 'SUSS-iks', 'src': [WIKT5('Sussex')]}],
     'taste': {'text': 'Sparkling: lemon, green apple, red berries and baked apple, with brioche, toast and honey from time in the bottle. Still white: elderflower, pear and gooseberry.', 'src': [SX_PC]},
     'style': {'text': 'Crisp sparkling wine made like Champagne, with a second fermentation in the bottle. Also light, fresh still wines.', 'src': [SX_PC]},
@@ -2756,7 +2756,7 @@ C['au-coonawarra'] = {
 }
 C['au-tasmania'] = {
     'checked': '2026-12-22',
-    'wine': 'Tasmanian sparkling wine and Pinot Noir', 'colour': 'Sparkling, red and white', 'grape': 'Pinot Noir, Chardonnay, Sauvignon Blanc',
+    'wine': 'Tasmanian sparkling wine and Pinot Noir', 'colour': 'Red, white and sparkling', 'grape': 'Pinot Noir, Chardonnay, Sauvignon Blanc',
     'say': [{'text': 'Tasmania', 'ipa': '/tæzˈmeɪniə/', 'easy': 'taz-MAY-nee-uh', 'src': [WP6('Tasmania', 'Tasmania')]}],
     'taste': {'text': 'Sparkling: red apple, citrus, toast and brioche. Pinot Noir: cherry and strawberry. Chardonnay: crisp apple and pear.', 'src': [s3.TAG]},
     'style': {'text': 'Fresh, fine wines from a cool climate. The best sparkling wine gets its bubbles in the bottle, as in Champagne. Pinot Noir is delicate and scented. Riesling is made from dry to sweet.', 'src': [s3.TAG]},
@@ -2910,7 +2910,7 @@ C['si-goriska-brda'] = {
 }
 C['cz-morava'] = {
     'checked': '2026-12-22',
-    'wine': 'Moravian Riesling and Grüner Veltliner', 'colour': 'Mostly white', 'grape': 'Grüner Veltliner, Riesling, Blaufränkisch',
+    'wine': 'Moravian Riesling and Grüner Veltliner', 'colour': 'Mostly white; also red and rosé', 'grape': 'Grüner Veltliner, Riesling, Blaufränkisch',
     'say': SAY4('Moravia', '/məˈreɪviə/', 'mə-RAY-vee-ə', 'Moravia', 'Moravia'),
     'taste': {'text': 'Whites: green apple, pear, quince, meadow flowers and citrus. Reds: cherry, sour cherry and dried plum.', 'src': [s4.CZ_SD]},
     'style': {'text': 'Scented, fresh white wines are the speciality. Reds are light to medium, with soft tannins. Late-harvest wines are fuller.', 'src': [s4.CZ_SD, s4.CZ_MW]},
@@ -6451,7 +6451,7 @@ C['ch-neuchatel'] = {
     'producers': NO_TIERS8('Neuchâtel'),
 }
 C['gb-english'] = {
-    'checked': '2026-12-26', 'wine': 'English sparkling and still wine', 'colour': 'Sparkling, white, rosé and red', 'grape': 'Chardonnay, Pinot Noir, Bacchus',
+    'checked': '2026-12-26', 'wine': 'English sparkling and still wine', 'colour': 'White, red, rosé and sparkling', 'grape': 'Chardonnay, Pinot Noir, Bacchus',
     'say': NW_NOSAY('English', t5e3.GB_PDO),
     'taste': {'text': 'Still PDO wines: clean with enhanced aromatics and refreshing acidity. Quality Sparkling PDO wines: distinct varietal fruit with autolytic notes from bottle-fermentation lees ageing.', 'src': [t5e3.GB_PDO]},
     'style': {'text': 'Cool-climate, high-acid traditional-method sparkling wines and crisp aromatic still wines grown close to the northern limit of viticulture.', 'src': [t5e3.GB_PDO]},
@@ -7343,7 +7343,7 @@ C['ge-khvanchkara'] = {
     'producers': NO_TIERS8('Khvanchkara'),
 }
 C['gb-welsh'] = {
-    'checked': '2026-12-26', 'wine': 'Welsh PDO (aromatic cool-climate still wines and bottle-fermented quality sparkling wine)', 'colour': 'Sparkling, white, rosé and red', 'grape': 'Chardonnay, Pinot Noir, Bacchus',
+    'checked': '2026-12-26', 'wine': 'Welsh PDO (aromatic cool-climate still wines and bottle-fermented quality sparkling wine)', 'colour': 'White, red, rosé and sparkling', 'grape': 'Chardonnay, Pinot Noir, Bacchus',
     'say': [{'text': 'Welsh', 'na': 'The checked DEFRA / GOV.UK Welsh PDO pages give no pronunciation guide.', 'src': [t5e4.GB_W_REG]}],
     'taste': {'text': 'Per the DEFRA / EU PDO specification: cool-climate still wines from aromatic varieties marked by pronounced aromatic flavours and crisp, high natural acidity, alongside bottle-fermented quality sparkling wines.', 'src': [t5e4.EU_WEL, t5e4.GB_W_PDO]},
     'style': {'text': 'Northern-latitude British PDO covering both crisp, high-acid aromatic still wines (white, rosé and red) and traditional-method Welsh Quality Sparkling Wine (≥3.5 bar pressure).', 'src': [t5e4.GB_W_REG, t5e4.GB_W_PDO, t5e4.EU_WEL]},
@@ -7668,12 +7668,12 @@ C['es-sierras-de-malaga'] = {
     'producers': NO_TIERS8('Sierras de Málaga'),
 }
 C['pt-biscoitos'] = {
-    'checked': '2026-12-27', 'wine': 'Biscoitos (Terceira Island basalt-lava fortified white)', 'colour': 'Fortified white', 'grape': 'Verdelho, Arinto dos Açores, Terrantez',
+    'checked': '2026-12-27', 'wine': 'Biscoitos (Terceira Island basalt-lava white, sparkling and fortified)', 'colour': 'White, sparkling and fortified', 'grape': 'Verdelho, Arinto dos Açores, Terrantez',
     'say': [{'text': 'Biscoitos', 'na': 'The checked Diário da República / eAmbrosia Biscoitos specifications give no pronunciation guide.', 'src': [t5ib5.DR_BIS]}],
     'taste': {'text': 'Per the eAmbrosia / Diário da República specification: amber-to-golden fortified liqueur wines combining dried-apricot, toasted-nut and caramel notes with sharp volcanic salinity and brisk Atlantic acidity.', 'src': [t5ib5.DR_BIS, t5ib5.EU_BIS]},
     'style': {'text': 'Fortified Atlantic liqueur wine (VLQPRD / DOC) grown inside dry-stone basalt enclosures (currais) on Terceira Island.', 'src': [t5ib5.DR_BIS, t5ib5.EU_BIS]},
     'grapes': {'text': 'Verdelho, Arinto (Arinto dos Açores), Terrantez, Boal Branco, Fernão Pires, Galego Dourado, Generosa, Malvasia and Sercial.', 'src': [t5ib5.DR_BIS, t5ib5.EU_BIS]},
-    'levels': {'text': 'DOC Biscoitos (Decreto-Lei n.º 17/94 of 25 January 1994; EU PDO-PT-A1444): fortified liqueur wine only; max yield 50 hl/ha.', 'src': [t5ib5.DR_BIS, t5ib5.EU_BIS]},
+    'levels': {'text': 'DOC Biscoitos (Decreto-Lei n.º 17/94 of 25 January 1994; EU PDO-PT-A1444-AM01, OJ C/2024/1740 of 26 February 2024): still white wine, fortified liqueur wine, sparkling wine and wine of overripe grapes; max yield 50 hl/ha.', 'src': [t5ib5.DR_BIS, t5ib5.EU_BIS]},
     'area': {'text': 'Coastal basalt lava fields (biscoitos) of Biscoitos parish on the north shore of Terceira Island in the Azores (Portugal).', 'src': [t5ib5.DR_BIS, t5ib5.EU_BIS]},
     'temp': FORT_TEMP24, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Biscoitos wines'), 'age': NO_AGE9('Biscoitos'),
     'food': NA('Not available: the checked Diário da República / eAmbrosia Biscoitos specifications name no specific dish pairings.'), 'foods': ['cheese', 'dessert'],
@@ -7826,7 +7826,7 @@ C['sk-vinohradnicka-oblast-tokaj'] = {
     'producers': NO_TIERS8('Vinohradnícka oblasť Tokaj'),
 }
 C['hr-plesivica'] = {
-    'checked': '2026-12-27', 'wine': 'Plešivica (Zagreb-hills cool-climate sparkling, white and Pinot Noir)', 'colour': 'Sparkling, white and red', 'grape': 'Riesling, Chardonnay, Pinot Noir',
+    'checked': '2026-12-27', 'wine': 'Plešivica (Zagreb-hills cool-climate sparkling, white and Pinot Noir)', 'colour': 'White, red and sparkling', 'grape': 'Riesling, Chardonnay, Pinot Noir',
     'say': [{'text': 'Plešivica', 'na': 'The checked Croatian Ministry / eAmbrosia Plešivica specifications give no pronunciation guide.', 'src': [t5ce5.HR_AGR]}],
     'taste': {'text': 'Per the Croatian ZOI / eAmbrosia specification: taut, chalky traditional-method sparkling wines, crisp orchard-fruit Riesling and Portuguese/local white blends (including amphora styles), and savoury cool-climate Pinot Noir.', 'src': [t5ce5.HR_AGR, t5ce5.EU_PLE]},
     'style': {'text': 'Traditional-method sparkling wines (pjenušci), dry still whites (including skin-macerated amphora bottlings) and cool-climate reds.', 'src': [t5ce5.HR_AGR, t5ce5.EU_PLE]},
