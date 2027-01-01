@@ -1029,6 +1029,10 @@ def apply_fr_1er1():
     sj = json.loads(sp.read_text('utf8'))
     by_s = {(x['k'], x['id']): x for x in sj}
 
+    rp = ROOT / 'data/web/regions.json'
+    rj = json.loads(rp.read_text('utf8'))
+    by_r = {x['id']: x for x in rj}
+
     for row in FR_1ER1:
         rid = row['id']
         p = ROOT / f'data/regions/{rid}.json'
@@ -1055,6 +1059,9 @@ def apply_fr_1er1():
         }
         p.write_text(json.dumps(d, ensure_ascii=False, indent=1), 'utf8')
 
+        if rid in by_r:
+            by_r[rid]['nt'] = 'Collective premier cru tier'
+
         if ('region', rid) in by_s:
             se = by_s['region', rid]
             se['s'] = 'Collective premier cru tier · France'
@@ -1065,6 +1072,7 @@ def apply_fr_1er1():
                     norms.append(na)
             se['n'] = norms
 
+    rp.write_text(json.dumps(rj, ensure_ascii=False, separators=(',', ':')), 'utf8')
     sp.write_text(json.dumps(sj, ensure_ascii=False, separators=(',', ':')), 'utf8')
 
 

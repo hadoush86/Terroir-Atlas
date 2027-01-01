@@ -193,8 +193,13 @@ def regions():
         if r["country"] in EXCL:
             continue
         loc = r.get("location") or {}
+        cl = r["classification"]
+        nt = cl.get("national_tier")
+        show_nt = (r["country"] == "FR" and "DGC" in (cl.get("level") or "")
+                   and nt and nt not in ("Premier cru climat", "Grand cru climat"))
         out.append({"id": r["id"], "local": r["name"]["local"], "en": r["name"].get("en"), "tr": r["name"].get("translit"),
-                    "alt": r["name"].get("alt"), "c": r["country"], "lvl": r["classification"]["level"],
+                    "alt": r["name"].get("alt"), "c": r["country"], "lvl": cl["level"],
+                    **({"nt": nt} if show_nt else {}),
                     "eu": r["classification"].get("eu_type"), "st": r["classification"]["status"],
                     "parent": r.get("parent"), "kids": r.get("children") or [],
                     "xy": loc.get("centroid"), "bbox": loc.get("bbox"), "bsrc": loc.get("boundary_source_tier"),
@@ -230,9 +235,10 @@ def search(regs):
     for r in regs:
         names = [r["local"], r.get("en"), r.get("tr"), *(r.get("alt") or [])]
         keys = {norm(x) for x in names if x}
-        lbl = ("Collective premier cru tier"
-               if (r["c"] == "FR" and "DGC" in (r.get("lvl") or "") and re.search(r"\bpremier cru\s*$", r["local"] or "", re.I))
-               else r["lvl"])
+        lbl = (r.get("nt")
+               or ("Collective premier cru tier"
+                   if (r["c"] == "FR" and "DGC" in (r.get("lvl") or "") and re.search(r"\bpremier cru\s*$", r["local"] or "", re.I))
+                   else r["lvl"]))
         items.append({"k": "region", "id": r["id"], "t": rname(r),
                       "s": f"{lbl} · {cname.get(r['c'], r['c'])}" + (f" · {r['local']}" if r.get("tr") and local_alt(r["local"], r["c"]) else ""),
                       "n": sorted(keys)})
