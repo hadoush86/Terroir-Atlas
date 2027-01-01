@@ -130,6 +130,8 @@ def areas():
         g['permitted'] = sorted({*g['permitted'], *g.get('principal', []), *(g.get('spec_names') or {}).keys()})
         if 'trebbiano-toscano' in g['permitted'] and 'trebbiano-toscano' not in (g.get('spec_names') or {}):
             g.setdefault('spec_names', {})['trebbiano-toscano'] = 'Trebbiano Toscano'
+        if (g.get('spec_names') or {}).get('siegerrebe') == 'Sieger':
+            g['spec_names']['siegerrebe'] = 'Siegerrebe'
     for rid in SYNC_OFFICIAL:
         edit(rid, sync_official)
 
