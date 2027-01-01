@@ -6494,7 +6494,7 @@ C['be-cotes-de-sambre-et-meuse'] = {
     'say': NW_NOSAY('Côtes de Sambre et Meuse', t5e3.BE_EU),
     'taste': {'text': 'Dry, fruity still wines with marked acidity, low tannin and clear varietal character; whites are pale with a mineral finish, reds are well coloured and rarely oaked.', 'src': [t5e3.BE_EU]},
     'style': {'text': 'Cool-climate northern European still wines (white, rosé and red) with crisp natural acidity, light tannin and pure fruit.', 'src': [t5e3.BE_EU]},
-    'grapes': {'text': '34 permitted Vitis vinifera varieties in the PDO specification, including Chardonnay, Pinot Noir, Auxerrois, Pinot Blanc, Pinot Gris and Müller-Thurgau.', 'src': [t5e3.BE_EU, t5e3.BE_WAL]},
+    'grapes': {'text': '37 permitted Vitis vinifera varieties in the PDO specification, including Chardonnay, Pinot Noir, Auxerrois, Pinot Blanc, Pinot Gris and Müller-Thurgau.', 'src': [t5e3.BE_EU, t5e3.BE_WAL]},
     'levels': {'text': 'Wallonia’s still-wine AOP (recognised 27 May 2004, EU PDO-BE-A0009): 100% grapes from the Meuse basin, dry (≤8 g/L sugar), max enriched strength 11.5% vol. white / 12% vol. red.', 'src': [t5e3.BE_EU, t5e3.BE_WAL]},
     'area': {'text': 'The Meuse river basin in Wallonia (southern Belgium), split by the Sambre and Meuse valleys between loam soils in the north and stony limestone-or-shale loams to the south.', 'src': [t5e3.BE_EU, t5e3.BE_WAL]},
     'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Côtes de Sambre et Meuse wines'), 'age': NO_AGE9('Côtes de Sambre et Meuse'),
