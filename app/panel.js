@@ -833,7 +833,7 @@ export async function regionSheet(id, meta) {
   const gBlk = grapeBlock(r, gn, 'h3');
   if (gBlk) gpParts.push(gBlk);
   const legalParts = [ruleUpdates(r), legalLimits(r), keyRules(r, 'h3'), rulesDetailBlock(r, sd), sommBlock(sd, r, gn, { heading: 'h3' })].filter(Boolean);
-  // Regulated areas with no structured rule block: the guide's "Levels" row holds the sourced limits, so it stands under "Legal rules and ageing" there (ta-v10-425; origin-only New World countries keep the register fallback)
+  // Regulated areas with no structured rule block: the guide's "Levels" row holds the sourced limits, so it stands under "Legal rules and ageing" there (ta-v10-426; origin-only New World countries keep the register fallback)
   const ORIGIN_ONLY_CC = new Set(['AR', 'AU', 'CL', 'NZ', 'US', 'ZA']);
   const regLimits = !legalParts.length && !cu?.origin_only && !ORIGIN_ONLY_CC.has(r.country) && cl.status !== 'unregulated' && cl.status !== 'none_found' && cu?.levels?.text;
   if (cu && (cu.grapes || (cu.levels && !regLimits))) gpParts.push(`<dl class="cu">${cuRow('Grapes grown', cu.grapes)}${regLimits ? '' : cuRow('Levels', cu.levels)}</dl>`);
@@ -1265,7 +1265,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-425';
+export const APP_VERSION = 'ta-v10-426';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
