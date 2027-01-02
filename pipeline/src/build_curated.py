@@ -35641,6 +35641,43 @@ for _row in t13us214.US_PACK09:
 import t13_fr_medoc_blanc_g215 as t13mb215
 C['fr-medoc-blanc'] = {k: v for k, v in t13mb215.MEDOC_BLANC_CURATED.items() if k not in ('id', 'kind')}
 
+# Group E (ta-v10-444): E1 UA (+11), E2 GE Guriis Chkhaveri (+1), E5 Burgundy 6 (+6), E3 RS established & Banatski rename
+ge_p = ROOT / 'pipeline/config/group_e_curated.json'
+if ge_p.exists():
+    for rid, patch in json.loads(ge_p.read_text('utf8')).items():
+        if rid in C:
+            C[rid].update(patch)
+        else:
+            C[rid] = patch
+_RS_EST = {
+    'rs-knjazhevachki-knjazevac': ('Knjaževac', 'Knjaževački rejon', 2015, 'PDO'),
+    'rs-krajinski-krajina': ('Negotinska Krajina', 'Rejon Negotinska Krajina', 2016, 'PDO'),
+    'rs-sumadija': ('Šumadija', 'Šumadijski rejon', 2016, 'PDO'),
+    'rs-subotichko-khorgoshka-peshchara': ('Subotica', 'Subotički rejon', 2017, 'PDO'),
+    'rs-toplichki': ('Toplica', 'Toplički rejon', 2017, 'PDO'),
+    'rs-sremski-srem': ('Srem', 'Sremski rejon', 2019, 'PDO'),
+    'rs-tri-morave': ('Tri Morave', 'Rejon Tri Morave', 2019, 'PDO'),
+    'rs-beogradski-belgrade': ('Beograd', 'Beogradski rejon', 2021, 'PDO'),
+    'rs-vojvodina': ('Vojvodina', 'Vinogradarski region Vojvodina', 2024, 'PGI'),
+}
+for rid, (ename, rname, yr, elvl) in _RS_EST.items():
+    if rid in C:
+        note = f' Established Serbian wine GI ({ename}, ministerial decision {yr}; Ministry of Agriculture list of established wine GIs).'
+        for fld in ('levels', 'style'):
+            if isinstance(C[rid].get(fld), dict) and isinstance(C[rid][fld].get('text'), str):
+                if f'ministerial decision {yr}' not in C[rid][fld]['text']:
+                    C[rid][fld]['text'] = C[rid][fld]['text'].rstrip() + note
+for rid in list(C):
+    if rid.startswith('rs-'):
+        raw = json.dumps(C[rid], ensure_ascii=False)
+        if 'Banatski rejon / Banat' in raw or 'Банатски/Banat' in raw:
+            if rid == 'rs-banatski-banat':
+                C[rid]['wine'] = 'Severno-srednje banatski rejon / Severni-srednji Banat (formerly Banatski rejon / Banat)'
+            raw = json.dumps(C[rid], ensure_ascii=False)
+            raw = raw.replace('Banatski rejon / Banat (2.5)', 'Severno-srednje banatski rejon / Severni-srednji Banat (2.5; formerly Banatski rejon / Banat)')
+            raw = raw.replace('Banatski rejon / Banat', 'Severno-srednje banatski rejon / Severni-srednji Banat (formerly Banatski rejon / Banat)')
+            C[rid] = json.loads(raw)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
