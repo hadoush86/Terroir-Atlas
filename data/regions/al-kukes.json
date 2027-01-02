@@ -1,103 +1,103 @@
 {
- "id": "al-kukes",
- "name": {
-  "local": "Kukës"
- },
- "country": "AL",
- "parent": null,
- "children": [],
- "classification": {
-  "scheme": "As protected in the UK GI register",
-  "level": "PGI",
-  "eu_type": null,
-  "register_id": "UK kukes",
-  "status": "registered",
-  "year_created": {
-   "value": null,
-   "note": "The national creation date is not in the sources loaded so far."
+  "id": "al-kukes",
+  "name": {
+    "local": "Kukës"
   },
-  "governing_body": null,
-  "status_note": "UK registration 2021-05-06"
- },
- "identity_sources": [
-  {
-   "url": "https://www.gov.uk/protected-food-drink-names/kukes",
-   "title": "UK GI register: Kukës",
-   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
-   "accessed": "2026-12-11",
-   "tier": "official",
-   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  "country": "AL",
+  "parent": null,
+  "children": [],
+  "classification": {
+    "scheme": "As protected in the UK GI register",
+    "level": "PGI",
+    "eu_type": null,
+    "register_id": "UK kukes",
+    "status": "registered",
+    "year_created": {
+      "value": null,
+      "note": "The national creation date is not in the sources loaded so far."
+    },
+    "governing_body": null,
+    "status_note": "UK registration 2021-05-06"
+  },
+  "identity_sources": [
+    {
+      "url": "https://www.gov.uk/protected-food-drink-names/kukes",
+      "title": "UK GI register: Kukës",
+      "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+      "accessed": "2026-12-11",
+      "tier": "official",
+      "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+    }
+  ],
+  "completeness": {
+    "phase": "index",
+    "expert_reviewed": false,
+    "missing": [
+      "national register cross-check",
+      "hierarchy",
+      "boundary",
+      "all content groups"
+    ]
+  },
+  "gaps": {
+    "items": [
+      {
+        "what": "Grape varieties",
+        "why": "This name is listed here from the UK register of protected names, which records the name only, without grape rules."
+      }
+    ],
+    "checks": [],
+    "checked": "2026-12-15"
+  },
+  "location": {
+    "boundary_file": null,
+    "boundary_source_tier": "approx",
+    "approx": true,
+    "resolution": "approx",
+    "centroid": [
+      20.4219,
+      42.0769
+    ],
+    "bbox": [
+      20.3619,
+      42.0169,
+      20.4819,
+      42.1369
+    ],
+    "sources": [
+      {
+        "url": "https://www.geonames.org/782661",
+        "title": "Kukës (PPLA)",
+        "publisher": "GeoNames (CC BY 4.0)",
+        "accessed": "2027-01-02",
+        "tier": "secondary"
+      }
+    ],
+    "boundary_note": "Point at the GeoNames feature the area is named after (Kukës (PPLA)); position approximate, no defined boundary in the data."
+  },
+  "history": {
+    "text": "Kukës is protected as a wine Protected Geographical Indication (PGI) on the UK Protected Geographical Food and Drink Names register (DEFRA, registered 6 May 2021).",
+    "key_dates": [
+      {
+        "year": 2021,
+        "event": "Registered as a wine PGI (Kukës) on the UK GI register (DEFRA, 6 May 2021)"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.uk/protected-food-drink-names/kukes",
+        "title": "Protected geographical food and drink names: Kukës (Wines PGI, registered 6 May 2021)",
+        "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
+        "accessed": "2027-01-01",
+        "tier": "official"
+      },
+      {
+        "url": "https://www.gov.uk/protected-food-drink-names",
+        "title": "Protected geographical food and drink names register (Wines, Albania)",
+        "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
+        "accessed": "2027-01-01",
+        "tier": "official"
+      }
+    ]
   }
- ],
- "completeness": {
-  "phase": "index",
-  "expert_reviewed": false,
-  "missing": [
-   "national register cross-check",
-   "hierarchy",
-   "boundary",
-   "all content groups"
-  ]
- },
- "gaps": {
-  "items": [
-   {
-    "what": "Grape varieties",
-    "why": "This name is listed here from the UK register of protected names, which records the name only, without grape rules."
-   }
-  ],
-  "checks": [],
-  "checked": "2026-12-15"
- },
- "location": {
-  "boundary_file": null,
-  "boundary_source_tier": "approx",
-  "approx": true,
-  "resolution": "approx",
-  "centroid": [
-   20.36667,
-   42.2
-  ],
-  "bbox": [
-   20.11667,
-   41.95,
-   20.61667,
-   42.45
-  ],
-  "sources": [
-   {
-    "url": "https://www.geonames.org/865735",
-    "title": "Qarku i Kukësit (ADM1)",
-    "publisher": "GeoNames (CC BY 4.0)",
-    "accessed": "2026-12-16",
-    "tier": "secondary"
-   }
-  ],
-  "boundary_note": "Point at the GeoNames feature the area is named after (Qarku i Kukësit, ADM1); position approximate, no defined boundary in the data."
- },
- "history": {
-  "text": "Kukës is protected as a wine Protected Geographical Indication (PGI) on the UK Protected Geographical Food and Drink Names register (DEFRA, registered 6 May 2021).",
-  "key_dates": [
-   {
-    "year": 2021,
-    "event": "Registered as a wine PGI (Kukës) on the UK GI register (DEFRA, 6 May 2021)"
-   }
-  ],
-  "sources": [
-   {
-    "url": "https://www.gov.uk/protected-food-drink-names/kukes",
-    "title": "Protected geographical food and drink names: Kukës (Wines PGI, registered 6 May 2021)",
-    "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
-    "accessed": "2027-01-01",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.gov.uk/protected-food-drink-names",
-    "title": "Protected geographical food and drink names register (Wines, Albania)",
-    "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
-    "accessed": "2027-01-01",
-    "tier": "official"
-   }
-  ]
- }
 }
