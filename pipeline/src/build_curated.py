@@ -35691,6 +35691,11 @@ if __name__ == '__main__':
         for rid, patch in json.loads(d2_p.read_text('utf8')).items():
             if rid in C:
                 C[rid].update(patch)
+    d3_p = ROOT / 'pipeline/config/d3_curated.json'
+    if d3_p.exists():
+        for rid, patch in json.loads(d3_p.read_text('utf8')).items():
+            if rid in C:
+                C[rid].update(patch)
     # a guide whose food line says "Not available" gets no tag in the food filter: no source names a dish for it
     for c in C.values():
         if (c.get('food') or {}).get('na') and c.get('foods'):
