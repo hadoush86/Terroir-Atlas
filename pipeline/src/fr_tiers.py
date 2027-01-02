@@ -67,9 +67,22 @@ def main():
                      "complémentaire (DGC) of its AOC.")
 
         changed = False
-        if tier and (cl.get("national_tier") != tier or ((is_corton_aoc or is_corton_dgc) and cl.get("tier_note") != tnote)):
+        corton_src = {
+            "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Corton",
+            "title": "INAO product register: Corton & Corton-Charlemagne Grand Cru",
+            "publisher": INAO_PUB,
+            "accessed": ACCESSED,
+            "tier": "official",
+        }
+        if tier and (
+            cl.get("national_tier") != tier
+            or ((is_corton_aoc or is_corton_dgc) and cl.get("tier_note") != tnote)
+            or (is_corton_aoc and cl.get("national_tier_source") != corton_src)
+        ):
             cl["national_tier"] = tier
             cl["tier_note"] = tnote
+            if is_corton_aoc:
+                cl["national_tier_source"] = corton_src
             changed = True
         if tier in n:
             n[tier] += 1
