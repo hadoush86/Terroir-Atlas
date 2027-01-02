@@ -94,6 +94,7 @@
  },
  "grapes": {
   "permitted": [
+   "araignan",
    "bourboulenc",
    "brun-argente",
    "cinsaut",
@@ -112,12 +113,7 @@
    "syrah",
    "terret-noir"
   ],
-  "unresolved": [
-   {
-    "name": "Picardan",
-    "why": "ambiguous: [527, 1612]"
-   }
-  ],
+  "unresolved": [],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
@@ -130,6 +126,7 @@
    }
   ],
   "spec_names": {
+   "araignan": "Picardan",
    "bourboulenc": "Bourboulenc",
    "brun-argente": "Brun Argenté",
    "cinsaut": "Cinsaut",

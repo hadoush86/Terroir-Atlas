@@ -1,0 +1,76 @@
+{
+  "id": "roussanne-du-var",
+  "prime_name": "ROUSSANNE DU VAR",
+  "display_name": "Rousseli",
+  "vivc": 10259,
+  "wikidata": null,
+  "berry_colour": "rose",
+  "utilization": "WINE GRAPE",
+  "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+  "species_class": "vinifera",
+  "piwi": false,
+  "synonyms": [
+    {
+      "name": "ROUSSELI",
+      "source": "vivc",
+      "search": true,
+      "curated_note": "VIVC / French catalogue name"
+    },
+    {
+      "name": "ROUSSANNE DU VAR",
+      "source": "vivc",
+      "search": true,
+      "curated_note": "VIVC / French catalogue name"
+    }
+  ],
+  "origin": {
+    "country": "FRANCE",
+    "parents": [
+      "OULIVEN",
+      "HEUNISCH WEISS"
+    ],
+    "pedigree_confirmed_by_markers": true,
+    "breeder": null,
+    "year_crossed": null,
+    "sources": [
+      {
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=10259",
+        "title": "VIVC passport 10259 — ROUSSANNE DU VAR",
+        "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+        "accessed": "2027-01-02",
+        "tier": "scholarly"
+      }
+    ]
+  },
+  "identity_sources": [
+    {
+      "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=10259",
+      "title": "VIVC passport 10259 — ROUSSANNE DU VAR",
+      "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+      "accessed": "2027-01-02",
+      "tier": "scholarly"
+    }
+  ],
+  "regions": [
+    "fr-cotes-de-provence",
+    "fr-pays-des-bouches-du-rhone"
+  ],
+  "inclusion": {
+    "reasons": [
+      "named_in_appellation"
+    ]
+  },
+  "completeness": {
+    "phase": "index",
+    "expert_reviewed": false,
+    "missing": [
+      "commercial-use filter (VIVC area table / national catalogues)",
+      "synonym curation",
+      "viticulture",
+      "wine",
+      "regions",
+      "area_by_country",
+      "sommelier"
+    ]
+  }
+}

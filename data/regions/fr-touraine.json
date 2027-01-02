@@ -83,25 +83,34 @@
  },
  "grapes": {
   "permitted": [
+   "arbois-blanc",
    "cabernet-franc",
    "cabernet-sauvignon",
    "chardonnay-blanc",
    "chenin-blanc",
    "cot",
+   "floreal",
    "gamay-noir",
    "grolleau-gris",
    "grolleau-noir",
+   "meslier-saint-francois",
    "pineau-d-aunis",
    "pinot-gris",
    "pinot-meunier",
    "pinot-noir",
    "sauvignon-blanc",
-   "sauvignon-gris",
-   "arbois-blanc"
+   "sauvignon-gris"
   ],
   "unresolved": [],
   "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
   "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ce906fdf-2e1a-44e0-9165-4eeec5a3162b/telechargement",
+    "title": "Cahier des charges AOC Touraine (arrêté 27 October 2026, BO Agri 5 November 2026)",
+    "publisher": "Ministère de l’Agriculture — Bulletin officiel (BO Agri)",
+    "accessed": "2027-01-02",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -112,21 +121,23 @@
    }
   ],
   "spec_names": {
+   "arbois-blanc": "Orbois B (VIFA)",
    "cabernet-franc": "Cabernet Franc",
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "chardonnay-blanc": "Chardonnay",
-   "chenin-blanc": "Chenin",
+   "chenin-blanc": "Chenin B (VIFA)",
    "cot": "Cot",
+   "floreal": "Floréal B (VIFA)",
    "gamay-noir": "Gamay",
    "grolleau-gris": "Grolleau Gris",
-   "grolleau-noir": "Grolleau",
-   "pinot-meunier": "Meunier",
-   "pineau-d-aunis": "Pineau D'Aunis",
+   "grolleau-noir": "Grolleau N (VIFA)",
+   "meslier-saint-francois": "Meslier Saint-François B (VIFA)",
+   "pineau-d-aunis": "Pineau d’Aunis N (VIFA)",
    "pinot-gris": "Pinot Gris",
+   "pinot-meunier": "Meunier",
    "pinot-noir": "Pinot Noir",
    "sauvignon-blanc": "Sauvignon",
-   "sauvignon-gris": "Sauvignon Gris",
-   "arbois-blanc": "Orbois"
+   "sauvignon-gris": "Sauvignon Gris"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "roles": [
@@ -143,6 +154,22 @@
      {
       "name": "Sauvignon gris",
       "id": "sauvignon-gris"
+     }
+    ],
+    "VIFA": [
+     {
+      "name": "Floréal"
+     },
+     {
+      "name": "Meslier Saint-François"
+     },
+     {
+      "name": "Orbois",
+      "id": "arbois-blanc"
+     },
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
      }
     ]
    },
@@ -171,6 +198,16 @@
      {
       "name": "Pinot noir",
       "id": "pinot-noir"
+     }
+    ],
+    "VIFA": [
+     {
+      "name": "Pineau d'Aunis",
+      "id": "pineau-d-aunis"
+     },
+     {
+      "name": "Grolleau",
+      "id": "grolleau-noir"
      }
     ]
    },
@@ -209,6 +246,16 @@
      {
       "name": "Gamay",
       "id": "gamay-noir"
+     }
+    ],
+    "VIFA": [
+     {
+      "name": "Pineau d'Aunis",
+      "id": "pineau-d-aunis"
+     },
+     {
+      "name": "Grolleau",
+      "id": "grolleau-noir"
      }
     ]
    },
@@ -304,6 +351,18 @@
       "name": "Chenin",
       "id": "chenin-blanc"
      }
+    ],
+    "VIFA": [
+     {
+      "name": "Floréal"
+     },
+     {
+      "name": "Meslier Saint-François"
+     },
+     {
+      "name": "Orbois",
+      "id": "arbois-blanc"
+     }
     ]
    },
    {
@@ -326,6 +385,16 @@
       "name": "Gamay",
       "id": "gamay-noir"
      }
+    ],
+    "VIFA": [
+     {
+      "name": "Pineau d'Aunis",
+      "id": "pineau-d-aunis"
+     },
+     {
+      "name": "Grolleau",
+      "id": "grolleau-noir"
+     }
     ]
    },
    {
@@ -335,6 +404,18 @@
      {
       "name": "Chenin",
       "id": "chenin-blanc"
+     }
+    ],
+    "VIFA": [
+     {
+      "name": "Floréal"
+     },
+     {
+      "name": "Meslier Saint-François"
+     },
+     {
+      "name": "Orbois",
+      "id": "arbois-blanc"
      }
     ]
    },
@@ -374,6 +455,22 @@
       "name": "Sauvignon",
       "id": "sauvignon-blanc"
      }
+    ],
+    "VIFA": [
+     {
+      "name": "Floréal"
+     },
+     {
+      "name": "Meslier Saint-François"
+     },
+     {
+      "name": "Orbois",
+      "id": "arbois-blanc"
+     },
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     }
     ]
    },
    {
@@ -393,6 +490,16 @@
      {
       "name": "Gamay",
       "id": "gamay-noir"
+     }
+    ],
+    "VIFA": [
+     {
+      "name": "Pineau d'Aunis",
+      "id": "pineau-d-aunis"
+     },
+     {
+      "name": "Grolleau",
+      "id": "grolleau-noir"
      }
     ]
    },
@@ -414,6 +521,18 @@
       "name": "Chardonnay",
       "id": "chardonnay-blanc"
      }
+    ],
+    "VIFA": [
+     {
+      "name": "Floréal"
+     },
+     {
+      "name": "Meslier Saint-François"
+     },
+     {
+      "name": "Orbois",
+      "id": "arbois-blanc"
+     }
     ]
    },
    {
@@ -433,6 +552,16 @@
      {
       "name": "Cabernet franc",
       "id": "cabernet-franc"
+     }
+    ],
+    "VIFA": [
+     {
+      "name": "Pineau d'Aunis",
+      "id": "pineau-d-aunis"
+     },
+     {
+      "name": "Grolleau",
+      "id": "grolleau-noir"
      }
     ]
    },
@@ -463,6 +592,22 @@
      {
       "name": "Sauvignon",
       "id": "sauvignon-blanc"
+     }
+    ],
+    "VIFA": [
+     {
+      "name": "Floréal"
+     },
+     {
+      "name": "Meslier Saint-François"
+     },
+     {
+      "name": "Orbois",
+      "id": "arbois-blanc"
+     },
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
      }
     ]
    }
