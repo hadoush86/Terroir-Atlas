@@ -82,7 +82,7 @@ for rid, village_id, village, local_name, communes in RED_VILLAGES:
         'wine': f'Mâcon {village} (Red-Only Parcel Layer)',
         'colour': 'Red',
         'tmode': 'red',
-        'grape': 'Gamay, Pinot Noir',
+        'grape': 'Gamay',
         'taste': (
             f'No separate tasting profile is stated for the red-only parcel subset of Mâcon {village} in the '
             'checked 7 August 2026 AOC Mâcon cahier des charges; see parent AOC Mâcon for the general red-wine profile.'
@@ -97,9 +97,9 @@ for rid, village_id, village, local_name, communes in RED_VILLAGES:
             'density 5,000 vines/ha, and irrigation prohibited.'
         ),
         'grapes': (
-            'Still red wine rules under the 7 August 2026 AOC Mâcon cahier des charges (cahier V): Gamay N and '
-            'Pinot Noir N are permitted, with no statutory minimum or maximum blend proportion set between the two '
-            'varieties in the general encépagement rules.'
+            'Still red DGC wine rules under the 7 August 2026 AOC Mâcon cahier des charges (cahier V.1°): '
+            'Gamay N exclusively (Pinot Noir N is permitted only for regional AOC Mâcon red and rosé, not for '
+            'named village DGC red wines).'
         ),
         'levels': (
             f'Red-only parcel layer of village DGC Mâcon {village} within AOC Mâcon (PDO-FR-A0649; not a premier cru '
@@ -259,7 +259,7 @@ FR_MACON.append({
         'BO Agri 20 August 2026).'
     ),
     'area': (
-        'Collective delimited area spanning 80 communes of Saône-et-Loire (out of 91 communes in AOC Mâcon) across '
+        'Collective delimited area spanning 80 communes of Saône-et-Loire (out of 88 communes in AOC Mâcon) across '
         'the limestone and marl hills of the Mâconnais in southern Burgundy.'
     ),
     'year': 1937,
@@ -282,7 +282,7 @@ FR_MACON.append({
     ],
     'srcs': SRCS_MAC,
     'try': [
-        {'id': 'fr-macon', 'why': 'Parent regional AOC Mâcon (white, red and rosé across 91 communes)'},
+        {'id': 'fr-macon', 'why': 'Parent regional AOC Mâcon (white, red and rosé across 88 communes)'},
         {'id': 'fr-macon-villages-blanc', 'why': 'INAO colour-tagged white-only parcel layer for Mâcon Villages'},
         {'id': 'fr-macon-lugny', 'why': 'One of the 27 named village DGCs within AOC Mâcon'},
     ],
@@ -329,7 +329,7 @@ FR_MACON.append({
         '7 August 2026 (JORF 13 August 2026; BO Agri 20 August 2026).'
     ),
     'area': (
-        'Collective white-wine delimited parcel area spanning 80 communes of Saône-et-Loire (out of 91 communes '
+        'Collective white-wine delimited parcel area spanning 80 communes of Saône-et-Loire (out of 88 communes '
         'in AOC Mâcon) across the Mâconnais hills in southern Burgundy.'
     ),
     'year': 1937,

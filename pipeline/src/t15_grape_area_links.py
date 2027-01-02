@@ -55,9 +55,6 @@ fr-cotes-du-roussillon-villages-caramany: monastrell
 fr-cotes-du-roussillon-villages-les-aspres: garnacha-peluda
 fr-cotes-du-roussillon-villages-lesquerde: monastrell
 fr-entre-deux-mers-haut-benauge: mauzac-blanc merlot-blanc
-fr-ladoix-premier-cru-en-naget: pinot-noir
-fr-ladoix-premier-cru-le-rognet-et-corton: pinot-noir
-fr-ladoix-premier-cru-les-grechons-et-foutrieres: pinot-noir
 fr-languedoc-cabrieres: agiorgitiko aspiran-blanc aspiran-gris aspiran-noir assyrtiko calabrese carignan-blanc carignan-gris clairette-rose counoise garnacha-peluda garnacha-roja marselan muscat-a-petits-grains-blancs piquepoul-blanc piquepoul-gris piquepoul-noir terret-gris terret-noir tourbat viura
 fr-languedoc-la-mejanelle: agiorgitiko aspiran-blanc aspiran-gris aspiran-noir assyrtiko bourboulenc calabrese carignan-blanc carignan-gris clairette-blanche clairette-rose counoise garnacha-blanca garnacha-peluda garnacha-roja marsanne marselan muscat-a-petits-grains-blancs piquepoul-blanc piquepoul-gris piquepoul-noir roussanne terret-blanc terret-gris terret-noir tourbat vermentino viognier viura
 fr-languedoc-quatourze: agiorgitiko aspiran-blanc aspiran-gris aspiran-noir assyrtiko bourboulenc calabrese carignan-blanc carignan-gris clairette-blanche clairette-rose counoise garnacha-blanca garnacha-roja graciano marsanne marselan muscat-a-petits-grains-blancs piquepoul-blanc piquepoul-gris piquepoul-noir roussanne terret-blanc terret-gris terret-noir tourbat vermentino viognier viura
@@ -65,9 +62,6 @@ fr-languedoc-saint-christol: agiorgitiko aspiran-blanc aspiran-gris aspiran-noir
 fr-languedoc-saint-drezery: agiorgitiko aspiran-blanc aspiran-gris aspiran-noir assyrtiko bourboulenc calabrese carignan-blanc carignan-gris clairette-blanche clairette-rose counoise garnacha-blanca garnacha-peluda garnacha-roja graciano marsanne marselan muscat-a-petits-grains-blancs piquepoul-blanc piquepoul-gris piquepoul-noir roussanne terret-blanc terret-gris terret-noir tourbat vermentino viognier viura
 fr-languedoc-saint-georges-d-orques: agiorgitiko aspiran-blanc aspiran-gris aspiran-noir assyrtiko bourboulenc calabrese carignan-blanc carignan-gris clairette-blanche clairette-rose counoise garnacha-blanca garnacha-peluda garnacha-roja graciano marsanne marselan muscat-a-petits-grains-blancs piquepoul-blanc piquepoul-gris piquepoul-noir roussanne terret-blanc terret-gris terret-noir tourbat vermentino viognier viura
 fr-languedoc-saint-saturnin: agiorgitiko aspiran-blanc aspiran-gris aspiran-noir assyrtiko bourboulenc calabrese carignan-gris clairette-rose counoise graciano marselan muscat-a-petits-grains-blancs piquepoul-blanc piquepoul-gris piquepoul-noir terret-blanc terret-gris terret-noir tourbat viognier viura
-fr-pernand-vergelesses-premier-cru-clos-berthet: pinot-noir
-fr-pernand-vergelesses-premier-cru-sous-fretille: pinot-noir
-fr-pernand-vergelesses-premier-cru-village-de-pernand: pinot-noir
 fr-saint-chinian-berlou: carignan-blanc cinsaut clairette-blanche garnacha-blanca garnacha-peluda marsanne roussanne vermentino viognier
 fr-saint-chinian-roquebrun: carignan-blanc cinsaut clairette-blanche garnacha-blanca garnacha-peluda marsanne roussanne vermentino viognier
 fr-touraine-amboise: arbois-blanc cabernet-franc cabernet-sauvignon chardonnay-blanc grolleau-gris grolleau-noir pineau-d-aunis pinot-gris pinot-meunier pinot-noir sauvignon-blanc sauvignon-gris

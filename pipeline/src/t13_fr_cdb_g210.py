@@ -109,7 +109,7 @@ FR_CDB = [
             'appellation has no premier cru climats. Minimum grape sugar is 180 g/L must and minimum natural '
             'alcohol is 10.5% vol. (maximum 13.5% total after enrichment), fermentable sugars max 2 g/L, malic '
             'acid max 0.4 g/L at packaging, base yield 50 hl/ha (ceiling 58 hl/ha), minimum 9,000 vines/ha, '
-            'irrigation and wood chips prohibited, and minimum ageing until 15 March of the year following harvest.'
+            'irrigation and wood chips prohibited, and minimum ageing until 15 June of the year following harvest (consumer release from 30 June, cahier IX.1h/IX.5b).'
         ),
         'grapes': (
             'Principal variety: Pinot Noir N. Accessory varieties: Chardonnay B, Pinot Blanc B, and Pinot Gris G, '
@@ -185,8 +185,8 @@ FR_CDB = [
         ),
         'area': (
             'Delimited red-wine parcel area at the northern entrance to the Côte de Beaune in Côte-d’Or, '
-            'Burgundy, centred on Ladoix-Serrigny (with the 2026 cahier geographical area also including '
-            'Magny-lès-Villers and Aloxe-Corton).'
+            'Burgundy, in the commune of Ladoix-Serrigny (cahier IV.1°; Aloxe-Corton and neighbouring communes '
+            'are in the IV.3° immediate proximity area for vinification/ageing, not the IV.1° harvest area).'
         ),
         'year': 1937,
         'year_note': 'AOC Ladoix initially recognised 31 July 1937; amended cahier des charges homologated by arrêté of 2 September 2026 (JORF 5 September 2026).',

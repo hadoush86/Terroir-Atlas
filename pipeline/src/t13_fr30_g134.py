@@ -65,7 +65,7 @@ def apply_climat(rid, climat, local_name, role_note):
     d = load(p)
     srcs = [CDC_CHB, ARR_CHB_2025, EURL_CHB_AM02]
     d['classification']['year_created'] = {
-        'value': 1938,
+        'value': 1978,
         'note': (
             'AOC Chablis initially recognised by decree of 13 January 1938; premier cru parcel area approved '
             '31 January 1978 (cahier IV.2). Current cahier homologated by arrêté of 10 September 2025 '

@@ -50,9 +50,11 @@ FR_FINAL = [
         'tmode': 'white',
         'grape': 'Chardonnay',
         'taste': (
-            'No separate tasting profile is stated for the collective climat tier in the checked INAO cahier des '
-            'charges; see parent AOC Pouilly-Fuissé for the dry Mâconnais Chardonnay profile.'
+            'Per the checked AOC Pouilly-Fuissé cahier des charges (X.2, eAmbrosia att. 5689): pale gold dry '
+            'white Chardonnay with floral, citrus, and white-fruit notes evolving toward mineral and toasted '
+            'nuances with age.'
         ),
+        'age': 'Per the AOC Pouilly-Fuissé cahier des charges (X.2, att. 5689): wines can keep up to 20 years and more.',
         'style': (
             'Collective climat-naming layer of AOC Pouilly-Fuissé — not a single vineyard, and distinct from '
             'Pouilly-Fuissé’s 22 classified premier cru climats. Under the AOC Pouilly-Fuissé cahier des charges '
@@ -136,13 +138,18 @@ FR_FINAL = [
             'Collective climat-naming layer of AOC Viré-Clessé — not a single vineyard. Under the AOC Viré-Clessé '
             'cahier des charges (PDO-FR-A0661, updated by arrêté of 27 July 2026, BO Agri 13 August 2026), wines '
             'from delimited climat parcels may append the climat name to Viré-Clessé. Dry or demi-sec still white '
-            'wines only (including local botrytised levrouté styles); minimum natural alcohol 11.5% vol. (maximum '
-            '13.5% total after enrichment), dry finished sugar ≤3 g/L (or ≤4 g/L if total acidity ≥4.13 g/L '
-            'tartaric acid), with a tighter yield limit for climat-labelled wines than plain Viré-Clessé.'
+            'wines only (including local botrytised levrouté styles); for climat-labelled wines, minimum grape '
+            'sugar is 195 g/L must and minimum natural alcohol is 12.0% vol. (vs 187 g/L and 11.5% for plain '
+            'Viré-Clessé; maximum 13.5% total after enrichment; levrouté 246 g/L and 15.0% vol.), dry finished '
+            'sugar ≤3 g/L (or ≤4 g/L if total acidity ≥4.13 g/L tartaric acid), with a tighter yield limit for '
+            'climat-labelled wines than plain Viré-Clessé.'
         ),
         'grapes': (
-            'Still white wine only under the AOC Viré-Clessé cahier des charges: Chardonnay B.'
+            'Still white wine only under the 27 July 2026 AOC Viré-Clessé cahier des charges (V.1°): '
+            'Chardonnay B principal; Aligoté B, Pinot Blanc B, and Pinot Gris G accessory (≤10%), plus '
+            'Melon B and Sacy B permitted as VIFA under INAO convention (≤5% vineyard, ≤10% blend).'
         ),
+        'age': 'Per the 27 July 2026 AOC Viré-Clessé cahier des charges (X.2): wines keep up to 10 years and more.',
         'levels': (
             'Collective climat tier within village AOC Viré-Clessé (PDO-FR-A0661, recognised 1999 from the former '
             'Mâcon-Viré and Mâcon-Clessé village denominations; current cahier homologated by arrêté of 27 July '
@@ -174,9 +181,9 @@ FR_FINAL = [
                 'Institut national de l’origine et de la qualité (INAO)',
             ),
             _s(
-                'https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5696',
-                'Cahier des charges de l’AOC Viré-Clessé (PDO-FR-A0661, eAmbrosia attachment 5696)',
-                'INAO / Ministère de l’Agriculture, via European Commission eAmbrosia',
+                'https://info.agriculture.gouv.fr/boagri/document_administratif-2b209636-0166-45c9-b5cc-a1e577a8f252/telechargement',
+                'Cahier des charges de l’AOC Viré-Clessé (arrêté du 27 juillet 2026, JORF 30 juillet 2026, BO Agri 13 août 2026)',
+                'Ministère de l’agriculture, Bulletin officiel (INAO cahier des charges)',
             ),
         ],
         'try': [
@@ -206,17 +213,19 @@ FR_FINAL = [
         'tmode': 'mix',
         'grape': 'Gamay, Chardonnay',
         'taste': (
-            'No separate tasting profile is stated for Beaujolais Villages in the checked INAO cahier des charges; '
-            'see parent AOC Beaujolais for the fruit-forward Gamay and crisp Chardonnay profile.'
+            'Per the 2 September 2022 AOC Beaujolais cahier des charges (X.2): deeper colour than regional '
+            'Beaujolais, clean aromatic nose, and a powerful, structured, harmonious palate.'
         ),
+        'age': 'Per the 2 September 2022 AOC Beaujolais cahier des charges (X.2): Beaujolais Villages wines can keep for several years.',
         'style': (
             'Collective « Villages » tier within AOC Beaujolais covering 38 northern communes — not a single '
-            'village or single vineyard. Still dry red, rosé, and white wines (including primeur/nouveau) under '
-            'the AOC Beaujolais cahier des charges (arrêté of 2 September 2022, BO MASA 15 September 2022): '
-            'stricter ripeness and yield limits than generic Beaujolais — red and rosé minimum grape sugar '
-            '180 g/L must, minimum natural alcohol 10.5% vol., base yield 58 hl/ha; white base yield 66 hl/ha '
-            '(ceiling 73 hl/ha); finished fermentable sugar ≤3 g/L (or ≤4 g/L for whites with total acidity '
-            '≥2.7 g/L H₂SO₄); irrigation prohibited.'
+            'village or single vineyard. Still dry red, rosé, and white wines under the AOC Beaujolais cahier '
+            'des charges (arrêté of 2 September 2022, BO MASA 15 September 2022; primeur/nouveau applies to red '
+            'and rosé only, not white, per cahier III.3°): stricter ripeness and yield limits than generic '
+            'Beaujolais — red minimum grape sugar 180 g/L must (10.5% vol.), rosé 170 g/L (10.5% vol.), white '
+            '178 g/L (11.0% vol.); red/rosé base yield 58 hl/ha; white base yield 66 hl/ha (ceiling 73 hl/ha); '
+            'finished fermentable sugar ≤3 g/L (or ≤4 g/L for whites with total acidity ≥2.7 g/L H₂SO₄); '
+            'irrigation prohibited.'
         ),
         'grapes': (
             'Parent AOC Beaujolais rules (cahier V): red and rosé led by Gamay N principal (with accessory '
@@ -431,61 +440,61 @@ FR_FINAL = [
         'parent_name': 'Marsannay',
         'wine': 'Marsannay (rosé) (Rosé Parcel Layer)',
         'colour': 'Rosé',
-        'tmode': 'white',
+        'tmode': 'rose',
         'grape': 'Pinot Noir, Pinot Gris',
         'taste': (
-            'No separate rosé tasting profile is stated in the checked INAO cahier des charges; see parent AOC '
-            'Marsannay for the northern Côte de Nuits profile.'
+            'Per the AOC Marsannay cahier des charges (arrêté of 26 November 2019, X.2): tender and fruity '
+            'dry rosé showing peach and red-fruit aromas balanced by crisp liveliness.'
         ),
         'style': (
             'INAO rosé-wine parcel delimitation layer of village AOC Marsannay — not a single vineyard (Marsannay '
             'is the only Burgundy village AOC permitted to produce red, white, and rosé wines under one communal '
-            'name, and has a slightly broader delimited parcel area for rosé than for red and white). Under the '
-            'cahier des charges (Décret n° 2011-1348 of 24 October 2011, PDO-FR-A0175): still dry rosé only, '
-            'minimum grape sugar 180 g/L must, minimum natural alcohol 10.5% vol. (maximum 13.0% total after '
-            'enrichment), base yield 60 hl/ha (ceiling 65 hl/ha), minimum planting density 9,000 vines/ha, and '
-            'irrigation prohibited.'
+            'name, with a broader delimited rosé parcel area of ~363 ha across the three communes). Under the '
+            'cahier des charges (Décret n° 2011-1348 as amended by arrêté of 26 November 2019, JORF 4 December '
+            '2019, BO Agri 28 May 2020, PDO-FR-A0175): still dry rosé only, minimum grape sugar 180 g/L must, '
+            'minimum natural alcohol 10.5% vol. (maximum 13.0% total after enrichment), base yield 60 hl/ha '
+            '(ceiling 65 hl/ha), minimum planting density 9,000 vines/ha, and irrigation prohibited.'
         ),
         'grapes': (
-            'Rosé-wine rules under the AOC Marsannay cahier des charges (Décret n° 2011-1348, cahier V): principal '
-            'varieties Pinot Noir N and Pinot Gris G; accessory varieties Chardonnay B and Pinot Blanc B (≤15% '
-            'in the blend).'
+            'Rosé-wine rules under the AOC Marsannay cahier des charges (arrêté of 26 November 2019, cahier V): '
+            'principal varieties Pinot Noir N and Pinot Gris G; accessory varieties Chardonnay B and Pinot Blanc B '
+            '(≤15% in the blend).'
         ),
         'levels': (
             'Rosé-wine parcel layer within village AOC Marsannay (PDO-FR-A0175, recognised 1987; cahier '
-            'homologated by Décret n° 2011-1348 of 24 October 2011, JORF 26 October 2011). Distinct parcel '
-            'delimitation from Marsannay (rouge et blanc); AOC Marsannay has no classified premier cru climats '
-            'in its current cahier.'
+            'amended by arrêté of 26 November 2019, JORF 4 December 2019, BO Agri 28 May 2020). Distinct parcel '
+            'delimitation (~362.99 ha) from Marsannay (rouge et blanc); AOC Marsannay has no classified premier '
+            'cru climats in its current cahier.'
         ),
         'area': (
-            'INAO rosé-wine delimited parcel area across the three communes of Chenôve, Couchey, and '
+            'INAO rosé-wine delimited parcel area (~362.99 ha) across the three communes of Chenôve, Couchey, and '
             'Marsannay-la-Côte in Côte-d’Or (northernmost village AOC of the Côte de Nuits, Burgundy).'
         ),
         'year': 1987,
         'year_note': (
-            'AOC Marsannay recognised in 1987; cahier des charges homologated by Décret n° 2011-1348 of '
-            '24 October 2011 (JORF 26 October 2011, PDO-FR-A0175).'
+            'AOC Marsannay recognised in 1987; cahier des charges amended by arrêté of 26 November 2019 '
+            '(JORF 4 December 2019, BO Agri 28 May 2020, PDO-FR-A0175).'
         ),
         'hist': (
-            'Marsannay (rosé) is INAO’s rosé-wine parcel delimitation layer within village AOC Marsannay across '
-            'Chenôve, Couchey, and Marsannay-la-Côte (Côte-d’Or, Côte de Nuits, Burgundy). Recognised in 1987 '
-            'and governed by Décret n° 2011-1348 of 24 October 2011, Marsannay is uniquely authorised among '
-            'Burgundy village AOCs to produce rosé alongside red and white wines.'
+            'Marsannay (rosé) is INAO’s rosé-wine parcel delimitation layer (~362.99 ha) within village AOC '
+            'Marsannay across Chenôve, Couchey, and Marsannay-la-Côte (Côte-d’Or, Côte de Nuits, Burgundy). '
+            'Recognised in 1987 and governed by the cahier des charges amended by arrêté of 26 November 2019, '
+            'Marsannay is uniquely authorised among Burgundy village AOCs to produce rosé alongside red and white wines.'
         ),
         'dates': [
             {'year': 1987, 'event': 'AOC Marsannay recognised (1987)'},
-            {'year': 2011, 'event': 'Cahier des charges homologated by Décret n° 2011-1348 (24 October 2011)'},
+            {'year': 2019, 'event': 'Amended cahier des charges homologated by arrêté of 26 November 2019 (JORF 4 December 2019)'},
         ],
         'srcs': [
             _s(
-                'https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2695',
-                'Cahier des charges de l’AOC Marsannay (décret n° 2011-1348 du 24 octobre 2011, PDO-FR-A0175, eAmbrosia attachment 2695)',
-                'INAO / Ministère de l’Agriculture, via European Commission eAmbrosia',
+                'https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000039447039',
+                'Arrêté du 26 novembre 2019 homologuant le cahier des charges de l’AOC Marsannay (JORF 4 décembre 2019)',
+                'Légifrance, République française',
             ),
             _s(
-                'https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/',
-                'eAmbrosia PDO-FR-A0175 — Marsannay',
-                'European Commission, DG AGRI (eAmbrosia)',
+                'https://www.cavb.fr/wp-content/uploads/2021/11/CDC-Marsannay-26-11-2019.pdf',
+                'Cahier des charges de l’AOC Marsannay (homologué par arrêté du 26 novembre 2019, BO Agri 28 mai 2020)',
+                'INAO / CAVB (Confédération des Appellations et des Vignerons de Bourgogne)',
             ),
         ],
         'try': [
@@ -511,27 +520,28 @@ FR_FINAL = [
         'tmode': 'mix',
         'grape': 'Pinot Noir, Chardonnay',
         'taste': (
-            'No separate tasting profile is stated for this parcel layer in the checked INAO cahier des charges; '
-            'see parent AOC Marsannay for the northern Côte de Nuits profile.'
+            'Per the AOC Marsannay cahier des charges (arrêté of 26 November 2019, X.2): reds are deeply '
+            'coloured with firm yet supple tannins and dark-berry, prune, and musk notes (more elegant and '
+            'fleshy on gravelly soils); whites are full and rounded with fruity, exotic, and minty notes.'
         ),
         'style': (
             'INAO red-and-white parcel delimitation layer of village AOC Marsannay — not a single vineyard. '
-            'Under the cahier des charges (Décret n° 2011-1348 of 24 October 2011, PDO-FR-A0175): still dry red '
-            'and white wines — reds minimum grape sugar 180 g/L must, minimum natural alcohol 10.5% vol., base '
-            'yield 50 hl/ha (ceiling 58 hl/ha), malic acid ≤0.4 g/L at bottling; whites minimum grape sugar '
-            '178 g/L must, minimum natural alcohol 11.0% vol., base yield 57 hl/ha (ceiling 64 hl/ha); maximum '
-            '13.5% total alcohol after enrichment for both colours; minimum planting density 9,000 vines/ha and '
-            'irrigation prohibited.'
+            'Under the cahier des charges (Décret n° 2011-1348 as amended by arrêté of 26 November 2019, JORF '
+            '4 December 2019, BO Agri 28 May 2020, PDO-FR-A0175): still dry red and white wines — reds minimum '
+            'grape sugar 180 g/L must, minimum natural alcohol 10.5% vol., base yield 50 hl/ha (ceiling 58 hl/ha), '
+            'malic acid ≤0.4 g/L at bottling; whites minimum grape sugar 178 g/L must, minimum natural alcohol '
+            '11.0% vol., base yield 57 hl/ha (ceiling 64 hl/ha); maximum 13.5% total alcohol after enrichment for '
+            'both colours; minimum planting density 9,000 vines/ha and irrigation prohibited.'
         ),
         'grapes': (
-            'Red and white rules under the AOC Marsannay cahier des charges (Décret n° 2011-1348, cahier V): '
+            'Red and white rules under the AOC Marsannay cahier des charges (arrêté of 26 November 2019, cahier V): '
             'reds — Pinot Noir N principal, with Chardonnay B, Pinot Blanc B, and Pinot Gris G accessory (≤15% '
             'in blend); whites — Chardonnay B and Pinot Blanc B principal, with Pinot Gris G accessory (≤30% in '
             'blend).'
         ),
         'levels': (
             'Red-and-white parcel layer within village AOC Marsannay (PDO-FR-A0175, recognised 1987; cahier '
-            'homologated by Décret n° 2011-1348 of 24 October 2011, JORF 26 October 2011). Distinct parcel '
+            'amended by arrêté of 26 November 2019, JORF 4 December 2019, BO Agri 28 May 2020). Distinct parcel '
             'delimitation from Marsannay (rosé); AOC Marsannay has no classified premier cru climats in its '
             'current cahier.'
         ),
@@ -541,28 +551,28 @@ FR_FINAL = [
         ),
         'year': 1987,
         'year_note': (
-            'AOC Marsannay recognised in 1987; cahier des charges homologated by Décret n° 2011-1348 of '
-            '24 October 2011 (JORF 26 October 2011, PDO-FR-A0175).'
+            'AOC Marsannay recognised in 1987; cahier des charges amended by arrêté of 26 November 2019 '
+            '(JORF 4 December 2019, BO Agri 28 May 2020, PDO-FR-A0175).'
         ),
         'hist': (
             'Marsannay (rouge et blanc) is INAO’s red-and-white parcel delimitation layer within village AOC '
             'Marsannay across Chenôve, Couchey, and Marsannay-la-Côte (Côte-d’Or, Côte de Nuits, Burgundy). '
-            'Recognised in 1987, it is governed by Décret n° 2011-1348 of 24 October 2011.'
+            'Recognised in 1987, it is governed by the cahier des charges amended by arrêté of 26 November 2019.'
         ),
         'dates': [
             {'year': 1987, 'event': 'AOC Marsannay recognised (1987)'},
-            {'year': 2011, 'event': 'Cahier des charges homologated by Décret n° 2011-1348 (24 October 2011)'},
+            {'year': 2019, 'event': 'Amended cahier des charges homologated by arrêté of 26 November 2019 (JORF 4 December 2019)'},
         ],
         'srcs': [
             _s(
-                'https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2695',
-                'Cahier des charges de l’AOC Marsannay (décret n° 2011-1348 du 24 octobre 2011, PDO-FR-A0175, eAmbrosia attachment 2695)',
-                'INAO / Ministère de l’Agriculture, via European Commission eAmbrosia',
+                'https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000039447039',
+                'Arrêté du 26 novembre 2019 homologuant le cahier des charges de l’AOC Marsannay (JORF 4 décembre 2019)',
+                'Légifrance, République française',
             ),
             _s(
-                'https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/',
-                'eAmbrosia PDO-FR-A0175 — Marsannay',
-                'European Commission, DG AGRI (eAmbrosia)',
+                'https://www.cavb.fr/wp-content/uploads/2021/11/CDC-Marsannay-26-11-2019.pdf',
+                'Cahier des charges de l’AOC Marsannay (homologué par arrêté du 26 novembre 2019, BO Agri 28 mai 2020)',
+                'INAO / CAVB (Confédération des Appellations et des Vignerons de Bourgogne)',
             ),
         ],
         'try': [

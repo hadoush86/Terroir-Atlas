@@ -99,7 +99,7 @@ def make_region(rid, climat, local_name, role_note):
             'register_id': f'INAO Chablis premier cru {climat}',
             'status': 'national_only',
             'year_created': {
-                'value': 1938,
+                'value': 1978,
                 'note': (
                     'AOC Chablis initially recognised by decree of 13 January 1938; premier cru parcel area approved '
                     '31 January 1978 (cahier IV.2). Current cahier homologated by arrêté of 10 September 2025 '
