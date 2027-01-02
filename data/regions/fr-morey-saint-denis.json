@@ -163,10 +163,27 @@
       "id": "pinot-gris"
      }
     ]
+   },
+   {
+    "wine": "blancs",
+    "wine_en": "white wines (Aligoté B restricted to climat « Monts Luisants », cahier V.1b)",
+    "principal": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Pinot blanc",
+      "id": "pinot-blanc"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Aligoté (Monts Luisants climat only)",
+      "id": "aligote"
+     }
+    ]
    }
-  ],
-  "roles_not_in_version": [
-   "aligote"
   ],
   "roles_version": "6 décembre 2011",
   "proportion_rules": {

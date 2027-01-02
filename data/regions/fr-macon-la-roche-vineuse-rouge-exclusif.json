@@ -65,12 +65,10 @@
  },
  "grapes": {
   "permitted": [
-   "chardonnay-blanc",
-   "gamay-noir",
-   "pinot-noir"
+   "gamay-noir"
   ],
   "unresolved": [],
-  "note": "As permitted for Mâcon: this complementary geographical name is governed by that appellation's product specification, which can restrict a named unit further (for example to one colour).",
+  "note": "Still red DGC wine under the 7 August 2026 AOC Mâcon cahier des charges (cahier V.1°): Gamay N exclusively (Pinot Noir N is permitted only for regional AOC Mâcon red/rosé, not village DGC reds).",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -79,8 +77,28 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6dd3dd0c-592f-43d0-a6a2-baf46dd570b8/telechargement",
+    "title": "Cahier des charges de l’AOC Mâcon (arrêté du 7 août 2026, JORF 13 août 2026, BO Agri 20 août 2026)",
+    "publisher": "Ministère de l’Agriculture — Bulletin officiel (BO Agri)",
+    "accessed": "2027-01-02",
+    "tier": "official"
    }
-  ]
+  ],
+  "principal": [
+   "gamay-noir"
+  ],
+  "spec_names": {
+   "gamay-noir": "Gamay N"
+  },
+  "principal_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6dd3dd0c-592f-43d0-a6a2-baf46dd570b8/telechargement",
+   "title": "Cahier des charges de l’AOC Mâcon (arrêté du 7 août 2026, JORF 13 août 2026, BO Agri 20 août 2026)",
+   "publisher": "Ministère de l’Agriculture — Bulletin officiel (BO Agri)",
+   "accessed": "2027-01-02",
+   "tier": "official"
+  }
  },
  "history": {
   "text": "Mâcon La Roche-Vineuse - rouge exclusif is INAO’s red-only parcel delimitation layer within village DGC Mâcon La Roche-Vineuse of AOC Mâcon (Saône-et-Loire, Mâconnais, Burgundy) — not a single vineyard or premier cru climat. Delimited communes (cahier IV.1c): Chevagny-lès-Chevrières, Hurigny, La Roche-Vineuse. AOC Mâcon was recognised on 31 July 1937, village DGC areas were approved on 9–10 March 2005, parcel delimitations were updated on 8 January 2026, and the current cahier des charges was homologated on 7 August 2026.",
