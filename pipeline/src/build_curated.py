@@ -35669,6 +35669,11 @@ if __name__ == '__main__':
     import doc_only  # 106 held-back guides say only what their cited official document supports
     for rid in doc_only.IDS:
         doc_only.guide(rid, C[rid])
+    d_fr1_p = ROOT / 'pipeline/config/d_fr1_curated.json'
+    if d_fr1_p.exists():
+        for rid, patch in json.loads(d_fr1_p.read_text('utf8')).items():
+            if rid in C:
+                C[rid].update(patch)
     # a guide whose food line says "Not available" gets no tag in the food filter: no source names a dish for it
     for c in C.values():
         if (c.get('food') or {}).get('na') and c.get('foods'):
