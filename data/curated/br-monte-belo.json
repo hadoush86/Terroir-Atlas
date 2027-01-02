@@ -2,13 +2,6 @@
  "id": "br-monte-belo",
  "kind": "typical",
  "checked": "2026-12-16",
- "story": "Monte Belo (Rio Grande do Sul (RS)) is registered by Brazil’s INPI as a Indicação de Procedência (IP) (BR402012000006-3), granted on 1 October 2013 under Lei 9.279/1996 and Portaria INPI 4/2022. Registered product: Vinhos e espumantes (still wines and sparkling wines). Applicant association: Associação dos Vitivinicultores de Monte Belo do Sul (APROBELO).",
- "look": {
-  "na": "Not available: the INPI summary technical sheet does not prescribe a single colour or appearance note for Monte Belo."
- },
- "smell": {
-  "na": "Not available: no checked official INPI summary sheet defines aroma descriptors for Monte Belo."
- },
  "taste": {
   "na": "Not available: no checked official INPI summary sheet defines flavour descriptors for Monte Belo."
  },
@@ -39,7 +32,7 @@
   ]
  },
  "levels": {
-  "text": "Brazil (INPI): Indicação de Procedência (IP), registration BR402012000006-3, granted 1 October 2013 (Lei 9.279/1996, Portaria INPI 4/2022).",
+  "text": "Brazil (INPI): Indicação de Procedência (IP), registration BR402012000006-3, granted 1 October 2013 (Lei 9.279/1996, Portaria INPI 4/2022). Governed by the INPI-registered Caderno de Especificações Técnicas (BR402012000006-3) managed by Associação dos Vitivinicultores de Monte Belo do Sul (APROBELO). Registered product: Vinhos e espumantes (still wines and sparkling wines).",
   "src": [
    {
     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/MonteBelo.pdf",
@@ -91,32 +84,6 @@
   ]
  },
  "wine": "Monte Belo — IP (Rio Grande do Sul (RS))",
- "rules": {
-  "text": "Governed by the INPI-registered Caderno de Especificações Técnicas (BR402012000006-3) managed by Associação dos Vitivinicultores de Monte Belo do Sul (APROBELO). Registered product: Vinhos e espumantes (still wines and sparkling wines).",
-  "src": [
-   {
-    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/MonteBelo.pdf",
-    "title": "INPI technical sheet: Monte Belo (BR402012000006-3, in Portuguese)",
-    "publisher": "Instituto Nacional da Propriedade Industrial (INPI), Brazil",
-    "accessed": "2026-12-31",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/MonteBelo.pdf",
-    "title": "INPI Caderno de Especificações Técnicas: Monte Belo (BR402012000006-3, in Portuguese)",
-    "publisher": "Instituto Nacional da Propriedade Industrial (INPI), Brazil",
-    "accessed": "2026-12-31",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas",
-    "title": "Fichas Técnicas de Indicações Geográficas — INPI Brazil",
-    "publisher": "Instituto Nacional da Propriedade Industrial (INPI), Brazil",
-    "accessed": "2026-12-31",
-    "tier": "official"
-   }
-  ]
- },
  "age": {
   "na": "Not available: no checked official source states how many years Monte Belo wines keep."
  },
@@ -141,5 +108,91 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Monte Belo estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "style": {
+  "text": "Monte Belo (Rio Grande do Sul (RS)) is registered by Brazil’s INPI as a Indicação de Procedência (IP) (BR402012000006-3), granted on 1 October 2013 under Lei 9.279/1996 and Portaria INPI 4/2022. Registered product: Vinhos e espumantes (still wines and sparkling wines). Applicant association: Associação dos Vitivinicultores de Monte Belo do Sul (APROBELO).",
+  "src": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/MonteBelo.pdf",
+    "title": "INPI technical sheet: Monte Belo (BR402012000006-3, in Portuguese)",
+    "publisher": "Instituto Nacional da Propriedade Industrial (INPI), Brazil",
+    "accessed": "2026-12-31",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/MonteBelo.pdf",
+    "title": "INPI Caderno de Especificações Técnicas: Monte Belo (BR402012000006-3, in Portuguese)",
+    "publisher": "Instituto Nacional da Propriedade Industrial (INPI), Brazil",
+    "accessed": "2026-12-31",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas",
+    "title": "Fichas Técnicas de Indicações Geográficas — INPI Brazil",
+    "publisher": "Instituto Nacional da Propriedade Industrial (INPI), Brazil",
+    "accessed": "2026-12-31",
+    "tier": "official"
+   }
+  ]
+ },
+ "colour": "Red, white and sparkling",
+ "grape": "Cabernet Sauvignon, Cabernet Franc, Merlot",
+ "temp": {
+  "text": "General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.",
+  "general": true,
+  "src": [
+   {
+    "url": "https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html",
+    "title": "Serving temperature, revealing aromas (general guide by wine type)",
+    "publisher": "BIVB, bourgogne-wines.com",
+    "accessed": "2026-12-16",
+    "tier": "official"
+   }
+  ]
+ },
+ "glass": {
+  "text": "General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.",
+  "general": true,
+  "src": [
+   {
+    "url": "https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html",
+    "title": "Choosing the right wine glass (general guide)",
+    "publisher": "BIVB, bourgogne-wines.com",
+    "accessed": "2026-12-16",
+    "tier": "official"
+   }
+  ]
+ },
+ "decant": {
+  "na": "Not available: no checked source gives decanting advice for Monte Belo wines."
+ },
+ "say": [
+  {
+   "text": "Monte Belo",
+   "na": "No checked pronunciation source gives a standard guide for Monte Belo.",
+   "src": [
+    {
+     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/MonteBelo.pdf",
+     "title": "INPI technical sheet: Monte Belo (BR402012000006-3, in Portuguese)",
+     "publisher": "Instituto Nacional da Propriedade Industrial (INPI), Brazil",
+     "accessed": "2026-12-31",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/MonteBelo.pdf",
+     "title": "INPI Caderno de Especificações Técnicas: Monte Belo (BR402012000006-3, in Portuguese)",
+     "publisher": "Instituto Nacional da Propriedade Industrial (INPI), Brazil",
+     "accessed": "2026-12-31",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas",
+     "title": "Fichas Técnicas de Indicações Geográficas — INPI Brazil",
+     "publisher": "Instituto Nacional da Propriedade Industrial (INPI), Brazil",
+     "accessed": "2026-12-31",
+     "tier": "official"
+    }
+   ]
+  }
+ ]
 }
