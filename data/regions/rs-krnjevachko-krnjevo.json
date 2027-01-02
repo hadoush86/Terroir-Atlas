@@ -1,121 +1,121 @@
 {
- "id": "rs-krnjevachko-krnjevo",
- "name": {
-  "local": "Крњевачко/Krnjevo"
- },
- "country": "RS",
- "parent": "rs-sumadija",
- "children": [],
- "classification": {
-  "scheme": "As protected in the UK GI register",
-  "level": "PGI",
-  "eu_type": null,
-  "register_id": "UK krnjievachko-slash-krnjevo",
-  "status": "registered",
-  "year_created": {
-   "value": null,
-   "note": "The national creation date is not in the sources loaded so far."
+  "id": "rs-krnjevachko-krnjevo",
+  "name": {
+    "local": "Крњевачко/Krnjevo"
   },
-  "governing_body": null,
-  "status_note": "UK registration 2021-05-20"
- },
- "identity_sources": [
-  {
-   "url": "https://www.gov.uk/protected-food-drink-names/krnjievachko-slash-krnjevo",
-   "title": "UK GI register: Крњевачко/Krnjevo",
-   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
-   "accessed": "2026-12-11",
-   "tier": "official",
-   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  "country": "RS",
+  "parent": "rs-sumadija",
+  "children": [],
+  "classification": {
+    "scheme": "As protected in the UK GI register",
+    "level": "PGI",
+    "eu_type": null,
+    "register_id": "UK krnjievachko-slash-krnjevo",
+    "status": "registered",
+    "year_created": {
+      "value": null,
+      "note": "The national creation date is not in the sources loaded so far."
+    },
+    "governing_body": null,
+    "status_note": "UK registration 2021-05-20"
+  },
+  "identity_sources": [
+    {
+      "url": "https://www.gov.uk/protected-food-drink-names/krnjievachko-slash-krnjevo",
+      "title": "UK GI register: Крњевачко/Krnjevo",
+      "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+      "accessed": "2026-12-11",
+      "tier": "official",
+      "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+    }
+  ],
+  "completeness": {
+    "phase": "index",
+    "expert_reviewed": false,
+    "missing": [
+      "national register cross-check",
+      "hierarchy",
+      "boundary",
+      "all content groups"
+    ]
+  },
+  "gaps": {
+    "items": [
+      {
+        "what": "Grape varieties",
+        "why": "This name is listed here from the UK register of protected names, which records the name only, without grape rules."
+      }
+    ],
+    "checks": [],
+    "checked": "2026-12-15"
+  },
+  "location": {
+    "boundary_file": null,
+    "boundary_source_tier": "approx",
+    "approx": true,
+    "resolution": "approx",
+    "centroid": [
+      21.05292,
+      44.4086
+    ],
+    "bbox": [
+      20.99292,
+      44.3486,
+      21.11292,
+      44.4686
+    ],
+    "sources": [
+      {
+        "url": "https://www.geonames.org/789019",
+        "title": "Krnjevo (PPL)",
+        "publisher": "GeoNames (CC BY 4.0)",
+        "accessed": "2026-12-16",
+        "tier": "secondary"
+      }
+    ],
+    "boundary_note": "Point at the GeoNames feature the area is named after (Krnjevo, PPL); position approximate, no defined boundary in the data."
+  },
+  "history": {
+    "text": "Krnjevo corresponds in Serbia’s national register to Krnjevačko vinogorje / Krnjevo (1.13.1) in Šumadijski rejon / Šumadija (Centralna Srbija), a PDO-level eligible vinogorje name (K.P.K. / K.G.P.K.) under Član 3 & Prilog of Serbia’s 2015 rejonizacija (Sl. glasnik RS, br. 45/2015 & 18/2024); listing on Član 3 & Prilog establishes eligibility rather than an established PDO. Separately, Крњевачко/Krnjevo was registered at PGI level on the UK Protected Geographical Food and Drink Names register (DEFRA, 20 May 2021) under the UK–Serbia trade agreement.",
+    "key_dates": [
+      {
+        "year": 2015,
+        "event": "Listed as a PDO-level eligible vinogorje (Krnjevačko vinogorje / Krnjevo (1.13.1)) in Član 3 & Prilog of Serbia’s wine rejonizacija (Sl. glasnik RS, br. 45/2015)"
+      },
+      {
+        "year": 2021,
+        "event": "Registered as a PGI (Крњевачко/Krnjevo) on the UK GI register (DEFRA, 20 May 2021, UK–Serbia trade agreement)"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.uk/protected-food-drink-names/krnjievachko-slash-krnjevo",
+        "title": "Protected geographical food and drink names: Крњевачко/Krnjevo (Wines PGI, registered 20 May 2021)",
+        "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
+        "accessed": "2026-12-31",
+        "tier": "official"
+      },
+      {
+        "url": "https://www.paragraf.rs/glasila/rs/sluzbeni-glasnik-republike-srbije-45-2015.html",
+        "title": "Pravilnik o rejonizaciji vinogradarskih geografskih proizvodnih područja Srbije (Sl. glasnik RS, br. 45/2015 & 18/2024; Član 3 & Prilog)",
+        "publisher": "Official Gazette of the Republic of Serbia (Službeni glasnik RS, br. 45/2015 & 18/2024; via Paragraf Lex)",
+        "accessed": "2026-12-31",
+        "tier": "official"
+      },
+      {
+        "url": "https://faolex.fao.org/docs/pdf/srb142153.pdf",
+        "title": "Rulebook on conditions and procedure for recognition of designations for still wines and certain special wines with geographical origin (Sl. glasnik RS, br. 121/2012 & 102/2014)",
+        "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
+        "accessed": "2026-12-31",
+        "tier": "official"
+      },
+      {
+        "url": "https://www.gov.uk/protected-food-drink-names",
+        "title": "Protected geographical food and drink names register (Wines, Serbia)",
+        "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
+        "accessed": "2026-12-31",
+        "tier": "official"
+      }
+    ]
   }
- ],
- "completeness": {
-  "phase": "index",
-  "expert_reviewed": false,
-  "missing": [
-   "national register cross-check",
-   "hierarchy",
-   "boundary",
-   "all content groups"
-  ]
- },
- "gaps": {
-  "items": [
-   {
-    "what": "Grape varieties",
-    "why": "This name is listed here from the UK register of protected names, which records the name only, without grape rules."
-   }
-  ],
-  "checks": [],
-  "checked": "2026-12-15"
- },
- "location": {
-  "boundary_file": null,
-  "boundary_source_tier": "approx",
-  "approx": true,
-  "resolution": "approx",
-  "centroid": [
-   21.05292,
-   44.4086
-  ],
-  "bbox": [
-   20.99292,
-   44.3486,
-   21.11292,
-   44.4686
-  ],
-  "sources": [
-   {
-    "url": "https://www.geonames.org/789019",
-    "title": "Krnjevo (PPL)",
-    "publisher": "GeoNames (CC BY 4.0)",
-    "accessed": "2026-12-16",
-    "tier": "secondary"
-   }
-  ],
-  "boundary_note": "Point at the GeoNames feature the area is named after (Krnjevo, PPL); position approximate, no defined boundary in the data."
- },
- "history": {
-  "text": "Krnjevo corresponds in Serbia’s national register to Krnjevačko vinogorje / Krnjevo (1.13.1) in Šumadijski rejon / Šumadija (Centralna Srbija), a PDO-level eligible vinogorje name (K.P.K. / K.G.P.K.) under Prilog 2 of Serbia’s 2015 rejonizacija (Sl. glasnik RS, br. 45/2015 & 18/2024); listing on Prilog 2 establishes eligibility rather than an established PDO. Separately, Крњевачко/Krnjevo was registered at PGI level on the UK Protected Geographical Food and Drink Names register (DEFRA, 20 May 2021) under the UK–Serbia trade agreement.",
-  "key_dates": [
-   {
-    "year": 2015,
-    "event": "Listed as a PDO-level eligible vinogorje (Krnjevačko vinogorje / Krnjevo (1.13.1)) in Prilog 2 of Serbia’s wine rejonizacija (Sl. glasnik RS, br. 45/2015)"
-   },
-   {
-    "year": 2021,
-    "event": "Registered as a PGI (Крњевачко/Krnjevo) on the UK GI register (DEFRA, 20 May 2021, UK–Serbia trade agreement)"
-   }
-  ],
-  "sources": [
-   {
-    "url": "https://www.gov.uk/protected-food-drink-names/krnjievachko-slash-krnjevo",
-    "title": "Protected geographical food and drink names: Крњевачко/Krnjevo (Wines PGI, registered 20 May 2021)",
-    "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
-    "accessed": "2026-12-31",
-    "tier": "official"
-   },
-   {
-    "url": "https://faolex.fao.org/docs/pdf/srb142166-1.pdf",
-    "title": "Prilog 2: Official wine-growing geographical production areas of the Republic of Serbia eligible as geographical indications (Pravilnik o rejonizaciji, Sl. glasnik RS, br. 45/2015 & 18/2024)",
-    "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
-    "accessed": "2026-12-31",
-    "tier": "official"
-   },
-   {
-    "url": "https://faolex.fao.org/docs/pdf/srb142153.pdf",
-    "title": "Rulebook on conditions and procedure for recognition of designations for still wines and certain special wines with geographical origin (Sl. glasnik RS, br. 121/2012 & 102/2014)",
-    "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
-    "accessed": "2026-12-31",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.gov.uk/protected-food-drink-names",
-    "title": "Protected geographical food and drink names register (Wines, Serbia)",
-    "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
-    "accessed": "2026-12-31",
-    "tier": "official"
-   }
-  ]
- }
 }

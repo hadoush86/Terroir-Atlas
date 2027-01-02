@@ -1,121 +1,121 @@
 {
- "id": "rs-kolubarsko-ljisko",
- "name": {
-  "local": "Kolubara – Ljig",
-  "alt": [
-   "Kolubarsko-ljiško vinogorje"
-  ]
- },
- "country": "RS",
- "parent": "rs-potserski-cer",
- "children": [],
- "classification": {
-  "scheme": "Serbian Wine GI System (Sl. glasnik RS, br. 121/2012, 102/2014, 45/2015 & 18/2024): G.I. (PGI-level, regioni) / K.P.K. & K.G.P.K. (PDO-level, rejoni & vinogorja)",
-  "level": "PDO",
-  "eu_type": null,
-  "register_id": "RS Prilog 2 (1.1.3)",
-  "status": "registered",
-  "year_created": {
-   "value": 2015,
-   "unit": "year",
-   "sources": [
+  "id": "rs-kolubarsko-ljisko",
+  "name": {
+    "local": "Kolubara – Ljig",
+    "alt": [
+      "Kolubarsko-ljiško vinogorje"
+    ]
+  },
+  "country": "RS",
+  "parent": "rs-potserski-cer",
+  "children": [],
+  "classification": {
+    "scheme": "Serbian Wine GI System (Sl. glasnik RS, br. 121/2012, 102/2014, 45/2015 & 18/2024): G.I. (PGI-level, regioni) / K.P.K. & K.G.P.K. (PDO-level, rejoni & vinogorja)",
+    "level": "PDO",
+    "eu_type": null,
+    "register_id": "RS Član 3 & Prilog (1.1.3)",
+    "status": "registered",
+    "year_created": {
+      "value": 2015,
+      "unit": "year",
+      "sources": [
+        {
+          "url": "https://www.paragraf.rs/glasila/rs/sluzbeni-glasnik-republike-srbije-45-2015.html",
+          "title": "Pravilnik o rejonizaciji vinogradarskih geografskih proizvodnih područja Srbije (Sl. glasnik RS, br. 45/2015 & 18/2024; Član 3 & Prilog)",
+          "publisher": "Official Gazette of the Republic of Serbia (Službeni glasnik RS, br. 45/2015 & 18/2024; via Paragraf Lex)",
+          "accessed": "2026-12-31",
+          "tier": "official"
+        }
+      ],
+      "note": "Listed in Član 3 & Prilog of the 2015 Serbian wine rejonizacija (Sl. glasnik RS, br. 45/2015, amended br. 18/2024)."
+    },
+    "governing_body": "Ministry of Agriculture, Forestry and Water Management of the Republic of Serbia",
+    "status_note": "Official Serbian vinogorje (Kolubarsko-ljiško vinogorje / Kolubara – Ljig, Član 3 & Prilog code 1.1.3) within Pocersko-valjevski rejon (Centralna Srbija): PDO-level eligible name (K.P.K. / K.G.P.K.) under Član 3 & Prilog of the 2015 rejonizacija (eligibility does not by itself signify an established PDO)."
+  },
+  "identity_sources": [
     {
-     "url": "https://faolex.fao.org/docs/pdf/srb142166-1.pdf",
-     "title": "Prilog 2: Official wine-growing geographical production areas of the Republic of Serbia eligible as geographical indications (Pravilnik o rejonizaciji, Sl. glasnik RS, br. 45/2015 & 18/2024)",
-     "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
-     "accessed": "2026-12-31",
-     "tier": "official"
+      "url": "https://www.paragraf.rs/glasila/rs/sluzbeni-glasnik-republike-srbije-45-2015.html",
+      "title": "Pravilnik o rejonizaciji vinogradarskih geografskih proizvodnih područja Srbije (Sl. glasnik RS, br. 45/2015 & 18/2024; Član 3 & Prilog)",
+      "publisher": "Official Gazette of the Republic of Serbia (Službeni glasnik RS, br. 45/2015 & 18/2024; via Paragraf Lex)",
+      "accessed": "2026-12-31",
+      "tier": "official"
+    },
+    {
+      "url": "https://faolex.fao.org/docs/pdf/srb142153.pdf",
+      "title": "Rulebook on conditions and procedure for recognition of designations for still wines and certain special wines with geographical origin (Sl. glasnik RS, br. 121/2012 & 102/2014)",
+      "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
+      "accessed": "2026-12-31",
+      "tier": "official"
     }
-   ],
-   "note": "Listed in Prilog 2 of the 2015 Serbian wine rejonizacija (Sl. glasnik RS, br. 45/2015, amended br. 18/2024)."
+  ],
+  "completeness": {
+    "phase": "index",
+    "expert_reviewed": false,
+    "missing": [
+      "boundary (official vector polygon not published in loaded rulebooks)",
+      "sommelier layer",
+      "soil units from an official soil map"
+    ]
   },
-  "governing_body": "Ministry of Agriculture, Forestry and Water Management of the Republic of Serbia",
-  "status_note": "Official Serbian vinogorje (Kolubarsko-ljiško vinogorje / Kolubara – Ljig, Prilog 2 code 1.1.3) within Pocersko-valjevski rejon (Centralna Srbija): PDO-level eligible name (K.P.K. / K.G.P.K.) under Prilog 2 of the 2015 rejonizacija (eligibility does not by itself signify an established PDO)."
- },
- "identity_sources": [
-  {
-   "url": "https://faolex.fao.org/docs/pdf/srb142166-1.pdf",
-   "title": "Prilog 2: Official wine-growing geographical production areas of the Republic of Serbia eligible as geographical indications (Pravilnik o rejonizaciji, Sl. glasnik RS, br. 45/2015 & 18/2024)",
-   "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
-   "accessed": "2026-12-31",
-   "tier": "official"
+  "location": {
+    "boundary_file": null,
+    "boundary_source_tier": "approx",
+    "approx": true,
+    "resolution": "approx",
+    "centroid": [
+      20.24,
+      44.22
+    ],
+    "bbox": [
+      20.24,
+      44.22,
+      20.24,
+      44.22
+    ],
+    "sources": [
+      {
+        "url": "https://www.paragraf.rs/glasila/rs/sluzbeni-glasnik-republike-srbije-45-2015.html",
+        "title": "Pravilnik o rejonizaciji vinogradarskih geografskih proizvodnih područja Srbije (Sl. glasnik RS, br. 45/2015 & 18/2024; Član 3 & Prilog)",
+        "publisher": "Official Gazette of the Republic of Serbia (Službeni glasnik RS, br. 45/2015 & 18/2024; via Paragraf Lex)",
+        "accessed": "2026-12-31",
+        "tier": "official"
+      }
+    ],
+    "boundary_note": "Approximate marker pin in the Kolubara and Ljig valleys, Centralna Srbija; a marker only, not an official delimited polygon boundary. No official vector boundary polygon is published in the loaded Serbian rulebooks."
   },
-  {
-   "url": "https://faolex.fao.org/docs/pdf/srb142153.pdf",
-   "title": "Rulebook on conditions and procedure for recognition of designations for still wines and certain special wines with geographical origin (Sl. glasnik RS, br. 121/2012 & 102/2014)",
-   "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
-   "accessed": "2026-12-31",
-   "tier": "official"
+  "gaps": {
+    "items": [
+      {
+        "what": "Grape varieties",
+        "why": "Član 3 & Prilog of Serbia’s 2015 rejonizacija lists eligible geographical names without prescribing a fixed grape variety list per vinogorje."
+      }
+    ],
+    "checks": [],
+    "checked": "2026-12-31"
+  },
+  "history": {
+    "text": "Kolubarsko-ljiško vinogorje / Kolubara – Ljig (Član 3 & Prilog code 1.1.3) is an official wine-growing vinogorje in Pocersko-valjevski rejon (Centralna Srbija), listed in Član 3 & Prilog of Serbia’s 2015 rejonizacija (Sl. glasnik RS, br. 45/2015 & 18/2024) as a PDO-level eligible name (K.P.K. / K.G.P.K.); listing in Član 3 & Prilog establishes eligibility for PDO establishment (ustanovljavanje) by Ministry decision rather than an established PDO.",
+    "key_dates": [
+      {
+        "year": 2015,
+        "event": "Listed as a PDO-level eligible vinogorje (Kolubarsko-ljiško vinogorje / Kolubara – Ljig, code 1.1.3) in Član 3 & Prilog of Serbia’s wine rejonizacija (Sl. glasnik RS, br. 45/2015)"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.paragraf.rs/glasila/rs/sluzbeni-glasnik-republike-srbije-45-2015.html",
+        "title": "Pravilnik o rejonizaciji vinogradarskih geografskih proizvodnih područja Srbije (Sl. glasnik RS, br. 45/2015 & 18/2024; Član 3 & Prilog)",
+        "publisher": "Official Gazette of the Republic of Serbia (Službeni glasnik RS, br. 45/2015 & 18/2024; via Paragraf Lex)",
+        "accessed": "2026-12-31",
+        "tier": "official"
+      },
+      {
+        "url": "https://faolex.fao.org/docs/pdf/srb142153.pdf",
+        "title": "Rulebook on conditions and procedure for recognition of designations for still wines and certain special wines with geographical origin (Sl. glasnik RS, br. 121/2012 & 102/2014)",
+        "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
+        "accessed": "2026-12-31",
+        "tier": "official"
+      }
+    ]
   }
- ],
- "completeness": {
-  "phase": "index",
-  "expert_reviewed": false,
-  "missing": [
-   "boundary (official vector polygon not published in loaded rulebooks)",
-   "sommelier layer",
-   "soil units from an official soil map"
-  ]
- },
- "location": {
-  "boundary_file": null,
-  "boundary_source_tier": "approx",
-  "approx": true,
-  "resolution": "approx",
-  "centroid": [
-   20.24,
-   44.22
-  ],
-  "bbox": [
-   20.24,
-   44.22,
-   20.24,
-   44.22
-  ],
-  "sources": [
-   {
-    "url": "https://faolex.fao.org/docs/pdf/srb142166-1.pdf",
-    "title": "Prilog 2: Official wine-growing geographical production areas of the Republic of Serbia eligible as geographical indications (Pravilnik o rejonizaciji, Sl. glasnik RS, br. 45/2015 & 18/2024)",
-    "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
-    "accessed": "2026-12-31",
-    "tier": "official"
-   }
-  ],
-  "boundary_note": "Approximate marker pin in the Kolubara and Ljig valleys, Centralna Srbija; a marker only, not an official delimited polygon boundary. No official vector boundary polygon is published in the loaded Serbian rulebooks."
- },
- "gaps": {
-  "items": [
-   {
-    "what": "Grape varieties",
-    "why": "Prilog 2 of Serbia’s 2015 rejonizacija lists eligible geographical names without prescribing a fixed grape variety list per vinogorje."
-   }
-  ],
-  "checks": [],
-  "checked": "2026-12-31"
- },
- "history": {
-  "text": "Kolubarsko-ljiško vinogorje / Kolubara – Ljig (Prilog 2 code 1.1.3) is an official wine-growing vinogorje in Pocersko-valjevski rejon (Centralna Srbija), listed in Prilog 2 of Serbia’s 2015 rejonizacija (Sl. glasnik RS, br. 45/2015 & 18/2024) as a PDO-level eligible name (K.P.K. / K.G.P.K.); listing in Prilog 2 establishes eligibility for PDO establishment (ustanovljavanje) by Ministry decision rather than an established PDO.",
-  "key_dates": [
-   {
-    "year": 2015,
-    "event": "Listed as a PDO-level eligible vinogorje (Kolubarsko-ljiško vinogorje / Kolubara – Ljig, code 1.1.3) in Prilog 2 of Serbia’s wine rejonizacija (Sl. glasnik RS, br. 45/2015)"
-   }
-  ],
-  "sources": [
-   {
-    "url": "https://faolex.fao.org/docs/pdf/srb142166-1.pdf",
-    "title": "Prilog 2: Official wine-growing geographical production areas of the Republic of Serbia eligible as geographical indications (Pravilnik o rejonizaciji, Sl. glasnik RS, br. 45/2015 & 18/2024)",
-    "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
-    "accessed": "2026-12-31",
-    "tier": "official"
-   },
-   {
-    "url": "https://faolex.fao.org/docs/pdf/srb142153.pdf",
-    "title": "Rulebook on conditions and procedure for recognition of designations for still wines and certain special wines with geographical origin (Sl. glasnik RS, br. 121/2012 & 102/2014)",
-    "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
-    "accessed": "2026-12-31",
-    "tier": "official"
-   }
-  ]
- }
 }
