@@ -97,24 +97,25 @@
    "cabernet-franc",
    "cabernet-sauvignon",
    "chardonnay-blanc",
+   "friulano",
    "glera",
    "klarnica",
+   "malvasia-istriana",
    "merlot-noir",
    "muscat-a-petits-grains-blancs",
    "pergolin",
+   "picolit",
    "pinella",
    "pinot-blanc",
    "pinot-gris",
    "pinot-noir",
    "poljsakica",
+   "refosco-dal-peduncolo-rosso",
+   "ribolla-gialla",
    "sauvignon-blanc",
    "syrah",
    "welschriesling",
-   "zelen",
-   "picolit",
-   "ribolla-gialla",
-   "refosco-dal-peduncolo-rosso",
-   "friulano"
+   "zelen"
   ],
   "unresolved": [
    {
@@ -126,7 +127,7 @@
     "why": "ambiguous: [16017, 24412]"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -159,9 +160,23 @@
    "picolit": "Pikolit",
    "ribolla-gialla": "Rebula",
    "refosco-dal-peduncolo-rosso": "Refošk",
-   "friulano": "Zeleni Sauvignon"
+   "friulano": "Zeleni Sauvignon",
+   "malvasia-istriana": "Malvazija"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "cabernet-sauvignon",
+   "muscat-a-petits-grains-blancs",
+   "pinot-gris",
+   "pinot-blanc",
+   "malvasia-istriana",
+   "ribolla-gialla",
+   "merlot-noir",
+   "sauvignon-blanc",
+   "refosco-dal-peduncolo-rosso",
+   "chardonnay-blanc",
+   "welschriesling"
+  ]
  },
  "styles": {
   "eu_categories": [

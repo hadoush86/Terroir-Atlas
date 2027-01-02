@@ -51,20 +51,31 @@
  },
  "grapes": {
   "permitted": [
-   "sangiovese",
-   "pinot-blanc",
-   "dornfelder",
-   "chardonnay-blanc",
-   "cabernet-franc",
-   "syrah",
-   "riesling-weiss",
-   "welschriesling",
-   "crimposie",
-   "pinot-noir",
-   "negru-de-dragasani",
-   "rebo",
+   "aligote",
    "babeasca-gris",
-   "cot"
+   "babeasca-neagra",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "cot",
+   "crimposie",
+   "dornfelder",
+   "feteasca-alba",
+   "feteasca-neagra",
+   "feteasca-regala",
+   "merlot-noir",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "negru-de-dragasani",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "rebo",
+   "riesling-weiss",
+   "sangiovese",
+   "sauvignon-blanc",
+   "syrah",
+   "welschriesling"
   ],
   "unresolved": [
    {
@@ -72,7 +83,7 @@
     "why": "fits more than one variety in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -93,8 +104,32 @@
   },
   "spec_names": {
    "babeasca-gris": "Babeasca Gri",
-   "cot": "Malbec"
-  }
+   "cot": "Malbec",
+   "muscat-a-petits-grains-blancs": "Tamâioasă românească",
+   "pinot-gris": "Pinot gris",
+   "feteasca-neagra": "Fetească neagră",
+   "babeasca-neagra": "Băbească neagră",
+   "muscat-ottonel": "Muscat Ottonel",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "sauvignon-blanc": "Sauvignon",
+   "aligote": "Aligoté",
+   "merlot-noir": "Merlot",
+   "feteasca-regala": "Fetească regală",
+   "feteasca-alba": "Fetească albă"
+  },
+  "principal": [
+   "muscat-a-petits-grains-blancs",
+   "pinot-gris",
+   "feteasca-neagra",
+   "babeasca-neagra",
+   "muscat-ottonel",
+   "cabernet-sauvignon",
+   "sauvignon-blanc",
+   "aligote",
+   "merlot-noir",
+   "feteasca-regala",
+   "feteasca-alba"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/ro/ro-terasele-dunarii.geojson",
