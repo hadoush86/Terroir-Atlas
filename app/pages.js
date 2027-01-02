@@ -110,6 +110,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2 January 2027', '10.443', ['Group D-last: Liechtenstein and Ukraine register notes, Liechtenstein pin unstacking (Schellenberg, Unterländer Landwein), Avşa Adakarası red colour, Latin/Cyrillic homoglyph fixes (UA, RS, BG), Romanian comma-below diacritics (44 regions), Wikipedia secondary-source tiering across 122 curated guides, 217 empty search keys stripped, and 1,253 stale completeness.missing flags cleaned.']],
   ['2 January 2027', '10.442', [
     'Group D-3 (MD, RS factual, AL, GE residue, PL factual): fixed Moldova AGEPI URL/styles/DOP grapes, Serbia rulebook Član 3 & Prilog citations and 3 pins, Albania 11 municipal seat centroids, Georgia date inversions/Kardenakhi sugar/Tvishi non-fortified/Gurjaani white-only/5 pins/24 grape lists, and Poland 3 applied 2026 eAmbrosia GIs status.',
   ]],
