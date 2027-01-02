@@ -1,1 +1,207 @@
-{"id":"pt-tavora-varosa","styles":{"list":[{"name":"Vinho branco","name_en":"White wine","colour":"white","kinds":["still"],"grapes":[],"grapes_rule":null},{"name":"Vinho tinto","name_en":"Red wine","colour":"red","kinds":["still"],"grapes":[],"grapes_rule":null},{"name":"Vinho rosado","name_en":"Rosé wine","colour":"rose","kinds":["still"],"grapes":[],"grapes_rule":null},{"name":"Vinho espumante","name_en":"Sparkling wine, bottle-fermented, at least 9 months ageing","colour":null,"kinds":["sparkling"],"grapes":[],"grapes_rule":null}],"main_grapes":[],"note":"The document ties no variety to any style and does not give the sparkling wine's colour. Traditional mentions (Superior, Super reserva, Reserva velha, Reserva, Garrafeira, Escolha, Colheita Seleccionada) are listed but not defined. The document gives no separate list of main grapes. Style names are as the specification gives them; the English labels and grape rules are our translation.","sources":[{"url":"https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11535","title":"Single document for Távora-Varosa, EU register of geographical indications (eAmbrosia)","publisher":"European Commission, DG AGRI (eAmbrosia)","accessed":"2026-12-13","tier":"official"}]}}
+{
+ "id": "pt-tavora-varosa",
+ "styles": {
+  "list": [
+   {
+    "name": "Vinho branco",
+    "name_en": "White wine",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null
+   },
+   {
+    "name": "Vinho tinto",
+    "name_en": "Red wine",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null
+   },
+   {
+    "name": "Vinho rosado",
+    "name_en": "Rosé wine",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null
+   },
+   {
+    "name": "Vinho espumante",
+    "name_en": "Sparkling wine, bottle-fermented, at least 9 months ageing",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null
+   }
+  ],
+  "main_grapes": [
+   {
+    "id": "alvarelhao",
+    "name": "Alvarelhão"
+   },
+   {
+    "id": "tempranillo-tinto",
+    "name": "Aragonez"
+   },
+   {
+    "id": "arinto",
+    "name": "Arinto"
+   },
+   {
+    "id": "baga",
+    "name": "Baga"
+   },
+   {
+    "id": "trousseau-noir",
+    "name": "Bastardo"
+   },
+   {
+    "id": "bical",
+    "name": "Bical"
+   },
+   {
+    "id": "cabernet-sauvignon",
+    "name": "Cabernet-Sauvignon"
+   },
+   {
+    "id": "chardonnay-blanc",
+    "name": "Chardonnay"
+   },
+   {
+    "id": "cerceal-branco",
+    "name": "Cercial"
+   },
+   {
+    "id": "codega-do-larinho",
+    "name": "Códega-do-Larinho"
+   },
+   {
+    "id": "fernao-pires",
+    "name": "Fernão-Pires"
+   },
+   {
+    "id": "folgasao",
+    "name": "Folgasão"
+   },
+   {
+    "id": "folha-de-figueira",
+    "name": "Folha-de-Figueira"
+   },
+   {
+    "id": "gewuerztraminer",
+    "name": "Gewürztraminer"
+   },
+   {
+    "id": "gouveio",
+    "name": "Gouveio"
+   },
+   {
+    "id": "grand-noir",
+    "name": "Grand-Noir"
+   },
+   {
+    "id": "mencia",
+    "name": "Jaen"
+   },
+   {
+    "id": "malvasia-preta",
+    "name": "Malvasia-Preta"
+   },
+   {
+    "id": "palomino-fino",
+    "name": "Malvasia-Rei"
+   },
+   {
+    "id": "marufo",
+    "name": "Marufo"
+   },
+   {
+    "id": "malvasia-fina",
+    "name": "Malvasia-Fina"
+   },
+   {
+    "id": "merlot-noir",
+    "name": "Merlot"
+   },
+   {
+    "id": "pinot-blanc",
+    "name": "Pinot-Blanc"
+   },
+   {
+    "id": "sauvignon-blanc",
+    "name": "Sauvignon"
+   },
+   {
+    "id": "pinot-gris",
+    "name": "Pinot-Gris"
+   },
+   {
+    "id": "pinot-noir",
+    "name": "Pinot-Noir"
+   },
+   {
+    "id": "rabo-de-ovelha",
+    "name": "Rabo de Ovelha"
+   },
+   {
+    "id": "riesling-weiss",
+    "name": "Riesling"
+   },
+   {
+    "id": "rufete",
+    "name": "Rufete"
+   },
+   {
+    "id": "siria",
+    "name": "Síria"
+   },
+   {
+    "id": "trebbiano-toscano",
+    "name": "Tália"
+   },
+   {
+    "id": "tinta-barroca",
+    "name": "Tinta-Barroca"
+   },
+   {
+    "id": "touriga-franca",
+    "name": "Touriga-Franca"
+   },
+   {
+    "id": "touriga-nacional",
+    "name": "Touriga-Nacional"
+   },
+   {
+    "id": "trincadeira",
+    "name": "Trincadeira"
+   },
+   {
+    "id": "verdelho-branco",
+    "name": "Verdelho"
+   },
+   {
+    "id": "vinhao",
+    "name": "Vinhão"
+   }
+  ],
+  "note": "The document ties no variety to any style and does not give the sparkling wine's colour. Traditional mentions (Superior, Super reserva, Reserva velha, Reserva, Garrafeira, Escolha, Colheita Seleccionada) are listed but not defined. The document gives no separate list of main grapes. Style names are as the specification gives them; the English labels and grape rules are our translation.",
+  "sources": [
+   {
+    "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Tavora-Varosa.pdf",
+    "title": "Caderno de Especificações DO Távora-Varosa (IVV / PDO-PT-A1541)",
+    "publisher": "Instituto da Vinha e do Vinho (IVV), Portugal",
+    "accessed": "2027-01-02",
+    "tier": "official"
+   }
+  ]
+ }
+}

@@ -1,1 +1,101 @@
-{"id":"es-serra-de-tramuntana-costa-nord","styles":{"list":[{"name":"Vino blanco","name_en":"White wine","colour":"white","kinds":["still"],"grapes":[],"grapes_rule":null},{"name":"Vino tinto","name_en":"Red wine","colour":"red","kinds":["still"],"grapes":[],"grapes_rule":null},{"name":"Vino rosado","name_en":"Rosé wine","colour":"rose","kinds":["still"],"grapes":[],"grapes_rule":null}],"main_grapes":[{"id":null,"name":"Moll, Pensal Blanco"},{"id":"manto-negro","name":"Manto Negro"},{"id":"malvasia-dubrovacka","name":"Malvasia Aromatica, Malvasia De Sitges"},{"id":"callet","name":"Callet"}],"note":"The document lists styles but not which varieties each uses. Red and rosé share the heading 'Vino tinto y vino rosado'; they are split by colour here. Style names are as the specification gives them; the English labels and grape rules are our translation.","sources":[{"url":"https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28668","title":"Single document for Serra de Tramuntana-Costa Nord, EU register of geographical indications (eAmbrosia)","publisher":"European Commission, DG AGRI (eAmbrosia)","accessed":"2026-12-13","tier":"official"}]}}
+{
+ "id": "es-serra-de-tramuntana-costa-nord",
+ "styles": {
+  "list": [
+   {
+    "name": "Vino blanco",
+    "name_en": "White wine",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null
+   },
+   {
+    "name": "Vino tinto",
+    "name_en": "Red wine",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null
+   },
+   {
+    "name": "Vino rosado",
+    "name_en": "Rosé wine",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null
+   }
+  ],
+  "main_grapes": [
+   {
+    "id": "cabernet-sauvignon",
+    "name": "Cabernet Sauvignon"
+   },
+   {
+    "id": "callet",
+    "name": "Callet"
+   },
+   {
+    "id": "manto-negro",
+    "name": "Manto Negro"
+   },
+   {
+    "id": "merlot-noir",
+    "name": "Merlot"
+   },
+   {
+    "id": "monastrell",
+    "name": "Monastrell"
+   },
+   {
+    "id": "syrah",
+    "name": "Syrah"
+   },
+   {
+    "id": "tempranillo-tinto",
+    "name": "Tempranillo"
+   },
+   {
+    "id": "chardonnay-blanc",
+    "name": "Chardonnay"
+   },
+   {
+    "id": "viura",
+    "name": "Macabeo"
+   },
+   {
+    "id": "muscat-of-alexandria",
+    "name": "Moscatel de Alejandría"
+   },
+   {
+    "id": "parellada",
+    "name": "Parellada"
+   },
+   {
+    "id": "sauvignon-blanc",
+    "name": "Sauvignon Blanc"
+   },
+   {
+    "id": "muscat-a-petits-grains-blancs",
+    "name": "Moscatel de Grano Menudo"
+   }
+  ],
+  "note": "The document lists styles but not which varieties each uses. Red and rosé share the heading 'Vino tinto y vino rosado'; they are split by colour here. Style names are as the specification gives them; the English labels and grape rules are our translation.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28668",
+    "title": "Single document for Serra de Tramuntana-Costa Nord, EU register of geographical indications (eAmbrosia)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ }
+}

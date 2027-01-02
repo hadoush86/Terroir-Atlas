@@ -1,1 +1,71 @@
-{"id":"pt-pico","styles":{"list":[{"name":"Vinho licoroso","name_en":"Liqueur wine, usually dry or medium-dry, sometimes sweet; at least 3 years ageing","colour":null,"kinds":["fortified"],"grapes":[],"grapes_rule":null}],"main_grapes":[{"id":"verdelho-branco","name":"Verdelho"},{"id":"boal-branco","name":"Boal Branco"},{"id":"arinto","name":"Arinto"},{"id":"generosa","name":"Generosa"},{"id":"galego-dourado","name":"Galego Dourado"},{"id":"fernao-pires","name":"Fernao Pires"},{"id":"malvasia-22968","name":"Malvasia"},{"id":"sercial","name":"Sercial"},{"id":"terrantez-do-pico","name":"Terrantez do Pico"},{"id":"terrantez","name":"Terrantez"}],"note":"The only category is liqueur wine; its colour is not stated. Section 7 names Verdelho as the variety brought for liqueur wine, but no variety rule is set. Traditional mentions (Superior, Reserva) are listed but not defined. Style names are as the specification gives them; the English labels and grape rules are our translation.","sources":[{"url":"https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/22328","title":"Single document for Pico, EU register of geographical indications (eAmbrosia)","publisher":"European Commission, DG AGRI (eAmbrosia)","accessed":"2026-12-13","tier":"official"}]}}
+{
+ "id": "pt-pico",
+ "styles": {
+  "list": [
+   {
+    "name": "Vinho branco",
+    "name_en": "Still white wine (min 11% vol)",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": "At least 85% Arinto dos Açores, Verdelho and/or Terrantez do Pico; up to 15% Galego Dourado and/or Malvasia Fina."
+   },
+   {
+    "name": "Vinho espumante branco",
+    "name_en": "White sparkling wine (min 11.5% vol)",
+    "colour": "white",
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": "At least 85% principal varieties; up to 15% secondary varieties."
+   },
+   {
+    "name": "Vinho licoroso branco",
+    "name_en": "White liqueur wine (min 16% vol; at least 36 months ageing before bottling)",
+    "colour": "white",
+    "kinds": [
+     "fortified"
+    ],
+    "grapes": [],
+    "grapes_rule": "At least 85% principal varieties; up to 15% secondary varieties."
+   },
+   {
+    "name": "Vinho de uvas sobreamadurecidas branco",
+    "name_en": "White wine of overripe grapes (min 12% vol; at least 36 months ageing before bottling)",
+    "colour": "white",
+    "kinds": [
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": "At least 85% principal varieties; up to 15% secondary varieties."
+   }
+  ],
+  "main_grapes": [
+   {
+    "id": "arinto-dos-acores",
+    "name": "Arinto dos Açores"
+   },
+   {
+    "id": "verdelho-branco",
+    "name": "Verdelho"
+   },
+   {
+    "id": "terrantez-do-pico",
+    "name": "Terrantez do Pico"
+   }
+  ],
+  "note": "All four white wine categories are authorised under current IVV AM01 (PDO-PT-A1445-AM01), with a 70 hl/ha maximum yield and >= 85% principal varieties (Arinto dos Açores, Verdelho, Terrantez do Pico) + <= 15% secondary (Galego Dourado, Malvasia Fina).",
+  "sources": [
+   {
+    "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Pico.pdf",
+    "title": "Caderno de Especificações DO Pico (IVV AM01 / PDO-PT-A1445-AM01, Reg. (EU) 2024/2792)",
+    "publisher": "Instituto da Vinha e do Vinho (IVV), Portugal",
+    "accessed": "2027-01-02",
+    "tier": "official"
+   }
+  ]
+ }
+}
