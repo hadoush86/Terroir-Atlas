@@ -40,19 +40,19 @@ for g in GRAPES:
             G_KEYS.setdefault(k, set()).add(g["id"])
 
 # current layout: section 6 heading in each official language
-NEW_HEAD = re.compile(r"^\s*6\s*\.\s*(VITIGNI PRINCIPALI|C[ÉE]PAGES PRINCIPAUX|MAIN WINE GRAPE|WINE GRAPES|WICHTIGSTE KELTERTRAUBEN|"
+NEW_HEAD = re.compile(r"^\s*[67]\s*\.\s*(VITIGNI PRINCIPALI|K[YΎ]ΡΙΑ\s+ΟΙΝΟΠΟΙ|Κ[ΥΎ]ΡΙΑ\s+ΟΙΝΟΠΟΙ|C[ÉE]PAGES PRINCIPAUX|MAIN WINE GRAPE|WINE GRAPES|WICHTIGSTE KELTERTRAUBEN|"
                       r"HAUPTREBSORTE|FONTOSABB BORSZ|WIJNDRUIVEN|BELANGRIJKSTE|HLAVN[ÍI] MO[ŠS]TOV|HLAVN[ÉE] MU[ŠS]TOV|VINI[ČC] HROZNOROD|"
                       r"PRIM[ÆA]RE DRUESORTER|ОСНОВЕН ВИНЕН СОРТ|ΟΙΝΟΠΟΙ|PRINCIPAIS (UVAS|CASTAS)|PRINCIPALELE SOIURI|SOIURI(LE)? "
                       r"PRINCIPAL|GLAVNE SORTE|GLAVNE VINSKE SORTE|ГЛАВН|NAJWA[ŻZ]NIEJSZE|HUVUDDRUVSORT|PAGRINDIN|GALVEN|PEAMISED)", re.I)
 # older layout: item a. of section 6
 OLD_A = re.compile(r"^\s*a\s*[.)]\s*(Inventaire des principales|Inventory of main|Inventar der wichtigsten|Inventarul principalelor|"
                    r"Invent[áa]rio das principais|Απογραφή κύριων|Inventaris van de voornaamste|Inventario de las principales|"
-                   r"Inventario delle principali|Súpis hlavných|Soupis hlavních|Popis glavnih|Seznam glavnih|Opis glavnih|"
+                   r"Inventario delle principali|Súpis hlavných|Soupis hlavních|Popis glavnih|Popis osnovnih|Seznam glavnih|Opis glavnih|"
                    r"Списък на основните|Fortegnelse over de vigtigste|A fő|Wykaz głównych|Inventering av huvud)", re.I)
 END_NEW = re.compile(r"^\s*\d{1,2}\s*\.\s+\S")
 END_OLD = re.compile(r"^\s*(b\s*[.)]|\d{1,2}\s*\.\s+\S)")
 SKIP = re.compile(r"^(FASCICOLO|FORMÁLNÍ|ТЕХНИЧЕСКО|Номер|FICHE|FICHEIRO|TECHNICAL|TECHNISCHE|SCHEDA|ΤΕΧΝΙΚ|TERMÉKLEÍRÁS|N[uú]mero|Number|Numéro|Aktenzeichen|"
-                  r"Αριθμός|Numer|Číslo|Broj|\d+\s*/\s*\d+$|Ares\()", re.I)
+                  r"Αριθμός|Numer|Číslo|Broj|DOSARUL|Număr|TEHNIČNA|Številka|TECHNICKÁ|Postojeći|Stvoreno|\d+\s*/\s*\d+$|Ares\()", re.I)
 TAG = re.compile(r"\((MAIN|OIV|OTHER)\)\s*$", re.I)
 COLOUR = re.compile(r"\s+(N|B|Rs|G|Rg|Gr|R|n|b)\.?$")
 

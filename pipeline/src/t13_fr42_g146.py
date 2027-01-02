@@ -142,6 +142,8 @@ def apply_dgc(rid, dgc, local_name, year_val, year_note, _col, _gs, grape_list, 
     srcs = [CDC_TOURAINE, ARR_TOURAINE_2026]
     d['classification']['year_created'] = {'value': year_val, 'note': year_note}
     d['grapes']['permitted'] = grape_list
+    if isinstance(d['grapes'].get('spec_names'), dict):
+        d['grapes']['spec_names'] = {k: v for k, v in d['grapes']['spec_names'].items() if k in grape_list}
     d['grapes']['note'] = grapes_note
     d['grapes']['sources'] = srcs
     dates = [{'year': 1939, 'event': 'AOC Coteaux de Touraine recognised for still wines (decree of 24 December 1939; renamed Touraine 1953)'}]
