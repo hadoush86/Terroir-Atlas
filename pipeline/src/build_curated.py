@@ -35678,6 +35678,154 @@ for rid in list(C):
             raw = raw.replace('Banatski rejon / Banat', 'Severno-srednje banatski rejon / Severni-srednji Banat (formerly Banatski rejon / Banat)')
             C[rid] = json.loads(raw)
 
+
+# Fix Programme 2 — Group A (ta-v10-445): A1 canonical-schema normalisation across all non-canonical curated files
+def _normalise_canonical_curated(C_map):
+    _NON_CANON = {'story', 'look', 'smell', 'rules', 'beginner'}
+    _COL_WORD = {
+        'red': 'red', 'white': 'white', 'rose': 'rosé', 'sparkling': 'sparkling',
+        'sweet': 'sweet', 'fortified': 'fortified', 'orange': 'amber', 'amber': 'amber',
+    }
+    _BR_COLOURS = {
+        'br-altos-montes': 'Red, white and sparkling',
+        'br-bituruna': 'Red and white',
+        'br-farroupilha': 'White, sparkling and fortified',
+        'br-monte-belo': 'Red, white and sparkling',
+        'br-pinto-bandeira': 'Red, white and sparkling',
+        'br-sul-de-minas': 'Red and white',
+        'br-vale-dos-vinhedos-ip': 'Red, white and sparkling',
+        'br-vales-da-uva-goethe': 'White and sparkling',
+    }
+    wgrapes_p = ROOT / 'data/web/grapes.json'
+    wgrapes = json.loads(wgrapes_p.read_text('utf8')) if wgrapes_p.exists() else {}
+
+    def _fmt_cols(cols):
+        words = []
+        for x in cols:
+            w = _COL_WORD.get(str(x).lower())
+            if w and w not in words:
+                words.append(w)
+        if not words:
+            return None
+        if len(words) == 1:
+            return words[0].capitalize()
+        return (', '.join(words[:-1]) + ' and ' + words[-1]).capitalize()
+
+    def _merge_src(a, b):
+        out = list(a or [])
+        seen = {s.get('url') for s in out if isinstance(s, dict)}
+        for s in (b or []):
+            if isinstance(s, dict) and s.get('url') not in seen:
+                out.append(s)
+                seen.add(s.get('url'))
+        return out
+
+    count = 0
+    for rid, c in list(C_map.items()):
+        if not (_NON_CANON & set(c.keys())):
+            continue
+        count += 1
+        reg_p = ROOT / f'data/regions/{rid}.json'
+        reg = json.loads(reg_p.read_text('utf8')) if reg_p.exists() else {}
+        rname = (reg.get('name') or {}).get('translit') or (reg.get('name') or {}).get('local') or rid
+        rloc = (reg.get('name') or {}).get('local') or rname
+
+        # Fallback official sources from existing fields or region identity_sources
+        def_src = []
+        for fld in ('area', 'levels', 'grapes', 'rules'):
+            v = c.get(fld)
+            if isinstance(v, dict) and v.get('src'):
+                def_src = _merge_src(def_src, v['src'])
+                break
+        if not def_src and reg.get('identity_sources'):
+            def_src = [
+                {k: s[k] for k in ('url', 'title', 'publisher', 'accessed') if k in s}
+                for s in reg['identity_sources'][:2] if isinstance(s, dict) and s.get('url')
+            ]
+
+        # 1. Fold real look/smell text into taste, drop look & smell
+        look = c.pop('look', None)
+        smell = c.pop('smell', None)
+        extra_sensory = []
+        if isinstance(look, dict) and look.get('text'):
+            extra_sensory.append('Appearance: ' + look['text'].strip())
+        if isinstance(smell, dict) and smell.get('text'):
+            extra_sensory.append('Aroma: ' + smell['text'].strip())
+        if extra_sensory:
+            t = c.get('taste')
+            if isinstance(t, dict) and t.get('text'):
+                t['text'] = t['text'].rstrip() + ' ' + ' '.join(extra_sensory)
+                t['src'] = _merge_src(t.get('src'), (look or {}).get('src') or (smell or {}).get('src'))
+            else:
+                c['taste'] = {'text': ' '.join(extra_sensory), 'src': (look or {}).get('src') or (smell or {}).get('src') or def_src}
+
+        # 2. Fold rules into levels (if not already present), drop rules
+        rules = c.pop('rules', None)
+        if isinstance(rules, dict) and rules.get('text'):
+            rtxt = rules['text'].strip()
+            lvl = c.get('levels')
+            if isinstance(lvl, dict) and lvl.get('text'):
+                rtxt = rtxt.replace('rather than maximum yield or grape-list limits', 'rather than yield or grape-list limits')
+                if rtxt[:45].lower() not in lvl['text'].lower() and not (rid.startswith('nz-') and 'Geographical Indications (Wine and Spirits) Registration Act 2006' in lvl['text']):
+                    lvl['text'] = lvl['text'].rstrip() + ' ' + rtxt
+                lvl['src'] = _merge_src(lvl.get('src'), rules.get('src'))
+            else:
+                c['levels'] = rules
+
+        # 3. Fold story into style (when style is missing), drop story & beginner
+        story = c.pop('story', None)
+        c.pop('beginner', None)
+        stxt = story['text'].strip() if isinstance(story, dict) and story.get('text') else (story.strip() if isinstance(story, str) else '')
+        ssrc = story.get('src') if isinstance(story, dict) and story.get('src') else def_src
+        if not c.get('style') and stxt:
+            c['style'] = {'text': stxt, 'src': ssrc}
+
+        # 4. Canonical colour (strictly from official region data or INPI product line; otherwise unset)
+        if not c.get('colour'):
+            if rid in _BR_COLOURS:
+                c['colour'] = _BR_COLOURS[rid]
+            else:
+                cols = (reg.get('styles') or {}).get('colours') or []
+                fc = _fmt_cols(cols)
+                if fc:
+                    c['colour'] = fc
+
+        # 5. Canonical grape (strictly <=3 real varieties from official region data; otherwise unset)
+        if not c.get('grape'):
+            gobj = reg.get('grapes') or {}
+            g_ids = list(gobj.get('principal') or []) or list(gobj.get('permitted') or [])
+            g_names = []
+            for gid in g_ids:
+                nm = wgrapes[gid][0] if gid in wgrapes else gid.replace('-', ' ').title()
+                if nm not in g_names:
+                    g_names.append(nm)
+                if len(g_names) >= 3:
+                    break
+            if not g_names:
+                for u in (gobj.get('unresolved') or []):
+                    nm = u.get('name') if isinstance(u, dict) else (u if isinstance(u, str) else None)
+                    if nm and nm not in g_names:
+                        g_names.append(nm)
+                    if len(g_names) >= 3:
+                        break
+            if g_names:
+                c['grape'] = ', '.join(g_names[:3])
+
+        # 6. Canonical serving, pronunciation, age, producers
+        if 'temp' not in c:
+            c['temp'] = MIX_TEMP9
+        if 'glass' not in c:
+            c['glass'] = MIX_GLASS9
+        if 'decant' not in c:
+            c['decant'] = {'na': f'Not available: no checked source gives decanting advice for {rname} wines.'}
+        if 'age' not in c:
+            c['age'] = {'na': f'Not available: no checked official source states how many years {rname} wines keep.'}
+        if 'producers' not in c:
+            c['producers'] = {'tiers': [], 'note': f'Tiers not given: no official ranking of {rname} estates exists. Any names under “Producers to know” are unranked.'}
+        if 'say' not in c:
+            c['say'] = [{'text': rloc, 'na': f'No checked pronunciation source gives a standard guide for {rname}.', 'src': def_src}]
+
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
@@ -35768,6 +35916,7 @@ if __name__ == '__main__':
         elif rid == 'rs-knjazhevachki-knjazevac':
             c = json.loads(json.dumps(c, ensure_ascii=False).replace('Књажевачки/Кnjazevac', 'Књажевачки/Knjazevac'))
         C[rid] = c
+    _normalise_canonical_curated(C)
     # a guide whose food line says "Not available" gets no tag in the food filter: no source names a dish for it
     for c in C.values():
         if (c.get('food') or {}).get('na') and c.get('foods'):
