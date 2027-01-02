@@ -244,8 +244,23 @@ async function countryGuideData(iso, c, list) {
  *  (e.g. premier cru climats) inside it; France grouped by its official wine basins (Décret n° 2008-1359).
  *  #c-all is the full flat list, shown only while the find box has text. */
 function groupedList(list, iso) {
-  const ids = new Set(list.map(r => r.id)), kids = new Map();
-  for (const r of list) if (r.parent && ids.has(r.parent)) kids.set(r.parent, (kids.get(r.parent) || 0) + 1);
+  const ids = new Set(list.map(r => r.id)), byId = new Map(list.map(r => [r.id, r])), direct = new Map();
+  const addEdge = (a, b) => { if (a !== b && ids.has(a) && ids.has(b)) (direct.get(a) || direct.set(a, new Set()).get(a)).add(b); };
+  for (const r of list) {
+    if (r.parent) addEdge(r.parent, r.id);
+    for (const k of r.kids || []) addEdge(r.id, k);
+  }
+  const kids = new Map();
+  for (const r of list) {
+    const seen = new Set(), q = [...(direct.get(r.id) || [])];
+    while (q.length) {
+      const cur = q.shift();
+      if (cur === r.id || seen.has(cur)) continue;
+      seen.add(cur);
+      for (const nxt of direct.get(cur) || []) if (!seen.has(nxt)) q.push(nxt);
+    }
+    if (seen.size) kids.set(r.id, seen.size);
+  }
   const top = list.filter(r => !r.parent || !ids.has(r.parent));
   const flat = `<div id="c-all" hidden>${list.map(r => regionButton(r)).join('')}</div>`;
   const btn = r => kids.get(r.id) ? regionButton(r).replace('</button>', `<span class="src"> · ${fmt(kids.get(r.id))} named site${kids.get(r.id) === 1 ? '' : 's'} inside</span></button>`) : regionButton(r);
@@ -715,9 +730,49 @@ export async function regionSheet(id, meta) {
   const [r, rs, cs, gn, w, sd, vb, bk, t, cu, vit] = await Promise.all([getJSON(`data/regions/${id}.json`), regions(), countries(), grapeNames(), wineData(id), sommData(id), vintageBlock(id, { heading: 'h3' }).catch(() => ''), r0 === 'FR' ? banks() : null, typicalData(id), curatedData(id), r0 === 'FR' ? vitaceae() : null]);
   const vitEntry = vit?.regions?.[id] || null;
   const c = cs.find(x => x.iso === r.country), cl = r.classification, name = nname(r.name), by = new Map(rs.map(x => [x.id, x]));
-  const kids = rs.filter(x => x.parent === id), parent = r.parent ? by.get(r.parent) : null;
-  const isSub = !!parent, kind = isSub ? 'subregion' : 'region';
-  const me = by.get(id), inside = me?.in ? by.get(me.in) : null, inner = rs.filter(x => x.in === id);
+  const me = by.get(id), parent = r.parent ? by.get(r.parent) : null;
+  const alsoParents = (cl.also_within || []).map(x => by.get(x)).filter(x => x && x.id !== parent?.id);
+  const allParents = parent ? [parent, ...alsoParents] : alsoParents;
+  const isSub = allParents.length > 0, kind = isSub ? 'subregion' : 'region';
+  const inside = me?.in ? by.get(me.in) : null, inner = rs.filter(x => x.in === id);
+  // Collect all descendant sub-regions via both kids[] and parent pointers (grouped by nesting tier)
+  const descIds = new Set(), qDesc = [...(r.children || []), ...(me?.kids || []), ...rs.filter(x => x.parent === id).map(x => x.id)];
+  while (qDesc.length) {
+    const cur = qDesc.shift();
+    if (!cur || cur === id || descIds.has(cur) || !by.has(cur)) continue;
+    descIds.add(cur);
+    const node = by.get(cur);
+    for (const k of node.kids || []) if (!descIds.has(k)) qDesc.push(k);
+    for (const x of rs) if (x.parent === cur && !descIds.has(x.id)) qDesc.push(x.id);
+  }
+  const byName = (a, b) => rname(a).localeCompare(rname(b));
+  const kids = [...descIds].map(x => by.get(x)).sort(byName);
+  const childOf = new Map();
+  for (const a of descIds) {
+    const na = by.get(a);
+    for (const b of na.kids || []) if (descIds.has(b) && b !== a) (childOf.get(b) || childOf.set(b, new Set()).get(b)).add(a);
+    if (na.parent && descIds.has(na.parent) && na.parent !== a) (childOf.get(a) || childOf.set(a, new Set()).get(a)).add(na.parent);
+  }
+  const depthMemo = new Map();
+  const depthOf = (x, stack = new Set()) => {
+    if (depthMemo.has(x)) return depthMemo.get(x);
+    if (stack.has(x)) return 0;
+    stack.add(x);
+    let d = 0;
+    for (const p0 of childOf.get(x) || []) d = Math.max(d, 1 + depthOf(p0, stack));
+    stack.delete(x);
+    depthMemo.set(x, d);
+    return d;
+  };
+  const kidTiers = [];
+  for (const k of kids) { const d = depthOf(k.id); (kidTiers[d] || (kidTiers[d] = [])).push(k); }
+  const isUS = r.country === 'US';
+  const tierLabel = i => isUS
+    ? (i === 0 ? 'Direct sub-AVAs' : `Tier ${i + 1} nested sub-AVAs`)
+    : (i === 0 ? 'Direct sub-regions' : `Tier ${i + 1} nested sub-regions`);
+  const kidsBody = kidTiers.length > 1
+    ? kidTiers.map((t0, i) => `<h4>${tierLabel(i)} (${t0.length})</h4>${t0.map(k => regionButton(k)).join('')}`).join('')
+    : kids.map(k => regionButton(k)).join('');
   // a picture or an opening view that is not the area's own is said so, in both modes; an area with its own keeps its own note
   const land = me && !nearestArea(me, by, ownPhoto) ? await getJSON('data/web/badges.json').then(b => b.countries?.[me.c]?.landmark || '', () => null) : null;
   const photoNote = (me && borrowedNote(me, by, land)) || r.location?.photo_note;
@@ -726,12 +781,14 @@ export async function regionSheet(id, meta) {
   const legal = cu?.kind === 'legal';
 
   // ---- Shared canonical building blocks
-  const parentHTML = isSub ? `<p>Part of ${regionButton(parent)}</p>` : '';
+  const parentHTML = isSub ? `<p>Part of ${allParents.map(regionButton).join(' · ')}</p>` : '';
   const bankHTML = bankBlock(id, bk, rs, 'h3');
   const hierarchyParts = [];
   if (kids.length) hierarchyParts.push(kids.length > 6
-    ? `<details class="fold"><summary>${kidsTitle(kids)} (${kids.length})</summary>${kidsNote(kids, r)}${kids.map(k => regionButton(k)).join('')}</details>`
-    : `<h3>${kidsTitle(kids)}</h3>${kidsNote(kids, r)}${kids.map(k => regionButton(k)).join('')}`);
+    ? `<details class="fold"><summary>${kidsTitle(kids)} (${kids.length})</summary>${kidsNote(kids, r)}${kidsBody}</details>`
+    : `<h3>${kidsTitle(kids)}</h3>${kidsNote(kids, r)}${kidsBody}`);
+  const overlaps = (cl.partial_overlaps || []).map(x => by.get(x)).filter(Boolean).sort(byName);
+  if (overlaps.length) hierarchyParts.push(`<h3>Partial overlaps</h3><p class="note">Partially overlaps these areas (neither wholly contains the other):</p>${overlaps.map(k => regionButton(k)).join('')}`);
   if (me?.bs?.length) hierarchyParts.push(`<p>Wine basin: ${me.bs.map(b => esc(FR_BASINS[b] || b)).join(' and ')}</p><p class="note">Under the annex of Décret n° 2008-1359 (Journal officiel, 20 December 2008), placed from the départements and cantons the area covers.</p>`);
   if (bankHTML) hierarchyParts.push(bankHTML);
   if (!isSub && inside) hierarchyParts.push(`<p>Lies within the official area of ${regionButton(inside)}</p>`);
@@ -1280,7 +1337,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-447';
+export const APP_VERSION = 'ta-v10-448';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
