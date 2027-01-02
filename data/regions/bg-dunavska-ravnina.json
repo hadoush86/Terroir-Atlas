@@ -125,33 +125,138 @@
  },
  "grapes": {
   "permitted": [
+   "savagnin-blanc",
    "aligote",
-   "cabernet-sauvignon",
-   "chardonnay-blanc",
-   "dimyat",
-   "kadarka-kek",
+   "riesling-weiss",
+   "trebbiano-toscano",
    "mavrud",
-   "merlot-noir",
-   "misket-cherven",
-   "muscat-ottonel",
-   "pamid",
-   "rkatsiteli",
    "siroka-melniska",
-   "trebbiano-toscano"
+   "kadarka-kek",
+   "chardonnay-blanc",
+   "muscat-ottonel",
+   "dimyat",
+   "misket-cherven",
+   "rkatsiteli",
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "pamid",
+   "sauvignon-blanc",
+   "muscat-a-petits-grains-blancs",
+   "welschriesling",
+   "pinot-gris",
+   "feteasca-alba",
+   "viognier",
+   "harslevelue",
+   "furmint",
+   "pecsi-szagos",
+   "misket-varnenski",
+   "chernomorski-briliant",
+   "feteasca-regala",
+   "silvaner-gruen",
+   "mueller-thurgau-weiss",
+   "berbecel",
+   "misket-kailashki",
+   "chenin-blanc",
+   "roussanne",
+   "colombard",
+   "cabernet-franc",
+   "pinot-noir",
+   "gamay-noir",
+   "buket",
+   "syrah",
+   "rubin",
+   "trakiiska-slava",
+   "gamay-teinturier-freaux",
+   "cinsaut",
+   "evmolpiya",
+   "melnishki-rubin",
+   "melnik-82",
+   "garnacha-tinta",
+   "pinot-meunier",
+   "hebros",
+   "alicante-henri-bouschet",
+   "melnishka-ranna",
+   "grand-noir",
+   "carmenere",
+   "verdot-petit",
+   "cot",
+   "marselan"
   ],
-  "unresolved": [],
+  "unresolved": [
+   {
+    "name": "Сунгурларски бисер",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Поморийски бисер",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Камчия",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Мискет марковски",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Мискет сандански",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Мискет сунгурларски",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Черноморски еликсир",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Ахелой",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Орфей",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Септемврийски рубин",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Мелник юбилеен 1300",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Кукленски Мавруд",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Плевенски колорит",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Дунавска Гъмза",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Гергана",
+    "why": "not in data/grapes catalogue"
+   }
+  ],
   "sources": [
    {
-    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "eAmbrosia single document PGI-BG-A1538",
-    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-    "accessed": "2026-12-13",
-    "tier": "official",
-    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-BG-A1538_sd0.txt."
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:C_202503462",
+    "title": "PGI-BG-A1538 Dunavska ravnina — Single Document (11768) and Reg. (EU) 2025/2339 (OJ C/2025/3462)",
+    "publisher": "European Commission, eAmbrosia / EUR-Lex",
+    "accessed": "2027-01-02",
+    "tier": "official"
    }
   ],
   "principal": [
+   "savagnin-blanc",
    "aligote",
+   "riesling-weiss",
    "trebbiano-toscano",
    "mavrud",
    "siroka-melniska",
@@ -166,19 +271,20 @@
    "pamid"
   ],
   "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PGI-BG-A1538",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-BG-A1538_sd0.txt."
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:C_202503462",
+   "title": "PGI-BG-A1538 Dunavska ravnina — Single Document (11768) and Reg. (EU) 2025/2339 (OJ C/2025/3462)",
+   "publisher": "European Commission, eAmbrosia / EUR-Lex",
+   "accessed": "2027-01-02",
+   "tier": "official"
   },
   "principal_unresolved": [
    "15 Траминер",
    "13 Ризлинг"
   ],
   "spec_names": {
+   "savagnin-blanc": "Траминер",
    "aligote": "Алиготе",
+   "riesling-weiss": "Ризлинг",
    "trebbiano-toscano": "Юни блан",
    "mavrud": "Мавруд",
    "siroka-melniska": "Широка мелнишка лоза",
@@ -190,9 +296,51 @@
    "rkatsiteli": "Ркацители",
    "merlot-noir": "Мерло",
    "cabernet-sauvignon": "Каберне совиньон",
-   "pamid": "Памид"
+   "pamid": "Памид",
+   "sauvignon-blanc": "Совиньон блан",
+   "muscat-a-petits-grains-blancs": "Тамянка",
+   "welschriesling": "Ризлинг италиански",
+   "pinot-gris": "Пино гри",
+   "feteasca-alba": "Фетяска алба",
+   "viognier": "Вионие",
+   "harslevelue": "Харш лавелю",
+   "furmint": "Фурминт",
+   "pecsi-szagos": "Мискет врачански",
+   "misket-varnenski": "Мискет варненски",
+   "chernomorski-briliant": "Черноморски брилянт",
+   "feteasca-regala": "Фетяска регала",
+   "silvaner-gruen": "Силванер",
+   "mueller-thurgau-weiss": "Мюлер тюргао",
+   "berbecel": "Кокорко",
+   "misket-kailashki": "Мискет кайлъшки",
+   "chenin-blanc": "Шенин блан",
+   "roussanne": "Русан",
+   "colombard": "Коломбар",
+   "cabernet-franc": "Каберне фран",
+   "pinot-noir": "Пино ноар",
+   "gamay-noir": "Гаме ноар",
+   "buket": "Букет",
+   "syrah": "Сира",
+   "rubin": "Рубин",
+   "trakiiska-slava": "Тракийска слава",
+   "gamay-teinturier-freaux": "Гаме фрео",
+   "cinsaut": "Сензо",
+   "evmolpiya": "Евмолпия",
+   "melnishki-rubin": "Мелнишки рубин",
+   "melnik-82": "Мелник 82",
+   "garnacha-tinta": "Гренаш",
+   "pinot-meunier": "Мьоние",
+   "hebros": "Хеброс",
+   "alicante-henri-bouschet": "Аликант буше",
+   "melnishka-ranna": "Ранна мелнишка лоза",
+   "grand-noir": "Гран ноар",
+   "carmenere": "Карменер",
+   "verdot-petit": "Пети вердо",
+   "cot": "Малбек",
+   "marselan": "Марселан"
   },
-  "note": "Main grapes as the single document lists them; the full permitted list is not in the sources loaded so far. 2 names in that list could not be matched to a variety in the atlas: 15 Траминер, 13 Ризлинг."
+  "note": "Re-extracted from PGI-BG-A1538 (15 main §6a + 55 other §6c varieties, plus Gergana and Marselan under Reg. (EU) 2025/2339). Unmatched Bulgarian-bred varieties are kept in unresolved.",
+  "spec_names_source": "PGI-BG-A1538 Dunavska ravnina — Single Document (11768) and Reg. (EU) 2025/2339 (OJ C/2025/3462)"
  },
  "gaps": {
   "items": [
@@ -214,12 +362,13 @@
  },
  "styles": {
   "colours": [
-   "red",
    "white",
+   "red",
    "rose"
   ],
   "eu_categories": [
-   "Wine"
+   "Wine",
+   "Quality Sparkling Wine"
   ],
   "colours_words": "Бели вина | Розе | Червени вина",
   "colours_source": {
@@ -228,7 +377,21 @@
    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
    "accessed": "2026-12-23",
    "tier": "official"
-  }
+  },
+  "rules": {
+   "max_yield_kg_ha": 13000.0,
+   "max_yield_hl_ha": 91.0,
+   "note": "Maximum yield 13,000 kg/ha and 70 l wine per 100 kg grapes (91 hl/ha); quality sparkling wine produced by traditional method with >= 6 months on lees (Reg. (EU) 2025/2339)."
+  },
+  "sources": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:C_202503462",
+    "title": "PGI-BG-A1538 Dunavska ravnina — Single Document (11768) and Reg. (EU) 2025/2339 (OJ C/2025/3462)",
+    "publisher": "European Commission, eAmbrosia / EUR-Lex",
+    "accessed": "2027-01-02",
+    "tier": "official"
+   }
+  ]
  },
  "history": {
   "text": "The EU register lists Dunavska ravnina as a Protected Geographical Indication (PGI) for wine, with protection dated 28 April 2007.",

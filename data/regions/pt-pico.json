@@ -13,18 +13,18 @@
   "register_id": "PDO-PT-A1445",
   "status": "registered",
   "year_created": {
-   "value": 1996,
+   "value": 1994,
    "unit": "year",
    "sources": [
     {
-     "url": "https://whc.unesco.org/en/list/1117/",
-     "title": "Landscape of the Pico Island Vineyard Culture (inscribed 2004)",
-     "publisher": "UNESCO World Heritage Centre",
-     "accessed": "2026-12-26",
+     "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-1994-496135",
+     "title": "Decreto-Lei n.º 17/94, de 25 de janeiro: Regiões Vitivinícolas dos Açores (Biscoitos, Graciosa, Pico)",
+     "publisher": "Diário da República, Portugal",
+     "accessed": "2027-01-02",
      "tier": "official"
     }
    ],
-   "note": "EU PDO protection recorded from 15 November 1996 (eAmbrosia PDO-PT-A1445); UNESCO World Heritage landscape inscribed in 2004."
+   "note": "Recognised by Decreto-Lei n.º 17/94 of 25 January 1994 (EU PDO-PT-A1445; UNESCO World Heritage landscape inscribed in 2004)."
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -87,90 +87,65 @@
  },
  "grapes": {
   "permitted": [
-   "arinto",
-   "boal-branco",
-   "fernao-pires",
-   "galego-dourado",
-   "generosa",
-   "sercial",
-   "terrantez",
+   "arinto-dos-acores",
+   "verdelho-branco",
    "terrantez-do-pico",
-   "verdelho-branco"
+   "galego-dourado",
+   "malvasia-fina"
   ],
-  "unresolved": [
-   {
-    "name": "Malvasia",
-    "why": "ambiguous: [107, 213, 2473, 2742, 5082, 5648, 7256, 7266, 7269, 9927, 12231, 12628, 12989, 13127, 15162, 15674, 15676, 17676, 17689, 22730, 22968, 23555, 40880]"
-   },
-   "Malvasia"
-  ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Re-extracted from current IVV AM01 Caderno de Especificações (PDO-PT-A1445-AM01): 3 principal varieties (>= 85%: Arinto dos Açores PRT50218, Verdelho PRT50317, Terrantez do Pico PRT50216) and 2 secondary varieties (<= 15%: Galego Dourado PRT52913, Malvasia Fina PRT52512).",
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
-   },
-   {
-    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "eAmbrosia single document PDO-PT-A1445",
-    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-    "accessed": "2026-12-13",
-    "tier": "official",
-    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-PT-A1445_sd0.txt."
+    "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Pico.pdf",
+    "title": "Caderno de Especificações DO Pico (IVV AM01 / PDO-PT-A1445-AM01, Reg. (EU) 2024/2792)",
+    "publisher": "Instituto da Vinha e do Vinho (IVV), Portugal",
+    "accessed": "2027-01-02",
+    "tier": "official"
    }
   ],
   "spec_names": {
-   "arinto": "Arinto",
-   "boal-branco": "Boal Branco",
-   "fernao-pires": "Fernão Pires",
+   "arinto-dos-acores": "Arinto dos Açores",
+   "verdelho-branco": "Verdelho",
+   "terrantez-do-pico": "Terrantez do Pico",
    "galego-dourado": "Galego Dourado",
-   "generosa": "Generosa",
-   "sercial": "Sercial",
-   "terrantez": "Terrantez",
-   "terrantez-do-pico": "Terrantez Do Pico",
-   "verdelho-branco": "Verdelho"
+   "malvasia-fina": "Malvasia Fina"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "spec_names_source": "Caderno de Especificações DO Pico (IVV AM01 / PDO-PT-A1445-AM01, Reg. (EU) 2024/2792)",
   "principal": [
+   "arinto-dos-acores",
    "verdelho-branco",
-   "boal-branco",
-   "arinto",
-   "generosa",
-   "galego-dourado",
-   "fernao-pires",
-   "sercial",
-   "terrantez-do-pico",
-   "terrantez"
+   "terrantez-do-pico"
   ],
   "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PDO-PT-A1445",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-PT-A1445_sd0.txt."
+   "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Pico.pdf",
+   "title": "Caderno de Especificações DO Pico (IVV AM01 / PDO-PT-A1445-AM01, Reg. (EU) 2024/2792)",
+   "publisher": "Instituto da Vinha e do Vinho (IVV), Portugal",
+   "accessed": "2027-01-02",
+   "tier": "official"
   }
  },
  "styles": {
   "eu_categories": [
-   "Liqueur Wine"
+   "Wine",
+   "Sparkling Wine",
+   "Liqueur Wine",
+   "Wine of Overripe Grapes"
   ],
   "rules": {
-   "max_yield_hl_ha": 50.0
+   "max_yield_hl_ha": 70.0,
+   "note": "Maximum yield 70 hl/ha across all four categories (Wine, Sparkling Wine, Liqueur Wine, Wine of Overripe Grapes); min 36 months ageing before bottling for Liqueur Wine and Overripe-Grape Wine (PDO-PT-A1445-AM01)."
   },
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Pico.pdf",
+    "title": "Caderno de Especificações DO Pico (IVV AM01 / PDO-PT-A1445-AM01, Reg. (EU) 2024/2792)",
+    "publisher": "Instituto da Vinha e do Vinho (IVV), Portugal",
+    "accessed": "2027-01-02",
+    "tier": "official"
    }
+  ],
+  "colours": [
+   "white"
   ]
  },
  "official_texts": {
