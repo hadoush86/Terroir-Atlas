@@ -1,0 +1,149 @@
+{
+ "id": "ge-guriis-chkhaveri",
+ "name": {
+  "local": "გურიის ჩხავერი",
+  "translit": "Guriis Chkhaveri"
+ },
+ "country": "GE",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "Georgia: appellation of origin (Law of Georgia on Vine and Wine; registered by Sakpatenti)",
+  "level": "Appellation of origin",
+  "level_local": "ადგილწარმოშობის დასახელება",
+  "eu_type": null,
+  "register_id": "Sakpatenti AO No. 992",
+  "status": "registered",
+  "year_created": {
+   "value": 2026,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.sakpatenti.gov.ge/media/django-summernote/2026-12-15/c76fc46c-9c1d-4d44-860b-77b36949a1a6.pdf",
+     "title": "Appellation of Origin of Goods: Guriis Chkhaveri (Registration No. 992, 15/12/2026)",
+     "publisher": "Sakpatenti — National Intellectual Property Center of Georgia",
+     "accessed": "2027-01-02",
+     "tier": "official"
+    }
+   ],
+   "note": "Year of registration as an appellation of origin (15 December 2026)."
+  },
+  "governing_body": "National Wine Agency of Georgia; Sakpatenti (National Intellectual Property Center)",
+  "status_note": "Registration date as shown by Sakpatenti: 15/12/2026 (Registration No. 992). First wine appellation of origin in Guria (Ozurgeti, Chokhatauri and Lanchkhuti Municipalities)."
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.sakpatenti.gov.ge/en/state_registry/",
+   "title": "State Registry of Appellations of Origin and Geographical Indications — No. 992 Guriis Chkhaveri",
+   "publisher": "Sakpatenti — National Intellectual Property Center of Georgia",
+   "accessed": "2027-01-02",
+   "tier": "official"
+  },
+  {
+   "url": "https://www.sakpatenti.gov.ge/media/django-summernote/2026-12-15/c76fc46c-9c1d-4d44-860b-77b36949a1a6.pdf",
+   "title": "Appellation of Origin of Goods: Guriis Chkhaveri (Registration No. 992, 15/12/2026)",
+   "publisher": "Sakpatenti — National Intellectual Property Center of Georgia",
+   "accessed": "2027-01-02",
+   "tier": "official"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   42.23945,
+   42.01896
+  ],
+  "bbox": [
+   42.11945,
+   41.89896,
+   42.35945,
+   42.13896
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/615118/chokhatauri.html",
+    "title": "Chokhatauri, Guria",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2027-01-02",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Approximate marker in Chokhatauri Municipality, Guria (microzone spans Ozurgeti, Chokhatauri and Lanchkhuti Municipalities at 50–350 m a.s.l.)."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [
+   "Chkhaveri"
+  ],
+  "note": "Exclusively Chkhaveri grown in Ozurgeti, Chokhatauri and Lanchkhuti Municipalities; all other varieties are prohibited (Sakpatenti AO No. 992 §1 & §6.1).",
+  "rule_text": "Wine \"Guriis Chkhaveri\" may be produced exclusively from grapes of the Chkhaveri variety grown in the Guriis Chkhaveri microzone. The use of other grape varieties is prohibited.",
+  "sources": [
+   {
+    "url": "https://www.sakpatenti.gov.ge/media/django-summernote/2026-12-15/c76fc46c-9c1d-4d44-860b-77b36949a1a6.pdf",
+    "title": "Appellation of Origin of Goods: Guriis Chkhaveri (Registration No. 992, 15/12/2026)",
+    "publisher": "Sakpatenti — National Intellectual Property Center of Georgia",
+    "accessed": "2027-01-02",
+    "tier": "official"
+   }
+  ]
+ },
+ "history": {
+  "text": "Guriis Chkhaveri (გურიის ჩხავერი) was registered by Sakpatenti as Appellation of Origin No. 992 on 15 December 2026 — the first wine appellation of origin in Guria (Ozurgeti, Chokhatauri and Lanchkhuti Municipalities) and Georgia's 34th registered wine appellation of origin.",
+  "key_dates": [
+   {
+    "year": 2026,
+    "event": "Registered as Appellation of Origin No. 992 by Sakpatenti (15 December 2026)."
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.sakpatenti.gov.ge/media/django-summernote/2026-12-15/c76fc46c-9c1d-4d44-860b-77b36949a1a6.pdf",
+    "title": "Appellation of Origin of Goods: Guriis Chkhaveri (Registration No. 992, 15/12/2026)",
+    "publisher": "Sakpatenti — National Intellectual Property Center of Georgia",
+    "accessed": "2027-01-02",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.sakpatenti.gov.ge/en/state_registry/",
+    "title": "State Registry of Appellations of Origin and Geographical Indications — No. 992 Guriis Chkhaveri",
+    "publisher": "Sakpatenti — National Intellectual Property Center of Georgia",
+    "accessed": "2027-01-02",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "colours": [
+   "white",
+   "rose",
+   "red",
+   "sparkling"
+  ],
+  "rules": {
+   "max_yield_t_ha": 8.0,
+   "max_yield_l_t": 650.0,
+   "altitude_m": "50-350",
+   "min_alcohol_pct": 11.0
+  },
+  "sources": [
+   {
+    "url": "https://www.sakpatenti.gov.ge/media/django-summernote/2026-12-15/c76fc46c-9c1d-4d44-860b-77b36949a1a6.pdf",
+    "title": "Appellation of Origin of Goods: Guriis Chkhaveri (Registration No. 992, 15/12/2026)",
+    "publisher": "Sakpatenti — National Intellectual Property Center of Georgia",
+    "accessed": "2027-01-02",
+    "tier": "official"
+   }
+  ]
+ }
+}
