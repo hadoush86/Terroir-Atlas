@@ -178,9 +178,10 @@ function railState(w) {
 
 // ---------------------------------------------------------------- places as round photos
 const dock = Object.assign(document.createElement('div'), { id: 'dock', hidden: true });
-dock.innerHTML = '<nav id="places" class="gl" aria-label="Places"></nav>';
+dock.innerHTML = '<nav id="places" class="gl" aria-label="Places"></nav><button type="button" id="places-next" class="pfold gl" aria-label="Scroll places right" hidden><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>';
 stage.appendChild(dock);
-const places = dock.firstChild;
+const places = dock.firstChild, placesNext = dock.querySelector('#places-next');
+placesNext.addEventListener('click', e => { e.stopPropagation(); places.scrollBy({ left: Math.max(204, Math.round(places.clientWidth * 0.65)), behavior: reducedMotion() ? 'auto' : 'smooth' }); });
 let placesKey = '';
 function item(o) {
   const src = o.src || thumb(o.img);
@@ -231,8 +232,11 @@ places.addEventListener('error', e => {
 }, true);
 function edges() {
   const o = places.scrollWidth > places.clientWidth + 2;
-  places.classList.toggle('ovl', o && places.scrollLeft > 4);
-  places.classList.toggle('ovr', o && places.scrollLeft < places.scrollWidth - places.clientWidth - 4);
+  const hasL = o && places.scrollLeft > 4;
+  const hasR = o && places.scrollLeft < places.scrollWidth - places.clientWidth - 4;
+  places.classList.toggle('ovl', hasL);
+  places.classList.toggle('ovr', hasR);
+  if (placesNext) placesNext.hidden = !hasR;
 }
 places.addEventListener('scroll', edges, { passive: true });
 // a mouse wheel scrolls the strip sideways
