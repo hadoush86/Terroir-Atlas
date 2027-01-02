@@ -62,21 +62,31 @@
  },
  "grapes": {
   "permitted": [
-   "columna",
-   "pinot-gris",
    "alicante-henri-bouschet",
-   "chardonnay-blanc",
+   "aligote",
    "aromat-de-iasi",
-   "iordan",
-   "rkatsiteli",
-   "syrah",
-   "riesling-weiss",
-   "welschriesling",
+   "babeasca-neagra",
+   "blaufraenkisch",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "columna",
    "crimposie",
-   "pinot-noir",
-   "novac",
+   "feteasca-alba",
+   "feteasca-neagra",
+   "feteasca-regala",
    "gewuerztraminer",
-   "blaufraenkisch"
+   "iordan",
+   "merlot-noir",
+   "muscat-a-petits-grains-blancs",
+   "muscat-ottonel",
+   "novac",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "rkatsiteli",
+   "sauvignon-blanc",
+   "syrah",
+   "welschriesling"
   ],
   "unresolved": [
    {
@@ -92,7 +102,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -113,8 +123,30 @@
   },
   "spec_names": {
    "gewuerztraminer": "Traminer aromat",
-   "blaufraenkisch": "Burgund Mare"
-  }
+   "blaufraenkisch": "Burgund Mare",
+   "muscat-a-petits-grains-blancs": "Tamâioasă românească",
+   "feteasca-neagra": "Fetească neagră",
+   "babeasca-neagra": "Băbească neagră",
+   "muscat-ottonel": "Muscat Ottonel",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "sauvignon-blanc": "Sauvignon",
+   "aligote": "Aligoté",
+   "merlot-noir": "Merlot",
+   "feteasca-regala": "Fetească regală",
+   "feteasca-alba": "Fetească albă"
+  },
+  "principal": [
+   "muscat-a-petits-grains-blancs",
+   "feteasca-neagra",
+   "babeasca-neagra",
+   "muscat-ottonel",
+   "cabernet-sauvignon",
+   "sauvignon-blanc",
+   "aligote",
+   "merlot-noir",
+   "feteasca-regala",
+   "feteasca-alba"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/ro/ro-colinele-dobrogei.geojson",
