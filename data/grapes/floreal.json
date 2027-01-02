@@ -1,0 +1,73 @@
+{
+  "id": "floreal",
+  "prime_name": "FLOREAL",
+  "display_name": "Floréal",
+  "vivc": 25805,
+  "wikidata": null,
+  "berry_colour": "blanc",
+  "utilization": "WINE GRAPE",
+  "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+  "species_class": "vinifera",
+  "piwi": true,
+  "synonyms": [
+    {
+      "name": "FLOREAL",
+      "source": "vivc",
+      "search": true,
+      "curated_note": "VIVC / French catalogue name"
+    }
+  ],
+  "origin": {
+    "country": "FRANCE",
+    "parents": [
+      "VILLARIS",
+      "VRH3159-2-12"
+    ],
+    "pedigree_confirmed_by_markers": true,
+    "breeder": "Schneider, Christophe-Joseph (INRAE)",
+    "year_crossed": 2002,
+    "sources": [
+      {
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=25805",
+        "title": "VIVC passport 25805 — FLOREAL",
+        "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+        "accessed": "2027-01-02",
+        "tier": "scholarly"
+      }
+    ]
+  },
+  "identity_sources": [
+    {
+      "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=25805",
+      "title": "VIVC passport 25805 — FLOREAL",
+      "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+      "accessed": "2027-01-02",
+      "tier": "scholarly"
+    }
+  ],
+  "regions": [
+    "fr-coteaux-varois-en-provence",
+    "fr-cotes-de-provence",
+    "fr-cotes-du-rhone-villages",
+    "fr-pays-des-bouches-du-rhone",
+    "fr-touraine"
+  ],
+  "inclusion": {
+    "reasons": [
+      "named_in_appellation"
+    ]
+  },
+  "completeness": {
+    "phase": "index",
+    "expert_reviewed": false,
+    "missing": [
+      "commercial-use filter (VIVC area table / national catalogues)",
+      "synonym curation",
+      "viticulture",
+      "wine",
+      "regions",
+      "area_by_country",
+      "sommelier"
+    ]
+  }
+}

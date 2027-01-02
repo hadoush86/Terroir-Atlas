@@ -1,0 +1,63 @@
+{
+  "id": "coliris",
+  "prime_name": "COLIRIS",
+  "display_name": "Coliris",
+  "vivc": 27557,
+  "wikidata": null,
+  "berry_colour": "noir",
+  "utilization": "WINE GRAPE",
+  "species": "VITIS INTERGENERIC CROSSING",
+  "species_class": "hybrid",
+  "piwi": true,
+  "synonyms": [],
+  "origin": {
+    "country": "FRANCE",
+    "parents": [
+      "BRONNER",
+      "VRH3179-90-7"
+    ],
+    "pedigree_confirmed_by_markers": true,
+    "breeder": "INRAE (UMR 1287 EGFV / ISVV)",
+    "year_crossed": null,
+    "sources": [
+      {
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=27557",
+        "title": "VIVC passport 27557 — COLIRIS",
+        "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+        "accessed": "2027-01-02",
+        "tier": "scholarly"
+      }
+    ]
+  },
+  "identity_sources": [
+    {
+      "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=27557",
+      "title": "VIVC passport 27557 — COLIRIS",
+      "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+      "accessed": "2027-01-02",
+      "tier": "scholarly"
+    }
+  ],
+  "regions": [
+    "fr-alsace",
+    "fr-pays-des-bouches-du-rhone"
+  ],
+  "inclusion": {
+    "reasons": [
+      "named_in_appellation"
+    ]
+  },
+  "completeness": {
+    "phase": "index",
+    "expert_reviewed": false,
+    "missing": [
+      "commercial-use filter (VIVC area table / national catalogues)",
+      "synonym curation",
+      "viticulture",
+      "wine",
+      "regions",
+      "area_by_country",
+      "sommelier"
+    ]
+  }
+}
