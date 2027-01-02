@@ -1,0 +1,81 @@
+{
+  "id": "sauvignac",
+  "prime_name": "SAUVIGNAC",
+  "display_name": "Sauvignac",
+  "vivc": 22322,
+  "wikidata": null,
+  "berry_colour": "blanc",
+  "utilization": "WINE GRAPE",
+  "species": "VITIS INTERGENERIC CROSSING",
+  "species_class": "hybrid",
+  "piwi": true,
+  "synonyms": [
+    {
+      "name": "BLATTNER CAL 6-04",
+      "source": "vivc",
+      "search": true,
+      "curated_note": "VIVC / French catalogue name"
+    },
+    {
+      "name": "CAL 6-04",
+      "source": "vivc",
+      "search": true,
+      "curated_note": "VIVC / French catalogue name"
+    },
+    {
+      "name": "VB CAL 6-04",
+      "source": "vivc",
+      "search": true,
+      "curated_note": "VIVC / French catalogue name"
+    }
+  ],
+  "origin": {
+    "country": "SWITZERLAND",
+    "parents": [
+      "SAUVIGNON X RIESLING"
+    ],
+    "pedigree_confirmed_by_markers": true,
+    "breeder": "Blattner, Valentin",
+    "year_crossed": null,
+    "sources": [
+      {
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=22322",
+        "title": "VIVC passport 22322 — SAUVIGNAC",
+        "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+        "accessed": "2027-01-02",
+        "tier": "scholarly"
+      }
+    ]
+  },
+  "identity_sources": [
+    {
+      "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=22322",
+      "title": "VIVC passport 22322 — SAUVIGNAC",
+      "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+      "accessed": "2027-01-02",
+      "tier": "scholarly"
+    }
+  ],
+  "regions": [
+    "fr-cotes-de-provence",
+    "fr-pays-des-bouches-du-rhone"
+  ],
+  "inclusion": {
+    "reasons": [
+      "named_in_appellation"
+    ]
+  },
+  "completeness": {
+    "phase": "index",
+    "expert_reviewed": false,
+    "missing": [
+      "commercial-use filter (VIVC area table / national catalogues)",
+      "synonym curation",
+      "viticulture",
+      "wine",
+      "regions",
+      "area_by_country",
+      "sommelier"
+    ]
+  }
+}

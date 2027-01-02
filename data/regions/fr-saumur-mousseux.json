@@ -65,20 +65,35 @@
  },
  "grapes": {
   "permitted": [
+   "arbois-blanc",
+   "artaban",
    "cabernet-franc",
    "cabernet-sauvignon",
    "chardonnay-blanc",
    "chenin-blanc",
    "gamay-noir",
+   "gascon",
+   "gouget",
    "grolleau-gris",
    "grolleau-noir",
+   "jacquere",
    "pineau-d-aunis",
    "pinot-noir",
-   "sauvignon-blanc"
+   "sacy",
+   "sauvignon-blanc",
+   "vidoc",
+   "voltis"
   ],
   "unresolved": [],
   "note": "As permitted for Saumur: this complementary geographical name is governed by that appellation's product specification, which can restrict a named unit further (for example to one colour).",
   "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-8acb7143-49ca-4e68-a032-d947fa576460/telechargement",
+    "title": "Cahier des charges AOC Saumur (arrêté 13 May 2026, BO Agri 21 May 2026)",
+    "publisher": "Ministère de l’Agriculture — Bulletin officiel (BO Agri)",
+    "accessed": "2027-01-02",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -91,7 +106,18 @@
   "principal": [
    "chenin-blanc",
    "cabernet-franc"
-  ]
+  ],
+  "spec_names": {
+   "arbois-blanc": "Orbois B (VIFA)",
+   "artaban": "Artaban N (VIFA)",
+   "gascon": "Gascon N (VIFA)",
+   "gouget": "Gouget N (VIFA)",
+   "grolleau-gris": "Grolleau gris G",
+   "jacquere": "Jacquère B (VIFA)",
+   "sacy": "Sacy B (VIFA)",
+   "vidoc": "Vidoc N (VIFA)",
+   "voltis": "Voltis B (VIFA)"
+  }
  },
  "history": {
   "text": "Saumur (mousseux) is INAO’s sparkling-wine parcel delimitation layer within AOC Saumur (Loire Valley), covering traditional-method white and rosé sparkling wines (Saumur Fines Bulles). White sparkling Saumur was recognised on 14 May 1938 and rosé sparkling on 31 December 1957.",

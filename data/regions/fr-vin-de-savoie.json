@@ -590,12 +590,18 @@
  "styles": {
   "eu_categories": [
    "Quality Sparkling Wine",
-   "Semi-Sparkling Wine",
    "Wine"
   ],
   "rules": {
-   "max_yield_hl_ha": 78.0,
-   "min_planting_density_vines_ha": 5000.0
+   "max_yield_hl_ha": 83.0,
+   "min_planting_density_vines_ha": 5000.0,
+   "yields_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1713c806-226b-49c7-b55f-d02eee72b717/telechargement",
+    "title": "Cahier des charges AOC Vin de Savoie / Savoie (BO Agri 6 July 2023)",
+    "publisher": "Ministère de l’Agriculture — Bulletin officiel (BO Agri)",
+    "accessed": "2027-01-02",
+    "tier": "official"
+   }
   },
   "sources": [
    {
@@ -610,7 +616,7 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Vin de Savoie covers still white, red and rosé wines, and sparkling and lightly sparkling whites and rosés. The alcohol rules depend on the grape named on the label.\n\nReds: natural alcohol is at least 9%, and total alcohol at most 12.5% if the must is enriched. With Gamay or Pinot Noir on the label the limits are 9.5% and 12.5%, and with any other grape 9% and 12%.\n\nRosés: at least 9.5% and at most 12.5%. The same limits apply with Gamay or Pinot Noir on the label, and 9% and 12% with any other grape.\n\nWhites: at least 9% and at most 12%. With Chardonnay on the label the limits are 10% and 13%, with Jacquère 8.5% and 11.5%, and with any other grape 9% and 12%.\n\nSparkling and lightly sparkling wines, if the must is enriched, have at most 13% total alcohol after the second fermentation and before the yeast is removed.",
+   "text": "Vin de Savoie covers still white, red and rosé wines, and sparkling (Crémant / mousseux) whites and rosés. The alcohol rules depend on the grape named on the label.\n\nReds: natural alcohol is at least 9%, and total alcohol at most 12.5% if the must is enriched. With Gamay or Pinot Noir on the label the limits are 9.5% and 12.5%, and with any other grape 9% and 12%.\n\nRosés: at least 9.5% and at most 12.5%. The same limits apply with Gamay or Pinot Noir on the label, and 9% and 12% with any other grape.\n\nWhites: at least 9% and at most 12%. With Chardonnay on the label the limits are 10% and 13%, with Jacquère 8.5% and 11.5%, and with any other grape 9% and 12%.\n\nSparkling and lightly sparkling wines, if the must is enriched, have at most 13% total alcohol after the second fermentation and before the yeast is removed.",
    "original": "Caractéristiques analytiques Les vins sont des vins tranquilles blancs, rouges et rosés et des vins mousseux et pétillants blancs et rosés. Le titre alcoométrique volumique naturel minimum répond aux caractéristiques suivantes : a) -Vins rouges 9 % Avec indication du cépage gamay N ou pinot noir N 9,5 % Avec indication des autres cépages 9 % b) -Vins rosés 9,5 % Avec indication du cépage gamay N ou pinot noir N 9,5 % Avec indication des autres cépages 9 % c) -Vins blancs 9 % Avec indication du cépage chardonnay B 10 % Avec indication du cépage jacquère B 8, 5 % Avec indication des autres cépages 9 % Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total suivant : a) -Vins rouges 12,5% Avec indication du cépage gamay N ou pinot noir N 12,5 % Avec indication des autres cépages 12 %. b) -Vins rosés 12,5 % Avec indication du cépage gamay N ou pinot noir N 12,5 %. Avec indication des autres cépages 12 % c) -Vins blancs 12 % Avec indication du cépage chardonnay B 13 %. Avec indication du cépage jacquère B 11,5 % Avec indication des autres cépages 12 % d) -Vins mousseux et pétillants blancs et rosés 13 %, après prise de mousse et avant dégorgement. …",
    "lang": "fr",
    "machine_translated": true,
