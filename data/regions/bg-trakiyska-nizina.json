@@ -138,33 +138,125 @@
  },
  "grapes": {
   "permitted": [
+   "savagnin-blanc",
    "aligote",
-   "cabernet-sauvignon",
-   "chardonnay-blanc",
-   "dimyat",
-   "kadarka-kek",
+   "riesling-weiss",
+   "trebbiano-toscano",
    "mavrud",
-   "merlot-noir",
-   "misket-cherven",
-   "muscat-ottonel",
-   "pamid",
-   "rkatsiteli",
    "siroka-melniska",
-   "trebbiano-toscano"
+   "kadarka-kek",
+   "chardonnay-blanc",
+   "muscat-ottonel",
+   "dimyat",
+   "misket-cherven",
+   "rkatsiteli",
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "pamid",
+   "sauvignon-blanc",
+   "verdot-petit",
+   "alicante-henri-bouschet",
+   "cinsaut",
+   "gamay-teinturier-freaux",
+   "hebros",
+   "pinot-meunier",
+   "garnacha-tinta",
+   "melnik-82",
+   "melnishki-rubin",
+   "melnishka-ranna",
+   "trakiiska-slava",
+   "evmolpiya",
+   "rubin",
+   "syrah",
+   "sevka",
+   "buket",
+   "gamay-noir",
+   "cabernet-franc",
+   "pinot-noir",
+   "harslevelue",
+   "furmint",
+   "mueller-thurgau-weiss",
+   "silvaner-gruen",
+   "semillon",
+   "viognier",
+   "berbecel",
+   "feteasca-regala",
+   "feteasca-alba",
+   "chernomorski-briliant",
+   "misket-varnenski",
+   "keratuda",
+   "pecsi-szagos",
+   "welschriesling",
+   "pinot-gris",
+   "muscat-a-petits-grains-blancs"
   ],
-  "unresolved": [],
+  "unresolved": [
+   {
+    "name": "Кукленски мавруд",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Пловдивска малага",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Мелник юбилеен 1300",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Септемврийски рубин",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Поморийски бисер",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Сунгурларски бисер",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Орфей",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Ахелой",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Черноморски еликсир",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Мискет сунгурларски",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Мискет сандански",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Мискет марковски",
+    "why": "not in data/grapes catalogue"
+   },
+   {
+    "name": "Камчия",
+    "why": "not in data/grapes catalogue"
+   }
+  ],
   "sources": [
    {
-    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "eAmbrosia single document PGI-BG-A1552",
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/46209",
+    "title": "PGI-BG-A1552 Trakiyska nizina — Single Document (Ares(2017)4663925 / 11830)",
     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-    "accessed": "2026-12-13",
-    "tier": "official",
-    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-BG-A1552_sd0.txt."
+    "accessed": "2027-01-02",
+    "tier": "official"
    }
   ],
   "principal": [
+   "savagnin-blanc",
    "aligote",
+   "riesling-weiss",
    "trebbiano-toscano",
    "mavrud",
    "siroka-melniska",
@@ -179,19 +271,20 @@
    "pamid"
   ],
   "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PGI-BG-A1552",
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/46209",
+   "title": "PGI-BG-A1552 Trakiyska nizina — Single Document (Ares(2017)4663925 / 11830)",
    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-BG-A1552_sd0.txt."
+   "accessed": "2027-01-02",
+   "tier": "official"
   },
   "principal_unresolved": [
    "Траминер",
    "Ризлинг"
   ],
   "spec_names": {
+   "savagnin-blanc": "Траминер",
    "aligote": "Алиготе",
+   "riesling-weiss": "Ризлинг",
    "trebbiano-toscano": "Юни блан",
    "mavrud": "Мавруд",
    "siroka-melniska": "Широка мелнишка лоза",
@@ -203,9 +296,46 @@
    "rkatsiteli": "Ркацители",
    "merlot-noir": "Мерло",
    "cabernet-sauvignon": "Каберне совиньон",
-   "pamid": "Памид"
+   "pamid": "Памид",
+   "sauvignon-blanc": "Совиньон блан",
+   "verdot-petit": "Пети вердо",
+   "alicante-henri-bouschet": "Аликант буше",
+   "cinsaut": "Сензо",
+   "gamay-teinturier-freaux": "Гаме фрео",
+   "hebros": "Хеброс",
+   "pinot-meunier": "Мьоние",
+   "garnacha-tinta": "Гренаш",
+   "melnik-82": "Мелник 82",
+   "melnishki-rubin": "Мелнишки рубин",
+   "melnishka-ranna": "Ранна мелнишка лоза",
+   "trakiiska-slava": "Тракийска слава",
+   "evmolpiya": "Евмолпия",
+   "rubin": "Рубин",
+   "syrah": "Сира",
+   "sevka": "Шевка",
+   "buket": "Букет",
+   "gamay-noir": "Гаме ноар",
+   "cabernet-franc": "Каберне фран",
+   "pinot-noir": "Пино ноар",
+   "harslevelue": "Харш лавелю",
+   "furmint": "Фурминт",
+   "mueller-thurgau-weiss": "Мюлер тюргао",
+   "silvaner-gruen": "Силванер",
+   "semillon": "Семион",
+   "viognier": "Вионие",
+   "berbecel": "Кокорко",
+   "feteasca-regala": "Фетяска регала",
+   "feteasca-alba": "Фетяска алба",
+   "chernomorski-briliant": "Черноморски брилянт",
+   "misket-varnenski": "Мискет варненски",
+   "keratuda": "Керацуда",
+   "pecsi-szagos": "Мискет врачански",
+   "welschriesling": "Ризлинг италиански",
+   "pinot-gris": "Пино гри",
+   "muscat-a-petits-grains-blancs": "Тамянка"
   },
-  "note": "The main grapes that the official document lists. The full permitted list is not in the sources read."
+  "note": "Re-extracted from PGI-BG-A1552 (15 main §6a + 50 other §6c varieties = 65). Unmatched Bulgarian-bred varieties are kept in unresolved.",
+  "spec_names_source": "PGI-BG-A1552 Trakiyska nizina — Single Document (Ares(2017)4663925 / 11830)"
  },
  "gaps": {
   "items": [
@@ -281,14 +411,16 @@
    "Wine"
   ],
   "rules": {
-   "note": "The document shown gives no yield limit or planting density."
+   "max_yield_kg_ha": 13000.0,
+   "max_yield_hl_ha": 91.0,
+   "note": "Maximum yield 13,000 kg/ha and 70 l wine per 100 kg grapes (91 hl/ha) verified in official eAmbrosia single document Ares(2017)4663925."
   },
   "sources": [
    {
-    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11830",
-    "title": "Trakiyska nizina: official single document (in Bulgarian)",
-    "publisher": "European Commission, eAmbrosia",
-    "accessed": "2026-12-22",
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/46209",
+    "title": "PGI-BG-A1552 Trakiyska nizina — Single Document (Ares(2017)4663925 / 11830)",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2027-01-02",
     "tier": "official"
    }
   ]

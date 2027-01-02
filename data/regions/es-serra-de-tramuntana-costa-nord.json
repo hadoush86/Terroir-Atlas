@@ -90,32 +90,78 @@
  },
  "grapes": {
   "permitted": [
+   "cabernet-sauvignon",
    "callet",
-   "malvasia-dubrovacka",
-   "manto-negro"
+   "manto-negro",
+   "merlot-noir",
+   "monastrell",
+   "syrah",
+   "tempranillo-tinto",
+   "chardonnay-blanc",
+   "viura",
+   "muscat-of-alexandria",
+   "parellada",
+   "sauvignon-blanc",
+   "muscat-a-petits-grains-blancs"
   ],
-  "unresolved": [],
+  "unresolved": [
+   {
+    "name": "Malvasía",
+    "why": "ambiguous generic Malvasia (kept unresolved per X2)"
+   },
+   {
+    "name": "Prensal Blanca",
+    "why": "not in data/grapes catalogue"
+   }
+  ],
   "sources": [
    {
-    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "eAmbrosia single document PGI-ES-A0103",
-    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-    "accessed": "2026-12-13",
-    "tier": "official",
-    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28668; text saved as pipeline/raw/specs/PGI-ES-A0103_sd0.txt."
+    "url": "https://www.caib.es/sites/qualitatagroalimentaria/es/vino_de_la_tierra_serra_tramuntana_-_costa_nord-676/archivopub.do?ctrl=MCRST63ZI120162&id=120162",
+    "title": "Pliego de Condiciones IGP Serra de Tramuntana-Costa Nord (CAIB / PGI-ES-A0103)",
+    "publisher": "Govern de les Illes Balears (CAIB), Spain",
+    "accessed": "2027-01-02",
+    "tier": "official"
    }
   ],
   "principal": [
+   "cabernet-sauvignon",
+   "callet",
    "manto-negro",
-   "malvasia-dubrovacka",
-   "callet"
+   "merlot-noir",
+   "monastrell",
+   "syrah",
+   "tempranillo-tinto",
+   "chardonnay-blanc",
+   "viura",
+   "muscat-of-alexandria",
+   "parellada",
+   "sauvignon-blanc",
+   "muscat-a-petits-grains-blancs"
   ],
   "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "callet": "Callet",
    "manto-negro": "Manto Negro",
-   "malvasia-dubrovacka": "Malvasia Aromatica (Malvasia de Sitges)",
-   "callet": "Callet"
+   "merlot-noir": "Merlot",
+   "monastrell": "Monastrell",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "chardonnay-blanc": "Chardonnay",
+   "viura": "Macabeo",
+   "muscat-of-alexandria": "Moscatel de Alejandría",
+   "parellada": "Parellada",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "muscat-a-petits-grains-blancs": "Moscatel de Grano Menudo"
   },
-  "note": "Main grapes as the single document lists them; the full permitted list is not in the sources loaded so far."
+  "note": "Re-extracted from CAIB Pliego de Condiciones (15 varieties: 7 red + 8 white; generic Malvasía kept unresolved per X2 and Prensal Blanca VIVC 7900 kept in unresolved).",
+  "spec_names_source": "Pliego de Condiciones IGP Serra de Tramuntana-Costa Nord (CAIB / PGI-ES-A0103)",
+  "principal_source": {
+   "url": "https://www.caib.es/sites/qualitatagroalimentaria/es/vino_de_la_tierra_serra_tramuntana_-_costa_nord-676/archivopub.do?ctrl=MCRST63ZI120162&id=120162",
+   "title": "Pliego de Condiciones IGP Serra de Tramuntana-Costa Nord (CAIB / PGI-ES-A0103)",
+   "publisher": "Govern de les Illes Balears (CAIB), Spain",
+   "accessed": "2027-01-02",
+   "tier": "official"
+  }
  },
  "location": {
   "boundary_file": null,
@@ -178,7 +224,22 @@
    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
    "accessed": "2026-12-12",
    "tier": "official"
-  }
+  },
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "max_yield_hl_ha": 63.0,
+   "max_planting_density_vines_ha": 5500.0,
+   "note": "Maximum yield 9,000 kg/ha and 63 hl/ha (max 70 l/100 kg); maximum planting density 5,500 vines/ha (CAIB Pliego de Condiciones, PGI-ES-A0103)."
+  },
+  "sources": [
+   {
+    "url": "https://www.caib.es/sites/qualitatagroalimentaria/es/vino_de_la_tierra_serra_tramuntana_-_costa_nord-676/archivopub.do?ctrl=MCRST63ZI120162&id=120162",
+    "title": "Pliego de Condiciones IGP Serra de Tramuntana-Costa Nord (CAIB / PGI-ES-A0103)",
+    "publisher": "Govern de les Illes Balears (CAIB), Spain",
+    "accessed": "2027-01-02",
+    "tier": "official"
+   }
+  ]
  },
  "history": {
   "text": "The EU register lists Serra de Tramuntana-Costa Nord as a Protected Geographical Indication (PGI) for wine, with protection dated 16 April 2004.",

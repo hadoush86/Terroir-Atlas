@@ -89,56 +89,77 @@
  },
  "grapes": {
   "permitted": [
-   "cabernet-franc",
-   "cabernet-sauvignon",
-   "garnacha-tinta",
+   "chardonnay-blanc",
+   "colombard",
+   "sauvignon-blanc",
    "muscat-of-alexandria",
    "palomino-fino",
    "pedro-ximenez",
-   "pinot-noir",
-   "sauvignon-blanc",
-   "syrah",
+   "viognier",
    "tempranillo-tinto",
-   "viognier"
+   "garnacha-tinta",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "merlot-noir",
+   "pinot-noir",
+   "verdot-petit",
+   "syrah",
+   "graciano"
   ],
-  "unresolved": [],
   "sources": [
    {
-    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "eAmbrosia single document PGI-ES-A1415",
-    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-    "accessed": "2026-12-13",
-    "tier": "official",
-    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28178; text saved as pipeline/raw/specs/PGI-ES-A1415_sd0.txt."
+    "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/sierra_norte_de_sevilla_2014_27_06.pdf",
+    "title": "Pliego de Condiciones IGP Vino de la Tierra Sierra Norte de Sevilla (MAPA / PGI-ES-A1415)",
+    "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA), Spain",
+    "accessed": "2027-01-02",
+    "tier": "official"
    }
   ],
   "principal": [
-   "cabernet-sauvignon",
-   "cabernet-franc",
+   "chardonnay-blanc",
+   "colombard",
+   "sauvignon-blanc",
+   "muscat-of-alexandria",
+   "palomino-fino",
+   "pedro-ximenez",
    "viognier",
    "tempranillo-tinto",
-   "syrah",
-   "sauvignon-blanc",
+   "garnacha-tinta",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "merlot-noir",
    "pinot-noir",
-   "pedro-ximenez",
-   "palomino-fino",
-   "muscat-of-alexandria",
-   "garnacha-tinta"
+   "verdot-petit",
+   "syrah",
+   "graciano"
   ],
   "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "colombard": "Colombard",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "muscat-of-alexandria": "Moscatel de Alejandría",
+   "palomino-fino": "Palomino",
+   "pedro-ximenez": "Pedro Ximénez",
+   "viognier": "Viognier",
+   "tempranillo-tinto": "Tempranillo",
+   "garnacha-tinta": "Garnacha Tinta",
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "cabernet-franc": "Cabernet Franc",
-   "viognier": "Viognier",
-   "tempranillo-tinto": "Tempranillo, Cencibel, Tinto de Toro",
-   "syrah": "Syrah",
-   "sauvignon-blanc": "Sauvignon Blanco",
+   "merlot-noir": "Merlot",
    "pinot-noir": "Pinot Noir",
-   "pedro-ximenez": "Pedro Ximenez",
-   "palomino-fino": "Palomino",
-   "muscat-of-alexandria": "Moscatel de Alejandria",
-   "garnacha-tinta": "Garnacha Tinta"
+   "verdot-petit": "Petit Verdot",
+   "syrah": "Syrah",
+   "graciano": "Tintilla de Rota"
   },
-  "note": "Main grapes as the single document lists them; the full permitted list is not in the sources loaded so far."
+  "note": "Re-extracted from MAPA Pliego de Condiciones (16 varieties: 7 white + 9 red, including Viognier and Tintilla de Rota).",
+  "spec_names_source": "Pliego de Condiciones IGP Vino de la Tierra Sierra Norte de Sevilla (MAPA / PGI-ES-A1415)",
+  "principal_source": {
+   "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/sierra_norte_de_sevilla_2014_27_06.pdf",
+   "title": "Pliego de Condiciones IGP Vino de la Tierra Sierra Norte de Sevilla (MAPA / PGI-ES-A1415)",
+   "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA), Spain",
+   "accessed": "2027-01-02",
+   "tier": "official"
+  }
  },
  "location": {
   "boundary_file": null,
@@ -201,7 +222,20 @@
    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
    "accessed": "2026-12-12",
    "tier": "official"
-  }
+  },
+  "rules": {
+   "max_yield_kg_ha": 14000.0,
+   "note": "Maximum yield 11,500 kg/ha for red varieties and 14,000 kg/ha for white varieties (MAPA Pliego de Condiciones, PGI-ES-A1415)."
+  },
+  "sources": [
+   {
+    "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/sierra_norte_de_sevilla_2014_27_06.pdf",
+    "title": "Pliego de Condiciones IGP Vino de la Tierra Sierra Norte de Sevilla (MAPA / PGI-ES-A1415)",
+    "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA), Spain",
+    "accessed": "2027-01-02",
+    "tier": "official"
+   }
+  ]
  },
  "history": {
   "text": "The EU register lists Sierra Norte de Sevilla as a Protected Geographical Indication (PGI) for wine, with protection dated 26 January 2006.",
