@@ -5,8 +5,9 @@
   "en": "San Francisco Bay"
  },
  "country": "US",
- "parent": "us-central-coast",
+ "parent": null,
  "children": [
+  "us-contra-costa",
   "us-lamorinda",
   "us-livermore-valley",
   "us-pacheco-pass",
@@ -45,6 +46,9 @@
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "us_states": [
    "CA"
+  ],
+  "partial_overlaps": [
+   "us-central-coast"
   ]
  },
  "identity_sources": [
