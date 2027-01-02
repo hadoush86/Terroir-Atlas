@@ -35161,12 +35161,6 @@ for (_rid, _disp, _reg_id, _year, _reg_date, _agepi_url, _uk_url, _applicant, _p
             f'in the Republic of Moldova (AGEPI {_reg_id}, registered {_reg_date}) under Law 66/2008. '
             f'Applicant: {_applicant}. Registered product: {_product}'
         ),
-        'look': {
-            'na': f'Not available: the AGEPI summary register entry does not prescribe a single colour or appearance note beyond the product class for {_disp}.'
-        },
-        'smell': {
-            'na': f'Not available: no checked official AGEPI summary entry defines aroma descriptors for {_disp}.'
-        },
         'taste': {
             'na': f'Not available: no checked official AGEPI summary entry defines flavour descriptors for {_disp}.'
         },
@@ -35247,12 +35241,6 @@ for (_rid, _disp, _local_ge, _reg_id, _year, _reg_date, _nwa_url, _uk_url, _area
             f'in Georgia, registered with Sakpatenti as {_reg_id} on {_reg_date} and published by '
             f'the National Wine Agency of Georgia.'
         ),
-        'look': {
-            'na': f'Not available: the checked National Wine Agency summary listing does not prescribe a single colour or appearance note for {_disp}.'
-        },
-        'smell': {
-            'na': f'Not available: no checked official summary source defines aroma descriptors for {_disp}.'
-        },
         'taste': {
             'na': f'Not available: no checked official summary source defines flavour descriptors for {_disp}.'
         },
@@ -35288,12 +35276,6 @@ for (_rid, _disp, _local_ge, _reg_id, _year, _reg_date, _nwa_url, _uk_url, _area
             f'in Georgia, registered with Sakpatenti as {_reg_id} on {_reg_date} and published by '
             f'the National Wine Agency of Georgia.'
         ),
-        'look': {
-            'na': f'Not available: the checked National Wine Agency summary listing does not prescribe a single colour or appearance note for {_disp}.'
-        },
-        'smell': {
-            'na': f'Not available: no checked official summary source defines aroma descriptors for {_disp}.'
-        },
         'taste': {
             'na': f'Not available: no checked official summary source defines flavour descriptors for {_disp}.'
         },
