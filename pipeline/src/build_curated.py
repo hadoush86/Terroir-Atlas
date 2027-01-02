@@ -35696,6 +35696,41 @@ if __name__ == '__main__':
         for rid, patch in json.loads(d3_p.read_text('utf8')).items():
             if rid in C:
                 C[rid].update(patch)
+    # Group D-last P2 polish: Wikipedia secondary-tier policy, homoglyphs, RO comma-below, TR colour
+    import re as _re
+    _RO_CED = str.maketrans({'ş': 'ș', 'ţ': 'ț', 'Ş': 'Ș', 'Ţ': 'Ț'})
+    _WIKI_NA = _re.compile(r"^Wikipedia’s page on (.+?) gives no pronunciation, and no other checked source does\.$")
+    def _dlast_walk(obj, is_ro=False):
+        if isinstance(obj, str):
+            return obj.translate(_RO_CED) if is_ro else obj
+        if isinstance(obj, list):
+            return [_dlast_walk(x, is_ro) for x in obj]
+        if isinstance(obj, dict):
+            out = {k: _dlast_walk(v, is_ro) for k, v in obj.items()}
+            if 'url' in out and ('wikipedia' in str(out.get('url', '')).lower() or 'wikipedia' in str(out.get('publisher', '')).lower()):
+                if out.get('tier') == 'reliable':
+                    out['tier'] = 'secondary'
+            if isinstance(out.get('na'), str):
+                m = _WIKI_NA.match(out['na'])
+                if m:
+                    out['na'] = f"No checked pronunciation source gives a standard guide for {m.group(1)}."
+                elif 'Wikipedia’s page gives none either' in out['na']:
+                    out['na'] = 'Not available: no checked pronunciation source gives a standard guide for Franciacorta.'
+            return out
+        return obj
+    for rid, c in list(C.items()):
+        c = _dlast_walk(c, is_ro=rid.startswith('ro-'))
+        if rid == 'it-oltrepo-pavese' and isinstance((c.get('area') or {}).get('src'), list):
+            c['area']['src'] = [s for s in c['area']['src'] if 'wikipedia' not in str(s.get('url', '')).lower()]
+        elif rid == 'sy-jebel-ansariyeh' and isinstance((c.get('grapes') or {}).get('text'), str):
+            c['grapes']['text'] = c['grapes']['text'].replace('(Decanter, Wikipedia)', '(Decanter)')
+        elif rid == 'tr-avsa-adakarasi-sarabi':
+            c['colour'] = 'Red'
+        elif rid == 'rs-juzhnomoravski':
+            c = json.loads(json.dumps(c, ensure_ascii=False).replace('jужноморавски', 'јужноморавски'))
+        elif rid == 'rs-knjazhevachki-knjazevac':
+            c = json.loads(json.dumps(c, ensure_ascii=False).replace('Књажевачки/Кnjazevac', 'Књажевачки/Knjazevac'))
+        C[rid] = c
     # a guide whose food line says "Not available" gets no tag in the food filter: no source names a dish for it
     for c in C.values():
         if (c.get('food') or {}).get('na') and c.get('foods'):
