@@ -13,7 +13,7 @@
   "register_id": "INAO Chablis premier cru Les Lys",
   "status": "national_only",
   "year_created": {
-   "value": 1938,
+   "value": 1978,
    "note": "AOC Chablis initially recognised by decree of 13 January 1938; premier cru parcel area approved 31 January 1978 (cahier IV.2). Current cahier homologated by arrêté of 10 September 2025 (JORF 12 September 2025; EU amendment PDO-FR-A0736-AM02, 6 November 2025)."
   },
   "governing_body": "INAO",
@@ -43,14 +43,14 @@
   "approx": true,
   "resolution": "approx",
   "centroid": [
-   3.85199,
-   47.8027
+   3.77212,
+   47.80786
   ],
   "bbox": [
-   3.85199,
-   47.8027,
-   3.85199,
-   47.8027
+   3.77212,
+   47.80786,
+   3.77212,
+   47.80786
   ],
   "sources": [
    {
@@ -59,9 +59,16 @@
     "publisher": "Ministère de l’Agriculture (BO Agri) / INAO",
     "accessed": "2026-12-28",
     "tier": "official"
+   },
+   {
+    "url": "https://data.geopf.fr/geocodage/search",
+    "title": "IGN Géoplateforme — Base de données géographiques et toponymes (lieux-dits, Yonne)",
+    "publisher": "Institut national de l’information géographique et forestière (IGN), République française",
+    "accessed": "2027-01-02",
+    "tier": "official"
    }
   ],
-  "boundary_note": "Marker pin at AOC Chablis centre (a marker, not the parcel boundary). The official INAO parcel boundary of this premier cru climat is not available in this atlas."
+  "boundary_note": "Approximate marker pin near Les Lys, Milly/Chablis (IGN Géoplateforme toponym; a marker, not the parcel boundary). The official INAO parcel boundary of this premier cru climat is not available in this atlas."
  },
  "completeness": {
   "phase": "index",
