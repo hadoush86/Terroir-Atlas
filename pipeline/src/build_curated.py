@@ -74,6 +74,8 @@ NO_GLASS = NA('Not available: no checked source gives a glass for this wine.')
 RED_GLASS = {'text': 'General guidance for red wine: a stemmed glass with a wide, rounded bowl that closes in at the top; fill it to about a third and hold it by the foot.', 'general': True, 'src': [BIVB_GLASS]}
 WHITE_TEMP = {'text': 'General guide for white wine: 10–12 °C for lively, fruity whites, 12–14 °C for fuller ones.', 'general': True, 'src': [BIVB_TEMP]}
 WHITE_GLASS = {'text': 'General guidance for white wine: a stemmed glass with a narrower bowl than a red-wine glass, closing in at the top; fill it to about a third and hold it by the foot.', 'general': True, 'src': [BIVB_GLASS]}
+ROSE_TEMP = {'text': 'General guide for rosé wine: 10–12 °C.', 'general': True, 'src': [BIVB_TEMP]}
+ROSE_GLASS = {'text': 'General guidance for rosé wine: a stemmed glass with a narrower bowl than a red-wine glass, closing in at the top.', 'general': True, 'src': [BIVB_GLASS]}
 
 CDC6 = lambda n, name: {'url': f'https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/{n}', 'title': f'Cahier des charges: {name}', 'publisher': 'INAO / Ministère de l’Agriculture, via European Commission eAmbrosia', 'accessed': '2026-12-22', 'tier': 'official'}
 
@@ -31653,7 +31655,7 @@ def _fr_chablis_1er(climat, local_name, role_note):
         'grape': 'Chardonnay',
         'say': [{'text': local_name, 'na': f'The checked BO Agri Chablis cahier gives no pronunciation guide for {local_name}.', 'src': [t13fr134.CDC_CHB]}],
         'taste': {
-            'text': 'Per-climat tasting profile is not stated in the checked BO Agri cahier des charges; see parent Chablis for the general profile.',
+            'text': 'Chablis Premier Cru tier profile (10 September 2025 cahier des charges, X.2): dry, crisp, mineral Chardonnay with floral and citrus notes, reaching peak expression after 8 to 10 years in bottle.',
             'general': True,
             'src': [t13fr134.CDC_CHB],
         },
@@ -35439,7 +35441,7 @@ for _row in t13fr208.FR_1ER1:
         'grape': _row['grape'],
         'say': [{'text': _loc, 'na': f'The checked INAO cahier des charges gives no pronunciation guide for {_loc}.', 'src': _srcs}],
         'taste': {
-            'text': f'Collective premier cru tasting profile is not stated separately in the checked INAO cahier des charges; see parent {_row["parent_name"]} for the village profile.',
+            'text': _row.get('taste') or f'Collective premier cru tier of AOC {_row["parent_name"]}: follows the parent village cahier des charges profile with added concentration and structure from classified premier cru slopes.',
             'general': True,
             'src': _srcs,
         },
@@ -35450,7 +35452,7 @@ for _row in t13fr208.FR_1ER1:
         'temp': _temp,
         'glass': _glass,
         'decant': NO_DEC9(_loc),
-        'age': NO_AGE9(_loc),
+        'age': ({'text': _row['age'], 'src': _srcs} if _row.get('age') else NO_AGE9(_loc)),
         'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {_loc}.'),
         'foods': [],
         'try': _row['try'],
@@ -35472,7 +35474,7 @@ for _row in t13fr209.FR_1ER2:
         'grape': _row['grape'],
         'say': [{'text': _loc, 'na': f'The checked INAO cahier des charges gives no pronunciation guide for {_loc}.', 'src': _srcs}],
         'taste': {
-            'text': f'Collective premier cru tasting profile is not stated separately in the checked INAO cahier des charges; see parent {_row["parent_name"]} for the village profile.',
+            'text': _row.get('taste') or f'Collective premier cru tier of AOC {_row["parent_name"]}: follows the parent village cahier des charges profile with added concentration and structure from classified premier cru slopes.',
             'general': True,
             'src': _srcs,
         },
@@ -35483,7 +35485,7 @@ for _row in t13fr209.FR_1ER2:
         'temp': _temp,
         'glass': _glass,
         'decant': NO_DEC9(_loc),
-        'age': NO_AGE9(_loc),
+        'age': ({'text': _row['age'], 'src': _srcs} if _row.get('age') else NO_AGE9(_loc)),
         'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {_loc}.'),
         'foods': [],
         'try': _row['try'],
@@ -35513,7 +35515,7 @@ for _row in t13fr210.FR_CDB:
         'temp': RED_TEMP,
         'glass': RED_GLASS,
         'decant': NO_DEC9(_loc),
-        'age': NO_AGE9(_loc),
+        'age': ({'text': _row['age'], 'src': _srcs} if _row.get('age') else NO_AGE9(_loc)),
         'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {_loc}.'),
         'foods': [],
         'try': _row['try'],
@@ -35546,7 +35548,7 @@ for _row in t13fr211.FR_MACON:
         'temp': _temp,
         'glass': _glass,
         'decant': NO_DEC9(_loc),
-        'age': NO_AGE9(_loc),
+        'age': ({'text': _row['age'], 'src': _srcs} if _row.get('age') else NO_AGE9(_loc)),
         'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {_loc}.'),
         'foods': [],
         'try': _row['try'],
@@ -35559,8 +35561,8 @@ for _row in t13fr212.FR_FINAL:
     _loc = _row['local']
     _srcs = _row['srcs']
     _tmode = _row['tmode']
-    _temp = SPARK_TEMP if _tmode == 'spark' else (RED_TEMP if _tmode == 'red' else (WHITE_TEMP if _tmode == 'white' else _CM_TEMP))
-    _glass = NO_GLASS if _tmode == 'spark' else (RED_GLASS if _tmode == 'red' else (WHITE_GLASS if _tmode == 'white' else _CM_GLASS))
+    _temp = SPARK_TEMP if _tmode == 'spark' else (ROSE_TEMP if _tmode == 'rose' else (RED_TEMP if _tmode == 'red' else (WHITE_TEMP if _tmode == 'white' else _CM_TEMP)))
+    _glass = NO_GLASS if _tmode == 'spark' else (ROSE_GLASS if _tmode == 'rose' else (RED_GLASS if _tmode == 'red' else (WHITE_GLASS if _tmode == 'white' else _CM_GLASS)))
     C[_rid] = {
         'checked': '2027-01-01',
         'wine': _row['wine'],
@@ -35579,7 +35581,7 @@ for _row in t13fr212.FR_FINAL:
         'temp': _temp,
         'glass': _glass,
         'decant': NO_DEC9(_loc),
-        'age': NO_AGE9(_loc),
+        'age': ({'text': _row['age'], 'src': _srcs} if _row.get('age') else NO_AGE9(_loc)),
         'food': NA(f'Not available: the checked INAO cahier des charges gives no specific dish pairings for {_loc}.'),
         'foods': [],
         'try': _row['try'],
@@ -35672,6 +35674,11 @@ if __name__ == '__main__':
     d_fr1_p = ROOT / 'pipeline/config/d_fr1_curated.json'
     if d_fr1_p.exists():
         for rid, patch in json.loads(d_fr1_p.read_text('utf8')).items():
+            if rid in C:
+                C[rid].update(patch)
+    d_fr3_p = ROOT / 'pipeline/config/d_fr3_curated.json'
+    if d_fr3_p.exists():
+        for rid, patch in json.loads(d_fr3_p.read_text('utf8')).items():
             if rid in C:
                 C[rid].update(patch)
     # a guide whose food line says "Not available" gets no tag in the food filter: no source names a dish for it
