@@ -153,7 +153,18 @@
   "rules": {
    "max_yield_kg_ha": 7500.0,
    "min_planting_density_vines_ha": 3000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "min_alcohol": "12.0% vol total (11.5% natural for Bramaterra; 12.0% natural for Riserva and Vigna)",
+   "ageing": [
+    {
+     "term": "Bramaterra",
+     "rule": "Minimum 22 months (18 months in wood) from 1 November of harvest year; ≥12.0% vol."
+    },
+    {
+     "term": "Bramaterra Riserva",
+     "rule": "Minimum 34 months (24 months in wood) from 1 November of harvest year; ≥12.0% vol."
+    }
+   ]
   },
   "sources": [
    {
@@ -163,6 +174,13 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "http://catalogoviti.politicheagricole.it/scheda_denom.php?t=dsc&q=2038",
+    "title": "Disciplinare di produzione: Bramaterra DOC (DPR 09.04.1979; PDO-IT-A1075-AM01)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2027-01-02",
+    "tier": "official"
    }
   ]
  },

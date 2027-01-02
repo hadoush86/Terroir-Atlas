@@ -17,7 +17,7 @@
    "note": "Not in the federal AOC directory."
   },
   "governing_body": null,
-  "status_note": "Vaud traditional wine name, canton Vaud; used together with the canton's AOC. The OFAG/BLW directory of 1 January 2026 does not list it as an AOC of its own."
+  "status_note": "Vaud traditional wine name for AOC Vaud red and rosé (\"Salvagnin rosé\") wines (Art. 24 Vaud RVV 916.125.2). Used with AOC Vaud; not a separate federal AOC."
  },
  "identity_sources": [
   {
@@ -35,6 +35,13 @@
    "accessed": "2026-12-11",
    "tier": "official",
    "note": "Art. 25 Ordonnance sur le vin (RS 916.140); cantonal, regional and local AOCs by canton."
+  },
+  {
+   "url": "https://www.vd.ch/fileadmin/user_upload/themes/economie_emploi/viticulture/fichiers_pdf/REG_20240901_R%C3%A8glement-vins-vaudois-VD.pdf",
+   "title": "Règlement sur les vins vaudois (RVV, 916.125.2), Canton de Vaud",
+   "publisher": "État de Vaud",
+   "accessed": "2027-01-02",
+   "tier": "official"
   }
  ],
  "completeness": {
@@ -117,5 +124,18 @@
     "tier": "official"
    }
   ]
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "rose"
+  ],
+  "colours_source": {
+   "url": "https://www.vd.ch/fileadmin/user_upload/themes/economie_emploi/viticulture/fichiers_pdf/REG_20240901_R%C3%A8glement-vins-vaudois-VD.pdf",
+   "title": "Règlement sur les vins vaudois (RVV, 916.125.2), Canton de Vaud",
+   "publisher": "État de Vaud",
+   "accessed": "2027-01-02",
+   "tier": "official"
+  }
  }
 }

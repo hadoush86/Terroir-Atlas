@@ -20,7 +20,7 @@
    "note": "Not in the federal AOC directory."
   },
   "governing_body": null,
-  "status_note": "Valais traditional wine name, canton Valais / Wallis; used together with the canton's AOC. The OFAG/BLW directory of 1 January 2026 does not list it as an AOC of its own."
+  "status_note": "Valais traditional wine name for AOC Valais white wine made from Marsanne blanche (Art. 53 Valais OVV RS 916.142). Used with AOC Valais; not a separate federal AOC."
  },
  "identity_sources": [
   {
@@ -38,6 +38,13 @@
    "accessed": "2026-12-11",
    "tier": "official",
    "note": "Art. 25 Ordonnance sur le vin (RS 916.140); cantonal, regional and local AOCs by canton."
+  },
+  {
+   "url": "https://lex.vs.ch/app/fr/texts_of_law/916.142",
+   "title": "Ordonnance sur la vigne et le vin (RS 916.142), Canton du Valais",
+   "publisher": "Canton du Valais (Recueil systématique)",
+   "accessed": "2027-01-02",
+   "tier": "official"
   }
  ],
  "completeness": {
@@ -117,6 +124,38 @@
     "title": "Wine — Swiss wine legislation and AOC register (Ordonnance sur le vin, RS 916.140)",
     "publisher": "Federal Office for Agriculture (FOAG / BLW), Switzerland",
     "accessed": "2026-12-31",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "colours": [
+   "white"
+  ],
+  "colours_source": {
+   "url": "https://lex.vs.ch/app/fr/texts_of_law/916.142",
+   "title": "Ordonnance sur la vigne et le vin (RS 916.142), Canton du Valais",
+   "publisher": "Canton du Valais (Recueil systématique)",
+   "accessed": "2027-01-02",
+   "tier": "official"
+  }
+ },
+ "grapes": {
+  "principal": [
+   "marsanne"
+  ],
+  "permitted": [
+   "marsanne"
+  ],
+  "spec_names": {
+   "marsanne": "Marsanne blanche"
+  },
+  "sources": [
+   {
+    "url": "https://lex.vs.ch/app/fr/texts_of_law/916.142",
+    "title": "Ordonnance sur la vigne et le vin (RS 916.142), Canton du Valais",
+    "publisher": "Canton du Valais (Recueil systématique)",
+    "accessed": "2027-01-02",
     "tier": "official"
    }
   ]
