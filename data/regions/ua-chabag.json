@@ -11,18 +11,36 @@
  "parent": null,
  "children": [],
  "classification": {
-  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "scheme": "Ukraine: State Register of Geographical Indications (UkrNOIVI; Law No. 3928-IX) & EU eAmbrosia application",
   "level": "PDO",
   "eu_type": "PDO",
-  "register_id": "PDO-UA-03439",
-  "status": "applied",
+  "register_id": "UkrNOIVI AO No. 3125",
+  "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2023,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://sis.nipo.gov.ua/en/services/geographical-indications/",
+     "title": "State Register of Geographical Indications of Ukraine — AO No. 3125 (Шабаг / Chabag)",
+     "publisher": "Ukrainian National Office for Intellectual Property and Innovations (UkrNOIVI)",
+     "accessed": "2027-01-02",
+     "tier": "official"
+    }
+   ],
+   "note": "Registered in Ukraine (AO No. 3125) on 20 December 2023."
   },
-  "governing_body": null
+  "governing_body": "Ukrainian National Office for Intellectual Property and Innovations (UkrNOIVI)",
+  "status_note": "Registered nationally as AO No. 3125 (20 December 2023) in Ukraine's State Register of Geographical Indications (UkrNOIVI; Law No. 3928-IX); EU application PDO-UA-03439 pending in eAmbrosia."
  },
  "identity_sources": [
+  {
+   "url": "https://sis.nipo.gov.ua/en/services/geographical-indications/",
+   "title": "State Register of Geographical Indications of Ukraine — AO No. 3125 (Шабаг / Chabag)",
+   "publisher": "Ukrainian National Office for Intellectual Property and Innovations (UkrNOIVI)",
+   "accessed": "2027-01-02",
+   "tier": "official"
+  },
   {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
    "title": "eAmbrosia PDO-UA-03439 — Шабаг / Chabag",
@@ -38,7 +56,6 @@
   "missing": [
    "hierarchy",
    "boundary",
-   "sommelier layer",
    "soil units from an official soil map"
   ]
  },
@@ -91,6 +108,38 @@
     "title": "Шабаг / Chabag (PDO-UA-03439, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
     "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "sparkling"
+  ],
+  "sources": [
+   {
+    "url": "https://sis.nipo.gov.ua/en/services/geographical-indications/",
+    "title": "State Register of Geographical Indications of Ukraine — AO No. 3125 (Шабаг / Chabag)",
+    "publisher": "Ukrainian National Office for Intellectual Property and Innovations (UkrNOIVI)",
+    "accessed": "2027-01-02",
+    "tier": "official"
+   }
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "tilki-kuyrugu"
+  ],
+  "unresolved": [],
+  "note": "Locally grown grape varieties including native Telti-Kuruk (Tilki Kuyrugu) per UkrNOIVI AO No. 3125.",
+  "sources": [
+   {
+    "url": "https://sis.nipo.gov.ua/en/services/geographical-indications/",
+    "title": "State Register of Geographical Indications of Ukraine — AO No. 3125 (Шабаг / Chabag)",
+    "publisher": "Ukrainian National Office for Intellectual Property and Innovations (UkrNOIVI)",
+    "accessed": "2027-01-02",
     "tier": "official"
    }
   ]

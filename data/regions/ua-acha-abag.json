@@ -11,18 +11,36 @@
  "parent": null,
  "children": [],
  "classification": {
-  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "scheme": "Ukraine: State Register of Geographical Indications (UkrNOIVI; Law No. 3928-IX) & EU eAmbrosia application",
   "level": "PGI",
   "eu_type": "PGI",
-  "register_id": "PGI-UA-03461",
-  "status": "applied",
+  "register_id": "UkrNOIVI GI No. 3126",
+  "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2023,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://sis.nipo.gov.ua/en/services/geographical-indications/",
+     "title": "State Register of Geographical Indications of Ukraine — GI No. 3126 (Аша-Абаг / Acha-Abag)",
+     "publisher": "Ukrainian National Office for Intellectual Property and Innovations (UkrNOIVI)",
+     "accessed": "2027-01-02",
+     "tier": "official"
+    }
+   ],
+   "note": "Registered in Ukraine (GI No. 3126) on 20 December 2023."
   },
-  "governing_body": null
+  "governing_body": "Ukrainian National Office for Intellectual Property and Innovations (UkrNOIVI)",
+  "status_note": "Registered nationally as GI No. 3126 (20 December 2023) in Ukraine's State Register of Geographical Indications (UkrNOIVI; Law No. 3928-IX); EU application PGI-UA-03461 pending in eAmbrosia."
  },
  "identity_sources": [
+  {
+   "url": "https://sis.nipo.gov.ua/en/services/geographical-indications/",
+   "title": "State Register of Geographical Indications of Ukraine — GI No. 3126 (Аша-Абаг / Acha-Abag)",
+   "publisher": "Ukrainian National Office for Intellectual Property and Innovations (UkrNOIVI)",
+   "accessed": "2027-01-02",
+   "tier": "official"
+  },
   {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
    "title": "eAmbrosia PGI-UA-03461 — Аша-Абаг / Acha-Abag",
@@ -38,7 +56,6 @@
   "missing": [
    "hierarchy",
    "boundary",
-   "sommelier layer",
    "soil units from an official soil map"
   ]
  },
@@ -91,6 +108,24 @@
     "title": "Аша-Абаг / Acha-Abag (PGI-UA-03461, EU eAmbrosia register)",
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
     "accessed": "2026-12-28",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose",
+   "sparkling",
+   "sweet"
+  ],
+  "sources": [
+   {
+    "url": "https://sis.nipo.gov.ua/en/services/geographical-indications/",
+    "title": "State Register of Geographical Indications of Ukraine — GI No. 3126 (Аша-Абаг / Acha-Abag)",
+    "publisher": "Ukrainian National Office for Intellectual Property and Innovations (UkrNOIVI)",
+    "accessed": "2027-01-02",
     "tier": "official"
    }
   ]
