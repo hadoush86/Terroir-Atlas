@@ -465,6 +465,7 @@ async function showGlobe() {
     ${mapOK ? `Come closer and the names of the wine areas appear; tilt with two fingers to see the slopes. Expert mode adds borders and more detail, with soil, slope and aspect for ${n3d} regions.` : `${n3d} regions also have a terrain view under Expert, on devices that can show it.`}</p>
     <p><a class="rowbtn" href="#/help" style="text-decoration:none">New here? <b>How to use the atlas</b> ›</a></p>
     <p><a class="rowbtn" href="#/s" style="text-decoration:none">Browse by <b>wine style</b>: red, white, sparkling, sweet… ›</a></p>
+    <p><a class="rowbtn" href="#/grapes" style="text-decoration:none">Browse <b>grapes</b>: varieties, colours and wine rules ›</a></p>
     ${Fav.list().length ? `<h2>Your favourites</h2>${Fav.rows(Fav.list().slice(0, 5))}${Fav.list().length > 5 ? `<a class="link" href="#/fav">All ${Fav.list().length} favourites ›</a>` : ''}` : ''}
     <h2>Countries (${wine.length})</h2>
     ${wine.sort((a, b) => a.name.localeCompare(b.name)).map(c => `<button class="rowbtn" data-go="#/c/${c.iso}">${esc(c.name)} ${localAlt(c.local, c.iso) ? `<span class="src">${esc(c.local)}</span>` : ""}</button>`).join('')}
