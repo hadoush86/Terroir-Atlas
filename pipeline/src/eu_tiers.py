@@ -111,7 +111,7 @@ RULES = {
     ("GR", "PGI"): ("ΠΓΕ", "Προστατευόμενη Γεωγραφική Ένδειξη (ΠΓΕ; traditional term Τοπικός Οίνος), Greece's official geographical indication; registered in the EU as a PGI.", SRC_GR),
     ("SI", "PDO"): ("ZOP", "Zaščitena označba porekla (ZOP), Slovenia's official term for a protected designation of origin under the Slovenian Wine Act (Zakon o vinu); registered in the EU as a PDO.", SRC_SI),
     ("SI", "PGI"): ("ZGO", "Zaščitena geografska označba (ZGO), Slovenia's official term for a protected geographical indication under the Slovenian Wine Act (Zakon o vinu); registered in the EU as a PGI.", SRC_SI),
-    ("BG", "PDO"): ("ЗНП", "Защитено наименование за произход (ЗНП; traditional term ГНП), Bulgaria's official term for a protected designation of origin under the Wine and Spirit Drinks Act; registered in the EU as a PDO.", SRC_BG),
+    ("BG", "PDO"): ("ЗНП", "Защитено наименование за произход (ЗНП; traditional terms ГНП / ГКНП), Bulgaria's official term for a protected designation of origin under the Wine and Spirit Drinks Act; registered in the EU as a PDO.", SRC_BG),
     ("BG", "PGI"): ("ЗГУ", "Защитено географско указание (ЗГУ; Регионално вино), Bulgaria's official term for a protected geographical indication under the Wine and Spirit Drinks Act; registered in the EU as a PGI.", SRC_BG),
     ("CY", "PDO"): ("ΟΕΟΠ", "Οίνος Ελεγχόμενης Ονομασίας Προέλευσης (ΟΕΟΠ / ΠΟΠ), Cyprus's official traditional term for controlled designation of origin wine; registered in the EU as a PDO.", SRC_CY),
     ("CY", "PGI"): ("Τοπικός Οίνος", "Τοπικός Οίνος (ΠΓΕ), Cyprus's official traditional term for regional geographical indication wine; registered in the EU as a PGI.", SRC_CY),

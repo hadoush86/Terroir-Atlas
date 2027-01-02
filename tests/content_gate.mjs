@@ -1502,6 +1502,43 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
   console.log(`R2 gates: ${curatedList.length} curated parity/fame/history checked (fame=${fameHits}, parity=${parityMiss}, hist=${histMiss}), ${R2_SEARCH_70.length} exact search checks`);
 }
 
+// Group A gates (ta-v10-434): exact-token national_tier parity across region JSON, web/regions.json, and search.json,
+// plus single-source-of-truth parity between data/countries.json and data/web/countries.json.
+{
+  const webRegs = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/regions.json'), 'utf8'));
+  const searchByReg = new Map(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/search.json'), 'utf8')).filter(x => x.k === 'region').map(x => [x.id, x]));
+  let ntChecked = 0;
+  for (const wr of webRegs) {
+    const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${wr.id}.json`), 'utf8'));
+    const cl = rec.classification || {};
+    const wantNt = (cl.national_tier && (cl.national_tier_source || (rec.country === 'FR' && /DGC/.test(cl.level || '')))) ? cl.national_tier : null;
+    if ((wr.nt || null) !== wantNt) {
+      hits.push(`nt-parity:${wr.id}: web.nt=${JSON.stringify(wr.nt || null)} != expected ${JSON.stringify(wantNt)}`);
+    }
+    if (wantNt) {
+      ntChecked++;
+      const si = searchByReg.get(wr.id);
+      const firstTok = si?.s ? si.s.split(' · ')[0] : null;
+      if (firstTok !== wantNt) {
+        hits.push(`nt-search-exact:${wr.id}: search subtitle token ${JSON.stringify(firstTok)} !== ${JSON.stringify(wantNt)}`);
+      }
+    }
+  }
+  const masterC = new Map(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/countries.json'), 'utf8')).map(c => [c.iso2, c]));
+  const webC = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/countries.json'), 'utf8'));
+  for (const wc of webC) {
+    const mc = masterC.get(wc.iso);
+    if (!mc) { hits.push(`country-parity:${wc.iso}: missing from data/countries.json`); continue; }
+    if (JSON.stringify(mc.region_register) !== JSON.stringify(wc.register)) {
+      hits.push(`country-parity:${wc.iso}: data/countries.json region_register differs from data/web/countries.json`);
+    }
+    if (JSON.stringify(mc.oiv) !== JSON.stringify(wc.oiv)) {
+      hits.push(`country-parity:${wc.iso}: data/countries.json oiv differs from data/web/countries.json`);
+    }
+  }
+  console.log(`Group A gates: ${ntChecked} exact-token national_tier checks + ${webC.length} country master/web parity checks`);
+}
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);

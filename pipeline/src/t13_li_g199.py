@@ -294,6 +294,22 @@ def apply_li():
                 'sources': srcs,
             }
 
+        cl = d['classification']
+        wqv_tier_src = {
+            'url': WQV_URL,
+            'title': WQV_TITLE,
+            'publisher': WQV_PUB,
+            'accessed': '2027-01-02',
+            'tier': 'official',
+            'note': 'Liechtenstein Wine Quality Ordinance (WQV, LGBl. 2023 Nr. 174, LR 910.016, Art. 17): Category 1 KUB / AOC and Category 2 Landwein.',
+        }
+        if kind == 'aoc':
+            cl['national_tier'] = 'KUB / AOC'
+            cl['tier_note'] = 'Kontrollierte Ursprungsbezeichnung (KUB / AOC), Liechtenstein’s Category 1 controlled designation of origin under WQV Arts. 17(1)(a) & 32–46; protected as a PGI on the UK GI register.'
+        else:
+            cl['national_tier'] = 'Landwein'
+            cl['tier_note'] = 'Landwein, Liechtenstein’s Category 2 regional wine designation under WQV Arts. 17(1)(b), 27–31 & 46(2)(a); protected as a PGI on the UK GI register.'
+        cl['national_tier_source'] = wqv_tier_src
         p.write_text(json.dumps(d, ensure_ascii=False, indent=1), 'utf8')
 
         if ('region', rid) in by_s:

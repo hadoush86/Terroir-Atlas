@@ -17,10 +17,8 @@ import unicodedata
 
 import numpy as np
 import requests
-import shapefile
 import yaml
 from PIL import Image
-from shapely.geometry import mapping, shape
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import tile_codec  # noqa: E402
@@ -81,7 +79,91 @@ def local_alt(s, iso):
 NO_WINE = ("viticulture_only", "historical_wine")  # no current wine production: kept in data/countries.json, left out of the app
 
 
+
+def _check_country_register_gate(new_web_countries):
+    """Fail if regenerating data/web/countries.json would drop hand-added register entries present in the existing web file."""
+    prev_p = WEB / "countries.json"
+    if not prev_p.exists():
+        return
+    prev = {c["iso"]: c for c in json.loads(prev_p.read_text())}
+    dropped = []
+    for c in new_web_countries:
+        iso = c["iso"]
+        old = prev.get(iso)
+        if not old:
+            continue
+        old_regs = set((old.get("register") or {}).get("registers") or [])
+        new_regs = set((c.get("register") or {}).get("registers") or [])
+        missing = sorted(old_regs - new_regs)
+        if missing:
+            dropped.append(f"{iso}: would drop register entries {missing}")
+    if dropped:
+        raise RuntimeError("Country register drift gate FAILED (sync data/countries.json first):\n  " + "\n  ".join(dropped))
+
+
+
+def sync_web_nt():
+    """Sync national_tier (nt) into data/web/regions.json and region subtitles in data/web/search.json
+    without disturbing derived fields added by later steps (th, sat, rk, bs, extra search aliases)."""
+    regs = json.loads((WEB / "regions.json").read_text())
+    cname = {c["iso"]: c["name"] for c in json.loads((WEB / "countries.json").read_text())}
+    nt_by_id = {}
+    for w in regs:
+        rf = DATA / "regions" / f"{w['id']}.json"
+        if not rf.exists():
+            continue
+        r = json.loads(rf.read_text())
+        cl = r["classification"]
+        nt = cl.get("national_tier")
+        show_nt = bool(nt and (
+            cl.get("national_tier_source")
+            or (r["country"] == "FR" and "DGC" in (cl.get("level") or ""))
+        ))
+        if show_nt:
+            w["nt"] = nt
+            nt_by_id[w["id"]] = nt
+        else:
+            w.pop("nt", None)
+    (WEB / "regions.json").write_text(json.dumps(regs, ensure_ascii=False, separators=(",", ":")))
+    by_id = {w["id"]: w for w in regs}
+    sj = json.loads((WEB / "search.json").read_text())
+    updated_s = 0
+    for item in sj:
+        if item.get("k") != "region":
+            continue
+        w = by_id.get(item["id"])
+        if not w or not w.get("nt"):
+            continue
+        lbl = w["nt"]
+        new_s = f"{lbl} · {cname.get(w['c'], w['c'])}" + (f" · {w['local']}" if w.get("tr") and local_alt(w["local"], w["c"]) else "")
+        if item.get("s") != new_s:
+            item["s"] = new_s
+            updated_s += 1
+    (WEB / "search.json").write_text(json.dumps(sj, ensure_ascii=False, separators=(",", ":")))
+    print(f"sync_web_nt: {len(nt_by_id)} regions with nt; {updated_s} search subtitles updated")
+
+
+def sync_web_countries():
+    """Regenerate data/web/countries.json from master data/countries.json (single source of truth) with register-drift gate."""
+    cs = {c["iso2"]: c for c in json.loads((DATA / "countries.json").read_text()) if c["status"] not in NO_WINE}
+    have = {json.loads(p.read_text())["country"] for p in (DATA / "regions").glob("*.json") if p.name != "index.json"}
+    out = []
+    for iso, c in sorted(cs.items()):
+        if iso not in have:
+            continue
+        out.append({"iso": iso, "name": c["name"]["en"], "local": c["name"]["local"], "status": c["status"],
+                    "world": c["world"], "note": c.get("status_note"), "political_note": c.get("political_note"),
+                    "overseas_of": c.get("overseas_of"), "register": c["region_register"],
+                    "oiv": c["oiv"], "sources": c["sources"]})
+    _check_country_register_gate(out)
+    (WEB / "countries.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
+    print("web countries synced from master:", len(out))
+    return out
+
+
 def countries():
+    import shapefile
+    from shapely.geometry import mapping, shape
     cs = {c["iso2"]: c for c in json.loads((DATA / "countries.json").read_text()) if c["status"] not in NO_WINE}
     r = shapefile.Reader(str(RAW / "ne" / "ne_10m_admin_0_countries.shp"))
     feats, geoms, lab = [], {}, {}
@@ -108,6 +190,7 @@ def countries():
                     "world": c["world"], "note": c.get("status_note"), "political_note": c.get("political_note"),
                     "overseas_of": c.get("overseas_of"), "register": c["region_register"],
                     "oiv": c["oiv"], "sources": c["sources"]})
+    _check_country_register_gate(out)
     (WEB / "countries.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
     print("countries:", len(feats), "polygons; without NE polygon:", missing)
     app_countries()
@@ -195,8 +278,10 @@ def regions():
         loc = r.get("location") or {}
         cl = r["classification"]
         nt = cl.get("national_tier")
-        show_nt = (r["country"] == "FR" and "DGC" in (cl.get("level") or "")
-                   and nt and nt not in ("Premier cru climat", "Grand cru climat"))
+        show_nt = bool(nt and (
+            cl.get("national_tier_source")
+            or (r["country"] == "FR" and "DGC" in (cl.get("level") or ""))
+        ))
         out.append({"id": r["id"], "local": r["name"]["local"], "en": r["name"].get("en"), "tr": r["name"].get("translit"),
                     "alt": r["name"].get("alt"), "c": r["country"], "lvl": cl["level"],
                     **({"nt": nt} if show_nt else {}),
@@ -226,6 +311,11 @@ def regions():
 
 
 def search(regs):
+    prev_keys = {}
+    prev_s = WEB / "search.json"
+    if prev_s.exists():
+        for x in json.loads(prev_s.read_text()):
+            prev_keys[(x["k"], x["id"])] = set(x.get("n") or [])
     items = []
     for c in json.loads((WEB / "countries.json").read_text()):
         keys = {norm(c["name"]), *(norm(x) for x in c["local"].split(" / "))}
@@ -234,7 +324,7 @@ def search(regs):
     import re
     for r in regs:
         names = [r["local"], r.get("en"), r.get("tr"), *(r.get("alt") or [])]
-        keys = {norm(x) for x in names if x}
+        keys = {norm(x) for x in names if x} | prev_keys.get(("region", r["id"]), set())
         lbl = (r.get("nt")
                or ("Collective premier cru tier"
                    if (r["c"] == "FR" and "DGC" in (r.get("lvl") or "") and re.search(r"\bpremier cru\s*$", r["local"] or "", re.I))

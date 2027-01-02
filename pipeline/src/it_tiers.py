@@ -34,3 +34,24 @@ for f in sorted((ROOT / "data/regions").glob("it-*.json")):
     f.write_text(json.dumps(r, ensure_ascii=False, indent=1) + ("\n" if raw.endswith("\n") else ""))
     n += 1
 print("Italian tiers:", n, "of", len(tier), "listed DOPs;", sum(1 for v in tier.values() if v == "DOCG"), "DOCG")
+
+IGT_SRC = {"url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+           "title": "Elenchi e disciplinari vini DOP e IGP (Legge 238/2016 Art. 28 — Indicazione geografica tipica / IGT)",
+           "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+           "accessed": "2027-01-02", "tier": "official",
+           "note": "IGT (Indicazione geografica tipica) is Italy's official traditional term for wines with a protected geographical indication (IGP / EU PGI)."}
+IGT_NOTE = "Indicazione geografica tipica (IGT), Italy's traditional term for a geographical indication wine; registered in the EU as a PGI."
+cur_it = {x.stem for x in (ROOT / "data/curated").glob("it-*.json")}
+n_igt = 0
+for f in sorted((ROOT / "data/regions").glob("it-*.json")):
+    if f.stem not in cur_it:
+        continue
+    raw = f.read_text()
+    r = json.loads(raw)
+    cl = r["classification"]
+    if cl.get("eu_type") != "PGI":
+        continue
+    cl["national_tier"], cl["tier_note"], cl["national_tier_source"] = "IGT", IGT_NOTE, IGT_SRC
+    f.write_text(json.dumps(r, ensure_ascii=False, indent=1) + ("\n" if raw.endswith("\n") else ""))
+    n_igt += 1
+print("Italian curated PGI tiers: IGT on", n_igt)
