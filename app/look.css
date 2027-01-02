@@ -356,8 +356,8 @@ body.stand #standC { bottom: calc(84px + var(--safe-b)); }
 /* side panel: a drawer handle on its edge; folded, the map takes the whole width and the panel waits as a tab */
 #side-fold { display: none; }
 @media (min-width: 720px) and (min-aspect-ratio: 3/4), (max-height: 480px) and (orientation: landscape) {
-  #side-fold { display: inline-flex; position: absolute; z-index: 3; left: -15px; top: 50%; transform: translateY(-50%);
-    width: 44px; min-width: 44px; height: 60px; padding: 0; justify-content: center; border-radius: 22px; color: var(--ink-hero); left: -30px; } /* 44 wide for touch, but no further over the panel than before (14 points), so it never covers text */
+  #side-fold { display: inline-flex; position: absolute; z-index: 3; left: -46px; top: 50%; transform: translateY(-50%);
+    width: 44px; min-width: 44px; height: 60px; padding: 0; justify-content: center; border-radius: 22px; color: var(--ink-hero); } /* sits clear of #sheet left edge so it never overlaps sub-nav pills or panel text */
   :root[data-theme="light"] #side-fold { color: var(--text); }
   #side-fold[aria-expanded="false"] svg { transform: rotate(180deg); }
   #side-fold:active { transform: translateY(-50%) scale(.9); }
@@ -485,6 +485,7 @@ body.stand #standC { bottom: calc(84px + var(--safe-b)); }
 #map .maplibregl-ctrl-bottom-right { bottom: max(0px, calc(var(--pad-b, 0px) - 14px)); }
 #map .maplibregl-ctrl-bottom-left { bottom: max(0px, calc(var(--pad-b, 0px) - 14px)); }
 #sheet .tag.bank { border-color: var(--accent); color: var(--accent); }
+#sheet .tag.no-boundary { border-style: dashed; border-color: var(--line); color: var(--text); background: var(--fill); }
 
 /* ================================================================ Quieter glass (v10.20, light kept in v10.21)
    The glass is for the floating controls and should stay out of the map's way: no lens highlights, a calmer tint, one
@@ -719,13 +720,13 @@ body.immersive #hero { background: none; }
 .f-tools select{font:inherit;padding:6px 8px;border-radius:10px;background:rgba(255,255,255,.08);color:inherit;border:1px solid rgba(255,255,255,.18)}
 /* Phase 5: Explore menu */
 #topbar{position:relative}
-#navmenu{position:absolute;top:calc(100% + 6px);right:8px;z-index:60;min-width:200px;display:flex;flex-direction:column;padding:6px;
-  border-radius:16px;background:rgba(24,20,16,.92);-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4);
-  box-shadow:0 12px 40px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.1)}
+#navmenu{position:absolute;top:calc(100% + 6px);left:8px;right:auto;z-index:60;min-width:200px;display:flex;flex-direction:column;padding:6px;
+  border-radius:16px;background:var(--pane,var(--glass-strong));color:var(--text);-webkit-backdrop-filter:blur(20px) saturate(160%);backdrop-filter:blur(20px) saturate(160%);
+  box-shadow:inset 0 1px 0 var(--glass-hi),var(--glass-shadow);border:1px solid var(--lg-edge,var(--glass-edge))}
 #navmenu[hidden]{display:none}
-#navmenu a{display:block;padding:11px 14px;border-radius:10px;color:#f4ecdf;text-decoration:none;font-size:16px;min-height:44px;box-sizing:border-box}
-#navmenu a:hover,#navmenu a:focus-visible,#navmenu a[aria-current]{background:rgba(255,255,255,.1)}
-#navmenu .sep{height:1px;margin:4px 8px;background:rgba(255,255,255,.14)}
+#navmenu a{display:block;padding:11px 14px;border-radius:10px;color:var(--text);text-decoration:none;font-size:16px;min-height:44px;box-sizing:border-box}
+#navmenu a:hover,#navmenu a:focus-visible,#navmenu a[aria-current]{background:var(--fill-2)}
+#navmenu .sep{height:1px;margin:4px 8px;background:var(--line)}
 /* Phase 5: the border key also sits in the panel; on small screens it is shown there only, never over the map */
 .sub-key { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: -4px 0 10px; font-size: 13px; color: var(--muted); }
 .sub-key[hidden] { display: none; }
@@ -957,11 +958,21 @@ body.idle #rail, body.idle #toolbar, body.idle #hero { opacity: .78; pointer-eve
 /* Mode bar (non-scrolling flex header above #sheet-body) + Expert sticky section jump strip at top: 0 */
 #mode { flex-shrink: 0; z-index: 6; }
 #mode [aria-checked="true"] { background: #7a1c34; color: #faf6f2; }
+#sheet-body {
+  scrollbar-width: thin; scrollbar-color: var(--line) transparent; scrollbar-gutter: stable;
+  padding-right: 4px;
+}
+#sheet-body::-webkit-scrollbar { width: 6px; }
+#sheet-body::-webkit-scrollbar-track { background: transparent; }
+#sheet-body::-webkit-scrollbar-thumb { background: var(--line); border-radius: 999px; }
+#sheet-body::-webkit-scrollbar-thumb:hover { background: var(--muted); }
 .sec-jump {
   position: sticky; top: 0; z-index: 5; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
-  padding: 8px 2px; margin: 0 0 10px;
+  padding: 8px 28px 8px 2px; margin: 0 0 10px;
   background: var(--glass-sheet); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px);
   border-bottom: 1px solid var(--lg-edge);
+  -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 28px), transparent 100%);
+  mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 28px), transparent 100%);
 }
 #sheet-body h2 { scroll-margin-top: 64px; }
 .sec-jump::-webkit-scrollbar { display: none; }
@@ -993,7 +1004,7 @@ body.idle #rail, body.idle #toolbar, body.idle #hero { opacity: .78; pointer-eve
 .empty-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 14px; }
 .empty-chips .chip { min-height: 44px; text-decoration: none; display: inline-flex; align-items: center; }
 .coachmark {
-  position: fixed; left: 50%; bottom: calc(18px + var(--safe-b)); transform: translateX(-50%); z-index: 45;
+  position: fixed; left: 50%; bottom: calc(var(--dock-b, 12px) + var(--dock-h, 0px) + 12px + var(--safe-b)); transform: translateX(-50%); z-index: 45;
   display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 999px;
   max-width: min(92vw, 480px); font-size: 13px; line-height: 1.35;
 }
@@ -1020,11 +1031,11 @@ body.idle #rail, body.idle #toolbar, body.idle #hero { opacity: .78; pointer-eve
 
 /* Accessibility: reduced transparency & higher contrast */
 @media (prefers-reduced-transparency: reduce) {
-  .gl, body.clear .gl, #sheet, #mode, .sec-jump {
+  .gl, body.clear .gl, #sheet, #mode, .sec-jump, #navmenu {
     -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
     background: var(--bg, #161316) !important;
   }
-  html[data-theme="light"] .gl, html[data-theme="light"] body.clear .gl, html[data-theme="light"] #sheet, html[data-theme="light"] #mode, html[data-theme="light"] .sec-jump {
+  html[data-theme="light"] .gl, html[data-theme="light"] body.clear .gl, html[data-theme="light"] #sheet, html[data-theme="light"] #mode, html[data-theme="light"] .sec-jump, html[data-theme="light"] #navmenu {
     background: #faf8f5 !important;
   }
 }

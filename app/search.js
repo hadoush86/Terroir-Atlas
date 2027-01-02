@@ -3,33 +3,45 @@ import { getJSON, norm } from './util.js';
 import { STYLE_SEARCH } from './styles.js';
 import { PAGE_SEARCH, GLOSS_SEARCH } from './pages.js';
 
-let items = null, byId = null, curatedIds = new Set();
+let items = null, byId = null, loading = null, curatedIds = new Set();
 const tri = s => { const t = new Set(), p = `  ${s} `; for (let i = 0; i < p.length - 2; i++) t.add(p.slice(i, i + 3)); return t; };
 
-export async function load() {
-  if (items) return items;
+async function _load() {
   curatedIds = new Set(await getJSON('data/web/curated.json').catch(() => []));
   const raw = (await getJSON('data/web/search.json'))
     .concat(STYLE_SEARCH.map(([id, t, n]) => ({ k: 'style', id, t, s: 'Wine style', n: n.map(norm) })),
       PAGE_SEARCH.map(([id, t, s, n]) => ({ k: 'page', id, t, s, n: n.map(norm) })),
       GLOSS_SEARCH().map(([id, t, s, n]) => ({ k: 'term', id, t, s, n: n.map(norm) })));
   // trigrams computed once here, not on every keystroke (audit item 9)
-  items = raw.map(x => { const nt = norm(x.t), idNorm = x.k === 'grape' ? norm(x.id.replace(/-/g, ' ')) : ''; return { ...x, nt, tt: tri(nt), tris: x.n.map(k => tri(k)), idNorm, idTri: idNorm ? tri(idNorm) : null, al: (x.a || []).map(n => ({ n, k: norm(n), t: tri(norm(n)) })) }; });
-  byId = new Map(items.map(x => [x.k + ':' + x.id, x]));
+  const list = raw.map(x => { const nt = norm(x.t), idNorm = x.k === 'grape' ? norm(x.id.replace(/-/g, ' ')) : ''; return { ...x, nt, tt: tri(nt), tris: x.n.map(k => tri(k)), idNorm, idTri: idNorm ? tri(idNorm) : null, al: (x.a || []).map(n => ({ n, k: norm(n), t: tri(norm(n)) })) }; });
+  const idMap = new Map(list.map(x => [x.k + ':' + x.id, x]));
   // French villages inside official appellation areas (Phase 5: "Épernay" found nothing): each opens the smallest area
   // that contains it, labelled "village in …", so a village is never mistaken for the name of a wine
   try {
     const vs = (await getJSON('data/web/villages.json')).v;
+    const seenVil = new Map();
     for (const [name, ids, inside = 1] of vs) {
-      const areas = ids.map(id => byId.get('region:' + id)).filter(Boolean);
+      const areas = ids.map(id => idMap.get('region:' + id)).filter(Boolean);
       if (!areas.length) continue;
       const nt = norm(name);
-      if (byId.has('region:' + ids[0]) && norm(areas[0].t) === nt) continue; // the village is itself an appellation name
-      items.push({ k: 'village', id: areas[0].id, t: name, s: areas.map(a => a.t).join(' · '), n: [], nt, tt: tri(nt), tris: [], al: [],
-        via: `village ${inside ? 'in' : 'next to'} ${areas[0].t}` });
+      if (idMap.has('region:' + ids[0]) && norm(areas[0].t) === nt) continue; // the village is itself an appellation name
+      const key = nt + ':' + areas[0].id;
+      const prev = seenVil.get(key);
+      if (prev && (prev._inside >= inside)) continue;
+      const entry = { k: 'village', id: areas[0].id, t: name, s: areas.map(a => a.t).join(' · '), n: [], nt, tt: tri(nt), tris: [], al: [],
+        via: `village ${inside ? 'in' : 'next to'} ${areas[0].t}`, _inside: inside };
+      seenVil.set(key, entry);
     }
+    for (const { _inside, ...entry } of seenVil.values()) list.push(entry);
   } catch { /* villages are an extra; search works without them */ }
+  byId = idMap;
+  items = list;
   return items;
+}
+
+export function load() {
+  if (items) return Promise.resolve(items);
+  return (loading ||= _load().catch(e => { loading = null; throw e; }));
 }
 
 /** How well one name matches the query (0 = no match). A whole word beats part of a word, so "Napa" finds Napa Valley

@@ -522,8 +522,16 @@ const KNOWN_PAGES = new Set(['#/', '#', '', '#/help', '#/fav', '#/fam', '#/f', '
   const btn = $('#btn-menu'), menu = $('#navmenu');
   menu.innerHTML = Nav.NAV.map(([h, t]) => `<a href="${h}">${t}</a>`).join('')
     + '<span class="sep" aria-hidden="true"></span><a href="#/offline">Offline library</a><a href="#/glossary">Glossary</a><a href="#/coverage">Coverage</a><a href="#/sources">Sources</a>';
+  const placeMenu = () => {
+    const tb = $('#topbar').getBoundingClientRect(), br = btn.getBoundingClientRect();
+    const mw = menu.offsetWidth || 200;
+    const left = Math.max(8, Math.min(br.left - tb.left, tb.width - mw - 8));
+    menu.style.left = left + 'px';
+    menu.style.right = 'auto';
+  };
   const close = () => { menu.hidden = true; btn.setAttribute('aria-expanded', 'false'); };
-  btn.addEventListener('click', e => { e.stopPropagation(); menu.hidden = !menu.hidden; btn.setAttribute('aria-expanded', String(!menu.hidden)); if (!menu.hidden) menu.querySelector('a')?.focus(); });
+  btn.addEventListener('click', e => { e.stopPropagation(); menu.hidden = !menu.hidden; btn.setAttribute('aria-expanded', String(!menu.hidden)); if (!menu.hidden) { placeMenu(); menu.querySelector('a')?.focus(); } });
+  addEventListener('resize', () => { if (!menu.hidden) placeMenu(); });
   menu.addEventListener('click', close);
   document.addEventListener('click', e => { if (!e.target.closest('#navmenu, #btn-menu')) close(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) { close(); btn.focus(); } });
