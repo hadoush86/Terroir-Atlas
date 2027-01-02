@@ -91,7 +91,9 @@
  },
  "grapes": {
   "permitted": [
+   "assyrtiko",
    "bourboulenc",
+   "carignan-blanc",
    "carignan-noir",
    "cinsaut",
    "clairette-blanche",
@@ -100,7 +102,10 @@
    "marsanne",
    "marselan",
    "monastrell",
+   "parellada",
    "roussanne",
+   "sangiovese",
+   "sciaccarello",
    "syrah",
    "trebbiano-toscano",
    "vermentino",
@@ -109,6 +114,13 @@
   "unresolved": [],
   "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
   "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f63e7269-2cfc-4d20-bdf0-e4de815e3753/telechargement",
+    "title": "Cahier des charges AOC Luberon (BO Agri 19 November 2026)",
+    "publisher": "Ministère de l’Agriculture — Bulletin officiel (BO Agri)",
+    "accessed": "2027-01-02",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -119,7 +131,9 @@
    }
   ],
   "spec_names": {
+   "assyrtiko": "Assyrtiko B (VIFA)",
    "bourboulenc": "Bourboulenc",
+   "carignan-blanc": "Carignan blanc B (VIFA)",
    "carignan-noir": "Carignan",
    "cinsaut": "Cinsaut",
    "clairette-blanche": "Clairette",
@@ -128,7 +142,10 @@
    "marsanne": "Marsanne",
    "marselan": "Marselan",
    "monastrell": "Mourvèdre",
+   "parellada": "Parellada B (VIFA)",
    "roussanne": "Roussanne",
+   "sangiovese": "Nielluccio N (VIFA)",
+   "sciaccarello": "Sciaccarello N (VIFA)",
    "syrah": "Syrah",
    "trebbiano-toscano": "Ugni Blanc",
    "vermentino": "Vermentino",

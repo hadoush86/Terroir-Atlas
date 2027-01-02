@@ -1,0 +1,61 @@
+{
+  "id": "verdanel",
+  "prime_name": "VERDANEL",
+  "display_name": "Verdanel",
+  "vivc": 15181,
+  "wikidata": null,
+  "berry_colour": "blanc",
+  "utilization": "WINE GRAPE",
+  "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+  "species_class": "vinifera",
+  "piwi": false,
+  "synonyms": [],
+  "origin": {
+    "country": "FRANCE",
+    "parents": [
+      "SAVAGNIN = TRAMINER"
+    ],
+    "pedigree_confirmed_by_markers": true,
+    "breeder": null,
+    "year_crossed": null,
+    "sources": [
+      {
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=15181",
+        "title": "VIVC passport 15181 — VERDANEL",
+        "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+        "accessed": "2027-01-02",
+        "tier": "scholarly"
+      }
+    ]
+  },
+  "identity_sources": [
+    {
+      "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=15181",
+      "title": "VIVC passport 15181 — VERDANEL",
+      "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+      "accessed": "2027-01-02",
+      "tier": "scholarly"
+    }
+  ],
+  "regions": [
+    "fr-gaillac"
+  ],
+  "inclusion": {
+    "reasons": [
+      "named_in_appellation"
+    ]
+  },
+  "completeness": {
+    "phase": "index",
+    "expert_reviewed": false,
+    "missing": [
+      "commercial-use filter (VIVC area table / national catalogues)",
+      "synonym curation",
+      "viticulture",
+      "wine",
+      "regions",
+      "area_by_country",
+      "sommelier"
+    ]
+  }
+}
