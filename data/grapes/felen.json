@@ -1,0 +1,66 @@
+{
+  "id": "felen",
+  "prime_name": "FELEN",
+  "display_name": "Felen",
+  "vivc": 24200,
+  "wikidata": null,
+  "berry_colour": "blanc",
+  "utilization": "WINE GRAPE",
+  "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+  "species_class": "vinifera",
+  "piwi": false,
+  "synonyms": [
+    {
+      "name": "SAINT COME",
+      "source": "vivc",
+      "search": true,
+      "curated_note": "VIVC / French catalogue name"
+    }
+  ],
+  "origin": {
+    "country": "FRANCE",
+    "parents": [],
+    "pedigree_confirmed_by_markers": false,
+    "breeder": null,
+    "year_crossed": null,
+    "sources": [
+      {
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=24200",
+        "title": "VIVC passport 24200 — FELEN",
+        "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+        "accessed": "2027-01-02",
+        "tier": "scholarly"
+      }
+    ]
+  },
+  "identity_sources": [
+    {
+      "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=24200",
+      "title": "VIVC passport 24200 — FELEN",
+      "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+      "accessed": "2027-01-02",
+      "tier": "scholarly"
+    }
+  ],
+  "regions": [
+    "fr-gaillac"
+  ],
+  "inclusion": {
+    "reasons": [
+      "named_in_appellation"
+    ]
+  },
+  "completeness": {
+    "phase": "index",
+    "expert_reviewed": false,
+    "missing": [
+      "commercial-use filter (VIVC area table / national catalogues)",
+      "synonym curation",
+      "viticulture",
+      "wine",
+      "regions",
+      "area_by_country",
+      "sommelier"
+    ]
+  }
+}
