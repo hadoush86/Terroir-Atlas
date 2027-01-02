@@ -52,14 +52,17 @@
  },
  "grapes": {
   "permitted": [
-   "merlot-noir",
-   "xynomavro",
-   "limnio",
-   "syrah",
    "asproudes",
-   "trebbiano-toscano",
+   "assyrtiko",
    "cabernet-sauvignon",
-   "garnacha-tinta"
+   "garnacha-tinta",
+   "limnio",
+   "merlot-noir",
+   "roditis",
+   "savvatiano",
+   "syrah",
+   "trebbiano-toscano",
+   "xynomavro"
   ],
   "unresolved": [
    {
@@ -75,7 +78,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -95,8 +98,16 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0860_sd0.txt."
   },
   "spec_names": {
-   "garnacha-tinta": "Grenache Rouge"
-  }
+   "garnacha-tinta": "Grenache Rouge",
+   "assyrtiko": "Assyrtiko",
+   "roditis": "Roditis",
+   "savvatiano": "Savatiano"
+  },
+  "principal": [
+   "assyrtiko",
+   "roditis",
+   "savvatiano"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-magnisia.geojson",

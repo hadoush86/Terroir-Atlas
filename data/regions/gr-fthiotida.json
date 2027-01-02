@@ -52,23 +52,26 @@
  },
  "grapes": {
   "permitted": [
-   "semillon",
-   "cabernet-franc",
    "aglianico",
-   "sauvignon-blanc",
-   "verdicchio-bianco",
-   "merlot-noir",
    "aidani-aspro",
-   "chardonnay-blanc",
-   "robola",
-   "limnio",
-   "syrah",
    "assyrtiko",
    "athiri-lefko-kotinis",
-   "trebbiano-toscano",
-   "malagouzia",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
    "garnacha-tinta",
-   "schioppettino"
+   "limnio",
+   "malagouzia",
+   "merlot-noir",
+   "robola",
+   "roditis",
+   "sauvignon-blanc",
+   "savvatiano",
+   "schioppettino",
+   "semillon",
+   "syrah",
+   "trebbiano-toscano",
+   "verdicchio-bianco"
   ],
   "unresolved": [
    {
@@ -84,7 +87,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -105,8 +108,16 @@
   },
   "spec_names": {
    "garnacha-tinta": "Grenache Rouge",
-   "schioppettino": "Scioppettino"
-  }
+   "schioppettino": "Scioppettino",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "roditis": "Roditis",
+   "savvatiano": "Savatiano"
+  },
+  "principal": [
+   "cabernet-sauvignon",
+   "roditis",
+   "savvatiano"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-fthiotida.geojson",

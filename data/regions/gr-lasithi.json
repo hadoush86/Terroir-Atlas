@@ -52,19 +52,21 @@
  },
  "grapes": {
   "permitted": [
-   "muscat-a-petits-grains-blancs",
-   "merlot-noir",
-   "chardonnay-blanc",
-   "syrah",
-   "liatiko",
-   "carignan-noir",
-   "kotsifali",
+   "assyrtiko",
    "athiri-lefko-kotinis",
+   "cabernet-sauvignon",
+   "carignan-noir",
+   "chardonnay-blanc",
+   "garnacha-tinta",
+   "kotsifali",
+   "liatiko",
+   "mandilaria",
+   "merlot-noir",
+   "muscat-a-petits-grains-blancs",
+   "syrah",
    "trebbiano-toscano",
    "vilana",
-   "mandilaria",
-   "viognier",
-   "garnacha-tinta"
+   "viognier"
   ],
   "unresolved": [
    {
@@ -76,7 +78,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -98,8 +100,14 @@
   "spec_names": {
    "viognier": "Viogner",
    "garnacha-tinta": "Grenache Rouge",
-   "athiri-lefko-kotinis": "Thrapsathiri"
-  }
+   "athiri-lefko-kotinis": "Thrapsathiri",
+   "assyrtiko": "Assyrtiko",
+   "cabernet-sauvignon": "Cabernet Sauvignon"
+  },
+  "principal": [
+   "assyrtiko",
+   "cabernet-sauvignon"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-lasithi.geojson",

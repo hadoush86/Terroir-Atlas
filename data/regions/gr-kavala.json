@@ -52,20 +52,24 @@
  },
  "grapes": {
   "permitted": [
-   "semillon",
+   "agiorgitiko",
+   "assyrtiko",
    "cabernet-franc",
-   "sauvignon-blanc",
-   "gewuerztraminer",
-   "merlot-noir",
+   "cabernet-sauvignon",
    "chardonnay-blanc",
+   "garnacha-tinta",
+   "gewuerztraminer",
    "limnio",
-   "syrah",
-   "trebbiano-toscano",
    "malagouzia",
-   "viognier",
+   "merlot-noir",
    "muscat-of-alexandria",
    "pamid",
-   "garnacha-tinta"
+   "roditis",
+   "sauvignon-blanc",
+   "semillon",
+   "syrah",
+   "trebbiano-toscano",
+   "viognier"
   ],
   "unresolved": [
    {
@@ -73,7 +77,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -96,8 +100,18 @@
    "viognier": "Viogner",
    "muscat-of-alexandria": "Moschato Alexandrias",
    "pamid": "Pamidi",
-   "garnacha-tinta": "Grenache Rouge"
-  }
+   "garnacha-tinta": "Grenache Rouge",
+   "assyrtiko": "Assyrtiko",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "agiorgitiko": "Agiorgitiko",
+   "roditis": "Roditis"
+  },
+  "principal": [
+   "assyrtiko",
+   "cabernet-sauvignon",
+   "agiorgitiko",
+   "roditis"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-kavala.geojson",

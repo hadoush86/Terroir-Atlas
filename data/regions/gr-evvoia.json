@@ -52,19 +52,25 @@
  },
  "grapes": {
   "permitted": [
-   "moschofilero",
-   "sauvignon-blanc",
-   "merlot-noir",
+   "agiorgitiko",
    "aidani-aspro",
-   "syrah",
-   "karabraimis",
+   "assyrtiko",
    "athiri-lefko-kotinis",
+   "cabernet-sauvignon",
    "garnacha-blanca",
-   "mandilaria",
-   "malagouzia",
-   "monemvassia",
    "garnacha-tinta",
-   "mavroudi-arachovis"
+   "karabraimis",
+   "liatiko",
+   "malagouzia",
+   "mandilaria",
+   "mavroudi-arachovis",
+   "merlot-noir",
+   "monemvassia",
+   "moschofilero",
+   "roditis",
+   "sauvignon-blanc",
+   "savvatiano",
+   "syrah"
   ],
   "unresolved": [
    {
@@ -72,7 +78,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -94,8 +100,22 @@
   "spec_names": {
    "monemvassia": "Monemvasia",
    "garnacha-tinta": "Grenache Rouge",
-   "mavroudi-arachovis": "Ritino"
-  }
+   "mavroudi-arachovis": "Ritino",
+   "assyrtiko": "Assyrtiko",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "liatiko": "Liatiko",
+   "agiorgitiko": "Agiorgitiko",
+   "roditis": "Roditis",
+   "savvatiano": "Savatiano"
+  },
+  "principal": [
+   "assyrtiko",
+   "cabernet-sauvignon",
+   "liatiko",
+   "agiorgitiko",
+   "roditis",
+   "savvatiano"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-evvoia.geojson",

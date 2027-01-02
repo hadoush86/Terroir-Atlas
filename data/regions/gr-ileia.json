@@ -52,20 +52,24 @@
  },
  "grapes": {
   "permitted": [
-   "mavrodaphni",
+   "agiorgitiko",
+   "asproudes",
+   "assyrtiko",
    "cabernet-franc",
-   "sauvignon-blanc",
+   "cabernet-sauvignon",
+   "carignan-noir",
+   "chardonnay-blanc",
+   "garnacha-tinta",
+   "mandilaria",
+   "mavrodaphni",
    "merlot-noir",
    "monastrell",
-   "chardonnay-blanc",
    "robola",
+   "roditis",
+   "sauvignon-blanc",
    "syrah",
-   "carignan-noir",
-   "asproudes",
    "trebbiano-toscano",
-   "mandilaria",
-   "viognier",
-   "garnacha-tinta"
+   "viognier"
   ],
   "unresolved": [
    {
@@ -89,7 +93,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -110,8 +114,18 @@
   },
   "spec_names": {
    "viognier": "Viogner",
-   "garnacha-tinta": "Grenache Rouge"
-  }
+   "garnacha-tinta": "Grenache Rouge",
+   "assyrtiko": "Assyrtiko",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "agiorgitiko": "Agiorgitiko",
+   "roditis": "Roditis"
+  },
+  "principal": [
+   "assyrtiko",
+   "cabernet-sauvignon",
+   "agiorgitiko",
+   "roditis"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-ileia.geojson",

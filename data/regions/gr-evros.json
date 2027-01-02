@@ -52,22 +52,24 @@
  },
  "grapes": {
   "permitted": [
-   "sauvignon-blanc",
-   "merlot-noir",
-   "chardonnay-blanc",
-   "limnio",
-   "syrah",
-   "carignan-noir",
+   "assyrtiko",
    "athiri-lefko-kotinis",
+   "cabernet-sauvignon",
+   "carignan-noir",
+   "chardonnay-blanc",
    "cinsaut",
-   "trebbiano-toscano",
-   "malagouzia",
    "dimyat",
-   "pamid",
-   "sevka",
    "garnacha-tinta",
    "keratuda",
-   "prokupac"
+   "limnio",
+   "malagouzia",
+   "merlot-noir",
+   "pamid",
+   "prokupac",
+   "sauvignon-blanc",
+   "sevka",
+   "syrah",
+   "trebbiano-toscano"
   ],
   "unresolved": [
    {
@@ -79,7 +81,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -104,8 +106,14 @@
    "sevka": "Sefka",
    "garnacha-tinta": "Grenache Rouge",
    "keratuda": "Keratsouda",
-   "prokupac": "Karnachalades"
-  }
+   "prokupac": "Karnachalades",
+   "assyrtiko": "Assyrtiko",
+   "cabernet-sauvignon": "Cabernet Sauvignon"
+  },
+  "principal": [
+   "assyrtiko",
+   "cabernet-sauvignon"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-evros.geojson",

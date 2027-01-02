@@ -52,16 +52,18 @@
  },
  "grapes": {
   "permitted": [
-   "sauvignon-blanc",
-   "merlot-noir",
+   "cabernet-sauvignon",
    "chardonnay-blanc",
    "debina",
+   "merlot-noir",
+   "muscat-hamburg",
+   "roditis",
+   "sauvignon-blanc",
    "syrah",
-   "trebbiano-toscano",
-   "muscat-hamburg"
+   "trebbiano-toscano"
   ],
   "unresolved": [],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -81,8 +83,14 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0868_sd0.txt."
   },
   "spec_names": {
-   "muscat-hamburg": "Moschato Amvourgou"
-  }
+   "muscat-hamburg": "Moschato Amvourgou",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "roditis": "Roditis"
+  },
+  "principal": [
+   "cabernet-sauvignon",
+   "roditis"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-elassona.geojson",

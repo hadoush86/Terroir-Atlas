@@ -54,17 +54,19 @@
   "permitted": [
    "bekari",
    "cabernet-franc",
-   "sauvignon-blanc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "debina",
    "gewuerztraminer",
    "merlot-noir",
    "riesling-weiss",
-   "chardonnay-blanc",
-   "debina",
+   "sauvignon-blanc",
    "syrah",
-   "vlachiko"
+   "vlachiko",
+   "xynomavro"
   ],
   "unresolved": [],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -84,8 +86,14 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1604_sd0.txt."
   },
   "spec_names": {
-   "vlachiko": "Vlahiko"
-  }
+   "vlachiko": "Vlahiko",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "xynomavro": "Xinomavro"
+  },
+  "principal": [
+   "cabernet-sauvignon",
+   "xynomavro"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-ipeiros.geojson",

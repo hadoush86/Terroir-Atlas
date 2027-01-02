@@ -52,21 +52,25 @@
  },
  "grapes": {
   "permitted": [
+   "agiorgitiko",
+   "assyrtiko",
    "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "limnio",
+   "malagouzia",
+   "merlot-noir",
+   "muscat-of-alexandria",
+   "nebbiolo",
+   "robola",
+   "roditis",
    "sangiovese",
    "sauvignon-blanc",
-   "merlot-noir",
-   "chardonnay-blanc",
-   "robola",
-   "limnio",
-   "nebbiolo",
+   "semillon",
    "syrah",
    "tempranillo-tinto",
    "trebbiano-toscano",
-   "malagouzia",
-   "semillon",
-   "viognier",
-   "muscat-of-alexandria"
+   "viognier"
   ],
   "unresolved": [
    {
@@ -74,7 +78,7 @@
     "why": "fits more than one variety in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -95,8 +99,18 @@
   },
   "spec_names": {
    "viognier": "Viogner",
-   "muscat-of-alexandria": "Moschato Alexandrias"
-  }
+   "muscat-of-alexandria": "Moschato Alexandrias",
+   "assyrtiko": "Assyrtiko",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "agiorgitiko": "Agiorgitiko",
+   "roditis": "Roditis"
+  },
+  "principal": [
+   "assyrtiko",
+   "cabernet-sauvignon",
+   "agiorgitiko",
+   "roditis"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-drama.geojson",
