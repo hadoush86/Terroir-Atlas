@@ -1,150 +1,151 @@
 {
- "id": "assyrtiko",
- "prime_name": "ASSYRTIKO",
- "display_name": "Assyrtiko",
- "vivc": 726,
- "wikidata": "Q457444",
- "berry_colour": "blanc",
- "utilization": "WINE GRAPE",
- "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
- "species_class": "vinifera",
- "piwi": null,
- "synonyms": [
-  {
-   "name": "ASSIRTICO",
-   "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+  "id": "assyrtiko",
+  "prime_name": "ASSYRTIKO",
+  "display_name": "Assyrtiko",
+  "vivc": 726,
+  "wikidata": "Q457444",
+  "berry_colour": "blanc",
+  "utilization": "WINE GRAPE",
+  "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+  "species_class": "vinifera",
+  "piwi": null,
+  "synonyms": [
+    {
+      "name": "ASSIRTICO",
+      "source": "vivc",
+      "search": true,
+      "curated_note": "uncurated VIVC synonym"
+    },
+    {
+      "name": "ASSYRTICO",
+      "source": "vivc",
+      "search": true,
+      "curated_note": "uncurated VIVC synonym"
+    },
+    {
+      "name": "ASYRTICO",
+      "source": "vivc",
+      "search": true,
+      "curated_note": "uncurated VIVC synonym"
+    },
+    {
+      "name": "ASYRTIKO",
+      "source": "vivc",
+      "search": true,
+      "curated_note": "uncurated VIVC synonym"
+    },
+    {
+      "name": "ATZALA",
+      "source": "vivc",
+      "search": true,
+      "curated_note": "uncurated VIVC synonym"
+    },
+    {
+      "name": "NYKTERI",
+      "source": "vivc",
+      "search": true,
+      "curated_note": "uncurated VIVC synonym"
+    }
+  ],
+  "origin": {
+    "country": "GREECE",
+    "parents": [],
+    "pedigree_confirmed_by_markers": null,
+    "pedigree_as_given": null,
+    "breeder": null,
+    "year_crossed": null,
+    "sources": [
+      {
+        "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=726",
+        "title": "VIVC passport 726 — ASSYRTIKO",
+        "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+        "accessed": "2026-12-10",
+        "tier": "scholarly"
+      }
+    ]
   },
-  {
-   "name": "ASSYRTICO",
-   "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+  "identity_sources": [
+    {
+      "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=726",
+      "title": "VIVC passport 726 — ASSYRTIKO",
+      "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+      "accessed": "2026-12-10",
+      "tier": "scholarly"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q457444",
+      "title": "Wikidata item (candidate list, display label)",
+      "publisher": "Wikidata",
+      "accessed": "2026-12-10",
+      "tier": "secondary"
+    }
+  ],
+  "regions": [
+    "cy-larnaka",
+    "cy-lefkosia",
+    "cy-lemesos",
+    "cy-pafos",
+    "fr-languedoc",
+    "fr-languedoc-blanc",
+    "fr-languedoc-rouge-et-rose",
+    "fr-pays-des-bouches-du-rhone",
+    "gr-agio-oros",
+    "gr-aigaio-pelagos",
+    "gr-argolida",
+    "gr-avdira",
+    "gr-chalkidiki",
+    "gr-chandakas-candia",
+    "gr-drama",
+    "gr-evros",
+    "gr-evvoia",
+    "gr-florina",
+    "gr-fthiotida",
+    "gr-ikaria",
+    "gr-ileia",
+    "gr-imathia",
+    "gr-karditsa",
+    "gr-kavala",
+    "gr-koilada-atalantis",
+    "gr-kos",
+    "gr-kriti",
+    "gr-lakonia",
+    "gr-lasithi",
+    "gr-lesvos",
+    "gr-lilantio-pedio",
+    "gr-magnisia",
+    "gr-malvasia-chandakas-candia",
+    "gr-malvasia-paros",
+    "gr-malvasia-siteias",
+    "gr-monemvasia-malvasia",
+    "gr-plagies-kithairona",
+    "gr-plagies-knimidas",
+    "gr-plagies-melitona",
+    "gr-plagies-paikou",
+    "gr-ritsona",
+    "gr-rodos",
+    "gr-santorini",
+    "gr-serres",
+    "gr-sithonia",
+    "gr-thiva",
+    "gr-thraki"
+  ],
+  "inclusion": {
+    "reasons": [
+      "wikidata_vivc_candidate",
+      "named_in_appellation"
+    ]
   },
-  {
-   "name": "ASYRTICO",
-   "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
-  },
-  {
-   "name": "ASYRTIKO",
-   "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
-  },
-  {
-   "name": "ATZALA",
-   "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
-  },
-  {
-   "name": "NYKTERI",
-   "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+  "completeness": {
+    "phase": "index",
+    "expert_reviewed": false,
+    "missing": [
+      "commercial-use filter (VIVC area table / national catalogues)",
+      "synonym curation",
+      "viticulture",
+      "wine",
+      "regions",
+      "area_by_country",
+      "sommelier"
+    ]
   }
- ],
- "origin": {
-  "country": "GREECE",
-  "parents": [],
-  "pedigree_confirmed_by_markers": null,
-  "pedigree_as_given": null,
-  "breeder": null,
-  "year_crossed": null,
-  "sources": [
-   {
-    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=726",
-    "title": "VIVC passport 726 — ASSYRTIKO",
-    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
-    "accessed": "2026-12-10",
-    "tier": "scholarly"
-   }
-  ]
- },
- "identity_sources": [
-  {
-   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=726",
-   "title": "VIVC passport 726 — ASSYRTIKO",
-   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
-   "accessed": "2026-12-10",
-   "tier": "scholarly"
-  },
-  {
-   "url": "https://www.wikidata.org/wiki/Q457444",
-   "title": "Wikidata item (candidate list, display label)",
-   "publisher": "Wikidata",
-   "accessed": "2026-12-10",
-   "tier": "secondary"
-  }
- ],
- "regions": [
-  "cy-larnaka",
-  "cy-lefkosia",
-  "cy-lemesos",
-  "cy-pafos",
-  "fr-languedoc",
-  "fr-languedoc-blanc",
-  "fr-languedoc-rouge-et-rose",
-  "gr-agio-oros",
-  "gr-aigaio-pelagos",
-  "gr-argolida",
-  "gr-avdira",
-  "gr-chalkidiki",
-  "gr-chandakas-candia",
-  "gr-drama",
-  "gr-evros",
-  "gr-evvoia",
-  "gr-florina",
-  "gr-fthiotida",
-  "gr-ikaria",
-  "gr-ileia",
-  "gr-imathia",
-  "gr-karditsa",
-  "gr-kavala",
-  "gr-koilada-atalantis",
-  "gr-kos",
-  "gr-kriti",
-  "gr-lakonia",
-  "gr-lasithi",
-  "gr-lesvos",
-  "gr-lilantio-pedio",
-  "gr-magnisia",
-  "gr-malvasia-chandakas-candia",
-  "gr-malvasia-paros",
-  "gr-malvasia-siteias",
-  "gr-monemvasia-malvasia",
-  "gr-plagies-kithairona",
-  "gr-plagies-knimidas",
-  "gr-plagies-melitona",
-  "gr-plagies-paikou",
-  "gr-ritsona",
-  "gr-rodos",
-  "gr-santorini",
-  "gr-serres",
-  "gr-sithonia",
-  "gr-thiva",
-  "gr-thraki"
- ],
- "inclusion": {
-  "reasons": [
-   "wikidata_vivc_candidate",
-   "named_in_appellation"
-  ]
- },
- "completeness": {
-  "phase": "index",
-  "expert_reviewed": false,
-  "missing": [
-   "commercial-use filter (VIVC area table / national catalogues)",
-   "synonym curation",
-   "viticulture",
-   "wine",
-   "regions",
-   "area_by_country",
-   "sommelier"
-  ]
- }
 }
