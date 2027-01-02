@@ -1,127 +1,127 @@
 {
- "id": "rs-severnobanatski",
- "name": {
-  "local": "Kikinda",
-  "alt": [
-   "Kikindsko vinogorje",
-   "Севернобанатски / Northern Banat",
-   "Севернобанатски",
-   "Northern Banat"
-  ]
- },
- "country": "RS",
- "parent": "rs-banatski-banat",
- "children": [],
- "classification": {
-  "scheme": "As protected in the UK GI register",
-  "level": "PGI",
-  "eu_type": null,
-  "register_id": "UK sieviernobanatski-slash-northern-banat",
-  "status": "registered",
-  "year_created": {
-   "value": null,
-   "note": "The national creation date is not in the sources loaded so far."
+  "id": "rs-severnobanatski",
+  "name": {
+    "local": "Kikinda",
+    "alt": [
+      "Kikindsko vinogorje",
+      "Севернобанатски / Northern Banat",
+      "Севернобанатски",
+      "Northern Banat"
+    ]
   },
-  "governing_body": null,
-  "status_note": "UK registration 2021-05-20"
- },
- "identity_sources": [
-  {
-   "url": "https://www.gov.uk/protected-food-drink-names/sieviernobanatski-slash-northern-banat",
-   "title": "UK GI register: Севернобанатски / Northern Banat",
-   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
-   "accessed": "2026-12-11",
-   "tier": "official",
-   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  "country": "RS",
+  "parent": "rs-banatski-banat",
+  "children": [],
+  "classification": {
+    "scheme": "As protected in the UK GI register",
+    "level": "PGI",
+    "eu_type": null,
+    "register_id": "UK sieviernobanatski-slash-northern-banat",
+    "status": "registered",
+    "year_created": {
+      "value": null,
+      "note": "The national creation date is not in the sources loaded so far."
+    },
+    "governing_body": null,
+    "status_note": "UK registration 2021-05-20"
+  },
+  "identity_sources": [
+    {
+      "url": "https://www.gov.uk/protected-food-drink-names/sieviernobanatski-slash-northern-banat",
+      "title": "UK GI register: Севернобанатски / Northern Banat",
+      "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+      "accessed": "2026-12-11",
+      "tier": "official",
+      "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+    }
+  ],
+  "completeness": {
+    "phase": "index",
+    "expert_reviewed": false,
+    "missing": [
+      "national register cross-check",
+      "hierarchy",
+      "boundary",
+      "all content groups"
+    ]
+  },
+  "location": {
+    "boundary_file": null,
+    "boundary_source_tier": "approx",
+    "approx": true,
+    "resolution": "approx",
+    "centroid": [
+      20.45,
+      45.833
+    ],
+    "bbox": [
+      20.2,
+      45.583,
+      20.7,
+      46.083
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Kikinda",
+        "title": "Kikinda",
+        "publisher": "Wikipedia (CC BY-SA 4.0)",
+        "accessed": "2026-12-23",
+        "tier": "secondary"
+      }
+    ],
+    "boundary_note": "Point at Kikinda, in northern Banat. Position approximate, no defined boundary in the data."
+  },
+  "gaps": {
+    "items": [
+      {
+        "what": "Grape varieties",
+        "why": "This name is listed here from the UK register of protected names, which records the name only, without grape rules."
+      }
+    ],
+    "checks": [],
+    "checked": "2026-12-15"
+  },
+  "history": {
+    "text": "Kikinda (formerly listed as Севернобанатски / Northern Banat on the UK GI register) corresponds in Serbia’s national register to Kikindsko vinogorje / Kikinda (2.5.1) in Banatski rejon (Vojvodina), a PDO-level eligible vinogorje name (K.P.K. / K.G.P.K.) under Član 3 & Prilog of Serbia’s 2015 rejonizacija (Sl. glasnik RS, br. 45/2015 & 18/2024); listing on Član 3 & Prilog establishes eligibility rather than an established PDO. Separately, Севернобанатски / Northern Banat was registered at PGI level on the UK Protected Geographical Food and Drink Names register (DEFRA, 20 May 2021) under the UK–Serbia trade agreement.",
+    "key_dates": [
+      {
+        "year": 2015,
+        "event": "Listed as a PDO-level eligible vinogorje (Kikindsko vinogorje / Kikinda (2.5.1)) in Član 3 & Prilog of Serbia’s wine rejonizacija (Sl. glasnik RS, br. 45/2015)"
+      },
+      {
+        "year": 2021,
+        "event": "Registered as a PGI (Севернобанатски / Northern Banat) on the UK GI register (DEFRA, 20 May 2021, UK–Serbia trade agreement)"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.uk/protected-food-drink-names/sieviernobanatski-slash-northern-banat",
+        "title": "Protected geographical food and drink names: Севернобанатски / Northern Banat (Wines PGI, registered 20 May 2021)",
+        "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
+        "accessed": "2026-12-31",
+        "tier": "official"
+      },
+      {
+        "url": "https://www.paragraf.rs/glasila/rs/sluzbeni-glasnik-republike-srbije-45-2015.html",
+        "title": "Pravilnik o rejonizaciji vinogradarskih geografskih proizvodnih područja Srbije (Sl. glasnik RS, br. 45/2015 & 18/2024; Član 3 & Prilog)",
+        "publisher": "Official Gazette of the Republic of Serbia (Službeni glasnik RS, br. 45/2015 & 18/2024; via Paragraf Lex)",
+        "accessed": "2026-12-31",
+        "tier": "official"
+      },
+      {
+        "url": "https://faolex.fao.org/docs/pdf/srb142153.pdf",
+        "title": "Rulebook on conditions and procedure for recognition of designations for still wines and certain special wines with geographical origin (Sl. glasnik RS, br. 121/2012 & 102/2014)",
+        "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
+        "accessed": "2026-12-31",
+        "tier": "official"
+      },
+      {
+        "url": "https://www.gov.uk/protected-food-drink-names",
+        "title": "Protected geographical food and drink names register (Wines, Serbia)",
+        "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
+        "accessed": "2026-12-31",
+        "tier": "official"
+      }
+    ]
   }
- ],
- "completeness": {
-  "phase": "index",
-  "expert_reviewed": false,
-  "missing": [
-   "national register cross-check",
-   "hierarchy",
-   "boundary",
-   "all content groups"
-  ]
- },
- "location": {
-  "boundary_file": null,
-  "boundary_source_tier": "approx",
-  "approx": true,
-  "resolution": "approx",
-  "centroid": [
-   20.45,
-   45.833
-  ],
-  "bbox": [
-   20.2,
-   45.583,
-   20.7,
-   46.083
-  ],
-  "sources": [
-   {
-    "url": "https://en.wikipedia.org/wiki/Kikinda",
-    "title": "Kikinda",
-    "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-12-23",
-    "tier": "secondary"
-   }
-  ],
-  "boundary_note": "Point at Kikinda, in northern Banat. Position approximate, no defined boundary in the data."
- },
- "gaps": {
-  "items": [
-   {
-    "what": "Grape varieties",
-    "why": "This name is listed here from the UK register of protected names, which records the name only, without grape rules."
-   }
-  ],
-  "checks": [],
-  "checked": "2026-12-15"
- },
- "history": {
-  "text": "Kikinda (formerly listed as Севернобанатски / Northern Banat on the UK GI register) corresponds in Serbia’s national register to Kikindsko vinogorje / Kikinda (2.5.1) in Banatski rejon (Vojvodina), a PDO-level eligible vinogorje name (K.P.K. / K.G.P.K.) under Prilog 2 of Serbia’s 2015 rejonizacija (Sl. glasnik RS, br. 45/2015 & 18/2024); listing on Prilog 2 establishes eligibility rather than an established PDO. Separately, Севернобанатски / Northern Banat was registered at PGI level on the UK Protected Geographical Food and Drink Names register (DEFRA, 20 May 2021) under the UK–Serbia trade agreement.",
-  "key_dates": [
-   {
-    "year": 2015,
-    "event": "Listed as a PDO-level eligible vinogorje (Kikindsko vinogorje / Kikinda (2.5.1)) in Prilog 2 of Serbia’s wine rejonizacija (Sl. glasnik RS, br. 45/2015)"
-   },
-   {
-    "year": 2021,
-    "event": "Registered as a PGI (Севернобанатски / Northern Banat) on the UK GI register (DEFRA, 20 May 2021, UK–Serbia trade agreement)"
-   }
-  ],
-  "sources": [
-   {
-    "url": "https://www.gov.uk/protected-food-drink-names/sieviernobanatski-slash-northern-banat",
-    "title": "Protected geographical food and drink names: Севернобанатски / Northern Banat (Wines PGI, registered 20 May 2021)",
-    "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
-    "accessed": "2026-12-31",
-    "tier": "official"
-   },
-   {
-    "url": "https://faolex.fao.org/docs/pdf/srb142166-1.pdf",
-    "title": "Prilog 2: Official wine-growing geographical production areas of the Republic of Serbia eligible as geographical indications (Pravilnik o rejonizaciji, Sl. glasnik RS, br. 45/2015 & 18/2024)",
-    "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
-    "accessed": "2026-12-31",
-    "tier": "official"
-   },
-   {
-    "url": "https://faolex.fao.org/docs/pdf/srb142153.pdf",
-    "title": "Rulebook on conditions and procedure for recognition of designations for still wines and certain special wines with geographical origin (Sl. glasnik RS, br. 121/2012 & 102/2014)",
-    "publisher": "Ministry of Agriculture of the Republic of Serbia (via FAOLEX, FAO)",
-    "accessed": "2026-12-31",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.gov.uk/protected-food-drink-names",
-    "title": "Protected geographical food and drink names register (Wines, Serbia)",
-    "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
-    "accessed": "2026-12-31",
-    "tier": "official"
-   }
-  ]
- }
 }
