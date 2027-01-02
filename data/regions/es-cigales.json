@@ -101,7 +101,10 @@
  "grapes": {
   "permitted": [
    "albillo-mayor",
+   "alicante-henri-bouschet",
    "cabernet-sauvignon",
+   "garnacha-blanca",
+   "garnacha-roja",
    "garnacha-tinta",
    "merlot-noir",
    "sauvignon-blanc",
@@ -110,12 +113,7 @@
    "verdejo-blanco",
    "viura"
   ],
-  "unresolved": [
-   {
-    "name": "Garnacha Roja",
-    "why": "ambiguous: [349, 4461]"
-   }
-  ],
+  "unresolved": [],
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -132,12 +130,22 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29480; text saved as pipeline/raw/specs/PDO-ES-A0622_sd0.txt."
+   },
+   {
+    "url": "https://www.mapa.gob.es/es/dam/jcr:87989633-9fd8-4418-af74-fe6a232e1e67/vitisxccaa.2026-07-09-09-46-22.pdf",
+    "title": "Variedades de uva autorizadas en las Indicaciones Geográficas de España (9 July 2026)",
+    "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA), Spain",
+    "accessed": "2027-01-02",
+    "tier": "official"
    }
   ],
   "spec_names": {
    "albillo-mayor": "Albillo Mayor",
    "cabernet-sauvignon": "Cabernet Sauvignon",
+   "garnacha-blanca": "Garnacha Blanca",
+   "garnacha-roja": "Garnacha Roja",
    "garnacha-tinta": "Garnacha Tinta",
+   "alicante-henri-bouschet": "Garnacha Tintorera",
    "viura": "Macabeo",
    "merlot-noir": "Merlot",
    "sauvignon-blanc": "Sauvignon Blanc",
@@ -146,9 +154,18 @@
    "verdejo-blanco": "Verdejo"
   },
   "principal": [
-   "verdejo-blanco",
+   "albillo-mayor",
+   "alicante-henri-bouschet",
+   "cabernet-sauvignon",
+   "garnacha-blanca",
+   "garnacha-roja",
+   "garnacha-tinta",
+   "merlot-noir",
+   "sauvignon-blanc",
+   "syrah",
    "tempranillo-tinto",
-   "garnacha-tinta"
+   "verdejo-blanco",
+   "viura"
   ],
   "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
  },

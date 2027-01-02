@@ -108,6 +108,7 @@
    "malvasia-fina",
    "malvasia-volcanica",
    "merlot-noir",
+   "mollar-cano",
    "muscat-of-alexandria",
    "palomino-fino",
    "pedro-ximenez",
@@ -115,9 +116,10 @@
    "ruby-cabernet",
    "syrah",
    "tempranillo-tinto",
+   "trousseau-noir",
+   "verdelho-branco",
    "vijariego-blanco",
-   "vijariego-negro",
-   "mollar-cano"
+   "vijariego-negro"
   ],
   "unresolved": [
    {
@@ -133,16 +135,8 @@
     "why": "ambiguous: [6860, 8226, 8238, 23166, 27435, 40043]"
    },
    {
-    "name": "Tintilla",
-    "why": "ambiguous: [1927, 4461, 4935, 7915, 13100]"
-   },
-   {
     "name": "Torrontés",
     "why": "ambiguous: [213, 715, 1568, 4100, 5335]"
-   },
-   {
-    "name": "Verdello",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
    }
   ],
   "sources": [
@@ -161,34 +155,45 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27060; text saved as pipeline/raw/specs/PDO-ES-A0113_sd0.txt."
+   },
+   {
+    "url": "https://www.mapa.gob.es/es/dam/jcr:87989633-9fd8-4418-af74-fe6a232e1e67/vitisxccaa.2026-07-09-09-46-22.pdf",
+    "title": "Variedades de uva autorizadas en las Indicaciones Geográficas de España (9 July 2026)",
+    "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA), Spain",
+    "accessed": "2027-01-02",
+    "tier": "official"
    }
   ],
   "spec_names": {
-   "albillo": "Albillo",
+   "albillo": "Albillo Criollo",
+   "malvasia-fina": "Gual",
+   "listan-negro": "Listán Negro",
+   "malvasia-volcanica": "Malvasía Volcánica",
+   "trousseau-noir": "Merenzao",
+   "verdelho-branco": "Verdello",
+   "vijariego-blanco": "Vijariego Blanco",
    "beba": "Breval",
    "airen": "Burrablanca",
    "cabernet-sauvignon": "Cabernet Sauvignon",
-   "malvasia-fina": "Gual",
    "palomino-fino": "Listán Blanco de Canarias",
-   "listan-negro": "Listán Negro",
-   "malvasia-volcanica": "Malvasía Volcánica",
    "merlot-noir": "Merlot",
-   "muscat-of-alexandria": "Moscatel de Alejandria",
+   "muscat-of-alexandria": "Moscatel de Alejandría",
+   "mollar-cano": "Negramoll",
    "pedro-ximenez": "Pedro Ximénez",
    "pinot-noir": "Pinot Noir",
    "ruby-cabernet": "Ruby Cabernet",
    "syrah": "Syrah",
    "tempranillo-tinto": "Tempranillo",
-   "vijariego-blanco": "Vijariego Blanco",
-   "vijariego-negro": "Vijariego Negro",
-   "mollar-cano": "Negramoll"
+   "vijariego-negro": "Vijariego Negro"
   },
   "principal": [
-   "vijariego-blanco",
-   "syrah",
-   "muscat-of-alexandria",
+   "albillo",
+   "malvasia-fina",
    "listan-negro",
-   "palomino-fino"
+   "malvasia-volcanica",
+   "trousseau-noir",
+   "verdelho-branco",
+   "vijariego-blanco"
   ],
   "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
  },

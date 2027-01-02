@@ -186,7 +186,7 @@
   "rules": {
    "max_yield_kg_ha": 10000.0,
    "irrigation": "allowed",
-   "min_alcohol": "17.5% for Fine; 18% for all the others",
+   "min_alcohol": "17.5% vol for Fine; 18.0% vol for Superiore, Superiore Riserva, Vergine/Soleras and Vergine Stravecchio/Riserva",
    "max_yield_hl_ha": 75.0,
    "irrigation_source": {
     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
@@ -198,31 +198,23 @@
    "ageing": [
     {
      "term": "Fine",
-     "rule": "At least one year; after the first four months it must be in wood"
+     "rule": "Minimum 1 year in wood (first 4 months may use other vessels); ≥17.5% vol (DM 5 Aug 2026)."
     },
     {
      "term": "Superiore",
-     "rule": "At least two years in wood"
+     "rule": "Minimum 2 years in wood; ≥18.0% vol."
     },
     {
      "term": "Superiore Riserva",
-     "rule": "At least four years in wood"
+     "rule": "Minimum 4 years in wood; ≥18.0% vol."
     },
     {
-     "term": "Vergine or Soleras",
-     "rule": "At least five years in wood"
+     "term": "Vergine / Soleras",
+     "rule": "Minimum 5 years in wood; ≥18.0% vol; <40 g/l natural sugars, no cooked/concentrated must or sifone."
     },
     {
-     "term": "Vergine Riserva or Stravecchio",
-     "rule": "At least ten years in wood"
-    },
-    {
-     "term": "Sweetness",
-     "rule": "Secco under 40 g/L of sugar, semisecco 40 to 100, dolce over 100"
-    },
-    {
-     "term": "Yield",
-     "rule": "At most 10,000 kg of white grapes per hectare, and 9,000 of red"
+     "term": "Vergine Stravecchio / Riserva",
+     "rule": "Minimum 10 years in wood; ≥18.0% vol."
     }
    ],
    "note": "At most 75 litres of base wine from 100 kg of grapes. The vines may be bushes or stand on wires, but not on overhead frames. Amber Marsala must hold at least 1% cooked must; golden and ruby Marsala may hold none. Vergine holds no cooked or concentrated must and less than 4% sugar. Watering the vines is allowed only in an emergency."
@@ -242,6 +234,13 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/23293",
+    "title": "Disciplinare di produzione consolidato: Marsala DOC (DM 5 agosto 2026, GURI n. 186 del 12.08.2026)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2027-01-02",
+    "tier": "official"
    }
   ]
  },

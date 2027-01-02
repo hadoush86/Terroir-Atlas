@@ -101,6 +101,7 @@
  "grapes": {
   "permitted": [
    "cabernet-sauvignon",
+   "carignan-blanc",
    "carignan-noir",
    "chardonnay-blanc",
    "garnacha-blanca",
@@ -134,35 +135,45 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29279; text saved as pipeline/raw/specs/PDO-ES-A0043_sd0.txt."
+   },
+   {
+    "url": "https://www.mapa.gob.es/es/dam/jcr:87989633-9fd8-4418-af74-fe6a232e1e67/vitisxccaa.2026-07-09-09-46-22.pdf",
+    "title": "Variedades de uva autorizadas en las Indicaciones Geográficas de España (9 July 2026)",
+    "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA), Spain",
+    "accessed": "2027-01-02",
+    "tier": "official"
    }
   ],
   "spec_names": {
    "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carignan-blanc": "Cariñena Blanca",
    "chardonnay-blanc": "Chardonnay",
    "garnacha-blanca": "Garnacha Blanca",
    "garnacha-tinta": "Garnacha Tinta",
    "viura": "Macabeo",
    "carignan-noir": "Mazuela",
    "merlot-noir": "Merlot",
-   "monastrell": "Monastrell",
-   "moristel": "Moristel",
-   "muscat-of-alexandria": "Moscatel de Alejandria",
-   "parellada": "Parellada",
-   "sauvignon-blanc": "Sauvignon Blanc",
    "syrah": "Syrah",
    "tempranillo-tinto": "Tempranillo",
+   "monastrell": "Monastrell",
+   "moristel": "Moristel",
+   "muscat-of-alexandria": "Moscatel de Alejandría",
+   "parellada": "Parellada",
+   "sauvignon-blanc": "Sauvignon Blanc",
    "verdejo-blanco": "Verdejo",
    "vidadillo": "Vidadillo"
   },
   "principal": [
    "cabernet-sauvignon",
-   "tempranillo-tinto",
-   "syrah",
-   "merlot-noir",
-   "carignan-noir",
-   "viura",
+   "carignan-blanc",
+   "chardonnay-blanc",
+   "garnacha-blanca",
    "garnacha-tinta",
-   "chardonnay-blanc"
+   "viura",
+   "carignan-noir",
+   "merlot-noir",
+   "syrah",
+   "tempranillo-tinto"
   ],
   "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
  },
