@@ -319,7 +319,7 @@ def search(regs):
     items = []
     for c in json.loads((WEB / "countries.json").read_text()):
         keys = {norm(c["name"]), *(norm(x) for x in c["local"].split(" / "))}
-        items.append({"k": "country", "id": c["iso"], "t": c["name"], "s": local_alt(c["local"], c["iso"]), "n": sorted(keys)})
+        items.append({"k": "country", "id": c["iso"], "t": c["name"], "s": local_alt(c["local"], c["iso"]), "n": sorted(k for k in keys if k)})
     cname = {c["iso"]: c["name"] for c in json.loads((WEB / "countries.json").read_text())}
     import re
     for r in regs:
@@ -331,7 +331,7 @@ def search(regs):
                    else r["lvl"]))
         items.append({"k": "region", "id": r["id"], "t": rname(r),
                       "s": f"{lbl} · {cname.get(r['c'], r['c'])}" + (f" · {r['local']}" if r.get("tr") and local_alt(r["local"], r["c"]) else ""),
-                      "n": sorted(keys)})
+                      "n": sorted(k for k in keys if k)})
     for g in json.loads((DATA / "grapes" / "index.json").read_text()):
         keys = {norm(g["name"]), norm(g["prime"]), *(norm(s) for s in g["syn"])}
         origin = (g["origin"] or "").title().replace(' Of ', ' of ').replace(' And ', ' and ').replace(' The ', ' the ').replace('(Formerly Ussr', '(formerly USSR')
