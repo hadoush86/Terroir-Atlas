@@ -34,3 +34,22 @@ for gnr, e in LIST.items():
     f.write_text(json.dumps(r, ensure_ascii=False, indent=1) + ("\n" if raw.endswith("\n") else ""))
     n += 1
 print("Austrian DAC areas:", n, "of", len(LIST))
+
+QW_SRC = {
+    "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006524",
+    "title": "Bundesgesetz über den Verkehr mit Wein und Obstwein (Weingesetz 2009), §§ 10, 21, 25",
+    "publisher": "Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt; official legal text, free of copyright under § 7 UrhG",
+    "accessed": "2027-01-02", "tier": "official",
+    "note": "Official Austrian PDO traditional term (Qualitätswein) for generic wine-growing regions (Weinbaugebiete) without a region-wide DAC."}
+QW_NOTE = {
+    "at-burgenland": "Qualitätswein: Austria's official PDO tier for wines from the Weinbaugebiet Burgenland that are not bottled under one of its sub-regional DACs; registered in the EU as a PDO.",
+    "at-wien": "Qualitätswein: Austria's official PDO tier for generic wines from the Weinbaugebiet Wien (alongside its separate Wiener Gemischter Satz DAC); registered in the EU as a PDO.",
+}
+for rid, note in QW_NOTE.items():
+    f = ROOT / "data/regions" / f"{rid}.json"
+    raw = f.read_text()
+    r = json.loads(raw)
+    cl = r["classification"]
+    cl["national_tier"], cl["tier_note"], cl["national_tier_source"] = "Qualitätswein", note, QW_SRC
+    f.write_text(json.dumps(r, ensure_ascii=False, indent=1) + ("\n" if raw.endswith("\n") else ""))
+print("Austrian generic PDO tiers: Qualitätswein on", len(QW_NOTE))

@@ -605,13 +605,14 @@ NE_SRC = {"url": "https://www.naturalearthdata.com/downloads/10m-cultural-vector
 
 def oiv_latest(oiv_name):
     import openpyxl
-    ws = openpyxl.load_workbook(RAW / "oiv_wine_vineyard.xlsx", read_only=True).active
+    ws = openpyxl.load_workbook(RAW / "oiv_wine_vineyard.xlsx").active
     best = {}
     for row in ws.iter_rows(min_row=4, values_only=True):
         cont, name, prod, var, year, unit, q = row[:7]
         if name != oiv_name or q in (None, "") or not isinstance(q, (int, float)) or q <= 0:
             continue
-        k = "wine" if (prod == "Wine" and unit == "1000 hl") else "vine" if unit == "ha" else None
+        u = str(unit).replace("\xa0", " ").strip() if unit is not None else ""
+        k = "wine" if (prod == "Wine" and u == "1000 hl") else "vine" if u == "ha" else None
         if k and (k not in best or year > best[k][0]):
             best[k] = (year, float(q))
     return best
