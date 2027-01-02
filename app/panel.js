@@ -12,6 +12,12 @@ const STATUS_TXT = {
   viticulture_only: 'OIV records vineyards (mainly table or drying grapes) but no wine production.',
   historical_wine: 'Historical wine culture; no current commercial wine production.',
 };
+const COUNTRY_SUMMARY = {
+  US: 'Wine-producing country whose federally recognised wine-growing areas are American Viticultural Areas (AVAs), designated by the Alcohol and Tobacco Tax and Trade Bureau (TTB) under 27 CFR part 9.',
+};
+const COUNTRY_GRAPE_LABEL = {
+  FR: { 'trebbiano-toscano': 'Ugni Blanc' },
+};
 const NO_GRAPES = '<p class="note">No permitted-variety list for this area in the sources loaded so far.</p>';
 const NO_TEXT = '<p class="note">No official description of this area is available. Descriptions in the atlas come only from the official product specification (the EU single document) or from reviewed, published sources.</p>';
 const REG_TXT = { official_loaded: 'official register loaded', official_partial: 'official register partly included', none_exists: 'no national register exists', pending: 'national register not included' };
@@ -150,10 +156,11 @@ export async function countrySheet(iso) {
   const oivDL = (w.value != null || v.value != null)
     ? `<dl><dt>Wine production</dt><dd>${w.value != null ? fmt(w.value) + ' thousand hl (' + w.year + ')' : '—'}</dd>
         <dt>Vineyard area</dt><dd>${v.value != null ? fmt(v.value) + ' ha (' + v.year + ')' : '—'}</dd></dl>` : '';
+  const statusLine = COUNTRY_SUMMARY[iso] || STATUS_TXT[c.status];
   const begAtAGlance = (oivDL || c.status)
-    ? `${oivDL ? oivDL + '<p class="note">The OIV vineyard area includes table and drying grapes, not only wine grapes.</p>' : `<p>${esc(STATUS_TXT[c.status])}</p>`}` : '';
+    ? `${oivDL ? oivDL + '<p class="note">The OIV vineyard area includes table and drying grapes, not only wine grapes.</p>' : `<p>${esc(statusLine)}</p>`}` : '';
   const expAtAGlance = (oivDL || '<p class="note na">Not available: OIV records no wine production or vineyard area figures for this country in the loaded table.</p>')
-    + `<p>${esc(STATUS_TXT[c.status])}${c.note ? ' ' + escN(c.note) : ''}</p>`;
+    + `<p>${esc(statusLine)}${c.note ? ' ' + escN(c.note) : ''}</p>`;
   const begBody = [
     sec('At a glance', begAtAGlance),
     sec('Main grapes', g.begGrapes),
@@ -172,12 +179,14 @@ export async function countrySheet(iso) {
     <input type="search" data-find="#c-list" data-find-all="#c-all" placeholder="Find a region in ${esc(c.name)}" autocomplete="off" spellcheck="false"></label>
     <p class="note" data-find-count aria-live="polite" hidden></p>` : '';
   const regList = list.length ? groupedList(list, iso) : '<div id="c-list"><p class="note">' + escN(c.register?.note || 'No wine areas are listed for this country.') + '</p></div>';
+  const cLocal = localAlt(c.local, iso);
+  const cSub = cLocal && cLocal.trim().toLowerCase() !== c.name.trim().toLowerCase() ? `<p class="sub">${esc(cLocal)}</p>` : '';
   return `<div class="sheet-tpl" data-page-kind="country">
-    <h1>${esc(c.name)}</h1><p class="sub">${esc(localAlt(c.local, iso))}</p>
+    <h1>${esc(c.name)}</h1>${cSub}
     <div class="tags"><span class="tag">${c.world === 'old' ? 'Old World' : 'New World'}</span>
       <span class="tag ${c.status === 'wine' ? '' : 'warn'}">${esc(c.status.replace('_', ' '))}</span>
       ${c.overseas_of ? `<span class="tag">overseas, shown with ${esc(c.overseas_of)}</span>` : ''}</div>
-    <p class="beginner-only">${esc(STATUS_TXT[c.status])}${c.note ? ' ' + escN(c.note) : ''}</p>
+    <p class="beginner-only">${esc(statusLine)}${c.note ? ' ' + escN(c.note) : ''}</p>
     ${c.political_note ? `<p class="note">${escN(c.political_note)}</p>` : ''}
     ${COVER[iso] ? `<details class="fold" open><summary>What the atlas covers here, and its limits</summary>${COVER[iso]}</details>` : ''}
     <div class="beginner-only">${begBody}</div>
@@ -209,8 +218,8 @@ async function countryGuideData(iso, c, list) {
     (startP ||= Promise.all(['curated', 'wines', 'typical'].map(f => getJSON(`data/web/${f}.json`).catch(() => [])))
       .then(([cu, wi, ty]) => ({ cu: new Set(cu), wi: new Set(Array.isArray(wi) ? wi : Object.keys(wi)), ty: new Set(ty) })))]);
   const g = cg?.countries?.[iso];
-  const grapeRows = (xs, maxPct) => xs.map(x => `<li><span class="gname">${x.id ? `<a class="link" href="#/g/${esc(x.id)}">${esc(x.name)}</a>` : esc(x.name)}</span>
-    <span class="gbar" aria-hidden="true"><i style="width:${Math.round(100 * x.pct / maxPct)}%"></i></span><span class="gpct">${x.pct < 10 ? x.pct.toFixed(1) : Math.round(x.pct)}%</span></li>`).join('');
+  const grapeRows = (xs, maxPct) => xs.map(x => { const nm = COUNTRY_GRAPE_LABEL[iso]?.[x.id] || x.name; return `<li><span class="gname">${x.id ? `<a class="link" href="#/g/${esc(x.id)}">${esc(nm)}</a>` : esc(nm)}</span>
+    <span class="gbar" aria-hidden="true"><i style="width:${Math.round(100 * x.pct / maxPct)}%"></i></span><span class="gpct">${x.pct < 10 ? x.pct.toFixed(1) : Math.round(x.pct)}%</span></li>`; }).join('');
   const begGrapes = g?.grapes?.length ? `<p class="typ-label"><span class="typ">Typical, not a rule</span> Top planted wine grapes, ${g.year} survey (share of ${fmt(g.total_ha)} ha)</p>
     <ul class="typical">${grapeRows(g.grapes.slice(0, 3), g.grapes[0].pct)}</ul>${srcList([cg.source])}` : '';
   const expGrapes = g?.grapes?.length ? `<p class="typ-label"><span class="typ">Typical, not a rule</span> The most planted wine grapes, ${g.year} survey: share of ${fmt(g.total_ha)} ha of surveyed main varieties</p>
@@ -906,7 +915,7 @@ export async function regionSheet(id, meta) {
     <div class="tags">${cl.register_id ? `<span class="tag expert-only">${esc(registerLabel(cl.register_id, r))}</span>` : ''} <span class="tag expert-only">${esc(statusLabel(cl.status))}</span>
       ${cl.eu_protection_date ? `<span class="tag expert-only">EU protection ${esc(cl.eu_protection_date)}</span>` : ''}
       ${bk?.areas[id]?.bank ? `<span class="tag bank">${esc(bk.zones[bk.areas[id].bank].name)}</span>` : ''}
-      ${loc.boundary_source_tier === 'approx' && !loc.boundary_file ? '<span class="tag warn expert-only">approximate position: no official boundary</span>' : loc.boundary_source_tier ? `<span class="tag expert-only ${loc.boundary_source_tier === 'official' ? '' : 'warn'}">boundary: ${esc(loc.boundary_source_tier.replace('_', ' '))}</span>` : '<span class="tag warn expert-only">no official boundary</span>'}</div>
+      ${loc.boundary_source_tier === 'approx' && !loc.boundary_file ? '<span class="tag no-boundary expert-only"><span aria-hidden="true">◌</span> approximate position: no official boundary</span>' : loc.boundary_source_tier ? `<span class="tag expert-only">boundary: ${esc(loc.boundary_source_tier.replace('_', ' '))}</span>` : '<span class="tag no-boundary expert-only"><span aria-hidden="true">◌</span> no official boundary</span>'}</div>
     ${r.political_note ? `<p class="note">${escN(r.political_note)}</p>` : ''}
     ${['unregulated', 'none_found'].includes(cl.status) && cl.status_note ? `<p class="note">${escN(cl.status_note)}</p>` : ''}
     ${photoNote ? `<p class="note">${escN(photoNote)}</p>` : ''}
@@ -1271,7 +1280,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-444';
+export const APP_VERSION = 'ta-v10-445';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

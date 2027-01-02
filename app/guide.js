@@ -2,7 +2,7 @@
 // more informative, "as a wine master and a developer"). The tour shows once per device (localStorage 'ta-onboarded') and
 // can be replayed from Settings. Every statement about the data matches what the app actually does; general viticulture
 // is stated only where it is textbook knowledge, and the climate thresholds are the ones panel.js uses.
-import { esc } from './util.js';
+import { esc, fmt, getJSON } from './util.js';
 
 const fine = () => matchMedia('(pointer: fine)').matches; // mouse/trackpad vs touch wording
 
@@ -16,11 +16,17 @@ const I = {
 };
 const icon = k => `<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
 
+let regionCount = null, regionCountP = null;
+function loadRegionCount() {
+  return (regionCountP ||= getJSON('data/web/regions.json').then(rs => (regionCount = rs.length)).catch(() => null));
+}
+
 function steps() {
   const isExp = document.getElementById('app')?.classList.contains('mode-expert');
+  const countStr = regionCount ? `${fmt(regionCount)} ` : '';
   return [
     { ill: 'globe', kicker: 'Welcome', title: 'Terroir Atlas',
-      body: `<p class="pts">Explore 3,688 official wine regions on real satellite terrain, backed by sourced grapes, soils, climate and wine law.</p>` },
+      body: `<p class="pts">Explore ${countStr}official wine regions on real satellite terrain, backed by sourced grapes, soils, climate and wine law.</p>` },
     { ill: 'terrain', kicker: 'Your view', title: 'Choose Beginner or Expert',
       body: `<p class="pts">Pick your starting depth — you can switch anytime at the top of any panel.</p>
         <div class="tour-modes" role="group" aria-label="Starting depth">
@@ -44,8 +50,9 @@ function render() {
 }
 function done() { try { localStorage.setItem('ta-onboarded', '1'); } catch {} dlg.close(); }
 
-export function startTour() {
+export async function startTour() {
   dlg = document.getElementById('tour');
+  if (regionCount == null) await loadRegionCount();
   i = 0; render();
   if (!dlg.open) dlg.showModal();
   dlg.querySelector('[data-t="next"]').focus();
