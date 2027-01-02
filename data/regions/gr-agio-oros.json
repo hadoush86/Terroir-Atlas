@@ -52,15 +52,19 @@
  },
  "grapes": {
   "permitted": [
-   "sauvignon-blanc",
-   "chardonnay-blanc",
-   "limnio",
-   "syrah",
+   "assyrtiko",
    "athiri-lefko-kotinis",
-   "garnacha-tinta"
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "garnacha-tinta",
+   "limnio",
+   "roditis",
+   "sauvignon-blanc",
+   "syrah",
+   "xynomavro"
   ],
   "unresolved": [],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -80,8 +84,18 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0873_sd0.txt."
   },
   "spec_names": {
-   "garnacha-tinta": "Grenache Rouge"
-  }
+   "garnacha-tinta": "Grenache Rouge",
+   "assyrtiko": "Assyrtiko",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "xynomavro": "Xinomavro",
+   "roditis": "Roditis"
+  },
+  "principal": [
+   "assyrtiko",
+   "cabernet-sauvignon",
+   "xynomavro",
+   "roditis"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-agio-oros.geojson",
