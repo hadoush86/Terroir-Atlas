@@ -52,30 +52,33 @@
  },
  "grapes": {
   "permitted": [
-   "muscat-a-petits-grains-blancs",
+   "aidani-aspro",
+   "aidani-mavro",
+   "assyrtiko",
+   "athiri-lefko-kotinis",
+   "cabernet-sauvignon",
+   "carignan-noir",
+   "chardonnay-blanc",
+   "cinsaut",
+   "gaidouria",
+   "garnacha-tinta",
+   "katsano",
+   "kotsifali",
+   "limnio",
+   "malagouzia",
+   "mandilaria",
    "mavrothiriko",
    "mavrotragano",
-   "gaidouria",
-   "aidani-mavro",
-   "sauvignon-blanc",
    "merlot-noir",
    "monastrell",
-   "aidani-aspro",
-   "chardonnay-blanc",
-   "limnio",
-   "syrah",
-   "carignan-noir",
-   "tempranillo-tinto",
-   "kotsifali",
-   "athiri-lefko-kotinis",
-   "katsano",
-   "cinsaut",
-   "platania",
-   "trebbiano-toscano",
-   "mandilaria",
-   "malagouzia",
    "monemvassia",
-   "garnacha-tinta"
+   "muscat-a-petits-grains-blancs",
+   "platania",
+   "sauvignon-blanc",
+   "savvatiano",
+   "syrah",
+   "tempranillo-tinto",
+   "trebbiano-toscano"
   ],
   "unresolved": [
    {
@@ -131,7 +134,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -153,8 +156,16 @@
   "spec_names": {
    "monemvassia": "Monemvasia",
    "garnacha-tinta": "Grenache Rouge",
-   "mandilaria": "Vaftra"
-  }
+   "mandilaria": "Vaftra",
+   "assyrtiko": "Assyrtiko",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "savvatiano": "Savatiano"
+  },
+  "principal": [
+   "assyrtiko",
+   "cabernet-sauvignon",
+   "savvatiano"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-aigaio-pelagos.geojson",
