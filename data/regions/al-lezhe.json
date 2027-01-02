@@ -1,103 +1,103 @@
 {
- "id": "al-lezhe",
- "name": {
-  "local": "Lezhë"
- },
- "country": "AL",
- "parent": null,
- "children": [],
- "classification": {
-  "scheme": "As protected in the UK GI register",
-  "level": "PGI",
-  "eu_type": null,
-  "register_id": "UK lezhe",
-  "status": "registered",
-  "year_created": {
-   "value": null,
-   "note": "The national creation date is not in the sources loaded so far."
+  "id": "al-lezhe",
+  "name": {
+    "local": "Lezhë"
   },
-  "governing_body": null,
-  "status_note": "UK registration 2021-05-06"
- },
- "identity_sources": [
-  {
-   "url": "https://www.gov.uk/protected-food-drink-names/lezhe",
-   "title": "UK GI register: Lezhë",
-   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
-   "accessed": "2026-12-11",
-   "tier": "official",
-   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  "country": "AL",
+  "parent": null,
+  "children": [],
+  "classification": {
+    "scheme": "As protected in the UK GI register",
+    "level": "PGI",
+    "eu_type": null,
+    "register_id": "UK lezhe",
+    "status": "registered",
+    "year_created": {
+      "value": null,
+      "note": "The national creation date is not in the sources loaded so far."
+    },
+    "governing_body": null,
+    "status_note": "UK registration 2021-05-06"
+  },
+  "identity_sources": [
+    {
+      "url": "https://www.gov.uk/protected-food-drink-names/lezhe",
+      "title": "UK GI register: Lezhë",
+      "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+      "accessed": "2026-12-11",
+      "tier": "official",
+      "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+    }
+  ],
+  "completeness": {
+    "phase": "index",
+    "expert_reviewed": false,
+    "missing": [
+      "national register cross-check",
+      "hierarchy",
+      "boundary",
+      "all content groups"
+    ]
+  },
+  "gaps": {
+    "items": [
+      {
+        "what": "Grape varieties",
+        "why": "This name is listed here from the UK register of protected names, which records the name only, without grape rules."
+      }
+    ],
+    "checks": [],
+    "checked": "2026-12-15"
+  },
+  "location": {
+    "boundary_file": null,
+    "boundary_source_tier": "approx",
+    "approx": true,
+    "resolution": "approx",
+    "centroid": [
+      19.64361,
+      41.78361
+    ],
+    "bbox": [
+      19.58361,
+      41.72361,
+      19.70361,
+      41.84361
+    ],
+    "sources": [
+      {
+        "url": "https://www.geonames.org/3184935",
+        "title": "Lezhë (PPLA)",
+        "publisher": "GeoNames (CC BY 4.0)",
+        "accessed": "2027-01-02",
+        "tier": "secondary"
+      }
+    ],
+    "boundary_note": "Point at the GeoNames feature the area is named after (Lezhë (PPLA)); position approximate, no defined boundary in the data."
+  },
+  "history": {
+    "text": "Lezhë is protected as a wine Protected Geographical Indication (PGI) on the UK Protected Geographical Food and Drink Names register (DEFRA, registered 6 May 2021).",
+    "key_dates": [
+      {
+        "year": 2021,
+        "event": "Registered as a wine PGI (Lezhë) on the UK GI register (DEFRA, 6 May 2021)"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.uk/protected-food-drink-names/lezhe",
+        "title": "Protected geographical food and drink names: Lezhë (Wines PGI, registered 6 May 2021)",
+        "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
+        "accessed": "2027-01-01",
+        "tier": "official"
+      },
+      {
+        "url": "https://www.gov.uk/protected-food-drink-names",
+        "title": "Protected geographical food and drink names register (Wines, Albania)",
+        "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
+        "accessed": "2027-01-01",
+        "tier": "official"
+      }
+    ]
   }
- ],
- "completeness": {
-  "phase": "index",
-  "expert_reviewed": false,
-  "missing": [
-   "national register cross-check",
-   "hierarchy",
-   "boundary",
-   "all content groups"
-  ]
- },
- "gaps": {
-  "items": [
-   {
-    "what": "Grape varieties",
-    "why": "This name is listed here from the UK register of protected names, which records the name only, without grape rules."
-   }
-  ],
-  "checks": [],
-  "checked": "2026-12-15"
- },
- "location": {
-  "boundary_file": null,
-  "boundary_source_tier": "approx",
-  "approx": true,
-  "resolution": "approx",
-  "centroid": [
-   19.86667,
-   41.8
-  ],
-  "bbox": [
-   19.61667,
-   41.55,
-   20.11667,
-   42.05
-  ],
-  "sources": [
-   {
-    "url": "https://www.geonames.org/3344949",
-    "title": "Qarku i Lezhës (ADM1)",
-    "publisher": "GeoNames (CC BY 4.0)",
-    "accessed": "2026-12-16",
-    "tier": "secondary"
-   }
-  ],
-  "boundary_note": "Point at the GeoNames feature the area is named after (Qarku i Lezhës, ADM1); position approximate, no defined boundary in the data."
- },
- "history": {
-  "text": "Lezhë is protected as a wine Protected Geographical Indication (PGI) on the UK Protected Geographical Food and Drink Names register (DEFRA, registered 6 May 2021).",
-  "key_dates": [
-   {
-    "year": 2021,
-    "event": "Registered as a wine PGI (Lezhë) on the UK GI register (DEFRA, 6 May 2021)"
-   }
-  ],
-  "sources": [
-   {
-    "url": "https://www.gov.uk/protected-food-drink-names/lezhe",
-    "title": "Protected geographical food and drink names: Lezhë (Wines PGI, registered 6 May 2021)",
-    "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
-    "accessed": "2027-01-01",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.gov.uk/protected-food-drink-names",
-    "title": "Protected geographical food and drink names register (Wines, Albania)",
-    "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
-    "accessed": "2027-01-01",
-    "tier": "official"
-   }
-  ]
- }
 }

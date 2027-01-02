@@ -1,103 +1,103 @@
 {
- "id": "al-durres",
- "name": {
-  "local": "Durrës"
- },
- "country": "AL",
- "parent": null,
- "children": [],
- "classification": {
-  "scheme": "As protected in the UK GI register",
-  "level": "PGI",
-  "eu_type": null,
-  "register_id": "UK durres",
-  "status": "registered",
-  "year_created": {
-   "value": null,
-   "note": "The national creation date is not in the sources loaded so far."
+  "id": "al-durres",
+  "name": {
+    "local": "Durrës"
   },
-  "governing_body": null,
-  "status_note": "UK registration 2021-05-06"
- },
- "identity_sources": [
-  {
-   "url": "https://www.gov.uk/protected-food-drink-names/durres",
-   "title": "UK GI register: Durrës",
-   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
-   "accessed": "2026-12-11",
-   "tier": "official",
-   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  "country": "AL",
+  "parent": null,
+  "children": [],
+  "classification": {
+    "scheme": "As protected in the UK GI register",
+    "level": "PGI",
+    "eu_type": null,
+    "register_id": "UK durres",
+    "status": "registered",
+    "year_created": {
+      "value": null,
+      "note": "The national creation date is not in the sources loaded so far."
+    },
+    "governing_body": null,
+    "status_note": "UK registration 2021-05-06"
+  },
+  "identity_sources": [
+    {
+      "url": "https://www.gov.uk/protected-food-drink-names/durres",
+      "title": "UK GI register: Durrës",
+      "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+      "accessed": "2026-12-11",
+      "tier": "official",
+      "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+    }
+  ],
+  "completeness": {
+    "phase": "index",
+    "expert_reviewed": false,
+    "missing": [
+      "national register cross-check",
+      "hierarchy",
+      "boundary",
+      "all content groups"
+    ]
+  },
+  "gaps": {
+    "items": [
+      {
+        "what": "Grape varieties",
+        "why": "This name is listed here from the UK register of protected names, which records the name only, without grape rules."
+      }
+    ],
+    "checks": [],
+    "checked": "2026-12-15"
+  },
+  "location": {
+    "boundary_file": null,
+    "boundary_source_tier": "approx",
+    "approx": true,
+    "resolution": "approx",
+    "centroid": [
+      19.45469,
+      41.32355
+    ],
+    "bbox": [
+      19.39469,
+      41.26355,
+      19.51469,
+      41.38355
+    ],
+    "sources": [
+      {
+        "url": "https://www.geonames.org/3185728",
+        "title": "Durrës (PPLA)",
+        "publisher": "GeoNames (CC BY 4.0)",
+        "accessed": "2027-01-02",
+        "tier": "secondary"
+      }
+    ],
+    "boundary_note": "Point at the GeoNames feature the area is named after (Durrës (PPLA)); position approximate, no defined boundary in the data."
+  },
+  "history": {
+    "text": "Durrës is protected as a wine Protected Geographical Indication (PGI) on the UK Protected Geographical Food and Drink Names register (DEFRA, registered 6 May 2021).",
+    "key_dates": [
+      {
+        "year": 2021,
+        "event": "Registered as a wine PGI (Durrës) on the UK GI register (DEFRA, 6 May 2021)"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.uk/protected-food-drink-names/durres",
+        "title": "Protected geographical food and drink names: Durrës (Wines PGI, registered 6 May 2021)",
+        "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
+        "accessed": "2027-01-01",
+        "tier": "official"
+      },
+      {
+        "url": "https://www.gov.uk/protected-food-drink-names",
+        "title": "Protected geographical food and drink names register (Wines, Albania)",
+        "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
+        "accessed": "2027-01-01",
+        "tier": "official"
+      }
+    ]
   }
- ],
- "completeness": {
-  "phase": "index",
-  "expert_reviewed": false,
-  "missing": [
-   "national register cross-check",
-   "hierarchy",
-   "boundary",
-   "all content groups"
-  ]
- },
- "gaps": {
-  "items": [
-   {
-    "what": "Grape varieties",
-    "why": "This name is listed here from the UK register of protected names, which records the name only, without grape rules."
-   }
-  ],
-  "checks": [],
-  "checked": "2026-12-15"
- },
- "location": {
-  "boundary_file": null,
-  "boundary_source_tier": "approx",
-  "approx": true,
-  "resolution": "approx",
-  "centroid": [
-   19.61667,
-   41.48333
-  ],
-  "bbox": [
-   19.36667,
-   41.23333,
-   19.86667,
-   41.73333
-  ],
-  "sources": [
-   {
-    "url": "https://www.geonames.org/3344947",
-    "title": "Qarku i Durrësit (ADM1)",
-    "publisher": "GeoNames (CC BY 4.0)",
-    "accessed": "2026-12-16",
-    "tier": "secondary"
-   }
-  ],
-  "boundary_note": "Point at the GeoNames feature the area is named after (Qarku i Durrësit, ADM1); position approximate, no defined boundary in the data."
- },
- "history": {
-  "text": "Durrës is protected as a wine Protected Geographical Indication (PGI) on the UK Protected Geographical Food and Drink Names register (DEFRA, registered 6 May 2021).",
-  "key_dates": [
-   {
-    "year": 2021,
-    "event": "Registered as a wine PGI (Durrës) on the UK GI register (DEFRA, 6 May 2021)"
-   }
-  ],
-  "sources": [
-   {
-    "url": "https://www.gov.uk/protected-food-drink-names/durres",
-    "title": "Protected geographical food and drink names: Durrës (Wines PGI, registered 6 May 2021)",
-    "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
-    "accessed": "2027-01-01",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.gov.uk/protected-food-drink-names",
-    "title": "Protected geographical food and drink names register (Wines, Albania)",
-    "publisher": "Department for Environment, Food & Rural Affairs (DEFRA), GOV.UK",
-    "accessed": "2027-01-01",
-    "tier": "official"
-   }
-  ]
- }
 }
