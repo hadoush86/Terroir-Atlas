@@ -52,20 +52,21 @@
  },
  "grapes": {
   "permitted": [
-   "sauvignon-blanc",
+   "assyrtiko",
+   "athiri-lefko-kotinis",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "cinsaut",
+   "garnacha-tinta",
+   "malagouzia",
    "merlot-noir",
    "monastrell",
-   "chardonnay-blanc",
+   "sauvignon-blanc",
    "syrah",
-   "tempranillo-tinto",
-   "athiri-lefko-kotinis",
-   "cinsaut",
-   "cabernet-sauvignon",
-   "malagouzia",
-   "garnacha-tinta"
+   "tempranillo-tinto"
   ],
   "unresolved": [],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -85,8 +86,14 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0981_sd0.txt."
   },
   "spec_names": {
-   "garnacha-tinta": "Grenache Rouge"
-  }
+   "garnacha-tinta": "Grenache Rouge",
+   "assyrtiko": "Assyrtiko",
+   "cabernet-sauvignon": "Cabernet Sauvignon"
+  },
+  "principal": [
+   "assyrtiko",
+   "cabernet-sauvignon"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-kos.geojson",

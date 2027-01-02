@@ -52,25 +52,29 @@
  },
  "grapes": {
   "permitted": [
+   "afus-ali",
+   "assyrtiko",
+   "athiri-lefko-kotinis",
    "cabernet-franc",
-   "sauvignon-blanc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "cinsaut",
+   "dimyat",
+   "garnacha-tinta",
+   "limnio",
+   "malagouzia",
    "merlot-noir",
    "monastrell",
-   "chardonnay-blanc",
-   "limnio",
-   "syrah",
-   "athiri-lefko-kotinis",
-   "cinsaut",
-   "trebbiano-toscano",
-   "malagouzia",
-   "viognier",
-   "dimyat",
-   "muscat-of-alexandria",
    "muscat-hamburg",
+   "muscat-of-alexandria",
    "pamid",
+   "sauvignon-blanc",
+   "savvatiano",
    "sevka",
-   "garnacha-tinta",
-   "afus-ali"
+   "syrah",
+   "trebbiano-toscano",
+   "viognier",
+   "xynomavro"
   ],
   "unresolved": [
    {
@@ -86,7 +90,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -113,8 +117,18 @@
    "pamid": "Pamidi",
    "sevka": "Sefka",
    "garnacha-tinta": "Grenache Rouge",
-   "afus-ali": "Razaki"
-  }
+   "afus-ali": "Razaki",
+   "assyrtiko": "Assyrtiko",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "xynomavro": "Xinomavro",
+   "savvatiano": "Savatiano"
+  },
+  "principal": [
+   "assyrtiko",
+   "cabernet-sauvignon",
+   "xynomavro",
+   "savvatiano"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-sithonia.geojson",

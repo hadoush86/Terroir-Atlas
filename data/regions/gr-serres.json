@@ -52,19 +52,22 @@
  },
  "grapes": {
   "permitted": [
-   "cabernet-franc",
-   "sauvignon-blanc",
-   "merlot-noir",
-   "chardonnay-blanc",
-   "limnio",
-   "syrah",
+   "assyrtiko",
    "athiri-lefko-kotinis",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
    "cinsaut",
-   "trebbiano-toscano",
-   "malagouzia",
    "dimyat",
+   "limnio",
+   "malagouzia",
+   "merlot-noir",
    "muscat-of-alexandria",
-   "pamid"
+   "pamid",
+   "roditis",
+   "sauvignon-blanc",
+   "syrah",
+   "trebbiano-toscano"
   ],
   "unresolved": [
    {
@@ -84,7 +87,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -106,8 +109,16 @@
   "spec_names": {
    "dimyat": "Zoumiatiko",
    "muscat-of-alexandria": "Moschato Alexandrias",
-   "pamid": "Pamidi"
-  }
+   "pamid": "Pamidi",
+   "assyrtiko": "Assyrtiko",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "roditis": "Roditis"
+  },
+  "principal": [
+   "assyrtiko",
+   "cabernet-sauvignon",
+   "roditis"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-serres.geojson",

@@ -52,24 +52,28 @@
  },
  "grapes": {
   "permitted": [
-   "montepulciano",
-   "mavrodaphni",
+   "assyrtiko",
    "barbera-nera",
    "cabernet-franc",
-   "sauvignon-blanc",
-   "pinot-noir",
-   "gewuerztraminer",
-   "merlot-noir",
-   "riesling-weiss",
+   "cabernet-sauvignon",
    "chardonnay-blanc",
+   "gewuerztraminer",
    "limnio",
+   "malagouzia",
+   "mavrodaphni",
+   "merlot-noir",
+   "montepulciano",
+   "negro-amaro",
+   "pinot-noir",
+   "riesling-weiss",
+   "roditis",
+   "sauvignon-blanc",
    "syrah",
    "tannat",
-   "negro-amaro",
-   "malagouzia"
+   "xynomavro"
   ],
   "unresolved": [],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -87,7 +91,19 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1080_sd0.txt."
-  }
+  },
+  "spec_names": {
+   "assyrtiko": "Assyrtiko",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "xynomavro": "Xinomavro",
+   "roditis": "Roditis"
+  },
+  "principal": [
+   "assyrtiko",
+   "cabernet-sauvignon",
+   "xynomavro",
+   "roditis"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-florina.geojson",

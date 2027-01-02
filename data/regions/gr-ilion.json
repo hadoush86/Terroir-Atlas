@@ -52,12 +52,14 @@
  },
  "grapes": {
   "permitted": [
-   "sauvignon-blanc",
    "chardonnay-blanc",
-   "malagouzia"
+   "malagouzia",
+   "roditis",
+   "sauvignon-blanc",
+   "savvatiano"
   ],
   "unresolved": [],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -75,7 +77,15 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0204_sd0.txt."
-  }
+  },
+  "spec_names": {
+   "roditis": "Roditis",
+   "savvatiano": "Savatiano"
+  },
+  "principal": [
+   "roditis",
+   "savvatiano"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-ilion.geojson",

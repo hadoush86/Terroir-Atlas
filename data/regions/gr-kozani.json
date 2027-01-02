@@ -52,14 +52,17 @@
  },
  "grapes": {
   "permitted": [
-   "gewuerztraminer",
-   "merlot-noir",
+   "cabernet-sauvignon",
    "chardonnay-blanc",
-   "limnio",
-   "syrah",
    "cinsaut",
+   "gewuerztraminer",
+   "limnio",
+   "malagouzia",
+   "merlot-noir",
+   "roditis",
+   "syrah",
    "trebbiano-toscano",
-   "malagouzia"
+   "xynomavro"
   ],
   "unresolved": [
    {
@@ -75,7 +78,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -93,7 +96,17 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1386_sd0.txt."
-  }
+  },
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "xynomavro": "Xinomavro",
+   "roditis": "Roditis"
+  },
+  "principal": [
+   "cabernet-sauvignon",
+   "xynomavro",
+   "roditis"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-kozani.geojson",

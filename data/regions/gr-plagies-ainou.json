@@ -52,14 +52,15 @@
  },
  "grapes": {
   "permitted": [
-   "mavrodaphni",
-   "muscat-a-petits-grains-blancs",
-   "moschofilero",
-   "sauvignon-blanc",
    "chardonnay-blanc",
+   "kotsifali",
+   "mavrodaphni",
+   "moschofilero",
+   "muscat-a-petits-grains-blancs",
    "robola",
+   "roditis",
    "sakiz-kara",
-   "kotsifali"
+   "sauvignon-blanc"
   ],
   "unresolved": [
    {
@@ -103,7 +104,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -124,8 +125,12 @@
   },
   "spec_names": {
    "sakiz-kara": "Fidia",
-   "kotsifali": "Korfiatis"
-  }
+   "kotsifali": "Korfiatis",
+   "roditis": "Roditis"
+  },
+  "principal": [
+   "roditis"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-plagies-ainou.geojson",

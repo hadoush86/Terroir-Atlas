@@ -52,14 +52,16 @@
  },
  "grapes": {
   "permitted": [
-   "sauvignon-blanc",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "garnacha-tinta",
+   "limnio",
    "merlot-noir",
    "monastrell",
-   "chardonnay-blanc",
-   "limnio",
-   "syrah",
    "muscat-of-alexandria",
-   "garnacha-tinta"
+   "roditis",
+   "sauvignon-blanc",
+   "syrah"
   ],
   "unresolved": [
    {
@@ -67,7 +69,7 @@
     "why": "fits more than one variety in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -88,8 +90,14 @@
   },
   "spec_names": {
    "muscat-of-alexandria": "Moschato Alexandrias",
-   "garnacha-tinta": "Grenache Rouge"
-  }
+   "garnacha-tinta": "Grenache Rouge",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "roditis": "Roditis"
+  },
+  "principal": [
+   "cabernet-sauvignon",
+   "roditis"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-ismaros.geojson",

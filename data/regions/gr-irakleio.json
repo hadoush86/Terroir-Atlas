@@ -52,21 +52,23 @@
  },
  "grapes": {
   "permitted": [
-   "muscat-a-petits-grains-blancs",
-   "silvaner-gruen",
-   "sauvignon-blanc",
+   "athiri-lefko-kotinis",
+   "cabernet-sauvignon",
+   "carignan-noir",
+   "chardonnay-blanc",
+   "garnacha-tinta",
+   "kotsifali",
+   "liatiko",
+   "malvasia-di-candia-aromatica",
+   "mandilaria",
    "merlot-noir",
    "monastrell",
-   "chardonnay-blanc",
+   "muscat-a-petits-grains-blancs",
+   "sauvignon-blanc",
+   "silvaner-gruen",
    "syrah",
-   "carignan-noir",
-   "kotsifali",
    "vidiano",
-   "athiri-lefko-kotinis",
-   "malvasia-di-candia-aromatica",
-   "vilana",
-   "mandilaria",
-   "garnacha-tinta"
+   "vilana"
   ],
   "unresolved": [
    {
@@ -86,7 +88,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -107,8 +109,14 @@
   },
   "spec_names": {
    "garnacha-tinta": "Grenache Rouge",
-   "athiri-lefko-kotinis": "Thrapsathiri"
-  }
+   "athiri-lefko-kotinis": "Thrapsathiri",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "liatiko": "Liatiko"
+  },
+  "principal": [
+   "cabernet-sauvignon",
+   "liatiko"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-irakleio.geojson",

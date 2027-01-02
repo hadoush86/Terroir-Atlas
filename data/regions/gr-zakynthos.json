@@ -52,11 +52,14 @@
  },
  "grapes": {
   "permitted": [
+   "asproudes",
+   "cabernet-sauvignon",
+   "lagorthi",
+   "malvasia-bianca-lunga",
    "mavrodaphni",
    "robola",
-   "asproudes",
-   "lagorthi",
-   "malvasia-bianca-lunga"
+   "roditis",
+   "savvatiano"
   ],
   "unresolved": [
    {
@@ -100,7 +103,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -120,8 +123,16 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0945_sd0.txt."
   },
   "spec_names": {
-   "malvasia-bianca-lunga": "Pavlos"
-  }
+   "malvasia-bianca-lunga": "Pavlos",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "roditis": "Roditis",
+   "savvatiano": "Savatiano"
+  },
+  "principal": [
+   "cabernet-sauvignon",
+   "roditis",
+   "savvatiano"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-zakynthos.geojson",

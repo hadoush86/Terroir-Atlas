@@ -52,24 +52,26 @@
  },
  "grapes": {
   "permitted": [
-   "mavrodaphni",
-   "muscat-a-petits-grains-blancs",
-   "moschofilero",
-   "sauvignon-blanc",
-   "merlot-noir",
-   "chardonnay-blanc",
-   "robola",
    "asproudes",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
    "korinthiaki-mavro",
-   "lagorthi",
-   "kozanitis",
-   "vertzami",
-   "malagouzia",
-   "verdea",
-   "sakiz-kara",
-   "roditis",
    "kotsifali",
-   "malvasia-bianca-lunga"
+   "kozanitis",
+   "lagorthi",
+   "malagouzia",
+   "malvasia-bianca-lunga",
+   "mavrodaphni",
+   "merlot-noir",
+   "moschofilero",
+   "muscat-a-petits-grains-blancs",
+   "robola",
+   "roditis",
+   "sakiz-kara",
+   "sauvignon-blanc",
+   "savvatiano",
+   "verdea",
+   "vertzami"
   ],
   "unresolved": [
    {
@@ -201,7 +203,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -225,8 +227,15 @@
    "sakiz-kara": "Fidia",
    "roditis": "Tourkopoula",
    "kotsifali": "Korfiatis",
-   "malvasia-bianca-lunga": "Pavlos"
-  }
+   "malvasia-bianca-lunga": "Pavlos",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "savvatiano": "Savatiano"
+  },
+  "principal": [
+   "cabernet-sauvignon",
+   "roditis",
+   "savvatiano"
+  ]
  },
  "location": {
   "boundary_file": "boundaries/gr/gr-mantzavinata.geojson",
