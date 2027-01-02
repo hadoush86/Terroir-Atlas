@@ -757,9 +757,9 @@ export async function regionSheet(id, meta) {
     : sd?.summary ? `<p class="typ-label"><span class="typ typ-official">Official</span> Plain-English summary of the tasting description in the area’s official rule book.</p>
        <p>${esc(sd.summary)}</p>${srcList([{ ...sd.source, tier: 'official' }])}` : '';
   const expTasteParts = [];
-  if (cu && (cu.taste || cu.style || cu.oak)) {
-    const rows = [cuRow('Taste', cu.taste), cuRow('Style', cu.style), cuRow('Oak', cu.oak)].filter(Boolean).join('');
-    const label = [cu.taste, cu.style, cu.oak].some(x => x?.text) ? `<p class="typ-label"><span class="typ ${legal ? 'typ-official' : 'typ-general'}">${legal ? 'Official rules' : 'Typical, not a rule'}</span></p>` : '';  // no label over "Not available" alone
+  if (cu && (cu.look || cu.smell || cu.taste || cu.style || cu.oak)) {
+    const rows = [cuRow('Appearance', cu.look), cuRow('Aroma', cu.smell), cuRow('Taste', cu.taste), cuRow('Style', cu.style), cuRow('Oak', cu.oak)].filter(Boolean).join('');
+    const label = [cu.look, cu.smell, cu.taste, cu.style, cu.oak].some(x => x?.text) ? `<p class="typ-label"><span class="typ ${legal ? 'typ-official' : 'typ-general'}">${legal ? 'Official rules' : 'Typical, not a rule'}</span></p>` : '';  // no label over "Not available" alone
     if (rows) expTasteParts.push(`${label}<dl class="cu">${rows}</dl>`);
   }
   if (!cu?.taste && sd?.summary) expTasteParts.push(`<p>${esc(sd.summary)}</p>${srcList([{ ...sd.source, tier: 'official' }])}`);
@@ -811,7 +811,10 @@ export async function regionSheet(id, meta) {
   const begOtLink = (!hi && ot?.link?.text) ? ot.link.text.split(/\n\n+/).map(x => `<p>${esc(x)}</p>`).join('') : '';
   const begStory = [hiHTML + (hi ? srcList(hi.sources) : ''), hlHTML, begOtLink].filter(Boolean).join('');
   const expStoryParts = [];
-  if (cu && (cu.area || cu.oldvines)) expStoryParts.push(`<dl class="cu">${cuRow('The area', cu.area)}${cuRow('Old vines', cu.oldvines)}</dl>`);
+  if (cu && (cu.story || cu.area || cu.oldvines)) {
+    const storyRow = cu.story ? (typeof cu.story === 'string' ? `<dt>Overview</dt><dd>${esc(cu.story)}</dd>` : cuRow('Overview', cu.story)) : '';
+    expStoryParts.push(`<dl class="cu">${storyRow}${cuRow('The area', cu.area)}${cuRow('Old vines', cu.oldvines)}</dl>`);
+  }
   if (hiHTML) expStoryParts.push(`<h3>History</h3>${hiHTML}${hi.expert_note ? `<p class="note">${escN(hi.expert_note)}</p>` : ''}${srcList(hi.sources)}`);
   if (ot?.link) expStoryParts.push(`<h3>Link to the place: history and land${isOfficial(ot.link) ? ' (official)' : ''}</h3>${officialText(ot.link)}`);
   if (hlHTML) expStoryParts.push(`<h3>Highlights</h3>${hlHTML}`);
@@ -837,11 +840,13 @@ export async function regionSheet(id, meta) {
   // Regulated areas with no structured rule block: the guide's "Levels" row holds the sourced limits, so it stands under "Legal rules and ageing" there (ta-v10-433; origin-only New World countries keep the register fallback)
   const ORIGIN_ONLY_CC = new Set(['AR', 'AU', 'CL', 'NZ', 'US', 'ZA']);
   const regLimits = !legalParts.length && !cu?.origin_only && !ORIGIN_ONLY_CC.has(r.country) && cl.status !== 'unregulated' && cl.status !== 'none_found' && cu?.levels?.text;
+  const cuRulesRow = cu?.rules?.text ? cuRow('Rules', cu.rules) : '';
   if (cu && (cu.grapes || (cu.levels && !regLimits))) gpParts.push(`<dl class="cu">${cuRow('Grapes grown', cu.grapes)}${regLimits ? '' : cuRow('Levels', cu.levels)}</dl>`);
   if (t) gpParts.push(typicalBlock(t, 'h3'));
   const expGrapes = gpParts.join('') || `<p class="note na">Not available: ${esc(r.gaps?.items?.find(x => x.what === 'Grape varieties')?.why || 'no permitted-variety list or vineyard planting breakdown has been added for this area yet.')}</p>`;
 
-  const expLegal = legalParts.join('') || (regLimits ? `<dl class="cu">${cuRow('Levels and limits', cu.levels)}${cu.age?.text ? cuRow('Keeps for', cu.age, cu.age_src) : ''}</dl>` : cl.status === 'none_found' ? '<p class="note na">Not available: no wine rules for this area were found in the checked sources.</p>' : cl.status === 'unregulated' ? '<p class="note na">Not available: no wine law sets rules for this area, so there are no limits on yield, alcohol or ageing to show.</p>' : r.country === 'FR' ? '<p class="note na">Not available: the atlas does not hold the yield, alcohol and ageing rules for this name yet. This does not mean that there are none.</p>' : '<p class="note na">Not available: this area’s official register entry sets geographic boundaries without published yield, alcohol or ageing rules (common in New World AVAs and GIs). Checked: official national register.</p>');
+  const cuLegalDL = (cuRulesRow || regLimits) ? `<dl class="cu">${cuRulesRow}${regLimits ? cuRow('Levels and limits', cu.levels) : ''}${regLimits && cu?.age?.text ? cuRow('Keeps for', cu.age, cu.age_src) : ''}</dl>` : '';
+  const expLegal = [...legalParts, cuLegalDL].filter(Boolean).join('') || (cl.status === 'none_found' ? '<p class="note na">Not available: no wine rules for this area were found in the checked sources.</p>' : cl.status === 'unregulated' ? '<p class="note na">Not available: no wine law sets rules for this area, so there are no limits on yield, alcohol or ageing to show.</p>' : r.country === 'FR' ? '<p class="note na">Not available: the atlas does not hold the yield, alcohol and ageing rules for this name yet. This does not mean that there are none.</p>' : (ORIGIN_ONLY_CC.has(r.country) || cu?.origin_only) ? '<p class="note na">Not available: this area’s official register entry sets geographic boundaries without published yield, alcohol or ageing rules (common in New World AVAs and GIs). Checked: official national register.</p>' : '<p class="note na">Not available: the atlas does not hold the yield, alcohol or ageing rules for this area yet. This does not mean that there are none. Checked: official register summary.</p>');
 
   const ctsParts = [memberBlocks(id, meta, 'h3'), geoSoilClimateBlocks(r), vb].filter(Boolean);
   const expCTS = ctsParts.join('');
@@ -1266,7 +1271,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-433';
+export const APP_VERSION = 'ta-v10-434';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
