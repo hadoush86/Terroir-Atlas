@@ -1,1 +1,125 @@
-{"id":"bg-melnik","styles":{"list":[{"name":"Мерло","name_en":"Merlot (red)","colour":"red","kinds":["still"],"grapes":[{"id":"merlot-noir","name":"Мерло"}],"grapes_rule":null},{"name":"Розе","name_en":"Rosé wine","colour":"rose","kinds":["still"],"grapes":[],"grapes_rule":null}],"main_grapes":[{"id":"merlot-noir","name":"Мерло"}],"note":"Styles are named after single varieties; the document gives no percentage rules for them. The rosé's varieties are not stated, though Мерло is the only variety listed. Some Merlot may be oak-aged, with no period stated. Names were matched to descriptions by page order. Style names are as the specification gives them; the English labels and grape rules are our translation.","sources":[{"url":"https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11042","title":"Single document for Мелник, EU register of geographical indications (eAmbrosia)","publisher":"European Commission, DG AGRI (eAmbrosia)","accessed":"2026-12-13","tier":"official"}]}}
+{
+ "id": "bg-melnik",
+ "styles": {
+  "list": [
+   {
+    "name": "Бяло вино",
+    "name_en": "White wine (min 10.5% vol)",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": "Single-varietal or blend from the 8 authorised white varieties (Misket Sandanski, Keratsuda, Tamyanka, Muscat Ottonel, Chardonnay, Sauvignon Blanc, Viognier, Pinot Gris)."
+   },
+   {
+    "name": "Червено вино",
+    "name_en": "Red wine (min 11.5% vol)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": "Single-varietal or blend from the 14 authorised red varieties (Shiroka Melnishka Loza, Ranna Melnishka Loza, Melnik 82, Melnik 1300, Rubin, Ruen, Melnishki Rubin, Merlot, Cabernet Sauvignon, Syrah, Mourvèdre, Cabernet Franc, Pinot Noir, Grenache)."
+   },
+   {
+    "name": "Розе",
+    "name_en": "Rosé wine (min 10.5% vol)",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": "Single-varietal or blend from the 14 authorised red varieties."
+   }
+  ],
+  "main_grapes": [
+   {
+    "id": "keratuda",
+    "name": "Keratsuda"
+   },
+   {
+    "id": "muscat-a-petits-grains-blancs",
+    "name": "Tamyanka"
+   },
+   {
+    "id": "muscat-ottonel",
+    "name": "Muscat Ottonel"
+   },
+   {
+    "id": "chardonnay-blanc",
+    "name": "Chardonnay"
+   },
+   {
+    "id": "sauvignon-blanc",
+    "name": "Sauvignon Blanc"
+   },
+   {
+    "id": "viognier",
+    "name": "Viognier"
+   },
+   {
+    "id": "pinot-gris",
+    "name": "Pinot Gris"
+   },
+   {
+    "id": "siroka-melniska",
+    "name": "Shiroka Melnishka Loza"
+   },
+   {
+    "id": "melnishka-ranna",
+    "name": "Ranna Melnishka Loza"
+   },
+   {
+    "id": "melnik-82",
+    "name": "Melnik 82"
+   },
+   {
+    "id": "rubin",
+    "name": "Rubin"
+   },
+   {
+    "id": "melnishki-rubin",
+    "name": "Melnishki Rubin"
+   },
+   {
+    "id": "merlot-noir",
+    "name": "Merlot"
+   },
+   {
+    "id": "cabernet-sauvignon",
+    "name": "Cabernet Sauvignon"
+   },
+   {
+    "id": "syrah",
+    "name": "Syrah"
+   },
+   {
+    "id": "monastrell",
+    "name": "Mourvèdre"
+   },
+   {
+    "id": "cabernet-franc",
+    "name": "Cabernet Franc"
+   },
+   {
+    "id": "pinot-noir",
+    "name": "Pinot Noir"
+   },
+   {
+    "id": "garnacha-tinta",
+    "name": "Grenache"
+   }
+  ],
+  "note": "Amended by Reg. (EU) 2023/2536 (OJ C 272): covers white, red and rosé still wines across 22 varieties in 4 municipalities (Sandanski, Petrich, Strumyani, Kresna); max 9,000 kg/ha and max 5,000 vines/ha.",
+  "sources": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=uriserv:OJ.C_.2023.272.01.0009.01.ENG",
+    "title": "PDO-BG-A1472 Melnik — Single Document amended by Reg. (EU) 2023/2536 (OJ C 272, 1.8.2023)",
+    "publisher": "European Commission, EUR-Lex / eAmbrosia",
+    "accessed": "2027-01-02",
+    "tier": "official"
+   }
+  ]
+ }
+}
